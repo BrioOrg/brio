@@ -242,8 +242,6 @@ li:nth-child(3n) :is(.bip-stamp, .bip-express-art) {
   padding: 0.125rem 0.625rem;
   background: var(--bip-sun);
   color: var(--bip-ink);
-  font-family: var(--font-display);
-  font-weight: 900;
   white-space: nowrap;
 }
 /* The stamp already says whose space this is: the role badge stays for screen readers only (#285),

@@ -37,7 +37,7 @@ export function AppTopBar({
     <header className="border-b border-line bg-surface-page [body:has([data-chapitre-mode=interactif])_&]:hidden">
       <div className="bip-width flex flex-wrap items-center gap-x-3 gap-y-2 py-3 [--bip-width:76rem]">
         <BipLogo href={homeHref} label={homeLabel} />
-        {espace && <span className="bip-espace text-xs">{espace}</span>}
+        {espace && <span className="bip-espace font-display text-xs font-black">{espace}</span>}
         {sections.length > 0 && <SectionTabs sections={sections} label={label} />}
         <div className="ml-auto flex items-center gap-2">{actions}</div>
       </div>
