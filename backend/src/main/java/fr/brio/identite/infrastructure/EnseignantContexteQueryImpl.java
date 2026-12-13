@@ -6,6 +6,7 @@ import fr.brio.identite.domain.Compte;
 import fr.brio.identite.domain.RoleCompte;
 import fr.brio.identite.domain.StatutClasse;
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 import java.util.stream.Collectors;
@@ -24,6 +25,12 @@ class EnseignantContexteQueryImpl implements EnseignantContexteQuery {
         this.classes = classes;
         this.comptes = comptes;
         this.rattachements = rattachements;
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public Optional<UUID> etablissementDeLaClasse(UUID classeId) {
+        return classes.findById(classeId).map(Classe::getEtablissementId);
     }
 
     @Override

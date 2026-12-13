@@ -75,6 +75,20 @@ public class Devoir {
     @Column(name = "created_at", nullable = false)
     private Instant createdAt;
 
+    @Column(name = "exercice_revue_id")
+    private UUID exerciceRevueId;
+
+    public void activerRevue() {
+        if (!"redige".equals(sourceType) || exerciceIds.size() != 1) {
+            throw new IllegalStateException("Expected a single written assignment");
+        }
+        exerciceRevueId = exerciceIds.getFirst();
+    }
+
+    public UUID getExerciceRevueId() {
+        return exerciceRevueId;
+    }
+
     protected Devoir() {}
 
     public Devoir(

@@ -12,6 +12,7 @@ import java.util.UUID;
  */
 public record TableauDeBordDevoir(
         UUID devoirId,
+        UUID exerciceRevueId,
         String titre,
         Instant echeanceAt,
         int total,
