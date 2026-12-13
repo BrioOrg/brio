@@ -30,7 +30,7 @@ test('reads the salon of a class in 2 clicks from /prof', async ({ page }) => {
   await page.goto('/prof')
 
   const nav = page.getByRole('navigation', { name: NAV })
-  // Click 1: « Mes classes » (left sidebar on desktop, bottom bar on mobile).
+  // Click 1: « Mes classes » (top bar on desktop, bottom bar on mobile).
   await nav.getByRole('link', { name: 'Mes classes' }).click()
   // next dev compiles the route on its first visit.
   await expect(page).toHaveURL('/prof/classes', { timeout: 20_000 })

@@ -6,11 +6,12 @@ import { redirect } from 'next/navigation'
 import type { ReactNode } from 'react'
 
 import { CompteInfoSchema } from '@brio/api-client'
+import { AppTopBar } from '@/components/app-top-bar'
 import { BottomNav } from '@/components/bottom-nav'
 import { LogoutButton } from '@/components/logout-button'
 import { MenuBurger } from '@/components/menu-burger'
 import { RoleBadge } from '@/components/role-badge'
-import { SectionSidebar } from '@/components/section-sidebar'
+import { ShellProvider } from '@/components/shell-context'
 import { Icon } from '@/components/ui/icon'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { PROF_SECTIONS } from '@/lib/app-sections'
@@ -28,10 +29,9 @@ const NAV_LABEL = "Navigation de l'espace enseignant"
  * session was just verified above, so the badge and the button are rendered without asking
  * again.
  *
- * The teacher sections are navigated like the student ones (#286): the left icon sidebar
- * on desktop (≥ sm), the fixed bottom bar on mobile, with space reserved so page content
- * clears it. The top bar sits in the content column, right of the sidebar. The teacher
- * space follows the account's chosen theme (#284/#313) — no theme is forced here; only the
+ * The teacher sections are navigated like the student ones (#286): tabs in the top bar on desktop
+ * (≥ sm), the fixed bottom bar on mobile, with space reserved so page content clears it. The
+ * teacher space follows the account's chosen theme (#284/#313) — no theme is forced here; only the
  * course editor stays light on purpose (a white document to write on).
  */
 export default async function ProfLayout({ children }: { children: ReactNode }) {
@@ -49,36 +49,32 @@ export default async function ProfLayout({ children }: { children: ReactNode }) 
   if (moi.role !== 'enseignant') redirect('/')
 
   return (
-    <div className="sm:flex">
-      <SectionSidebar sections={PROF_SECTIONS} label={NAV_LABEL} />
-      <div className="min-w-0 flex-1 pb-16 sm:pb-0">
-        <div className="border-b border-line bg-surface-panel">
-          <div className="flex h-12 items-center justify-between gap-3 px-4">
-            <Link
-              href="/prof"
-              className="rounded-sm font-display text-2xl font-black tracking-tight text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel"
-              aria-label="brio — espace enseignant"
-            >
-              br<span className="text-accent">io</span>
-            </Link>
-            <div className="flex items-center gap-3">
+    <ShellProvider>
+      <div className="bip-shell min-h-screen">
+        <AppTopBar
+          sections={PROF_SECTIONS}
+          label={NAV_LABEL}
+          homeHref="/prof"
+          homeLabel="brio — espace enseignant"
+          actions={
+            <>
               <RoleBadge role={moi.role} />
               <Link
                 href="/"
-                className="flex items-center gap-2 rounded-md px-2 py-1.5 font-display text-sm font-bold text-ink-muted transition-colors duration-[var(--duration-fast)] hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel sm:px-3"
+                className="flex items-center gap-2 rounded-pill px-2 py-1.5 text-sm font-extrabold text-ink-muted hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page"
               >
                 <Icon name="compass" size={20} />
                 {/* Narrow screens keep the icon only; the label stays for screen readers. */}
-                <span className="sr-only sm:not-sr-only">Voir le catalogue</span>
+                <span className="sr-only">Voir le catalogue</span>
               </Link>
-              <LogoutButton />
+              <LogoutButton labelFrom="never" />
               <MenuBurger />
-            </div>
-          </div>
-        </div>
-        {children}
+            </>
+          }
+        />
+        <div className="min-w-0 pb-20 sm:pb-8">{children}</div>
+        <BottomNav sections={PROF_SECTIONS} label={NAV_LABEL} />
       </div>
-      <BottomNav sections={PROF_SECTIONS} label={NAV_LABEL} />
-    </div>
+    </ShellProvider>
   )
 }

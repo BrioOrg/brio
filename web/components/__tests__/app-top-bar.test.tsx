@@ -1,6 +1,6 @@
-import { act, fireEvent, render, screen, within } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { afterEach, describe, it, expect, vi, beforeEach } from 'vitest'
+import { describe, it, expect, vi, beforeEach } from 'vitest'
 import type { AppSection } from '@/lib/app-sections'
 
 let pathname = '/'
@@ -11,12 +11,12 @@ vi.mock('next/navigation', () => ({
 
 async function setup(path = '/', sections?: AppSection[], label?: string) {
   pathname = path
-  const { SectionSidebar } = await import('../section-sidebar')
+  const { AppTopBar } = await import('../app-top-bar')
   const { APP_SECTIONS } = await import('@/lib/app-sections')
-  render(<SectionSidebar sections={sections ?? APP_SECTIONS} label={label} />)
+  render(<AppTopBar sections={sections ?? APP_SECTIONS} label={label} actions={null} />)
 }
 
-describe('SectionSidebar', () => {
+describe('AppTopBar', () => {
   beforeEach(() => {
     vi.resetModules()
   })
@@ -70,87 +70,10 @@ describe('SectionSidebar', () => {
     expect(screen.getByRole('link', { name: 'Explorer' })).toHaveAttribute('aria-current', 'page')
   })
 
-  it('has no infobulle: the panel shows the labels', async () => {
+  it('shows every label without a hover: no infobulle', async () => {
     await setup()
     await userEvent.tab()
     expect(screen.queryByRole('tooltip')).not.toBeInTheDocument()
-  })
-
-  it('widens when keyboard focus enters, and closes on Escape or when focus leaves', async () => {
-    await setup()
-    const panel = screen.getByTestId('section-sidebar-panel')
-    expect(panel).toHaveClass('w-16')
-
-    await userEvent.tab()
-    expect(screen.getByRole('link', { name: 'Accueil' })).toHaveFocus()
-    expect(panel).toHaveClass('w-60')
-
-    await userEvent.keyboard('{Escape}')
-    expect(panel).toHaveClass('w-16')
-
-    // Focus moving on to the next link opens it again, until it leaves the navigation.
-    await userEvent.tab()
-    expect(panel).toHaveClass('w-60')
-    act(() => (document.activeElement as HTMLElement).blur())
-    expect(panel).toHaveClass('w-16')
-  })
-
-  describe('with a pointer', () => {
-    beforeEach(() => {
-      vi.useFakeTimers()
-      // jsdom has no PointerEvent: without it fireEvent would drop `pointerType`.
-      vi.stubGlobal(
-        'PointerEvent',
-        class extends MouseEvent {
-          pointerType: string
-          constructor(type: string, init: PointerEventInit = {}) {
-            super(type, init)
-            this.pointerType = init.pointerType ?? ''
-          }
-        }
-      )
-    })
-    afterEach(() => {
-      vi.useRealTimers()
-      vi.unstubAllGlobals()
-    })
-
-    function pointer(type: 'pointerEnter' | 'pointerLeave', pointerType: string) {
-      fireEvent[type](screen.getByRole('navigation'), { pointerType })
-    }
-
-    it('widens after a short delay on mouse hover and closes as soon as the mouse leaves', async () => {
-      await setup()
-      const panel = screen.getByTestId('section-sidebar-panel')
-
-      pointer('pointerEnter', 'mouse')
-      expect(panel).toHaveClass('w-16')
-      act(() => vi.advanceTimersByTime(120))
-      expect(panel).toHaveClass('w-60')
-
-      pointer('pointerLeave', 'mouse')
-      expect(panel).toHaveClass('w-16')
-    })
-
-    it('stays closed when the mouse only crosses the column', async () => {
-      await setup()
-      const panel = screen.getByTestId('section-sidebar-panel')
-
-      pointer('pointerEnter', 'mouse')
-      act(() => vi.advanceTimersByTime(60))
-      pointer('pointerLeave', 'mouse')
-      act(() => vi.advanceTimersByTime(200))
-      expect(panel).toHaveClass('w-16')
-    })
-
-    it('does not widen on touch', async () => {
-      await setup()
-      const panel = screen.getByTestId('section-sidebar-panel')
-
-      pointer('pointerEnter', 'touch')
-      act(() => vi.advanceTimersByTime(200))
-      expect(panel).toHaveClass('w-16')
-    })
   })
 
   it('lists the sections it is given, in order, under the given name', async () => {

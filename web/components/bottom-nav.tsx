@@ -16,7 +16,7 @@ type BottomNavProps = {
 }
 
 /**
- * Bottom section navigation (mobile only — hidden ≥ sm, where SectionSidebar carries the
+ * Bottom section navigation (mobile only — hidden ≥ sm, where AppTopBar carries the
  * same sections). Hidden while a chapter is in interactive mode, which takes the whole
  * screen (#245).
  *
@@ -34,7 +34,7 @@ export function BottomNav({
   const activeKey = activeSectionKey(sections, usePathname() ?? '/')
 
   const shell =
-    'grid size-11 place-items-center rounded-md transition-colors duration-[var(--duration-fast)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel'
+    'grid size-11 place-items-center rounded-full border-2 border-transparent transition-colors duration-[var(--duration-fast)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel'
 
   const tabAVenir = (tab: UpcomingTab) => (
     <li key={tab.key}>
@@ -53,7 +53,7 @@ export function BottomNav({
   return (
     <nav
       aria-label={label}
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface-panel pb-[env(safe-area-inset-bottom)] sm:hidden [body:has([data-chapitre-mode=interactif])_&]:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink bg-surface-page pb-[env(safe-area-inset-bottom)] sm:hidden [body:has([data-chapitre-mode=interactif])_&]:hidden"
     >
       <ul className="flex items-center justify-around px-2 py-2">
         {sections.map((section) => {
@@ -67,9 +67,7 @@ export function BottomNav({
                   aria-current={active ? 'page' : undefined}
                   className={[
                     shell,
-                    active
-                      ? 'bg-accent-soft text-accent ring-2 ring-inset ring-accent'
-                      : 'text-ink-muted hover:text-ink',
+                    active ? 'border-on-tint bg-sun text-on-tint' : 'text-ink-muted hover:text-ink',
                   ].join(' ')}
                 >
                   <Icon name={section.icon} weight={active ? 'bold' : 'regular'} size={26} />
