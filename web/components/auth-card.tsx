@@ -26,9 +26,9 @@ export function AuthCard({
             </span>
             <BipArt name={character} className="w-24 sm:w-44" />
           </div>
-          <div className="px-5 py-6 sm:p-9">
+          <div className="px-5 py-6 sm:p-9 [&>h1+*]:mt-4">
             <h1 className="bip-title text-ink">{title}</h1>
-            <div className="mt-4">{children}</div>
+            {children}
           </div>
         </div>
         {footer && (
