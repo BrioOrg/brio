@@ -17,7 +17,7 @@ type Controls = { complete(): void; finished: Promise<unknown> }
 type Animate = (
   el: Element,
   keyframes: Record<string, number | number[]>,
-  options: { duration: number; ease: number[] }
+  options: { duration: number; ease: number[]; times?: number[] }
 ) => Controls
 
 let animateCharge: Animate | null = null
@@ -82,15 +82,22 @@ export const Scene = forwardRef<
         case 'de':
           suivre(animate(el, { rotate: [0, 720], y: [0, -28, 0, -8, 0] }, long))
           break
-        case 'urne':
+        case 'urne': {
+          // The second ball waits, hidden, until the first is out: moments are chained.
+          const attente = etape === 0 ? [] : [0]
           suivre(
             animate(
               el,
-              { y: [72, 0], opacity: [0, 1] },
-              { duration: duration.sheet / 1000, ease: [...ease['out-quint'].bezier] }
+              { y: [...attente.map(() => 72), 72, 0], opacity: [...attente, 0, 1] },
+              {
+                duration: ((etape + 1) * duration.sheet) / 1000,
+                ease: [...ease['out-quint'].bezier],
+                ...(etape === 0 ? {} : { times: [0, 0.5, 1] }),
+              }
             )
           )
           break
+        }
         case 'roue': {
           const roue = el.querySelector('[data-roue]')
           if (!roue) return
@@ -119,37 +126,44 @@ export const Scene = forwardRef<
   const nombre = epreuves === 2 ? 2 : 1
 
   return (
-    <div className="flex min-h-56 items-end justify-center gap-8 py-4">
-      {Array.from({ length: nombre }, (_, etape) => {
-        const face = faces[etape]
-        return (
-          <div key={etape} className="flex flex-col items-center gap-3">
-            <div
-              ref={(el) => {
-                objets.current[etape] = el
-              }}
-            >
-              {objet.kind === 'piece' && <Piece face={face} />}
-              {objet.kind === 'de' && <De face={face} />}
-              {objet.kind === 'urne' && <Boule face={face} />}
-              {objet.kind === 'roue' && (
-                <Roue
-                  poids={objet.poids}
-                  rotation={face === undefined ? 0 : angleRoue(objet.poids, face)}
-                />
+    <div className="flex min-h-56 flex-col items-center justify-end gap-3 py-4">
+      <div className="flex items-end justify-center gap-8">
+        {Array.from({ length: nombre }, (_, etape) => {
+          const face = faces[etape]
+          return (
+            <div key={etape} className="flex flex-col items-center gap-2">
+              {nombre === 2 && (
+                <span className="text-xs font-bold text-ink-muted">
+                  {etape === 0 ? '1er' : '2e'} {objet.kind === 'urne' ? 'tirage' : 'lancer'}
+                </span>
               )}
+              <div
+                ref={(el) => {
+                  objets.current[etape] = el
+                }}
+              >
+                {objet.kind === 'piece' && <Piece face={face} />}
+                {objet.kind === 'de' && <De face={face} />}
+                {objet.kind === 'urne' && <Boule face={face} />}
+                {objet.kind === 'roue' && (
+                  <Roue
+                    poids={objet.poids}
+                    rotation={face === undefined ? 0 : angleRoue(objet.poids, face)}
+                  />
+                )}
+              </div>
+              <p className="min-h-6 font-display text-lg font-black text-ink">
+                {face === undefined ? (
+                  <span className="text-ink-muted">?</span>
+                ) : (
+                  faceLabel(objet.kind, face)
+                )}
+              </p>
             </div>
-            {objet.kind === 'urne' && <Urne poids={objet.poids} />}
-            <p className="min-h-6 font-display text-lg font-black text-ink">
-              {face === undefined ? (
-                <span className="text-ink-muted">?</span>
-              ) : (
-                faceLabel(objet.kind, face)
-              )}
-            </p>
-          </div>
-        )
-      })}
+          )
+        })}
+      </div>
+      {objet.kind === 'urne' && <Urne poids={objet.poids} />}
     </div>
   )
 })

@@ -6,7 +6,7 @@ import { LaboratoireProbabilites, ProbabilitySimulator } from '../probability-si
 const toujours = (valeur: number) => () => valeur
 const statut = () => screen.getByRole('status')
 const ligne = (nom: string | RegExp) =>
-  within(screen.getByRole('table')).getByRole('row', { name: nom })
+  within(screen.getByRole('table', { name: 'Résultats par issue' })).getByRole('row', { name: nom })
 const cellules = (row: HTMLElement) =>
   within(row)
     .getAllByRole('cell')
@@ -159,5 +159,34 @@ describe('Simulateur de probabilités dans Explorer', () => {
     })
     expect(statut()).toHaveTextContent(/^30 essais$/)
     expect(statut()).toHaveAttribute('aria-live', 'polite')
+  })
+})
+
+describe('Deux épreuves dans Explorer', () => {
+  it('tire deux boules sans remise et montre l’arbre pondéré', () => {
+    render(<LaboratoireProbabilites rng={toujours(0)} />)
+    fireEvent.click(screen.getByRole('radio', { name: 'Urne' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tirer deux fois' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Sans remise' }))
+
+    expect(ligne(/R ; R/)).toHaveTextContent('3/10')
+    expect(ligne(/B ; B/)).toHaveTextContent('1/10')
+    expect(screen.getAllByRole('img', { name: /Arbre pondéré/ }).length).toBeGreaterThan(0)
+
+    fireEvent.click(screen.getByRole('button', { name: 'Lancer une fois' }))
+    expect(statut()).toHaveTextContent(/1 essai, dernier résultat : \(R\s; R\)/)
+  })
+
+  it('lit deux dés par leur somme dans un tableau à double entrée', () => {
+    render(<LaboratoireProbabilites rng={toujours(0)} />)
+    fireEvent.click(screen.getByRole('button', { name: 'Deux fois' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Somme égale à 7' }))
+
+    expect(screen.getByText('Probabilité de E').parentElement!).toHaveTextContent('1/6')
+    const tableau = screen.getByRole('table', { name: /Tableau à double entrée/ })
+    expect(within(tableau).getAllByText(/\(dans E\)/)).toHaveLength(6)
+
+    fireEvent.click(screen.getByRole('button', { name: 'Le couple' }))
+    expect(ligne(/^\(6 ; 6\)/)).toHaveTextContent('1/36')
   })
 })

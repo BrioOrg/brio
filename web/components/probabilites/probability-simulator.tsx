@@ -22,6 +22,7 @@ import {
 } from '@/lib/probability-simulator'
 
 import { Convergence } from './convergence'
+import { Arbre, FACES_MAX_ARBRE, ReglagesEpreuves, TableauDoubleEntree } from './deux-epreuves'
 import { Evenement } from './evenement'
 import { ChoixObjet, ReglagesObjet } from './reglages'
 import { nombre, Resultats } from './resultats'
@@ -162,7 +163,16 @@ function Commandes({
 }
 
 /** The event, its convergence, and every outcome's results. */
-function Analyse({ sim, anime }: { sim: Simulation; anime: boolean }) {
+function Analyse({
+  sim,
+  anime,
+  children,
+}: {
+  sim: Simulation
+  anime: boolean
+  /** What only the Explorer shows between the event and its convergence. */
+  children?: React.ReactNode
+}) {
   const points = useMemo(
     () => trajectoire(sim.historique, sim.clesEvenement),
     [sim.historique, sim.clesEvenement]
@@ -181,6 +191,7 @@ function Analyse({ sim, anime }: { sim: Simulation; anime: boolean }) {
         onBasculer={sim.basculerIssue}
         onChoisir={sim.choisirEvenement}
       />
+      {children}
       <Convergence points={points} probabilite={toNumber(sim.pEvenement)} />
       <section aria-label="Résultats par issue" className="grid gap-2">
         <h2 className="font-display text-lg font-black text-ink">Résultats par issue</h2>
@@ -293,12 +304,32 @@ export function LaboratoireProbabilites({ rng }: { rng?: Rng }) {
             </h2>
             <p className="text-sm text-ink-muted">Changer un réglage remet les essais à zéro.</p>
           </div>
+          <ReglagesEpreuves experience={sim.experience} onChange={changer} />
           <ReglagesObjet experience={sim.experience} onChange={changer} />
         </section>
       </div>
 
       <div className="bip-card grid gap-6 bg-surface-panel p-4 sm:p-5">
-        <Analyse sim={sim} anime />
+        <Analyse sim={sim} anime>
+          {sim.experience.epreuves === 2 && sim.erreur === null && (
+            <section aria-label="Les deux épreuves">
+              {sim.experience.objet.poids.length <= FACES_MAX_ARBRE ? (
+                <Arbre
+                  experience={sim.experience}
+                  issues={sim.issues}
+                  evenement={sim.evenement}
+                  dernier={sim.seul ? sim.dernier : null}
+                />
+              ) : (
+                <TableauDoubleEntree
+                  experience={sim.experience}
+                  issues={sim.issues}
+                  evenement={sim.evenement}
+                />
+              )}
+            </section>
+          )}
+        </Analyse>
       </div>
     </div>
   )

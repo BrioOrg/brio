@@ -32,3 +32,15 @@ test('follows an event of a loaded die until its frequency settles', async ({ pa
   await page.getByRole('button', { name: /Lancer 1\s000 essais/ }).click()
   await expect(page.getByRole('img', { name: /Après 1\s000 essais/ })).toBeVisible()
 })
+
+test('reads two dice by their sum in a double-entry table', async ({ page }) => {
+  await page.goto('/explorer/probabilites')
+  await page.getByRole('button', { name: 'Deux fois' }).click()
+  await page.getByRole('button', { name: 'Somme égale à 7' }).click()
+  await expect(page.getByText('Probabilité de E').locator('..')).toContainText('1/6')
+  await expect(page.getByRole('table', { name: /Tableau à double entrée/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Lancer une fois' }).click()
+  await expect(page.getByRole('main').getByRole('status')).toHaveText(
+    /^1 essai, dernier résultat : \d+$/
+  )
+})

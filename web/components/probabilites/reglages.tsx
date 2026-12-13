@@ -165,7 +165,10 @@ function Compteur({
         >
           <Icon name="minus" size={18} weight="bold" />
         </button>
-        <span aria-live="polite" className="w-16 text-center font-black tabular-nums">
+        <span
+          aria-live="polite"
+          className="w-20 text-center font-black whitespace-nowrap tabular-nums"
+        >
           {unite(valeur)}
         </span>
         <button
