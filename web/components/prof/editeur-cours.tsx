@@ -306,7 +306,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
             href="/prof"
             className="mt-4 inline-block rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
           >
-            Retour à ma bibliothèque
+            Retour à mes ressources
           </Link>
         </div>
       </div>
@@ -432,7 +432,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
         <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
           <Link
             href="/prof"
-            aria-label="Retour à ma bibliothèque"
+            aria-label="Retour à mes ressources"
             className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line text-ink-muted hover:text-ink"
           >
             <Icon name="arrow-right" size={16} className="rotate-180" aria-hidden="true" />
@@ -634,7 +634,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
                                 className="text-sm font-bold text-accent-ink hover:underline"
                                 href="/prof#exercices"
                               >
-                                Exercice lié · Modifier dans ma bibliothèque
+                                Exercice lié · Modifier dans mes ressources
                               </Link>
                             </div>
                           ) : (

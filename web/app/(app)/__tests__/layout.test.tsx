@@ -103,7 +103,7 @@ describe('AppLayout', () => {
             .getAllByRole('link')
             .map((l) => l.textContent)
         ).toEqual([
-          'Ma bibliothèque',
+          'Mes ressources',
           'Mes classes',
           'Devoirs',
           'Bibliothèque',
@@ -114,7 +114,10 @@ describe('AppLayout', () => {
           'aria-current',
           'page'
         )
-        expect(within(n).getByRole('link', { name: 'Ma bibliothèque' })).toHaveAttribute('href', '/prof')
+        expect(within(n).getByRole('link', { name: 'Mes ressources' })).toHaveAttribute(
+          'href',
+          '/prof'
+        )
       }
       expect(screen.queryByRole('navigation', { name: 'Navigation principale' })).toBeNull()
       expect(screen.queryByRole('link', { name: 'Accueil' })).toBeNull()

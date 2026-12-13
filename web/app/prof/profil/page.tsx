@@ -9,7 +9,7 @@ export default function Page() {
       <ProfHead
         title="Mon profil"
         detail="Espace enseignant"
-        back={{ href: '/prof', label: 'Ma bibliothèque' }}
+        back={{ href: '/prof', label: 'Mes ressources' }}
       />
       <main className="bip-width py-6">
         <TeacherPreferences />

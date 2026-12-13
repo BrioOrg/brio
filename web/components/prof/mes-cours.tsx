@@ -198,7 +198,7 @@ export function MesCours() {
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <ProfHead
-        title="Ma bibliothèque"
+        title="Mes ressources"
         detail="Espace enseignant"
         action={
           <div className="flex flex-wrap gap-2">
@@ -225,7 +225,7 @@ export function MesCours() {
       <main className="bip-width py-6">
         <div
           role="tablist"
-          aria-label="Ma bibliothèque"
+          aria-label="Mes ressources"
           className="flex gap-2 border-b border-line pb-3"
         >
           {['Cours', 'Exercices'].map((name, i) => (

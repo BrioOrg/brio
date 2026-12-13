@@ -234,7 +234,7 @@ export function WrittenExerciseBuilder() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <Link href="/prof#exercices" className="font-bold hover:underline">
-            Retour à ma bibliothèque
+            Retour à mes ressources
           </Link>
           <h1 className="bip-display">Publications et copies</h1>
         </div>
@@ -276,9 +276,9 @@ export function WrittenExerciseBuilder() {
 
       {catalogue && catalogue.courses.length === 0 && (
         <Panel className="space-y-3">
-          <p>Créez d’abord une leçon dans « Ma bibliothèque » pour y rattacher un exercice.</p>
+          <p>Créez d’abord une leçon dans « Mes ressources » pour y rattacher un exercice.</p>
           <Link href="/prof" className="font-semibold text-accent-ink underline">
-            Ma bibliothèque
+            Mes ressources
           </Link>
         </Panel>
       )}

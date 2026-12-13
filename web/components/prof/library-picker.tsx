@@ -40,7 +40,7 @@ export function LibraryPicker({ onInsert }: { onInsert: (block: Bloc) => void })
         aria-expanded={open}
         onClick={() => (open ? toggle(false) : load())}
       >
-        Insérer depuis ma bibliothèque
+        Insérer depuis mes ressources
       </button>
       {open && (
         <div className="mt-2 space-y-3 rounded-lg border border-line bg-surface-panel p-4">

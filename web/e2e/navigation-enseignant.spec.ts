@@ -31,7 +31,7 @@ test('the teacher sections sit in a horizontal top bar on desktop', async ({ pag
   expect(box?.width).toBeGreaterThan(box?.height ?? 0)
   await expect(page.getByRole('banner').getByRole('navigation', { name: NAV })).toBeVisible()
 
-  await expect(nav.getByRole('link', { name: 'Ma bibliothèque' })).toHaveAttribute(
+  await expect(nav.getByRole('link', { name: 'Mes ressources' })).toHaveAttribute(
     'aria-current',
     'page'
   )
@@ -43,7 +43,7 @@ test('the teacher sections sit in a horizontal top bar on desktop', async ({ pag
     'aria-current',
     'page'
   )
-  await expect(nav.getByRole('link', { name: 'Ma bibliothèque' })).not.toHaveAttribute(
+  await expect(nav.getByRole('link', { name: 'Mes ressources' })).not.toHaveAttribute(
     'aria-current'
   )
 })
@@ -74,7 +74,7 @@ test('the teacher sections are in a bottom bar on mobile', async ({ page }, test
   )
 })
 
-test('from the Bibliothèque, Ma bibliothèque leads back to the teacher space', async ({ page }) => {
+test('from the Bibliothèque, Mes ressources leads back to the teacher space', async ({ page }) => {
   await page.goto('/prof')
   await sansOverlayDev(page)
   const nav = page.getByRole('navigation', { name: NAV })
@@ -90,9 +90,12 @@ test('from the Bibliothèque, Ma bibliothèque leads back to the teacher space',
   await expect(page.getByRole('link', { name: 'Accueil' })).toHaveCount(0)
   await expect(page.getByText('Espace enseignant', { exact: true })).toBeVisible()
 
-  await nav.getByRole('link', { name: 'Ma bibliothèque' }).click()
+  await nav.getByRole('link', { name: 'Mes ressources' }).click()
   await expect(page).toHaveURL('/prof', { timeout: 20_000 })
-  await expect(nav.getByRole('link', { name: 'Ma bibliothèque' })).toHaveAttribute('aria-current', 'page')
+  await expect(nav.getByRole('link', { name: 'Mes ressources' })).toHaveAttribute(
+    'aria-current',
+    'page'
+  )
 })
 
 test('from the Bibliothèque, the wordmark leads back to the teacher space', async ({ page }) => {
