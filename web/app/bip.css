@@ -229,6 +229,33 @@ li:nth-child(3n) :is(.bip-stamp, .bip-express-art) {
   }
 }
 
+/* The teacher space (#488) prints its bars in sky where the student one prints sun: the current
+   tab, top and bottom, and the space's name next to the wordmark. Only the shell's own bars: the
+   pages inside keep the colours students see. --bip-sun is resolved at :root, so both are set. */
+.bip-shell[data-espace='enseignant'] > :is(header, nav) {
+  --bip-sun: var(--bip-sky);
+  --color-sun: var(--color-sky);
+}
+.bip-espace {
+  border: var(--bip-outline);
+  border-radius: 999rem;
+  padding: 0.125rem 0.625rem;
+  background: var(--bip-sun);
+  color: var(--bip-ink);
+  font-family: var(--font-display);
+  font-weight: 900;
+  white-space: nowrap;
+}
+/* The stamp already says whose space this is: the role badge stays for screen readers only (#285),
+   as it does on a phone, and the bar keeps its six tabs on one line. */
+.bip-shell[data-espace='enseignant'] header [data-testid='role-badge'] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
 .bip-sky {
   background: var(--bip-sky);
   color: var(--bip-ink);

@@ -14,6 +14,8 @@ type AppTopBarProps = {
   label?: string
   homeHref?: string
   homeLabel?: string
+  /** The name of the space, shown next to the wordmark (the teacher space names itself, #488). */
+  espace?: string
   /** The account actions, at the end of the bar. */
   actions: React.ReactNode
 }
@@ -28,12 +30,14 @@ export function AppTopBar({
   label = 'Navigation principale',
   homeHref = '/',
   homeLabel = 'brio — accueil',
+  espace,
   actions,
 }: AppTopBarProps) {
   return (
     <header className="border-b border-line bg-surface-page [body:has([data-chapitre-mode=interactif])_&]:hidden">
       <div className="bip-width flex flex-wrap items-center gap-x-3 gap-y-2 py-3 [--bip-width:76rem]">
         <BipLogo href={homeHref} label={homeLabel} />
+        {espace && <span className="bip-espace text-xs">{espace}</span>}
         {sections.length > 0 && <SectionTabs sections={sections} label={label} />}
         <div className="ml-auto flex items-center gap-2">{actions}</div>
       </div>

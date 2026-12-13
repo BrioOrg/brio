@@ -145,13 +145,27 @@ describe('PROF_SECTIONS', () => {
     ['/prof/devoirs/d-1', 'devoirs'],
     ['/prof/signalements', 'signalements'],
     ['/prof/signalements-salon', 'signalements-salon'],
+    // #488: a teacher in the Bibliothèque keeps their navigation, the catalogue included.
+    ['/explorer', 'explorer'],
+    ['/explorer/calculatrice', 'explorer'],
+    ['/annales', 'explorer'],
+    ['/3e/mathematiques/theoreme-de-pythagore', 'explorer'],
   ])('puts %s in the %s section', (pathname, key) => {
     expect(activeSectionKey(PROF_SECTIONS, pathname)).toBe(key)
   })
 
-  it('links every section to a page under /prof', () => {
+  it('puts Paramètres in no section', () => {
+    expect(activeSectionKey(PROF_SECTIONS, '/parametres')).toBeUndefined()
+  })
+
+  it('has no student Accueil: nothing links to /', () => {
+    expect(PROF_SECTIONS.map((section) => section.href)).not.toContain('/')
+  })
+
+  it('links every section to a page under /prof, or to the Bibliothèque', () => {
     for (const section of PROF_SECTIONS) {
-      expect(section.href === '/prof' || section.href.startsWith('/prof/')).toBe(true)
+      const prof = section.href === '/prof' || section.href.startsWith('/prof/')
+      expect(prof || section.href === '/explorer').toBe(true)
       expect(activeSectionKey(PROF_SECTIONS, section.href)).toBe(section.key)
     }
   })
