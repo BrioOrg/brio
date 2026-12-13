@@ -289,7 +289,14 @@ export function LibraryEditor({
           <button type="button" className="bip-action" disabled={busy} onClick={onClose}>
             Annuler
           </button>
-          <button type="submit" className="bip-action bip-primary" disabled={busy || !titre.trim()}>
+          {/* Level and subject are required selects whose options come from the catalogue: until it
+              has loaded, a prefilled (duplicated) exercise reads as empty and the browser silently
+              refuses the submit. */}
+          <button
+            type="submit"
+            className="bip-action bip-primary"
+            disabled={busy || !titre.trim() || catalogue.length === 0}
+          >
             Enregistrer
           </button>
         </div>
