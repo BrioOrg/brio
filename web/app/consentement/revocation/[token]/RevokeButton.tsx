@@ -47,17 +47,14 @@ export function RevokeButton({ token }: { token: string }) {
   return (
     <div className="flex flex-col gap-4">
       {error && (
-        <p
-          role="alert"
-          className="rounded-md border border-red-300 bg-red-50 px-4 py-3 font-prose text-sm text-red-700"
-        >
+        <p role="alert" className="rounded-md border-2 border-danger px-4 py-3 text-sm text-danger">
           {error}
         </p>
       )}
       <button
         onClick={handleRevoke}
         disabled={pending}
-        className="w-full rounded-lg border-2 border-red-400 bg-white px-6 py-3 font-display text-base font-extrabold text-red-600 transition-opacity disabled:opacity-60"
+        className="bip-action w-full text-danger disabled:opacity-60"
       >
         {pending ? 'Traitement en cours…' : 'Retirer mon autorisation'}
       </button>

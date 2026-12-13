@@ -52,7 +52,7 @@ export function ChapterProgress({ niveau, matiere, slug, coursId }: Props) {
   return (
     <div className="mb-6">
       <div className="mb-1.5 flex items-center justify-between">
-        <span className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+        <span className="font-display text-lg font-extrabold text-ink-muted">
           {termine
             ? coursId !== undefined
               ? 'Cours terminé'

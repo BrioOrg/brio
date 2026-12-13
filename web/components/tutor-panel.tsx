@@ -104,9 +104,7 @@ export function TuteurPanel({ target, exerciceId, contexte, onCitation }: Tuteur
 
   return (
     <section aria-label="Tuteur">
-      <p className="mb-3 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-        Ton tuteur
-      </p>
+      <p className="mb-3 font-display text-lg font-extrabold text-ink-muted">Ton tuteur</p>
 
       {echangesTuteur.length > 0 && (
         <div

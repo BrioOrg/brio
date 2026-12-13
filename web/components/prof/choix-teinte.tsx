@@ -28,7 +28,7 @@ export function ChoixTeinte({
       />
       <select
         aria-label={ariaLabel}
-        className="rounded-md border border-line bg-surface-page px-2 py-1 font-display text-sm font-bold text-ink focus:border-accent focus:outline-none"
+        className="rounded-pill border-2 border-ink px-2 py-1 font-display text-sm font-bold text-ink focus:border-accent focus:outline-none"
         value={tone ?? ''}
         onChange={(e) => onChange(e.target.value ? (Number(e.target.value) as Tone) : undefined)}
       >

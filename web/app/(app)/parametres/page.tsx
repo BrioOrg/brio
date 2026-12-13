@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { ChoixTheme } from '@/components/parametres/choix-theme'
 import { SiteHeader } from '@/components/site-header'
-import { Panel } from '@/components/ui/panel'
+import { BLOCK_TITLE, PageMain, PageTitle } from '@/components/ui/page'
 
 export const metadata: Metadata = {
   title: 'Paramètres — Brio',
@@ -17,20 +17,15 @@ export default function ParametresPage() {
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <SiteHeader crumbs={[{ label: 'Paramètres' }]} />
-      <main className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
-        <h1 className="font-display text-2xl font-extrabold text-ink">Paramètres</h1>
-        <section aria-labelledby="parametres-apparence" className="mt-6">
-          <h2
-            id="parametres-apparence"
-            className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted"
-          >
+      <PageMain narrow>
+        <PageTitle title="Paramètres" />
+        <section aria-labelledby="parametres-apparence">
+          <h2 id="parametres-apparence" className={BLOCK_TITLE}>
             Apparence
           </h2>
-          <Panel>
-            <ChoixTheme />
-          </Panel>
+          <ChoixTheme />
         </section>
-      </main>
+      </PageMain>
     </div>
   )
 }

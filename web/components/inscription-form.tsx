@@ -59,7 +59,7 @@ function WaitingScreen({ info }: { info: InscriptionEleveEnAttenteInfo }) {
 
       {/* identifiantConnexion disclosed exactly once — make it impossible to miss. */}
       <div className="rounded-md border-2 border-line bg-surface-raised p-4">
-        <p className="font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+        <p className="font-display text-lg font-extrabold text-accent-ink">
           Ton identifiant de connexion
         </p>
         <div className="mt-1 flex items-center gap-3">
@@ -81,10 +81,7 @@ function WaitingScreen({ info }: { info: InscriptionEleveEnAttenteInfo }) {
         </p>
       </div>
 
-      <Link
-        href="/connexion"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-lg border-none bg-accent px-6 py-4 font-display text-lg font-extrabold text-surface-page [box-shadow:var(--shadow-arcade)] transition-[transform,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out)] hover:-translate-y-0.5 active:translate-y-[var(--depth-arcade)] active:[box-shadow:none] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page"
-      >
+      <Link href="/connexion" className="bip-action bip-primary w-full">
         Me connecter dès que c&apos;est validé
         <Icon name="arrow-right" weight="bold" size={20} />
       </Link>
@@ -152,7 +149,7 @@ export function InscriptionForm() {
           value={niveau}
           onChange={(e) => setNiveau(e.target.value as InscrireEleveInput['niveauDeclare'])}
           required
-          className="rounded-md border-2 border-line bg-surface-raised px-4 py-3 font-prose text-base text-ink transition-[border-color,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out)] focus:border-accent focus:outline-none focus:[box-shadow:0_0_0_3px_color-mix(in_oklab,var(--color-accent)_25%,transparent)]"
+          className="rounded-md border-2 border-line bg-surface-page px-4 py-3 font-prose text-base text-ink transition-[border-color,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out)] focus:border-ink focus:outline-none focus:[box-shadow:0_0_0_3px_var(--color-sun)]"
         >
           {NIVEAUX.map(({ value, label }) => (
             <option key={value} value={value}>

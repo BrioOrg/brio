@@ -48,7 +48,7 @@ function ExperimentPanel({ initialExperiment }: { initialExperiment: Probability
   }
 
   return (
-    <div className="space-y-4 rounded-lg border border-line bg-surface-panel p-3 sm:p-5">
+    <div className="space-y-4 rounded-xl border-2 border-line bg-surface-panel p-3 sm:p-5">
       <div className="space-y-2">
         <label className="flex flex-col gap-1 font-display text-sm font-bold">
           Expérience

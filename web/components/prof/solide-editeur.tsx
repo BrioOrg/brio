@@ -70,11 +70,9 @@ export function SolideEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   const noms = Array.isArray(bloc.names) ? (bloc.names as string[]).join(' ') : ''
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <span className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-          Solide
-        </span>
+        <span className="font-display text-lg font-extrabold text-ink-muted">Solide</span>
         <label className="flex items-center gap-2">
           <span className={etiquette}>Sorte</span>
           <select
@@ -247,10 +245,7 @@ export function SolideEditeur({ bloc, onModifier, onFocusBloc }: Props) {
 
         <div className="min-w-0">
           {apercu ? (
-            <SolidRenderer
-              spec={apercu}
-              alt={(bloc.alt as string) || 'Aperçu du solide'}
-            />
+            <SolidRenderer spec={apercu} alt={(bloc.alt as string) || 'Aperçu du solide'} />
           ) : (
             <p className="font-prose text-sm text-ink-muted">
               L’aperçu apparaîtra quand le solide sera complet.

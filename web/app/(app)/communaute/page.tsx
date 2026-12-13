@@ -9,6 +9,7 @@ import { FiltresCommunaute } from '@/components/communaute/filtres-communaute'
 import { SiteHeader } from '@/components/site-header'
 import { Button } from '@/components/ui/button'
 import { EmptyState } from '@/components/ui/empty-state'
+import { PageMain, PageTitle } from '@/components/ui/page'
 import { getCatalogue } from '@/lib/api'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { MATIERES_COMMUNAUTE, TOUS_LES_NIVEAUX, urlCommunaute } from '@/lib/communaute'
@@ -64,18 +65,16 @@ export default async function CommunautePage({ searchParams }: Props) {
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <SiteHeader crumbs={[{ label: 'Communauté' }]} />
 
-      <main className="mx-auto flex max-w-4xl flex-col gap-8 px-4 py-10 sm:px-6 sm:py-14">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <h1
-            className="font-display font-black leading-[1.05] tracking-tight text-ink"
-            style={{ fontSize: 'var(--text-display)' }}
-          >
-            Communauté
-          </h1>
-          <Link href="/communaute/nouvelle">
-            <Button tabIndex={-1}>Poser une question</Button>
-          </Link>
-        </div>
+      <PageMain className="max-w-4xl">
+        <PageTitle
+          title="Communauté"
+          detail="Pose une question ou aide un autre élève."
+          action={
+            <Link href="/communaute/nouvelle">
+              <Button tabIndex={-1}>Poser une question</Button>
+            </Link>
+          }
+        />
 
         <FiltresCommunaute
           niveau={niveau}
@@ -124,7 +123,7 @@ export default async function CommunautePage({ searchParams }: Props) {
             )}
           </nav>
         )}
-      </main>
+      </PageMain>
     </div>
   )
 }

@@ -222,7 +222,7 @@ export function FinDeChapitre() {
 
       {b.completion !== undefined && (
         <div data-bilan="completion" className="flex flex-col gap-1.5">
-          <div className="flex items-center justify-between font-display text-xs font-extrabold uppercase tracking-widest">
+          <div className="flex items-center justify-between font-display text-lg font-extrabold">
             <span className="text-ink-muted">
               {b.completion.a >= 100 ? mots.termine : mots.avancee}
             </span>

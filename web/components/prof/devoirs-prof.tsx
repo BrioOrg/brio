@@ -11,7 +11,8 @@ import {
   type DevoirClasseVue,
 } from '@brio/api-client'
 
-import { Icon } from '@/components/ui/icon'
+import { ProfHead } from '@/components/prof/prof-head'
+import { RowLink, tintAt } from '@/components/ui/row-link'
 import { apiBaseUrl } from '@/lib/api-base-url'
 
 // Accueil des devoirs côté enseignant : ses classes, et pour chacune ses devoirs (F4). Point
@@ -42,17 +43,17 @@ export function DevoirsProf() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <h1 className="min-w-0 flex-1 font-display text-lg font-extrabold text-ink">Devoirs</h1>
-        <Link
-          href="/prof/devoirs/nouveau"
-          className="rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
-        >
-          ＋ Nouveau devoir
-        </Link>
-      </header>
+      <ProfHead
+        title="Devoirs"
+        detail="Suivez les travaux de vos classes."
+        action={
+          <Link href="/prof/devoirs/nouveau" className="bip-action bip-primary">
+            ＋ Nouveau devoir
+          </Link>
+        }
+      />
 
-      <main className="mx-auto max-w-4xl px-4 py-6">
+      <main className="bip-width py-6">
         {erreur && (
           <p className="rounded-lg border border-danger bg-surface-panel px-4 py-2 text-sm text-danger">
             {erreur}
@@ -71,7 +72,7 @@ export function DevoirsProf() {
 
         {donnees?.map(({ classe, devoirs }) => (
           <section key={classe.id} className="mb-8">
-            <h2 className="mb-2 font-display text-sm font-extrabold text-ink">
+            <h2 className="bip-heading mb-3 text-ink">
               {classe.libelle}{' '}
               <span className="font-prose text-xs font-normal text-ink-muted">
                 ({classe.niveauCode})
@@ -82,29 +83,16 @@ export function DevoirsProf() {
                 Aucun devoir pour cette classe.
               </p>
             ) : (
-              <ul className="overflow-hidden rounded-lg border border-line bg-surface-panel">
-                {devoirs.map((d) => (
-                  <li key={d.id} className="border-b border-line last:border-b-0">
-                    <Link
+              <ul className="border-t border-line">
+                {devoirs.map((d, i) => (
+                  <li key={d.id} className="border-b border-line">
+                    <RowLink
                       href={`/prof/devoirs/${d.id}`}
-                      className="flex items-center gap-3 px-4 py-3 hover:bg-surface-page"
-                    >
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate font-display text-sm font-bold text-ink">
-                          {d.titre}
-                        </span>
-                        <span className="block text-xs text-ink-muted">
-                          {d.nombreExercices} exercice{d.nombreExercices > 1 ? 's' : ''} · à rendre
-                          le {formatDate(d.echeanceAt)}
-                        </span>
-                      </span>
-                      <Icon
-                        name="arrow-right"
-                        size={16}
-                        className="text-ink-muted"
-                        aria-hidden="true"
-                      />
-                    </Link>
+                      icon="pencil-simple"
+                      tint={tintAt(i + 3)}
+                      title={d.titre}
+                      detail={`${d.nombreExercices} exercice${d.nombreExercices > 1 ? 's' : ''} · à rendre le ${formatDate(d.echeanceAt)}`}
+                    />
                   </li>
                 ))}
               </ul>

@@ -7,6 +7,7 @@ import { useEffect, useState } from 'react'
 import { ChampFormule } from '@/components/maths/champ-formule'
 import { Button } from '@/components/ui/button'
 import { Panel } from '@/components/ui/panel'
+import { EmptyState } from '@/components/ui/empty-state'
 import { TextInput } from '@/components/ui/text-input'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import {
@@ -224,9 +225,9 @@ export function WrittenExerciseBuilder() {
   }
 
   return (
-    <main className="mx-auto max-w-5xl space-y-5 px-4 py-8 font-prose text-ink sm:px-6">
+    <main className="bip-width space-y-5 py-6 font-prose text-ink sm:py-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="font-display text-2xl font-black tracking-tight">Exercices rédigés</h1>
+        <h1 className="bip-display">Exercices rédigés</h1>
         {catalogue && catalogue.courses.length > 0 && (
           <Button type="button" disabled={busy} onClick={() => selectExercise()}>
             Nouvel exercice
@@ -270,6 +271,14 @@ export function WrittenExerciseBuilder() {
             Mes cours
           </Link>
         </Panel>
+      )}
+
+      {catalogue && catalogue.courses.length > 0 && catalogue.exercises.length === 0 && !form && (
+        <EmptyState
+          icon="pencil-simple"
+          title="Aucun exercice rédigé"
+          description="Créez-en un avec « Nouvel exercice »."
+        />
       )}
 
       {catalogue && catalogue.exercises.length > 0 && (

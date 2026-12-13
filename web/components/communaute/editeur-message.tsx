@@ -504,7 +504,7 @@ export function EditeurMessage({
               return (
                 <div key={bloc.cle} data-bloc={bloc.cle} className="flex min-w-0 flex-col gap-1">
                   {bloc.kind === 'formule' ? (
-                    <div className="rounded-lg border border-line bg-surface-panel p-4">
+                    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
                       <ChampFormule
                         value={bloc.latex}
                         onChange={(latex) => modifierBloc(bloc.cle, { latex })}

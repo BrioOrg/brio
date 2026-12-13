@@ -77,7 +77,7 @@ export function MenuBurger() {
           }}
           style={hauteurMax === undefined ? undefined : { maxHeight: hauteurMax }}
           className={[
-            'absolute right-0 z-40 w-56 overflow-y-auto rounded-lg border border-line bg-surface-panel p-1.5',
+            'absolute right-0 z-40 w-56 overflow-y-auto rounded-xl border-2 border-line bg-surface-panel p-1.5',
             placement === 'dessus' ? 'bottom-full mb-2' : 'top-full mt-2',
           ].join(' ')}
         >

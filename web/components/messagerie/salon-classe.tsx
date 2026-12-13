@@ -91,12 +91,10 @@ function Salon({ salon }: { salon: SalonVue }) {
   return (
     <section
       aria-label={`Salon ${salon.titre}`}
-      className="flex flex-col gap-3 rounded-xl border border-line bg-surface-panel p-4"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4"
     >
       <div className="flex items-center justify-between gap-2">
-        <p className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
-          {salon.titre}
-        </p>
+        <p className="font-display text-lg font-extrabold text-ink-muted">{salon.titre}</p>
         <Button variant="ghost" size="sm" onClick={() => void charger()}>
           Actualiser
         </Button>
@@ -250,7 +248,7 @@ function Signaler({ messageId }: { messageId: string }) {
       </Dialog.Trigger>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/40" />
-        <Dialog.Content className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none">
+        <Dialog.Content className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border-2 border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none">
           <Dialog.Title className="font-display text-lg font-extrabold text-ink">
             Signaler ce message
           </Dialog.Title>

@@ -137,7 +137,7 @@ export function PublierCours({
         if (e.key === 'Escape' && !enCours) onFermerAction()
       }}
     >
-      <div className="w-full max-w-lg rounded-xl border border-line bg-surface-panel p-6 shadow-lg">
+      <div className="w-full max-w-lg rounded-xl border-2 border-line bg-surface-panel p-6 shadow-lg">
         {succes !== null ? (
           <div className="text-center">
             <div className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-success/15 text-success">
@@ -152,14 +152,14 @@ export function PublierCours({
             <div className="mt-5 flex items-center justify-center gap-2">
               <Link
                 href={`/cours/${coursId}`}
-                className="rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
+                className="rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
               >
                 Voir côté élève
               </Link>
               <button
                 type="button"
                 onClick={onFermerAction}
-                className="rounded-lg border border-line px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink"
+                className="rounded-pill border-2 border-ink px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink"
               >
                 Fermer
               </button>
@@ -175,9 +175,7 @@ export function PublierCours({
             </p>
 
             <section className="mt-5">
-              <h3 className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-                Avant de figer
-              </h3>
+              <h3 className="font-display text-lg font-extrabold text-ink-muted">Avant de figer</h3>
               <ul className="mt-2 flex max-h-64 flex-col gap-1 overflow-y-auto">
                 {verificationEnCours && (
                   <li className="font-prose text-sm text-ink-muted">
@@ -226,7 +224,7 @@ export function PublierCours({
             </section>
 
             <section className="mt-5">
-              <h3 className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+              <h3 className="font-display text-lg font-extrabold text-ink-muted">
                 Classes qui verront le cours
               </h3>
               {classes === null ? (
@@ -273,7 +271,7 @@ export function PublierCours({
                 type="button"
                 onClick={onFermerAction}
                 disabled={enCours}
-                className="rounded-lg border border-line px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink disabled:opacity-50"
+                className="rounded-pill border-2 border-ink px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink disabled:opacity-50"
               >
                 Annuler
               </button>
@@ -281,7 +279,7 @@ export function PublierCours({
                 type="button"
                 onClick={publier}
                 disabled={!pretAPublier}
-                className="rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel disabled:opacity-50"
+                className="rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel disabled:opacity-50"
               >
                 {enCours ? 'Publication…' : 'Publier'}
               </button>

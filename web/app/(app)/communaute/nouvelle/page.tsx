@@ -13,10 +13,8 @@ export default function NouvelleQuestionPage() {
       <SiteHeader
         crumbs={[{ label: 'Communauté', href: '/communaute' }, { label: 'Poser une question' }]}
       />
-      <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-10 sm:px-6 sm:py-14">
-        <h1 className="font-display text-3xl font-black tracking-tight text-ink">
-          Poser une question
-        </h1>
+      <main className="bip-width flex max-w-3xl flex-col gap-6 py-6 sm:py-8">
+        <h1 className="bip-display text-ink">Poser une question</h1>
         <PoserQuestion />
       </main>
     </div>

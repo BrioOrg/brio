@@ -19,9 +19,7 @@ export function RailContent({ sections, target, onNavigate }: RailProps) {
     <div className="flex flex-col gap-6">
       {sections.length > 1 && (
         <nav aria-label="Sur cette page">
-          <p className="mb-3 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-            Sur cette page
-          </p>
+          <p className="mb-3 font-display text-lg font-extrabold text-ink-muted">Sur cette page</p>
           <ul className="flex flex-col gap-0.5 border-l border-line">
             {sections.map((s) => (
               <li key={s.id}>
@@ -68,7 +66,7 @@ export function TuteurEtEntraide({ tuteur, entraide }: TuteurEtEntraideProps) {
     <Tabs.Root defaultValue="tuteur" className="flex flex-col gap-4">
       <Tabs.List
         aria-label="Aide sur ce chapitre"
-        className="flex gap-1 rounded-lg border border-line bg-surface-panel p-1"
+        className="flex gap-1 rounded-xl border-2 border-line bg-surface-panel p-1"
       >
         <Tabs.Trigger value="tuteur" className={ONGLET}>
           Tuteur

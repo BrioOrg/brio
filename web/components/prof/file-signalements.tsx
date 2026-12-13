@@ -14,6 +14,7 @@ import {
 
 import { dateCourte, messageErreur } from '@/components/entraide/entraide-format'
 import { Button } from '@/components/ui/button'
+import { ProfHead } from '@/components/prof/prof-head'
 import { Icon } from '@/components/ui/icon'
 import { TextInput } from '@/components/ui/text-input'
 import { apiBaseUrl } from '@/lib/api-base-url'
@@ -44,16 +45,17 @@ export function FileSignalements() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <h1 className="min-w-0 flex-1 font-display text-lg font-extrabold text-ink">
-          Signalements
-        </h1>
-        <Button variant="ghost" size="sm" onClick={() => void charger()}>
-          Actualiser
-        </Button>
-      </header>
+      <ProfHead
+        title="Signalements"
+        detail="Espace de modération"
+        action={
+          <Button variant="secondary" size="sm" onClick={() => void charger()}>
+            Actualiser
+          </Button>
+        }
+      />
 
-      <main className="mx-auto flex max-w-3xl flex-col gap-4 px-4 py-6">
+      <main className="bip-width flex max-w-3xl flex-col gap-4 py-6">
         <p className="text-sm text-ink-muted">
           Les messages de l’entraide que tes élèves t’ont signalés. Masquer retire le message de la
           vue des élèves et clôt ses signalements.
@@ -70,7 +72,7 @@ export function FileSignalements() {
         {!file && !erreur && <p className="text-ink-muted">Chargement…</p>}
 
         {file?.length === 0 && (
-          <p className="rounded-lg border border-line bg-surface-panel p-4 text-ink-muted">
+          <p className="rounded-xl border-2 border-line bg-surface-panel p-4 text-ink-muted">
             Aucun signalement en attente.
           </p>
         )}
@@ -119,7 +121,7 @@ function Signalement({ signalement: s, classeLibelle, onTraite }: SignalementPro
   return (
     <article
       aria-label={`Signalement sur « ${s.filTitre} »`}
-      className="flex flex-col gap-3 rounded-lg border border-line bg-surface-panel p-4"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4"
     >
       <div className="flex flex-col gap-0.5">
         <p className="font-display text-sm font-extrabold text-ink">{s.filTitre}</p>
@@ -203,7 +205,8 @@ function DialogueSanction({ compteId, classeId, nom, onApplique }: DialogueSanct
         type,
         motif: motif.trim() || undefined,
         // The chosen day is included: the sanction ends at its last second, local time.
-        fin: type === 'lecture_seule' && fin ? new Date(`${fin}T23:59:59`).toISOString() : undefined,
+        fin:
+          type === 'lecture_seule' && fin ? new Date(`${fin}T23:59:59`).toISOString() : undefined,
       })
       setOuvert(false)
       onApplique()
@@ -223,9 +226,7 @@ function DialogueSanction({ compteId, classeId, nom, onApplique }: DialogueSanct
       </Dialog.Trigger>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/40" />
-        <Dialog.Content
-          className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none"
-        >
+        <Dialog.Content className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border-2 border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none">
           <Dialog.Title className="font-display text-lg font-extrabold text-ink">
             Sanctionner {nom}
           </Dialog.Title>
@@ -264,13 +265,13 @@ function DialogueSanction({ compteId, classeId, nom, onApplique }: DialogueSanct
               maxLength={500}
             />
             {type === 'lecture_seule' && (
-<TextInput
-              label="Jusqu’au (facultatif)"
-              type="date"
-              value={fin}
-              onChange={(e) => setFin(e.target.value)}
-            />
-)}
+              <TextInput
+                label="Jusqu’au (facultatif)"
+                type="date"
+                value={fin}
+                onChange={(e) => setFin(e.target.value)}
+              />
+            )}
 
             {erreur && (
               <p role="alert" className="text-sm text-danger">

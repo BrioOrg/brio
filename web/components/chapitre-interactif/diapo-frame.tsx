@@ -57,7 +57,7 @@ export function DiapoFrame({ id, kicker, interactifSeulement = false, children }
         <h2
           data-diapo-titre
           tabIndex={-1}
-          className="font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink focus:outline-none"
+          className="font-display text-lg font-extrabold text-accent-ink focus:outline-none"
         >
           {scene && (courante || sortante) && (
             <BipArt name={scene} className="w-24 sm:w-36 float-right ml-3" />

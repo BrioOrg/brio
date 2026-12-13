@@ -288,7 +288,7 @@ function ObjectivesBlock({ id, block }: { id: string; block: Block }) {
   if (items.length === 0) return null
   return (
     <div id={id} className="rounded-lg border border-accent-edge bg-accent-soft p-4">
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+      <p className="mb-2 font-display text-lg font-extrabold text-accent-ink">
         {title && title.trim() ? title : 'Ce que tu vas savoir faire'}
       </p>
       <ul className="flex flex-col gap-1.5">
@@ -317,8 +317,8 @@ function StepsBlock({ id, block }: { id: string; block: Block }) {
     formula?: string
   }[]
   return (
-    <div id={id} className="rounded-lg border border-line bg-surface-panel p-4">
-      <p className="mb-3 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+    <div id={id} className="rounded-xl border-2 border-line bg-surface-panel p-4">
+      <p className="mb-3 font-display text-lg font-extrabold text-accent-ink">
         {title && title.trim() ? <RichTextRenderer text={title} /> : 'Exemple'}
       </p>
       <Etapes
@@ -408,10 +408,8 @@ function ExerciseBlock({
 
   // Fallback for unsupported exercise types (ordering, free-text): read-only card.
   return (
-    <div id={id} className="rounded-lg border border-line bg-surface-panel p-5">
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-        Exercice
-      </p>
+    <div id={id} className="rounded-xl border-2 border-line bg-surface-panel p-5">
+      <p className="mb-2 font-display text-lg font-extrabold text-ink-muted">Exercice</p>
       <p className="font-prose text-base text-ink">
         {prompt && <RichTextRenderer text={prompt} />}
       </p>
@@ -501,9 +499,7 @@ function Callout({ id, block }: { id: string; block: Block }) {
           <Icon name={c.icon} size={18} weight="bold" />
         </span>
         <div className="min-w-0 flex-1">
-          <p
-            className={`mb-1 font-display text-xs font-extrabold uppercase tracking-widest ${c.accent}`}
-          >
+          <p className={`mb-1 font-display text-lg font-extrabold ${c.accent}`}>
             {block.title != null ? (
               <RichTextRenderer text={block.title as string} />
             ) : (

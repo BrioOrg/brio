@@ -21,6 +21,7 @@ import {
 } from '@brio/api-client'
 
 import { Button } from '@/components/ui/button'
+import { ProfHead } from '@/components/prof/prof-head'
 import { Icon } from '@/components/ui/icon'
 import { Skeleton } from '@/components/ui/skeleton'
 import { TextInput } from '@/components/ui/text-input'
@@ -79,25 +80,21 @@ export function ClasseDetail({ classeId }: { classeId: string }) {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <Link
-          href="/prof/classes"
-          aria-label="Retour à mes classes"
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line text-ink-muted hover:text-ink"
-        >
-          <Icon name="arrow-right" size={16} className="rotate-180" aria-hidden="true" />
-        </Link>
-        <h1 className="min-w-0 flex-1 font-display text-lg font-extrabold text-ink">
-          {classe ? classe.libelle : 'Classe'}
-          {classe && (
-            <span className="ml-2 font-prose text-sm font-normal text-ink-muted">
-              {classe.niveauCode} · {classe.anneeScolaire}
-            </span>
-          )}
-        </h1>
-      </header>
+      <ProfHead
+        back={{ href: '/prof/classes', label: 'Mes classes', ariaLabel: 'Retour à mes classes' }}
+        title={
+          <>
+            {classe ? classe.libelle : 'Classe'}
+            {classe && (
+              <span className="ml-3 font-prose text-base font-bold tracking-normal text-ink-muted">
+                {classe.niveauCode} · {classe.anneeScolaire}
+              </span>
+            )}
+          </>
+        }
+      />
 
-      <main className="mx-auto flex max-w-3xl flex-col gap-6 px-4 py-6">
+      <main className="bip-width grid items-start gap-6 py-6 lg:grid-cols-[3fr_2fr]">
         {erreur && (
           <p
             role="alert"
@@ -110,9 +107,11 @@ export function ClasseDetail({ classeId }: { classeId: string }) {
         {classe === null && <p className="text-ink-muted">Cette classe est introuvable.</p>}
         {classe && (
           <>
-            <SalonDeClasse classeId={classeId} libelle={classe.libelle} />
+            <div className="flex min-w-0 flex-col gap-6">
+              <SalonDeClasse classeId={classeId} libelle={classe.libelle} />
+              <Eleves classeId={classeId} />
+            </div>
             <CodeDeClasse classeId={classeId} />
-            <Eleves classeId={classeId} />
           </>
         )}
       </main>
@@ -158,15 +157,13 @@ function SalonDeClasse({ classeId, libelle }: { classeId: string; libelle: strin
   return (
     <section
       aria-label="Salon de la classe"
-      className="flex flex-col gap-3 rounded-xl border border-line bg-surface-panel p-6"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-6"
     >
       {/* Once open, the salon renders its own heading row, with « Actualiser » beside it. */}
       {!salon && (
         // Same height as the open salon's heading row, where « Actualiser » sits beside it.
         <div className="flex min-h-9 items-center">
-          <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
-            Salon de la classe
-          </h2>
+          <h2 className="bip-heading text-ink">Salon de la classe</h2>
         </div>
       )}
 
@@ -269,11 +266,9 @@ function CodeDeClasse({ classeId }: { classeId: string }) {
   return (
     <section
       aria-label="Code de classe"
-      className="flex flex-col gap-3 rounded-xl border border-line bg-surface-panel p-6"
+      className="bip-sun flex flex-col gap-3 rounded-xl border-2 border-on-tint p-6"
     >
-      <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
-        Code de classe
-      </h2>
+      <h2 className="bip-heading text-ink">Code de classe</h2>
 
       {codeGenere && (
         <div className="rounded-lg border-2 border-accent bg-accent-soft p-4">
@@ -355,9 +350,9 @@ function Eleves({ classeId }: { classeId: string }) {
   return (
     <section
       aria-label="Élèves"
-      className="flex flex-col gap-3 rounded-xl border border-line bg-surface-panel p-6"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-6"
     >
-      <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
+      <h2 className="bip-heading text-ink">
         Élèves{eleves && eleves.length > 0 ? ` (${eleves.length})` : ''}
       </h2>
 
@@ -390,7 +385,7 @@ function Eleves({ classeId }: { classeId: string }) {
                 />
               ) : (
                 <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-0 flex-1">
+                  <div className="min-w-0 basis-full sm:basis-0 sm:grow">
                     <p className="font-display text-base font-extrabold text-ink">
                       {eleve.nomAffiche}
                     </p>

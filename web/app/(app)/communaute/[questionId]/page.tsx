@@ -33,7 +33,7 @@ export default async function QuestionPage({ params }: Props) {
       <SiteHeader
         crumbs={[{ label: 'Communauté', href: '/communaute' }, { label: question.titre }]}
       />
-      <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
+      <main className="bip-width max-w-3xl py-6 sm:py-8">
         <FilQuestion question={question} />
       </main>
     </div>

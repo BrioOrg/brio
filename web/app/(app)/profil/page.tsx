@@ -1,11 +1,13 @@
 import { cookies } from 'next/headers'
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 import type { MaClasse, MaitriseInfo, ProgressionInfo, SerieInfo } from '@brio/api-client'
 
-import { CarteLien, Fleche, TITRE_DE_BLOC } from '@/components/carte-lien'
+import { TITRE_DE_BLOC } from '@/components/carte-lien'
 import { SiteHeader } from '@/components/site-header'
 import { Icon } from '@/components/ui/icon'
+import { PageMain, PageTitle } from '@/components/ui/page'
 import { Panel } from '@/components/ui/panel'
 import { ProgressBar } from '@/components/ui/progress-bar'
 import { getCatalogue } from '@/lib/api'
@@ -54,32 +56,27 @@ export default async function ProfilPage() {
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <SiteHeader crumbs={[{ label: 'Profil' }]} />
 
-      <main className="mx-auto flex max-w-4xl flex-col gap-10 px-4 py-10 sm:px-6 sm:py-14">
-        <h1
-          className="font-display font-black leading-[1.05] tracking-tight text-ink"
-          style={{ fontSize: 'var(--text-display)' }}
-        >
-          Profil
-        </h1>
-
-        {moi?.pseudonyme && (
-          <QuiTuEs pseudonyme={moi.pseudonyme} niveau={niveau} classes={classes ?? []} />
-        )}
-        {progression && <TesPoints progression={progression} serie={serie} />}
-        <TaMaitrise maitrises={maitrises ?? []} libelles={libelles} />
-
-        <section aria-labelledby="parametres-heading">
-          <h2 id="parametres-heading" className={TITRE_DE_BLOC}>
-            Paramètres
-          </h2>
-          <CarteLien href="/parametres">
-            <span className="flex items-center justify-between font-display text-lg font-extrabold tracking-tight text-ink">
+      <PageMain>
+        <PageTitle
+          title="Profil"
+          action={
+            <Link href="/parametres" className="bip-action">
               Thème et réglages du compte
-              <Fleche />
-            </span>
-          </CarteLien>
-        </section>
-      </main>
+              <Icon name="arrow-right" size={18} />
+            </Link>
+          }
+        />
+
+        <div className="grid items-start gap-8 lg:grid-cols-[3fr_2fr]">
+          <div className="flex flex-col gap-8">
+            {moi?.pseudonyme && (
+              <QuiTuEs pseudonyme={moi.pseudonyme} niveau={niveau} classes={classes ?? []} />
+            )}
+            {progression && <TesPoints progression={progression} serie={serie} />}
+          </div>
+          <TaMaitrise maitrises={maitrises ?? []} libelles={libelles} />
+        </div>
+      </PageMain>
     </div>
   )
 }
@@ -99,25 +96,31 @@ function QuiTuEs({
       <h2 id="qui-tu-es-heading" className={TITRE_DE_BLOC}>
         Qui tu es sur Brio
       </h2>
-      <Panel className="flex flex-col gap-4 p-5">
-        <dl className="flex flex-col gap-3">
-          <div>
-            <dt className="font-prose text-sm text-ink-muted">Partout sur Brio</dt>
-            <dd className="font-display text-lg font-extrabold text-ink">
-              {[pseudonyme, niveau].filter(Boolean).join(' · ')}
-            </dd>
-          </div>
-          {nomsDeClasse.map((c) => (
-            <div key={c.id}>
-              <dt className="font-prose text-sm text-ink-muted">Dans ta classe {c.libelle}</dt>
-              <dd className="font-display text-lg font-extrabold text-ink">{c.nomAffiche}</dd>
+      <div className="flex gap-4">
+        <span
+          aria-hidden="true"
+          className="bip-rose grid size-16 shrink-0 place-items-center rounded-full border-2 border-on-tint font-display text-2xl font-extrabold"
+        >
+          {pseudonyme.charAt(0).toUpperCase()}
+        </span>
+        <div className="flex flex-col gap-3">
+          <dl className="flex flex-col gap-3">
+            <div>
+              <dt className="text-sm text-ink-muted">Partout sur Brio</dt>
+              <dd className="font-display text-xl font-extrabold text-ink">
+                {[pseudonyme, niveau].filter(Boolean).join(' · ')}
+              </dd>
             </div>
-          ))}
-        </dl>
-        <p className="font-prose text-sm text-ink-muted">
-          Les deux ne sont jamais affichés ensemble.
-        </p>
-      </Panel>
+            {nomsDeClasse.map((c) => (
+              <div key={c.id}>
+                <dt className="text-sm text-ink-muted">Dans ta classe {c.libelle}</dt>
+                <dd className="font-display text-xl font-extrabold text-ink">{c.nomAffiche}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="text-sm text-ink-muted">Les deux ne sont jamais affichés ensemble.</p>
+        </div>
+      </div>
     </section>
   )
 }
@@ -135,25 +138,19 @@ function TesPoints({
       <h2 id="tes-points-heading" className={TITRE_DE_BLOC}>
         Tes points
       </h2>
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-        <li>
-          <Panel className="p-5">
-            <p className="font-display text-2xl font-black text-ink">{progression.xpTotal} XP</p>
-            <p className="font-prose text-sm text-ink-muted">Niveau {progression.niveau}</p>
-          </Panel>
+      <ul className="grid grid-cols-2 gap-3">
+        <li className="bip-mint rounded-lg border-2 border-on-tint p-4">
+          <p className="font-display text-3xl font-extrabold">{progression.xpTotal} XP</p>
+          <p className="text-sm">Niveau {progression.niveau}</p>
         </li>
         {/* Never "0 jour": the streak only shows once there is one to celebrate. */}
         {jours > 0 && (
-          <li>
-            <Panel className="p-5">
-              <p className="flex items-center gap-1 font-display text-2xl font-black text-ink">
-                <Icon name="flame" weight="bold" size={22} className="text-streak" />
-                {jours}
-              </p>
-              <p className="font-prose text-sm text-ink-muted">
-                {jours > 1 ? 'jours de suite' : 'jour de suite'}
-              </p>
-            </Panel>
+          <li className="bip-sun rounded-lg border-2 border-on-tint p-4">
+            <p className="flex items-center gap-1 font-display text-3xl font-extrabold">
+              <Icon name="flame" weight="bold" size={24} />
+              {jours}
+            </p>
+            <p className="text-sm">{jours > 1 ? 'jours de suite' : 'jour de suite'}</p>
           </li>
         )}
       </ul>
