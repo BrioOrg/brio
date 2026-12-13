@@ -40,7 +40,8 @@ public @interface MotDePasseHachable {
     Class<? extends Payload>[] payload() default {};
 
     /** Counts the bytes bcrypt will see, without hashing anything. */
-    final class Validateur implements ConstraintValidator<MotDePasseHachable, CharSequence> {
+    // Spring Modulith observability creates a class-based proxy for this API validator.
+    class Validateur implements ConstraintValidator<MotDePasseHachable, CharSequence> {
         @Override
         public boolean isValid(CharSequence motDePasse, ConstraintValidatorContext context) {
             if (motDePasse == null) return true;
