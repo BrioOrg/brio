@@ -50,7 +50,7 @@ describe('Probability simulator course block', () => {
       const view = within(screen.getByRole('region', { name }))
       expect(view.getByRole('combobox')).toHaveValue('urn')
       expect(view.getByText('fréquences', { selector: 'strong' })).toBeVisible()
-      expect(view.getByRole('status')).toHaveTextContent('0 essais')
+      expect(view.getByRole('status')).toHaveTextContent('0 essai')
       fireEvent.click(view.getByRole('button', { name: 'Lancer 10 essais' }))
       expect(view.getByRole('status')).toHaveTextContent('10 essais')
     }
