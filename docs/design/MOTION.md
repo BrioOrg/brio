@@ -170,6 +170,21 @@ file, nothing to download, no licence. Each sound can be heard on `/design`.
   animations, each sound comes with the state it accompanies.
 - Volume is moderate and fixed (`VOLUME`); there is no slider.
 
+## Probability simulator, Explorer only (ADR 0053)
+
+The same budget holds outside the chapter. A single trial plays one animation per object drawn;
+the result is written under the object from the first frame. A batch moves no object. In a
+course, the simulator does not move.
+
+| Moment | What happens | Duration | Curve |
+|---|---|---|---|
+| Coin | flips (scaleY through −1, three times) while it hops 48 px | `finale` 900 ms | `out-quint` |
+| Die | turns twice and bounces | `finale` 900 ms | `out-quint` |
+| Urn | the ball drawn rises 72 px out of the urn and fades in | `sheet` 290 ms | `out-quint` |
+| Wheel | turns at least three times, clockwise, to the middle of the sector drawn | `finale` 900 ms | `out-quint` |
+| Result bars | grow with `scaleX` | `beat` 240 ms | `standard` |
+| Automatic run | « Lente »: one animated trial every `finale` + `xp-delay`; « Rapide »: ten trials every `count`, no object animation | — | — |
+
 ## What never moves
 
 - **The reading mode.** It keeps today's micro-interactions (hover, press) and
