@@ -45,7 +45,7 @@ export default async function WrittenExercisePage({
             {result.error}
           </p>
           <Link href="/explorer" className="font-semibold text-accent-ink underline">
-            Retour à Explorer
+            Retour à la Bibliothèque
           </Link>
         </main>
       </>

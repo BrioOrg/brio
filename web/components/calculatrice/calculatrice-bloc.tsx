@@ -83,7 +83,7 @@ export function CalculatriceBloc({
         </Button>
         <Link
           href={adresseExplorer(etat)}
-          aria-label="Ouvrir cette calculatrice en grand, dans Explorer"
+          aria-label="Ouvrir cette calculatrice en grand, dans la Bibliothèque"
           className={LIEN_BOUTON}
           {...(nouvelOnglet && { target: '_blank', rel: 'noopener' })}
         >

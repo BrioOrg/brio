@@ -55,7 +55,7 @@ describe('ExplorerPage', () => {
     expect(niveaux[1]).not.toHaveTextContent('Ton niveau')
 
     const matieres = screen.getByRole('region', { name: 'Les matières de ton niveau' })
-    expect(screen.getByRole('heading', { name: 'Explorer', level: 1 })).toBeVisible()
+    expect(screen.getByRole('heading', { name: 'Bibliothèque', level: 1 })).toBeVisible()
     expect(within(matieres).getByText('1 chapitre à découvrir')).toBeVisible()
     expect(
       within(matieres).getByRole('link', { name: /voir les chapitres/i })

@@ -24,7 +24,7 @@ export default async function MatierePage({
       <nav aria-label="Fil d’ariane" className="flex items-center gap-2 text-sm font-black mb-4">
         <Link href="/explorer" className="inline-flex items-center gap-2 min-h-11 hover:underline">
           <Icon name="arrow-left" size={16} />
-          Explorer
+          Bibliothèque
         </Link>
         <Icon name="caret-right" size={14} className="text-ink-muted" />
         <Link className="inline-flex items-center min-h-11 hover:underline" href={`/${niveau}`}>

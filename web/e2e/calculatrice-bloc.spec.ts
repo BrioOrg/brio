@@ -83,7 +83,7 @@ test('« Ouvrir en grand » opens Explorer on the current lines', async ({
   await expect(region(page).getByRole('img', { name: /^Repère/ })).toHaveAccessibleName(/2 courbes/)
 
   await region(page)
-    .getByRole('link', { name: 'Ouvrir cette calculatrice en grand, dans Explorer' })
+    .getByRole('link', { name: 'Ouvrir cette calculatrice en grand, dans la Bibliothèque' })
     .click()
   // next dev compiles the route on its first visit.
   await expect(page).toHaveURL(/\/explorer\/calculatrice\?e=[A-Za-z0-9_-]+$/, { timeout: 20_000 })

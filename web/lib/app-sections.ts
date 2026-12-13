@@ -62,7 +62,7 @@ export const APP_SECTIONS: AppSection[] = [
   },
   {
     key: 'explorer',
-    label: 'Explorer',
+    label: 'Bibliothèque',
     icon: 'compass',
     href: '/explorer',
     routes: ['/'],

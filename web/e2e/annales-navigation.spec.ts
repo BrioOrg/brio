@@ -125,7 +125,7 @@ test('on /annales, Annales is the only current section and the breadcrumb starts
   const courants = nav.locator('[aria-current="page"]')
   await expect(courants).toHaveCount(1)
   await expect(courants).toHaveAccessibleName('Annales')
-  await expect(nav.getByRole('link', { name: 'Explorer' })).not.toHaveAttribute('aria-current')
+  await expect(nav.getByRole('link', { name: 'Bibliothèque' })).not.toHaveAttribute('aria-current')
 
   // Counted in the DOM, not by role: on mobile the intermediate crumbs are only hidden.
   const fil = page.getByRole('navigation', { name: "Fil d'ariane" })

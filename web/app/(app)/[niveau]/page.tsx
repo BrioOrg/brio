@@ -18,7 +18,7 @@ export default async function NiveauPage({ params }: { params: Promise<{ niveau:
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <SiteHeader
-        crumbs={[{ label: 'Explorer', href: '/explorer' }, { label: entry.niveauLibelle }]}
+        crumbs={[{ label: 'Bibliothèque', href: '/explorer' }, { label: entry.niveauLibelle }]}
       />
 
       <PageMain>

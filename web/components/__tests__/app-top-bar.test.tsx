@@ -26,20 +26,20 @@ describe('AppTopBar', () => {
     expect(screen.getByRole('navigation', { name: 'Navigation principale' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Accueil' })).toHaveAttribute('href', '/')
     expect(screen.getByRole('link', { name: 'Ma classe' })).toHaveAttribute('href', '/ma-classe')
-    expect(screen.getByRole('link', { name: 'Explorer' })).toHaveAttribute('href', '/explorer')
+    expect(screen.getByRole('link', { name: 'Bibliothèque' })).toHaveAttribute('href', '/explorer')
     expect(screen.getByRole('link', { name: 'Profil' })).toHaveAttribute('href', '/profil')
   })
 
   it('marks only the current section', async () => {
     await setup('/devoirs')
     expect(screen.getByRole('link', { name: 'Ma classe' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('link', { name: 'Explorer' })).not.toHaveAttribute('aria-current')
+    expect(screen.getByRole('link', { name: 'Bibliothèque' })).not.toHaveAttribute('aria-current')
     expect(screen.getByRole('link', { name: 'Accueil' })).not.toHaveAttribute('aria-current')
   })
 
   it('marks no section on the Paramètres page', async () => {
     await setup('/parametres')
-    for (const name of ['Accueil', 'Ma classe', 'Explorer']) {
+    for (const name of ['Accueil', 'Ma classe', 'Bibliothèque']) {
       expect(screen.getByRole('link', { name })).not.toHaveAttribute('aria-current')
     }
   })
@@ -61,13 +61,16 @@ describe('AppTopBar', () => {
     const nav = screen.getByRole('navigation', { name: 'Navigation principale' })
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
-    expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Explorer' }))
+    expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Bibliothèque' }))
     expect(within(nav).getByRole('link', { name: 'Annales' })).not.toHaveAttribute('aria-current')
   })
 
   it('treats catalogue routes as Explorer', async () => {
     await setup('/3e/mathematiques')
-    expect(screen.getByRole('link', { name: 'Explorer' })).toHaveAttribute('aria-current', 'page')
+    expect(screen.getByRole('link', { name: 'Bibliothèque' })).toHaveAttribute(
+      'aria-current',
+      'page'
+    )
   })
 
   it('shows every label without a hover: no infobulle', async () => {
