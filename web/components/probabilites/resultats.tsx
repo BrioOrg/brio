@@ -11,15 +11,18 @@ export const pourcent = new Intl.NumberFormat('fr-FR', {
 })
 
 /** An exact probability, set by KaTeX; a screen reader hears `1/6`. */
-export function FractionExacte({ valeur, compacte = false }: { valeur: Fraction; compacte?: boolean }) {
+export function FractionExacte({
+  valeur,
+  compacte = false,
+}: {
+  valeur: Fraction
+  compacte?: boolean
+}) {
   // In a table row, a text-style fraction keeps the rows short.
   const latex = compacte ? toLatex(valeur).replace('\\dfrac', '\\frac') : toLatex(valeur)
   return (
     <span className="inline-flex items-baseline">
-      <span
-        aria-hidden="true"
-        dangerouslySetInnerHTML={{ __html: renderKatex(latex, false) }}
-      />
+      <span aria-hidden="true" dangerouslySetInnerHTML={{ __html: renderKatex(latex, false) }} />
       <span className="sr-only">{toText(valeur)}</span>
     </span>
   )

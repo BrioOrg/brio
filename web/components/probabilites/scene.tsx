@@ -3,12 +3,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 
 import { duration, ease } from '@/lib/motion-tokens'
-import {
-  faceLabel,
-  faceShort,
-  type Objet,
-  type Tirage,
-} from '@/lib/probabilites/experience'
+import { faceLabel, faceShort, type Objet, type Tirage } from '@/lib/probabilites/experience'
 
 /**
  * The Explorer's stage (ADR 0053): the object drawn, playing each single trial. Budget of
@@ -384,4 +379,3 @@ function Roue({ poids, rotation }: { poids: readonly number[]; rotation: number 
     </svg>
   )
 }
-
