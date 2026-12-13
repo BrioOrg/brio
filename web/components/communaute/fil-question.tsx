@@ -66,9 +66,7 @@ export function FilQuestion({ question }: { question: QuestionDetail }) {
                   </Chip>
                 )}
               </div>
-              <h1 className="break-words font-display text-3xl font-black tracking-tight text-ink">
-                {question.titre}
-              </h1>
+              <h1 className="bip-title break-words text-ink">{question.titre}</h1>
             </>
           }
           avertissementSuppression={

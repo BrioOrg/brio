@@ -12,7 +12,8 @@ export const BOUTON_ICONE = `grid size-11 shrink-0 cursor-pointer place-items-ce
 export const BOUTON_SEGMENT = `min-h-11 cursor-pointer rounded-md px-3 font-display text-sm font-bold text-ink-muted transition-colors duration-[var(--duration-fast)] ease-[var(--ease-out)] hover:text-ink aria-pressed:bg-surface-raised aria-pressed:text-ink ${FOCUS}`
 
 /** A group of buttons on the drawing. */
-export const BARRE = 'inline-flex items-center rounded-lg border border-line bg-surface-panel p-0.5'
+export const BARRE =
+  'inline-flex items-center rounded-xl border-2 border-line bg-surface-panel p-0.5'
 
 /** The compact field of a line and the bounds of a slider: TextInput's frame, without its label. */
 export const CHAMP =

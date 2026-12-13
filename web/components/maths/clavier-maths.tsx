@@ -53,7 +53,7 @@ export function ClavierMaths({
     <div
       role="group"
       aria-label={ariaLabel}
-      className="flex flex-wrap gap-1 rounded-lg border border-line bg-surface-panel p-1.5 shadow-sm"
+      className="flex flex-wrap gap-1 rounded-xl border-2 border-line bg-surface-panel p-1.5 shadow-sm"
     >
       {keys.map((touche) => (
         <button

@@ -1,6 +1,5 @@
 'use client'
 
-import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
@@ -14,7 +13,7 @@ import {
   type CoursResume,
 } from '@brio/api-client'
 
-import { Icon } from '@/components/ui/icon'
+import { ProfHead } from '@/components/prof/prof-head'
 import { apiBaseUrl } from '@/lib/api-base-url'
 
 // Créer un devoir (F4, v1 « devoir maison »). Thème clair « document », comme l'éditeur de cours.
@@ -73,29 +72,32 @@ export function CreerDevoir() {
     })()
   }, [])
 
-  const choisirCours = useCallback(async (id: string) => {
-    setCoursId(id)
-    setExercices([])
-    setChoisis(new Set())
-    if (!id) return
-    setChargementExos(true)
-    try {
-      const detail = await getCoursBrouillon(apiBaseUrl(), id)
-      const exos = extraireExercices(detail.content)
-      setExercices(exos)
-      setChoisis(new Set(exos.map((e) => e.id)))
-      if (!titre) {
-        const c = cours.find((x) => x.id === id)
-        if (c) setTitre(c.titre ?? '')
+  const choisirCours = useCallback(
+    async (id: string) => {
+      setCoursId(id)
+      setExercices([])
+      setChoisis(new Set())
+      if (!id) return
+      setChargementExos(true)
+      try {
+        const detail = await getCoursBrouillon(apiBaseUrl(), id)
+        const exos = extraireExercices(detail.content)
+        setExercices(exos)
+        setChoisis(new Set(exos.map((e) => e.id)))
+        if (!titre) {
+          const c = cours.find((x) => x.id === id)
+          if (c) setTitre(c.titre ?? '')
+        }
+      } catch (e) {
+        setErreur(e instanceof CoursApiError ? e.message : 'Impossible de charger le cours.')
+      } finally {
+        setChargementExos(false)
       }
-    } catch (e) {
-      setErreur(e instanceof CoursApiError ? e.message : 'Impossible de charger le cours.')
-    } finally {
-      setChargementExos(false)
-    }
-    // titre/cours volontairement hors deps : lecture d'un instantané au moment du choix.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cours])
+      // titre/cours volontairement hors deps : lecture d'un instantané au moment du choix.
+      // eslint-disable-next-line react-hooks/exhaustive-deps
+    },
+    [cours]
+  )
 
   const pretAEnvoyer =
     classeId && coursId && titre.trim() && ouvreAt && echeanceAt && choisis.size > 0 && !envoi
@@ -127,18 +129,12 @@ export function CreerDevoir() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <Link
-          href="/prof/devoirs"
-          aria-label="Retour aux devoirs"
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line text-ink-muted hover:text-ink"
-        >
-          <Icon name="arrow-right" size={16} className="rotate-180" aria-hidden="true" />
-        </Link>
-        <h1 className="font-display text-lg font-extrabold text-ink">Nouveau devoir</h1>
-      </header>
+      <ProfHead
+        back={{ href: '/prof/devoirs', label: 'Devoirs', ariaLabel: 'Retour aux devoirs' }}
+        title="Nouveau devoir"
+      />
 
-      <main className="mx-auto max-w-3xl px-4 py-6">
+      <main className="bip-width max-w-2xl py-6">
         {erreur && (
           <p className="mb-4 rounded-lg border border-danger bg-surface-panel px-4 py-2 text-sm text-danger">
             {erreur}
@@ -147,7 +143,7 @@ export function CreerDevoir() {
 
         <Champ label="Classe">
           <select
-            className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
             value={classeId}
             onChange={(e) => setClasseId(e.target.value)}
           >
@@ -192,7 +188,7 @@ export function CreerDevoir() {
 
         <Champ label="À partir d'un cours publié">
           <select
-            className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
             value={coursId}
             onChange={(e) => void choisirCours(e.target.value)}
           >
@@ -217,9 +213,12 @@ export function CreerDevoir() {
             ) : exercices.length === 0 ? (
               <p className="text-sm text-ink-muted">Ce cours ne contient aucun exercice.</p>
             ) : (
-              <ul className="rounded-lg border border-line bg-surface-panel">
+              <ul className="rounded-xl border-2 border-line bg-surface-panel">
                 {exercices.map((ex) => (
-                  <li key={ex.id} className="flex items-center gap-2 border-b border-line px-3 py-2 last:border-b-0">
+                  <li
+                    key={ex.id}
+                    className="flex items-center gap-2 border-b border-line px-3 py-2 last:border-b-0"
+                  >
                     <input
                       type="checkbox"
                       id={`ex-${ex.id}`}
@@ -233,7 +232,10 @@ export function CreerDevoir() {
                         })
                       }
                     />
-                    <label htmlFor={`ex-${ex.id}`} className="min-w-0 flex-1 truncate text-sm text-ink">
+                    <label
+                      htmlFor={`ex-${ex.id}`}
+                      className="min-w-0 flex-1 truncate text-sm text-ink"
+                    >
                       {ex.libelle}
                     </label>
                   </li>
@@ -245,7 +247,7 @@ export function CreerDevoir() {
 
         <Champ label="Titre">
           <input
-            className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
             value={titre}
             onChange={(e) => setTitre(e.target.value)}
             placeholder="Ex. Théorème de Pythagore — exercices"
@@ -254,7 +256,7 @@ export function CreerDevoir() {
 
         <Champ label="Consigne (facultatif)">
           <textarea
-            className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
             rows={2}
             value={consigne}
             onChange={(e) => setConsigne(e.target.value)}
@@ -265,7 +267,7 @@ export function CreerDevoir() {
           <Champ label="Ouverture">
             <input
               type="datetime-local"
-              className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+              className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
               value={ouvreAt}
               onChange={(e) => setOuvreAt(e.target.value)}
             />
@@ -273,7 +275,7 @@ export function CreerDevoir() {
           <Champ label="Échéance">
             <input
               type="datetime-local"
-              className="w-full rounded-lg border border-line bg-surface-panel px-3 py-2 text-ink"
+              className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
               value={echeanceAt}
               onChange={(e) => setEcheanceAt(e.target.value)}
             />
@@ -284,9 +286,13 @@ export function CreerDevoir() {
           type="button"
           onClick={() => void assigner()}
           disabled={!pretAEnvoyer}
-          className="mt-4 rounded-lg bg-accent px-5 py-2.5 font-display text-sm font-extrabold text-surface-panel disabled:cursor-not-allowed disabled:opacity-50"
+          className="mt-4 rounded-pill bg-accent px-5 py-2.5 font-display text-sm font-extrabold text-surface-panel disabled:cursor-not-allowed disabled:opacity-50"
         >
-          {envoi ? 'Assignation…' : classeChoisie ? `Assigner à ${classeChoisie.libelle}` : 'Assigner'}
+          {envoi
+            ? 'Assignation…'
+            : classeChoisie
+              ? `Assigner à ${classeChoisie.libelle}`
+              : 'Assigner'}
         </button>
       </main>
     </div>
@@ -296,9 +302,7 @@ export function CreerDevoir() {
 function Champ({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="mb-4">
-      <label className="mb-1.5 block font-display text-xs font-bold uppercase tracking-wide text-ink-muted">
-        {label}
-      </label>
+      <label className="mb-1.5 block text-sm font-extrabold text-ink">{label}</label>
       {children}
     </div>
   )

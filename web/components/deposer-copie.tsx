@@ -32,9 +32,7 @@ export function DeposerCopie({ devoirId }: { devoirId: string }) {
 
   return (
     <div className="mt-3 border-t border-line pt-3">
-      <p className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-        Déposer ma copie
-      </p>
+      <p className="font-display text-lg font-extrabold text-ink-muted">Déposer ma copie</p>
       <div className="mt-1.5 flex items-center gap-2">
         <input
           ref={input}

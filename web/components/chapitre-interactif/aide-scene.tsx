@@ -119,7 +119,7 @@ export function BoutonAide() {
       className="flex items-center gap-2 rounded-pill border border-line bg-surface-raised px-4 py-2.5 font-display text-sm font-extrabold text-ink shadow-lg hover:text-accent-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       <Icon name="chat-circle" size={18} className="text-accent" aria-hidden="true" />
-      Aide
+      <span className={ctx.nature === 'chapitre' ? 'sr-only sm:not-sr-only' : undefined}>Aide</span>
     </button>
   )
 }

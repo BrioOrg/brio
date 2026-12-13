@@ -124,7 +124,7 @@ export function NouveauCoursDialog({
         if (e.key === 'Escape') onFermerAction()
       }}
     >
-      <div className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded-xl border border-line bg-surface-panel p-6 shadow-lg">
+      <div className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded-xl border-2 border-line bg-surface-panel p-6 shadow-lg">
         <h2 className="font-display text-lg font-extrabold text-ink">{intitule}</h2>
 
         <div className="mt-4 flex flex-col gap-4">
@@ -265,7 +265,7 @@ export function NouveauCoursDialog({
           <button
             type="button"
             onClick={onFermerAction}
-            className="rounded-lg border border-line px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink"
+            className="rounded-pill border-2 border-ink px-4 py-2 font-display text-sm font-extrabold text-ink-muted hover:text-ink"
           >
             Annuler
           </button>
@@ -273,7 +273,7 @@ export function NouveauCoursDialog({
             type="button"
             onClick={valider}
             disabled={!pretAValider}
-            className="rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel disabled:opacity-50"
+            className="rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel disabled:opacity-50"
           >
             {enCours ? 'En cours…' : libelleAction}
           </button>

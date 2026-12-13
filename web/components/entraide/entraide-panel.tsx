@@ -89,9 +89,7 @@ export function EntraidePanel({ portee, porteeRef }: EntraidePanelProps) {
   return (
     <section aria-label="Entraide de la classe" className="flex flex-col gap-3">
       <div className="flex items-center justify-between gap-2">
-        <p className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-          Questions de la classe
-        </p>
+        <p className="font-display text-lg font-extrabold text-ink-muted">Questions de la classe</p>
         {classeId && (
           <Button variant="ghost" size="sm" onClick={() => void chargerFils()}>
             Actualiser
@@ -238,7 +236,7 @@ function NouvelleQuestion({
     <form
       onSubmit={envoyer}
       aria-label="Nouvelle question"
-      className="flex flex-col gap-3 rounded-lg border border-line bg-surface-panel p-3"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-3"
     >
       <TextInput
         label="Ta question en une ligne"

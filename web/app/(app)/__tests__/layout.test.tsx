@@ -1,7 +1,8 @@
 import { render, screen, within } from '@testing-library/react'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-vi.mock('next/navigation', () => ({ usePathname: () => '/' }))
+vi.mock('@/components/site-header', () => ({ HeaderActions: () => null }))
+vi.mock('next/navigation', () => ({ usePathname: () => '/', useParams: () => ({}) }))
 vi.mock('@/components/examen-banner', () => ({ ExamenBanner: () => null }))
 vi.mock('@/components/avis-reinitialisation', () => ({ AvisReinitialisation: () => null }))
 vi.mock('@/components/progression-context', () => ({

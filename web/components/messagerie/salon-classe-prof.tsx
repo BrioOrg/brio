@@ -147,9 +147,7 @@ export function SalonClasseProf({
   return (
     <>
       <div className="flex items-center justify-between gap-2">
-        <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
-          {TEXTES.titre}
-        </h2>
+        <h2 className="font-display text-lg font-extrabold text-ink-muted">{TEXTES.titre}</h2>
         <Button variant="ghost" size="sm" onClick={() => void charger()}>
           {TEXTES.actualiser}
         </Button>
@@ -378,7 +376,7 @@ function MasquerMessage({
             // After a hide, the trigger is gone: the list reload focuses the hidden article.
             if (reussi.current) e.preventDefault()
           }}
-          className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none"
+          className="fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border-2 border-line bg-surface-panel p-5 font-prose text-ink focus-visible:outline-none"
         >
           <Dialog.Title className="font-display text-lg font-extrabold text-ink">
             {TEXTES.titreConfirmation}

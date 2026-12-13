@@ -51,7 +51,7 @@ export function ChapterSidebar(props: Props) {
   return (
     <aside aria-label={`Chapitres — ${props.matiereLibelle}`} className="hidden lg:block">
       <div className="sticky top-[4.5rem] max-h-[calc(100vh-6rem)] overflow-y-auto pb-6">
-        <p className="mb-3 flex items-center gap-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+        <p className="mb-3 flex items-center gap-2 font-display text-lg font-extrabold text-ink-muted">
           <Icon name="book-open" size={14} aria-hidden="true" />
           {props.matiereLibelle}
         </p>
@@ -65,7 +65,7 @@ export function ChapterSidebar(props: Props) {
 export function ChapterSidebarMobile(props: Props) {
   const currentIndex = props.chapters.findIndex((c) => c.slug === props.currentSlug)
   return (
-    <details className="group mb-6 rounded-lg border border-line bg-surface-panel lg:hidden">
+    <details className="group mb-6 rounded-xl border-2 border-line bg-surface-panel lg:hidden">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 font-display text-sm font-extrabold text-ink [&::-webkit-details-marker]:hidden">
         <span className="flex items-center gap-2">
           <Icon name="book-open" size={16} className="text-accent" aria-hidden="true" />

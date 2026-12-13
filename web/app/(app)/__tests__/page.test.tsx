@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 
 vi.mock('next/headers', () => ({
-  cookies: vi.fn(async () => ({ toString: () => 'JSESSIONID=abc' })),
+  cookies: vi.fn(async () => ({ toString: (): string => 'JSESSIONID=abc' })),
 }))
 vi.mock('next/navigation', () => ({
   redirect: vi.fn((url: string) => {
@@ -11,7 +11,10 @@ vi.mock('next/navigation', () => ({
   usePathname: () => '/',
 }))
 vi.mock('@/components/site-header', () => ({ SiteHeader: () => null }))
-vi.mock('@/lib/api', () => ({ getCatalogue: vi.fn() }))
+vi.mock('@/lib/api', () => ({
+  getChapitreByTriplet: vi.fn(async () => null),
+  getCatalogue: vi.fn(),
+}))
 vi.mock('@/lib/revoir', async (original) => ({
   ...(await original<typeof import('@/lib/revoir')>()),
   lireLecon: vi.fn(),

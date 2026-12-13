@@ -2,12 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-import {
-  corrigerRendu,
-  listerPiecesRendu,
-  urlPiece,
-  type PieceInfo,
-} from '@brio/api-client'
+import { corrigerRendu, listerPiecesRendu, urlPiece, type PieceInfo } from '@brio/api-client'
 
 import { apiBaseUrl } from '@/lib/api-base-url'
 
@@ -92,12 +87,14 @@ export function CorrigerCopie({ devoirId, eleveId }: { devoirId: string; eleveId
           type="button"
           onClick={enregistrer}
           disabled={etat === 'enregistrement'}
-          className="rounded-lg bg-accent px-3 py-1.5 font-display text-sm font-extrabold text-surface-panel"
+          className="rounded-pill bg-accent px-3 py-1.5 font-display text-sm font-extrabold text-surface-panel"
         >
           Enregistrer
         </button>
       </div>
-      {etat === 'enregistre' && <p className="mt-1 text-xs text-success">Correction enregistrée.</p>}
+      {etat === 'enregistre' && (
+        <p className="mt-1 text-xs text-success">Correction enregistrée.</p>
+      )}
       {etat === 'echec' && <p className="mt-1 text-xs text-danger">Échec de l’enregistrement.</p>}
     </div>
   )

@@ -13,6 +13,8 @@ import { TextInput } from '@/components/ui/text-input'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
+import { BipArt, type BipCharacter } from '@/components/ui/bip'
+import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
 import { useModeChapitre } from '@/components/chapitre-interactif/mode-context'
 import { popPastille } from '@/components/chapitre-interactif/celebration'
 import { jouer } from '@/components/chapitre-interactif/sons'
@@ -72,8 +74,8 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
   const [selfResult, setSelfResult] = useState<'ok' | 'review' | null>(null)
 
   return (
-    <div id={id} className="rounded-lg border border-line bg-surface-panel p-5">
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+    <div id={id} className="rounded-xl border-2 border-line bg-surface-panel p-5">
+      <p className="mb-2 font-display text-lg font-extrabold text-ink-muted">
         Exercice sur feuille
       </p>
       <p className="mb-3 font-prose text-base leading-relaxed text-ink group-data-[chapitre-mode=interactif]/mode:font-display group-data-[chapitre-mode=interactif]/mode:text-2xl group-data-[chapitre-mode=interactif]/mode:font-extrabold group-data-[chapitre-mode=interactif]/mode:leading-snug">
@@ -97,9 +99,7 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
       ) : (
         <>
           <div className="rounded-lg border border-line bg-surface-raised p-4">
-            <p className="mb-1 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
-              Correction
-            </p>
+            <p className="mb-1 font-display text-lg font-extrabold text-accent-ink">Correction</p>
             <p className="whitespace-pre-line font-prose text-sm leading-relaxed text-ink">
               <RichTextRenderer text={solution} />
             </p>
@@ -118,7 +118,10 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
               </div>
             </div>
           ) : (
-            <div className="mt-4 rounded-lg border border-line bg-surface-panel p-4" role="status">
+            <div
+              className="mt-4 rounded-xl border-2 border-line bg-surface-panel p-4"
+              role="status"
+            >
               <p className="font-prose text-sm leading-relaxed text-ink">
                 {selfResult === 'ok'
                   ? 'Bravo — la rédaction sur feuille, c’est le vrai entraînement. Continue comme ça.'
@@ -138,6 +141,15 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
 }
 
 const MARKERS = ['A', 'B', 'C', 'D', 'E', 'F']
+
+/** The character printed beside a statement: the one its words call for, the calculator otherwise. */
+function illustration(prompt: string): BipCharacter {
+  if (/crêpe|recette|farine/i.test(prompt)) return 'pancakes'
+  if (/tomate|marché/i.test(prompt)) return 'tomato'
+  if (/taxi|course|vitesse|km/i.test(prompt)) return 'taxi'
+  if (/%|pourcent|solde|réduction/i.test(prompt)) return 'percent'
+  return 'calc'
+}
 
 export function ExerciceWidget({
   id,
@@ -188,6 +200,10 @@ export function ExerciceWidget({
     interactif &&
     id !== undefined &&
     (ctx.deck[ctx.index]?.blockIds as readonly string[] | undefined)?.includes(id) === true
+  const taxi =
+    ctx?.chemin === '/5e/mathematiques/proportionnalite-pourcentages' &&
+    id === 'ex-taxi' &&
+    prompt.startsWith(taxiStatement)
   const feuille = courant && result !== null && ctx.feuilleOuverte === id
   const [refocus, setRefocus] = useState(false)
 
@@ -382,19 +398,30 @@ export function ExerciceWidget({
   return (
     <div
       id={id}
-      className="rounded-lg border border-line bg-surface-panel p-5 group-data-[chapitre-mode=interactif]/mode:border-0 group-data-[chapitre-mode=interactif]/mode:bg-transparent group-data-[chapitre-mode=interactif]/mode:p-0"
+      data-bip-exercise={taxi ? 'taxi' : 'standard'}
+      className="rounded-xl border-2 border-line bg-surface-panel p-5 group-data-[chapitre-mode=interactif]/mode:border-0 group-data-[chapitre-mode=interactif]/mode:bg-transparent group-data-[chapitre-mode=interactif]/mode:p-0"
     >
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted group-data-[chapitre-mode=interactif]/mode:hidden">
+      <p className="mb-2 font-display text-lg font-extrabold text-ink-muted group-data-[chapitre-mode=interactif]/mode:hidden">
         Exercice
       </p>
-      <p
-        ref={enonceRef}
-        tabIndex={-1}
-        className="mb-4 font-prose text-base leading-relaxed text-ink focus:outline-none group-data-[chapitre-mode=interactif]/mode:mb-6 group-data-[chapitre-mode=interactif]/mode:font-display group-data-[chapitre-mode=interactif]/mode:text-2xl group-data-[chapitre-mode=interactif]/mode:font-extrabold group-data-[chapitre-mode=interactif]/mode:leading-snug"
-      >
-        <RichTextRenderer text={prompt} />
-      </p>
-
+      <div className="bip-enonce">
+        <p
+          ref={enonceRef}
+          tabIndex={-1}
+          className="mb-4 font-prose text-base leading-relaxed text-ink focus:outline-none group-data-[chapitre-mode=interactif]/mode:mb-6 group-data-[chapitre-mode=interactif]/mode:font-display group-data-[chapitre-mode=interactif]/mode:text-2xl group-data-[chapitre-mode=interactif]/mode:font-extrabold group-data-[chapitre-mode=interactif]/mode:leading-snug"
+        >
+          {taxi ? (
+            <>
+              <span className="block mb-3 font-prose text-base font-bold">{taxiStatement}</span>
+              <span className="bip-question">{prompt.slice(taxiStatement.length).trim()}</span>
+            </>
+          ) : (
+            <RichTextRenderer text={prompt} />
+          )}
+        </p>
+        {!taxi && <BipArt name={illustration(prompt)} className="bip-enonce-art hidden" />}
+      </div>
+      {taxi && <TicketTaxi />}
       <form id={formId} ref={formRef} onSubmit={handleSubmit} noValidate>
         {exerciseType === 'multiple-choice' && choices && (
           <fieldset className="mb-4" disabled={result !== null}>
@@ -543,7 +570,7 @@ export function ExerciceWidget({
               form={formId}
               loading={loading}
               disabled={submitDisabled}
-              className="min-w-40"
+              className={ctx.nature === 'chapitre' ? 'sm:min-w-40' : 'min-w-40'}
             >
               Vérifier
             </Button>

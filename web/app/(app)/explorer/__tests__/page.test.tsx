@@ -55,6 +55,11 @@ describe('ExplorerPage', () => {
     expect(niveaux[1]).not.toHaveTextContent('Ton niveau')
 
     const matieres = screen.getByRole('region', { name: 'Les matières de ton niveau' })
+    expect(screen.getByRole('heading', { name: 'Explorer', level: 1 })).toBeVisible()
+    expect(within(matieres).getByText('1 chapitre à découvrir')).toBeVisible()
+    expect(
+      within(matieres).getByRole('link', { name: /voir les chapitres/i })
+    ).toHaveAccessibleName(/Cinquième/)
     expect(within(matieres).getByRole('link', { name: /mathématiques/i })).toHaveAttribute(
       'href',
       '/5e/mathematiques'
@@ -109,5 +114,17 @@ describe('ExplorerPage', () => {
     expect(sections[sections.length - 1]).toBe(outils)
     // Full width on a phone (V6, gate 5 of #421).
     expect(carte.closest('li')).toHaveClass('col-span-2', 'sm:col-span-1')
+  })
+
+  it('garde les annales et les outils accessibles si le catalogue est indisponible', async () => {
+    const { getCatalogue, getNiveauDeLEleve } = await import('@/lib/api')
+    vi.mocked(getCatalogue).mockRejectedValue(new Error('indisponible'))
+    vi.mocked(getNiveauDeLEleve).mockResolvedValue('5e')
+    const { default: Page } = await import('../page')
+    render(await Page())
+    expect(screen.getByText('Le catalogue arrive bientôt')).toBeVisible()
+    expect(screen.queryByText('Voir les chapitres')).toBeNull()
+    expect(screen.getByRole('link', { name: /Annales/ })).toHaveAttribute('href', '/annales')
+    expect(screen.getByRole('region', { name: 'Les outils' })).toBeVisible()
   })
 })

@@ -1,9 +1,9 @@
 /**
  * The sections of each space (student, teacher), shared by its two navigations:
- * the mobile bottom bar (BottomNav) and the desktop left sidebar (SectionSidebar).
+ * the mobile bottom bar (BottomNav) and the desktop top bar (AppTopBar).
  *
  * A section is plain data, with no function, so a Server Component layout can
- * hand a list of them to the client-side SectionSidebar as props.
+ * hand a list of them to the client-side AppTopBar as props.
  */
 export type AppSection = {
   key: string

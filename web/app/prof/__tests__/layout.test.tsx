@@ -57,7 +57,7 @@ describe('ProfLayout role gate', () => {
     expect(fetch).toHaveBeenCalledTimes(1)
   })
 
-  it('carries the teacher sections in a sidebar and a bottom bar (#286)', async () => {
+  it('carries the teacher sections in the top bar and a bottom bar (#286)', async () => {
     stubMoi(
       new Response(
         JSON.stringify({ id: '1', role: 'enseignant', statut: 'actif', nom: 'P', email: 'p@t.fr' }),
@@ -68,7 +68,7 @@ describe('ProfLayout role gate', () => {
 
     render(await ProfLayout({ children: 'CONTENU' }))
 
-    // Both are in the page, one hidden by width (sm): the sidebar first, the bottom bar last.
+    // Both are in the page, one hidden by width (sm): the top bar first, the bottom bar last.
     const navs = screen.getAllByRole('navigation', { name: "Navigation de l'espace enseignant" })
     expect(navs).toHaveLength(2)
     for (const nav of navs) {

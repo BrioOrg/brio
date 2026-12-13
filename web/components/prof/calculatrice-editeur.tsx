@@ -105,8 +105,8 @@ export function CalculatriceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   const nombreErreurId = `${base}-nombre-erreur`
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
-      <span className="mb-3 block font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
+      <span className="mb-3 block font-display text-lg font-extrabold text-ink-muted">
         Calculatrice
       </span>
 

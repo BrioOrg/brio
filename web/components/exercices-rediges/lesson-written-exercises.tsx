@@ -42,7 +42,7 @@ function ExerciseLinks({ lesson }: { lesson: WrittenExerciseLesson }) {
   return (
     <nav
       aria-label="Exercices rédigés"
-      className="mb-4 rounded-lg border border-line bg-surface-panel px-4 py-3"
+      className="mb-4 rounded-xl border-2 border-line bg-surface-panel px-4 py-3"
     >
       <p aria-hidden="true" className="font-display text-sm font-extrabold text-ink">
         Exercices rédigés

@@ -877,7 +877,7 @@ export function ModeChapitreProvider(props: Props) {
         data-chapitre-mode={mode}
         // Slides animate once `motion` has loaded; e2e tests wait for it.
         data-transitions={transitionsPretes ? 'pretes' : undefined}
-        className="group/mode min-h-screen bg-surface-page font-prose text-ink data-[chapitre-mode=interactif]:flex data-[chapitre-mode=interactif]:flex-col"
+        className={`${cible.type === 'chapitre' ? 'bip bip-chapter' : ''} group/mode min-h-screen bg-surface-page font-prose text-ink data-[chapitre-mode=interactif]:flex data-[chapitre-mode=interactif]:flex-col`}
         onClickCapture={onClickCapture}
       >
         {children}

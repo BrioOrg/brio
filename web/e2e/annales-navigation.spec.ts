@@ -44,7 +44,7 @@ async function expectCible44(element: Locator) {
 test.describe('desktop', () => {
   for (const ecran of ECRANS) {
     // critère 1
-    test(`one click on the sidebar opens the annales from ${ecran}`, async ({
+    test(`one click on the top bar opens the annales from ${ecran}`, async ({
       page,
       baseURL,
     }, testInfo) => {

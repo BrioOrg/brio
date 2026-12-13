@@ -37,11 +37,9 @@ export function CalculEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   const remplies = lignes.filter((l) => l.latex.trim() !== '' && katexError(l.latex) === null)
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <span className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-          Calcul
-        </span>
+        <span className="font-display text-lg font-extrabold text-ink-muted">Calcul</span>
         <div
           role="group"
           aria-label="Sorte de calcul"

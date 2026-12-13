@@ -9,6 +9,7 @@ import {
 } from '@brio/api-client'
 
 import { Button } from '@/components/ui/button'
+import { ProfHead } from '@/components/prof/prof-head'
 import { Icon } from '@/components/ui/icon'
 import { horodatage, messageErreur } from '@/components/messagerie/messagerie-format'
 import { apiBaseUrl } from '@/lib/api-base-url'
@@ -36,16 +37,17 @@ export function FileSignalementsSalon() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <h1 className="min-w-0 flex-1 font-display text-lg font-extrabold text-ink">
-          Signalements du salon
-        </h1>
-        <Button variant="ghost" size="sm" onClick={() => void charger()}>
-          Actualiser
-        </Button>
-      </header>
+      <ProfHead
+        title="Signalements du salon"
+        detail="Espace de modération"
+        action={
+          <Button variant="secondary" size="sm" onClick={() => void charger()}>
+            Actualiser
+          </Button>
+        }
+      />
 
-      <main className="mx-auto flex max-w-3xl flex-col gap-4 px-4 py-6">
+      <main className="bip-width flex max-w-3xl flex-col gap-4 py-6">
         <p className="text-sm text-ink-muted">
           Les messages du salon de classe que tes élèves t’ont signalés. Masquer retire le message
           de la vue des élèves et clôt ses signalements.
@@ -62,7 +64,7 @@ export function FileSignalementsSalon() {
         {!file && !erreur && <p className="text-ink-muted">Chargement…</p>}
 
         {file?.length === 0 && (
-          <p className="rounded-lg border border-line bg-surface-panel p-4 text-ink-muted">
+          <p className="rounded-xl border-2 border-line bg-surface-panel p-4 text-ink-muted">
             Aucun signalement en attente.
           </p>
         )}
@@ -105,7 +107,7 @@ function Signalement({ signalement: s, onTraite }: SignalementProps) {
   return (
     <article
       aria-label={`Signalement dans « ${s.salonTitre} »`}
-      className="flex flex-col gap-3 rounded-lg border border-line bg-surface-panel p-4"
+      className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4"
     >
       <div className="flex flex-col gap-0.5">
         <p className="font-display text-sm font-extrabold text-ink">{s.salonTitre}</p>

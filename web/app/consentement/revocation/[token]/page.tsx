@@ -1,3 +1,4 @@
+import { AuthCard } from '@/components/auth-card'
 import type { Metadata } from 'next'
 import { RevokeButton } from './RevokeButton'
 
@@ -9,40 +10,30 @@ export default async function RevocationPage({ params }: { params: Promise<{ tok
   const { token } = await params
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-surface-page px-4 py-12">
-      <div className="w-full max-w-md">
-        <div className="mb-6 text-center">
-          <span className="font-display text-2xl font-black tracking-tight text-ink">
-            br<span className="text-accent">io</span>
-          </span>
-        </div>
-
-        <div className="rounded-lg border border-line bg-surface-panel p-6 sm:p-8">
-          <h1 className="font-display text-2xl font-black leading-tight tracking-tight text-ink">
-            Retrait de <span className="text-accent">l&apos;autorisation</span>
-          </h1>
-
-          <p className="mt-3 font-prose text-sm text-ink-muted">
-            En confirmant ci-dessous, vous retirez votre autorisation parentale pour le compte brio
-            de votre enfant. Son compte sera suspendu immédiatement.
-          </p>
-
-          <div className="mt-5 rounded-md border border-line bg-surface-raised px-4 py-4">
-            <p className="font-prose text-sm text-ink-muted">
-              Le retrait de l&apos;autorisation ne supprime pas le compte ni le travail de votre
-              enfant. Contactez l&apos;établissement pour réactiver le compte si vous le souhaitez.
-            </p>
-          </div>
-
-          <div className="mt-6">
-            <RevokeButton token={token} />
-          </div>
-        </div>
-
-        <p className="mt-6 text-center font-prose text-xs text-ink-muted">
+    <AuthCard
+      character="calc"
+      title="Retrait de l’autorisation"
+      footer={
+        <p className="text-xs">
           En cas de question, contactez l&apos;établissement de votre enfant.
         </p>
+      }
+    >
+      <p className="text-sm text-ink-muted">
+        En confirmant ci-dessous, vous retirez votre autorisation parentale pour le compte brio de
+        votre enfant. Son compte sera suspendu immédiatement.
+      </p>
+
+      <div className="mt-4 rounded-md bg-surface-result-incorrect px-4 py-4">
+        <p className="text-sm text-ink">
+          Le retrait de l&apos;autorisation ne supprime pas le compte ni le travail de votre enfant.
+          Contactez l&apos;établissement pour réactiver le compte si vous le souhaitez.
+        </p>
       </div>
-    </main>
+
+      <div className="mt-6">
+        <RevokeButton token={token} />
+      </div>
+    </AuthCard>
   )
 }

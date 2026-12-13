@@ -9,6 +9,7 @@ import { mesClasses, type MaClasse } from '@brio/api-client'
 import { messageErreur } from '@/components/messagerie/messagerie-format'
 import { Button } from '@/components/ui/button'
 import { EmptyState } from '@/components/ui/empty-state'
+import { PILL_TAB } from '@/components/ui/page'
 import { SelectInput } from '@/components/ui/select-input'
 import { Skeleton } from '@/components/ui/skeleton'
 import { apiBaseUrl } from '@/lib/api-base-url'
@@ -57,8 +58,8 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
   const classe = classes?.find((c) => c.id === classeId) ?? null
 
   return (
-    <main className="px-4 py-6">
-      <div className="mx-auto flex max-w-4xl flex-col gap-4">
+    <main className="bip-width py-6 sm:py-8">
+      <div className="flex flex-col gap-5">
         {erreur && (
           <p role="alert" className="font-prose text-sm text-danger">
             {erreur}
@@ -83,7 +84,7 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
         {classes !== null && classe && (
           <>
             <header className="flex flex-col gap-2">
-              <h1 className="font-display text-2xl font-extrabold text-ink">
+              <h1 className="bip-title text-ink">
                 {[classe.libelle, classe.etablissementNom, classe.anneeScolaire]
                   .filter(Boolean)
                   .join(' · ')}
@@ -123,7 +124,7 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
 function OngletsClasse() {
   const pathname = usePathname()
   return (
-    <nav aria-label="Espace de la classe" className="flex gap-1 border-b border-line">
+    <nav aria-label="Espace de la classe" className="flex flex-wrap gap-2">
       {ONGLETS.map(({ href, label }) => {
         const actif = pathname === href
         return (
@@ -131,10 +132,7 @@ function OngletsClasse() {
             key={href}
             href={href}
             aria-current={actif ? 'page' : undefined}
-            className={[
-              '-mb-px border-b-2 px-3 py-2 font-display text-sm font-extrabold transition-colors duration-[var(--duration-base)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
-              actif ? 'border-accent text-ink' : 'border-transparent text-ink-muted hover:text-ink',
-            ].join(' ')}
+            className={PILL_TAB}
           >
             {label}
           </Link>

@@ -80,7 +80,7 @@ export function RejoindreForm() {
 
         {/* The identifiant is disclosed exactly once — make it impossible to miss. */}
         <div className="rounded-md border-2 border-line bg-surface-raised p-4">
-          <p className="font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+          <p className="font-display text-lg font-extrabold text-accent-ink">
             Ton identifiant de connexion
           </p>
           <p className="mt-1 font-display text-2xl font-black tracking-tight text-ink [font-variant-numeric:tabular-nums]">
@@ -94,10 +94,7 @@ export function RejoindreForm() {
           </p>
         </div>
 
-        <Link
-          href="/connexion"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border-none bg-accent px-6 py-4 font-display text-lg font-extrabold text-surface-page [box-shadow:var(--shadow-arcade)] transition-[transform,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out)] hover:-translate-y-0.5 active:translate-y-[var(--depth-arcade)] active:[box-shadow:none] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page"
-        >
+        <Link href="/connexion" className="bip-action bip-primary w-full">
           Me connecter
           <Icon name="arrow-right" weight="bold" size={20} />
         </Link>

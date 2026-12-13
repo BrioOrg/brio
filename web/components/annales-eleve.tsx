@@ -15,6 +15,7 @@ import {
 } from '@brio/api-client'
 
 import { signalerExamenDemarre } from '@/components/examen-banner'
+import { PageMain, PageTitle, PILL_TAB } from '@/components/ui/page'
 import { apiBaseUrl } from '@/lib/api-base-url'
 
 // Annales (F7, ADR 0026). Deux vues : « Sujets » (parcourir les sujets d'examen ; une annale est un
@@ -49,23 +50,21 @@ export function AnnalesEleve() {
   }, [])
 
   return (
-    <main className="px-4 py-6">
-      <div className="mx-auto max-w-2xl">
-        <h1 className="font-display text-2xl font-extrabold text-ink">Annales</h1>
-        <p className="mt-1 text-sm text-ink-muted">
-          Choisis un sujet, puis entraîne-toi à ton rythme ou en mode examen.
-        </p>
+    <PageMain>
+      <PageTitle
+        title="Annales"
+        detail="Choisis un sujet, puis entraîne-toi à ton rythme ou en mode examen."
+      />
 
-        <div className="mt-4 inline-flex rounded-lg border border-line bg-surface-panel p-0.5">
+      <div>
+        <div className="flex flex-wrap gap-2">
           {(['sujets', 'entrainement'] as const).map((v) => (
             <button
               key={v}
               type="button"
               onClick={() => setVue(v)}
               aria-pressed={vue === v}
-              className={`rounded-md px-3 py-1.5 font-display text-sm font-bold ${
-                vue === v ? 'bg-surface-page text-ink shadow-sm' : 'text-ink-muted'
-              }`}
+              className={PILL_TAB}
             >
               {v === 'sujets' ? 'Sujets' : 'Par compétence'}
             </button>
@@ -85,7 +84,7 @@ export function AnnalesEleve() {
           <VueEntrainement competences={competences} annales={annales} />
         )}
       </div>
-    </main>
+    </PageMain>
   )
 }
 
@@ -134,24 +133,19 @@ function VueSujets({ annales }: { annales: AnnaleVue[] }) {
     <div className="mt-6 flex flex-col gap-6">
       {groupes.map(([examen, liste]) => (
         <section key={examen}>
-          <h2 className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-            {examen}
-          </h2>
-          <ul className="flex flex-col gap-3">
+          <h2 className="bip-heading mb-3 capitalize text-ink">{examen}</h2>
+          <ul className="grid gap-4 md:grid-cols-2">
             {liste.map((a) => (
-              <li key={a.id} className="rounded-2xl border border-line bg-surface-panel p-4">
+              <li key={a.id} className="bip-mint rounded-xl border-2 border-on-tint p-5">
                 <Link href={`/${a.niveau}/${a.matiere}/${a.id}`} className="block hover:opacity-80">
-                  <div className="font-display text-base font-extrabold text-ink">{a.titre}</div>
+                  <div className="font-display text-xl font-extrabold text-ink">{a.titre}</div>
                   <div className="mt-0.5 text-xs text-ink-muted">
                     {[a.session, a.annee, a.centre].filter(Boolean).join(' · ')}
                     {a.dureeMinutes ? ` · ${a.dureeMinutes} min` : ''}
                   </div>
                 </Link>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  <Link
-                    href={`/${a.niveau}/${a.matiere}/${a.id}`}
-                    className="rounded-md border border-line px-3 py-1.5 font-display text-sm font-bold text-ink hover:border-accent"
-                  >
+                  <Link href={`/${a.niveau}/${a.matiere}/${a.id}`} className="bip-action text-sm">
                     S’entraîner
                   </Link>
                   {aConfirmer !== a.id && (
@@ -161,7 +155,7 @@ function VueSujets({ annales }: { annales: AnnaleVue[] }) {
                         setEchec(null)
                         setAConfirmer(a.id)
                       }}
-                      className="rounded-md bg-accent px-3 py-1.5 font-display text-sm font-extrabold text-surface-panel"
+                      className="bip-action bip-primary text-sm"
                     >
                       Démarrer en mode examen
                     </button>
@@ -170,7 +164,7 @@ function VueSujets({ annales }: { annales: AnnaleVue[] }) {
                 {aConfirmer === a.id && (
                   // What the exam mode does: ExamenService (timer from the subject's duration,
                   // tutor cut while the session is open, « Rendre » ends it; ADR 0027).
-                  <div className="mt-3 rounded-lg border border-line bg-surface-page p-3">
+                  <div className="mt-3 rounded-lg bg-surface-page p-3">
                     <p className="text-sm text-ink">
                       {a.dureeMinutes
                         ? `Le chrono dure ${a.dureeMinutes} min. `
@@ -182,7 +176,7 @@ function VueSujets({ annales }: { annales: AnnaleVue[] }) {
                         type="button"
                         onClick={() => void demarrerExamenSurAnnale(a)}
                         disabled={demarrage}
-                        className="rounded-md bg-accent px-3 py-1.5 font-display text-sm font-extrabold text-surface-panel disabled:opacity-50"
+                        className="bip-action bip-primary text-sm disabled:opacity-50"
                       >
                         {demarrage ? 'Démarrage…' : 'Je commence l’examen'}
                       </button>
@@ -193,7 +187,7 @@ function VueSujets({ annales }: { annales: AnnaleVue[] }) {
                           setEchec(null)
                         }}
                         disabled={demarrage}
-                        className="rounded-md border border-line px-3 py-1.5 font-display text-sm font-bold text-ink hover:border-accent"
+                        className="bip-action text-sm"
                       >
                         Annuler
                       </button>
@@ -261,7 +255,7 @@ function VueEntrainement({
     <div className="mt-6">
       <label
         htmlFor="competence-annales"
-        className="block font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted"
+        className="block font-display text-lg font-extrabold text-ink-muted"
       >
         Choisis une compétence
       </label>
@@ -269,7 +263,7 @@ function VueEntrainement({
         id="competence-annales"
         value={code}
         onChange={(e) => void choisir(e.target.value)}
-        className="mt-2 w-full rounded-lg border border-line bg-surface-panel px-3 py-2 font-prose text-sm text-ink"
+        className="mt-2 w-full rounded-xl border-2 border-line bg-surface-panel px-3 py-2 font-prose text-sm text-ink"
       >
         <option value="">— Sélectionne une compétence —</option>
         {competences.map((c) => (
@@ -299,10 +293,7 @@ function VueEntrainement({
           {exos.map((ex) => {
             const lien = lienAnnale.get(ex.annaleId)
             return (
-              <li
-                key={ex.exerciceId}
-                className="rounded-2xl border border-line bg-surface-panel p-4"
-              >
+              <li key={ex.exerciceId} className="rounded-xl border-2 border-line p-4">
                 <div className="font-prose text-sm text-ink">{ex.prompt}</div>
                 <div className="mt-1 text-xs text-ink-muted">
                   {ex.exerciseType} · issu de{' '}

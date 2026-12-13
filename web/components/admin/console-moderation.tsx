@@ -66,11 +66,9 @@ export function ConsoleModeration() {
   }
 
   return (
-    <main className="mx-auto flex max-w-4xl flex-col gap-10 px-4 py-6">
+    <main className="bip-width flex max-w-4xl flex-col gap-10 py-6 sm:py-8">
       <div className="flex flex-wrap items-center gap-3">
-        <h1 className="min-w-0 flex-1 font-display text-2xl font-black tracking-tight text-ink">
-          Modération de la Communauté
-        </h1>
+        <h1 className="bip-display min-w-0 flex-1 text-ink">Modération de la Communauté</h1>
         <Button variant="ghost" size="sm" className="min-h-11" onClick={() => void charger()}>
           Actualiser
         </Button>
@@ -104,7 +102,7 @@ export function ConsoleModeration() {
           </p>
         )}
         {signalements?.length === 0 && (
-          <p className="rounded-lg border border-line bg-surface-panel p-4 text-ink-muted">
+          <p className="rounded-xl border-2 border-line bg-surface-panel p-4 text-ink-muted">
             Aucun contenu signalé en attente.
           </p>
         )}
@@ -137,7 +135,7 @@ export function ConsoleModeration() {
           </p>
         )}
         {contestations?.length === 0 && (
-          <p className="rounded-lg border border-line bg-surface-panel p-4 text-ink-muted">
+          <p className="rounded-xl border-2 border-line bg-surface-panel p-4 text-ink-muted">
             Aucune contestation en attente.
           </p>
         )}
@@ -217,7 +215,7 @@ function CarteSignalement({ signalement: s, onFait }: CarteSignalementProps) {
   return (
     <article
       aria-label={`${LIBELLE_CIBLE[s.cibleType]} signalée de ${s.auteurPseudonyme}`}
-      className="flex min-w-0 flex-col gap-3 rounded-lg border border-line bg-surface-panel p-4"
+      className="flex min-w-0 flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4"
     >
       <div className="flex flex-wrap items-center gap-2">
         <Chip>{LIBELLE_CIBLE[s.cibleType]}</Chip>
@@ -363,7 +361,7 @@ function CarteContestation({ contestation: c, onFait }: CarteContestationProps) 
   return (
     <article
       aria-label={`Contestation de ${c.auteurPseudonyme}`}
-      className="flex min-w-0 flex-col gap-3 rounded-lg border border-line bg-surface-panel p-4"
+      className="flex min-w-0 flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4"
     >
       <div className="flex flex-wrap items-center gap-2">
         <Chip>{LIBELLE_CIBLE[c.cibleType]}</Chip>

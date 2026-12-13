@@ -12,7 +12,9 @@ import {
   type CoursResume,
 } from '@brio/api-client'
 
+import { ProfHead } from '@/components/prof/prof-head'
 import { Icon } from '@/components/ui/icon'
+import { Stamp } from '@/components/ui/row-link'
 import {
   NouveauCoursDialog,
   type NouveauCoursValeurs,
@@ -98,35 +100,30 @@ export function MesCours() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="border-b border-line bg-surface-panel">
-        <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-3 px-4 py-4 sm:px-6">
-          <div className="min-w-0 flex-1">
-            <p className="font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
-              Brio · Espace enseignant
-            </p>
-            <h1 className="font-display text-2xl font-black tracking-tight text-ink">Mes cours</h1>
+      <ProfHead
+        title="Mes cours"
+        detail="Espace enseignant"
+        action={
+          <div className="flex flex-wrap items-center gap-2">
+            {/* The other sections are in the teacher navigation (top bar / bottom bar, #286). */}
+            <Link href="/prof/exercices-rediges" className="bip-action">
+              Exercices rédigés
+            </Link>
+            <button
+              type="button"
+              onClick={() => {
+                setErreurDialogue(null)
+                setDialogue({ mode: 'nouveau' })
+              }}
+              className="bip-action bip-primary"
+            >
+              <span aria-hidden="true">＋</span> Nouveau cours
+            </button>
           </div>
-          {/* The other sections are in the teacher navigation (sidebar / bottom bar, #286). */}
-          <Link
-            href="/prof/exercices-rediges"
-            className="inline-flex min-h-11 items-center rounded-md border border-line px-3 font-display text-sm font-extrabold text-accent-ink hover:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-          >
-            Exercices rédigés
-          </Link>
-          <button
-            type="button"
-            onClick={() => {
-              setErreurDialogue(null)
-              setDialogue({ mode: 'nouveau' })
-            }}
-            className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 font-display text-sm font-extrabold text-surface-panel [box-shadow:var(--shadow-arcade)] hover:-translate-y-0.5"
-          >
-            <span aria-hidden="true">＋</span> Nouveau cours
-          </button>
-        </div>
-      </header>
+        }
+      />
 
-      <main className="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+      <main className="bip-width py-6">
         {erreur && (
           <p
             role="alert"
@@ -137,7 +134,7 @@ export function MesCours() {
         )}
 
         {sansClasse && (
-          <div className="mb-6 flex flex-wrap items-center gap-4 rounded-xl border border-accent-edge bg-accent-soft px-5 py-4">
+          <div className="bip-sun mb-6 flex flex-wrap items-center gap-4 rounded-xl border-2 border-on-tint px-5 py-4">
             <div className="min-w-0 flex-1">
               <p className="font-display text-base font-extrabold text-ink">
                 Commencez par créer votre classe
@@ -149,7 +146,7 @@ export function MesCours() {
             </div>
             <Link
               href="/prof/classes"
-              className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 font-display text-sm font-extrabold text-surface-panel"
+              className="inline-flex items-center gap-2 rounded-pill bg-accent px-4 py-2.5 font-display text-sm font-extrabold text-surface-panel"
             >
               Créer ma classe <Icon name="arrow-right" size={14} aria-hidden="true" />
             </Link>
@@ -159,7 +156,7 @@ export function MesCours() {
         {cours === null ? (
           <p className="font-prose text-ink-muted">Chargement…</p>
         ) : cours.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-line bg-surface-panel px-6 py-14 text-center">
+          <div className="rounded-xl border-2 border-dashed border-line px-6 py-14 text-center">
             <p className="font-display text-lg font-extrabold text-ink">
               Aucun cours pour l’instant
             </p>
@@ -173,15 +170,15 @@ export function MesCours() {
                 setErreurDialogue(null)
                 setDialogue({ mode: 'nouveau' })
               }}
-              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 font-display text-base font-extrabold text-surface-panel [box-shadow:var(--shadow-arcade)] hover:-translate-y-0.5"
+              className="mt-5 inline-flex items-center gap-2 rounded-pill bg-accent px-5 py-3 font-display text-base font-extrabold text-surface-panel hover:-translate-y-0.5"
             >
               <span aria-hidden="true">＋</span> Créer mon premier cours
             </button>
           </div>
         ) : (
-          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <ul className="border-t border-line">
             {cours.map((c) => (
-              <li key={c.id}>
+              <li key={c.id} className="border-b border-line">
                 <CarteCours cours={c} />
               </li>
             ))}
@@ -190,7 +187,7 @@ export function MesCours() {
 
         {locaux.length > 0 && (
           <section className="mt-10">
-            <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
+            <h2 className="font-display text-lg font-extrabold text-ink-muted">
               Brouillons locaux à importer
             </h2>
             <p className="mt-1 max-w-2xl font-prose text-sm text-ink-muted">
@@ -243,39 +240,43 @@ function CarteCours({ cours }: { cours: CoursResume }) {
   const statut = cours.statut ?? 'brouillon'
   const publie = statut === 'publie'
   return (
-    <div className="group relative flex h-full flex-col rounded-xl border border-line bg-surface-panel p-5 transition-colors hover:border-accent-edge">
-      <Link href={`/prof/cours/${cours.id}`} className="min-w-0 flex-1">
-        <span className="inline-flex items-center gap-1.5 rounded-pill bg-accent-soft px-2.5 py-0.5 font-display text-[11px] font-extrabold text-accent-ink">
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${publie ? 'bg-success' : 'bg-xp'}`}
-            aria-hidden="true"
-          />
-          {STATUT_LABELS[statut] ?? statut}
-          {publie && cours.versionPubliee ? ` · v${cours.versionPubliee}` : ''}
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 py-3">
+      <Link
+        href={`/prof/cours/${cours.id}`}
+        className="flex min-w-0 basis-full items-center gap-4 sm:basis-0 sm:grow"
+      >
+        <Stamp
+          icon={publie ? 'book-open' : 'pencil-simple'}
+          tint={publie ? 'bip-mint' : 'bip-sun'}
+        />
+        <span className="min-w-0">
+          <span className="block font-display text-lg font-extrabold leading-tight text-ink">
+            {cours.titre?.trim() || 'Cours sans titre'}
+          </span>
+          <span className="mt-1 flex flex-wrap items-center gap-x-2 text-sm text-ink-muted">
+            <span className="rounded-pill border-2 border-line px-2 text-xs font-extrabold text-ink">
+              {STATUT_LABELS[statut] ?? statut}
+              {publie && cours.versionPubliee ? ` · v${cours.versionPubliee}` : ''}
+            </span>
+            <span>
+              {[cours.niveauCode, cours.matiereCode].filter(Boolean).join(' · ')}
+              {cours.updatedAt ? ` · modifié le ${dateCourte(cours.updatedAt)}` : ''}
+            </span>
+          </span>
         </span>
-        <p className="mt-2 font-display text-lg font-extrabold text-ink">
-          {cours.titre?.trim() || 'Cours sans titre'}
-        </p>
-        <p className="mt-1 font-prose text-sm text-ink-muted">
-          {[cours.niveauCode, cours.matiereCode].filter(Boolean).join(' · ')}
-          {cours.updatedAt ? ` · modifié le ${dateCourte(cours.updatedAt)}` : ''}
-        </p>
       </Link>
-      <div className="mt-4 flex items-center justify-between">
-        <Link
-          href={`/prof/cours/${cours.id}`}
-          className="inline-flex items-center gap-1.5 font-display text-sm font-extrabold text-accent-ink"
-        >
-          Continuer <Icon name="arrow-right" size={14} aria-hidden="true" />
-        </Link>
+      <div className="flex items-center gap-3 pl-14 sm:pl-0">
         {publie && (
           <Link
             href={`/cours/${cours.id}`}
-            className="font-display text-sm font-bold text-ink-muted hover:text-ink"
+            className="rounded-sm text-sm font-extrabold text-ink-muted hover:text-ink"
           >
             Voir côté élève
           </Link>
         )}
+        <Link href={`/prof/cours/${cours.id}`} className="bip-action text-sm">
+          Continuer <Icon name="arrow-right" size={14} aria-hidden="true" />
+        </Link>
       </div>
     </div>
   )

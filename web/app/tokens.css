@@ -145,8 +145,8 @@
 
 @theme {
   /* -- Fonts ---------------------------------------------------------------- */
-  --font-display: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
-  --font-prose: 'Nunito Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', ui-rounded, system-ui, sans-serif;
+  --font-prose: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
 
   /* -- Type scale ----------------------------------------------------------- */
   /* Sizes rounded to the nearest half-rem for legibility; line-heights paired */
@@ -198,66 +198,82 @@
      overshoots: it was tried on the rewards and turned down (MOTION.md). */
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 
+  /* -- Bip tints ------------------------------------------------------------ */
+  /* Printed grounds of cards, stamps and illustrations (ADR 0052). The same in both themes,
+     always with on-tint text. */
+  --color-on-tint: #221f1b;
+  --color-paper: #fffdf5;
+  --color-sun: #ffd33e;
+  --color-mint: #9ae3bf;
+  --color-rose: #ffbcb6;
+  --color-sky: #a5dcf6;
+  --color-apricot: #ffb879;
+  --color-lemon: #f0f0b0;
+  --color-spark: #f34b1b;
+
+  /* -- Hard offset shadow --------------------------------------------------- */
+  --shadow-pop: 0 0.22rem 0 var(--color-ink);
+
   /* -- Surfaces ------------------------------------------------------------ */
-  --color-surface-page: #0a1310;
-  --color-surface-panel: #0e1a16;
-  --color-surface-raised: #14271d;
+  --color-surface-page: #161614;
+  --color-surface-panel: #1a1b18;
+  --color-surface-raised: #22231f;
 
   /* -- Text ---------------------------------------------------------------- */
-  --color-ink: #eafff3;
-  --color-ink-muted: #85a093;
+  --color-ink: #fffdf5;
+  --color-ink-muted: #c9c6bc;
 
   /* -- Border -------------------------------------------------------------- */
-  --color-line: #1a2a22;
+  --color-line: #45453d;
 
   /* -- Accent / brand ------------------------------------------------------ */
-  --color-accent: #17c26b;
-  --color-accent-hi: #3ce088;
-  --color-accent-edge: #0b7a43;
-  --color-accent-soft: #14271d;
-  --color-accent-ink: #86f0b1;
+  --color-accent: #fffdf5;
+  --color-accent-hi: #e4e1d6;
+  --color-accent-edge: #8f8c83;
+  --color-accent-soft: #4a4128;
+  --color-accent-ink: #fffdf5;
 
   /* -- Semantic states ----------------------------------------------------- */
   /* success and accent are both green — intentional: correct = brand signal.
      Kept as separate tokens so either can move without the other. */
-  --color-success: #17c26b;
-  --color-danger: #e86060;
-  --color-warning: #f0a83a;
-  --color-info: #4bb4ff;
+  --color-success: #9ae3bf;
+  --color-danger: #ff9d94;
+  --color-warning: #ffb879;
+  --color-info: #a5dcf6;
   /* Violet — the "example / worked" callout family (#209). Distinct from note
      (info blue) and definition (accent green) so the five callout kinds read
      apart at a glance. */
-  --color-concept: #b99bff;
+  --color-concept: #c8aaff;
 
   /* -- Feedback ------------------------------------------------------------ */
   /* wrong-answer state only. Not danger: a wrong answer is a normal step
      in learning, not an error or a destructive action. */
-  --color-feedback-incorrect: #f0a83a;
-  --color-feedback-incorrect-edge: #b5730a;
+  --color-feedback-incorrect: #ffb879;
+  --color-feedback-incorrect-edge: #e08a45;
 
   /* -- Result sheet surfaces ----------------------------------------------- */
   /* Dark: aliases accent-soft (#14271d) — same desaturated green surface.
      Light: set in [data-theme='light'] override below. */
-  --color-surface-result-correct: #14271d;
+  --color-surface-result-correct: #1f3a2d;
   /* Dark amber surface — new value, no existing token to alias.
      #2e2410 verified AA contrast against feedback-incorrect (#f0a83a): ≥ 4.5:1. */
-  --color-surface-result-incorrect: #2e2410;
+  --color-surface-result-incorrect: #43301f;
 
   /* -- Gamification -------------------------------------------------------- */
-  --color-xp: #ffcf3f;
-  --color-streak: #ff9600;
+  --color-xp: #ffd33e;
+  --color-streak: #ffb879;
 
   /* -- Chart categories ---------------------------------------------------- */
   /* One colour per category of a statistical chart (#216), in this order. They
      carry no meaning — never use them for state. A category is always named in
      text too, so colour is never the only way to read a chart.
      Contrast on panel and page: ≥ 3 : 1 (verified by check-contrast.mjs). */
-  --color-chart-1: #17c26b;
-  --color-chart-2: #4bb4ff;
-  --color-chart-3: #f0a83a;
-  --color-chart-4: #b99bff;
-  --color-chart-5: #ff7aa8;
-  --color-chart-6: #c9d4ce;
+  --color-chart-1: #6fd3a4;
+  --color-chart-2: #7cc8f0;
+  --color-chart-3: #ffd33e;
+  --color-chart-4: #c8aaff;
+  --color-chart-5: #ff9fb8;
+  --color-chart-6: #c9c6bc;
 
   /* -- Scratch block categories -------------------------------------------- */
   /* Programmes drawn as Scratch blocks (#217) — not in the mockups. Scratch 3's
@@ -292,9 +308,9 @@
      volume reads without hidden edges. Edges are drawn in ink, ≥ 3 : 1 on every
      face (graphics, verified by check-contrast.mjs), so the values flip with
      the theme: dark green-greys here, light ones in the light theme. */
-  --color-cube-top: #4f7562;
-  --color-cube-front: #33503f;
-  --color-cube-side: #1f3329;
+  --color-cube-top: #7d6c2c;
+  --color-cube-front: #584b1c;
+  --color-cube-side: #383011;
 
   /* -- Maths tones --------------------------------------------------------- */
   /* Meaningful colour in maths content (#382, ADR 0037): the same object wears
@@ -310,10 +326,10 @@
   --color-tone-2: #ff9600;
   --color-tone-3: #ff4f86;
   --color-tone-4: #34e3cf;
-  --color-tone-1-soft: #193640;
-  --color-tone-2-soft: #393012;
-  --color-tone-3-soft: #39242a;
-  --color-tone-4-soft: #153e37;
+  --color-tone-1-soft: #1f3947;
+  --color-tone-2-soft: #423616;
+  --color-tone-3-soft: #452c33;
+  --color-tone-4-soft: #1a423a;
 
   /* -- Curve colours -------------------------------------------------------- */
   /* One colour per expression of the graphing calculator (ADR 0049 (#417)): the
@@ -403,67 +419,67 @@
 [data-theme='light'] {
   color-scheme: light;
 
-  --color-surface-page: #eaf7ef;
-  --color-surface-panel: #ffffff;
-  --color-surface-raised: #ffffff;
+  --color-surface-page: #fffdf5;
+  --color-surface-panel: #fffdf5;
+  --color-surface-raised: #f8f4e9;
 
-  --color-ink: #10241a;
-  --color-ink-muted: #5c7568;
+  --color-ink: #221f1b;
+  --color-ink-muted: #615e53;
 
-  --color-line: #dfeae3;
+  --color-line: #d5d1c5;
 
   /* Accent darkened vs mockup (#12b76a) to clear 3 : 1 on white.
      Contrast on #ffffff: 3.62 : 1 | on #eaf7ef: 3.28 : 1. */
-  --color-accent: #0d9a5a;
-  --color-accent-hi: #17c26b;
-  --color-accent-edge: #0a7a45;
-  --color-accent-soft: #d9f3e8;
-  --color-accent-ink: #0a7a45;
+  --color-accent: #221f1b;
+  --color-accent-hi: #4a443c;
+  --color-accent-edge: #221f1b;
+  --color-accent-soft: #fff0b0;
+  --color-accent-ink: #221f1b;
 
   /* success follows accent in the light theme */
-  --color-success: #0d9a5a;
-  --color-danger: #c93535;
+  --color-success: #17704a;
+  --color-danger: #b3261e;
   /* warning/feedback-incorrect: amber on white cannot clear 3 : 1 at full
      brightness (#f0a83a = 2.03 : 1). Darkened to a legible gold.
      Contrast on #ffffff: ≥ 3.5 : 1. */
-  --color-warning: #b87a00;
-  --color-info: #1a80d4;
+  --color-warning: #8f5300;
+  --color-info: #12609e;
   /* Violet darkened vs dark-theme (#b99bff) to clear contrast on white (#209). */
   --color-concept: #6b40cc;
 
-  --color-feedback-incorrect: #b87a00;
-  --color-feedback-incorrect-edge: #7a4f00;
+  --color-feedback-incorrect: #a04a00;
+  --color-feedback-incorrect-edge: #6e3300;
 
   /* xp: #c49000 was 2.86 : 1 on white. Darkened to clear 3 : 1. */
-  --color-xp: #b88000;
-  --color-streak: #d97000;
+  --color-xp: #8a6100;
+  --color-streak: #b4530a;
 
   /* Result sheet — light theme values from mockup */
-  --color-surface-result-correct: #d7f7e4;
-  --color-surface-result-incorrect: #fdeccc;
+  --color-surface-result-correct: #d3f3e2;
+  --color-surface-result-incorrect: #ffe4d1;
 
   /* Chart categories, darkened to clear 3 : 1 on white and on the page. */
-  --color-chart-1: #0d9a5a;
-  --color-chart-2: #1a80d4;
-  --color-chart-3: #b87a00;
+  --color-chart-1: #17845a;
+  --color-chart-2: #1670b8;
+  --color-chart-3: #a86b00;
   --color-chart-4: #6b40cc;
   --color-chart-5: #c2185b;
-  --color-chart-6: #6b7a72;
+  --color-chart-6: #6d685c;
 
   /* Cube faces: light, so the dark ink edges clear 3 : 1. */
-  --color-cube-top: #f4fbf7;
-  --color-cube-front: #bddbc9;
-  --color-cube-side: #8bb39d;
+  --color-cube-top: #fffae0;
+  --color-cube-front: #ffd33e;
+  --color-cube-side: #d99f0b;
 
   /* Maths tones, darkened to clear 4.5 : 1 on white and on the page. */
   --color-tone-1: #1670c0;
   --color-tone-2: #a35f00;
   --color-tone-3: #9c2a78;
   --color-tone-4: #0e6e46;
-  --color-tone-1-soft: #deebf6;
-  --color-tone-2-soft: #f2e9db;
-  --color-tone-3-soft: #f1e1ec;
-  --color-tone-4-soft: #ddebe5;
+  --color-tone-1-soft: #deeef8;
+  --color-tone-2-soft: #f5ead6;
+  --color-tone-3-soft: #f5e2ec;
+  --color-tone-4-soft: #ddeee2;
 
   /* Curve colours: tones 1-4 and the light violet and brick red. */
   --color-courbe-1: #1670c0;
@@ -479,55 +495,55 @@
   :root:not([data-theme]) {
     color-scheme: light;
 
-    --color-surface-page: #eaf7ef;
-    --color-surface-panel: #ffffff;
-    --color-surface-raised: #ffffff;
+    --color-surface-page: #fffdf5;
+    --color-surface-panel: #fffdf5;
+    --color-surface-raised: #f8f4e9;
 
-    --color-ink: #10241a;
-    --color-ink-muted: #5c7568;
+    --color-ink: #221f1b;
+    --color-ink-muted: #615e53;
 
-    --color-line: #dfeae3;
+    --color-line: #d5d1c5;
 
-    --color-accent: #0d9a5a;
-    --color-accent-hi: #17c26b;
-    --color-accent-edge: #0a7a45;
-    --color-accent-soft: #d9f3e8;
-    --color-accent-ink: #0a7a45;
+    --color-accent: #221f1b;
+    --color-accent-hi: #4a443c;
+    --color-accent-edge: #221f1b;
+    --color-accent-soft: #fff0b0;
+    --color-accent-ink: #221f1b;
 
-    --color-success: #0d9a5a;
-    --color-danger: #c93535;
-    --color-warning: #b87a00;
-    --color-info: #1a80d4;
+    --color-success: #17704a;
+    --color-danger: #b3261e;
+    --color-warning: #8f5300;
+    --color-info: #12609e;
     --color-concept: #6b40cc;
 
-    --color-feedback-incorrect: #b87a00;
-    --color-feedback-incorrect-edge: #7a4f00;
+    --color-feedback-incorrect: #a04a00;
+    --color-feedback-incorrect-edge: #6e3300;
 
-    --color-xp: #b88000;
-    --color-streak: #d97000;
+    --color-xp: #8a6100;
+    --color-streak: #b4530a;
 
-    --color-surface-result-correct: #d7f7e4;
-    --color-surface-result-incorrect: #fdeccc;
+    --color-surface-result-correct: #d3f3e2;
+    --color-surface-result-incorrect: #ffe4d1;
 
-    --color-chart-1: #0d9a5a;
-    --color-chart-2: #1a80d4;
-    --color-chart-3: #b87a00;
+    --color-chart-1: #17845a;
+    --color-chart-2: #1670b8;
+    --color-chart-3: #a86b00;
     --color-chart-4: #6b40cc;
     --color-chart-5: #c2185b;
-    --color-chart-6: #6b7a72;
+    --color-chart-6: #6d685c;
 
-    --color-cube-top: #f4fbf7;
-    --color-cube-front: #bddbc9;
-    --color-cube-side: #8bb39d;
+    --color-cube-top: #fffae0;
+    --color-cube-front: #ffd33e;
+    --color-cube-side: #d99f0b;
 
     --color-tone-1: #1670c0;
     --color-tone-2: #a35f00;
     --color-tone-3: #9c2a78;
     --color-tone-4: #0e6e46;
-    --color-tone-1-soft: #deebf6;
-    --color-tone-2-soft: #f2e9db;
-    --color-tone-3-soft: #f1e1ec;
-    --color-tone-4-soft: #ddebe5;
+    --color-tone-1-soft: #deeef8;
+    --color-tone-2-soft: #f5ead6;
+    --color-tone-3-soft: #f5e2ec;
+    --color-tone-4-soft: #ddeee2;
 
     --color-courbe-1: #1670c0;
     --color-courbe-2: #a35f00;
@@ -555,5 +571,74 @@
     transition-duration: 1ms !important;
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
+  }
+}
+
+/* Bip (ADR 0052): the whole application. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/BricolageGrotesque.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  --bip-ink: var(--color-on-tint);
+  --bip-paper: var(--color-paper);
+  --bip-sun: var(--color-sun);
+  --bip-mint: var(--color-mint);
+  --bip-rose: var(--color-rose);
+  --bip-sky: var(--color-sky);
+  --bip-apricot: var(--color-apricot);
+  --bip-spark: var(--color-spark);
+  --bip-outline: 2px solid currentColor;
+  --bip-radius: 1.25rem;
+  --bip-shadow: 0 0.22rem 0 currentColor;
+  --bip-display: clamp(2rem, 4vw, 3rem);
+  --bip-title: clamp(1.5rem, 3vw, 2.125rem);
+  --bip-heading: clamp(1.35rem, 2.4vw, 1.6875rem);
+  --bip-width: 68rem;
+}
+.bip-display,
+.bip-title,
+.bip-heading,
+.bip-label,
+.bip-logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+.bip-chapter {
+  --color-surface-raised: #f3efe3;
+  --bip-grid: color-mix(in srgb, var(--color-line) 56%, transparent);
+  --bip-ticket-shadow: 0.1rem 0.3rem 0.7rem #281c131c;
+  --bip-stage-width: 54rem;
+  --bip-question-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+[data-theme='dark'] .bip-chapter {
+  --color-surface-raised: #353630;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .bip-chapter {
+    --color-surface-raised: #353630;
+  }
+}
+.bip-question {
+  font-family: Georgia, serif;
+}
+.bip-ticket {
+  font-family: ui-monospace, monospace;
+}
+
+/* Display headings everywhere: the Bip grotesque, set tight. */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+    text-wrap: balance;
   }
 }

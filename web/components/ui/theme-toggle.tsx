@@ -31,7 +31,7 @@ export function ThemeToggle() {
     <button
       onClick={toggle}
       aria-label={`Thème : ${THEME_LABELS[theme]}. Cliquer pour changer.`}
-      className="inline-flex items-center gap-2 font-prose text-sm font-semibold text-ink-muted border border-line rounded-pill px-4 py-2 hover:text-ink hover:border-accent transition-colors"
+      className="inline-flex items-center gap-2 font-prose text-sm font-semibold text-ink-muted border border-line rounded-pill px-4 py-2 hover:text-ink hover:border-ink transition-colors"
       style={{ transitionDuration: 'var(--duration-base)' }}
     >
       <Icon name={ICONS[theme]} size={16} aria-hidden="true" />

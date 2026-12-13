@@ -4,8 +4,10 @@ import { redirect } from 'next/navigation'
 import type { ReactNode } from 'react'
 
 import { CompteInfoSchema } from '@brio/api-client'
+import { AppTopBar } from '@/components/app-top-bar'
 import { LogoutButton } from '@/components/logout-button'
 import { RoleBadge } from '@/components/role-badge'
+import { ShellProvider } from '@/components/shell-context'
 import { Icon } from '@/components/ui/icon'
 import { apiBaseUrl } from '@/lib/api-base-url'
 
@@ -28,30 +30,28 @@ export default async function AdminLayout({ children }: { children: ReactNode })
   if (moi.role !== 'admin_brio') redirect('/')
 
   return (
-    <div className="min-h-screen bg-surface-page">
-      <div className="border-b border-line bg-surface-panel">
-        <div className="mx-auto flex h-12 max-w-4xl items-center justify-between gap-3 px-4">
-          <Link
-            href="/admin/communaute"
-            className="rounded-sm font-display text-2xl font-black tracking-tight text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel"
-            aria-label="brio — administration"
-          >
-            br<span className="text-accent">io</span>
-          </Link>
-          <div className="flex items-center gap-3">
-            <RoleBadge role={moi.role} />
-            <Link
-              href="/"
-              className="flex items-center gap-2 rounded-md px-2 py-1.5 font-display text-sm font-bold text-ink-muted transition-colors duration-[var(--duration-fast)] hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-panel sm:px-3"
-            >
-              <Icon name="compass" size={20} />
-              <span className="sr-only sm:not-sr-only">Voir le catalogue</span>
-            </Link>
-            <LogoutButton />
-          </div>
-        </div>
+    <ShellProvider>
+      <div className="bip-shell min-h-screen bg-surface-page">
+        <AppTopBar
+          sections={[]}
+          homeHref="/admin/communaute"
+          homeLabel="brio — administration"
+          actions={
+            <>
+              <RoleBadge role={moi.role} />
+              <Link
+                href="/"
+                className="flex items-center gap-2 rounded-pill px-2 py-1.5 text-sm font-extrabold text-ink-muted hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page"
+              >
+                <Icon name="compass" size={20} />
+                <span className="sr-only sm:not-sr-only">Voir le catalogue</span>
+              </Link>
+              <LogoutButton />
+            </>
+          }
+        />
+        {children}
       </div>
-      {children}
-    </div>
+    </ShellProvider>
   )
 }

@@ -58,7 +58,7 @@ export function CompetencesPicker({ competences, selection, onChange, onFocus }:
 
   return (
     <div className="mt-4 border-t border-accent-edge/40 pt-3">
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+      <p className="mb-2 font-display text-lg font-extrabold text-accent-ink">
         Compétences du référentiel
       </p>
 

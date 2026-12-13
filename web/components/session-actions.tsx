@@ -18,7 +18,7 @@ import { RoleBadge } from '@/components/role-badge'
  * and renders nothing until it knows — never a button for a session, nor a link
  * for a role, that we have not confirmed.
  */
-export function SessionActions() {
+export function SessionActions({ compact = false }: { compact?: boolean }) {
   const [compte, setCompte] = useState<CompteInfo | null>(null)
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export function SessionActions() {
       <RoleBadge role={compte.role} />
       {compte.role === 'enseignant' && <EspaceEnseignantLink />}
       {compte.role === 'admin_brio' && <ConsoleModerationLink />}
-      <LogoutButton labelFrom="lg" />
+      <LogoutButton labelFrom={compact ? 'never' : 'lg'} />
     </>
   )
 }

@@ -203,7 +203,7 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
           />
           <select
             aria-label="Niveau de titre"
-            className="shrink-0 rounded-md border border-line bg-surface-panel px-2 py-1 font-display text-xs font-bold text-ink-muted focus:outline-none"
+            className="shrink-0 rounded-pill border-2 border-ink px-2 py-1 font-display text-xs font-bold text-ink-muted focus:outline-none"
             value={level}
             onChange={(e) => onModifier({ level: Number(e.target.value) })}
           >
@@ -229,7 +229,7 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
 
     case 'formula':
       return (
-        <div className="rounded-lg border border-line bg-surface-panel px-4 py-3">
+        <div className="rounded-xl border-2 border-line bg-surface-panel px-4 py-3">
           <ChampFormule
             value={(bloc.latex as string) ?? ''}
             onChange={(v) => onModifier({ latex: v })}
@@ -248,7 +248,7 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
         <div className="rounded-lg border border-accent bg-accent-soft p-4">
           <div className="mb-1.5 flex items-center justify-between gap-2">
             <input
-              className={`${inline} font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink`}
+              className={`${inline} font-display text-lg font-extrabold text-accent-ink`}
               value={(bloc.title as string) ?? ''}
               onChange={(e) => onModifier({ title: e.target.value })}
               onFocus={onFocusBloc}
@@ -286,7 +286,7 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
       return (
         <div className="rounded-lg border border-accent bg-accent-soft p-4">
           <input
-            className={`${inline} mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink`}
+            className={`${inline} mb-2 font-display text-lg font-extrabold text-accent-ink`}
             value={(bloc.title as string) ?? ''}
             onChange={(e) => onModifier({ title: e.target.value })}
             onFocus={onFocusBloc}
@@ -309,9 +309,9 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
       const majE = (i: number, patch: Partial<Etape>) =>
         maj(etapes.map((e, j) => (j === i ? { ...e, ...patch } : e)))
       return (
-        <div className="rounded-lg border border-line bg-surface-panel p-4">
+        <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
           <input
-            className={`${inline} mb-3 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted`}
+            className={`${inline} mb-3 font-display text-lg font-extrabold text-ink-muted`}
             value={(bloc.title as string) ?? ''}
             onChange={(e) => onModifier({ title: e.target.value })}
             onFocus={onFocusBloc}
@@ -444,11 +444,9 @@ function TableEditeur({ bloc, onModifier, onFocusBloc }: Props) {
     maj({ headers: avecEntetes ? null : Array.from({ length: nbColonnes }, () => '') })
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
       <div className="mb-2 flex items-center justify-between gap-2">
-        <span className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-          Tableau
-        </span>
+        <span className="font-display text-lg font-extrabold text-ink-muted">Tableau</span>
         <label className="flex shrink-0 items-center gap-1.5 font-prose text-xs text-ink-muted">
           <input
             type="checkbox"
@@ -568,7 +566,7 @@ function ProbabilityBlockEditor({ bloc, onModifier, onFocusBloc }: Props) {
   const experiment = PROBABILITY_EXPERIMENT_IDS.find((id) => id === bloc.experiment) ?? ''
 
   return (
-    <div className="flex flex-col gap-3 rounded-lg border border-line bg-surface-panel p-4">
+    <div className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4">
       <label className="flex flex-col gap-1">
         <span className="font-display text-sm font-bold text-ink">Expérience de départ</span>
         <select
@@ -625,11 +623,9 @@ function ReferenceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   }
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
       <div className="mb-3 flex items-center justify-between gap-2">
-        <span className="font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-          Référence
-        </span>
+        <span className="font-display text-lg font-extrabold text-ink-muted">Référence</span>
         <div className="flex rounded-md border border-line bg-surface-page p-0.5">
           {(['external', 'internal'] as const).map((s) => (
             <button
@@ -809,8 +805,8 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   // « Sur feuille » : auto-évalué côté élève ; le corrigé lui est montré (`$defs/paperFields`).
   if (exerciseType === 'paper') {
     return (
-      <div className="rounded-lg border border-line bg-surface-panel p-4">
-        <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+      <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
+        <p className="mb-2 font-display text-lg font-extrabold text-ink-muted">
           {EXERCICE_LABELS.paper}
         </p>
         <ZoneAuto
@@ -847,8 +843,8 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
 
   // Types auto-corrigés : énoncé partagé, champs du type, puis explication facultative.
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
-      <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
+      <p className="mb-2 font-display text-lg font-extrabold text-ink-muted">
         {EXERCICE_LABELS[exerciseType] ?? 'Exercice'}
       </p>
       <ZoneAuto

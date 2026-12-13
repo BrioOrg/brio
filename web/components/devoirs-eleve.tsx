@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { listerMesDevoirs, type DevoirEleveVue } from '@brio/api-client'
 
 import { DeposerCopie } from '@/components/deposer-copie'
+import { Stamp } from '@/components/ui/row-link'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { formatEcheance } from '@/lib/echeance'
 import { lienDevoir } from '@/lib/lien-devoir'
@@ -73,9 +74,7 @@ export function DevoirsEleve({
 
       {aFaire.length > 0 && (
         <section>
-          <h2 className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-            À faire
-          </h2>
+          <h2 className="bip-heading mb-3 text-ink">À faire</h2>
           <ul className="flex flex-col gap-3">{aFaire.map((d) => carte(d, true))}</ul>
         </section>
       )}
@@ -90,9 +89,7 @@ export function DevoirsEleve({
 
       {termines.length > 0 && (
         <section className={aFaire.length > 0 || emplacement ? 'mt-6' : undefined}>
-          <h2 className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
-            Terminés
-          </h2>
+          <h2 className="bip-heading mb-3 text-ink">Terminés</h2>
           <ul className="flex flex-col gap-3">{termines.map((d) => carte(d, false))}</ul>
         </section>
       )}
@@ -112,13 +109,14 @@ function CarteDevoir({
 }) {
   return (
     <li
-      className={`rounded-2xl border bg-surface-panel p-4 ${
-        aFaire ? 'border-accent' : 'border-line'
+      className={`rounded-xl border-2 bg-surface-panel p-4 ${
+        aFaire ? 'border-ink' : 'border-line'
       }`}
     >
       <div className="flex items-center gap-3">
+        <Stamp icon={aFaire ? 'pencil-simple' : 'check'} tint={aFaire ? 'bip-rose' : 'bip-mint'} />
         <div className="min-w-0 flex-1">
-          <div className="truncate font-display text-base font-extrabold text-ink">
+          <div className="truncate font-display text-lg font-extrabold text-ink">
             {devoir.titre}
           </div>
           <div className="mt-0.5 text-xs text-ink-muted">
@@ -126,7 +124,7 @@ function CarteDevoir({
             {formatEcheance(devoir.echeanceAt)}
           </div>
         </div>
-        <span className="shrink-0 rounded-pill bg-accent-soft px-2.5 py-0.5 font-display text-[11px] font-extrabold text-accent-ink">
+        <span className="shrink-0 rounded-pill bg-sun px-3 py-1 text-xs font-extrabold text-on-tint">
           {devoir.corrige ? 'Corrigé' : (STATUT_LABEL[devoir.statutRendu] ?? devoir.statutRendu)}
         </span>
       </div>

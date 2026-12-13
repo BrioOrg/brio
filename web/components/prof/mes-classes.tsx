@@ -1,6 +1,5 @@
 'use client'
 
-import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useState } from 'react'
 
@@ -16,7 +15,8 @@ import {
 } from '@brio/api-client'
 
 import { Button } from '@/components/ui/button'
-import { Icon } from '@/components/ui/icon'
+import { ProfHead } from '@/components/prof/prof-head'
+import { RowLink, tintAt } from '@/components/ui/row-link'
 import { SelectInput } from '@/components/ui/select-input'
 import { TextInput } from '@/components/ui/text-input'
 import { getCatalogue, type Catalogue } from '@/lib/api'
@@ -66,16 +66,18 @@ export function MesClasses() {
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
-        <h1 className="min-w-0 flex-1 font-display text-lg font-extrabold text-ink">Mes classes</h1>
-        {donnees && donnees.classes.length > 0 && !creation && (
-          <Button size="sm" onClick={() => setCreation(true)}>
-            <span aria-hidden="true">＋</span> Nouvelle classe
-          </Button>
-        )}
-      </header>
+      <ProfHead
+        title="Mes classes"
+        action={
+          donnees && donnees.classes.length > 0 && !creation ? (
+            <Button onClick={() => setCreation(true)}>
+              <span aria-hidden="true">＋</span> Nouvelle classe
+            </Button>
+          ) : undefined
+        }
+      />
 
-      <main className="mx-auto flex max-w-4xl flex-col gap-8 px-4 py-6">
+      <main className="bip-width py-6">
         {erreur && (
           <p
             role="alert"
@@ -116,31 +118,19 @@ export function MesClasses() {
             if (classes.length === 0) return null
             return (
               <section key={etab.id} aria-label={etab.nom}>
-                <h2 className="mb-2 font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
+                <h2 className="mb-2 font-display text-lg font-extrabold text-ink-muted">
                   {etab.nom}
                 </h2>
-                <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  {classes.map((c) => (
-                    <li key={c.id}>
-                      <Link
+                <ul className="border-t border-line">
+                  {classes.map((c, i) => (
+                    <li key={c.id} className="border-b border-line">
+                      <RowLink
                         href={`/prof/classes/${c.id}`}
-                        className="flex h-full items-center gap-3 rounded-xl border border-line bg-surface-panel p-5 transition-colors hover:border-accent-edge"
-                      >
-                        <span className="min-w-0 flex-1">
-                          <span className="block font-display text-lg font-extrabold text-ink">
-                            {c.libelle}
-                          </span>
-                          <span className="mt-1 block font-prose text-sm text-ink-muted">
-                            {c.niveauCode} · {c.anneeScolaire}
-                          </span>
-                        </span>
-                        <Icon
-                          name="arrow-right"
-                          size={16}
-                          className="shrink-0 text-ink-muted"
-                          aria-hidden="true"
-                        />
-                      </Link>
+                        icon="chalkboard"
+                        tint={tintAt(i)}
+                        title={c.libelle}
+                        detail={`${c.niveauCode} · ${c.anneeScolaire}`}
+                      />
                     </li>
                   ))}
                 </ul>
@@ -204,7 +194,7 @@ function NouvelleClasse({
       onSubmit={soumettre}
       noValidate
       aria-label="Nouvelle classe"
-      className="flex flex-col gap-4 rounded-xl border border-line bg-surface-panel p-6"
+      className="flex flex-col gap-4 rounded-xl border-2 border-line bg-surface-panel p-6"
     >
       <h2 className="font-display text-lg font-extrabold text-ink">Nouvelle classe</h2>
 
@@ -306,11 +296,9 @@ function MesEtablissements({
   return (
     <section
       aria-label="Mes établissements"
-      className="rounded-xl border border-line bg-surface-panel p-6"
+      className="rounded-xl border-2 border-line bg-surface-panel p-6"
     >
-      <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-ink-muted">
-        Mes établissements
-      </h2>
+      <h2 className="font-display text-lg font-extrabold text-ink-muted">Mes établissements</h2>
       {miens.length === 0 ? (
         <p className="mt-2 font-prose text-sm text-ink-muted">
           Aucun établissement pour l’instant.

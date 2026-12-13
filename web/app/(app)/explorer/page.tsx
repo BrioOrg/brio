@@ -1,8 +1,9 @@
 import { cookies } from 'next/headers'
 import type { Metadata } from 'next'
 import { getCatalogue, getNiveauDeLEleve } from '@/lib/api'
-import { CarteLien, Fleche, TITRE_DE_BLOC } from '@/components/carte-lien'
-import { SiteHeader } from '@/components/site-header'
+import Link from 'next/link'
+import { BipFeature, BipLevel } from '@/components/ui/bip'
+import { Icon } from '@/components/ui/icon'
 import { EmptyState } from '@/components/ui/empty-state'
 
 export const metadata: Metadata = {
@@ -26,160 +27,119 @@ export default async function ExplorerPage() {
   const niveaux = monNiveau ? [monNiveau, ...catalogue.filter((n) => n !== monNiveau)] : catalogue
 
   return (
-    <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <SiteHeader crumbs={[{ label: 'Explorer' }]} />
+    <main className="bip-main bip-width flex flex-col gap-7 pt-7 pb-12 md:pt-10">
+      <div>
+        <h1 className="bip-display">Explorer</h1>
+        <p className="mt-2 text-ink-muted">Cours et exercices du collège</p>
+      </div>
 
-      <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14">
-        <div className="max-w-2xl">
-          <p className="font-display text-sm font-extrabold uppercase tracking-widest text-accent">
-            Explorer
-          </p>
-          <h1
-            className="mt-2 font-display font-black leading-[1.05] tracking-tight text-ink"
-            style={{ fontSize: 'var(--text-display)' }}
-          >
-            Apprends, progresse, réussis.
-          </h1>
-          <p className="mt-3 font-prose text-base text-ink-muted">
-            Choisis un niveau pour retrouver ses matières et ses chapitres.
-          </p>
-        </div>
-
-        <section className="mt-10" aria-labelledby="niveaux-heading">
-          <h2 id="niveaux-heading" className={TITRE_DE_BLOC}>
-            Les niveaux
-          </h2>
-
-          {niveaux.length === 0 ? (
-            <EmptyState
-              icon="book-open"
-              title="Le catalogue arrive bientôt"
-              description="Les niveaux et leurs matières apparaîtront ici dès qu'ils seront disponibles."
+      {monNiveau && monNiveau.matieres.length > 0 && (
+        <section aria-label="Les matières de ton niveau" className="grid gap-4">
+          {monNiveau.matieres.map(({ matiereCode, matiereLibelle, chapitres }) => (
+            <BipFeature
+              key={matiereCode}
+              href={`/${monNiveau.niveauCode}/${matiereCode}`}
+              title={
+                <>
+                  {matiereLibelle}{' '}
+                  <BipLevel code={monNiveau.niveauCode} label={monNiveau.niveauLibelle} />
+                </>
+              }
+              detail={`${chapitres.length} chapitre${chapitres.length > 1 ? 's' : ''} à découvrir`}
+              character={matiereCode === 'mathematiques' ? 'calc' : 'book'}
+              action="Voir les chapitres"
             />
-          ) : (
-            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-              {niveaux.map((niveau) => {
-                const estLeMien = niveau === monNiveau
-                return (
-                  <li key={niveau.niveauCode}>
-                    <CarteLien href={`/${niveau.niveauCode}`} enAvant={estLeMien}>
-                      <span className="flex flex-col items-start gap-2">
-                        {estLeMien && (
-                          <span className="rounded-sm bg-accent-soft px-2 py-0.5 font-display text-xs font-extrabold text-accent">
-                            Ton niveau
-                          </span>
-                        )}
-                        <span className="font-display text-2xl font-black tracking-tight text-ink">
-                          {niveau.niveauLibelle}
-                        </span>
-                      </span>
-                      <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                        {niveau.matieres.length} matière{niveau.matieres.length > 1 ? 's' : ''}
-                        <Fleche />
-                      </span>
-                    </CarteLien>
-                  </li>
-                )
-              })}
-            </ul>
-          )}
+          ))}
         </section>
+      )}
 
-        {monNiveau && monNiveau.matieres.length > 0 && (
-          <section className="mt-10" aria-labelledby="matieres-heading">
-            <h2 id="matieres-heading" className={TITRE_DE_BLOC}>
-              Les matières de ton niveau
-            </h2>
-            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-              {monNiveau.matieres.map(({ matiereCode, matiereLibelle, chapitres }) => (
-                <li key={matiereCode}>
-                  <CarteLien href={`/${monNiveau.niveauCode}/${matiereCode}`}>
-                    <span className="font-display text-lg font-extrabold tracking-tight text-ink">
-                      {matiereLibelle}
+      <section aria-label="Les niveaux">
+        <h2 className="bip-heading">Par niveau</h2>
+        {niveaux.length === 0 ? (
+          <EmptyState
+            icon="book-open"
+            title="Le catalogue arrive bientôt"
+            description="Les niveaux et leurs matières apparaîtront ici dès qu'ils seront disponibles."
+          />
+        ) : (
+          <ul className="grid gap-3 sm:grid-cols-3 sm:gap-5">
+            {niveaux.map(({ niveauCode, niveauLibelle, matieres }) => {
+              const current = niveauCode === monNiveau?.niveauCode
+              return (
+                <li key={niveauCode}>
+                  <Link
+                    href={`/${niveauCode}`}
+                    className={`bip-card bip-level flex h-full items-center justify-between gap-2 px-5 py-4 sm:py-6 lg:px-7 ${current ? 'bip-sun' : niveauCode === '3e' ? 'bip-mint' : 'bip-sky'}`}
+                  >
+                    <strong className="bip-heading">
+                      <BipLevel code={niveauCode} label={niveauLibelle} />
+                    </strong>
+                    {current && <span className="font-black">Ton niveau</span>}
+                    <span className="sr-only">
+                      {matieres.length} matière{matieres.length > 1 ? 's' : ''}
                     </span>
-                    <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                      {chapitres.length} chapitre{chapitres.length > 1 ? 's' : ''}
-                      <Fleche />
-                    </span>
-                  </CarteLien>
+                    <Icon name="arrow-right" weight="bold" size={18} className="shrink-0" />
+                  </Link>
                 </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        <section className="mt-10" aria-labelledby="annales-heading">
-          <h2 id="annales-heading" className={TITRE_DE_BLOC}>
-            S&rsquo;entraîner
-          </h2>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            <li>
-              <CarteLien href="/annales">
-                <span className="font-display text-lg font-extrabold tracking-tight text-ink">
-                  Annales
-                </span>
-                <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                  Choisis un sujet
-                  <Fleche />
-                </span>
-              </CarteLien>
-            </li>
+              )
+            })}
           </ul>
-        </section>
+        )}
+      </section>
 
-        <section className="mt-10" aria-labelledby="outils-heading">
-          <h2 id="outils-heading" className={TITRE_DE_BLOC}>
-            Les outils
-          </h2>
-          <p className="-mt-2 mb-4 font-prose text-sm text-ink-muted">
-            Des outils pour essayer, tracer et vérifier par toi-même.
-          </p>
-          <ToolGroup subject="Mathématiques">
-            <ToolCard href="/explorer/calculatrice" title="Calculatrice graphique">
+      <section aria-label="S’entraîner" className="border-b border-line pb-4">
+        <Resource href="/annales" icon="article" title="Annales">
+          Choisis un sujet
+        </Resource>
+      </section>
+      <section aria-labelledby="outils-heading">
+        <h2 id="outils-heading" className="bip-heading">
+          Les outils
+        </h2>
+        <p className="text-ink-muted">Des outils pour essayer, tracer et vérifier par toi-même.</p>
+        <h3 className="bip-label mt-5 mb-2">Mathématiques</h3>
+        <ul aria-label="Mathématiques" className="grid grid-cols-2 gap-3 sm:gap-6">
+          <li className="col-span-2 sm:col-span-1">
+            <Resource href="/explorer/calculatrice" icon="function" title="Calculatrice graphique">
               Trace des courbes et bouge des curseurs pour voir ce qui change.
-            </ToolCard>
-            <ToolCard href="/explorer/probabilites" title="Simulateur de probabilités">
+            </Resource>
+          </li>
+          <li className="col-span-2 sm:col-span-1">
+            <Resource
+              href="/explorer/probabilites"
+              icon="math-operations"
+              title="Simulateur de probabilités"
+            >
               Répète une expérience et compare tes résultats aux probabilités attendues.
-            </ToolCard>
-          </ToolGroup>
-        </section>
-      </main>
-    </div>
+            </Resource>
+          </li>
+        </ul>
+      </section>
+    </main>
   )
 }
 
-function ToolGroup({ subject, children }: { subject: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <h3 className="mb-2 font-display text-lg font-extrabold text-ink">{subject}</h3>
-      <ul aria-label={subject} className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        {children}
-      </ul>
-    </div>
-  )
-}
-
-function ToolCard({
+function Resource({
   href,
+  icon,
   title,
   children,
 }: {
   href: string
+  icon: string
   title: string
   children: React.ReactNode
 }) {
   return (
-    // Long descriptions need the full width of the card on a phone.
-    <li className="col-span-2 sm:col-span-1">
-      <CarteLien href={href}>
-        <span className="font-display text-lg font-extrabold tracking-tight text-ink">{title}</span>
-        <span className="flex items-center justify-between gap-2 font-prose text-sm text-ink-muted">
-          {children}
-          <span className="shrink-0">
-            <Fleche />
-          </span>
-        </span>
-      </CarteLien>
-    </li>
+    <Link href={href} className="bip-row flex h-full items-center gap-4 py-3">
+      <span className="bip-stamp">
+        <Icon name={icon} size={22} />
+      </span>
+      <span className="grid flex-1 gap-1">
+        <strong className="bip-label">{title}</strong>
+        <span className="text-sm text-ink-muted">{children}</span>
+      </span>
+      <Icon name="caret-right" size={18} className="shrink-0" />
+    </Link>
   )
 }

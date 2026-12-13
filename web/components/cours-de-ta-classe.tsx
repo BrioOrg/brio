@@ -1,6 +1,7 @@
 import Link from 'next/link'
 
 import { Icon } from '@/components/ui/icon'
+import { RowLink, tintAt } from '@/components/ui/row-link'
 import type { Catalogue, CoursVisible } from '@/lib/api'
 
 // Paris time, so the date a student reads doesn't depend on where the server runs.
@@ -11,10 +12,9 @@ const DATE_PUBLICATION = new Intl.DateTimeFormat('fr-FR', {
 })
 
 // The title of the full list (« Cours du prof » tab) and of the capped block (« À faire » tab), whose
-// spacing follows its neighbours « À faire » and « Terminés ».
-const TITRE = 'font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted'
-const TITRE_LISTE = `mb-4 ${TITRE}`
-const TITRE_BLOC = `mb-2 ${TITRE}`
+// heading is that of its neighbours « À faire » and « Terminés ».
+const TITRE_LISTE = 'bip-heading mb-3 text-ink'
+const TITRE_BLOC = TITRE_LISTE
 
 /** The subject's label from the catalogue, or null when the catalogue doesn't list it. */
 function libelleMatiere(catalogue: Catalogue, cours: CoursVisible): string | null {
@@ -54,7 +54,7 @@ export function CoursDeTaClasse({
       {voirTous && (
         <Link
           href="/ma-classe/cours"
-          className="mt-3 inline-flex min-h-11 items-center gap-1 font-display text-sm font-extrabold text-accent-ink hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-extrabold text-accent-ink hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         >
           Voir tous les cours du prof
           <Icon name="arrow-right" size={16} aria-hidden="true" />
@@ -105,35 +105,23 @@ function CoursesBySubject({ cours, catalogue }: { cours: CoursVisible[]; catalog
 
 function CourseGrid({ cours, catalogue }: { cours: CoursVisible[]; catalogue?: Catalogue }) {
   return (
-    <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {cours.map((c) => {
+    <ul className="border-t border-line">
+      {cours.map((c, i) => {
         const matiere = catalogue && libelleMatiere(catalogue, c)
-        const details = [matiere, c.enseignant ? `par ${c.enseignant}` : null].filter(Boolean)
+        const details = [
+          matiere,
+          c.enseignant ? `par ${c.enseignant}` : null,
+          `Publié le ${DATE_PUBLICATION.format(new Date(c.publieAt))}`,
+        ].filter(Boolean)
         return (
-          <li key={c.id}>
-            <Link
+          <li key={c.id} className="border-b border-line">
+            <RowLink
               href={`/cours/${c.id}`}
-              className="group flex h-full flex-col justify-between gap-4 rounded-lg border border-line bg-surface-panel p-5 transition-[transform,border-color,box-shadow] duration-[var(--duration-base)] ease-[var(--ease-out)] hover:-translate-y-0.5 hover:border-accent hover:[box-shadow:0_5px_0_var(--color-accent-edge)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page"
-            >
-              <span>
-                <span className="block font-display text-lg font-extrabold tracking-tight text-ink">
-                  {c.titre}
-                </span>
-                {details.length > 0 && (
-                  <span className="mt-1 block font-prose text-sm text-ink-muted">
-                    {details.join(' · ')}
-                  </span>
-                )}
-              </span>
-              <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                Publié le {DATE_PUBLICATION.format(new Date(c.publieAt))}
-                <Icon
-                  name="arrow-right"
-                  size={18}
-                  className="text-ink-muted transition-transform duration-[var(--duration-base)] group-hover:translate-x-1 group-hover:text-accent"
-                />
-              </span>
-            </Link>
+              icon="book-open"
+              tint={tintAt(i + 1)}
+              title={c.titre}
+              detail={details.join(' · ')}
+            />
           </li>
         )
       })}

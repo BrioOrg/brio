@@ -1,4 +1,5 @@
 import 'katex/dist/katex.min.css'
+import { BipAction, BipArt, BipProgress } from '@/components/ui/bip'
 
 import { ThemeToggle } from '@/components/ui/theme-toggle'
 import { OptionRowDemo, ButtonLoadingDemo, ResultSheetDemo } from './kit-interactive'
@@ -214,6 +215,27 @@ export default function DesignPage() {
       </header>
 
       <main className="mx-auto flex max-w-3xl flex-col gap-10 px-6 py-10">
+        <section className="bip scroll-mt-24 rounded-xl p-5 space-y-5" id="bip">
+          <h2 className="bip-display">Bip</h2>
+          <p>Bricolage Grotesque pour les titres, Nunito pour la lecture et les actions.</p>
+          <div className="bip-card bip-sun flex items-center flex-wrap gap-4 p-5">
+            <BipArt name="book" className="w-24" />
+            <div className="space-y-3">
+              <h3 className="bip-title">Reprendre</h3>
+              <BipProgress value={3} max={6} />
+            </div>
+            <BipAction href="/">Accueil</BipAction>
+          </div>
+          <ul className="flex flex-wrap gap-3">
+            {(['pancakes', 'taxi', 'percent', 'calc', 'tomato'] as const).map((name) => (
+              <li key={name}>
+                <span className="bip-stamp">
+                  <BipArt name={name} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
         {/* ── Surfaces ──────────────────────────────────────────────────────── */}
         <Section title="Surfaces">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">

@@ -1,8 +1,8 @@
 import { notFound } from 'next/navigation'
 import { getCatalogue } from '@/lib/api'
-import { SiteHeader } from '@/components/site-header'
+import Link from 'next/link'
+import { Icon } from '@/components/ui/icon'
 import { ChapterAtlas } from '@/components/chapter-atlas'
-import { EmptyState } from '@/components/ui/empty-state'
 
 // Rendered per request: the catalogue changes on re-ingestion or reset, and a page
 // cached at first render would keep serving the old content (#154).
@@ -20,49 +20,25 @@ export default async function MatierePage({
   if (!niveauEntry || !matiereEntry) notFound()
 
   return (
-    <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <SiteHeader
-        crumbs={[
-          { label: 'Explorer', href: '/explorer' },
-          { label: niveauEntry.niveauLibelle, href: `/${niveau}` },
-          { label: matiereEntry.matiereLibelle },
-        ]}
+    <main className="bip-main bip-width pt-5 pb-12 md:pt-8">
+      <nav aria-label="Fil d’ariane" className="flex items-center gap-2 text-sm font-black mb-4">
+        <Link href="/explorer" className="inline-flex items-center gap-2 min-h-11 hover:underline">
+          <Icon name="arrow-left" size={16} />
+          Explorer
+        </Link>
+        <Icon name="caret-right" size={14} className="text-ink-muted" />
+        <Link className="inline-flex items-center min-h-11 hover:underline" href={`/${niveau}`}>
+          {niveauEntry.niveauLibelle}
+        </Link>
+      </nav>
+      <ChapterAtlas
+        key={`${niveau}/${matiere}`}
+        niveau={niveau}
+        niveauLibelle={niveauEntry.niveauLibelle}
+        matiere={matiere}
+        matiereLibelle={matiereEntry.matiereLibelle}
+        chapters={matiereEntry.chapitres}
       />
-
-      <main className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
-        <div>
-          <p className="font-display text-sm font-extrabold uppercase tracking-widest text-accent">
-            {matiereEntry.matiereLibelle} · {niveauEntry.niveauLibelle}
-          </p>
-          <h1 className="mt-2 font-display text-3xl font-black tracking-tight text-ink">
-            Le parcours
-          </h1>
-          <p className="mt-3 font-prose text-base text-ink-muted">
-            Les chapitres dans l&rsquo;ordre conseillé. Avance à ton rythme.
-          </p>
-        </div>
-
-        <section className="mt-10" aria-labelledby="parcours-heading">
-          <h2 id="parcours-heading" className="sr-only">
-            Chapitres
-          </h2>
-
-          {matiereEntry.chapitres.length === 0 ? (
-            <EmptyState
-              icon="book-open"
-              title="Aucun chapitre pour l'instant"
-              description="Les chapitres de cette matière apparaîtront ici dès qu'ils seront publiés."
-            />
-          ) : (
-            <ChapterAtlas
-              niveau={niveau}
-              matiere={matiere}
-              matiereLibelle={matiereEntry.matiereLibelle}
-              chapters={matiereEntry.chapitres}
-            />
-          )}
-        </section>
-      </main>
-    </div>
+    </main>
   )
 }

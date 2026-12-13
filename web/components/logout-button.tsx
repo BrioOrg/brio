@@ -15,7 +15,7 @@ import { Icon } from '@/components/ui/icon'
  * `labelFrom` is the breakpoint from which the label shows next to the icon; the
  * student header, which also carries the section links, only has room from lg.
  */
-export function LogoutButton({ labelFrom = 'sm' }: { labelFrom?: 'sm' | 'lg' }) {
+export function LogoutButton({ labelFrom = 'sm' }: { labelFrom?: 'sm' | 'lg' | 'never' }) {
   const router = useRouter()
   const [failed, setFailed] = useState(false)
   const [submitting, setSubmitting] = useState(false)
@@ -43,13 +43,21 @@ export function LogoutButton({ labelFrom = 'sm' }: { labelFrom?: 'sm' | 'lg' }) 
         size="sm"
         loading={submitting}
         onClick={handleClick}
-        className={labelFrom === 'lg' ? 'px-2 lg:px-4' : 'px-2 sm:px-4'}
+        className={
+          labelFrom === 'never' ? 'px-2' : labelFrom === 'lg' ? 'px-2 lg:px-4' : 'px-2 sm:px-4'
+        }
       >
         <span className="flex items-center gap-2">
           <Icon name="sign-out" weight="bold" size={18} />
           {/* Narrow screens keep the icon only; the label stays for screen readers. */}
           <span
-            className={labelFrom === 'lg' ? 'sr-only lg:not-sr-only' : 'sr-only sm:not-sr-only'}
+            className={
+              labelFrom === 'never'
+                ? 'sr-only'
+                : labelFrom === 'lg'
+                  ? 'sr-only lg:not-sr-only'
+                  : 'sr-only sm:not-sr-only'
+            }
           >
             Se déconnecter
           </span>

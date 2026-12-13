@@ -1,16 +1,16 @@
 import { lireReglageCommunaute } from '@brio/api-client'
 
 import { AvisReinitialisation } from '@/components/avis-reinitialisation'
-import { BottomNav } from '@/components/bottom-nav'
+import { StudentShell } from '@/components/student-shell'
 import { ExamenBanner } from '@/components/examen-banner'
 import { ProgressionProvider } from '@/components/progression-context'
-import { SectionSidebar } from '@/components/section-sidebar'
+
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { navigationEleve } from '@/lib/app-sections'
 
 /**
  * App-shell layout for the catalogue/parcours section. Carries the section
- * navigation: a left icon sidebar on desktop (≥ sm), the fixed bottom bar on
+ * navigation: a horizontal bar on home and Explorer, a left sidebar elsewhere on desktop (≥ sm), the fixed bottom bar on
  * mobile, with space reserved so page content clears it. Auth, onboarding and
  * consentement flows live outside this group and get no shell.
  *
@@ -28,16 +28,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
   return (
     <ProgressionProvider>
-      <div className="sm:flex">
-        <SectionSidebar sections={sections} />
-        <div className="min-w-0 flex-1 pb-16 sm:pb-0">
-          <ExamenBanner />
-          {/* After a teacher-led reset: told once the student chose their password (ADR 0036 §8). */}
-          <AvisReinitialisation />
-          {children}
-        </div>
-      </div>
-      <BottomNav sections={sections} upcoming={upcoming} />
+      <StudentShell sections={sections} upcoming={upcoming}>
+        <ExamenBanner />
+        {/* After a teacher-led reset: told once the student chose their password (ADR 0036 §8). */}
+        <AvisReinitialisation />
+        {children}
+      </StudentShell>
     </ProgressionProvider>
   )
 }

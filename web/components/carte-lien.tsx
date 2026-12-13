@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Icon } from '@/components/ui/icon'
 
 const CARTE =
-  'group flex h-full flex-col justify-between gap-6 rounded-lg border bg-surface-panel p-5 transition-[transform,border-color,box-shadow] duration-[var(--duration-base)] ease-[var(--ease-out)] hover:-translate-y-0.5 hover:border-accent hover:[box-shadow:0_5px_0_var(--color-accent-edge)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page'
+  'group flex h-full flex-col justify-between gap-6 rounded-xl border-2 bg-surface-panel p-5 transition-[transform,box-shadow] duration-[var(--duration-base)] ease-[var(--ease-out)] hover:-translate-y-0.5 hover:shadow-pop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page'
 
 /** A clickable card of the student pages: Explorer's levels and subjects, Accueil's blocks. */
 export function CarteLien({
@@ -16,7 +16,7 @@ export function CarteLien({
   children: React.ReactNode
 }) {
   return (
-    <Link href={href} className={[CARTE, enAvant ? 'border-accent' : 'border-line'].join(' ')}>
+    <Link href={href} className={[CARTE, enAvant ? 'border-ink' : 'border-line'].join(' ')}>
       {children}
     </Link>
   )
@@ -33,5 +33,4 @@ export function Fleche() {
   )
 }
 
-export const TITRE_DE_BLOC =
-  'mb-4 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted'
+export const TITRE_DE_BLOC = 'bip-heading mb-3 text-ink'

@@ -6,12 +6,10 @@ import type { Metadata } from 'next'
 import type { ContenuAReprendre, DevoirEleveVue, MaClasse } from '@brio/api-client'
 
 import { ARevoir } from '@/components/a-revoir'
-import { CarteLien, Fleche, TITRE_DE_BLOC } from '@/components/carte-lien'
-import { SiteHeader } from '@/components/site-header'
-import { Button } from '@/components/ui/button'
-import { Panel } from '@/components/ui/panel'
-import { ProgressBar } from '@/components/ui/progress-bar'
-import { getCatalogue, type CatalogueNiveau } from '@/lib/api'
+import { BipAction, BipArt, BipProgress, type BipCharacter } from '@/components/ui/bip'
+import { Icon } from '@/components/ui/icon'
+import { buildDeck } from '@brio/content'
+import { getChapitreByTriplet, getCatalogue, type CatalogueNiveau } from '@/lib/api'
 import { formatEcheance } from '@/lib/echeance'
 import { cheminsChapitres, lienDevoir } from '@/lib/lien-devoir'
 import {
@@ -61,6 +59,14 @@ export default async function AccueilPage() {
       lireLibelles(cookie),
     ])
 
+  const exercices =
+    reprendre?.type === 'chapitre'
+      ? getChapitreByTriplet(
+          reprendre.niveauCode,
+          reprendre.matiereCode,
+          reprendre.chapitreId
+        ).catch(() => null)
+      : null
   const competence = competenceARevoir(maitrises ?? [], libelles, new Date())
   const lecon = competence ? await lireLecon(competence.code, moi.niveau, cookie) : null
   const aRevoir = competence && lecon ? { intitule: competence.intitule, lecon } : null
@@ -68,32 +74,50 @@ export default async function AccueilPage() {
   // The first steps depend on every read (resume, mastery, lesson), so that case still loads it after them.
   const catalogue = catalogueDevoirs ?? (rienAFaire ? await getCatalogue().catch(() => []) : [])
 
+  const chapitre = await exercices
+  const duo = aRendre.length > 0 && aRevoir
   return (
-    <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <SiteHeader crumbs={[{ label: 'Accueil' }]} />
-
-      <main className="mx-auto flex max-w-4xl flex-col gap-10 px-4 py-10 sm:px-6 sm:py-14">
-        <h1
-          className="font-display font-black leading-[1.05] tracking-tight text-ink"
-          style={{ fontSize: 'var(--text-display)' }}
-        >
+    <main className="bip-main bip-width flex flex-col gap-7 pt-7 pb-12 md:gap-10 md:pt-10">
+      <div className="flex items-center justify-between gap-3">
+        <h1 className="bip-display">
           {moi.pseudonyme ? `Salut ${moi.pseudonyme}` : 'Salut'}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 42 40"
+            className="bip-rays inline-block w-7 align-top sm:w-10"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="5"
+            strokeLinecap="round"
+          >
+            <path d="M9 16L12 5M19 20L33 8M25 30L38 28" />
+          </svg>
         </h1>
-
-        {aRendre.length > 0 && (
-          <PourTaClasse
-            devoirs={aRendre}
-            classes={classes ?? []}
-            chemins={cheminsChapitres(catalogue)}
-          />
+        {classes?.length === 1 && (
+          <span className="hidden sm:flex items-center gap-2 text-sm text-ink-muted">
+            <Icon name="chalkboard" size={18} />
+            {classes[0].libelle}
+          </span>
         )}
-        {reprendre && <Reprendre contenu={reprendre} />}
-        {aRevoir && <ARevoir competence={aRevoir} />}
-        {rienAFaire && (
-          <PremiereConnexion monNiveau={catalogue.find((n) => n.niveauCode === moi.niveau)} />
-        )}
-      </main>
-    </div>
+      </div>
+      {reprendre && <Reprendre contenu={reprendre} />}
+      {(aRendre.length > 0 || aRevoir) && (
+        <div className={`grid gap-7 md:gap-12 ${duo ? 'bip-pair' : ''}`}>
+          {aRendre.length > 0 && (
+            <PourTaClasse
+              devoirs={aRendre}
+              classes={classes ?? []}
+              chemins={cheminsChapitres(catalogue)}
+            />
+          )}
+          {aRevoir && <ARevoir competence={aRevoir} />}
+        </div>
+      )}
+      {reprendre && chapitre && <Exercices contenu={reprendre} chapitre={chapitre} />}
+      {rienAFaire && (
+        <PremiereConnexion monNiveau={catalogue.find((n) => n.niveauCode === moi.niveau)} />
+      )}
+    </main>
   )
 }
 
@@ -114,24 +138,33 @@ function PourTaClasse({
 
   return (
     <section aria-labelledby="pour-ta-classe-heading">
-      <h2 id="pour-ta-classe-heading" className={TITRE_DE_BLOC}>
+      <h2 id="pour-ta-classe-heading" className="bip-heading">
         {uneSeule ? (classe ? `Pour ta classe · ${classe}` : 'Pour ta classe') : 'Pour tes classes'}
       </h2>
-      <ul className="grid gap-3 sm:grid-cols-3">
+      <ul className="divide-y divide-line border-y border-line">
         {devoirs.map((d) => (
           <li key={d.id}>
             {/* Straight to the homework's content; Ma classe when it cannot be told (#370). */}
-            <CarteLien href={lienDevoir(d, chemins) ?? '/ma-classe'}>
-              <span className="font-display text-lg font-extrabold tracking-tight text-ink">
-                {d.titre}
+            <Link
+              className="bip-row flex items-center gap-4 py-4"
+              href={lienDevoir(d, chemins) ?? '/ma-classe'}
+            >
+              <span className="bip-stamp">
+                <Icon
+                  name={d.sourceType === 'chapitre' ? 'book-open' : 'pencil-simple'}
+                  size={23}
+                />
               </span>
-              <span className="flex items-center justify-between gap-2 font-prose text-sm text-ink-muted">
-                {[!uneSeule && libelle(d.classeId), `À rendre le ${formatEcheance(d.echeanceAt)}`]
-                  .filter(Boolean)
-                  .join(' · ')}
-                <Fleche />
+              <span className="grid gap-1 flex-1">
+                <strong className="bip-label">{d.titre}</strong>
+                <span className="text-sm text-ink-muted">
+                  {[!uneSeule && libelle(d.classeId), `À rendre le ${formatEcheance(d.echeanceAt)}`]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </span>
               </span>
-            </CarteLien>
+              <Icon name="caret-right" size={18} />
+            </Link>
           </li>
         ))}
       </ul>
@@ -144,19 +177,19 @@ function PourTaClasse({
 function Reprendre({ contenu }: { contenu: ContenuAReprendre }) {
   const { titre, sectionsLues, sectionsTotal } = contenu
   return (
-    <section aria-labelledby="reprendre-heading">
-      <h2 id="reprendre-heading" className={TITRE_DE_BLOC}>
-        Reprendre
-      </h2>
-      <Panel className="flex flex-col gap-4 p-5">
-        <p className="font-display text-lg font-extrabold tracking-tight text-ink">{titre}</p>
-        <ProgressBar value={sectionsLues} max={sectionsTotal} />
-        <div>
-          <Link href={lienReprendre(contenu)}>
-            <Button tabIndex={-1}>Continuer</Button>
-          </Link>
-        </div>
-      </Panel>
+    <section
+      aria-labelledby="reprendre-heading"
+      className="bip-card bip-sun bip-hero gap-4 p-5 md:gap-7 md:p-7"
+    >
+      <BipArt name="book" className="w-full" />
+      <div className="space-y-2">
+        <h2 id="reprendre-heading" className="text-sm font-black">
+          Reprendre
+        </h2>
+        <p className="bip-title">{titre}</p>
+        <BipProgress value={sectionsLues} max={sectionsTotal} />
+      </div>
+      <BipAction href={lienReprendre(contenu)}>Continuer</BipAction>
     </section>
   )
 }
@@ -172,36 +205,114 @@ function lienReprendre(contenu: ContenuAReprendre): string {
 function PremiereConnexion({ monNiveau }: { monNiveau?: CatalogueNiveau }) {
   return (
     <section aria-labelledby="commencer-heading">
-      <h2 id="commencer-heading" className={TITRE_DE_BLOC}>
+      <h2 id="commencer-heading" className="bip-heading">
         Choisis par où commencer
       </h2>
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-        {monNiveau?.matieres.map(({ matiereCode, matiereLibelle, chapitres }) => (
-          <li key={matiereCode}>
-            <CarteLien href={`/${monNiveau.niveauCode}/${matiereCode}`}>
-              <span className="font-display text-lg font-extrabold tracking-tight text-ink">
-                {matiereLibelle}
-              </span>
-              <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                {chapitres.length} chapitre{chapitres.length > 1 ? 's' : ''}
-                <Fleche />
-              </span>
-            </CarteLien>
-          </li>
-        ))}
-        {!monNiveau?.matieres.length && (
+
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {monNiveau?.matieres.length ? (
+          monNiveau.matieres.map(({ matiereCode, matiereLibelle, chapitres }) => (
+            <li key={matiereCode}>
+              <Raccourci
+                href={`/${monNiveau.niveauCode}/${matiereCode}`}
+                titre={matiereLibelle}
+                detail={`${chapitres.length} chapitre${chapitres.length > 1 ? 's' : ''}`}
+                art={matiereCode === 'mathematiques' ? 'calc' : 'book'}
+              />
+            </li>
+          ))
+        ) : (
           <li>
-            <CarteLien href="/explorer">
-              <span className="font-display text-lg font-extrabold tracking-tight text-ink">
-                Explorer
-              </span>
-              <span className="flex items-center justify-between font-prose text-sm text-ink-muted">
-                Tous les niveaux
-                <Fleche />
-              </span>
-            </CarteLien>
+            <Raccourci href="/explorer" titre="Explorer" detail="Tous les niveaux" art="book" />
           </li>
         )}
+      </ul>
+    </section>
+  )
+}
+
+function Raccourci({
+  href,
+  titre,
+  detail,
+  art,
+}: {
+  href: string
+  titre: string
+  detail: string
+  art: BipCharacter
+}) {
+  return (
+    <Link href={href} className="bip-card flex h-full min-h-20 items-center gap-3 pr-4">
+      <span className="bip-express-art self-stretch">
+        <BipArt name={art} className="w-full" />
+      </span>
+      <span className="grid flex-1 gap-1 py-3">
+        <strong className="bip-label">{titre}</strong>
+        <span className="text-sm text-ink-muted">{detail}</span>
+      </span>
+      <Icon name="arrow-up-right" size={18} />
+    </Link>
+  )
+}
+
+const illustrations = new Map<string, [string, BipCharacter]>([
+  ['proportionnalite-pourcentages/auto-recette', ['La recette de crêpes', 'pancakes']],
+  ['proportionnalite-pourcentages/ex-taxi', ['La course en taxi', 'taxi']],
+  ['proportionnalite-pourcentages/ex-solde', ['Le pull en solde', 'percent']],
+  ['theoreme-de-pythagore/ex-reconnaitre-hypotenuse', ['Repérer l’hypoténuse', 'book']],
+  ['theoreme-de-pythagore/ex-longueur-cotes', ['Les côtés de l’angle droit', 'tomato']],
+  ['theoreme-de-pythagore/ex-etapes-demonstration', ['Les étapes du calcul', 'calc']],
+])
+
+function Exercices({
+  chapitre,
+  contenu,
+}: {
+  chapitre: Awaited<ReturnType<typeof getChapitreByTriplet>>
+  contenu: ContenuAReprendre
+}) {
+  if (contenu.type !== 'chapitre') return null
+  const slides = buildDeck(chapitre).filter((s) => s.kind === 'exercice')
+  // Keep authored slide order within each group. Illustrated exercises come first.
+  const cards = slides
+    .flatMap((slide, index) => {
+      const section = chapitre.sections.find((s) => s.id === slide.sectionId)
+      // A figure can open the slide. Its exercise is always the last block.
+      const exerciseId = slide.blockIds.at(-1)
+      const minutes = section?.blocks.find((b) => b.id === exerciseId)?.estimatedDurationMinutes
+      if (!minutes || minutes < 1 || minutes > 3) return []
+      const illustration = illustrations.get(`${contenu.chapitreId}/${exerciseId}`)
+      return [
+        {
+          id: slide.id,
+          illustration,
+          title: section?.title || chapitre.title,
+          minutes,
+          number: index + 1,
+        },
+      ]
+    })
+    .sort((a, b) => Number(!!b.illustration) - Number(!!a.illustration))
+    .slice(0, 3)
+  if (!cards.length) return null
+  const characters: BipCharacter[] = ['book', 'calc', 'tomato']
+  return (
+    <section aria-labelledby="express-heading">
+      <h2 className="bip-heading" id="express-heading">
+        Exercices express
+      </h2>
+      <ul className="grid gap-4 lg:grid-cols-3">
+        {cards.map(({ id, illustration, title, minutes, number }, i) => (
+          <li key={id}>
+            <Raccourci
+              href={`${lienReprendre(contenu)}?diapo=${encodeURIComponent(id)}`}
+              titre={illustration?.[0] ?? title}
+              detail={illustration ? `${minutes} min` : `Exercice ${number} · ${minutes} min`}
+              art={illustration?.[1] ?? characters[i]}
+            />
+          </li>
+        ))}
       </ul>
     </section>
   )

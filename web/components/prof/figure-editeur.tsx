@@ -88,7 +88,7 @@ const PLACEMENTS: LabelPlacement[] = [
 const champ =
   'rounded-md border border-line bg-surface-page px-2 py-1 font-prose text-sm text-ink focus:border-accent focus:outline-none'
 const selectClass = `${champ} font-display font-bold`
-const titreSection = 'font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted'
+const titreSection = 'font-display text-lg font-extrabold text-ink-muted'
 const boutonAjouter = 'font-display text-sm font-bold text-accent-ink hover:underline'
 
 const SOLIDES: { kind: FigureSolid['kind']; nom: string }[] = [
@@ -262,7 +262,7 @@ export function FigureEditeur({ bloc, onModifier, onFocusBloc }: Props) {
   }
 
   return (
-    <div className="rounded-lg border border-line bg-surface-panel p-4">
+    <div className="rounded-xl border-2 border-line bg-surface-panel p-4">
       <p className={`${titreSection} mb-3`}>Figure</p>
 
       {/* alt (obligatoire) + légende */}

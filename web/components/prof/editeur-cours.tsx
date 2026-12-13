@@ -296,14 +296,14 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
         data-theme="light"
         className="grid min-h-screen place-items-center bg-surface-page p-6 font-prose text-ink"
       >
-        <div className="max-w-md rounded-xl border border-line bg-surface-panel p-6 text-center">
+        <div className="max-w-md rounded-xl border-2 border-line bg-surface-panel p-6 text-center">
           <p className="font-display text-lg font-extrabold text-ink">Cours indisponible</p>
           <p className="mt-1 font-prose text-sm text-ink-muted">
             {erreurChargement ?? 'Ce cours n’existe pas (ou a été supprimé).'}
           </p>
           <Link
             href="/prof"
-            className="mt-4 inline-block rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
+            className="mt-4 inline-block rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
           >
             Retour à mes cours
           </Link>
@@ -487,7 +487,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
           <button
             type="button"
             onClick={ouvrirPublication}
-            className="rounded-lg bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel [box-shadow:var(--shadow-arcade)] hover:-translate-y-0.5"
+            className="rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel hover:-translate-y-0.5"
           >
             Publier
           </button>
@@ -498,7 +498,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
       <div className="grid flex-1 lg:grid-cols-[240px_minmax(0,1fr)]">
         {/* Plan */}
         <aside className="border-b border-line bg-surface-panel/60 p-3 lg:border-b-0 lg:border-r">
-          <p className="px-2 pb-2 pt-1 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted">
+          <p className="px-2 pb-2 pt-1 font-display text-lg font-extrabold text-ink-muted">
             Le plan
           </p>
           <ol className="flex flex-col gap-1">
@@ -534,8 +534,8 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
         {/* Page */}
         <main className="min-w-0 bg-surface-page px-4 py-6 sm:px-8">
           {mode === 'apercu' ? (
-            <div className="mx-auto max-w-[70ch] rounded-xl border border-line bg-surface-panel p-6 sm:p-10">
-              <p className="mb-4 inline-flex items-center gap-2 font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink">
+            <div className="mx-auto max-w-[70ch] rounded-xl border-2 border-line bg-surface-panel p-6 sm:p-10">
+              <p className="mb-4 inline-flex items-center gap-2 font-display text-lg font-extrabold text-accent-ink">
                 <Icon name="book-open" size={14} aria-hidden="true" /> Ce que verra l’élève
               </p>
               {coursVide ? (
@@ -580,7 +580,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
               </div>
 
               {/* la feuille */}
-              <div className="rounded-xl border border-line bg-surface-panel px-5 py-7 shadow-sm sm:px-10">
+              <div className="rounded-xl border-2 border-line bg-surface-panel px-5 py-7 shadow-sm sm:px-10">
                 <input
                   className={`w-full border-0 bg-transparent p-0 font-display text-3xl font-black tracking-tight text-ink placeholder:text-ink-muted/50 focus:outline-none ${marqueChamp}`}
                   value={sectionActive.title}
@@ -781,7 +781,7 @@ function AjoutBloc({
           data-placement={placement}
           onKeyDown={surToucheMenu}
           style={hauteurMax === undefined ? undefined : { maxHeight: hauteurMax }}
-          className={`absolute left-1/2 z-30 w-[min(340px,90vw)] -translate-x-1/2 overflow-y-auto rounded-xl border border-line bg-surface-panel p-2 shadow-lg ${
+          className={`absolute left-1/2 z-30 w-[min(340px,90vw)] -translate-x-1/2 overflow-y-auto rounded-xl border-2 border-line bg-surface-panel p-2 shadow-lg ${
             placement === 'dessus' ? 'bottom-full mb-1' : 'top-full mt-1'
           }`}
         >
@@ -1081,7 +1081,7 @@ function NavPartie({
     <button
       type="button"
       onClick={onClick}
-      className="flex items-center gap-2 rounded-lg border border-line bg-surface-panel px-4 py-2 hover:border-accent"
+      className="flex items-center gap-2 rounded-xl border-2 border-line bg-surface-panel px-4 py-2 hover:border-accent"
     >
       {sens === 'précédent' && <span aria-hidden="true">‹</span>}
       <span className="flex flex-col text-left">
