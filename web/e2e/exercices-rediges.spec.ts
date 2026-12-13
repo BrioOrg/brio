@@ -52,7 +52,11 @@ test('a teacher publishes a written derivative exercise and a student submits an
   const title = `Dérivée de polynôme (${testInfo.project.name})`
   await useSession(context, baseURL, `e2e-enseignant-${randomUUID()}`)
   await page.goto('/prof')
-  await page.getByRole('link', { name: 'Exercices rédigés' }).click()
+  await page.getByRole('tab', { name: 'Exercices' }).click()
+  await page.getByRole('link', { name: 'Publications et copies' }).click()
+  await expect(page.getByRole('heading', { name: 'Publications et copies' })).toBeVisible({
+    timeout: 20000,
+  })
   await page.getByRole('button', { name: 'Nouvel exercice' }).click()
 
   await page
@@ -94,7 +98,11 @@ test('a teacher reviews a written copy with a private photo and publishes person
   const feedback = 'Tu cites le résultat. Précise à quelle étape tu l’utilises.'
   await useSession(context, baseURL, teacher)
   await page.goto('/prof')
-  await page.getByRole('link', { name: 'Exercices rédigés' }).click()
+  await page.getByRole('tab', { name: 'Exercices' }).click()
+  await page.getByRole('link', { name: 'Publications et copies' }).click()
+  await expect(page.getByRole('heading', { name: 'Publications et copies' })).toBeVisible({
+    timeout: 20000,
+  })
   await page.getByRole('button', { name: 'Nouvel exercice' }).click()
 
   await page

@@ -9,6 +9,7 @@ import {
   type TableauDeBordDevoir,
 } from '@brio/api-client'
 
+import { WrittenExerciseReviews } from '@/components/exercices-rediges/written-exercise-reviews'
 import { CorrigerCopie } from '@/components/prof/corriger-copie'
 import { ProfHead } from '@/components/prof/prof-head'
 import type { Tint } from '@/components/ui/row-link'
@@ -65,12 +66,18 @@ export function TableauDeBordDevoirVue({ devoirId }: { devoirId: string }) {
               />
             </section>
 
+            {tdb.exerciceRevueId && <WrittenExerciseReviews exerciseId={tdb.exerciceRevueId} />}
             <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
               <section>
                 <h2 className="bip-heading mb-3 text-ink">Les élèves ({tdb.total})</h2>
                 <ul className="rounded-xl border-2 border-line bg-surface-panel">
                   {tdb.eleves.map((el) => (
-                    <LigneEleveRow key={el.eleveId} devoirId={devoirId} el={el} />
+                    <LigneEleveRow
+                      allowCorrection={!tdb.exerciceRevueId}
+                      key={el.eleveId}
+                      devoirId={devoirId}
+                      el={el}
+                    />
                   ))}
                   {tdb.eleves.length === 0 && (
                     <li className="px-3 py-3 text-sm text-ink-muted">
@@ -124,7 +131,15 @@ function Tuile({ valeur, label, tint }: { valeur: number | string; label: string
 }
 
 // Une ligne élève du tableau de bord, dépliable pour corriger sa copie (F5, ADR 0028).
-function LigneEleveRow({ devoirId, el }: { devoirId: string; el: LigneEleve }) {
+function LigneEleveRow({
+  devoirId,
+  el,
+  allowCorrection,
+}: {
+  devoirId: string
+  el: LigneEleve
+  allowCorrection: boolean
+}) {
   const [ouvert, setOuvert] = useState(false)
   return (
     <li className="border-b border-line last:border-b-0">
@@ -142,14 +157,16 @@ function LigneEleveRow({ devoirId, el }: { devoirId: string; el: LigneEleve }) {
         <span className="w-12 text-right font-mono text-xs text-ink-muted">
           {el.score == null ? '—' : `${Math.round(el.score * 100)} %`}
         </span>
-        <button
-          type="button"
-          onClick={() => setOuvert((o) => !o)}
-          aria-expanded={ouvert}
-          className="rounded-pill border-2 border-ink px-2 py-0.5 font-display text-[11px] font-bold text-ink-muted hover:text-ink"
-        >
-          {ouvert ? 'Fermer' : 'Corriger'}
-        </button>
+        {allowCorrection && (
+          <button
+            type="button"
+            onClick={() => setOuvert((o) => !o)}
+            aria-expanded={ouvert}
+            className="rounded-pill border-2 border-ink px-2 py-0.5 font-display text-[11px] font-bold text-ink-muted hover:text-ink"
+          >
+            {ouvert ? 'Fermer' : 'Corriger'}
+          </button>
+        )}
       </div>
       {ouvert && (
         <div className="px-3 pb-3">

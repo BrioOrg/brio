@@ -22,7 +22,10 @@ test('the teacher sections sit in a horizontal top bar on desktop', async ({ pag
   expect(box?.width).toBeGreaterThan(box?.height ?? 0)
   await expect(page.getByRole('banner').getByRole('navigation', { name: NAV })).toBeVisible()
 
-  await expect(nav.getByRole('link', { name: 'Mes cours' })).toHaveAttribute('aria-current', 'page')
+  await expect(nav.getByRole('link', { name: 'Ma bibliothèque' })).toHaveAttribute(
+    'aria-current',
+    'page'
+  )
 
   await nav.getByRole('link', { name: 'Mes classes' }).click()
   // next dev compiles the route on its first visit.
@@ -31,7 +34,9 @@ test('the teacher sections sit in a horizontal top bar on desktop', async ({ pag
     'aria-current',
     'page'
   )
-  await expect(nav.getByRole('link', { name: 'Mes cours' })).not.toHaveAttribute('aria-current')
+  await expect(nav.getByRole('link', { name: 'Ma bibliothèque' })).not.toHaveAttribute(
+    'aria-current'
+  )
 })
 
 test('the teacher sections are in a bottom bar on mobile', async ({ page }, testInfo) => {

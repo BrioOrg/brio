@@ -2,6 +2,7 @@ import { cookies } from 'next/headers'
 import Link from 'next/link'
 import { buildDeck } from '@brio/content'
 
+import { PaperHomework } from '@/components/paper-homework'
 import { BandeauDevoirVue } from '@/components/bandeau-devoir'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
@@ -67,7 +68,11 @@ export default async function CoursPage({
   const devoirEleve = devoirs?.find((d) => d.id === devoirId) ?? null
   // The banner only for a homework pointing to this very course.
   const devoirAffiche =
-    devoirEleve?.sourceType === 'cours' && devoirEleve.sourceRef === coursId ? devoirEleve : null
+    devoirEleve &&
+    ['cours', 'exercice', 'papier'].includes(devoirEleve.sourceType) &&
+    devoirEleve.sourceRef === coursId
+      ? devoirEleve
+      : null
 
   if (!cours) {
     return (
@@ -138,6 +143,9 @@ export default async function CoursPage({
                   echeanceAt={devoirAffiche.echeanceAt}
                 />
               )}
+              {devoirAffiche?.consigne && devoirAffiche.sourceType !== 'cours' && (
+                <p className="mb-4 whitespace-pre-wrap break-words">{devoirAffiche.consigne}</p>
+              )}
               <BasculeInteractif />
               {devoirId === undefined && <LessonWrittenExercises lesson={{ coursId }} />}
               {/* Reading mode only: the end slide draws its own completion (#240). */}
@@ -145,6 +153,12 @@ export default async function CoursPage({
                 <ChapterProgress coursId={coursId} />
               </SeulementEnLecture>
               <ChapterView chapitre={cours} deck={deck} />
+              {devoirAffiche?.sourceType === 'papier' && (
+                <PaperHomework
+                  id={devoirAffiche.id}
+                  completed={devoirAffiche.statutRendu === 'rendu'}
+                />
+              )}
               <CommandesScene />
             </div>
           </main>

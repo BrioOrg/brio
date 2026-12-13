@@ -138,3 +138,16 @@ describe('lienDevoir', () => {
     }
   )
 })
+
+describe('direct exercise assignments', () => {
+  it.each(['papier', 'exercice'])('opens a frozen %s without the catalogue', (sourceType) => {
+    expect(lienDevoir({ id: DEVOIR_ID, sourceType, sourceRef: COURS_ID }, {})).toBe(
+      `/cours/${COURS_ID}?devoir=${DEVOIR_ID}`
+    )
+  })
+  it('opens the written instance directly', () => {
+    expect(lienDevoir({ id: DEVOIR_ID, sourceType: 'redige', sourceRef: 'a/b' }, {})).toBe(
+      `/exercices-rediges/a%2Fb?devoir=${DEVOIR_ID}`
+    )
+  })
+})

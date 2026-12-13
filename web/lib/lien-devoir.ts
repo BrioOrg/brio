@@ -29,7 +29,10 @@ export function cheminsChapitres(catalogue: Catalogue): Record<string, string> {
  * when it cannot be told: a chapter missing from the catalogue, or an unknown source type.
  */
 export function lienDevoir(d: SourceDevoir, chemins: Record<string, string>): string | null {
-  if (d.sourceType === 'cours') {
+  if (d.sourceType === 'redige') {
+    return `/exercices-rediges/${encodeURIComponent(d.sourceRef)}?devoir=${encodeURIComponent(d.id)}`
+  }
+  if (['cours', 'papier', 'exercice'].includes(d.sourceType)) {
     return `/cours/${encodeURIComponent(d.sourceRef)}?devoir=${encodeURIComponent(d.id)}`
   }
   if (d.sourceType === 'chapitre' && Object.hasOwn(chemins, d.sourceRef)) {

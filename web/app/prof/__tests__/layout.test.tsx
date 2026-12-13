@@ -74,7 +74,7 @@ describe('ProfLayout role gate', () => {
     for (const nav of navs) {
       const liens = within(nav).getAllByRole('link')
       expect(liens.map((l) => l.textContent)).toEqual([
-        'Mes cours',
+        'Ma bibliothèque',
         'Mes classes',
         'Devoirs',
         'Signalements',
