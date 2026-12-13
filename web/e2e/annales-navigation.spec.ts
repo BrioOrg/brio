@@ -109,7 +109,7 @@ test.describe('mobile', () => {
     await page.goto('/prof')
 
     const nav = page.getByRole('navigation', { name: "Navigation de l'espace enseignant" })
-    await expect(nav.getByRole('link')).toHaveCount(5)
+    await expect(nav.getByRole('link')).toHaveCount(6)
     for (const lien of await nav.getByRole('link').all()) await expectCible44(lien)
   })
 })

@@ -32,7 +32,7 @@ describe('ProfLayout role gate', () => {
     redirectMock.mockClear()
   })
 
-  it('renders children, the catalogue link and the logout button for an enseignant', async () => {
+  it('renders children, the space name and the logout button for an enseignant', async () => {
     stubMoi(
       new Response(
         JSON.stringify({ id: '1', role: 'enseignant', statut: 'actif', nom: 'P', email: 'p@t.fr' }),
@@ -48,7 +48,13 @@ describe('ProfLayout role gate', () => {
 
     expect(redirectMock).not.toHaveBeenCalled()
     expect(screen.getByText('CONTENU')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Voir le catalogue' })).toHaveAttribute('href', '/')
+    // The space names itself, and the wordmark leads home to it, never to the student Accueil (#488).
+    expect(screen.getByText('Espace enseignant')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'brio — espace enseignant' })).toHaveAttribute(
+      'href',
+      '/prof'
+    )
+    expect(document.querySelector('[data-espace="enseignant"]')).not.toBeNull()
     expect(screen.getByRole('button', { name: 'Se déconnecter' })).toBeInTheDocument()
     // The burger menu (Paramètres) is there in the teacher space too (#282).
     expect(screen.getByRole('button', { name: 'Menu' })).toHaveAttribute('aria-expanded', 'false')
@@ -77,6 +83,7 @@ describe('ProfLayout role gate', () => {
         'Mes cours',
         'Mes classes',
         'Devoirs',
+        'Bibliothèque',
         'Signalements',
         'Signalements du salon',
       ])
