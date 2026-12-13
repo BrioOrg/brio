@@ -234,6 +234,7 @@ public class DevoirService {
 
         return new TableauDeBordDevoir(
                 devoir.getId(),
+                devoir.getExerciceRevueId(),
                 devoir.getTitre(),
                 devoir.getEcheanceAt(),
                 total,

@@ -101,6 +101,8 @@ export type {
 } from './prof-classes.js'
 export {
   creerDevoir,
+  assignerExercice,
+  terminerSurPapier,
   listerDevoirsClasse,
   getTableauDeBord,
   listerMesDevoirs,

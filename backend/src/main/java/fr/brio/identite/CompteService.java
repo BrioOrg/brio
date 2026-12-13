@@ -1,6 +1,7 @@
 package fr.brio.identite;
 
 import fr.brio.identite.api.CompteInfo;
+import fr.brio.identite.api.TeachingSubjectCatalogue;
 import fr.brio.identite.api.EtatAcces;
 import fr.brio.identite.api.InscriptionEleveEnAttenteInfo;
 import fr.brio.identite.domain.Compte;
@@ -18,6 +19,8 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 
+import java.util.List;
+import java.util.Set;
 import java.util.Locale;
 import java.util.Optional;
 import java.util.UUID;
@@ -25,6 +28,7 @@ import java.util.UUID;
 @Service
 public class CompteService {
 
+    private final TeachingSubjectCatalogue subjects;
     private final CompteRepository comptes;
     private final EtablissementRepository etablissements;
     private final RattachementRepository rattachements;
@@ -41,7 +45,9 @@ public class CompteService {
                          IdentifiantGenerator identifiantGenerator,
                          PseudonymeGenerator pseudonymeGenerator,
                          CompteInfoAssembler compteInfos,
-                         ConsentementService consentementService) {
+                         ConsentementService consentementService,
+                         TeachingSubjectCatalogue subjects) {
+        this.subjects = subjects;
         this.comptes = comptes;
         this.etablissements = etablissements;
         this.rattachements = rattachements;
@@ -74,6 +80,12 @@ public class CompteService {
     @Transactional
     public CompteInfo creerEnseignant(String motDePasse, String nom, String email,
                                       UUID etablissementId) {
+        return creerEnseignant(motDePasse, nom, email, etablissementId, Set.of());
+    }
+
+    @Transactional
+    public CompteInfo creerEnseignant(String motDePasse, String nom, String email,
+                                      UUID etablissementId, Set<String> matieres) {
         if (!etablissements.existsById(etablissementId)) {
             throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_ENTITY,
                     "Établissement introuvable");
@@ -83,11 +95,39 @@ public class CompteService {
                 || comptes.findByIdentifiantConnexion(emailNormalise).isPresent()) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "E-mail déjà utilisé");
         }
+        Set<String> codes = matieres == null ? Set.of() : matieres;
+        validateSubjects(codes);
         String hash = passwordEncoder.encode(motDePasse);
-        Compte compte = comptes.save(
-                Compte.creerEnseignant(emailNormalise, hash, nom.trim(), emailNormalise));
+        Compte compte = Compte.creerEnseignant(emailNormalise, hash, nom.trim(), emailNormalise);
+        compte.replaceTeachingSubjects(codes);
+        comptes.save(compte);
         rattachements.save(Rattachement.creer(compte.getId(), etablissementId));
         return toInfo(compte);
+    }
+
+    @Transactional(readOnly = true)
+    public List<String> getTeacherSubjects(UUID teacherId) {
+        return comptes.findById(teacherId)
+                .filter(account -> account.getRole() == RoleCompte.enseignant)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.FORBIDDEN))
+                .teachingSubjects().stream().sorted().toList();
+    }
+
+    @Transactional
+    public List<String> updateTeacherSubjects(UUID teacherId, Set<String> codes) {
+        validateSubjects(codes);
+        // Serialize replacements to avoid merging two concurrent selections.
+        Compte teacher = comptes.verrouiller(teacherId)
+                .filter(account -> account.getRole() == RoleCompte.enseignant)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.FORBIDDEN));
+        teacher.replaceTeachingSubjects(codes);
+        return codes.stream().sorted().toList();
+    }
+
+    private void validateSubjects(Set<String> codes) {
+        if (!subjects.containsAll(codes)) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Matière inconnue");
+        }
     }
 
     /**

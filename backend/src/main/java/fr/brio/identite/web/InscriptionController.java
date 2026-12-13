@@ -29,7 +29,7 @@ class InscriptionController {
                 req.motDePasse(),
                 req.nom(),
                 req.email(),
-                req.etablissementId());
+                req.etablissementId(), req.matieres());
         return ResponseEntity.status(HttpStatus.CREATED).body(created);
     }
 

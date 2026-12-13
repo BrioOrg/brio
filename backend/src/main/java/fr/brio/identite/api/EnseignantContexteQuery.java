@@ -1,6 +1,7 @@
 package fr.brio.identite.api;
 
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 
@@ -15,6 +16,8 @@ import java.util.UUID;
  * (ADR 0029 §2).
  */
 public interface EnseignantContexteQuery {
+
+    Optional<UUID> etablissementDeLaClasse(UUID classeId);
 
     /**
      * The IDs of the active classes the given account is the principal teacher of. Empty when

@@ -1,5 +1,7 @@
 'use client'
 
+import { SubjectPicker } from '@/components/prof/subject-picker'
+import type { SubjectOption } from '@/lib/teacher-subjects'
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import {
@@ -36,10 +38,13 @@ function messageForStatus(status: number): string {
  */
 export function InscriptionEnseignantForm({
   etablissements,
+  subjects = [],
 }: {
+  subjects?: SubjectOption[]
   etablissements: EtablissementPublic[]
 }) {
   const router = useRouter()
+  const [matieres, setMatieres] = useState<string[]>([])
   const [nom, setNom] = useState('')
   const [email, setEmail] = useState('')
   const [motDePasse, setMotDePasse] = useState('')
@@ -79,6 +84,7 @@ export function InscriptionEnseignantForm({
         email: email.trim(),
         motDePasse,
         etablissementId,
+        ...(matieres.length ? { matieres } : {}),
       })
       router.push('/connexion?from=/prof&inscrit=1')
     } catch (err) {
@@ -161,6 +167,19 @@ export function InscriptionEnseignantForm({
         onChange={(e) => setMotDePasse(e.target.value)}
         required
       />
+
+      {subjects.length > 0 ? (
+        <SubjectPicker
+          options={subjects}
+          selected={matieres}
+          onChange={setMatieres}
+          disabled={submitting}
+        />
+      ) : (
+        <p className="text-sm text-ink-muted">
+          Les matières sont indisponibles. Vous pourrez les choisir dans votre profil.
+        </p>
+      )}
 
       <Button type="submit" size="lg" loading={submitting} className="mt-1 w-full">
         Créer mon compte

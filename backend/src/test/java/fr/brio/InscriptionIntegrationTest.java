@@ -21,6 +21,9 @@ import java.util.UUID;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 @SpringBootTest
@@ -41,6 +44,46 @@ class InscriptionIntegrationTest {
     void setup() {
         etablissementId = classeService.creerEtablissement(
                 "Collège Test", null, "college", null, null).id();
+    }
+
+    @Test
+    void authoringCatalogueIncludesSubjectsBeforePublication() throws Exception {
+        mockMvc.perform(get("/api/catalogue").param("enseignant", "true"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].matieres[?(@.matiereCode == 'svt')]").isNotEmpty())
+                .andExpect(jsonPath("$[0].matieres[0].chapitres").isEmpty());
+    }
+
+    @Test
+    void teacherPreferencesAreOptionalValidatedAndReplaceable() throws Exception {
+        mockMvc.perform(post("/api/comptes")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {"motDePasse":"motdepasse123", "nom":"Martin", "email":"prof@ecole.fr",
+                                 "matieres":["svt","mathematiques","svt"], "etablissementId":"%s"}
+                                """.formatted(etablissementId)))
+                .andExpect(status().isCreated());
+        var teacher = compteRepository.findByIdentifiantConnexion("prof@ecole.fr").orElseThrow();
+        var auth = user(teacher.getId().toString()).roles("ENSEIGNANT");
+        String path = "/api/prof/matieres";
+        mockMvc.perform(get(path).with(auth))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(2))
+                .andExpect(jsonPath("$[0]").value("mathematiques"))
+                .andExpect(jsonPath("$[1]").value("svt"));
+        mockMvc.perform(put(path).with(auth).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"matieres\":[\"anglais\"]}"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(1));
+        mockMvc.perform(put(path).with(auth).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"matieres\":[\"unknown\"]}"))
+                .andExpect(status().isBadRequest());
+        mockMvc.perform(get(path).with(auth)).andExpect(jsonPath("$[0]").value("anglais"));
+        mockMvc.perform(put(path).with(auth).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"matieres\":[]}"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$").isEmpty());
+        mockMvc.perform(get(path).with(user(teacher.getId().toString()).roles("ELEVE")))
+                .andExpect(status().isForbidden());
     }
 
     @Test

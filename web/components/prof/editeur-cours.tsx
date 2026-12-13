@@ -13,6 +13,7 @@ import {
   type ViolationContenu,
 } from '@brio/api-client'
 
+import { LibraryPicker } from './library-picker'
 import { ChapterView } from '@/components/chapter-view'
 import { Icon } from '@/components/ui/icon'
 import { Infobulle, InfobulleProvider } from '@/components/ui/infobulle'
@@ -305,7 +306,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
             href="/prof"
             className="mt-4 inline-block rounded-pill bg-accent px-4 py-2 font-display text-sm font-extrabold text-surface-panel"
           >
-            Retour à mes cours
+            Retour à mes ressources
           </Link>
         </div>
       </div>
@@ -383,9 +384,10 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
     type: BlocType,
     exerciseType?: ExerciceType,
     index?: number,
-    preset?: ExercicePreset
+    preset?: ExercicePreset,
+    linked?: Bloc
   ) {
-    const bloc = nouveauBloc(type, exerciseType, preset)
+    const bloc = linked ?? nouveauBloc(type, exerciseType, preset)
     const blocks = [...sectionActive.blocks]
     if (typeof index === 'number') {
       blocks.splice(index, 0, bloc)
@@ -406,6 +408,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
 
   function dupliquerBloc(bloc: Bloc, index: number) {
     const copie: Bloc = { ...bloc, id: nouveauBloc(bloc.type).id }
+    if (copie.type === 'exercise') delete copie.libraryId
     const blocks = [...sectionActive.blocks]
     blocks.splice(index + 1, 0, copie)
     majSection(sectionActive.id, { blocks })
@@ -429,7 +432,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
         <header className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-panel px-4 py-3">
           <Link
             href="/prof"
-            aria-label="Retour à mes cours"
+            aria-label="Retour à mes ressources"
             className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line text-ink-muted hover:text-ink"
           >
             <Icon name="arrow-right" size={16} className="rotate-180" aria-hidden="true" />
@@ -557,6 +560,9 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
             </div>
           ) : (
             <div className="mx-auto max-w-[72ch]">
+              <LibraryPicker
+                onInsert={(bloc) => insererBloc(bloc.type, undefined, undefined, undefined, bloc)}
+              />
               {/* barre de partie */}
               <div className="mb-3 flex items-center justify-between gap-3">
                 <span className="font-display text-xs font-bold uppercase tracking-wide text-ink-muted">
@@ -619,12 +625,26 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
                           onDupliquer={() => dupliquerBloc(bloc, i)}
                           onSupprimer={() => supprimerBloc(bloc.id)}
                         >
-                          <BlocEditeur
-                            bloc={bloc}
-                            onModifier={(patch) => majBloc(sectionActive.id, bloc.id, patch)}
-                            onFocusBloc={() => setBlocActifId(bloc.id)}
-                            competences={competencesDuNiveau}
-                          />
+                          {typeof bloc.libraryId === 'string' ? (
+                            <div className="space-y-2">
+                              <p className="font-bold">
+                                {String(bloc.titre ?? bloc.prompt ?? 'Exercice')}
+                              </p>
+                              <Link
+                                className="text-sm font-bold text-accent-ink hover:underline"
+                                href="/prof#exercices"
+                              >
+                                Exercice lié · Modifier dans mes ressources
+                              </Link>
+                            </div>
+                          ) : (
+                            <BlocEditeur
+                              bloc={bloc}
+                              onModifier={(patch) => majBloc(sectionActive.id, bloc.id, patch)}
+                              onFocusBloc={() => setBlocActifId(bloc.id)}
+                              competences={competencesDuNiveau}
+                            />
+                          )}
                         </BlocLigne>
                         <AjoutBloc onInserer={(t, e, p) => insererBloc(t, e, i + 1, p)} />
                       </Fragment>

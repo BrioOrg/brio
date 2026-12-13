@@ -138,13 +138,13 @@ describe('BottomNav', () => {
 
     const nav = screen.getByRole('navigation', { name: "Navigation de l'espace enseignant" })
     expect(nav).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Mes cours' })).toHaveAttribute('href', '/prof')
+    expect(screen.getByRole('link', { name: 'Mes ressources' })).toHaveAttribute('href', '/prof')
     expect(screen.getByRole('link', { name: 'Mes classes' })).toHaveAttribute(
       'href',
       '/prof/classes'
     )
     expect(screen.getByRole('link', { name: 'Devoirs' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('link', { name: 'Mes cours' })).not.toHaveAttribute('aria-current')
+    expect(screen.getByRole('link', { name: 'Mes ressources' })).not.toHaveAttribute('aria-current')
     expect(screen.queryByRole('button')).not.toBeInTheDocument()
   })
 })

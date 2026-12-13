@@ -50,6 +50,9 @@ public class Cours implements Persistable<UUID> {
     @Column(nullable = false)
     private String statut;
 
+    @Column(name = "devoir_seul", nullable = false)
+    private boolean devoirSeul;
+
     @Column(name = "version_publiee")
     private Integer versionPubliee;
 
@@ -78,6 +81,12 @@ public class Cours implements Persistable<UUID> {
         this.createdAt = Instant.now();
         this.updatedAt = this.createdAt;
     }
+
+    public void reserverAuDevoir() {
+        this.devoirSeul = true;
+    }
+
+    public boolean isDevoirSeul() { return devoirSeul; }
 
     @PostLoad
     void markNotNew() {

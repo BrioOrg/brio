@@ -21,7 +21,7 @@ import org.springframework.stereotype.Repository;
 class ExercicesRedigesRepository {
     private static final String DEFINITIONS = """
             SELECT id, version, cours_id, auteur_id, titre, enonce, reponse_attendue, corrige,
-                   mode_correction, photo_autorisee, copie_modele, echeance, publie_at, cloture_at, cle_correction
+                   mode_correction, photo_autorisee, copie_modele, echeance, publie_at, cloture_at, cle_correction, bibliotheque
             FROM exercices.rediges_definitions
             """;
     private final RowMapper<ExerciceRedige> definition = (rs, row) -> new ExerciceRedige(
@@ -33,7 +33,7 @@ class ExercicesRedigesRepository {
             instant(rs.getObject("echeance", OffsetDateTime.class)),
             instant(rs.getObject("publie_at", OffsetDateTime.class)),
             instant(rs.getObject("cloture_at", OffsetDateTime.class)),
-            lireJson(rs.getString("cle_correction"), CleCorrection.class));
+            lireJson(rs.getString("cle_correction"), CleCorrection.class), rs.getBoolean("bibliotheque"));
 
     private static final String COPIES = """
             SELECT s.version, s.eleve_id, s.titre, s.enonce, s.corrige, s.copie_modele,
@@ -72,13 +72,24 @@ class ExercicesRedigesRepository {
     }
 
     List<ExerciceRedige> pourCours(UUID coursId) {
-        return jdbc.sql(DEFINITIONS + "WHERE cours_id = :cours AND publie_at IS NOT NULL ORDER BY publie_at, id")
+        return jdbc.sql(DEFINITIONS + "WHERE cours_id = :cours AND publie_at IS NOT NULL AND NOT remplace ORDER BY publie_at, id")
                 .param("cours", coursId).query(definition).list();
     }
 
     List<ExerciceRedige> pourAuteur(UUID auteurId) {
         return jdbc.sql(DEFINITIONS + "WHERE auteur_id = :auteur ORDER BY modifie_at DESC, id")
                 .param("auteur", auteurId).query(definition).list();
+    }
+
+    void remplacer(UUID coursId) {
+        jdbc.sql("""
+                UPDATE exercices.rediges_definitions SET remplace = true
+                WHERE cours_id = ? AND bibliotheque AND NOT remplace
+                """).param(coursId).update();
+    }
+
+    void marquerBibliotheque(UUID id) {
+        jdbc.sql("UPDATE exercices.rediges_definitions SET bibliotheque = true WHERE id = ?").param(id).update();
     }
 
     void creer(ExerciceRedige e, Instant instant) {

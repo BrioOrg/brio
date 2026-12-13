@@ -106,5 +106,6 @@ final class ExercicesRedigesContrats {
             CleCorrection cleCorrection,
             Instant echeance,
             boolean publie,
-            boolean cloture) {}
+            boolean cloture,
+            boolean bibliotheque) {}
 }

@@ -54,6 +54,7 @@ export type BlocType =
   | 'solid'
   | 'code'
   | 'exercise'
+  | 'written'
 
 /** Une ligne d'un bloc « calcul » (ADR 0042) : la ligne en LaTeX, et ses champs facultatifs. */
 export type LigneCalcul = { latex: string; note?: string; focus?: string; op?: string }
@@ -240,6 +241,7 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   tree: 'Arbre',
   solid: 'Solide',
   code: 'Programme',
+  written: 'Réponse rédigée',
   exercise: 'Exercice',
 }
 
@@ -385,6 +387,8 @@ export function nouveauBloc(
       // Scratch par défaut : c'est le seul langage de programmation du collège (cycle 4,
       // algorithmique). « Texte » reste à un clic pour du pseudo-code ou une sortie.
       return { id: genId(), type, language: 'scratch', code: '' }
+    case 'written':
+      return { id: genId(), type: 'written' }
     case 'exercise':
       return nouvelExercice(exerciseType ?? 'paper', preset)
   }
@@ -519,7 +523,7 @@ function sansChampsVides(bloc: Bloc): Bloc {
  * (objectifs, en-têtes de tableau entièrement vides, formule d'étape vide), et avec la banque du
  * texte à trous triée. Appliqué à chaque enregistrement, il répare aussi un brouillon ancien.
  */
-function blocServi(bloc: Bloc): Bloc {
+export function blocServi(bloc: Bloc): Bloc {
   const b = sansChampsVides(bloc)
   switch (b.type) {
     case 'objectives':
@@ -1598,6 +1602,7 @@ export function exerciceComplet(bloc: Bloc): boolean {
 const CHAMPS_CORRECTION = ['expected', 'acceptedAnswers', 'answer', 'tolerance', 'caseSensitive']
 
 function blocPourApercu(bloc: Bloc): Bloc {
+  if (bloc.type === 'written') return { id: bloc.id, type: 'prose', text: bloc.titre }
   if (bloc.type === 'tree') {
     const { id, type, title, alt, caption } = bloc
     return { id, type, title, alt, caption, ...arbrePourApercu(bloc) }

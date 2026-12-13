@@ -1,7 +1,5 @@
 package fr.brio.contenu.web;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import fr.brio.contenu.CoursEditionService;
 import fr.brio.contenu.api.CreerBrouillonCommand;
 import fr.brio.contenu.api.ModifierBrouillonCommand;
@@ -44,15 +42,12 @@ class ProfCoursController {
 
     private final CoursEditionService editionService;
     private final EnseignantContexteQuery enseignantContexte;
-    private final ObjectMapper objectMapper;
 
     ProfCoursController(
             CoursEditionService editionService,
-            EnseignantContexteQuery enseignantContexte,
-            ObjectMapper objectMapper) {
+            EnseignantContexteQuery enseignantContexte) {
         this.editionService = editionService;
         this.enseignantContexte = enseignantContexte;
-        this.objectMapper = objectMapper;
     }
 
     @GetMapping(produces = MediaType.APPLICATION_JSON_VALUE)
@@ -84,7 +79,7 @@ class ProfCoursController {
         return new CoursDetailResponse(
                 cours.getId(), cours.getTitre(), cours.getNiveauCode(), cours.getMatiereCode(),
                 cours.getStatut(), cours.getVersionPubliee(),
-                parseContent(cours.getBrouillonContent()),
+                editionService.contenuBrouillon(cours),
                 editionService.porteesDe(coursId),
                 cours.getUpdatedAt());
     }
@@ -181,17 +176,5 @@ class ProfCoursController {
 
     private static UUID auteurId(UserDetails principal) {
         return UUID.fromString(principal.getUsername());
-    }
-
-    /** Draft content is stored as a JSON string; return it as an embedded object, or null. */
-    private JsonNode parseContent(String brouillonContent) {
-        if (brouillonContent == null || brouillonContent.isBlank()) {
-            return null;
-        }
-        try {
-            return objectMapper.readTree(brouillonContent);
-        } catch (Exception e) {
-            throw new IllegalStateException("Draft content is not valid JSON", e);
-        }
     }
 }

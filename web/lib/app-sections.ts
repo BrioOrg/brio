@@ -117,11 +117,12 @@ export function navigationEleve(communauteActive: boolean): {
 
 // The teacher space (/prof), one section per page that exists there, plus the Bibliothèque: a
 // teacher browsing the catalogue keeps this navigation (#488), so they are never dropped into the
-// student one, whose Accueil sends them straight back. "/prof" is the teacher home (Mes cours), and
-// a course editor (/prof/cours/{id}) belongs to it too; the other sections claim longer prefixes,
-// so they win over it and over the Bibliothèque's "/".
+// student one, whose Accueil sends them straight back. "/prof" is the teacher home (Mes
+// ressources, their own courses and exercises, #490), and a course editor (/prof/cours/{id})
+// belongs to it too; the other sections claim longer prefixes, so they win over it and over the
+// Bibliothèque's "/".
 export const PROF_SECTIONS: AppSection[] = [
-  { key: 'cours', label: 'Mes cours', icon: 'book-open', href: '/prof', routes: ['/prof'] },
+  { key: 'cours', label: 'Mes ressources', icon: 'book-open', href: '/prof', routes: ['/prof'] },
   {
     key: 'classes',
     label: 'Mes classes',

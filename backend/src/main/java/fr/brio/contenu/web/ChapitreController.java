@@ -15,6 +15,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -34,11 +35,11 @@ class ChapitreController {
     @GetMapping(value = "/catalogue", produces = MediaType.APPLICATION_JSON_VALUE)
     @Operation(
             summary = "Catalogue des chapitres publiés",
-            description = "Retourne l'arbre complet niveau → matière → chapitres. Les données d'évaluation ne sont jamais incluses."
+            description = "Retourne l'arbre complet niveau → matière → chapitres. Avec enseignant=true, retourne les niveaux et matières de création sans chapitres."
     )
     @ApiResponse(responseCode = "200", description = "Catalogue retourné")
-    ResponseEntity<List<CatalogueNiveauDto>> getCatalogue() {
-        return ResponseEntity.ok(contenuService.getCatalogue());
+    ResponseEntity<List<CatalogueNiveauDto>> getCatalogue(@RequestParam(defaultValue = "false") boolean enseignant) {
+        return ResponseEntity.ok(enseignant ? contenuService.getTeacherCatalogue() : contenuService.getCatalogue());
     }
 
     @GetMapping(value = "/chapitres/{niveau}/{matiere}/{slug}", produces = MediaType.APPLICATION_JSON_VALUE)

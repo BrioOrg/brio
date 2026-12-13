@@ -130,10 +130,16 @@ function CarteDevoir({
       </div>
       {lien && (
         <Link href={lien} className={LIEN_CONTENU}>
-          {devoir.sourceType === 'cours' ? 'Ouvrir le cours' : 'Ouvrir le chapitre'}
+          {devoir.sourceType === 'cours'
+            ? 'Ouvrir le cours'
+            : devoir.sourceType === 'chapitre'
+              ? 'Ouvrir le chapitre'
+              : 'Ouvrir l’exercice'}
         </Link>
       )}
-      {aFaire && <DeposerCopie devoirId={devoir.id} />}
+      {aFaire && ['cours', 'chapitre'].includes(devoir.sourceType) && (
+        <DeposerCopie devoirId={devoir.id} />
+      )}
     </li>
   )
 }

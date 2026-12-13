@@ -28,8 +28,8 @@ export const DevoirEleveVueSchema = z.object({
   titre: z.string(),
   consigne: z.string().nullish(),
   enseignant: z.string().nullish(), // absent quand identite n'a pas de nom pour l'auteur
-  sourceType: z.string(), // 'cours' | 'chapitre'
-  sourceRef: z.string(), // id du cours / slug du chapitre
+  sourceType: z.string(), // 'cours' | 'chapitre' | 'exercice' | 'papier' | 'redige'
+  sourceRef: z.string(), // course id, chapter slug or written instance id
   echeanceAt: z.string(),
   nombreExercices: z.number(),
   statutRendu: z.string(), // 'non_commence' | 'en_cours' | 'rendu'
@@ -68,6 +68,7 @@ export type ReussiteCompetence = z.infer<typeof ReussiteCompetenceSchema>
 /** Le tableau de bord d'un devoir (compteurs + par élève + par compétence). */
 export const TableauDeBordDevoirSchema = z.object({
   devoirId: z.string(),
+  exerciceRevueId: z.string().uuid().nullish(),
   titre: z.string(),
   echeanceAt: z.string(),
   total: z.number(),
@@ -115,11 +116,33 @@ const CreationSchema = z.object({ id: z.string() })
 
 /** Crée un devoir et renvoie son id. L'auteur et l'établissement sont dérivés côté serveur. */
 export async function creerDevoir(baseUrl: string, input: CreerDevoirInput): Promise<string> {
+  return postDevoir(baseUrl, '/api/prof/devoirs', input)
+}
+
+export function assignerExercice(
+  baseUrl: string,
+  input: Pick<CreerDevoirInput, 'classeId' | 'titre' | 'consigne' | 'echeanceAt'> & {
+    exerciceId: string
+  }
+): Promise<string> {
+  return postDevoir(baseUrl, '/api/prof/devoirs/exercice', input)
+}
+
+export async function terminerSurPapier(baseUrl: string, id: string): Promise<void> {
+  const res = await fetch(`${baseUrl}/api/devoirs/${encodeURIComponent(id)}/auto-evaluation`, {
+    method: 'POST',
+    credentials: 'include',
+    headers: csrfHeaders(await ensureCsrfToken(baseUrl)),
+  })
+  if (!res.ok) throw devoirError(res.status, 'Impossible de rendre ce devoir.')
+}
+
+async function postDevoir(baseUrl: string, path: string, input: object): Promise<string> {
   const headers = {
     'Content-Type': 'application/json',
     ...csrfHeaders(await ensureCsrfToken(baseUrl)),
   }
-  const res = await fetch(`${baseUrl}/api/prof/devoirs`, {
+  const res = await fetch(`${baseUrl}${path}`, {
     method: 'POST',
     credentials: 'include',
     headers,

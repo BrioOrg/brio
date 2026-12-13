@@ -1,8 +1,11 @@
 package fr.brio;
 
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
 import static org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.springSecurity;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
@@ -13,11 +16,15 @@ import static org.springframework.test.web.servlet.setup.MockMvcBuilders.webAppC
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import fr.brio.contenu.CoursEditionService;
+import fr.brio.contenu.CoursIntrouvableException;
+import fr.brio.contenu.CoursLectureService;
 import fr.brio.contenu.api.CreerBrouillonCommand;
+import fr.brio.contenu.api.ExerciceDevoirApi;
 import fr.brio.identite.ClasseService;
 import fr.brio.identite.CompteService;
 import fr.brio.identite.api.ClasseInfo;
 import java.time.LocalDate;
+import java.util.Set;
 import java.util.UUID;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -46,6 +53,8 @@ class ProfCoursControllerIntegrationTest {
     @Autowired CompteService compteService;
     @Autowired CoursEditionService coursEditionService;
     @Autowired ObjectMapper objectMapper;
+    @Autowired CoursLectureService lecture;
+    @Autowired ExerciceDevoirApi devoirs;
 
     MockMvc mockMvc;
 
@@ -206,6 +215,8 @@ class ProfCoursControllerIntegrationTest {
         var code = classeService.genererCode(classeA.id(), teacher, 14, 40);
         UUID eleve = classeService.rejoindreParCode(code.code(), "motdepasse123", "Alice").id();
 
+        mockMvc.perform(get(BANK).with(user(eleve.toString()).roles("ELEVE")))
+                .andExpect(status().isForbidden());
         mockMvc.perform(post("/api/prof/cours").with(user(eleve.toString()).roles("ELEVE"))
                         .with(csrf()).contentType(MediaType.APPLICATION_JSON).content(creerBody()))
                 .andExpect(status().isForbidden());
@@ -253,5 +264,87 @@ class ProfCoursControllerIntegrationTest {
                   ]
                 }
                 """);
+    }
+
+    private static final String BANK = "/api/prof/bibliotheque";
+    private static final String NUMERIC = """
+            {"titre":"Somme","niveauCode":"3e","matiereCode":"mathematiques",
+             "block":{"type":"exercise","exerciseType":"numeric","prompt":"2 + 3 ?","answer":5,"tolerance":0}}
+            """;
+
+    private UUID enregistrerExercice(String body) throws Exception {
+        var result = mockMvc.perform(post(BANK).with(user(teacher.toString()).roles("ENSEIGNANT")).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.createdAt").isString())
+                .andReturn();
+        return UUID.fromString(objectMapper.readTree(result.getResponse().getContentAsByteArray()).get("id").asText());
+    }
+
+    @Test
+    void shouldResolveOnlyOwnResourcesAndFreezePublishedAnswersEvenAfterArchive() throws Exception {
+        UUID id = enregistrerExercice(NUMERIC);
+        UUID other = creerEnseignant();
+        mockMvc.perform(get(BANK).with(user(other.toString()).roles("ENSEIGNANT")))
+                .andExpect(status().isOk()).andExpect(jsonPath("$").isEmpty());
+        mockMvc.perform(put(BANK + "/{id}", id).with(user(other.toString()).roles("ENSEIGNANT"))
+                        .with(csrf()).contentType(MediaType.APPLICATION_JSON).content(NUMERIC))
+                .andExpect(status().isNotFound());
+        var doc = objectMapper.readTree("""
+                {"schemaVersion":1,"id":"calcul","title":"Calcul","sections":[
+                    {"id":"sommes","title":"Sommes","kind":"exercises","blocks":[
+                        {"type":"exercise","id":"a","libraryId":"%s"}]}]}
+                """.formatted(id));
+        UUID tentative = coursEditionService.creerBrouillon(new CreerBrouillonCommand(
+                other, etablissementId, "Calcul", "3e", "mathematiques", doc));
+        mockMvc.perform(get("/api/prof/cours/{id}", tentative).with(user(other.toString()).roles("ENSEIGNANT")))
+                .andExpect(status().isNotFound());
+        UUID cours = coursEditionService.creerBrouillon(new CreerBrouillonCommand(
+                teacher, etablissementId, "Calcul", "3e", "mathematiques", doc));
+        coursEditionService.publier(cours, teacher);
+        mockMvc.perform(put(BANK + "/{id}", id).with(user(teacher.toString()).roles("ENSEIGNANT"))
+                        .with(csrf()).contentType(MediaType.APPLICATION_JSON)
+                        .content(NUMERIC.replace("2 + 3", "3 + 2")))
+                .andExpect(status().isOk());
+        mockMvc.perform(delete(BANK + "/{id}", id).with(user(teacher.toString()).roles("ENSEIGNANT")).with(csrf()))
+                .andExpect(status().isNoContent());
+        mockMvc.perform(get(BANK).with(user(teacher.toString()).roles("ENSEIGNANT")))
+                .andExpect(jsonPath("$").isEmpty());
+        mockMvc.perform(get("/api/prof/cours/{id}", cours).with(user(teacher.toString()).roles("ENSEIGNANT")))
+                .andExpect(jsonPath("$.content.sections[0].blocks[0].prompt").value("3 + 2 ?"));
+        assertThat(lecture.contenuPublie(cours).orElseThrow().toString())
+                .contains("2 + 3 ?").doesNotContain("answer", "libraryId");
+        coursEditionService.publier(cours, teacher);
+        assertThat(lecture.contenuPublie(cours).orElseThrow().toString()).contains("3 + 2 ?");
+    }
+
+    @Test
+    void shouldCreatePrivateImmutableAssignmentsWithDistinctExerciseIds() throws Exception {
+        UUID id = enregistrerExercice(NUMERIC);
+        var first = devoirs.publier(teacher, classeA.id(), id);
+        var second = devoirs.publier(teacher, classeA.id(), id);
+        assertThat(first.exerciceId()).isNotEqualTo(second.exerciceId());
+        assertThat(lecture.estVisiblePour(first.coursId(), Set.of(classeA.id()))).isTrue();
+        assertThat(lecture.estVisiblePour(first.coursId(), Set.of(UUID.randomUUID()))).isFalse();
+        assertThat(lecture.coursVisiblesPour(Set.of(classeA.id()))).isEmpty();
+        assertThat(coursEditionService.listerCoursDe(teacher)).isEmpty();
+        assertThatThrownBy(() -> coursEditionService.publier(first.coursId(), teacher))
+                .isInstanceOf(CoursIntrouvableException.class);
+    }
+
+    @Test
+    void shouldKeepWrittenCorrectionOutsideTheHomeworkDocument() throws Exception {
+        UUID id = enregistrerExercice("""
+                {"titre":"Somme","niveauCode":"3e","matiereCode":"mathematiques",
+                 "block":{"type":"written","modeCorrection":"enseignant","enonce":"Expliquez 2 + 3.",
+                          "corrige":"La somme vaut cinq."}}
+                """);
+        var snapshot = devoirs.publier(teacher, classeA.id(), id);
+        assertThat(snapshot.redige()).isTrue();
+        assertThat(snapshot.revueEnseignant()).isTrue();
+        mockMvc.perform(get("/api/prof/exercices-rediges").with(user(teacher.toString()).roles("ENSEIGNANT")))
+                .andExpect(jsonPath("$[0].bibliotheque").value(true));
+        assertThat(lecture.contenuPublie(snapshot.coursId()).orElseThrow().toString())
+                .contains("Somme").doesNotContain("cinq", "corrige");
     }
 }

@@ -69,7 +69,7 @@ function ZoneAuto({
     const el = ref.current
     if (el) {
       el.style.height = 'auto'
-      el.style.height = `${el.scrollHeight}px`
+      if (el.scrollHeight) el.style.height = `${el.scrollHeight}px`
     }
   }, [value])
   return (

@@ -1386,6 +1386,21 @@ async function coursPublie(req, res, segment) {
   }
   // A path id that is no UUID fails conversion: GlobalExceptionHandler's generic 400.
   if (!UUID_JAVA.test(coursId)) return send(res, 400, { error: 'Requête invalide' })
+  const assigned = [...directAssignments.values()].find(
+    (d) => d.sourceRef === coursId && d.sourceType !== 'redige'
+  )
+  if (assigned) {
+    if (!eleve3eC(req) || assigned.classeId !== PROF_CLASSE_3EC.id) return send(res, 403)
+    return send(
+      res,
+      200,
+      asServed({
+        id: coursId,
+        title: assigned.titre,
+        sections: [{ id: 'exercice', title: assigned.titre, blocks: [assigned.block] }],
+      })
+    )
+  }
   const cours = [...COURS, COURS_HORS_PORTEE].find((c) => c.id === coursId.toLowerCase())
   if (!cours) return send(res, 404)
   const classesDuLecteur = sansClasse(req) || enseignant(req) ? [] : [CLASSE.id]
@@ -1466,6 +1481,112 @@ function send(res, status, body) {
   res.end(body === undefined ? '' : JSON.stringify(body))
 }
 
+const libraryExercises = new Map()
+const subjectPreferences = new Map()
+// Each direct assignment gets a private copy. The two 3e C students can exercise this flow.
+const directAssignments = new Map()
+function directView(item, student) {
+  const { id, classeId, titre, consigne, sourceType, sourceRef, echeanceAt, ouvreAt } = item
+  return {
+    id,
+    classeId,
+    titre,
+    consigne,
+    sourceType,
+    sourceRef,
+    echeanceAt,
+    ouvreAt,
+    nombreExercices: 1,
+    statut: 'publie',
+    statutRendu: item.done.has(student) ? 'rendu' : 'non_commence',
+    corrige: false,
+  }
+}
+
+async function directHomework(req, res, pathname, searchParams) {
+  const owner = sessionEnseignant(req)
+  const student = eleve3eC(req)?.compteId
+  if (!connecte(req)) return send(res, 401)
+  if (pathname.startsWith('/api/prof/') && !owner) return send(res, 403)
+  if (req.method === 'POST' && pathname === '/api/prof/devoirs/exercice') {
+    const input = await corps(req)
+    if (![PROF_CLASSE.id, PROF_CLASSE_3EC.id].includes(input?.classeId)) return send(res, 403)
+    if (!(Date.parse(input.echeanceAt) > Date.now()) || !input.titre?.trim()) return send(res, 400)
+    const item = libraryExercises.get(input.exerciceId)
+    if (!item || item.archive || item.owner !== owner) return send(res, 404)
+    const { block, titre } = structuredClone(item)
+    const id = randomUUID(),
+      sourceRef = randomUUID()
+    const sourceType =
+      block.type === 'written' ? 'redige' : block.exerciseType === 'paper' ? 'papier' : 'exercice'
+    if (sourceType === 'redige')
+      writtenDrafts.set(sourceRef, {
+        ...block,
+        id: sourceRef,
+        titre,
+        coursId: randomUUID(),
+        owner,
+        version: 1,
+        publie: true,
+        assignmentId: id,
+      })
+    directAssignments.set(id, {
+      ...input,
+      id,
+      block,
+      owner,
+      sourceRef,
+      sourceType,
+      ouvreAt: new Date().toISOString(),
+      done: new Set(),
+    })
+    return send(res, 201, { id })
+  }
+  if (req.method === 'GET' && pathname === '/api/prof/devoirs') {
+    const group = searchParams.get('classeId')
+    if (![PROF_CLASSE.id, PROF_CLASSE_3EC.id].includes(group)) return send(res, 403)
+    return send(
+      res,
+      200,
+      [...directAssignments.values()]
+        .filter((d) => d.owner === owner && d.classeId === group)
+        .map((d) => directView(d))
+    )
+  }
+  const dashboard = pathname.match(/^\/api\/prof\/devoirs\/([^/]+)\/tableau-de-bord$/)
+  if (dashboard && req.method === 'GET') {
+    const item = directAssignments.get(dashboard[1])
+    if (!item || item.owner !== owner) return send(res, 404)
+    const roster = item.classeId === PROF_CLASSE.id ? [PROF_INSCRIT] : Object.values(ELEVES_3EC)
+    const eleves = roster.map(({ compteId, nomAffiche }) => ({
+      eleveId: compteId,
+      nomAffiche,
+      statut: directView(item, compteId).statutRendu,
+    }))
+    return send(res, 200, {
+      devoirId: item.id,
+      titre: item.titre,
+      echeanceAt: item.echeanceAt,
+      total: eleves.length,
+      nbRendu: item.done.size,
+      nbEnCours: 0,
+      nbNonCommence: eleves.length - item.done.size,
+      eleves,
+      parCompetence: [],
+      exerciceRevueId: item.block.modeCorrection === 'enseignant' ? item.sourceRef : null,
+    })
+  }
+  const paper = pathname.match(/^\/api\/devoirs\/([^/]+)\/auto-evaluation$/)
+  if (paper && req.method === 'POST') {
+    const item = directAssignments.get(paper[1])
+    if (!student || item?.classeId !== PROF_CLASSE_3EC.id || item.sourceType !== 'papier')
+      return send(res, 404)
+    item.done.add(student)
+    return send(res, 204)
+  }
+  return send(res, 404)
+}
+
 const writtenDrafts = new Map()
 const writtenSubmissions = new Map()
 
@@ -1500,9 +1621,12 @@ function writtenStudentView(exercise, submission) {
   }
 }
 
-function writtenTeacherView({ owner: _owner, ...exercise }) {
+function writtenTeacherView(draft) {
+  const exercise = { ...draft }
+  delete exercise.owner
   return {
     ...exercise,
+    bibliotheque: Boolean(exercise.assignmentId),
     modeCorrection: exercise.modeCorrection ?? 'automatique',
     photoAutorisee: exercise.photoAutorisee ?? false,
     cloture: writtenExerciseClosed(exercise),
@@ -1649,6 +1773,9 @@ async function writtenExercises(req, res, pathname, searchParams) {
   const [, id, action] = match
   const exercise = [...writtenCatalogue, ...teacherExercises].find((item) => item.id === id)
   if (!exercise) return send(res, 404)
+  const assigned = directAssignments.get(exercise.assignmentId)
+  if (assigned && (!eleve3eC(req) || assigned.classeId !== PROF_CLASSE_3EC.id))
+    return send(res, 403)
   if (exercise.coursId && sansClasse(req)) return send(res, 403)
   const session = cookies(req).find((cookie) => cookie.startsWith('JSESSIONID='))
   const key = `${session}/${id}/${exercise.version}`
@@ -1692,6 +1819,7 @@ async function writtenExercises(req, res, pathname, searchParams) {
     if (input.reponse.length > 1200) return send(res, 422, { code: 'REPONSE_IA_TROP_LONGUE' })
     submission.retourIa = { etat: 'en_attente', minimum: 0, criteres: [] }
     writtenSubmissions.set(key, submission)
+    if (assigned) assigned.done.add(eleve3eC(req).compteId)
     // Fixture only. The real API calls the provider, validates the result, and saves it once.
     setTimeout(() => {
       submission.retourIa = {
@@ -1708,6 +1836,7 @@ async function writtenExercises(req, res, pathname, searchParams) {
   if (exercise.modeCorrection === 'enseignant') {
     if (!piece && !input?.reponse?.trim()) return send(res, 422, { code: 'COPIE_VIDE' })
     writtenSubmissions.set(key, submission)
+    if (assigned) assigned.done.add(eleve3eC(req).compteId)
     return send(res, 200, writtenStudentView(exercise, submission))
   }
   const answer = input?.reponse?.replace(/\s+/g, '')
@@ -1717,6 +1846,7 @@ async function writtenExercises(req, res, pathname, searchParams) {
   // This fake only recognises the equivalent spellings used in the browser fixtures.
   submission.correct = rc === answer || !!firstEquivalentAnswers.get(rc)?.includes(answer)
   writtenSubmissions.set(key, submission)
+  if (assigned) assigned.done.add(eleve3eC(req).compteId)
   return send(res, 200, writtenStudentView(exercise, submission))
 }
 
@@ -1771,6 +1901,52 @@ const server = createServer(async (req, res) => {
     })
   }
 
+  if (pathname === '/api/catalogue' && searchParams.get('enseignant') === 'true') {
+    return send(
+      res,
+      200,
+      ['6e', '5e', '4e', '3e'].map((niveauCode) => ({
+        niveauCode,
+        niveauLibelle: niveauCode,
+        matieres: [
+          { matiereCode: 'mathematiques', matiereLibelle: 'Mathématiques', chapitres: [] },
+          { matiereCode: 'francais', matiereLibelle: 'Français', chapitres: [] },
+        ],
+      }))
+    )
+  }
+  if (pathname === '/api/prof/matieres' || pathname.startsWith('/api/prof/bibliotheque')) {
+    const owner = sessionEnseignant(req)
+    if (!owner) return send(res, connecte(req) ? 403 : 401)
+    if (pathname === '/api/prof/matieres') {
+      if (req.method === 'PUT') subjectPreferences.set(owner, (await corps(req)).matieres)
+      return send(res, 200, subjectPreferences.get(owner) ?? [])
+    }
+    const id = pathname.split('/')[4]
+    const old = libraryExercises.get(id)
+    if (id && old?.owner !== owner) return send(res, 404)
+    if (req.method === 'GET')
+      return send(
+        res,
+        200,
+        [...libraryExercises.values()].filter((item) => item.owner === owner && !item.archive)
+      )
+    if (req.method === 'DELETE' && old) {
+      old.archive = true
+      return send(res, 204)
+    }
+    const input = await corps(req)
+    const now = new Date().toISOString()
+    const item = {
+      ...input,
+      owner,
+      id: id ?? randomUUID(),
+      createdAt: old?.createdAt ?? now,
+      updatedAt: now,
+    }
+    libraryExercises.set(item.id, item)
+    return send(res, id ? 200 : 201, item)
+  }
   if (pathname.startsWith('/api/communaute/')) {
     return communaute(req, res, pathname, searchParams)
   }
@@ -1778,6 +1954,17 @@ const server = createServer(async (req, res) => {
     return moderationAdmin(req, res, pathname)
   }
 
+  if (pathname.startsWith('/api/prof/devoirs') || pathname.endsWith('/auto-evaluation'))
+    return directHomework(req, res, pathname, searchParams)
+  if (req.method === 'GET' && pathname === '/api/devoirs' && eleve3eC(req)) {
+    return send(
+      res,
+      200,
+      [...directAssignments.values()]
+        .filter((d) => d.classeId === PROF_CLASSE_3EC.id)
+        .map((d) => directView(d, eleve3eC(req).compteId))
+    )
+  }
   // PL-7 (#399): the 3e C salon and its students. null when the request is none of them.
   if ((await salonDe3eC(req, res, pathname)) !== null) return
 
@@ -1799,6 +1986,7 @@ const server = createServer(async (req, res) => {
           statut: 'publie',
           versionPubliee: 1,
           updatedAt: publieAt,
+          createdAt: publieAt,
         },
       ])
     }
@@ -1976,10 +2164,17 @@ const server = createServer(async (req, res) => {
     const soumission = pathname.match(/^\/api\/exercices\/([^/]+)\/soumissions$/)
     if (soumission) {
       if (!connecte(req)) return send(res, 401)
-      const block = await exercice(soumission[1])
+      const assigned = [...directAssignments.values()].find(
+        (d) =>
+          d.sourceType === 'exercice' && exerciceIdFor(d.sourceRef, d.block.id) === soumission[1]
+      )
+      if (assigned && (!eleve3eC(req) || assigned.classeId !== PROF_CLASSE_3EC.id))
+        return send(res, 403)
+      const block = assigned?.block ?? (await exercice(soumission[1]))
       if (!block) return send(res, 404)
       const resultat = evaluer(block, (await corps(req))?.answer)
       if (!resultat) return send(res, 400)
+      if (assigned) assigned.done.add(eleve3eC(req).compteId)
       soumissions += 1
       // T0 (#253), as SoumissionResponse.from: nothing that gives the answer away when wrong.
       return send(res, 200, {

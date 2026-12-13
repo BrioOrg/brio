@@ -4,7 +4,8 @@ import { useEffect, useId, useMemo, useState } from 'react'
 
 import { listerMesEtablissements, type EtablissementPublic } from '@brio/api-client'
 
-import { getCatalogue, type Catalogue } from '@/lib/api'
+import type { Catalogue } from '@/lib/api'
+import { getTeacherCatalogue } from '@/lib/teacher-subjects'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { MODELES, MODELE_DEFAUT, type ModeleId } from '@/lib/cours-modeles'
 
@@ -26,6 +27,7 @@ export type NouveauCoursValeurs = {
 }
 
 export function NouveauCoursDialog({
+  defaultSubject,
   titreInitial = '',
   intitule = 'Nouveau cours',
   libelleAction = 'Créer le cours',
@@ -35,6 +37,7 @@ export function NouveauCoursDialog({
   onValiderAction,
   onFermerAction,
 }: {
+  defaultSubject?: string
   titreInitial?: string
   intitule?: string
   libelleAction?: string
@@ -53,7 +56,7 @@ export function NouveauCoursDialog({
   const [chargementCatalogue, setChargementCatalogue] = useState(true)
   const [titre, setTitre] = useState(titreInitial)
   const [niveauCode, setNiveauCode] = useState('')
-  const [matiereCode, setMatiereCode] = useState('')
+  const [chosenSubject, setMatiereCode] = useState<string>()
   const [modele, setModele] = useState<ModeleId>(MODELE_DEFAUT)
   const [etablissements, setEtablissements] = useState<EtablissementPublic[]>([])
   const [etablissementId, setEtablissementId] = useState('')
@@ -75,7 +78,7 @@ export function NouveauCoursDialog({
 
   useEffect(() => {
     let vivant = true
-    getCatalogue()
+    getTeacherCatalogue()
       .then((c) => {
         if (vivant) setCatalogue(c)
       })
@@ -95,6 +98,9 @@ export function NouveauCoursDialog({
     const niveau = catalogue?.find((n) => n.niveauCode === niveauCode)
     return niveau?.matieres ?? []
   }, [catalogue, niveauCode])
+
+  const matiereCode =
+    chosenSubject ?? matieres.find((m) => m.matiereCode === defaultSubject)?.matiereCode ?? ''
 
   const pretAValider =
     titre.trim().length > 0 &&
@@ -152,7 +158,7 @@ export function NouveauCoursDialog({
                 value={niveauCode}
                 onChange={(e) => {
                   setNiveauCode(e.target.value)
-                  setMatiereCode('')
+                  setMatiereCode(undefined)
                 }}
                 disabled={chargementCatalogue}
                 className="rounded-lg border border-line bg-surface-page px-3 py-2 font-prose text-ink focus:border-accent focus:outline-none disabled:opacity-50"
@@ -186,6 +192,12 @@ export function NouveauCoursDialog({
               </select>
             </div>
           </div>
+
+          {!chargementCatalogue && !catalogue?.length && (
+            <p role="alert">
+              Impossible de charger les niveaux et les matières. Fermez puis rouvrez cette fenêtre.
+            </p>
+          )}
 
           {choisirEtablissement && (
             <div className="flex flex-col gap-1.5">

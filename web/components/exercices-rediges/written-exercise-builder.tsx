@@ -98,6 +98,11 @@ export function WrittenExerciseBuilder() {
       .then(([courses, exercises]) => {
         if (!controller.signal.aborted) {
           setCatalogue({ courses, exercises })
+          const requested = exercises.find((e) => e.id === location.hash.slice(1))
+          if (requested) {
+            setSelectedId(requested.id)
+            setForm(formFromExercise(requested))
+          }
           setError('')
         }
       })
@@ -227,7 +232,12 @@ export function WrittenExerciseBuilder() {
   return (
     <main className="bip-width space-y-5 py-6 font-prose text-ink sm:py-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="bip-display">Exercices rédigés</h1>
+        <div>
+          <Link href="/prof#exercices" className="font-bold hover:underline">
+            Retour à mes ressources
+          </Link>
+          <h1 className="bip-display">Publications et copies</h1>
+        </div>
         {catalogue && catalogue.courses.length > 0 && (
           <Button type="button" disabled={busy} onClick={() => selectExercise()}>
             Nouvel exercice
@@ -266,9 +276,9 @@ export function WrittenExerciseBuilder() {
 
       {catalogue && catalogue.courses.length === 0 && (
         <Panel className="space-y-3">
-          <p>Créez d’abord une leçon dans « Mes cours » pour y rattacher un exercice.</p>
+          <p>Créez d’abord une leçon dans « Mes ressources » pour y rattacher un exercice.</p>
           <Link href="/prof" className="font-semibold text-accent-ink underline">
-            Mes cours
+            Mes ressources
           </Link>
         </Panel>
       )}
@@ -361,7 +371,7 @@ export function WrittenExerciseBuilder() {
                 >
                   <option value="automatique">Automatique</option>
                   <option value="enseignant">Par l’enseignant</option>
-                  <option value="ia">Retour IA par critères (pilote)</option>
+                  <option value="ia">Assistée par IA</option>
                 </select>
               </label>
               {form.modeCorrection === 'automatique' && (

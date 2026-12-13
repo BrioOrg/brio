@@ -2,6 +2,8 @@ package fr.brio.identite.domain;
 
 import jakarta.persistence.*;
 import java.time.Instant;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.UUID;
 
 @Entity
@@ -76,6 +78,23 @@ public class Compte {
 
     @Column(name = "acces_reinitialise_par")
     private String accesReinitialisePar;
+
+    @ElementCollection
+    @CollectionTable(schema = "identite", name = "enseignant_matieres", joinColumns = @JoinColumn(name = "compte_id"))
+    @Column(name = "matiere_code", nullable = false, length = 64)
+    private Set<String> teachingSubjects = new HashSet<>();
+
+    public Set<String> teachingSubjects() {
+        return Set.copyOf(teachingSubjects);
+    }
+
+    public void replaceTeachingSubjects(Set<String> codes) {
+        if (role != RoleCompte.enseignant) {
+            throw new IllegalStateException("Only a teacher can choose teaching subjects");
+        }
+        teachingSubjects.clear();
+        teachingSubjects.addAll(codes);
+    }
 
     protected Compte() {}
 

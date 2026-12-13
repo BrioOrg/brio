@@ -4,6 +4,7 @@ import fr.brio.devoirs.domain.DerivationRendu;
 import fr.brio.devoirs.domain.Devoir;
 import fr.brio.devoirs.domain.Rendu;
 import fr.brio.devoirs.domain.RenduExercice;
+import fr.brio.exercices.api.CopieRedigeeRemise;
 import fr.brio.exercices.api.SoumissionEnregistree;
 import fr.brio.identite.api.InscriptionsQuery;
 import java.time.Instant;
@@ -47,6 +48,25 @@ class RenduProjection {
         }
         for (Devoir devoir : devoirs.findPubliesAvecExercice(evenement.exerciceId(), classes)) {
             projeter(devoir, evenement);
+        }
+    }
+
+    @ApplicationModuleListener
+    void onCopieRedigeeRemise(CopieRedigeeRemise event) {
+        Set<UUID> classes = inscriptions.classesDeLEleve(event.eleveId());
+        if (classes.isEmpty()) {
+            return;
+        }
+        for (Devoir devoir : devoirs.findPubliesAvecExercice(event.exerciceId(), classes)) {
+            if (!"redige".equals(devoir.getSourceType())) {
+                continue;
+            }
+            Rendu rendu = rendus.findByDevoirIdAndEleveId(devoir.getId(), event.eleveId())
+                    .orElseGet(() -> new Rendu(devoir.getId(), event.eleveId()));
+            if (rendu.getRenduAt() == null) {
+                rendu.appliquer(DerivationRendu.RENDU, null, Instant.now());
+                rendus.save(rendu);
+            }
         }
     }
 

@@ -62,6 +62,7 @@ const exerciseSchema = summarySchema.extend({
 })
 
 const teacherExerciseSchema = summarySchema.extend({
+  bibliotheque: z.boolean().optional(),
   version: z.number().int().positive(),
   coursId: identifier,
   enonce: z.string(),
@@ -114,7 +115,7 @@ export function formatExerciseDeadline(date: string) {
   return dateFormat.format(new Date(date))
 }
 
-async function requestExercise<T>(
+export async function requestExercise<T>(
   path: string,
   schema: z.ZodType<T>,
   {
@@ -123,7 +124,7 @@ async function requestExercise<T>(
     cookie,
     signal,
   }: {
-    method?: 'GET' | 'POST' | 'PUT'
+    method?: 'GET' | 'POST' | 'PUT' | 'DELETE'
     body?: object | FormData
     cookie?: string
     signal?: AbortSignal
@@ -151,7 +152,7 @@ async function requestExercise<T>(
       parsed.success ? parsed.data.code : undefined
     )
   }
-  return schema.parse(await response.json())
+  return schema.parse(response.status === 204 ? undefined : await response.json())
 }
 
 export function listLessonWrittenExercises(lesson: WrittenExerciseLesson, signal?: AbortSignal) {

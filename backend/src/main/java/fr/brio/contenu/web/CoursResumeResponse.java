@@ -12,11 +12,12 @@ record CoursResumeResponse(
         String matiereCode,
         String statut,
         Integer versionPubliee,
+        Instant createdAt,
         Instant updatedAt) {
 
     static CoursResumeResponse from(Cours c) {
         return new CoursResumeResponse(
                 c.getId(), c.getTitre(), c.getNiveauCode(), c.getMatiereCode(),
-                c.getStatut(), c.getVersionPubliee(), c.getUpdatedAt());
+                c.getStatut(), c.getVersionPubliee(), c.getCreatedAt(), c.getUpdatedAt());
     }
 }

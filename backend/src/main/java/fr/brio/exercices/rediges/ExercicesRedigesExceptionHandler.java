@@ -6,7 +6,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-@RestControllerAdvice(assignableTypes = {ExercicesRedigesController.class, ProfExercicesRedigesController.class})
+@RestControllerAdvice
 class ExercicesRedigesExceptionHandler {
     @ExceptionHandler(ExerciceRedigeException.class)
     ResponseEntity<ProblemDetail> handleExerciceRedige(ExerciceRedigeException exception) {
