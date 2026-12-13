@@ -49,7 +49,7 @@ for (const { nom, viewport } of VIEWPORTS) {
       const carte = page.getByRole('link', { name: /Revois/ })
       await expect(carte).toHaveAttribute('href', DESTINATION)
       await expect(carte).toContainText(`Revois : ${TITRE}`)
-      await expect(carte).not.toContainText('Explorer')
+      await expect(carte).not.toContainText('Bibliothèque')
 
       await carte.click() // the only click
       // next dev compiles the route on its first visit.

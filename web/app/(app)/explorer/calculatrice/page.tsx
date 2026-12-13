@@ -25,7 +25,7 @@ export default async function CalculatricePage({
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
       <SiteHeader
-        crumbs={[{ label: 'Explorer', href: '/explorer' }, { label: 'Calculatrice graphique' }]}
+        crumbs={[{ label: 'Bibliothèque', href: '/explorer' }, { label: 'Calculatrice graphique' }]}
       />
       <main>
         <h1 className="sr-only">Calculatrice graphique</h1>

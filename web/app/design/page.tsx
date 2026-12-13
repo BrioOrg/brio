@@ -561,7 +561,9 @@ export default function DesignPage() {
         </Section>
 
         <Section title="Calculatrice graphique" id="calculatrice">
-          <Label>Explorer › Les outils — l’état vit dans l’adresse (ici, rien n’est écrit)</Label>
+          <Label>
+            Bibliothèque › Les outils — l’état vit dans l’adresse (ici, rien n’est écrit)
+          </Label>
           <div className="h-280 overflow-hidden rounded-lg border border-line">
             <Calculatrice
               etatInitial={{

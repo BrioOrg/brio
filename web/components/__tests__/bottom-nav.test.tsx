@@ -25,7 +25,7 @@ describe('BottomNav', () => {
     // Wired tabs are links.
     expect(screen.getByRole('link', { name: 'Accueil' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Ma classe' })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Explorer' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Bibliothèque' })).toBeInTheDocument()
     // Disabled tabs are buttons, not links.
     expect(screen.getByRole('button', { name: /Communauté/ })).toBeInTheDocument()
   })
@@ -38,7 +38,7 @@ describe('BottomNav', () => {
     expect(noms).toEqual([
       'Accueil',
       'Ma classe',
-      'Explorer',
+      'Bibliothèque',
       'Annales',
       'Communauté — bientôt disponible',
       'Profil',
@@ -65,7 +65,9 @@ describe('BottomNav', () => {
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
     expect(courants[0]).toBe(annales)
-    expect(within(nav).getByRole('link', { name: 'Explorer' })).not.toHaveAttribute('aria-current')
+    expect(within(nav).getByRole('link', { name: 'Bibliothèque' })).not.toHaveAttribute(
+      'aria-current'
+    )
   })
 
   // critère 6 (#395) : un sujet ouvert depuis les annales a exactement un lien courant, Explorer.
@@ -74,7 +76,7 @@ describe('BottomNav', () => {
     const nav = screen.getByRole('navigation', { name: 'Navigation principale' })
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
-    expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Explorer' }))
+    expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Bibliothèque' }))
   })
 
   // critères 2 et 4 (#395) : Communauté active, six liens, Annales compris.
@@ -88,13 +90,13 @@ describe('BottomNav', () => {
       within(nav)
         .getAllByRole('link')
         .map((a) => a.textContent)
-    ).toEqual(['Accueil', 'Ma classe', 'Explorer', 'Annales', 'Communauté', 'Profil'])
+    ).toEqual(['Accueil', 'Ma classe', 'Bibliothèque', 'Annales', 'Communauté', 'Profil'])
     expect(within(nav).queryByRole('button')).not.toBeInTheDocument()
   })
 
   it('wires Explorer to its route and marks it current on a catalogue URL', async () => {
     await setup('/3e/mathematiques')
-    const explorer = screen.getByRole('link', { name: 'Explorer' })
+    const explorer = screen.getByRole('link', { name: 'Bibliothèque' })
     expect(explorer).toHaveAttribute('href', '/explorer')
     expect(explorer).toHaveAttribute('aria-current', 'page')
   })

@@ -104,7 +104,7 @@ describe('Événement suivi', () => {
   })
 })
 
-describe('Simulateur de probabilités dans Explorer', () => {
+describe('Simulateur de probabilités dans la Bibliothèque', () => {
   it('truque le dé et suit ses nouvelles probabilités', () => {
     render(<LaboratoireProbabilites rng={toujours(0)} />)
     fireEvent.click(screen.getByRole('button', { name: 'Lancer 10 essais' }))

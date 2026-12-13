@@ -43,7 +43,7 @@ const repere = () => within(region()).getByRole('img', { name: /^Repère/ })
 const chemin = () => repere().querySelector('[data-courbe] path')?.getAttribute('d')
 const champ = (n: number) => screen.getByRole('textbox', { name: `Expression ${n}` })
 const ouvrir = () =>
-  screen.getByRole('link', { name: 'Ouvrir cette calculatrice en grand, dans Explorer' })
+  screen.getByRole('link', { name: 'Ouvrir cette calculatrice en grand, dans la Bibliothèque' })
 const etatDuLien = () =>
   decoderEtat(new URL(ouvrir().getAttribute('href') ?? '', 'http://x').searchParams.get('e'))
 

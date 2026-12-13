@@ -52,7 +52,7 @@ describe('AnnalesPage', () => {
     expect(miettes[0]).toHaveTextContent(/^Annales$/)
     expect(within(fil).getByText('Annales')).toHaveAttribute('aria-current', 'page')
     expect(within(fil).queryByRole('link')).not.toBeInTheDocument()
-    expect(within(fil).queryByText('Explorer')).not.toBeInTheDocument()
+    expect(within(fil).queryByText('Bibliothèque')).not.toBeInTheDocument()
   })
 
   // critère 8 : chaque fragment est rendu vrai par la page (spec U5 §2.1).

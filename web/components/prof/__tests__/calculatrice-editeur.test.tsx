@@ -93,7 +93,7 @@ describe('CalculatriceEditeur', () => {
     expect(within(apercu).getByRole('slider', { name: 'Curseur a' })).toBeInTheDocument()
     expect(
       within(apercu).getByRole('link', {
-        name: 'Ouvrir cette calculatrice en grand, dans Explorer',
+        name: 'Ouvrir cette calculatrice en grand, dans la Bibliothèque',
       })
     ).toHaveAttribute('target', '_blank')
   })

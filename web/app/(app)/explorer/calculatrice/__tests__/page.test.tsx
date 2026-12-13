@@ -19,7 +19,7 @@ describe('CalculatricePage', () => {
       screen.getByRole('heading', { level: 1, name: 'Calculatrice graphique' })
     ).toBeInTheDocument()
     const fil = screen.getByRole('navigation', { name: "Fil d'ariane" })
-    expect(fil).toHaveTextContent('Explorer')
+    expect(fil).toHaveTextContent('Bibliothèque')
     expect(fil).toHaveTextContent('Calculatrice graphique')
     expect(screen.getAllByRole('textbox', { name: /^Expression/ })).toHaveLength(1)
   })
