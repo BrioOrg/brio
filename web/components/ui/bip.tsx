@@ -2,6 +2,15 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Icon } from './icon'
 
+/** The wordmark: « brio » and its orange full stop. */
+export function BipLogo({ href, label }: { href: string; label: string }) {
+  return (
+    <Link href={href} aria-label={label} className="bip-logo rounded-sm">
+      brio<span>.</span>
+    </Link>
+  )
+}
+
 export type BipCharacter = 'book' | 'tomato' | 'pancakes' | 'taxi' | 'percent' | 'calc'
 
 export function BipArt({ name, className }: { name: BipCharacter; className?: string }) {

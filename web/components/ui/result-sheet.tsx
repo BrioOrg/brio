@@ -19,26 +19,24 @@ type ResultSheetProps = {
 
 const CONFIG = {
   success: {
-    surface: 'bg-surface-result-correct',
+    surface: 'border-success bg-surface-result-correct',
     icon: 'check',
-    iconBg: 'bg-accent',
+    iconBg: 'bg-success',
     iconColor: 'text-surface-page',
-    title: 'text-accent-edge',
-    subtitle: 'text-accent-edge',
-    xpColor: 'text-accent-edge',
-    xpBg: 'bg-accent/20',
-    shadowColor: 'var(--color-accent-edge)',
+    title: 'text-ink',
+    subtitle: 'text-ink',
+    xpColor: 'text-ink',
+    xpBg: 'bg-surface-page',
   },
   failure: {
-    surface: 'bg-surface-result-incorrect',
+    surface: 'border-feedback-incorrect bg-surface-result-incorrect',
     icon: 'x',
     iconBg: 'bg-feedback-incorrect',
     iconColor: 'text-surface-page',
-    title: 'text-feedback-incorrect-edge',
-    subtitle: 'text-feedback-incorrect-edge',
-    xpColor: 'text-feedback-incorrect-edge',
-    xpBg: 'bg-feedback-incorrect/20',
-    shadowColor: 'var(--color-feedback-incorrect-edge)',
+    title: 'text-ink',
+    subtitle: 'text-ink',
+    xpColor: 'text-ink',
+    xpBg: 'bg-surface-page',
   },
 } as const
 
@@ -64,7 +62,7 @@ export const ResultSheetSurface = forwardRef<HTMLDivElement, ResultSheetSurfaceP
     return (
       <div
         ref={ref}
-        className={['rounded-t-xl px-5 pb-8 pt-5', c.surface, className].join(' ')}
+        className={['rounded-t-xl border-t-2 px-5 pb-8 pt-5', c.surface, className].join(' ')}
         {...rest}
       >
         <div className="flex flex-col gap-4">
@@ -147,14 +145,6 @@ export function ResultSheet({
               size="lg"
               onClick={onClose}
               className="w-full"
-              style={
-                variant === 'failure'
-                  ? {
-                      borderColor: `var(--color-feedback-incorrect)`,
-                      color: `var(--color-feedback-incorrect)`,
-                    }
-                  : undefined
-              }
             >
               {continueLabel}
             </Button>

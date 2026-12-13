@@ -16,15 +16,11 @@ export function ProgressBar({ value, max, showCounter = true, className = '' }: 
         aria-valuemin={0}
         aria-valuemax={max}
         aria-label={`Progression : ${value} sur ${max}`}
-        className="relative h-3.5 flex-1 overflow-hidden rounded-pill bg-surface-raised"
+        className="relative h-2.5 flex-1 overflow-hidden rounded-pill bg-surface-raised"
       >
         <div
-          className="h-full rounded-pill transition-[width] duration-[var(--duration-slow)] ease-[var(--ease-out)]"
-          style={{
-            width: `${pct}%`,
-            background: 'linear-gradient(90deg, var(--color-accent), var(--color-accent-hi))',
-            boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.15)',
-          }}
+          className="h-full rounded-pill bg-success transition-[width] duration-[var(--duration-slow)] ease-[var(--ease-out)]"
+          style={{ width: `${pct}%` }}
         />
       </div>
       {showCounter && (

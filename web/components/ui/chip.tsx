@@ -10,8 +10,8 @@ type ChipProps = {
 }
 
 const VARIANTS: Record<ChipVariant, string> = {
-  citation: 'bg-info/10 border border-info/30 text-info',
-  level: 'bg-accent-soft border border-line text-accent-ink',
+  citation: 'bg-sky border border-on-tint text-on-tint',
+  level: 'bg-sun border border-on-tint text-on-tint',
   status: 'bg-surface-raised border border-line text-ink-muted',
 }
 

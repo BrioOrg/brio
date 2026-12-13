@@ -22,10 +22,10 @@ export const TextInput = forwardRef<HTMLInputElement, TextInputProps>(function T
       aria-describedby={error ? errorId : undefined}
       aria-invalid={error ? true : undefined}
       className={[
-        'rounded-md border-2 bg-surface-raised px-4 py-3 font-prose text-base text-ink placeholder:text-ink-muted',
+        'rounded-md border-2 bg-surface-page px-4 py-3 font-prose text-base text-ink placeholder:text-ink-muted',
         suffixe ? 'w-full pr-14' : '',
         'transition-[border-color,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out)]',
-        'focus:outline-none focus:border-accent focus:[box-shadow:0_0_0_3px_color-mix(in_oklab,var(--color-accent)_25%,transparent)]',
+        'focus:outline-none focus:border-ink focus:[box-shadow:0_0_0_3px_var(--color-sun)]',
         error
           ? 'border-feedback-incorrect focus:border-feedback-incorrect focus:[box-shadow:0_0_0_3px_color-mix(in_oklab,var(--color-feedback-incorrect)_25%,transparent)]'
           : 'border-line',
@@ -38,7 +38,7 @@ export const TextInput = forwardRef<HTMLInputElement, TextInputProps>(function T
 
   return (
     <div className={['flex flex-col gap-1.5', className].join(' ')}>
-      <label htmlFor={id} className="font-prose text-sm font-semibold text-ink">
+      <label htmlFor={id} className="font-prose text-sm font-extrabold text-ink">
         {label}
       </label>
       {suffixe ? (

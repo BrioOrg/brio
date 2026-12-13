@@ -42,6 +42,25 @@
   color: var(--bip-ink);
   background: var(--bip-sun);
 }
+/* A printed ground is the same in both themes: everything on it takes the dark ink. */
+:is(
+  .bip-sun,
+  .bip-mint,
+  .bip-sky,
+  .bip-rose,
+  .bip-apricot,
+  .bip-lemon,
+  .bip-express-art,
+  .bip-stamp
+) {
+  --color-ink: var(--color-on-tint);
+  --color-ink-muted: var(--color-on-tint);
+  --color-accent: var(--color-on-tint);
+  --color-accent-edge: var(--color-on-tint);
+  --color-surface-page: var(--color-paper);
+  --color-surface-panel: var(--color-paper);
+  --color-line: color-mix(in srgb, var(--color-on-tint) 25%, transparent);
+}
 .bip-mint {
   background: var(--bip-mint);
   box-shadow: none;
@@ -57,13 +76,16 @@
   padding: 0.625rem 1rem;
 }
 .bip-action {
-  background: var(--bip-paper);
-  color: var(--bip-ink);
+  border: var(--bip-outline);
+  background: var(--color-surface-page);
+  color: var(--color-ink);
+  min-height: 2.75rem;
+  cursor: pointer;
 }
 .bip-primary {
-  background: var(--bip-ink);
-  color: var(--bip-paper);
-  border-color: var(--bip-ink);
+  background: var(--color-ink);
+  color: var(--color-surface-page);
+  border-color: var(--color-ink);
   padding-inline: 1.5rem;
 }
 .bip-tab {
@@ -83,13 +105,13 @@
 }
 .bip-primary:hover,
 .bip-mint:hover .bip-action {
-  background: var(--bip-paper);
-  color: var(--bip-ink);
+  background: var(--color-surface-page);
+  color: var(--color-ink);
 }
 .bip-mint:hover .bip-action {
   background: var(--bip-sun);
 }
-.bip :is(a, button):focus-visible {
+:is(.bip, .bip-shell) :is(a, button):focus-visible {
   outline: 3px solid var(--color-ink);
   outline-offset: 3px;
 }
@@ -157,12 +179,6 @@ li:nth-child(3n) :is(.bip-stamp, .bip-express-art) {
 .bip-hero .bip-action {
   grid-column: 1/-1;
 }
-.bip-shell > nav [aria-current] {
-  color: var(--bip-ink);
-  background: var(--bip-sun);
-  border: var(--bip-outline);
-  border-radius: 50%;
-}
 @media (min-width: 48rem) {
   .bip-main .bip-hero {
     grid-template-columns: 9rem minmax(0, 1fr) auto;
@@ -217,13 +233,25 @@ li:nth-child(3n) :is(.bip-stamp, .bip-express-art) {
   background: var(--bip-sky);
   color: var(--bip-ink);
 }
+.bip-rose {
+  background: var(--bip-rose);
+  color: var(--bip-ink);
+}
+.bip-apricot {
+  background: var(--bip-apricot);
+  color: var(--bip-ink);
+}
+.bip-lemon {
+  background: var(--color-lemon);
+  color: var(--bip-ink);
+}
 .bip-feature,
 .bip-level {
   box-shadow: none;
 }
 .bip-feature:hover .bip-primary {
-  background: var(--bip-paper);
-  color: var(--bip-ink);
+  background: var(--color-surface-page);
+  color: var(--color-ink);
 }
 .bip-level:hover {
   box-shadow: var(--bip-shadow);
@@ -433,4 +461,36 @@ li:nth-child(3n) :is(.bip-stamp, .bip-express-art) {
 }
 .bip-chapter [data-kind='fin'] .bip-action {
   font-size: var(--text-sm);
+}
+
+/* The statement of an exercise slide is printed on yellow, with its character. */
+.bip-chapter [data-kind] [data-bip-exercise='standard'] .bip-enonce {
+  --color-ink: var(--color-on-tint);
+  --color-surface-page: var(--color-paper);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  border: 2px solid var(--color-on-tint);
+  border-radius: var(--bip-radius);
+  background: var(--color-sun);
+  color: var(--color-on-tint);
+}
+.bip-chapter [data-kind] [data-bip-exercise='standard'] .bip-enonce > p {
+  margin: 0;
+  color: var(--color-on-tint);
+}
+.bip-chapter [data-kind] [data-bip-exercise='standard'] .bip-enonce-art {
+  display: block;
+  width: 4.5rem;
+}
+@media (min-width: 40rem) {
+  .bip-chapter [data-kind] [data-bip-exercise='standard'] .bip-enonce {
+    padding: 1.75rem;
+  }
+  .bip-chapter [data-kind] [data-bip-exercise='standard'] .bip-enonce-art {
+    width: 10rem;
+  }
 }
