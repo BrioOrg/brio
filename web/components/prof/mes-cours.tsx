@@ -387,7 +387,7 @@ export function MesCours() {
                       subject={choices.get(c.matiereCode ?? '') ?? c.matiereCode}
                       level={c.niveauCode}
                       modified={c.updatedAt}
-                      href={'/prof/cours/' + c.id}
+                      href={`/prof/cours/${c.id}`}
                       label={
                         (STATUT_LABELS[c.statut ?? 'brouillon'] ?? c.statut ?? '') +
                         (c.statut === 'publie' && c.versionPubliee ? ' · v' + c.versionPubliee : '')
@@ -395,11 +395,11 @@ export function MesCours() {
                       actions={
                         <>
                           {c.statut === 'publie' && (
-                            <Link className="font-bold hover:underline" href={'/cours/' + c.id}>
+                            <Link className="font-bold hover:underline" href={`/cours/${c.id}`}>
                               Voir côté élève
                             </Link>
                           )}
-                          <Link className="bip-action" href={'/prof/cours/' + c.id}>
+                          <Link className="bip-action" href={`/prof/cours/${c.id}`}>
                             Modifier <Icon name="arrow-right" size={14} aria-hidden="true" />
                           </Link>
                         </>
