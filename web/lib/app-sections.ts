@@ -44,11 +44,21 @@ export function activeSectionKey(sections: AppSection[], pathname: string): stri
   return best?.key
 }
 
-// Accueil is "/" and nothing under it. Explorer is the fallback: the catalogue's semantic URLs
-// (/{niveau}/…, ADR 0011) have dynamic first segments, so any app-shell route no other section
-// claims is an Explorer route — except Paramètres, which is no section (it is reached from the
-// burger menu). Annales claims /annales; a subject opened from it is a catalogue URL, so it stays
-// Explorer.
+// The catalogue shared by every account (the Bibliothèque, served at /explorer). It is the fallback
+// of both navigations: the catalogue's semantic URLs (/{niveau}/…, ADR 0011) have dynamic first
+// segments, so any app-shell route no other section claims belongs to it.
+const BIBLIOTHEQUE_SECTION: AppSection = {
+  key: 'explorer',
+  label: 'Bibliothèque',
+  icon: 'compass',
+  href: '/explorer',
+  routes: ['/'],
+  exceptRoutes: ['/parametres'],
+}
+
+// Accueil is "/" and nothing under it. The Bibliothèque is the fallback — except Paramètres, which
+// is no section (it is reached from the burger menu). Annales claims /annales; a subject opened
+// from it is a catalogue URL, so it stays in the Bibliothèque.
 // The student bottom bar holds at most 6 slots (sections + upcoming tabs, ADR 0046): any new
 // student section needs a new ADR.
 export const APP_SECTIONS: AppSection[] = [
@@ -60,14 +70,7 @@ export const APP_SECTIONS: AppSection[] = [
     href: '/ma-classe',
     routes: ['/ma-classe', '/devoirs', '/cours'],
   },
-  {
-    key: 'explorer',
-    label: 'Bibliothèque',
-    icon: 'compass',
-    href: '/explorer',
-    routes: ['/'],
-    exceptRoutes: ['/parametres'],
-  },
+  BIBLIOTHEQUE_SECTION,
   { key: 'annales', label: 'Annales', icon: 'barbell', href: '/annales', routes: ['/annales'] },
   { key: 'profil', label: 'Profil', icon: 'user', href: '/profil', routes: ['/profil'] },
 ]
@@ -112,9 +115,12 @@ export function navigationEleve(communauteActive: boolean): {
   }
 }
 
-// The teacher space (/prof), one section per page that exists there. "/prof" is the
-// teacher home (Ma bibliothèque), and a course editor (/prof/cours/{id}) belongs to it too; the
-// other sections claim longer prefixes, so they win over it.
+// The teacher space (/prof), one section per page that exists there, plus the Bibliothèque: a
+// teacher browsing the catalogue keeps this navigation (#488), so they are never dropped into the
+// student one, whose Accueil sends them straight back. "/prof" is the teacher home (Ma
+// bibliothèque, their own courses and exercises, #490), and a course editor (/prof/cours/{id})
+// belongs to it too; the other sections claim longer prefixes, so they win over it and over the
+// Bibliothèque's "/".
 export const PROF_SECTIONS: AppSection[] = [
   { key: 'cours', label: 'Ma bibliothèque', icon: 'book-open', href: '/prof', routes: ['/prof'] },
   {
@@ -131,6 +137,7 @@ export const PROF_SECTIONS: AppSection[] = [
     href: '/prof/devoirs',
     routes: ['/prof/devoirs'],
   },
+  BIBLIOTHEQUE_SECTION,
   {
     key: 'signalements',
     label: 'Signalements',

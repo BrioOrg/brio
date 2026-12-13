@@ -2,7 +2,15 @@ import { render, screen, within } from '@testing-library/react'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 vi.mock('@/components/site-header', () => ({ HeaderActions: () => null }))
-vi.mock('next/navigation', () => ({ usePathname: () => '/', useParams: () => ({}) }))
+const nav = vi.hoisted(() => ({ pathname: '/' }))
+vi.mock('next/navigation', () => ({
+  usePathname: () => nav.pathname,
+  useParams: () => ({}),
+  useRouter: () => ({ push: vi.fn(), refresh: vi.fn() }),
+}))
+vi.mock('next/headers', () => ({
+  cookies: vi.fn(async () => ({ toString: () => 'JSESSIONID=abc' })),
+}))
 vi.mock('@/components/examen-banner', () => ({ ExamenBanner: () => null }))
 vi.mock('@/components/avis-reinitialisation', () => ({ AvisReinitialisation: () => null }))
 vi.mock('@/components/progression-context', () => ({
@@ -23,6 +31,7 @@ describe('AppLayout', () => {
   beforeEach(() => {
     vi.resetModules()
     vi.unstubAllGlobals()
+    nav.pathname = '/'
   })
 
   it('links Communauté when the server setting is on', async () => {
@@ -69,5 +78,68 @@ describe('AppLayout', () => {
       expect(within(nav).getByRole('link', { name: 'Annales' })).toHaveAttribute('href', '/annales')
       expect(within(nav).queryByRole('button', { name: /Annales/ })).not.toBeInTheDocument()
     }
+  })
+
+  // #488: a teacher in the Bibliothèque keeps the teacher navigation; its Accueil sent them back.
+  describe('for a teacher', () => {
+    const moi = (role: string) =>
+      vi
+        .fn()
+        .mockImplementation(async (url: string) =>
+          url.endsWith('/api/moi')
+            ? reponse(200, { id: '1', role, statut: 'actif', nom: 'P', email: 'p@t.fr' })
+            : reponse(200, { active: true })
+        )
+
+    it('carries the teacher sections, with the Bibliothèque current, in both navigations', async () => {
+      nav.pathname = '/explorer'
+      await rendre(moi('enseignant'))
+
+      const navs = screen.getAllByRole('navigation', { name: "Navigation de l'espace enseignant" })
+      expect(navs).toHaveLength(2)
+      for (const n of navs) {
+        expect(
+          within(n)
+            .getAllByRole('link')
+            .map((l) => l.textContent)
+        ).toEqual([
+          'Mes cours',
+          'Mes classes',
+          'Devoirs',
+          'Bibliothèque',
+          'Signalements',
+          'Signalements du salon',
+        ])
+        expect(within(n).getByRole('link', { name: 'Bibliothèque' })).toHaveAttribute(
+          'aria-current',
+          'page'
+        )
+        expect(within(n).getByRole('link', { name: 'Mes cours' })).toHaveAttribute('href', '/prof')
+      }
+      expect(screen.queryByRole('navigation', { name: 'Navigation principale' })).toBeNull()
+      expect(screen.queryByRole('link', { name: 'Accueil' })).toBeNull()
+      expect(screen.queryByRole('link', { name: 'Ma classe' })).toBeNull()
+      expect(screen.queryByRole('link', { name: 'Profil' })).toBeNull()
+    })
+
+    it('names the space and leads the wordmark to it', async () => {
+      nav.pathname = '/3e/mathematiques'
+      await rendre(moi('enseignant'))
+
+      expect(screen.getByText('Espace enseignant')).toBeInTheDocument()
+      expect(screen.getByRole('link', { name: 'brio — espace enseignant' })).toHaveAttribute(
+        'href',
+        '/prof'
+      )
+      expect(screen.getByText('contenu')).toBeInTheDocument()
+    })
+
+    it('leaves a student in the student navigation', async () => {
+      nav.pathname = '/explorer'
+      await rendre(moi('eleve'))
+
+      expect(screen.getAllByRole('navigation', { name: 'Navigation principale' })).toHaveLength(2)
+      expect(screen.queryByText('Espace enseignant')).toBeNull()
+    })
   })
 })
