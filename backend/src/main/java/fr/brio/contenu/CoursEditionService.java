@@ -3,7 +3,9 @@ package fr.brio.contenu;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import fr.brio.contenu.api.CreerBrouillonCommand;
+import fr.brio.contenu.api.ExerciceDevoirApi;
 import fr.brio.contenu.api.ModifierBrouillonCommand;
+import fr.brio.contenu.api.PublicationRedigee;
 import fr.brio.contenu.api.PublicationResult;
 import fr.brio.contenu.domain.Cours;
 import fr.brio.contenu.domain.CoursPortee;
@@ -42,6 +44,8 @@ public class CoursEditionService {
     private final PublicationValidator publicationValidator;
     private final ObjectMapper objectMapper;
     private final ApplicationEventPublisher events;
+    private final BibliothequeService bibliotheque;
+    private final PublicationRedigee rediges;
 
     CoursEditionService(
             CoursRepository coursRepository,
@@ -51,7 +55,11 @@ public class CoursEditionService {
             ExerciceExtractor exerciceExtractor,
             PublicationValidator publicationValidator,
             ObjectMapper objectMapper,
-            ApplicationEventPublisher events) {
+            ApplicationEventPublisher events,
+            BibliothequeService bibliotheque,
+            PublicationRedigee rediges) {
+        this.bibliotheque = bibliotheque;
+        this.rediges = rediges;
         this.coursRepository = coursRepository;
         this.coursVersionRepository = coursVersionRepository;
         this.coursPorteeRepository = coursPorteeRepository;
@@ -112,6 +120,29 @@ public class CoursEditionService {
         }
         JsonNode content = parse(brouillon, coursId);
 
+        var ecrits = bibliotheque.resoudre(auteurId, content, true);
+        figer(cours, content, ecrits);
+        return new PublicationResult(coursId, cours.getVersionPubliee());
+    }
+
+    ExerciceDevoirApi.Instance publierDevoir(UUID auteurId, UUID etablissementId, UUID classeId,
+                                            BibliothequeService.Ressource item) {
+        var block = item.redige()
+                ? objectMapper.createObjectNode().put("type", "prose").put("text", item.titre())
+                : item.block().deepCopy();
+        var content = bibliotheque.document(item.titre(), block.put("id", "exercice"));
+        var cours = new Cours(auteurId, etablissementId, item.titre(), item.niveauCode(), item.matiereCode(), null);
+        cours.reserverAuDevoir();
+        coursRepository.saveAndFlush(cours);
+        coursPorteeRepository.save(new CoursPortee(cours.getId(), classeId));
+        var ids = figer(cours, content, item.redige() ? List.of(item) : List.of());
+        return new ExerciceDevoirApi.Instance(cours.getId(), ids.getFirst(), item.redige(),
+                "paper".equals(block.path("exerciseType").asText()),
+                item.redige() && "enseignant".equals(item.block().path("modeCorrection").asText()));
+    }
+
+    private List<UUID> figer(Cours cours, JsonNode content, List<BibliothequeService.Ressource> ecrits) {
+        UUID coursId = cours.getId();
         publicationValidator.validate(content);
 
         int version = cours.getVersionPubliee() == null ? 1 : cours.getVersionPubliee() + 1;
@@ -122,16 +153,23 @@ public class CoursEditionService {
         coursVersionRepository.save(new CoursVersion(coursId, version, serialize(stripped)));
         exerciceRepository.saveAll(exercices);
         cours.marquerPublie(version);
-        coursRepository.save(cours);
+        coursRepository.saveAndFlush(cours);
+        var ids = new ArrayList<UUID>();
+        exercices.forEach(e -> ids.add(e.getId()));
+        rediges.remplacer(coursId);
+        for (var item : ecrits) {
+            ids.add(rediges.publier(cours.getAuteurId(), coursId, item.titre(), item.block()));
+        }
         events.publishEvent(CoursStructure.de(coursId, version, stripped));
 
-        return new PublicationResult(coursId, version);
+        return ids;
     }
 
     /** A teacher's own courses, most recently touched first (the "Mes cours" listing). */
     @Transactional(readOnly = true)
     public List<Cours> listerCoursDe(UUID auteurId) {
-        return coursRepository.findByAuteurIdOrderByUpdatedAtDesc(auteurId);
+        return coursRepository.findByAuteurIdOrderByUpdatedAtDesc(auteurId).stream()
+                .filter(c -> !c.isDevoirSeul()).toList();
     }
 
     /** Load a course for editing, refusing the caller if they are not its author. */
@@ -152,10 +190,23 @@ public class CoursEditionService {
     private Cours chargerEnVerifiantProprietaire(UUID coursId, UUID auteurId) {
         Cours cours = coursRepository.findById(coursId)
                 .orElseThrow(() -> new CoursIntrouvableException(coursId));
+        if (cours.isDevoirSeul()) {
+            throw new CoursIntrouvableException(coursId);
+        }
         if (!cours.getAuteurId().equals(auteurId)) {
             throw new CoursAccesRefuseException(coursId, auteurId);
         }
         return cours;
+    }
+
+    @Transactional(readOnly = true)
+    public JsonNode contenuBrouillon(Cours cours) {
+        if (cours.getBrouillonContent() == null || cours.getBrouillonContent().isBlank()) {
+            return null;
+        }
+        var content = parse(cours.getBrouillonContent(), cours.getId());
+        bibliotheque.resoudre(cours.getAuteurId(), content, false);
+        return content;
     }
 
     private String serialize(JsonNode content) {

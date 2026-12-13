@@ -22,7 +22,8 @@ record ExerciceRedige(
         Instant echeance,
         Instant publieAt,
         Instant clotureAt,
-        CleCorrection cleCorrection) {
+        CleCorrection cleCorrection,
+        boolean bibliotheque) {
 
     enum ModeCorrection {
         automatique,

@@ -34,7 +34,7 @@ class ExercicesRedigesServiceTest {
         when(courses.estAuteur(courseId, authorId)).thenReturn(true);
         when(repository.verrouiller(id)).thenReturn(Optional.of(new ExerciceRedige(id, 1, courseId, authorId,
                 null, null, null, "Dérivée", "Calcule la dérivée.", "2x", "La dérivée vaut $2x$.",
-                ExerciceRedige.ModeCorrection.automatique, false, null, deadline, now.minusSeconds(60), null, null)));
+                ExerciceRedige.ModeCorrection.automatique, false, null, deadline, now.minusSeconds(60), null, null, false)));
         doAnswer(invocation -> {
             Instant written = invocation.getArgument(1);
             persistedClosure.set(written.plusNanos(500).truncatedTo(ChronoUnit.MICROS));
@@ -43,7 +43,7 @@ class ExercicesRedigesServiceTest {
         when(repository.trouver(id)).thenAnswer(invocation -> Optional.of(new ExerciceRedige(id, 1, courseId, authorId,
                 null, null, null, "Dérivée", "Calcule la dérivée.", "2x", "La dérivée vaut $2x$.",
                 ExerciceRedige.ModeCorrection.automatique, false, null, deadline, now.minusSeconds(60),
-                persistedClosure.get(), null)));
+                persistedClosure.get(), null, false)));
         var service = new ExercicesRedigesService(courses, mock(ChapitreContentApi.class),
                 mock(CatalogueExercicesRediges.class), repository, Clock.fixed(now, ZoneOffset.UTC),
                 mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));

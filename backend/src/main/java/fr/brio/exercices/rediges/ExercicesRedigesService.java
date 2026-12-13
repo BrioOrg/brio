@@ -2,6 +2,7 @@ package fr.brio.exercices.rediges;
 
 import fr.brio.contenu.api.ChapitreContentApi;
 import fr.brio.contenu.api.CoursAccesApi;
+import fr.brio.exercices.api.CopieRedigeeRemise;
 import fr.brio.exercices.domain.PolynomialFormula;
 import fr.brio.exercices.domain.PolynomialFormula.FormulaException;
 import fr.brio.exercices.rediges.ExerciceRedige.ModeCorrection;
@@ -125,6 +126,9 @@ class ExercicesRedigesService {
         boolean evaluer = ia && retourIa.actif();
         var feedback = evaluer ? RetourIa.enAttente() : ia ? RetourIa.indisponible() : null;
         boolean inseree = repository.soumettre(definition, eleveId, reponse, correct, now, photo, feedback);
+        if (inseree && definition.coursId() != null) {
+            events.publishEvent(new CopieRedigeeRemise(eleveId, id));
+        }
         if (inseree && evaluer) {
             events.publishEvent(new EvaluerCopie(id, version, eleveId));
         }
@@ -337,7 +341,7 @@ class ExercicesRedigesService {
         return definition;
     }
 
-    private static ExerciceRedige brouillon(UUID id, int version, UUID auteurId, EcritureExerciceRedige entree) {
+    static ExerciceRedige brouillon(UUID id, int version, UUID auteurId, EcritureExerciceRedige entree) {
         var mode = entree.modeCorrection() == null ? ModeCorrection.automatique : entree.modeCorrection();
         boolean automatique = mode == ModeCorrection.automatique;
         String attendu = automatique && entree.reponseAttendue() != null ? entree.reponseAttendue() : "";
@@ -350,13 +354,13 @@ class ExercicesRedigesService {
         }
         return new ExerciceRedige(id, version, entree.coursId(), auteurId, null, null, null,
                 entree.titre().strip(), entree.enonce(), attendu, entree.corrige(), mode, entree.photoAutorisee(), copieModele,
-                entree.echeance(), null, null, entree.cleCorrection());
+                entree.echeance(), null, null, entree.cleCorrection(), false);
     }
 
     private static ExerciceRedigeProf vueProf(ExerciceRedige e, Instant now) {
         return new ExerciceRedigeProf(e.id(), e.coursId(), e.version(), e.titre(), e.enonce(), e.reponseAttendue(),
                 e.corrige(), e.modeCorrection(), e.photoAutorisee(), e.copieModele(),
-                e.cleCorrection(), e.echeanceEffective(), e.publie(), e.publie() && e.closA(now));
+                e.cleCorrection(), e.echeanceEffective(), e.publie(), e.publie() && e.closA(now), e.bibliotheque());
     }
 
     private static ExerciceRedigeEleve vueEleve(ExerciceRedige e, Copie copie, Instant now) {

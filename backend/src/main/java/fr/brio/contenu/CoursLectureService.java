@@ -150,6 +150,7 @@ public class CoursLectureService {
                         p -> p.getCoursId(),
                         Collectors.mapping(p -> p.getClasseId(), Collectors.toList())));
         return coursRepository.findAllById(classesParCours.keySet()).stream()
+                .filter(c -> !c.isDevoirSeul())
                 .filter(c -> Cours.STATUT_PUBLIE.equals(c.getStatut()) && c.getVersionPubliee() != null)
                 .flatMap(c -> coursVersionRepository.findById(new CoursVersionId(c.getId(), c.getVersionPubliee()))
                         .map(v -> new CoursVisible(c.getId(), c.getTitre(), c.getNiveauCode(),
