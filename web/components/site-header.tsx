@@ -73,13 +73,19 @@ export function SiteHeader({ crumbs = [] }: { crumbs?: Crumb[] }) {
           </nav>
         )}
 
-        <div className="ml-auto flex shrink-0 items-center gap-3">
-          <StreakBadge />
-          <XpBadge />
-          <SessionActions />
-          <MenuBurger />
-        </div>
+        <HeaderActions />
       </div>
     </header>
+  )
+}
+
+export function HeaderActions({ compact = false }: { compact?: boolean }) {
+  return (
+    <div className="ml-auto flex shrink-0 items-center gap-3">
+      <StreakBadge />
+      <XpBadge />
+      <SessionActions compact={compact} />
+      <MenuBurger />
+    </div>
   )
 }

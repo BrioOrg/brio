@@ -557,3 +557,76 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Bip — opt in one surface at a time. Printed illustrations and their
+   coloured grounds retain the same ink in both themes. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/BricolageGrotesque.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+.bip {
+  color-scheme: light dark;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-prose: 'Nunito Variable', system-ui, sans-serif;
+  --bip-ink: #221f1b;
+  --bip-paper: #fffdf5;
+  --bip-sun: #ffd33e;
+  --bip-mint: #9ae3bf;
+  --bip-rose: #ffbcb6;
+  --bip-sky: #a5dcf6;
+  --bip-apricot: #ffb879;
+  --bip-spark: #f34b1b;
+  --color-surface-page: light-dark(var(--bip-paper), #20211f);
+  --color-surface-panel: var(--color-surface-page);
+  --color-ink: light-dark(var(--bip-ink), var(--bip-paper));
+  --color-ink-muted: light-dark(#615e53, #c9c6bc);
+  --color-line: light-dark(#d5d1c5, #57574e);
+  --bip-outline: 2px solid currentColor;
+  --bip-radius: 1.25rem;
+  --bip-shadow: 0 0.22rem 0 currentColor;
+  --bip-display: clamp(2rem, 4vw, 3rem);
+  --bip-title: clamp(1.5rem, 3vw, 2.125rem);
+  --bip-heading: clamp(1.35rem, 2.4vw, 1.6875rem);
+  --bip-width: 68rem;
+  font-family: var(--font-prose);
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-surface-page);
+}
+[data-theme='light'] .bip {
+  color-scheme: light;
+}
+[data-theme='dark'] .bip {
+  color-scheme: dark;
+}
+.bip-display,
+.bip-title,
+.bip-heading,
+.bip-label,
+.bip-logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+.bip-chapter {
+  --color-accent: var(--color-ink);
+  --color-accent-edge: var(--color-ink);
+  --color-accent-ink: var(--color-ink);
+  --color-accent-soft: light-dark(#fff0b0, #504429);
+  --color-surface-raised: light-dark(#f3efe3, #353630);
+  --bip-grid: color-mix(in srgb, var(--color-line) 56%, transparent);
+  --bip-ticket-shadow: 0.1rem 0.3rem 0.7rem #281c131c;
+  --bip-stage-width: 54rem;
+  --bip-question-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+.bip-question {
+  font-family: Georgia, serif;
+}
+.bip-ticket {
+  font-family: ui-monospace, monospace;
+}

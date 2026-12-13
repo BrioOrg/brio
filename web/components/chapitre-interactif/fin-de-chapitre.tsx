@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
+import { BipArt } from '@/components/ui/bip'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { duration } from '@/lib/motion-tokens'
@@ -34,7 +35,7 @@ const TITRE: Record<NiveauCelebration, string> = {
 const MOTS = {
   chapitre: {
     fin: 'Fin du chapitre',
-    parcouru: 'Tu as parcouru toutes les diapos de ce chapitre.',
+    parcouru: 'Tu peux revenir sur une partie du chapitre ou le relire en entier.',
     termine: 'Chapitre terminé',
     avancee: 'Ton avancée dans le chapitre',
     progression: 'Progression du chapitre',
@@ -171,7 +172,12 @@ export function FinDeChapitre() {
 
   return (
     <>
-      <div className="relative">
+      <div
+        className={ctx.nature === 'chapitre' ? 'relative bip-card bip-mint p-5 sm:p-8' : 'relative'}
+      >
+        {ctx.nature === 'chapitre' && (
+          <BipArt name="book" className="float-right w-20 sm:w-36 ml-3" />
+        )}
         <h2
           data-diapo-titre
           tabIndex={-1}
@@ -265,28 +271,34 @@ export function FinDeChapitre() {
       )}
 
       <div className="flex flex-wrap gap-3">
-        {b.suivant ? (
+        {ctx.nature === 'chapitre' ? (
           <>
-            <Link href={b.suivant.href}>
-              <Button size="sm">
+            {b.suivant && (
+              <Link className="bip-action bip-primary" href={b.suivant.href}>
                 Chapitre suivant : {b.suivant.titre}
-                <Icon name="arrow-right" size={16} aria-hidden="true" />
-              </Button>
+                <Icon name="arrow-right" size={16} />
+              </Link>
+            )}
+            <Link
+              className={b.suivant ? 'bip-action' : 'bip-action bip-primary'}
+              href={parcoursHref}
+            >
+              {mots.retour}
             </Link>
-            <Link href={parcoursHref}>
-              <Button variant="secondary" size="sm">
-                {mots.retour}
-              </Button>
-            </Link>
+            <button type="button" className="bip-action cursor-pointer" onClick={basculer}>
+              Relire en mode lecture
+            </button>
           </>
         ) : (
-          <Link href={parcoursHref}>
-            <Button size="sm">{mots.retour}</Button>
-          </Link>
+          <>
+            <Link href={parcoursHref}>
+              <Button size="sm">{mots.retour}</Button>
+            </Link>
+            <Button variant="secondary" size="sm" onClick={basculer}>
+              Relire en mode lecture
+            </Button>
+          </>
         )}
-        <Button variant="secondary" size="sm" onClick={basculer}>
-          Relire en mode lecture
-        </Button>
       </div>
     </>
   )

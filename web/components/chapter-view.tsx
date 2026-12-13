@@ -2,6 +2,7 @@ import { calculSteps, type Diapo } from '@brio/content'
 
 import { type CourseSection } from '@/components/exercice-widget'
 import { Icon } from '@/components/ui/icon'
+import { ChapterCover } from '@/components/chapitre-interactif/sommaire'
 import { DiapoFrame } from '@/components/chapitre-interactif/diapo-frame'
 import { FinDeChapitre } from '@/components/chapitre-interactif/fin-de-chapitre'
 import {
@@ -42,32 +43,46 @@ export function ChapterView({
   chapitre,
   apercu = false,
   deck,
+  catalogueSlug,
 }: {
+  catalogueSlug?: string
   chapitre: ChapitreResponse
   apercu?: boolean
   deck?: readonly Diapo[]
 }) {
   const diapoDe = deck ? diapoParBloc(deck) : null
-  const header = (
-    <header className="mb-8">
-      <h1
-        className="font-display text-3xl font-black leading-[1.1] tracking-tight text-ink text-balance focus:outline-none"
-        {...(deck ? { 'data-diapo-titre': true, tabIndex: -1 } : {})}
-      >
-        {chapitre.title}
-      </h1>
-      {(chapitre.subject || chapitre.level || chapitre.estimatedDurationMinutes) && (
-        <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 font-prose text-sm text-ink-muted">
-          {chapitre.estimatedDurationMinutes != null && (
-            <span className="inline-flex items-center gap-1.5">
-              <Icon name="book-open" size={14} aria-hidden="true" />
-              Lecture ≈ {chapitre.estimatedDurationMinutes} min
-            </span>
-          )}
-        </p>
-      )}
-    </header>
-  )
+  const header =
+    catalogueSlug && deck ? (
+      <ChapterCover
+        slug={catalogueSlug}
+        title={chapitre.title}
+        minutes={chapitre.estimatedDurationMinutes}
+        sections={chapitre.sections.map((s) => ({
+          id: s.id,
+          title: s.title,
+          minutes: s.estimatedDurationMinutes,
+        }))}
+      />
+    ) : (
+      <header className="mb-8">
+        <h1
+          className="font-display text-3xl font-black leading-[1.1] tracking-tight text-ink text-balance focus:outline-none"
+          {...(deck ? { 'data-diapo-titre': true, tabIndex: -1 } : {})}
+        >
+          {chapitre.title}
+        </h1>
+        {(chapitre.subject || chapitre.level || chapitre.estimatedDurationMinutes) && (
+          <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 font-prose text-sm text-ink-muted">
+            {chapitre.estimatedDurationMinutes != null && (
+              <span className="inline-flex items-center gap-1.5">
+                <Icon name="book-open" size={14} aria-hidden="true" />
+                Lecture ≈ {chapitre.estimatedDurationMinutes} min
+              </span>
+            )}
+          </p>
+        )}
+      </header>
+    )
 
   return (
     <article

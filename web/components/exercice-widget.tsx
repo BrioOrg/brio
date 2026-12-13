@@ -13,6 +13,7 @@ import { TextInput } from '@/components/ui/text-input'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
+import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
 import { useModeChapitre } from '@/components/chapitre-interactif/mode-context'
 import { popPastille } from '@/components/chapitre-interactif/celebration'
 import { jouer } from '@/components/chapitre-interactif/sons'
@@ -188,6 +189,10 @@ export function ExerciceWidget({
     interactif &&
     id !== undefined &&
     (ctx.deck[ctx.index]?.blockIds as readonly string[] | undefined)?.includes(id) === true
+  const taxi =
+    ctx?.chemin === '/5e/mathematiques/proportionnalite-pourcentages' &&
+    id === 'ex-taxi' &&
+    prompt.startsWith(taxiStatement)
   const feuille = courant && result !== null && ctx.feuilleOuverte === id
   const [refocus, setRefocus] = useState(false)
 
@@ -382,6 +387,7 @@ export function ExerciceWidget({
   return (
     <div
       id={id}
+      data-bip-exercise={taxi ? 'taxi' : 'standard'}
       className="rounded-lg border border-line bg-surface-panel p-5 group-data-[chapitre-mode=interactif]/mode:border-0 group-data-[chapitre-mode=interactif]/mode:bg-transparent group-data-[chapitre-mode=interactif]/mode:p-0"
     >
       <p className="mb-2 font-display text-xs font-extrabold uppercase tracking-widest text-ink-muted group-data-[chapitre-mode=interactif]/mode:hidden">
@@ -392,9 +398,16 @@ export function ExerciceWidget({
         tabIndex={-1}
         className="mb-4 font-prose text-base leading-relaxed text-ink focus:outline-none group-data-[chapitre-mode=interactif]/mode:mb-6 group-data-[chapitre-mode=interactif]/mode:font-display group-data-[chapitre-mode=interactif]/mode:text-2xl group-data-[chapitre-mode=interactif]/mode:font-extrabold group-data-[chapitre-mode=interactif]/mode:leading-snug"
       >
-        <RichTextRenderer text={prompt} />
+        {taxi ? (
+          <>
+            <span className="block mb-3 font-prose text-base font-bold">{taxiStatement}</span>
+            <span className="bip-question">{prompt.slice(taxiStatement.length).trim()}</span>
+          </>
+        ) : (
+          <RichTextRenderer text={prompt} />
+        )}
       </p>
-
+      {taxi && <TicketTaxi />}
       <form id={formId} ref={formRef} onSubmit={handleSubmit} noValidate>
         {exerciseType === 'multiple-choice' && choices && (
           <fieldset className="mb-4" disabled={result !== null}>
@@ -543,7 +556,7 @@ export function ExerciceWidget({
               form={formId}
               loading={loading}
               disabled={submitDisabled}
-              className="min-w-40"
+              className={ctx.nature === 'chapitre' ? 'sm:min-w-40' : 'min-w-40'}
             >
               Vérifier
             </Button>

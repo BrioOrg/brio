@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" role="img" aria-label="taxi" class="art">
+ <defs><pattern id="cells" width="22" height="22" patternUnits="userSpaceOnUse"><path fill="#252222" d="M0 0h11v11H0ZM11 11h11v11H11Z"/></pattern></defs>
+ <ellipse cx="249" cy="260" rx="162" ry="12" fill="#121514"/>
+ <g stroke="#1c1b19" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M76 131H17M108 103H53M98 162H38M38 115H28M53 181H17M70 196H43"/>
+ <path fill="#fffdf3" d="M104 235Q55 260 65 230C35 255 12 211 40 207C17 193 58 180 65 204Q89 192 88 215L117 208Z"/>
+ <path fill="#fffdf3" d="M408 89Q435 90 440 57Q441 85 465 89Q440 90 438 117Q435 91 408 89ZM96 49Q117 48 117 25Q119 47 139 48Q118 51 117 71Q114 51 96 49Z"/>
+ <g transform="rotate(-7 249 165)">
+ <path d="M104 194L112 129L153 125L178 73Q185 55 215 54H319Q337 55 350 82L379 137L414 152Q436 161 435 186L431 216L343 222L127 223Z" fill="#ff613b" stroke-width="7"/>
+ <path d="M212 54L217 28Q219 24 226 24H284Q291 24 292 30L297 54Z" fill="#fffbee"/>
+ <text x="255" y="46" text-anchor="middle" fill="#191a17" font-size="23" font-weight="1000" stroke="none" font-family="Nunito, Arial, sans-serif">TAXI</text>
+ <path d="M181 123L200 82Q202 76 213 76H237V123ZM254 76H314Q327 76 332 89L351 133L253 126Z" fill="#b9eaff" />
+ <path d="M266 112L287 86M282 116L305 86M198 110L215 86" stroke="#fffdf7" stroke-width="7"/>
+ <path d="M109 145H235V167H109Z" fill="#fffced" stroke="none"/><path d="M109 145H235V167H109Z" fill="url(#cells)" stroke="none"/>
+ <path d="M100 195H426L428 218H102Q92 210 100 195" fill="#ffb434"/>
+ <path d="M249 139V205M170 134H189M205 176H220"/>
+ <ellipse cx="158" cy="212" rx="43" ry="48" fill="#1b1b19"/><ellipse cx="168" cy="212" rx="33" ry="42" fill="#fffdf4"/><ellipse cx="175" cy="211" rx="15" ry="22" fill="#ffb839"/>
+ <ellipse cx="290" cy="217" rx="40" ry="47" fill="#1b1b19"/><ellipse cx="298" cy="217" rx="32" ry="42" fill="#fffdf4"/><ellipse cx="304" cy="216" rx="14" ry="22" fill="#ffb839"/>
+ <path d="M325 201H434Q445 201 443 212L442 221Q441 228 432 228H326Q316 227 316 218V211Q317 201 325 201" fill="#fffcee"/>
+ <ellipse cx="335" cy="129" rx="31" ry="42" fill="#fffbee"/><ellipse cx="387" cy="129" rx="25" ry="38" fill="#fffbee"/>
+ <g class="pupils" fill="#181815" stroke="none"><ellipse cx="348" cy="131" rx="11" ry="21"/><ellipse cx="396" cy="132" rx="10" ry="20"/><circle cx="352" cy="123" r="4" fill="white"/><circle cx="400" cy="124" r="4" fill="white"/></g>
+ <path d="M345 177Q368 210 399 173Q373 181 345 177Z" fill="#1d1b19"/>
+ <path d="M316 171L309 177M327 172L320 179M412 166L407 172" stroke-width="3"/>
+ <path d="M308 85Q317 69 337 74M384 82Q397 79 409 92" stroke-width="7"/>
+ </g></g></svg>

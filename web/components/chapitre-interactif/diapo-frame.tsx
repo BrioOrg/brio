@@ -1,6 +1,14 @@
 'use client'
 
+import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { useModeChapitre } from './mode-context'
+
+const scenes = new Map<string, BipCharacter>([
+  ['def-proportionnalite', 'tomato'],
+  ['table-coefficients', 'calc'],
+  ['def-pourcentage', 'percent'],
+  ['def-graphique', 'taxi'],
+])
 
 type Props = {
   id: string
@@ -24,6 +32,8 @@ export function DiapoFrame({ id, kicker, interactifSeulement = false, children }
   const interactif = ctx?.mode === 'interactif'
   const courante = interactif && ctx.deck[ctx.index]?.id === id
   const sortante = interactif && !courante && ctx.sortante === id
+  const scene =
+    ctx?.chemin === '/5e/mathematiques/proportionnalite-pourcentages' ? scenes.get(id) : undefined
   const cache = interactif ? !courante && !sortante : interactifSeulement
 
   // One structure in both modes: a child that moves (the kicker appearing before the blocks)
@@ -31,6 +41,13 @@ export function DiapoFrame({ id, kicker, interactifSeulement = false, children }
   return (
     <div
       data-diapo={id}
+      data-kind={
+        courante
+          ? ctx.deck[ctx.index]?.kind
+          : sortante
+            ? ctx.deck.find((d) => d.id === id)?.kind
+            : undefined
+      }
       hidden={cache || undefined}
       inert={sortante || undefined}
       aria-hidden={sortante || undefined}
@@ -42,6 +59,9 @@ export function DiapoFrame({ id, kicker, interactifSeulement = false, children }
           tabIndex={-1}
           className="font-display text-xs font-extrabold uppercase tracking-widest text-accent-ink focus:outline-none"
         >
+          {scene && (courante || sortante) && (
+            <BipArt name={scene} className="w-24 sm:w-36 float-right ml-3" />
+          )}
           {kicker}
         </h2>
       ) : null}

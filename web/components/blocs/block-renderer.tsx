@@ -30,6 +30,7 @@ type Choice = { id: string; text: string }
 export type Block = {
   id: string
   type: string
+  estimatedDurationMinutes?: number
   // exercise-specific fields
   exerciceId?: string
   exerciseType?: string

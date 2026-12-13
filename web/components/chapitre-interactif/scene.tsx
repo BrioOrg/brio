@@ -49,7 +49,7 @@ export function BarreScene() {
 
   return (
     <InfobulleProvider>
-      <div className="sticky top-0 z-30 border-b border-line bg-surface-panel">
+      <div className="bip-toolbar sticky top-0 z-30 border-b border-line bg-surface-panel">
         <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2.5 sm:px-6">
           <Infobulle label="Mode lecture (Échap)" side="bottom">
             <button
@@ -82,6 +82,7 @@ export function BarreScene() {
 
           <CompteursScene />
 
+          {ctx.nature === 'chapitre' && !ctx.feuilleOuverte && <BoutonAide />}
           <BoutonSons />
 
           <BoutonPleinEcran />
@@ -330,9 +331,9 @@ export function CommandesScene() {
   const exercice = blocs.find((id) => id in exercices)
   const feuille = exercice !== undefined && feuilleOuverte === exercice
   return (
-    <div className="sticky bottom-0 z-20 mt-auto border-t border-line bg-surface-page py-3">
-      {/* The help floats just above the bar; a result sheet covering the bar hides it too. */}
-      {!feuille && (
+    <div className="bip-controls sticky bottom-0 z-20 mt-auto border-t border-line bg-surface-page py-3">
+      {/* Courses keep floating help. Catalogue chapters use the toolbar so help never covers a lesson. */}
+      {ctx.nature === 'cours' && !feuille && (
         <div className="absolute bottom-full right-0 mb-3">
           <BoutonAide />
         </div>
@@ -341,9 +342,23 @@ export function CommandesScene() {
         className={`flex items-center justify-between gap-3${feuille ? ' invisible' : ''}`}
         inert={feuille || undefined}
       >
-        <Button variant="ghost" size="sm" onClick={precedente} disabled={index === 0}>
+        <Button
+          variant="ghost"
+          size="sm"
+          className="min-w-11"
+          onClick={precedente}
+          disabled={index === 0}
+        >
           <Icon name="arrow-left" size={16} aria-hidden="true" />
-          Précédent
+          <span
+            className={
+              ctx.nature === 'chapitre' && exercice !== undefined
+                ? 'sr-only sm:not-sr-only'
+                : undefined
+            }
+          >
+            Précédent
+          </span>
         </Button>
         {exercice !== undefined && <div ref={setPiedExercice} className="flex justify-center" />}
         <Button

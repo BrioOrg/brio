@@ -1,18 +1,17 @@
 import { expect, test } from '@playwright/test'
 
-// The student section navigation (#283): a left icon sidebar on desktop, the bottom bar on
+// The student section navigation (#283): a horizontal home bar on desktop, the bottom bar on
 // mobile. Both are in the page, one hidden by width, so a role query only finds the one shown.
 
-test('the sections sit in a left icon sidebar on desktop', async ({ page }, testInfo) => {
+test('the sections sit in a horizontal home bar on desktop', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name === 'mobile', 'desktop layout')
   await page.goto('/')
 
   const nav = page.getByRole('navigation', { name: 'Navigation principale' })
   await expect(nav).toHaveCount(1)
   const box = await nav.boundingBox()
-  const viewport = page.viewportSize()
-  expect(box?.x).toBe(0)
-  expect(box?.height).toBe(viewport?.height)
+  expect(box?.width).toBeGreaterThan(box?.height ?? 0)
+  await expect(page.getByRole('banner').getByRole('navigation')).toBeVisible()
   // A tab for a closed space is bottom-bar-only: on desktop, every section is a link.
   await expect(nav.getByRole('button')).toHaveCount(0)
   await expect(nav.getByRole('link', { name: 'Communauté' })).toHaveAttribute('href', '/communaute')

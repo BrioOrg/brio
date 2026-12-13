@@ -182,7 +182,7 @@ export default async function ChapterPage({
               />
             </SeulementEnLecture>
 
-            <div className="mx-auto max-w-[68ch] group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
+            <div className="bip-stage mx-auto max-w-[68ch] group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
               {/* Opened from a homework (#322), in either mode. */}
               {typeof devoir === 'string' && <BandeauDevoir devoirId={devoir} slug={slug} />}
               <BasculeInteractif />
@@ -195,7 +195,7 @@ export default async function ChapterPage({
                 <ChapterProgress niveau={niveau} matiere={matiere} slug={slug} />
               </SeulementEnLecture>
               <EntraideProvider>
-                <ChapterView chapitre={chapitre} deck={deck} />
+                <ChapterView chapitre={chapitre} deck={deck} catalogueSlug={slug} />
               </EntraideProvider>
               <CommandesScene />
             </div>

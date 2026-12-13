@@ -52,6 +52,7 @@ export function OptionRow({ label, marker, state = 'idle', onClick }: OptionRowP
       type="button"
       onClick={interactive ? onClick : undefined}
       disabled={!interactive}
+      data-option-state={state}
       aria-pressed={state === 'selected' ? true : undefined}
       className={[
         'flex w-full items-center gap-3 rounded-md border-2 p-4 text-left font-prose text-base text-ink transition-[transform,box-shadow,border-color,background-color] duration-[var(--duration-base)] ease-[var(--ease-out)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page disabled:cursor-default',
