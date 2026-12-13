@@ -118,6 +118,7 @@ export async function listerEtablissements(baseUrl: string): Promise<Etablisseme
 }
 
 export type InscrireEnseignantInput = {
+  matieres?: string[]
   nom: string
   email: string
   motDePasse: string

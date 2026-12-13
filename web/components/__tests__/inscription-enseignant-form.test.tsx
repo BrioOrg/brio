@@ -29,10 +29,13 @@ const ETABLISSEMENTS = [
   { id: 'etab-2', nom: 'Lycée Voisin', type: 'lycee' },
 ]
 
-async function setup(etablissements = ETABLISSEMENTS) {
+async function setup(
+  etablissements = ETABLISSEMENTS,
+  subjects: { matiereCode: string; matiereLibelle: string }[] = []
+) {
   const { inscrireEnseignant } = await import('@/lib/enrollment')
   const { InscriptionEnseignantForm } = await import('../inscription-enseignant-form')
-  render(<InscriptionEnseignantForm etablissements={etablissements} />)
+  render(<InscriptionEnseignantForm etablissements={etablissements} subjects={subjects} />)
   return { inscrireEnseignant: vi.mocked(inscrireEnseignant) }
 }
 
@@ -46,6 +49,22 @@ async function fillValidForm(user: ReturnType<typeof userEvent.setup>) {
 describe('InscriptionEnseignantForm', () => {
   beforeEach(() => {
     vi.clearAllMocks()
+  })
+
+  it('transmet les codes des matières choisies à l’inscription', async () => {
+    const { inscrireEnseignant } = await setup(ETABLISSEMENTS, [
+      { matiereCode: 'mathematiques', matiereLibelle: 'Mathématiques' },
+      { matiereCode: 'anglais', matiereLibelle: 'Anglais' },
+    ])
+    inscrireEnseignant.mockResolvedValue(COMPTE)
+    const user = userEvent.setup()
+    await fillValidForm(user)
+    await user.click(screen.getByLabelText('Anglais'))
+    await user.click(screen.getByLabelText('Mathématiques'))
+    await user.click(screen.getByRole('button', { name: /créer mon compte/i }))
+    expect(inscrireEnseignant).toHaveBeenCalledWith(
+      expect.objectContaining({ matieres: ['anglais', 'mathematiques'] })
+    )
   })
 
   it('demande le nom, l’e-mail et le mot de passe, sans identifiant à choisir', async () => {

@@ -1,3 +1,4 @@
+import { subjectOptions } from '@/lib/teacher-subjects'
 import { AuthCard, AUTH_LINK } from '@/components/auth-card'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -13,7 +14,10 @@ export const dynamic = 'force-dynamic'
 
 export default async function InscriptionEnseignantPage() {
   // An unreachable backend shows the same "no établissement" notice as an empty list.
-  const etablissements = await listerEtablissements().catch(() => [])
+  const [etablissements, subjects] = await Promise.all([
+    listerEtablissements().catch(() => []),
+    subjectOptions().catch(() => []),
+  ])
 
   return (
     <AuthCard
@@ -33,7 +37,7 @@ export default async function InscriptionEnseignantPage() {
         ensuite.
       </p>
 
-      <InscriptionEnseignantForm etablissements={etablissements} />
+      <InscriptionEnseignantForm etablissements={etablissements} subjects={subjects} />
     </AuthCard>
   )
 }

@@ -71,6 +71,18 @@ public class ContenuService {
         this.events = events;
     }
 
+    /** Authoring may start before the first chapter in a subject is published. */
+    @Transactional(readOnly = true)
+    public List<CatalogueNiveauDto> getTeacherCatalogue() {
+        var subjects = matiereRepository.findAll().stream()
+                .sorted(java.util.Comparator.comparing(Matiere::getCode))
+                .map(subject -> new CatalogueMatiereDto(subject.getCode(), subject.getLibelle(), List.of()))
+                .toList();
+        return niveauRepository.findAllByOrderByOrdreAsc().stream()
+                .map(level -> new CatalogueNiveauDto(level.getCode(), level.getLibelle(), subjects))
+                .toList();
+    }
+
     public List<CatalogueNiveauDto> getCatalogue() {
         List<Niveau> niveaux = niveauRepository.findAllByOrderByOrdreAsc();
         Map<String, String> matiereLibelles = matiereRepository.findAll().stream()
