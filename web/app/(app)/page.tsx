@@ -223,7 +223,7 @@ function PremiereConnexion({ monNiveau }: { monNiveau?: CatalogueNiveau }) {
           ))
         ) : (
           <li>
-            <Raccourci href="/explorer" titre="Explorer" detail="Tous les niveaux" art="book" />
+            <Raccourci href="/explorer" titre="Bibliothèque" detail="Tous les niveaux" art="book" />
           </li>
         )}
       </ul>

@@ -43,7 +43,7 @@ describe('NiveauPage', () => {
     const link = screen.getByRole('link', { name: /mathématiques/i })
     expect(link).toHaveAttribute('href', '/3e/mathematiques')
     // The breadcrumb starts at Explorer.
-    expect(screen.getByRole('link', { name: 'Explorer' })).toHaveAttribute('href', '/explorer')
+    expect(screen.getByRole('link', { name: 'Bibliothèque' })).toHaveAttribute('href', '/explorer')
   })
 
   it('appelle notFound pour un niveau inexistant', async () => {

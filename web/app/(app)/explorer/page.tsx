@@ -7,7 +7,7 @@ import { Icon } from '@/components/ui/icon'
 import { EmptyState } from '@/components/ui/empty-state'
 
 export const metadata: Metadata = {
-  title: 'Explorer — Brio',
+  title: 'Bibliothèque — Brio',
 }
 
 export const dynamic = 'force-dynamic'
@@ -29,7 +29,7 @@ export default async function ExplorerPage() {
   return (
     <main className="bip-main bip-width flex flex-col gap-7 pt-7 pb-12 md:pt-10">
       <div>
-        <h1 className="bip-display">Explorer</h1>
+        <h1 className="bip-display">Bibliothèque</h1>
         <p className="mt-2 text-ink-muted">Cours et exercices du collège</p>
       </div>
 

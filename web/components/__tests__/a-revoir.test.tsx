@@ -46,10 +46,10 @@ describe('ARevoir', () => {
   })
 
   // critère 3
-  it('should no longer send the student to Explorer', () => {
+  it('should no longer send the student to the Bibliothèque', () => {
     render(<ARevoir competence={{ intitule: INTITULE, lecon: LECON }} />)
-    expect(screen.queryByText(/Explorer/)).not.toBeInTheDocument()
-    expect(screen.queryByRole('link', { name: /Explorer/ })).not.toBeInTheDocument()
+    expect(screen.queryByText(/Bibliothèque/)).not.toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /Bibliothèque/ })).not.toBeInTheDocument()
     for (const lien of screen.getAllByRole('link')) {
       expect(lien).not.toHaveAttribute('href', '/explorer')
     }

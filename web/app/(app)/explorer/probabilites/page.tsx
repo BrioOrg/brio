@@ -12,7 +12,7 @@ export const metadata: Metadata = { title: `${title} — Brio` }
 export default function ProbabilitySimulatorPage() {
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
-      <SiteHeader crumbs={[{ label: 'Explorer', href: '/explorer' }, { label: title }]} />
+      <SiteHeader crumbs={[{ label: 'Bibliothèque', href: '/explorer' }, { label: title }]} />
       <main className="bip-main bip-width flex flex-col gap-6 pt-7 pb-12 md:pt-10">
         <div>
           <h1 className="bip-display font-display font-black">{title}</h1>
