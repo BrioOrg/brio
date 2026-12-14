@@ -10,7 +10,6 @@ import {
 } from '@/components/chapter-view'
 import { getCatalogue, getChapitreByTriplet } from '@/lib/api'
 import { SiteHeader, type Crumb } from '@/components/site-header'
-import { ChapterSidebar, ChapterSidebarMobile } from '@/components/chapter-sidebar'
 import { ChapterRail } from '@/components/chapter-rail'
 import { LessonWrittenExercises } from '@/components/exercices-rediges/lesson-written-exercises'
 import { ChapterToolsSheet } from '@/components/chapter-tools-sheet'
@@ -42,7 +41,7 @@ type NavContext = {
   chapters: { slug: string; titre: string }[]
 }
 
-// Best-effort: the sidebar + breadcrumb come from the catalogue, but a missing
+// Best-effort: the next chapter + breadcrumb come from the catalogue, but a missing
 // catalogue must not break the reading page. Fall back to codes.
 async function loadNavContext(niveau: string, matiere: string): Promise<NavContext> {
   try {
@@ -158,30 +157,11 @@ export default async function ChapterPage({
       <BarreScene />
 
       <ChapterInteractionProvider tutorRequestCap={tutorRequestCap()}>
-        <div className="mx-auto max-w-7xl px-4 pb-24 pt-6 sm:px-6 lg:grid lg:grid-cols-[248px_minmax(0,1fr)_312px] lg:gap-8 lg:pb-12 group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:pb-0 group-data-[chapitre-mode=interactif]/mode:max-lg:flex group-data-[chapitre-mode=interactif]/mode:max-lg:flex-col group-data-[chapitre-mode=interactif]/mode:lg:grid-cols-[auto_minmax(0,1fr)]">
-          <SeulementEnLecture>
-            <ChapterSidebar
-              niveau={niveau}
-              matiere={matiere}
-              matiereLibelle={nav.matiereLibelle}
-              chapters={nav.chapters}
-              currentSlug={slug}
-            />
-          </SeulementEnLecture>
+        <div className="mx-auto max-w-7xl px-4 pb-24 pt-6 sm:px-6 lg:grid lg:grid-cols-[minmax(0,1fr)_312px] lg:gap-8 lg:pb-12 group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:pb-0 group-data-[chapitre-mode=interactif]/mode:max-lg:flex group-data-[chapitre-mode=interactif]/mode:max-lg:flex-col group-data-[chapitre-mode=interactif]/mode:lg:grid-cols-[auto_minmax(0,1fr)]">
           <BandeDiapos />
 
           {/* Interactive mode: the slide fills the screen, so its bar sits at the bottom (#246). */}
           <main className="min-w-0 group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
-            <SeulementEnLecture>
-              <ChapterSidebarMobile
-                niveau={niveau}
-                matiere={matiere}
-                matiereLibelle={nav.matiereLibelle}
-                chapters={nav.chapters}
-                currentSlug={slug}
-              />
-            </SeulementEnLecture>
-
             <div className="bip-stage mx-auto max-w-[68ch] group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
               {/* Opened from a homework (#322), in either mode. */}
               {typeof devoir === 'string' && <BandeauDevoir devoirId={devoir} slug={slug} />}
@@ -218,7 +198,7 @@ export default async function ChapterPage({
 }
 
 /**
- * Reading-mode chrome: the site header, the chapter list, the tutor rail. Hidden by CSS in
+ * Reading-mode chrome: the site header and the tutor rail. Hidden by CSS in
  * interactive mode (the "cinema" mode of #240), never unmounted, so the server renders the right
  * mode and switching keeps their state. `display: contents` keeps the grid layout intact.
  */
