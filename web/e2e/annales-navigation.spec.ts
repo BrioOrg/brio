@@ -8,9 +8,8 @@ import { expect, test, type Locator, type Page } from '@playwright/test'
 const NAV = 'Navigation principale'
 
 /**
- * Screens of the student shell the entry must be one click away from (criteria 1 and 2). The
- * fake backend serves no catalogue, so the subject page /3e/mathematiques fails there
- * ("Catalogue unavailable"): a catalogue chapter, in reading mode, stands for the catalogue screens.
+ * Screens of the student shell the entry must be one click away from (criteria 1 and 2).
+ * A catalogue chapter in reading mode also exercises the reader's navigation.
  */
 const CHAPITRE = '/3e/mathematiques/theoreme-de-pythagore'
 const ECRANS = ['/', '/ma-classe', '/explorer', '/profil', '/parametres', CHAPITRE]
@@ -115,7 +114,7 @@ test.describe('mobile', () => {
 })
 
 // critère 5, on both projects
-test('on /annales, Annales is the only current section and the breadcrumb starts there', async ({
+test('on /annales, Annales is the only current section without a redundant breadcrumb', async ({
   page,
 }) => {
   await page.goto('/annales')
@@ -127,11 +126,7 @@ test('on /annales, Annales is the only current section and the breadcrumb starts
   await expect(courants).toHaveAccessibleName('Annales')
   await expect(nav.getByRole('link', { name: 'Bibliothèque' })).not.toHaveAttribute('aria-current')
 
-  // Counted in the DOM, not by role: on mobile the intermediate crumbs are only hidden.
-  const fil = page.getByRole('navigation', { name: "Fil d'ariane" })
-  await expect(fil.locator('li')).toHaveCount(1)
-  await expect(fil.locator('li')).toHaveText('Annales')
-  await expect(fil.getByRole('link')).toHaveCount(0)
+  await expect(page.getByRole('navigation', { name: "Fil d'ariane" })).toHaveCount(0)
 })
 
 // critère 9, on both projects: a first visit opens the interactive mode (mode-interactif.spec.ts),

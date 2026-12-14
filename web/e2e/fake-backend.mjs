@@ -153,6 +153,9 @@ function asServed(chapitre) {
 /** The session cookie a spec sets to act as a logged-in student (Spring's default name). */
 export const E2E_SESSION = 'JSESSIONID=e2e-eleve'
 
+/** A class member whose chapter homework points to a source no longer in the catalogue. */
+export const E2E_SESSION_HORS_CATALOGUE = 'JSESSIONID=e2e-hors-catalogue'
+
 /** Another logged-in student, who has joined no class yet. */
 export const E2E_SESSION_SANS_CLASSE = 'JSESSIONID=e2e-sans-classe'
 
@@ -235,6 +238,7 @@ function sessionReinit(req) {
 function connecte(req) {
   return (
     cookies(req).includes(E2E_SESSION) ||
+    cookies(req).includes(E2E_SESSION_HORS_CATALOGUE) ||
     sansClasse(req) ||
     enseignant(req) ||
     adminBrio(req) ||
@@ -2136,7 +2140,12 @@ const server = createServer(async (req, res) => {
       return send(
         res,
         200,
-        sansClasse(req) ? [] : DEVOIRS.map((d) => ({ ...d, note: null, appreciation: null }))
+        sansClasse(req)
+          ? []
+          : (cookies(req).includes(E2E_SESSION_HORS_CATALOGUE)
+              ? [{ ...DEVOIRS[0], sourceRef: 'chapitre-indisponible' }]
+              : DEVOIRS
+            ).map((d) => ({ ...d, note: null, appreciation: null }))
       )
     }
     if (pathname === '/api/cours') {

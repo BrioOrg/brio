@@ -33,7 +33,7 @@ test('one exercise solved, the others skipped: the end slide sums it up, really'
   await expect(fin.getByText(/XP/)).toHaveCount(0)
   // Its completion is the real one it returns.
   await expect(fin.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '0')
-  // No catalogue in the fake backend, so no next chapter: the path is the main action.
+  // Pythagoras is the last chapter in this catalogue track: the path is the main action.
   await expect(fin.getByRole('link', { name: /Chapitre suivant/ })).toHaveCount(0)
   await expect(fin.getByRole('link', { name: 'Revenir au parcours' })).toBeVisible()
 

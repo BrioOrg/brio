@@ -12,7 +12,12 @@ test.describe('a student with homework and a chapter under way', () => {
 
   test('Accueil leads to the chapter, and a homework it cannot place to Ma classe', async ({
     page,
+    context,
+    baseURL,
   }) => {
+    await context.addCookies([
+      { name: 'JSESSIONID', value: 'e2e-hors-catalogue', url: baseURL ?? '' },
+    ])
     await page.goto('/')
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Salut Renard-Indigo')
     await expect(page.getByRole('heading', { name: 'Pour ta classe · 5e B' })).toBeVisible()
@@ -24,8 +29,8 @@ test.describe('a student with homework and a chapter under way', () => {
       '/3e/mathematiques/theoreme-de-pythagore'
     )
 
-    // A chapter homework: with no catalogue in the fake backend to place its chapter, the card
-    // falls back to Ma classe (#370, critère 4). Course homework: devoir-du-jour.spec.ts.
+    // This student's chapter source is no longer in the catalogue: the card falls back to
+    // Ma classe (#370, criterion 4). Other students keep their direct chapter links.
     await page.getByRole('link', { name: /Réviser Pythagore/ }).click()
     // next dev compiles the route on its first visit.
     await expect(page).toHaveURL('/ma-classe', { timeout: 20_000 })

@@ -2,8 +2,8 @@ import { expect, test, type Page } from '@playwright/test'
 
 // The homework of the day (#370, PL-1): each Accueil card opens what its homework is about in one
 // click, and a course the student cannot read never strands them. Runs on the desktop and the
-// mobile projects. The fake backend has no catalogue, so a chapter homework's card falls back to
-// Ma classe here (critère 4); the chapter destination itself (critère 1) is unit-tested.
+// mobile projects. The fake backend serves the catalogue; a separate student fixture covers
+// a chapter homework whose source is no longer available (critère 4).
 
 // The fake backend's fixtures (web/e2e/fake-backend.mjs).
 const COURS_LISIBLE = '00000000-0000-4000-8000-00000000c001'
@@ -95,8 +95,10 @@ test('each card leads to its own homework, soonest due first', async ({ page }) 
     'href',
     `/cours/${COURS_LISIBLE}?devoir=${DEVOIR_LISIBLE}`
   )
-  // critère 4: a chapter with no catalogue to place it.
-  await expect(cartes.nth(1)).toHaveAttribute('href', '/ma-classe')
+  await expect(cartes.nth(1)).toHaveAttribute(
+    'href',
+    '/3e/mathematiques/theoreme-de-pythagore?devoir=devoir-pythagore'
+  )
   await expect(cartes.nth(2)).toHaveAttribute(
     'href',
     `/cours/${COURS_HORS_PORTEE}?devoir=${DEVOIR_HORS_PORTEE}`
@@ -105,8 +107,31 @@ test('each card leads to its own homework, soonest due first', async ({ page }) 
   await expect(pourTaClasse(page).getByText('Lire le cours sur les aires')).toHaveCount(0)
 })
 
+// critère 1: a chapter present in the catalogue opens directly, carrying the homework id.
+test('a chapter homework opens its chapter in one click', async ({ page }) => {
+  await page.goto('/')
+  await pourTaClasse(page)
+    .getByRole('link', { name: /Réviser Pythagore/ })
+    .click()
+  await expect(page).toHaveURL(
+    /\/3e\/mathematiques\/theoreme-de-pythagore\?devoir=devoir-pythagore(&diapo=[^&]+)?$/,
+    COMPILATION
+  )
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'Le théorème de Pythagore' })
+  ).toBeVisible()
+  await expect(page.getByText('Devoir de M. Dubois · à rendre le 20 octobre')).toBeVisible()
+})
+
 // critère 4
-test('a chapter homework the catalogue cannot place still leads to Ma classe', async ({ page }) => {
+test('a chapter homework the catalogue cannot place still leads to Ma classe', async ({
+  page,
+  context,
+  baseURL,
+}) => {
+  await context.addCookies([
+    { name: 'JSESSIONID', value: 'e2e-hors-catalogue', url: baseURL ?? '' },
+  ])
   await page.goto('/')
   await pourTaClasse(page)
     .getByRole('link', { name: /Réviser Pythagore/ })
