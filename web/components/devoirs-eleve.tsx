@@ -180,7 +180,7 @@ function CarteDevoir({
                 : 'Ouvrir l’exercice'}
           </Link>
         )}
-        {devoir.corrige && (
+        {devoir.corrige && (devoir.note != null || devoir.appreciation?.trim()) && (
           <section
             aria-label={`Correction de ${devoir.titre}`}
             className="mt-3 rounded-lg border border-line bg-accent-soft p-3"

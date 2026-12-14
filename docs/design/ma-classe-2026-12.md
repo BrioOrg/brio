@@ -24,7 +24,10 @@ Scrolling new messages does not scroll the surrounding homework page.
 A course without an associated homework now takes three clicks from Accueil:
 Ma classe → Mes cours → course, instead of the former two-click course preview.
 The user explicitly chose the dedicated class library. A homework's linked content is
-still directly accessible from its card. The existing class selector continues to scope
+still directly accessible from its card. The static route graph can see a homework
+link to a course but cannot distinguish it from a general library entry; the three-click
+no-homework journey is therefore measured explicitly in Playwright. No static budget
+has been raised to conceal this accepted tradeoff. The existing class selector continues to scope
 homework, the library and the salon.
 
 ## Homework priority and feedback
@@ -68,8 +71,9 @@ Only source-subject metadata is passed into the overview; no course list is disp
 
 ## Validation
 
-- 47 targeted web tests and 12 messaging backend tests pass.
-- 25 desktop/mobile journey tests pass; three viewport-specific tests are intentionally skipped.
+- 80 targeted web tests and 16 backend checks pass (including module boundaries and the
+  real OpenAPI contract comparison against PostgreSQL via Testcontainers).
+- 50 desktop/mobile journey tests pass; eight viewport-specific cases are intentionally skipped.
 - The first iteration was checked at 360, 768 and 1280 px in both themes.
   The updated subject colors and salon were captured at all three widths and compared
   against the `/design` reference.
