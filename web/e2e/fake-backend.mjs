@@ -1909,7 +1909,11 @@ async function catalogueMathematiques() {
 const server = createServer(async (req, res) => {
   const { pathname, searchParams } = new URL(req.url ?? '/', 'http://localhost')
 
-  if (req.method === 'GET' && pathname === '/api/catalogue') {
+  if (
+    req.method === 'GET' &&
+    pathname === '/api/catalogue' &&
+    searchParams.get('enseignant') !== 'true'
+  ) {
     return send(res, 200, await catalogueMathematiques())
   }
 
