@@ -2,9 +2,6 @@ import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-// PL-6a (#398), C13 et décision humaine : « Les cours de ta classe » dans l'onglet « À faire »,
-// entre « À faire » et « Terminés », plafonné à 3 avec « Voir tous les cours du prof ».
-
 const api = vi.hoisted(() => ({
   mesClasses: vi.fn(),
   listerMesDevoirs: vi.fn(),
@@ -34,24 +31,6 @@ const classe4eB = {
 }
 const classe3eA = { ...classe4eB, id: 'c2', libelle: '3e A', niveauCode: '3e' }
 
-const catalogue = [
-  {
-    niveauCode: '4e',
-    niveauLibelle: '4e',
-    matieres: [{ matiereCode: 'mathematiques', matiereLibelle: 'Mathématiques', chapitres: [] }],
-  },
-]
-
-const cours = (id: string, titre: string, classeIds: string[]) => ({
-  id,
-  titre,
-  niveauCode: '4e',
-  matiereCode: 'mathematiques',
-  enseignant: 'M. Dubois',
-  publieAt: '2026-10-05T10:00:00Z',
-  classeIds,
-})
-
 const devoir = (id: string, titre: string, sur: Record<string, unknown> = {}) => ({
   id,
   classeId: 'c1',
@@ -65,159 +44,101 @@ const devoir = (id: string, titre: string, sur: Record<string, unknown> = {}) =>
   ...sur,
 })
 
-const Onglet = OngletAFaire
-
-function afficher(coursDeLaClasse: ReturnType<typeof cours>[]) {
+function afficher() {
   return render(
     <EspaceClasse>
-      <Onglet cheminsChapitres={{}} cours={coursDeLaClasse} catalogue={catalogue} />
+      <OngletAFaire cheminsChapitres={{}} />
     </EspaceClasse>
   )
 }
 
-const region = () => screen.queryByRole('region', { name: 'Les cours de ta classe' })
-
 beforeEach(() => {
   Object.values(api).forEach((f) => f.mockReset())
   api.mesClasses.mockResolvedValue([classe4eB])
+  api.listerSalons.mockResolvedValue([
+    { id: 's1', classeId: 'c1', titre: 'Salon 4e B' },
+    { id: 's2', classeId: 'c2', titre: 'Salon 3e A' },
+  ])
+  api.messagesDuSalon.mockResolvedValue([])
 })
 
-describe('OngletAFaire — Les cours de ta classe', () => {
-  // C13
-  it('C13 : le bloc vient après « À faire » et avant « Terminés », ses cartes ouvrent /cours/{id}', async () => {
-    api.listerMesDevoirs.mockResolvedValue([
-      devoir('d1', 'DM à faire'),
-      devoir('d2', 'DM fini', { statutRendu: 'rendu' }),
-    ])
-    afficher([cours('k1', 'Les angles', ['c1']), cours('k2', 'Le cercle', ['c1'])])
-
-    expect(await screen.findByText('DM à faire')).toBeInTheDocument()
-    const bloc = (await screen.findByRole('region', { name: 'Les cours de ta classe' }))!
-    const aFaire = screen.getByRole('heading', { name: 'À faire' })
-    const termines = screen.getByRole('heading', { name: 'Terminés' })
-    expect(aFaire.compareDocumentPosition(bloc) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-    expect(bloc.compareDocumentPosition(termines) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-    expect(
-      within(bloc)
-        .getAllByRole('link')
-        .map((a) => a.getAttribute('href'))
-    ).toEqual(['/cours/k1', '/cours/k2'])
-  })
-
-  it('le bloc suit la classe choisie : changer de classe change les cours', async () => {
-    const user = userEvent.setup()
-    api.mesClasses.mockResolvedValue([classe4eB, classe3eA])
-    api.listerMesDevoirs.mockResolvedValue([])
-    afficher([cours('k1', 'Cours de 4e B', ['c1']), cours('k2', 'Cours de 3e A', ['c2'])])
-
-    expect(await screen.findByText('Cours de 4e B')).toBeInTheDocument()
-    expect(screen.queryByText('Cours de 3e A')).toBeNull()
-
-    await user.selectOptions(screen.getByLabelText('Classe'), 'c2')
-
-    expect(await screen.findByText('Cours de 3e A')).toBeInTheDocument()
-    expect(screen.queryByText('Cours de 4e B')).toBeNull()
-  })
-
-  // décision humaine : plafond 3 + lien
-  it('4 cours pour la classe : 3 cartes (les premiers reçus) et « Voir tous les cours du prof »', async () => {
-    api.listerMesDevoirs.mockResolvedValue([])
-    afficher([
-      cours('k1', 'Premier', ['c1']),
-      cours('k2', 'Deuxième', ['c1']),
-      cours('k3', 'Troisième', ['c1']),
-      cours('k4', 'Quatrième', ['c1']),
-    ])
-
-    const bloc = await screen.findByRole('region', { name: 'Les cours de ta classe' })
-    expect(within(bloc).getAllByRole('listitem')).toHaveLength(3)
-    expect(screen.queryByText('Quatrième')).toBeNull()
-    expect(within(bloc).getByRole('link', { name: /Voir tous les cours du prof/ })).toHaveAttribute(
+describe('Ma classe overview', () => {
+  it('shows homework and a separate salon while courses stay one click away', async () => {
+    api.listerMesDevoirs.mockResolvedValue([devoir('d1', 'DM à faire')])
+    afficher()
+    expect(await screen.findByText('DM à faire')).toBeVisible()
+    expect(await screen.findByRole('region', { name: 'Salon 4e B' })).toBeVisible()
+    expect(screen.getByRole('link', { name: 'Mes cours' })).toHaveAttribute(
       'href',
       '/ma-classe/cours'
     )
+    expect(screen.queryByRole('region', { name: 'Mes cours' })).toBeNull()
   })
 
-  it('3 cours exactement : pas de « Voir tous les cours du prof »', async () => {
+  it('switches the salon with the class and clears the previous class draft', async () => {
+    const user = userEvent.setup()
+    api.mesClasses.mockResolvedValue([classe4eB, classe3eA])
     api.listerMesDevoirs.mockResolvedValue([])
-    afficher([cours('k1', 'A', ['c1']), cours('k2', 'B', ['c1']), cours('k3', 'C', ['c1'])])
-
-    await screen.findByRole('region', { name: 'Les cours de ta classe' })
-    expect(screen.queryByRole('link', { name: /Voir tous les cours du prof/ })).toBeNull()
-  })
-
-  // État : le bloc n'apparaît qu'une fois la liste des devoirs réglée (pas de saut de page).
-  it('« Chargement… » : pas de bloc tant que les devoirs se chargent, puis le bloc', async () => {
-    let livrer: (d: unknown[]) => void = () => {}
-    api.listerMesDevoirs.mockReturnValue(
-      new Promise((resolve) => {
-        livrer = resolve
-      })
-    )
-    afficher([cours('k1', 'Les angles', ['c1'])])
-
-    expect(await screen.findByText('Chargement…')).toBeInTheDocument()
-    expect(region()).toBeNull()
-
-    livrer([devoir('d1', 'DM à faire')])
-
-    expect(await screen.findByRole('region', { name: 'Les cours de ta classe' })).toBeVisible()
-    expect(screen.queryByText('Chargement…')).toBeNull()
+    afficher()
+    await user.type(await screen.findByLabelText('Ton message'), 'Brouillon de 4e')
+    await user.selectOptions(screen.getByLabelText('Classe'), 'c2')
+    const salon = await screen.findByRole('region', { name: 'Salon 3e A' })
+    expect(within(salon).getByLabelText('Ton message')).toHaveValue('')
+    expect(screen.queryByRole('region', { name: 'Salon 4e B' })).toBeNull()
   })
 
   it.each([
-    ['devoirs vides', () => api.listerMesDevoirs.mockResolvedValue([])],
-    ['devoirs illisibles', () => api.listerMesDevoirs.mockRejectedValue(new Error('500'))],
-    ['élève déconnecté', () => api.listerMesDevoirs.mockResolvedValue(null)],
-  ])(
-    'le bloc reste affiché quand la liste des devoirs est vide ou en échec (%s)',
-    async (_n, p) => {
-      p()
-      afficher([cours('k1', 'Les angles', ['c1'])])
+    ['empty', () => api.listerMesDevoirs.mockResolvedValue([])],
+    ['failed', () => api.listerMesDevoirs.mockRejectedValue(new Error('500'))],
+    ['loading', () => api.listerMesDevoirs.mockReturnValue(new Promise(() => {}))],
+  ])('keeps the salon usable when homework is %s', async (_name, prepare) => {
+    prepare()
+    afficher()
+    expect(await screen.findByLabelText('Ton message')).toBeVisible()
+  })
+})
 
-      expect(await screen.findByRole('region', { name: 'Les cours de ta classe' })).toBeVisible()
-      expect(screen.getByText('Les angles')).toBeInTheDocument()
-    }
+it('orders unfinished homework by deadline and puts missing dates last', async () => {
+  api.listerMesDevoirs.mockResolvedValue([
+    devoir('late', 'À faire plus tard', { echeanceAt: '2026-11-10T18:00:00Z' }),
+    devoir('missing', 'Sans date valide', { echeanceAt: 'unknown' }),
+    devoir('soon', 'À faire en premier', { echeanceAt: '2026-10-10T18:00:00Z' }),
+  ])
+  afficher()
+  const heading = await screen.findByRole('heading', { name: 'À faire' })
+  expect(
+    within(heading.parentElement!)
+      .getAllByRole('listitem')
+      .map((item) => item.textContent)
+  ).toEqual([
+    expect.stringContaining('À faire en premier'),
+    expect.stringContaining('À faire plus tard'),
+    expect.stringContaining('Sans date valide'),
+  ])
+  expect(screen.queryByRole('link', { name: /Corrections disponibles/ })).toBeNull()
+})
+
+it('links to genuine feedback only for the selected class', async () => {
+  const user = userEvent.setup()
+  api.mesClasses.mockResolvedValue([classe4eB, classe3eA])
+  api.listerMesDevoirs.mockResolvedValue([
+    devoir('corrected', 'Copie corrigée', {
+      corrige: true,
+      note: 12.5,
+      appreciation: 'Explique ton raisonnement.',
+    }),
+    devoir('submitted', 'Copie rendue', { statutRendu: 'rendu' }),
+  ])
+  afficher()
+  const shortcut = await screen.findByRole('link', { name: /Corrections disponibles/ })
+  expect(shortcut).toHaveAttribute('href', '#corrections-disponibles')
+  const feedback = screen.getByRole('region', { name: 'Correction de Copie corrigée' })
+  expect(feedback).toHaveTextContent('Note : 12,5')
+  expect(feedback).toHaveTextContent('Explique ton raisonnement.')
+  expect(screen.getByRole('heading', { name: 'Terminés' }).parentElement).not.toHaveTextContent(
+    'Copie corrigée'
   )
-
-  // V1 (tour 2) : le bloc garde son espace sous ce qui le précède, et n'en a pas en tête d'onglet.
-  it.each([
-    [
-      'sous « À faire »',
-      () => api.listerMesDevoirs.mockResolvedValue([devoir('d1', 'DM')]),
-      'mt-6',
-    ],
-    [
-      'sous « Aucun devoir pour l’instant »',
-      () => api.listerMesDevoirs.mockResolvedValue([]),
-      'mt-6',
-    ],
-    [
-      'sous un message d’erreur',
-      () => api.listerMesDevoirs.mockRejectedValue(new Error('500')),
-      'mt-6',
-    ],
-    ['sous « Connecte-toi »', () => api.listerMesDevoirs.mockResolvedValue(null), 'mt-6'],
-    [
-      'en tête quand tous les devoirs sont terminés',
-      () =>
-        api.listerMesDevoirs.mockResolvedValue([devoir('d2', 'DM fini', { statutRendu: 'rendu' })]),
-      '',
-    ],
-  ])('espacement du bloc %s', async (_n, p, attendu) => {
-    p()
-    afficher([cours('k1', 'Les angles', ['c1'])])
-
-    const bloc = await screen.findByRole('region', { name: 'Les cours de ta classe' })
-    expect(bloc.parentElement?.className ?? '').toBe(attendu)
-  })
-
-  // garde : rien d'inventé quand il n'y a rien à montrer
-  it('aucun cours pour la classe choisie : pas de bloc, les devoirs restent affichés', async () => {
-    api.listerMesDevoirs.mockResolvedValue([devoir('d1', 'DM à faire')])
-    afficher([cours('k1', 'Cours d’une autre classe', ['c2'])])
-
-    expect(await screen.findByText('DM à faire')).toBeInTheDocument()
-    expect(region()).toBeNull()
-  })
+  await user.selectOptions(screen.getByLabelText('Classe'), 'c2')
+  expect(screen.queryByRole('link', { name: /Corrections disponibles/ })).toBeNull()
+  expect(screen.queryByText('Explique ton raisonnement.')).toBeNull()
 })

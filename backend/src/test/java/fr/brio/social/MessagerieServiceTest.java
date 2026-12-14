@@ -143,6 +143,28 @@ class MessagerieServiceTest {
         assertThat(service.messagesDuSalon(salonId, prof)).hasSize(2);
     }
 
+    @Test
+    void teacher_identity_comes_from_class_membership_not_the_display_name() {
+        UUID salonId = UUID.randomUUID();
+        UUID classe = UUID.randomUUID();
+        UUID eleve = UUID.randomUUID();
+        UUID prof = UUID.randomUUID();
+        when(salons.findById(salonId)).thenReturn(Optional.of(new Salon(classe, "Salon", prof)));
+        when(inscriptions.classesDeLEleve(eleve)).thenReturn(Set.of(classe));
+        when(inscriptions.elevesDeLaClasse(classe)).thenReturn(List.of());
+        when(enseignants.nomsDesEnseignants(anySet())).thenReturn(Map.of(eleve, "M. Dupont", prof, "Camille"));
+        when(enseignants.classesEnseignees(prof)).thenReturn(Set.of(classe));
+        when(messages.findBySalonIdOrderByCreatedAtAsc(salonId)).thenReturn(List.of(
+                new SalonMessage(salonId, prof, "Consigne"),
+                new SalonMessage(salonId, eleve, "Question")));
+
+        List<SalonMessageVue> vues = service.messagesDuSalon(salonId, eleve);
+
+        assertThat(vues.get(0).estEnseignant()).isTrue();
+        assertThat(vues.get(1).estEnseignant()).isFalse();
+        assertThat(vues.get(1).estMoi()).isTrue();
+    }
+
     // ---- modération --------------------------------------------------------
 
     @Test

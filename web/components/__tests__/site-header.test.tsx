@@ -7,6 +7,7 @@ vi.mock('@/components/xp-badge', () => ({ XpBadge: () => null }))
 vi.mock('@/components/streak-badge', () => ({ StreakBadge: () => null }))
 
 import { SiteHeader } from '../site-header'
+import { ShellContext } from '../shell-context'
 
 describe('SiteHeader', () => {
   it('has no theme control: the theme choice lives on the Paramètres page (#284)', () => {
@@ -19,4 +20,23 @@ describe('SiteHeader', () => {
     render(<SiteHeader />)
     expect(screen.getByRole('button', { name: 'Menu' })).toBeInTheDocument()
   })
+})
+
+it('omits redundant section labels under the primary navigation', () => {
+  render(
+    <ShellContext.Provider value={true}>
+      <SiteHeader crumbs={[{ label: 'Annales' }]} />
+    </ShellContext.Provider>
+  )
+  expect(screen.queryByRole('navigation', { name: "Fil d'ariane" })).toBeNull()
+})
+
+it('keeps useful navigation back to a parent page', () => {
+  render(
+    <ShellContext.Provider value={true}>
+      <SiteHeader crumbs={[{ label: 'Explorer', href: '/explorer' }, { label: 'Calculatrice' }]} />
+    </ShellContext.Provider>
+  )
+  expect(screen.getByRole('link', { name: 'Explorer' })).toHaveAttribute('href', '/explorer')
+  expect(screen.getByText('Calculatrice')).toHaveAttribute('aria-current', 'page')
 })

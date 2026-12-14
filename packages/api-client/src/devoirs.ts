@@ -34,6 +34,8 @@ export const DevoirEleveVueSchema = z.object({
   nombreExercices: z.number(),
   statutRendu: z.string(), // 'non_commence' | 'en_cours' | 'rendu'
   corrige: z.boolean(),
+  note: z.number().nullish(),
+  appreciation: z.string().nullish(),
 })
 export type DevoirEleveVue = z.infer<typeof DevoirEleveVueSchema>
 

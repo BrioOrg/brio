@@ -61,6 +61,7 @@ const devoir = (
 
 beforeEach(() => {
   Object.values(api).forEach((f) => f.mockReset())
+  api.listerSalons.mockResolvedValue([])
 })
 
 describe('EspaceClasse', () => {
@@ -89,17 +90,14 @@ describe('EspaceClasse', () => {
       </EspaceClasse>
     )
 
-    expect(
-      await screen.findByRole('heading', { name: '4e B · Collège Jean Moulin · 2026-2027' })
-    ).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: '4e B' })).toBeInTheDocument()
     expect(screen.getByText('Inès')).toBeInTheDocument()
     expect(screen.queryByLabelText('Classe')).toBeNull()
     expect(screen.getByRole('link', { name: 'À faire' })).toHaveAttribute('href', '/ma-classe')
-    expect(screen.getByRole('link', { name: 'Cours du prof' })).toHaveAttribute(
-      'aria-current',
-      'page'
-    )
-    expect(screen.getByRole('link', { name: 'Salon' })).toHaveAttribute('href', '/ma-classe/salon')
+    expect(screen.getByRole('link', { name: 'Mes cours' })).toHaveAttribute('aria-current', 'page')
+    expect(screen.queryByRole('link', { name: 'Salon' })).toBeNull()
+    expect(screen.getByText('Collège Jean Moulin')).toBeInTheDocument()
+    expect(screen.getByText('2026-2027')).toBeInTheDocument()
   })
 
   it('changing class changes the subjects and courses of the open tab', async () => {

@@ -5823,6 +5823,9 @@
           "estMoi" : {
             "type" : "boolean"
           },
+          "estEnseignant" : {
+            "type" : "boolean"
+          },
           "createdAt" : {
             "type" : "string",
             "format" : "date-time"
@@ -6555,6 +6558,12 @@
           },
           "corrige" : {
             "type" : "boolean"
+          },
+          "note" : {
+            "type" : "number"
+          },
+          "appreciation" : {
+            "type" : "string"
           }
         }
       },

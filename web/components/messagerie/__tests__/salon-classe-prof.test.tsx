@@ -49,6 +49,7 @@ function message(over: Partial<SalonMessageVue>): SalonMessageVue {
     corps: 'Salut la classe',
     statut: 'publie',
     estMoi: false,
+    estEnseignant: false,
     createdAt: '2026-10-12T09:05:00Z',
     ...over,
   }

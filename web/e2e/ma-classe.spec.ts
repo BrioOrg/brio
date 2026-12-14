@@ -12,7 +12,7 @@ test.describe('Ma classe — salon de la classe', () => {
   test('shows the salon and lets the student post a message', async ({ page }, testInfo) => {
     await page.goto('/ma-classe/salon')
 
-    await expect(page.getByText('Salon de la 5e B')).toBeVisible()
+    await expect(page.getByRole('region', { name: 'Salon de la 5e B', exact: true })).toBeVisible()
     // The seeded conversation, from the teacher and a classmate.
     await expect(page.getByText('Bonjour la 5e B ! Pensez aux fractions pour mardi.')).toBeVisible()
     await expect(page.getByText('M. Dubois')).toBeVisible()
@@ -50,20 +50,78 @@ test.describe('Ma classe — l’espace de la classe', () => {
   test('shows the class and gives each tab its URL', async ({ page }) => {
     await page.goto('/ma-classe')
 
-    await expect(
-      page.getByRole('heading', { name: '5e B · Collège Jean Moulin · 2026-2027' })
-    ).toBeVisible()
+    await expect(page.getByRole('heading', { name: '5e B' })).toBeVisible()
     await expect(page.getByText('Dans cette classe tu es Inès')).toBeVisible()
+    await expect(page.getByRole('navigation', { name: "Fil d'ariane" })).toHaveCount(0)
+    await expect(page.getByRole('img', { name: 'Professeur' })).toHaveCount(1)
+    await expect(page.getByText('Professeur', { exact: true })).toHaveCount(0)
     await expect(page.getByText('Réviser Pythagore')).toBeVisible()
+    await expect(page.getByText('Les fractions, version M. Dubois')).toHaveCount(0)
+    await expect(page.getByRole('region', { name: 'Salon de la 5e B', exact: true })).toBeVisible()
 
     const onglets = page.getByRole('navigation', { name: 'Espace de la classe' })
-    await onglets.getByRole('link', { name: 'Cours du prof' }).click()
+    await onglets.getByRole('link', { name: 'Mes cours' }).click()
     await expect(page).toHaveURL('/ma-classe/cours')
+    await expect(page.getByRole('navigation', { name: "Fil d'ariane" })).toHaveCount(0)
     await expect(page.getByText('Les fractions, version M. Dubois')).toBeVisible()
 
-    await onglets.getByRole('link', { name: 'Salon' }).click()
-    await expect(page).toHaveURL('/ma-classe/salon')
-    await expect(page.getByText('Salon de la 5e B')).toBeVisible()
+    await onglets.getByRole('link', { name: 'À faire' }).click()
+    await expect(page).toHaveURL('/ma-classe')
+    await expect(page.getByRole('region', { name: 'Salon de la 5e B', exact: true })).toBeVisible()
+  })
+
+  test('expands the salon, preserves drafts and restores keyboard focus', async ({ page }) => {
+    await page.goto('/ma-classe')
+    const draft = page.getByLabel('Ton message')
+    await draft.fill('Mon brouillon')
+    const expand = page.getByRole('button', { name: 'Agrandir le salon en plein écran' })
+    await expand.click()
+    const dialog = page.getByRole('dialog', { name: 'Salon de la 5e B', exact: true })
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByLabel('Ton message')).toHaveValue('Mon brouillon')
+    // Reporting remains usable inside the browser's modal top layer.
+    await dialog.getByRole('button', { name: 'Signaler ce message' }).first().click()
+    await page.getByRole('button', { name: 'Annuler', exact: true }).click()
+    await page.keyboard.press('Escape')
+    await expect(dialog).toHaveCount(0)
+    await expect(draft).toHaveValue('Mon brouillon')
+    await expect(expand).toBeFocused()
+    await expand.click()
+    await page.getByRole('button', { name: 'Réduire le salon' }).click()
+    await expect(draft).toHaveValue('Mon brouillon')
+  })
+
+  test('prioritizes deadlines, links to feedback and keeps upload forms collapsed', async ({
+    page,
+  }) => {
+    await page.route('**/api/devoirs', async (route) => {
+      const response = await route.fetch()
+      const devoirs = await response.json()
+      // A teacher has corrected the first fixture's own submission.
+      devoirs[0] = {
+        ...devoirs[0],
+        corrige: true,
+        note: 12.5,
+        appreciation: 'Explique ton raisonnement.',
+      }
+      await route.fulfill({ json: devoirs })
+    })
+    await page.goto('/ma-classe')
+    const homework = page.getByRole('heading', { name: 'À faire', exact: true }).locator('..')
+    await expect(homework.getByRole('listitem').first()).toContainText(
+      'Relire le cours sur les fractions'
+    )
+    const input = homework.getByLabel('Choisir une photo ou un scan de ma copie').first()
+    await expect(input).not.toBeVisible()
+    const disclosure = homework.locator('summary').first()
+    await disclosure.focus()
+    await page.keyboard.press('Enter')
+    await expect(input).toBeVisible()
+    await page.getByRole('link', { name: /Corrections disponibles/ }).click()
+    await expect(page).toHaveURL(/#corrections-disponibles$/)
+    const feedback = page.getByRole('region', { name: 'Correction de Réviser Pythagore' })
+    await expect(feedback).toContainText('12,5')
+    await expect(feedback).toContainText('Explique ton raisonnement.')
   })
 
   test('the old homework URL redirects to the class space', async ({ page }) => {

@@ -154,7 +154,9 @@ public class DevoirService {
                                     d.getEcheanceAt(),
                                     d.nombreExercices(),
                                     rendu.map(Rendu::getStatut).orElse(DerivationRendu.NON_COMMENCE),
-                                    rendu.map(r -> r.getCorrigeAt() != null).orElse(false));
+                                    rendu.map(r -> r.getCorrigeAt() != null).orElse(false),
+                                    rendu.map(Rendu::getNote).orElse(null),
+                                    rendu.map(Rendu::getAppreciation).orElse(null));
                         })
                 .toList();
     }

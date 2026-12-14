@@ -15,7 +15,7 @@ const CHAPITRE = '/3e/mathematiques/theoreme-de-pythagore'
 type Repere = { url: string; titre: string | RegExp }
 const ACCUEIL: Repere = { url: '/', titre: /^Salut/ }
 const EXPLORER: Repere = { url: '/explorer', titre: 'Bibliothèque' }
-const MA_CLASSE: Repere = { url: '/ma-classe', titre: '5e B · Collège Jean Moulin · 2026-2027' }
+const MA_CLASSE: Repere = { url: '/ma-classe', titre: '5e B' }
 
 type FenetreNext = { next?: { router?: { push: (href: string) => void } } }
 

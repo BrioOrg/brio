@@ -25,6 +25,7 @@ const ICONS = [
   'book-open',
   'caret-right',
   'chalkboard',
+  'chalkboard-teacher',
   'chat-circle',
   'check',
   'circle-notch',

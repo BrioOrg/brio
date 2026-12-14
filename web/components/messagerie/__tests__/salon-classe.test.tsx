@@ -93,13 +93,25 @@ describe('SalonClasse', () => {
     await user.click(screen.getByRole('button', { name: 'Envoyer' }))
 
     await waitFor(() =>
-      expect(api.publierDansSalon).toHaveBeenCalledWith(
-        expect.any(String),
-        's1',
-        'Bonjour à tous'
-      )
+      expect(api.publierDansSalon).toHaveBeenCalledWith(expect.any(String), 's1', 'Bonjour à tous')
     )
     // One load on mount, one after sending.
     expect(api.messagesDuSalon).toHaveBeenCalledTimes(2)
   })
+})
+
+it('marks a verified teacher independently of their name and keeps the header concise', async () => {
+  api.listerSalons.mockResolvedValue([salon])
+  api.messagesDuSalon.mockResolvedValue([
+    message({ id: 'teacher', auteurNom: 'Camille', estEnseignant: true }),
+    message({ id: 'student', auteurNom: 'M. Dupont', estEnseignant: false }),
+  ])
+  render(<SalonClasse classeId="c1" />)
+  const badge = await screen.findByRole('img', { name: 'Professeur' })
+  expect(badge.closest('article')).toHaveTextContent('Camille')
+  expect(screen.getAllByRole('img', { name: 'Professeur' })).toHaveLength(1)
+  expect(screen.queryByText('Professeur')).toBeNull()
+  expect(screen.queryByText(salon.titre)).toBeNull()
+  expect(screen.queryByText(/Actualise pour voir/)).toBeNull()
+  expect(screen.getByRole('button', { name: 'Actualiser' })).toBeVisible()
 })
