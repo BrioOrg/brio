@@ -26,9 +26,9 @@ class SoumissionXpListener {
 
     @ApplicationModuleListener
     void onSoumissionEnregistree(SoumissionEnregistree evenement) {
-        // One lock order for every flow (CompteurXp): course follow-up, streak and mastery, balance.
+        // One lock order for every flow (CompteurXp): course follow-up, then streak, mastery and
+        // balance. A teacher-course solve earns no XP (ADR 0056 §5).
         progressionCours.enregistrerReussite(evenement);
         progression.attribuerPourSoumission(evenement);
-        progressionCours.attribuerXpReussite(evenement);
     }
 }

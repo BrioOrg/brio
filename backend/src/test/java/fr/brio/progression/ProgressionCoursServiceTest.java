@@ -2,8 +2,6 @@ package fr.brio.progression;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.anyShort;
-import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
@@ -11,6 +9,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
+import fr.brio.contenu.api.SectionCoursLue;
 import fr.brio.exercices.api.SoumissionEnregistree;
 import fr.brio.progression.infrastructure.CoursProgressionRepository;
 import fr.brio.progression.infrastructure.CoursProgressionRepository.Faits;
@@ -33,13 +32,15 @@ class ProgressionCoursServiceTest {
 
     private CoursProgressionRepository cours;
     private EvenementXpRepository evenements;
+    private SoldeRepository soldes;
     private ProgressionCoursService service;
 
     @BeforeEach
     void setup() {
         cours = mock(CoursProgressionRepository.class);
         evenements = mock(EvenementXpRepository.class);
-        service = new ProgressionCoursService(cours, evenements, mock(SoldeRepository.class), mock(SerieRepository.class));
+        soldes = mock(SoldeRepository.class);
+        service = new ProgressionCoursService(cours, evenements, soldes, mock(SerieRepository.class));
     }
 
     // ── completion and percentage ─────────────────────────────────────────────
@@ -107,37 +108,21 @@ class ProgressionCoursServiceTest {
         service.enregistrerReussite(soumission(false, coursId, "e1"));
         service.enregistrerReussite(soumission(true, null, null));
         service.enregistrerReussite(soumission(true, coursId, null));
-        service.attribuerXpReussite(soumission(false, coursId, "e1"));
         verifyNoInteractions(cours);
     }
 
     @Test
-    void givenASolveAlreadyRewardedUnderItsUuidThenNoCourseXp() {
-        SoumissionEnregistree e = soumission(true, coursId, "e1");
-        when(evenements.existsByEleveIdAndSourceTypeAndSourceRef(eleve, "exercice", e.exerciceId().toString()))
-                .thenReturn(true);
+    void givenACourseSolveOrSectionReadThenNoXpIsEverAwarded() {
+        // « Ma classe » earns no XP (ADR 0056 §5): neither fact touches the XP journal.
+        when(cours.structure(coursId)).thenReturn(Optional.of(new Structure(2, 1)));
+        when(cours.faits(eleve, coursId)).thenReturn(new Faits(1, 1, false));
 
-        service.attribuerXpReussite(e);
+        service.enregistrerReussite(soumission(true, coursId, "e1"));
+        service.onSectionCoursLue(new SectionCoursLue(eleve, coursId, "s1", Instant.now()));
 
-        verify(cours, never()).insererXp(any(), anyString(), anyString(), anyString(), anyShort(), any());
-    }
-
-    @Test
-    void givenTheKeyAlreadyRewardedThenNoSecondAward() {
-        when(evenements.existsByEleveIdAndSourceTypeAndSourceRef(eleve, "cours_exercice", coursId + "/e1"))
-                .thenReturn(true);
-
-        service.attribuerXpReussite(soumission(true, coursId, "e1"));
-
-        verify(cours, never()).insererXp(any(), anyString(), anyString(), anyString(), anyShort(), any());
-    }
-
-    @Test
-    void givenAFirstTrySolveThenTenXpUnderTheStableKey() {
-        service.attribuerXpReussite(soumission(true, coursId, "e1"));
-
-        verify(cours).insererXp(eq(eleve), eq("cours_exercice"), eq(coursId + "/e1"), eq("reussi_1er_coup"),
-                eq((short) 10), any());
+        verify(cours).enregistrerExerciceReussi(eq(eleve), eq(coursId), eq("e1"), any());
+        verify(cours).enregistrerSectionLue(eq(eleve), eq(coursId), eq("s1"), any());
+        verifyNoInteractions(evenements, soldes); // no cap read, no balance lock, no award
     }
 
     private SoumissionEnregistree soumission(boolean correct, UUID cours, String cle) {

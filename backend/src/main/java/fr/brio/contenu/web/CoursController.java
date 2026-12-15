@@ -97,7 +97,7 @@ class CoursController {
     @Operation(
             summary = "Marque une section d'un cours d'enseignant comme lue",
             description = "Signal léger : enregistre la lecture d'une section pour l'élève connecté (jauge, "
-                    + "« Reprendre » et XP de section du cours). Mêmes règles d'accès que la lecture du cours.")
+                    + "« Reprendre » et série). Mêmes règles d'accès que la lecture du cours.")
     @ApiResponse(responseCode = "204", description = "Lecture enregistrée")
     @ApiResponse(responseCode = "400", description = "Identifiant de section trop long")
     @ApiResponse(responseCode = "401", description = "Authentification requise")

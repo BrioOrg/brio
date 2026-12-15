@@ -18,6 +18,7 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 import fr.brio.contenu.api.ChapitrePublie;
 import fr.brio.contenu.api.CoursAccesApi;
 import fr.brio.contenu.api.SectionTerminee;
+import fr.brio.exercices.api.SoumissionEnregistree;
 import fr.brio.progression.ProgressionService;
 import fr.brio.identite.ClasseService;
 import fr.brio.identite.CompteService;
@@ -38,6 +39,8 @@ import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.ActiveProfiles;
+import org.springframework.test.context.event.ApplicationEvents;
+import org.springframework.test.context.event.RecordApplicationEvents;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.request.RequestPostProcessor;
 import org.springframework.web.context.WebApplicationContext;
@@ -51,6 +54,7 @@ import org.springframework.web.context.WebApplicationContext;
 @SpringBootTest
 @ActiveProfiles("test")
 @Import(TestcontainersConfiguration.class)
+@RecordApplicationEvents
 class CoursProgressionHttpIntegrationTest {
 
     @Autowired WebApplicationContext webApplicationContext;
@@ -62,6 +66,7 @@ class CoursProgressionHttpIntegrationTest {
     @Autowired JdbcTemplate jdbc;
     @Autowired ProgressionService progression;
     @Autowired org.springframework.context.ApplicationContext context;
+    @Autowired ApplicationEvents evenements;
 
     MockMvc mockMvc;
 
@@ -247,12 +252,12 @@ class CoursProgressionHttpIntegrationTest {
 
         soumettre(exerciceId(coursId), "[\"côté\", \"droit\"]", alice); // right, on v2
 
-        await().atMost(Duration.ofSeconds(10)).until(() -> jdbc.queryForObject(
-                "SELECT coalesce(sum(points), 0) FROM progression.evenements_xp WHERE eleve_id = ? "
-                        + "AND source_type = 'cours_exercice'", Integer.class, aliceId) > 0);
-        assertThat(jdbc.queryForObject(
-                "SELECT motif FROM progression.evenements_xp WHERE eleve_id = ? AND source_type = 'cours_exercice'",
-                String.class, aliceId)).isEqualTo("reussi_apres_erreur");
+        // Mastery reads premiereTentative from the event: the v2 solve must not count as a first try.
+        assertThat(evenements.stream(SoumissionEnregistree.class)
+                .filter(e -> e.eleveId().equals(aliceId) && e.correct()))
+                .singleElement()
+                .extracting(SoumissionEnregistree::premiereTentative)
+                .isEqualTo(false);
     }
 
     @Test
@@ -270,8 +275,8 @@ class CoursProgressionHttpIntegrationTest {
                 "SELECT count(*) FROM progression.cours_exercices_reussis WHERE eleve_id = ?", Integer.class,
                 aliceId) == 1);
         assertThat(jdbc.queryForObject(
-                "SELECT coalesce(sum(points), 0) FROM progression.evenements_xp WHERE eleve_id = ? "
-                        + "AND source_type = 'cours_exercice'", Integer.class, aliceId)).isEqualTo(10);
+                "SELECT coalesce(sum(points), 0) FROM progression.evenements_xp WHERE eleve_id = ?",
+                Integer.class, aliceId)).as("« Ma classe » earns no XP (ADR 0056 §5)").isZero();
     }
 
     @Test

@@ -191,24 +191,6 @@ public class CoursProgressionRepository {
         }).toList();
     }
 
-    // ── XP ───────────────────────────────────────────────────────────────────
-
-    /** Inserts an XP event unless the same (student, source, motif) exists; returns whether it did. */
-    public boolean insererXp(UUID eleveId, String sourceType, String sourceRef, String motif,
-                             short points, Instant quand) {
-        return em.createNativeQuery("""
-                INSERT INTO progression.evenements_xp (id, eleve_id, source_type, source_ref, motif, points, created_at)
-                VALUES (gen_random_uuid(), :eleve, :type, :ref, :motif, :points, :quand)
-                ON CONFLICT ON CONSTRAINT uq_evenements_xp_source DO NOTHING""")
-                .setParameter("eleve", eleveId)
-                .setParameter("type", sourceType)
-                .setParameter("ref", sourceRef)
-                .setParameter("motif", motif)
-                .setParameter("points", points)
-                .setParameter("quand", Timestamp.from(quand))
-                .executeUpdate() > 0;
-    }
-
     private static Instant instant(Object valeur) {
         if (valeur instanceof Instant i) {
             return i;
