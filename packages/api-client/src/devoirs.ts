@@ -126,7 +126,6 @@ function devoirError(status: number, fallback: string): CoursApiError {
   return new CoursApiError(status, message)
 }
 
-const CreationSchema = z.object({ id: z.string() })
 const CreationsSchema = z.object({ ids: z.array(z.string()) })
 const ErreurSchema = z.object({ error: z.string() })
 
@@ -142,15 +141,6 @@ export async function creerDevoir(baseUrl: string, input: CreerDevoirInput): Pro
   }
   if (!res.ok) throw devoirError(res.status, 'Impossible de créer le devoir.')
   return CreationsSchema.parse(await res.json()).ids
-}
-
-export function assignerExercice(
-  baseUrl: string,
-  input: { classeId: string; titre: string; consigne?: string; echeanceAt: string } & {
-    exerciceId: string
-  }
-): Promise<string> {
-  return postDevoir(baseUrl, '/api/prof/devoirs/exercice', input)
 }
 
 /** L'élève coche (ou décoche) un de ses devoirs. Coche privée : l'enseignant ne la voit jamais. */
@@ -183,12 +173,6 @@ async function envoyer(baseUrl: string, path: string, input: object): Promise<Re
     headers,
     body: JSON.stringify(input),
   })
-}
-
-async function postDevoir(baseUrl: string, path: string, input: object): Promise<string> {
-  const res = await envoyer(baseUrl, path, input)
-  if (!res.ok) throw devoirError(res.status, 'Impossible de créer le devoir.')
-  return CreationSchema.parse(await res.json()).id
 }
 
 /** Les devoirs d'une classe (côté enseignant), pour ouvrir un tableau de bord. */

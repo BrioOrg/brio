@@ -1,7 +1,8 @@
 'use client'
 
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 
 import {
   CoursApiError,
@@ -11,121 +12,202 @@ import {
   listerMesCours,
   type ClasseInfo,
   type CoursResume,
+  type CreerDevoirInput,
+  type NatureDevoir,
 } from '@brio/api-client'
 
 import { ProfHead } from '@/components/prof/prof-head'
 import { apiBaseUrl } from '@/lib/api-base-url'
+import { aujourdhuiParis, finDeJourParis } from '@/lib/echeance'
+import { formatName, listExercises, type LibraryExercise } from '@/lib/library'
 
-// Créer un devoir (F4, v1 « devoir maison »). Thème clair « document », comme l'éditeur de cours.
-// L'enseignant part d'un de ses cours publiés, coche les exercices, choisit la classe et deux dates.
-// Les exercices n'ont d'identifiant stable qu'une fois le cours publié — on ne propose donc que les
-// cours publiés (un brouillon n'a pas encore d'exercices assignables à un devoir).
+// Donner un devoir (ADR 0056 §4) : une seule tâche, d'une nature, à une ou plusieurs classes (un
+// devoir par classe). Thème clair « document », comme l'éditeur de cours. Les exercices et sections
+// d'un cours n'ont d'identifiant stable qu'une fois le cours publié : seuls les cours publiés sont
+// proposés. L'échéance est un jour, à 23 h 59 heure de Paris ; le devoir s'ouvre tout de suite.
 
-type ExerciceChoisi = { id: string; libelle: string }
+type Element = { id: string; libelle: string }
 
-function extraireExercices(content: unknown): ExerciceChoisi[] {
-  const doc = content as { sections?: { blocks?: Record<string, unknown>[] }[] } | null
-  const exos: ExerciceChoisi[] = []
+const NATURES: ReadonlyArray<{ id: NatureDevoir; titre: string; aide: string }> = [
+  {
+    id: 'exercice',
+    titre: 'Des exercices',
+    aide: 'À faire dans Brio : c’est fait quand tout est rendu.',
+  },
+  {
+    id: 'lecture',
+    titre: 'Un cours à lire',
+    aide: 'C’est fait quand les sections choisies sont lues.',
+  },
+  {
+    id: 'rendu',
+    titre: 'Un travail à rendre',
+    aide: 'Un exercice rédigé ou sur papier, que vous corrigez.',
+  },
+  {
+    id: 'consigne',
+    titre: 'Une consigne libre',
+    aide: 'Rien à ouvrir dans Brio : l’élève coche quand c’est fait.',
+  },
+]
+
+const CHAMP =
+  'w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink'
+
+/** A written or paper library exercise is work to hand in, anything else is done in Brio. */
+export const estARendre = (e: LibraryExercise) =>
+  e.block.type === 'written' || ('exerciseType' in e.block && e.block.exerciseType === 'paper')
+
+function texte(bloc: Record<string, unknown>): string {
+  const t =
+    (typeof bloc.prompt === 'string' && bloc.prompt) ||
+    (typeof bloc.statement === 'string' && bloc.statement) ||
+    'Exercice'
+  return t.slice(0, 80)
+}
+
+/** The exercises and the sections of a course's content, with their stable ids. */
+function lireCours(content: unknown): { exercices: Element[]; sections: Element[] } {
+  const doc = content as {
+    sections?: { id?: unknown; title?: unknown; blocks?: Record<string, unknown>[] }[]
+  } | null
+  const exercices: Element[] = []
+  const sections: Element[] = []
   for (const section of doc?.sections ?? []) {
+    if (typeof section.id === 'string') {
+      sections.push({
+        id: section.id,
+        libelle: (typeof section.title === 'string' && section.title) || 'Section sans titre',
+      })
+    }
     for (const bloc of section.blocks ?? []) {
       if (bloc.type === 'exercise' && typeof bloc.exerciceId === 'string') {
-        const libelle =
-          (typeof bloc.prompt === 'string' && bloc.prompt) ||
-          (typeof bloc.statement === 'string' && bloc.statement) ||
-          'Exercice'
-        exos.push({ id: bloc.exerciceId, libelle: libelle.slice(0, 80) })
+        exercices.push({ id: bloc.exerciceId, libelle: texte(bloc) })
       }
     }
   }
-  return exos
+  return { exercices, sections }
 }
 
-export function CreerDevoir() {
+export function CreerDevoir({ exerciceInitial }: { exerciceInitial?: string }) {
   const router = useRouter()
-  const [classes, setClasses] = useState<ClasseInfo[]>([])
+  const [classes, setClasses] = useState<ClasseInfo[] | null>(null)
   const [cours, setCours] = useState<CoursResume[]>([])
-  const [classeId, setClasseId] = useState('')
+  const [bibliotheque, setBibliotheque] = useState<LibraryExercise[]>([])
+  const [nature, setNature] = useState<NatureDevoir>('exercice')
+  const [depuisBibliotheque, setDepuisBibliotheque] = useState(false)
+  const [classeIds, setClasseIds] = useState<Set<string>>(new Set())
   const [coursId, setCoursId] = useState('')
+  const [contenu, setContenu] = useState<{ exercices: Element[]; sections: Element[] } | null>(null)
+  const [choisis, setChoisis] = useState<Set<string>>(new Set())
+  const [exerciceId, setExerciceId] = useState('')
   const [titre, setTitre] = useState('')
   const [consigne, setConsigne] = useState('')
-  const [ouvreAt, setOuvreAt] = useState('')
-  const [echeanceAt, setEcheanceAt] = useState('')
-  const [exercices, setExercices] = useState<ExerciceChoisi[]>([])
-  const [choisis, setChoisis] = useState<Set<string>>(new Set())
-  const [chargementExos, setChargementExos] = useState(false)
+  const [jour, setJour] = useState('')
   const [envoi, setEnvoi] = useState(false)
   const [erreur, setErreur] = useState<string | null>(null)
 
   useEffect(() => {
     void (async () => {
       try {
-        const [cl, co] = await Promise.all([
+        const [cl, co, bi] = await Promise.all([
           listerMesClasses(apiBaseUrl()),
           listerMesCours(apiBaseUrl()),
+          listExercises(),
         ])
         setClasses(cl)
+        if (cl.length === 1) setClasseIds(new Set([cl[0].id]))
         setCours(co.filter((c) => c.statut === 'publie'))
+        setBibliotheque(bi)
+        const initial = bi.find((e) => e.id === exerciceInitial)
+        if (initial) {
+          // Coming from the library's « Donner »: the exercise says what kind of homework it is.
+          setNature(estARendre(initial) ? 'rendu' : 'exercice')
+          setDepuisBibliotheque(true)
+          setExerciceId(initial.id)
+          setTitre(initial.titre)
+        }
       } catch (e) {
         setErreur(e instanceof CoursApiError ? e.message : 'Chargement impossible.')
       }
     })()
-  }, [])
+  }, [exerciceInitial])
 
-  const choisirCours = useCallback(
-    async (id: string) => {
-      setCoursId(id)
-      setExercices([])
-      setChoisis(new Set())
-      if (!id) return
-      setChargementExos(true)
-      try {
-        const detail = await getCoursBrouillon(apiBaseUrl(), id)
-        const exos = extraireExercices(detail.content)
-        setExercices(exos)
-        setChoisis(new Set(exos.map((e) => e.id)))
-        if (!titre) {
-          const c = cours.find((x) => x.id === id)
-          if (c) setTitre(c.titre ?? '')
-        }
-      } catch (e) {
-        setErreur(e instanceof CoursApiError ? e.message : 'Impossible de charger le cours.')
-      } finally {
-        setChargementExos(false)
-      }
-      // titre/cours volontairement hors deps : lecture d'un instantané au moment du choix.
-      // eslint-disable-next-line react-hooks/exhaustive-deps
-    },
-    [cours]
+  async function choisirCours(id: string) {
+    setCoursId(id)
+    setContenu(null)
+    setChoisis(new Set())
+    if (!id) return
+    try {
+      const lu = lireCours((await getCoursBrouillon(apiBaseUrl(), id)).content)
+      setContenu(lu)
+      setChoisis(new Set((nature === 'lecture' ? lu.sections : lu.exercices).map((e) => e.id)))
+      if (!titre) setTitre(cours.find((c) => c.id === id)?.titre ?? '')
+    } catch (e) {
+      setErreur(e instanceof CoursApiError ? e.message : 'Impossible de charger le cours.')
+    }
+  }
+
+  function changerNature(n: NatureDevoir) {
+    setNature(n)
+    setDepuisBibliotheque(n === 'rendu')
+    setCoursId('')
+    setContenu(null)
+    setChoisis(new Set())
+    setExerciceId('')
+  }
+
+  const basculer = (set: Set<string>, id: string, oui: boolean) => {
+    const next = new Set(set)
+    if (oui) next.add(id)
+    else next.delete(id)
+    return next
+  }
+
+  const parCours = (nature === 'exercice' && !depuisBibliotheque) || nature === 'lecture'
+  const elements = nature === 'lecture' ? contenu?.sections : contenu?.exercices
+  const exercicesProposes = bibliotheque.filter((e) =>
+    nature === 'rendu' ? estARendre(e) : !estARendre(e)
   )
+  const echeanceAt = finDeJourParis(jour)
+  const cibleChoisie =
+    nature === 'consigne' || (parCours ? !!coursId && choisis.size > 0 : !!exerciceId)
+  const pret =
+    classeIds.size > 0 &&
+    cibleChoisie &&
+    !!titre.trim() &&
+    (nature !== 'consigne' || !!consigne.trim()) &&
+    !!echeanceAt &&
+    !envoi
 
-  const pretAEnvoyer =
-    classeId && coursId && titre.trim() && ouvreAt && echeanceAt && choisis.size > 0 && !envoi
-
-  async function assigner() {
-    if (!pretAEnvoyer) return
+  async function donner() {
+    if (!pret || !echeanceAt) return
+    const tout = elements?.length === choisis.size
+    const entree: CreerDevoirInput = {
+      // In the order the classes are listed, so the first id opens the first class's follow-up.
+      classeIds: (classes ?? []).filter((c) => classeIds.has(c.id)).map((c) => c.id),
+      titre: titre.trim(),
+      consigne: consigne.trim() || undefined,
+      nature,
+      echeanceAt,
+      ...(nature === 'consigne'
+        ? {}
+        : !parCours
+          ? { exerciceBibliothequeId: exerciceId }
+          : nature === 'lecture'
+            ? { coursId, sectionCles: tout ? [] : [...choisis] }
+            : { coursId, exerciceIds: [...choisis] }),
+    }
     setEnvoi(true)
     setErreur(null)
     try {
-      // One class and exercises of a course for now: the full form (natures, several classes)
-      // comes with the teacher screens (ADR 0056 §4).
-      const [id] = await creerDevoir(apiBaseUrl(), {
-        classeIds: [classeId],
-        titre: titre.trim(),
-        consigne: consigne.trim() || undefined,
-        nature: 'exercice',
-        coursId,
-        exerciceIds: exercices.filter((e) => choisis.has(e.id)).map((e) => e.id),
-        ouvreAt: new Date(ouvreAt).toISOString(),
-        echeanceAt: new Date(echeanceAt).toISOString(),
-      })
-      router.push(`/prof/devoirs/${id}`)
+      const ids = await creerDevoir(apiBaseUrl(), entree)
+      router.push(ids.length === 1 ? `/prof/devoirs/${ids[0]}` : '/prof/devoirs')
     } catch (e) {
       setErreur(e instanceof CoursApiError ? e.message : 'La création a échoué. Réessayez.')
       setEnvoi(false)
     }
   }
-
-  const classeChoisie = useMemo(() => classes.find((c) => c.id === classeId), [classes, classeId])
 
   return (
     <div className="min-h-screen bg-surface-page font-prose text-ink">
@@ -136,144 +218,277 @@ export function CreerDevoir() {
 
       <main className="bip-width max-w-2xl py-6">
         {erreur && (
-          <p className="mb-4 rounded-lg border border-danger bg-surface-panel px-4 py-2 text-sm text-danger">
+          <p
+            role="alert"
+            className="mb-4 rounded-lg border border-danger bg-surface-panel px-4 py-2 text-sm text-danger"
+          >
             {erreur}
           </p>
         )}
 
-        <Champ label="Classe">
-          <select
-            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
-            value={classeId}
-            onChange={(e) => setClasseId(e.target.value)}
-          >
-            <option value="">— choisir une classe —</option>
-            {classes.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.libelle} ({c.niveauCode})
-              </option>
+        <Groupe legende="Ce que la classe doit faire">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            {NATURES.map((n) => (
+              <label
+                key={n.id}
+                className={`flex cursor-pointer gap-2 rounded-lg border-2 p-3 ${
+                  nature === n.id ? 'border-ink bg-surface-panel' : 'border-line'
+                }`}
+              >
+                <input
+                  type="radio"
+                  name="nature"
+                  className="mt-1 accent-accent"
+                  checked={nature === n.id}
+                  onChange={() => changerNature(n.id)}
+                />
+                <span>
+                  <span className="block text-sm font-extrabold">{n.titre}</span>
+                  <span className="block text-xs text-ink-muted">{n.aide}</span>
+                </span>
+              </label>
             ))}
-          </select>
-        </Champ>
+          </div>
+        </Groupe>
 
-        <Champ label="À partir d'un cours publié">
-          <select
-            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
-            value={coursId}
-            onChange={(e) => void choisirCours(e.target.value)}
-          >
-            <option value="">— choisir un cours —</option>
-            {cours.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.titre}
-              </option>
-            ))}
-          </select>
-          {cours.length === 0 && (
+        {nature === 'exercice' && (
+          <Groupe legende="Où sont les exercices">
+            <div className="flex flex-wrap gap-4 text-sm">
+              <label className="inline-flex min-h-11 cursor-pointer items-center gap-2">
+                <input
+                  type="radio"
+                  name="source"
+                  className="accent-accent"
+                  checked={!depuisBibliotheque}
+                  onChange={() => {
+                    setDepuisBibliotheque(false)
+                    setExerciceId('')
+                  }}
+                />
+                Dans un de mes cours
+              </label>
+              <label className="inline-flex min-h-11 cursor-pointer items-center gap-2">
+                <input
+                  type="radio"
+                  name="source"
+                  className="accent-accent"
+                  checked={depuisBibliotheque}
+                  onChange={() => {
+                    setDepuisBibliotheque(true)
+                    void choisirCours('')
+                  }}
+                />
+                Dans ma bibliothèque
+              </label>
+            </div>
+          </Groupe>
+        )}
+
+        {parCours && (
+          <Champ label="Cours publié" htmlFor="devoir-cours">
+            <select
+              id="devoir-cours"
+              className={CHAMP}
+              value={coursId}
+              onChange={(e) => void choisirCours(e.target.value)}
+            >
+              <option value="">— choisir un cours —</option>
+              {cours.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.titre}
+                </option>
+              ))}
+            </select>
+            {cours.length === 0 && (
+              <p className="mt-1 text-xs text-ink-muted">
+                Aucun cours publié. Publiez un cours pour pouvoir le donner.
+              </p>
+            )}
             <p className="mt-1 text-xs text-ink-muted">
-              Aucun cours publié. Publie un cours pour pouvoir l’assigner.
+              Le cours doit être publié pour chacune des classes choisies.
             </p>
-          )}
-        </Champ>
+          </Champ>
+        )}
 
-        {coursId && (
-          <Champ label="Exercices">
-            {chargementExos ? (
-              <p className="text-sm text-ink-muted">Chargement des exercices…</p>
-            ) : exercices.length === 0 ? (
-              <p className="text-sm text-ink-muted">Ce cours ne contient aucun exercice.</p>
+        {parCours && coursId && (
+          <Groupe legende={nature === 'lecture' ? 'Sections à lire' : 'Exercices'}>
+            {!contenu ? (
+              <p className="text-sm text-ink-muted">Chargement du cours…</p>
+            ) : !elements?.length ? (
+              <p className="text-sm text-ink-muted">
+                {nature === 'lecture'
+                  ? 'Ce cours n’a aucune section.'
+                  : 'Ce cours ne contient aucun exercice.'}
+              </p>
             ) : (
               <ul className="rounded-xl border-2 border-line bg-surface-panel">
-                {exercices.map((ex) => (
+                {elements.map((el) => (
                   <li
-                    key={ex.id}
+                    key={el.id}
                     className="flex items-center gap-2 border-b border-line px-3 py-2 last:border-b-0"
                   >
                     <input
                       type="checkbox"
-                      id={`ex-${ex.id}`}
-                      checked={choisis.has(ex.id)}
-                      onChange={(e) =>
-                        setChoisis((prev) => {
-                          const next = new Set(prev)
-                          if (e.target.checked) next.add(ex.id)
-                          else next.delete(ex.id)
-                          return next
-                        })
-                      }
+                      id={`el-${el.id}`}
+                      className="accent-accent"
+                      checked={choisis.has(el.id)}
+                      onChange={(e) => setChoisis((s) => basculer(s, el.id, e.target.checked))}
                     />
-                    <label
-                      htmlFor={`ex-${ex.id}`}
-                      className="min-w-0 flex-1 truncate text-sm text-ink"
-                    >
-                      {ex.libelle}
+                    <label htmlFor={`el-${el.id}`} className="min-w-0 flex-1 truncate text-sm">
+                      {el.libelle}
                     </label>
                   </li>
                 ))}
               </ul>
             )}
+          </Groupe>
+        )}
+
+        {(nature === 'rendu' || (nature === 'exercice' && depuisBibliotheque)) && (
+          <Champ label="Exercice de ma bibliothèque" htmlFor="devoir-exercice">
+            <select
+              id="devoir-exercice"
+              className={CHAMP}
+              value={exerciceId}
+              onChange={(e) => {
+                setExerciceId(e.target.value)
+                const choisi = bibliotheque.find((x) => x.id === e.target.value)
+                if (choisi && !titre) setTitre(choisi.titre)
+              }}
+            >
+              <option value="">— choisir un exercice —</option>
+              {exercicesProposes.map((e) => (
+                <option key={e.id} value={e.id}>
+                  {e.titre} · {formatName(e.block)}
+                </option>
+              ))}
+            </select>
+            {exercicesProposes.length === 0 ? (
+              <p className="mt-1 text-xs text-ink-muted">
+                {nature === 'rendu'
+                  ? 'Aucun exercice rédigé ou sur papier dans votre bibliothèque.'
+                  : 'Aucun exercice à faire dans Brio dans votre bibliothèque.'}{' '}
+                <Link href="/prof" className="font-bold underline">
+                  Mes ressources
+                </Link>
+              </p>
+            ) : (
+              <p className="mt-1 text-xs text-ink-muted">
+                Chaque classe reçoit la version actuelle de l’exercice. Vos prochaines modifications
+                ne changeront pas ce devoir.
+              </p>
+            )}
           </Champ>
         )}
 
-        <Champ label="Titre">
+        <Groupe legende="Classes">
+          {!classes ? (
+            <p className="text-sm text-ink-muted">Chargement des classes…</p>
+          ) : classes.length === 0 ? (
+            <Link href="/prof/classes" className="bip-action">
+              Créer ma classe
+            </Link>
+          ) : (
+            <div className="flex flex-wrap gap-x-4">
+              {classes.map((c) => (
+                <label
+                  key={c.id}
+                  className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm"
+                >
+                  <input
+                    type="checkbox"
+                    className="accent-accent"
+                    checked={classeIds.has(c.id)}
+                    onChange={(e) => setClasseIds((s) => basculer(s, c.id, e.target.checked))}
+                  />
+                  {c.libelle} ({c.niveauCode})
+                </label>
+              ))}
+            </div>
+          )}
+        </Groupe>
+
+        <Champ label="Titre" htmlFor="devoir-titre">
           <input
-            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
+            id="devoir-titre"
+            className={CHAMP}
+            maxLength={300}
             value={titre}
             onChange={(e) => setTitre(e.target.value)}
             placeholder="Ex. Théorème de Pythagore — exercices"
           />
         </Champ>
 
-        <Champ label="Consigne (facultatif)">
+        <Champ
+          label={nature === 'consigne' ? 'Consigne' : 'Consigne (facultatif)'}
+          htmlFor="devoir-consigne"
+        >
           <textarea
-            className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
-            rows={2}
+            id="devoir-consigne"
+            className={CHAMP}
+            rows={nature === 'consigne' ? 4 : 2}
+            maxLength={4000}
             value={consigne}
             onChange={(e) => setConsigne(e.target.value)}
           />
         </Champ>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-          <Champ label="Ouverture">
-            <input
-              type="datetime-local"
-              className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
-              value={ouvreAt}
-              onChange={(e) => setOuvreAt(e.target.value)}
-            />
-          </Champ>
-          <Champ label="Échéance">
-            <input
-              type="datetime-local"
-              className="w-full rounded-md border-2 border-line bg-surface-page px-3 py-2.5 text-ink focus:border-ink"
-              value={echeanceAt}
-              onChange={(e) => setEcheanceAt(e.target.value)}
-            />
-          </Champ>
-        </div>
+        <Champ label="À rendre le" htmlFor="devoir-echeance">
+          <input
+            id="devoir-echeance"
+            type="date"
+            className={CHAMP}
+            min={aujourdhuiParis()}
+            value={jour}
+            onChange={(e) => setJour(e.target.value)}
+            aria-describedby="devoir-echeance-aide"
+          />
+          <p id="devoir-echeance-aide" className="mt-1 text-xs text-ink-muted">
+            Jusqu’à 23 h 59 ce jour-là. Le devoir est visible dès maintenant.
+          </p>
+        </Champ>
 
         <button
           type="button"
-          onClick={() => void assigner()}
-          disabled={!pretAEnvoyer}
+          onClick={() => void donner()}
+          disabled={!pret}
           className="mt-4 rounded-pill bg-accent px-5 py-2.5 font-display text-sm font-extrabold text-surface-panel disabled:cursor-not-allowed disabled:opacity-50"
         >
           {envoi
-            ? 'Assignation…'
-            : classeChoisie
-              ? `Assigner à ${classeChoisie.libelle}`
-              : 'Assigner'}
+            ? 'Envoi…'
+            : classeIds.size > 1
+              ? `Donner aux ${classeIds.size} classes`
+              : 'Donner le devoir'}
         </button>
       </main>
     </div>
   )
 }
 
-function Champ({ label, children }: { label: string; children: React.ReactNode }) {
+function Champ({
+  label,
+  htmlFor,
+  children,
+}: {
+  label: string
+  htmlFor: string
+  children: React.ReactNode
+}) {
   return (
     <div className="mb-4">
-      <label className="mb-1.5 block text-sm font-extrabold text-ink">{label}</label>
+      <label htmlFor={htmlFor} className="mb-1.5 block text-sm font-extrabold text-ink">
+        {label}
+      </label>
       {children}
     </div>
+  )
+}
+
+function Groupe({ legende, children }: { legende: string; children: React.ReactNode }) {
+  return (
+    <fieldset className="mb-4">
+      <legend className="mb-1.5 text-sm font-extrabold text-ink">{legende}</legend>
+      {children}
+    </fieldset>
   )
 }

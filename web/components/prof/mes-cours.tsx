@@ -14,7 +14,6 @@ import {
 
 import { LibraryFilters } from './library-filters'
 import { LibraryEditor } from './library-editor'
-import { AssignExercise } from './assign-exercise'
 import { getTeacherCatalogue, getTeacherSubjects } from '@/lib/teacher-subjects'
 import type { Catalogue } from '@/lib/api'
 import { listTeacherWrittenExercises, type TeacherWrittenExercise } from '@/lib/exercices-rediges'
@@ -70,7 +69,6 @@ export function MesCours() {
   const [written, setWritten] = useState<TeacherWrittenExercise[]>([])
   const [failure, fail] = useState('')
   const [editor, edit] = useState<null | { initial?: ExerciseInput & { id?: string } }>(null)
-  const [assignment, assign] = useState<LibraryExercise | null>(null)
   const defaultSubject = subjects.length === 1 ? subjects[0] : undefined
   useEffect(() => {
     setTab(location.hash === '#exercices')
@@ -354,9 +352,12 @@ export function MesCours() {
                                 >
                                   Modifier
                                 </button>
-                                <button className="bip-action" onClick={() => assign(item)}>
+                                <Link
+                                  className="bip-action"
+                                  href={`/prof/devoirs/nouveau?exercice=${encodeURIComponent(id)}`}
+                                >
                                   Donner
-                                </button>
+                                </Link>
                               </>
                             )}
                             <details className="relative">
@@ -419,13 +420,6 @@ export function MesCours() {
               edit(null)
               setFilters(initialFilters)
             }}
-          />
-        )}
-        {assignment && (
-          <AssignExercise
-            id={assignment.id}
-            titre={assignment.titre}
-            onClose={() => assign(null)}
           />
         )}
         {!tab && locaux.length > 0 && (
