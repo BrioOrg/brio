@@ -1,28 +1,31 @@
 package fr.brio.devoirs;
 
-import fr.brio.devoirs.domain.TableauDeBord.ReussiteCompetence;
+import java.math.BigDecimal;
 import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
 /**
- * Le tableau de bord d'un devoir pour l'enseignant (ADR 0020 §5) : qui a rendu, et la réussite par
- * compétence sur la classe. Les scores/corrections restent côté enseignant (jamais renvoyés à l'élève
- * avant l'échéance — c'est une vue prof).
+ * Le suivi d'un devoir pour son enseignant (ADR 0056 §3) : les travaux déposés et leur correction,
+ * rien d'autre. Ni le statut ni le score de chaque élève, ni la réussite par compétence :
+ * l'enseignant vérifie en classe. Un élève n'y figure que s'il a déposé une copie, rendu un exercice
+ * rédigé, ou si l'enseignant l'a déjà corrigé.
  */
 public record TableauDeBordDevoir(
         UUID devoirId,
         UUID exerciceRevueId,
         String titre,
+        String nature,
         Instant echeanceAt,
-        int total,
-        int nbRendu,
-        int nbEnCours,
-        int nbNonCommence,
-        Double moyenne,
-        List<LigneEleve> eleves,
-        List<ReussiteCompetence> parCompetence) {
+        List<TravailDepose> travaux) {
 
-    /** Une ligne élève du tableau de bord. */
-    public record LigneEleve(UUID eleveId, String nomAffiche, String statut, Double score) {}
+    /** Un travail déposé par un élève, et sa correction s'il y en a une. */
+    public record TravailDepose(
+            UUID eleveId,
+            String nomAffiche,
+            int nombreCopies,
+            Instant deposeAt,
+            boolean corrige,
+            BigDecimal note,
+            String appreciation) {}
 }

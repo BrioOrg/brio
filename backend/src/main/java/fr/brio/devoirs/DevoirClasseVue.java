@@ -7,6 +7,7 @@ import java.util.UUID;
 public record DevoirClasseVue(
     UUID id,
     String titre,
+    String nature,
     Instant ouvreAt,
     Instant echeanceAt,
     String statut,

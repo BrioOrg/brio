@@ -381,6 +381,59 @@
         }
       }
     },
+    "/api/devoirs/{id}/coche" : {
+      "put" : {
+        "tags" : [ "Devoirs" ],
+        "summary" : "Coche un de ses devoirs comme fait",
+        "description" : "Coche privée : l'élève seul la voit, aucun écran enseignant ne la lit (ADR 0056 §2).",
+        "operationId" : "cocher",
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "Coché"
+          },
+          "401" : {
+            "description" : "Authentification requise"
+          },
+          "404" : {
+            "description" : "Pas un devoir publié d'une de ses classes"
+          }
+        }
+      },
+      "delete" : {
+        "tags" : [ "Devoirs" ],
+        "summary" : "Retire sa coche d'un devoir",
+        "operationId" : "decocher",
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "Coche retirée"
+          },
+          "401" : {
+            "description" : "Authentification requise"
+          },
+          "404" : {
+            "description" : "Pas un devoir publié d'une de ses classes"
+          }
+        }
+      }
+    },
     "/api/communaute/reponses/{reponseId}" : {
       "put" : {
         "tags" : [ "Communauté" ],
@@ -1055,7 +1108,8 @@
       },
       "post" : {
         "tags" : [ "Devoirs" ],
-        "summary" : "Crée un devoir pour une de ses classes",
+        "summary" : "Crée un devoir dans une ou plusieurs de ses classes",
+        "description" : "Une tâche d'une nature donnée (exercice, lecture, rendu, consigne), un devoir par classe, en une seule transaction (ADR 0056).",
         "operationId" : "creer_1",
         "requestBody" : {
           "content" : {
@@ -1069,14 +1123,34 @@
         },
         "responses" : {
           "201" : {
-            "description" : "Devoir créé",
+            "description" : "Devoirs créés, un par classe",
             "content" : {
               "application/json" : {
                 "schema" : {
                   "type" : "object",
                   "additionalProperties" : {
-                    "type" : "string",
-                    "format" : "uuid"
+                    "type" : "array",
+                    "items" : {
+                      "type" : "string",
+                      "format" : "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "Cible manquante ou incohérente avec la nature",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object",
+                  "additionalProperties" : {
+                    "type" : "array",
+                    "items" : {
+                      "type" : "string",
+                      "format" : "uuid"
+                    }
                   }
                 }
               }
@@ -1089,22 +1163,28 @@
                 "schema" : {
                   "type" : "object",
                   "additionalProperties" : {
-                    "type" : "string",
-                    "format" : "uuid"
+                    "type" : "array",
+                    "items" : {
+                      "type" : "string",
+                      "format" : "uuid"
+                    }
                   }
                 }
               }
             }
           },
           "403" : {
-            "description" : "Réservé à l'enseignant de la classe",
+            "description" : "Réservé à l'enseignant de chaque classe",
             "content" : {
               "application/json" : {
                 "schema" : {
                   "type" : "object",
                   "additionalProperties" : {
-                    "type" : "string",
-                    "format" : "uuid"
+                    "type" : "array",
+                    "items" : {
+                      "type" : "string",
+                      "format" : "uuid"
+                    }
                   }
                 }
               }
@@ -3570,7 +3650,7 @@
     "/api/prof/devoirs/{id}/tableau-de-bord" : {
       "get" : {
         "tags" : [ "Devoirs" ],
-        "summary" : "Le tableau de bord d'un devoir (qui a rendu, réussite par compétence)",
+        "summary" : "Le suivi d'un devoir : les travaux déposés et leur correction",
         "operationId" : "tableauDeBord",
         "parameters" : [ {
           "name" : "id",
@@ -3583,7 +3663,7 @@
         } ],
         "responses" : {
           "200" : {
-            "description" : "Tableau de bord",
+            "description" : "Travaux déposés",
             "content" : {
               "application/json" : {
                 "schema" : {
@@ -4923,29 +5003,33 @@
       "CreerDevoirRequest" : {
         "type" : "object",
         "properties" : {
-          "classeId" : {
-            "type" : "string",
-            "format" : "uuid"
+          "classeIds" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string",
+              "format" : "uuid"
+            },
+            "maxItems" : 30,
+            "minItems" : 0
           },
           "titre" : {
             "type" : "string",
-            "minLength" : 1
+            "maxLength" : 300,
+            "minLength" : 0
           },
           "consigne" : {
-            "type" : "string"
+            "type" : "string",
+            "maxLength" : 4000,
+            "minLength" : 0
           },
-          "sourceType" : {
+          "nature" : {
             "type" : "string",
             "minLength" : 1,
-            "pattern" : "cours|chapitre"
+            "pattern" : "exercice|lecture|rendu|consigne"
           },
-          "sourceRef" : {
+          "coursId" : {
             "type" : "string",
-            "minLength" : 1
-          },
-          "sourceVersion" : {
-            "type" : "integer",
-            "format" : "int32"
+            "format" : "uuid"
           },
           "exerciceIds" : {
             "type" : "array",
@@ -4953,7 +5037,22 @@
               "type" : "string",
               "format" : "uuid"
             },
-            "minItems" : 1
+            "maxItems" : 100,
+            "minItems" : 0
+          },
+          "sectionCles" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string",
+              "maxLength" : 128,
+              "minLength" : 0
+            },
+            "maxItems" : 100,
+            "minItems" : 0
+          },
+          "exerciceBibliothequeId" : {
+            "type" : "string",
+            "format" : "uuid"
           },
           "ouvreAt" : {
             "type" : "string",
@@ -4964,7 +5063,7 @@
             "format" : "date-time"
           }
         },
-        "required" : [ "classeId", "echeanceAt", "exerciceIds", "ouvreAt", "sourceRef", "sourceType", "titre" ]
+        "required" : [ "classeIds", "echeanceAt", "nature", "titre" ]
       },
       "CorrectionRequest" : {
         "type" : "object",
@@ -6165,6 +6264,9 @@
           "titre" : {
             "type" : "string"
           },
+          "nature" : {
+            "type" : "string"
+          },
           "ouvreAt" : {
             "type" : "string",
             "format" : "date-time"
@@ -6177,41 +6279,6 @@
             "type" : "string"
           },
           "nombreExercices" : {
-            "type" : "integer",
-            "format" : "int32"
-          }
-        }
-      },
-      "LigneEleve" : {
-        "type" : "object",
-        "properties" : {
-          "eleveId" : {
-            "type" : "string",
-            "format" : "uuid"
-          },
-          "nomAffiche" : {
-            "type" : "string"
-          },
-          "statut" : {
-            "type" : "string"
-          },
-          "score" : {
-            "type" : "number",
-            "format" : "double"
-          }
-        }
-      },
-      "ReussiteCompetence" : {
-        "type" : "object",
-        "properties" : {
-          "code" : {
-            "type" : "string"
-          },
-          "tauxReussite" : {
-            "type" : "number",
-            "format" : "double"
-          },
-          "nombreReponses" : {
             "type" : "integer",
             "format" : "int32"
           }
@@ -6231,41 +6298,47 @@
           "titre" : {
             "type" : "string"
           },
+          "nature" : {
+            "type" : "string"
+          },
           "echeanceAt" : {
             "type" : "string",
             "format" : "date-time"
           },
-          "total" : {
-            "type" : "integer",
-            "format" : "int32"
-          },
-          "nbRendu" : {
-            "type" : "integer",
-            "format" : "int32"
-          },
-          "nbEnCours" : {
-            "type" : "integer",
-            "format" : "int32"
-          },
-          "nbNonCommence" : {
-            "type" : "integer",
-            "format" : "int32"
-          },
-          "moyenne" : {
-            "type" : "number",
-            "format" : "double"
-          },
-          "eleves" : {
+          "travaux" : {
             "type" : "array",
             "items" : {
-              "$ref" : "#/components/schemas/LigneEleve"
+              "$ref" : "#/components/schemas/TravailDepose"
             }
+          }
+        }
+      },
+      "TravailDepose" : {
+        "type" : "object",
+        "properties" : {
+          "eleveId" : {
+            "type" : "string",
+            "format" : "uuid"
           },
-          "parCompetence" : {
-            "type" : "array",
-            "items" : {
-              "$ref" : "#/components/schemas/ReussiteCompetence"
-            }
+          "nomAffiche" : {
+            "type" : "string"
+          },
+          "nombreCopies" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "deposeAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "corrige" : {
+            "type" : "boolean"
+          },
+          "note" : {
+            "type" : "number"
+          },
+          "appreciation" : {
+            "type" : "string"
           }
         }
       },
@@ -6565,6 +6638,15 @@
           "enseignant" : {
             "type" : "string"
           },
+          "nature" : {
+            "type" : "string"
+          },
+          "sectionCles" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
           "sourceType" : {
             "type" : "string"
           },
@@ -6580,6 +6662,12 @@
             "format" : "int32"
           },
           "statutRendu" : {
+            "type" : "string"
+          },
+          "fait" : {
+            "type" : "boolean"
+          },
+          "faitPar" : {
             "type" : "string"
           },
           "corrige" : {

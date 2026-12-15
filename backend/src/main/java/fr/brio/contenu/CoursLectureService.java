@@ -109,6 +109,12 @@ public class CoursLectureService {
         return titres;
     }
 
+    /** The section ids of the currently published version, in order; empty if none is published. */
+    @Transactional(readOnly = true)
+    public Optional<List<String>> sectionsPubliees(UUID coursId) {
+        return contenuPublie(coursId).map(c -> CoursStructure.de(coursId, 0, c).sectionIds());
+    }
+
     /** Whether the currently published version of the course has this section. */
     @Transactional(readOnly = true)
     public boolean sectionPubliee(UUID coursId, String sectionId) {

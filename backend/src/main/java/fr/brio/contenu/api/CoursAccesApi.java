@@ -1,6 +1,8 @@
 package fr.brio.contenu.api;
 
+import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 
@@ -43,4 +45,11 @@ public interface CoursAccesApi {
      * itself. Read-only; used by progression's web layer to filter « Reprendre » (ADR 0050 §2).
      */
     Map<UUID, String> titresVisiblesPourEleve(UUID eleveId, Set<UUID> coursIds);
+
+    /**
+     * The section ids of the course's published version, in order (those of {@link CoursPublie}).
+     * Empty when the course has no published version. Used by devoirs to freeze the sections a
+     * reading assignment targets (ADR 0056 §1).
+     */
+    Optional<List<String>> sectionsPubliees(UUID coursId);
 }

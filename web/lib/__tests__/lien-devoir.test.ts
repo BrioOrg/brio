@@ -74,6 +74,10 @@ describe('lienDevoir', () => {
     )
   })
 
+  it('opens nothing for a free instruction, which targets no page (ADR 0056)', () => {
+    expect(lienDevoir({ id: DEVOIR_ID, sourceType: 'aucune', sourceRef: null }, chemins)).toBeNull()
+  })
+
   it('needs no catalogue for a course homework', () => {
     expect(lienDevoir({ id: DEVOIR_ID, sourceType: 'cours', sourceRef: COURS_ID }, {})).toBe(
       `/cours/${COURS_ID}?devoir=${DEVOIR_ID}`

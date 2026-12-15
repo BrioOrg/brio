@@ -7,8 +7,8 @@ import static org.mockito.Mockito.when;
 
 import fr.brio.devoirs.domain.Devoir;
 import fr.brio.devoirs.domain.Rendu;
+import fr.brio.devoirs.infrastructure.CocheRepository;
 import fr.brio.devoirs.infrastructure.DevoirRepository;
-import fr.brio.devoirs.infrastructure.RenduExerciceRepository;
 import fr.brio.devoirs.infrastructure.RenduPieceRepository;
 import fr.brio.devoirs.infrastructure.RenduRepository;
 import fr.brio.devoirs.infrastructure.StockageCopies;
@@ -26,13 +26,14 @@ class DevoirServiceListerPourEleveTest {
 
     private final DevoirRepository devoirs = mock(DevoirRepository.class);
     private final RenduRepository rendus = mock(RenduRepository.class);
+    private final CocheRepository coches = mock(CocheRepository.class);
     private final EnseignantContexteQuery enseignants = mock(EnseignantContexteQuery.class);
     private final InscriptionsQuery inscriptions = mock(InscriptionsQuery.class);
     private final DevoirService service =
             new DevoirService(
                     devoirs,
                     rendus,
-                    mock(RenduExerciceRepository.class),
+                    coches,
                     enseignants,
                     inscriptions,
                     mock(RenduPieceRepository.class),
@@ -46,7 +47,7 @@ class DevoirServiceListerPourEleveTest {
         Instant maintenant = Instant.parse("2026-10-01T08:00:00Z");
         Devoir devoir =
                 new Devoir(
-                        classe, prof, "DM", null, "chapitre", "fractions", null,
+                        classe, prof, "DM", null, null, null, "chapitre", "fractions", null,
                         List.of(UUID.randomUUID()), maintenant, maintenant.plusSeconds(3600));
         when(inscriptions.classesDeLEleve(eleve)).thenReturn(Set.of(classe));
         when(devoirs.findByClasseIdInAndStatut(Set.of(classe), "publie")).thenReturn(List.of(devoir));
@@ -84,5 +85,28 @@ class DevoirServiceListerPourEleveTest {
         assertThat(vue.note()).isEqualByComparingTo(BigDecimal.TEN);
         assertThat(vue.appreciation()).isEqualTo("Bien");
         assertThat(vue.enseignant()).isNull();
+    }
+
+    // ── fait : dérivé par Brio, ou coché par l'élève (ADR 0056 §2) ─────────────
+
+    private Devoir devoir(String nature) {
+        return new Devoir(classe, prof, "T", null, nature, null, "cours", "c", null, List.of(),
+                Instant.now(), Instant.now().plusSeconds(60));
+    }
+
+    @Test
+    void givenADerivedRenduThenItIsDoneByBrioEvenIfTheStudentAlsoTickedIt() {
+        assertThat(DevoirService.faitPar(devoir("exercice"), "rendu", false)).isEqualTo("auto");
+        assertThat(DevoirService.faitPar(devoir("lecture"), "rendu", true)).isEqualTo("auto");
+        assertThat(DevoirService.faitPar(devoir(null), "rendu", false)).as("an old chapter homework").isEqualTo("auto");
+    }
+
+    @Test
+    void givenNothingDerivedThenOnlyTheTickCounts() {
+        assertThat(DevoirService.faitPar(devoir("exercice"), "en_cours", true)).isEqualTo("coche");
+        assertThat(DevoirService.faitPar(devoir("exercice"), "en_cours", false)).isNull();
+        assertThat(DevoirService.faitPar(devoir("consigne"), "rendu", false))
+                .as("a free instruction is never derived").isNull();
+        assertThat(DevoirService.faitPar(devoir("consigne"), "non_commence", true)).isEqualTo("coche");
     }
 }

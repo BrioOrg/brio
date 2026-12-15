@@ -62,6 +62,7 @@ class DevoirExerciceServiceTest {
         verify(homework).save(saved.capture());
         var assignment = saved.getValue();
         assertThat(assignment.getSourceType()).isEqualTo(source);
+        assertThat(assignment.getNature()).isEqualTo(source.equals("exercice") ? "exercice" : "rendu");
         assertThat(assignment.getSourceRef()).isEqualTo((written ? instance : course).toString());
         assertThat(assignment.getExerciceIds()).containsExactly(instance);
         assertThat(assignment.getExerciceRevueId()).isEqualTo(written ? instance : null);
@@ -70,7 +71,7 @@ class DevoirExerciceServiceTest {
 
     @Test
     void paperCompletionRequiresMembershipAndDoesNotInventAGrade() {
-        var paper = new Devoir(group, teacher, "DM", null, "papier", course.toString(),
+        var paper = new Devoir(group, teacher, "DM", null, "rendu", null, "papier", course.toString(),
                 1, List.of(instance), Instant.now(), due);
         when(homework.findById(resource)).thenReturn(Optional.of(paper));
         assertThatThrownBy(() -> service.terminerSurPapier(student, resource))
@@ -86,7 +87,7 @@ class DevoirExerciceServiceTest {
 
     @Test
     void paperEndpointCannotCompleteAGradedExercise() {
-        var graded = new Devoir(group, teacher, "DM", null, "exercice", course.toString(),
+        var graded = new Devoir(group, teacher, "DM", null, "exercice", null, "exercice", course.toString(),
                 1, List.of(instance), Instant.now(), due);
         when(homework.findById(resource)).thenReturn(Optional.of(graded));
         when(members.classesDeLEleve(student)).thenReturn(Set.of(group));

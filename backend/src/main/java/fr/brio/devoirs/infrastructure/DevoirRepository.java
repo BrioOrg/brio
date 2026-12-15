@@ -21,4 +21,11 @@ public interface DevoirRepository extends JpaRepository<Devoir, UUID> {
                     + "where e = :exerciceId and d.classeId in :classeIds and d.statut = 'publie'")
     List<Devoir> findPubliesAvecExercice(
             @Param("exerciceId") UUID exerciceId, @Param("classeIds") Collection<UUID> classeIds);
+
+    /** Les devoirs « lecture » publiés d'une classe de l'élève qui visent ce cours (ADR 0056 §1). */
+    @Query(
+            "select d from Devoir d where d.nature = 'lecture' and d.sourceRef = :coursId "
+                    + "and d.classeId in :classeIds and d.statut = 'publie'")
+    List<Devoir> findLecturesPubliees(
+            @Param("coursId") String coursId, @Param("classeIds") Collection<UUID> classeIds);
 }

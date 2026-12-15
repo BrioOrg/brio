@@ -1,5 +1,6 @@
 package fr.brio.devoirs.infrastructure;
 
+import fr.brio.contenu.api.SectionCoursLue;
 import fr.brio.devoirs.domain.DerivationRendu;
 import fr.brio.devoirs.domain.Devoir;
 import fr.brio.devoirs.domain.Rendu;
@@ -16,7 +17,8 @@ import org.springframework.modulith.events.ApplicationModuleListener;
 import org.springframework.stereotype.Component;
 
 /**
- * Dérive les rendus des devoirs à partir des soumissions d'exercices (ADR 0020 §3).
+ * Dérive les rendus des devoirs à partir des soumissions d'exercices (ADR 0020 §3) et, pour un
+ * devoir « lecture », des sections de cours lues (ADR 0056 §1).
  * {@code @ApplicationModuleListener} s'exécute après le commit de la transaction émettrice et est
  * persisté (rejouable après un crash), en gardant {@code devoirs} découplé d'{@code exercices}.
  * Idempotent : une re-livraison ou une nouvelle soumission met à jour la projection sans la fausser.
@@ -27,17 +29,45 @@ class RenduProjection {
     private final DevoirRepository devoirs;
     private final RenduRepository rendus;
     private final RenduExerciceRepository renduExercices;
+    private final RenduSectionRepository renduSections;
     private final InscriptionsQuery inscriptions;
 
     RenduProjection(
             DevoirRepository devoirs,
             RenduRepository rendus,
             RenduExerciceRepository renduExercices,
+            RenduSectionRepository renduSections,
             InscriptionsQuery inscriptions) {
         this.devoirs = devoirs;
         this.rendus = rendus;
         this.renduExercices = renduExercices;
+        this.renduSections = renduSections;
         this.inscriptions = inscriptions;
+    }
+
+    /**
+     * Une section de cours lue avance chaque devoir « lecture » qui la vise. Le rendu est verrouillé
+     * avant de compter, donc deux sections lues en même temps ne laissent pas le devoir en cours.
+     * Seules les lectures faites après la création du devoir comptent.
+     */
+    @ApplicationModuleListener
+    void onSectionCoursLue(SectionCoursLue evenement) {
+        Set<UUID> classes = inscriptions.classesDeLEleve(evenement.eleveId());
+        if (classes.isEmpty()) {
+            return;
+        }
+        Instant quand = evenement.survenuLe() != null ? evenement.survenuLe() : Instant.now();
+        for (Devoir devoir : devoirs.findLecturesPubliees(evenement.coursId().toString(), classes)) {
+            List<String> visees = devoir.getSectionCles();
+            if (!visees.contains(evenement.sectionId())) {
+                continue;
+            }
+            UUID renduId = renduSections.creerEtVerrouillerRendu(devoir.getId(), evenement.eleveId());
+            renduSections.enregistrer(renduId, evenement.sectionId(), quand);
+            boolean toutLu = renduSections.compterLues(renduId, visees) >= visees.size();
+            renduSections.appliquer(renduId,
+                    toutLu ? DerivationRendu.RENDU : DerivationRendu.EN_COURS, toutLu ? quand : null);
+        }
     }
 
     @ApplicationModuleListener

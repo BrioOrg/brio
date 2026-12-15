@@ -164,6 +164,14 @@ ALTER TABLE devoirs.devoirs ADD CONSTRAINT devoirs_source_type_check
 ALTER TABLE devoirs.devoirs ADD CONSTRAINT devoirs_nature_requise
     CHECK (nature IS NOT NULL OR source_type = 'chapitre');
 ALTER TABLE devoirs.devoirs ALTER COLUMN source_ref DROP NOT NULL;  -- 'consigne'
+CREATE INDEX idx_devoirs_lecture_cours ON devoirs.devoirs (source_ref) WHERE nature = 'lecture';
+
+CREATE TABLE devoirs.rendu_sections (           -- sections lues d'un devoir 'lecture'
+    rendu_id     UUID NOT NULL REFERENCES devoirs.rendus (id) ON DELETE CASCADE,
+    section_cle  TEXT NOT NULL,
+    lu_at        TIMESTAMPTZ NOT NULL,
+    PRIMARY KEY (rendu_id, section_cle)
+);
 
 CREATE TABLE devoirs.coches (
     devoir_id UUID NOT NULL REFERENCES devoirs.devoirs (id) ON DELETE CASCADE,
@@ -175,6 +183,12 @@ CREATE INDEX idx_coches_eleve_id ON devoirs.coches (eleve_id);
 ```
 
 `chapitre` reste dans la contrainte pour les lignes existantes. Le service refuse d'en créer.
+
+`rendu_sections` a été ajoutée à l'écriture de V53 (PR 3) : elle tient, pour un devoir `lecture`,
+les sections visées que l'élève a lues **après** la création du devoir, comme `rendu_exercices`
+le fait pour un devoir `exercice`. Le rendu passe à `rendu` quand toutes y sont. Deux dernières
+sections lues en même temps sont sérialisées par un `SELECT … FOR UPDATE` sur la ligne du rendu
+(`LectureConcurrenceIntegrationTest`).
 
 ## Données de mineurs (ADR 0018)
 
