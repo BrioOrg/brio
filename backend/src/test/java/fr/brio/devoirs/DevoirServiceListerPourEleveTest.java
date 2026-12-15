@@ -46,7 +46,7 @@ class DevoirServiceListerPourEleveTest {
         Instant maintenant = Instant.parse("2026-10-01T08:00:00Z");
         Devoir devoir =
                 new Devoir(
-                        classe, prof, "DM", null, null, "chapitre", "fractions", null,
+                        classe, prof, "DM", null, "chapitre", "fractions", null,
                         List.of(UUID.randomUUID()), maintenant, maintenant.plusSeconds(3600));
         when(inscriptions.classesDeLEleve(eleve)).thenReturn(Set.of(classe));
         when(devoirs.findByClasseIdInAndStatut(Set.of(classe), "publie")).thenReturn(List.of(devoir));

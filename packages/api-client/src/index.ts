@@ -106,13 +106,11 @@ export {
   listerDevoirsClasse,
   getTableauDeBord,
   listerMesDevoirs,
-  controleActif,
   DevoirEleveVueSchema,
   DevoirClasseVueSchema,
   TableauDeBordDevoirSchema,
   LigneEleveSchema,
   ReussiteCompetenceSchema,
-  ControleActifSchema,
   deposerCopie,
   listerPiecesRendu,
   corrigerRendu,
@@ -126,7 +124,6 @@ export type {
   LigneEleve,
   ReussiteCompetence,
   CreerDevoirInput,
-  ControleActif,
   PieceInfo,
 } from './devoirs.js'
 export { listerCompetences, LeconCompetenceSchema } from './referentiel.js'

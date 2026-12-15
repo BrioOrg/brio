@@ -2,7 +2,6 @@ package fr.brio.ia.web;
 
 import fr.brio.contenu.api.CoursAccesApi;
 import fr.brio.contenu.api.ExamenQuery;
-import fr.brio.devoirs.api.ControleQuery;
 import fr.brio.ia.domain.TuteurResult;
 import fr.brio.ia.domain.TuteurService;
 import fr.brio.identite.api.InscriptionsQuery;
@@ -38,31 +37,25 @@ class TuteurController {
     private final TuteurService tuteurService;
     private final CoursAccesApi coursAccesApi;
     private final InscriptionsQuery inscriptionsQuery;
-    private final ControleQuery controleQuery;
     private final ExamenQuery examenQuery;
 
-    // Le tuteur se coupe côté serveur pendant un contrôle (ADR 0025) ou un examen d'annale (ADR 0027).
-    private static final String REFUS_CONTROLE = "Tuteur indisponible pendant le contrôle.";
+    // Le tuteur se coupe côté serveur pendant un examen d'annale (ADR 0027). Le mode contrôle
+    // (ADR 0025) est retiré (ADR 0056 §6).
     private static final String REFUS_EXAMEN = "Tuteur indisponible pendant l'examen.";
 
     TuteurController(
             TuteurService tuteurService,
             CoursAccesApi coursAccesApi,
             InscriptionsQuery inscriptionsQuery,
-            ControleQuery controleQuery,
             ExamenQuery examenQuery) {
         this.tuteurService = tuteurService;
         this.coursAccesApi = coursAccesApi;
         this.inscriptionsQuery = inscriptionsQuery;
-        this.controleQuery = controleQuery;
         this.examenQuery = examenQuery;
     }
 
-    /** Le message de refus si l'élève est en contrôle ou en examen, sinon {@code null}. */
+    /** Le message de refus si l'élève est en examen, sinon {@code null}. */
     private String refusVerrouTuteur(UUID eleveId) {
-        if (controleQuery.enControleOuvert(eleveId)) {
-            return REFUS_CONTROLE;
-        }
         if (examenQuery.enExamenOuvert(eleveId)) {
             return REFUS_EXAMEN;
         }

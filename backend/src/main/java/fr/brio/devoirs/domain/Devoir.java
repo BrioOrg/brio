@@ -17,8 +17,8 @@ import java.util.UUID;
 
 /**
  * Un devoir assigné par un enseignant à une classe (ADR 0020). Il pointe vers un cours ou un
- * chapitre et une liste ordonnée d'exercices ; les autres modules sont référencés par UUID. En v1
- * seul le type {@code devoir_maison} existe, et la correction se dévoile à l'échéance.
+ * chapitre et une liste ordonnée d'exercices ; les autres modules sont référencés par UUID. La
+ * correction se dévoile à l'échéance. Il n'y a plus de type : le mode contrôle est retiré (ADR 0056 §6).
  */
 @Entity
 @Table(name = "devoirs", schema = "devoirs")
@@ -38,9 +38,6 @@ public class Devoir {
     private String titre;
 
     @Column private String consigne;
-
-    @Column(nullable = false)
-    private String type;
 
     @Column(name = "source_type", nullable = false)
     private String sourceType;
@@ -96,7 +93,6 @@ public class Devoir {
             UUID auteurId,
             String titre,
             String consigne,
-            String type,
             String sourceType,
             String sourceRef,
             Integer sourceVersion,
@@ -107,7 +103,6 @@ public class Devoir {
         this.auteurId = auteurId;
         this.titre = titre;
         this.consigne = consigne;
-        this.type = normaliserType(type);
         this.sourceType = sourceType;
         this.sourceRef = sourceRef;
         this.sourceVersion = sourceVersion;
@@ -117,14 +112,6 @@ public class Devoir {
         this.correctionVisibleAt = echeanceAt; // v1 : la correction se dévoile à l'échéance
         this.statut = "publie";
         this.createdAt = Instant.now();
-    }
-
-    public static final String DEVOIR_MAISON = "devoir_maison";
-    public static final String CONTROLE = "controle";
-
-    /** Type par défaut {@code devoir_maison} ; seul {@code controle} est l'autre valeur reconnue. */
-    private static String normaliserType(String type) {
-        return CONTROLE.equals(type) ? CONTROLE : DEVOIR_MAISON;
     }
 
     public int nombreExercices() {
@@ -149,10 +136,6 @@ public class Devoir {
 
     public String getConsigne() {
         return consigne;
-    }
-
-    public String getType() {
-        return type;
     }
 
     public String getSourceType() {

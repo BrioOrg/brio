@@ -12,7 +12,6 @@ vi.mock('@brio/api-client', () => ({
   listerMesDevoirs: async () => [],
   getSerie: async () => null,
   getMoi: async () => ({ role: 'eleve' }),
-  controleActif: async () => ({ enControle: false, titre: null, echeanceAt: null }),
   examenActif: async () => ({ enExamen: false, annaleId: null, titre: null, endsAt: null }),
   mesClasses: async () => [],
 }))

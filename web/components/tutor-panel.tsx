@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useId, useRef, useState } from 'react'
-import { controleActif, examenActif } from '@brio/api-client'
+import { examenActif } from '@brio/api-client'
 import { askTuteurForTarget, TutorUnavailableError, type TutorTarget } from '@/lib/api'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { useChapterInteraction } from '@/components/chapter-interaction-context'
@@ -31,19 +31,13 @@ export function TuteurPanel({ target, exerciceId, contexte, onCitation }: Tuteur
   const [question, setQuestion] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const [enControle, setEnControle] = useState(false)
   const [enExamen, setEnExamen] = useState(false)
   const answerRegionRef = useRef<HTMLDivElement>(null)
 
-  // Pendant un contrôle (ADR 0025) ou un examen d'annale (ADR 0027), le tuteur est coupé. Le serveur
-  // refuse déjà ; ici on verrouille l'UI de façon proactive. Une vérification qui échoue ne verrouille pas.
+  // Pendant un examen d'annale (ADR 0027), le tuteur est coupé. Le serveur refuse déjà ; ici on
+  // verrouille l'UI de façon proactive. Une vérification qui échoue ne verrouille pas.
   useEffect(() => {
     let vivant = true
-    controleActif(apiBaseUrl())
-      .then((c) => {
-        if (vivant) setEnControle(c.enControle)
-      })
-      .catch(() => {})
     examenActif(apiBaseUrl())
       .then((e) => {
         if (vivant) setEnExamen(e.enExamen)
@@ -54,7 +48,7 @@ export function TuteurPanel({ target, exerciceId, contexte, onCitation }: Tuteur
     }
   }, [])
 
-  const verrouille = enControle || enExamen
+  const verrouille = enExamen
   const requestCount = echangesTuteur.length
   const capped = requestCount >= tutorRequestCap
   const sendDisabled = question.trim() === '' || loading || capped
@@ -149,11 +143,8 @@ export function TuteurPanel({ target, exerciceId, contexte, onCitation }: Tuteur
           role="status"
           className="mb-3 rounded-md border border-line bg-surface-raised p-3 font-prose text-sm text-ink"
         >
-          🔒{' '}
-          <span className="font-display font-extrabold">
-            {enControle ? 'Contrôle' : 'Examen'} en cours.
-          </span>{' '}
-          Le tuteur est indisponible pendant {enControle ? 'le contrôle' : "l'examen"}.
+          🔒 <span className="font-display font-extrabold">Examen en cours.</span> Le tuteur est
+          indisponible pendant l&apos;examen.
         </p>
       )}
 

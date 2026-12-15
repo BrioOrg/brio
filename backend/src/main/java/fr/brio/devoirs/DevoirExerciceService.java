@@ -52,7 +52,7 @@ public class DevoirExerciceService {
         String source = instance.redige() ? "redige" : instance.papier() ? "papier" : "exercice";
         UUID ref = instance.redige() ? instance.exerciceId() : instance.coursId();
         Devoir devoir = new Devoir(
-                classeId, auteurId, titre, consigne, Devoir.DEVOIR_MAISON, source, ref.toString(),
+                classeId, auteurId, titre, consigne, source, ref.toString(),
                 1, List.of(instance.exerciceId()), Instant.now(), echeanceAt);
         if (instance.revueEnseignant()) {
             devoir.activerRevue();

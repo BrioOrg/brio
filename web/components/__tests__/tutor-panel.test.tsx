@@ -8,7 +8,6 @@ vi.mock('@/lib/api', async (importOriginal) => ({
 }))
 vi.mock('@brio/api-client', () => ({
   createApiClient: vi.fn(),
-  controleActif: vi.fn().mockResolvedValue({ enControle: false, titre: null, echeanceAt: null }),
   examenActif: vi
     .fn()
     .mockResolvedValue({ enExamen: false, annaleId: null, titre: null, endsAt: null }),

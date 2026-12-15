@@ -20,7 +20,6 @@ vi.mock('@brio/api-client', () => ({
   // The reader's rail and tools ask these on mount — default: nothing open, no class.
   getSerie: async () => null,
   getMoi: async () => null,
-  controleActif: async () => ({ enControle: false, titre: null, echeanceAt: null }),
   examenActif: async () => ({ enExamen: false, annaleId: null, titre: null, endsAt: null }),
   mesClasses: async () => [],
 }))
