@@ -83,8 +83,8 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
         )}
 
         {classes !== null && classe && (
-          <>
-            <header className="flex flex-col gap-2">
+          <div className="flex flex-col gap-5 lg:grid lg:grid-cols-5 lg:grid-rows-[auto_auto_auto_1fr] lg:gap-x-6 lg:gap-y-0 lg:[&>*]:mb-5">
+            <header className="flex flex-col gap-2 lg:col-span-3">
               <h1 className="bip-title text-ink">{classe.libelle}</h1>
               <p className="flex flex-wrap gap-x-4 gap-y-1 font-prose text-sm text-ink-muted">
                 {classe.etablissementNom && <span>{classe.etablissementNom}</span>}
@@ -100,6 +100,7 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
 
             {classes.length > 1 && (
               <SelectInput
+                className="lg:col-span-3"
                 label="Classe"
                 value={classe.id}
                 onChange={(e) => {
@@ -122,10 +123,12 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
               </SelectInput>
             )}
 
-            <OngletsClasse />
+            <div className="lg:col-span-3">
+              <OngletsClasse />
+            </div>
 
             <ClasseChoisie.Provider value={classe}>{children}</ClasseChoisie.Provider>
-          </>
+          </div>
         )}
       </div>
     </main>

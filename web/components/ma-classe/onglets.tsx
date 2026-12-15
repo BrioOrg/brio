@@ -20,18 +20,21 @@ export function OngletAFaire({
 }) {
   const { id } = useClasseChoisie()
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-5">
-      <section aria-label="Mes devoirs" className="min-w-0 lg:col-span-3">
+    <>
+      <section aria-label="Mes devoirs" className="min-w-0 lg:col-span-3 lg:row-start-4">
         <DevoirsEleve
           classeId={id}
           cheminsChapitres={cheminsChapitres}
           matieresSources={matieresSources}
         />
       </section>
-      <aside aria-label="Salon de la classe" className="min-w-0 lg:col-span-2">
+      <aside
+        aria-label="Salon de la classe"
+        className="min-w-0 lg:col-span-2 lg:col-start-4 lg:row-span-4 lg:row-start-1"
+      >
         <SalonClasse key={id} classeId={id} />
       </aside>
-    </div>
+    </>
   )
 }
 
@@ -40,20 +43,26 @@ export function OngletCours({ cours, catalogue }: { cours: CoursVisible[]; catal
   const duneClasse = coursDeLaClasse(cours, id)
   if (duneClasse.length === 0) {
     return (
-      <EmptyState
-        icon="book-open"
-        title="Pas encore de cours ici"
-        description="Les cours de ton prof pour cette classe apparaîtront ici dès qu’ils seront publiés."
-      />
+      <div className="lg:col-span-5">
+        <EmptyState
+          icon="book-open"
+          title="Pas encore de cours ici"
+          description="Les cours de ton prof pour cette classe apparaîtront ici dès qu’ils seront publiés."
+        />
+      </div>
     )
   }
-  return <CoursDeTaClasse cours={duneClasse} catalogue={catalogue} />
+  return (
+    <div className="lg:col-span-5">
+      <CoursDeTaClasse cours={duneClasse} catalogue={catalogue} />
+    </div>
+  )
 }
 
 export function OngletSalon() {
   const { id } = useClasseChoisie()
   return (
-    <div className="mx-auto w-full max-w-3xl">
+    <div className="mx-auto w-full max-w-3xl lg:col-span-5">
       <SalonClasse classeId={id} />
     </div>
   )
