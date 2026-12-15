@@ -17,7 +17,10 @@ import { getCoursPublie } from '@/lib/api'
 import { lireDevoirs } from '@/lib/espace-eleve'
 import { SiteHeader } from '@/components/site-header'
 import { ChapterRail } from '@/components/chapter-rail'
-import { LessonWrittenExercises } from '@/components/exercices-rediges/lesson-written-exercises'
+import {
+  LessonCourseTabs,
+  LessonTabsProvider,
+} from '@/components/exercices-rediges/lesson-course-tabs'
 import { ChapterToolsSheet } from '@/components/chapter-tools-sheet'
 import { ChapterInteractionProvider } from '@/components/chapter-interaction-context'
 import { ChapterProgress } from '@/components/chapter-progress'
@@ -47,11 +50,15 @@ export default async function CoursPage({
   searchParams,
 }: {
   params: Promise<{ coursId: string }>
-  searchParams: Promise<{ devoir?: string | string[]; diapo?: string | string[] }>
+  searchParams: Promise<{
+    devoir?: string | string[]
+    diapo?: string | string[]
+    onglet?: string | string[]
+  }>
 }) {
   const { coursId } = await params
   // Opened from a homework (#370): a repeated `?devoir=` is ignored.
-  const { devoir, diapo } = await searchParams
+  const { devoir, diapo, onglet } = await searchParams
   const devoirId = typeof devoir === 'string' ? devoir : undefined
 
   // The course is scoped to classes: relay the student's session to the API. The homework is
@@ -110,72 +117,85 @@ export default async function CoursPage({
   // to the courses of the class.
   const deck = buildDeck(cours)
   const diapoDemandee = typeof diapo === 'string' ? diapo : undefined
-  const mode = modeInitial(diapoDemandee, jar.get(MODE_COOKIE)?.value)
+  const mode =
+    onglet === 'exercices' ? 'lecture' : modeInitial(diapoDemandee, jar.get(MODE_COOKIE)?.value)
   const sectionTitles = Object.fromEntries(cours.sections.map((s) => [s.id, s.title]))
 
   return (
-    <ModeChapitreProvider
-      coursId={coursId}
-      deck={deck}
-      exercices={exercicesCorriges(cours)}
-      etapes={etapesParBloc(cours)}
-      sectionTitles={sectionTitles}
-      chemin={`/cours/${encodeURIComponent(coursId)}`}
-      parcoursHref="/ma-classe/cours"
-      initialMode={mode}
-      initialIndex={indexDiapo(deck, diapoDemandee)}
-    >
-      <SeulementEnLecture>
-        <SiteHeader crumbs={[...FIL, { label: cours.title }]} />
-      </SeulementEnLecture>
-      <BarreScene />
-
-      <ChapterInteractionProvider tutorRequestCap={tutorRequestCap()}>
-        <div className="mx-auto max-w-5xl px-4 pb-24 pt-6 sm:px-6 lg:grid lg:grid-cols-[minmax(0,1fr)_312px] lg:gap-8 lg:pb-12 group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:max-w-7xl group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:pb-0 group-data-[chapitre-mode=interactif]/mode:max-lg:flex group-data-[chapitre-mode=interactif]/mode:max-lg:flex-col group-data-[chapitre-mode=interactif]/mode:lg:grid-cols-[auto_minmax(0,1fr)]">
-          <BandeDiapos />
-
-          {/* Interactive mode: the slide fills the screen, so its bar sits at the bottom (#246). */}
-          <main className="min-w-0 group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
-            <div className="mx-auto max-w-[68ch] group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
-              {devoirAffiche && (
-                <BandeauDevoirVue
-                  enseignant={devoirAffiche.enseignant}
-                  echeanceAt={devoirAffiche.echeanceAt}
-                />
-              )}
-              {devoirAffiche?.consigne && devoirAffiche.sourceType !== 'cours' && (
-                <p className="mb-4 whitespace-pre-wrap break-words">{devoirAffiche.consigne}</p>
-              )}
-              <BasculeInteractif />
-              {devoirId === undefined && <LessonWrittenExercises lesson={{ coursId }} />}
-              {/* Reading mode only: the end slide draws its own completion (#240). */}
-              <SeulementEnLecture>
-                <ChapterProgress coursId={coursId} />
-              </SeulementEnLecture>
-              <ChapterView chapitre={cours} deck={deck} />
-              {devoirAffiche?.sourceType === 'papier' && (
-                <PaperHomework
-                  id={devoirAffiche.id}
-                  completed={devoirAffiche.statutRendu === 'rendu'}
-                />
-              )}
-              <CommandesScene />
-            </div>
-          </main>
-
-          <SeulementEnLecture>
-            <ChapterRail sections={railSections} target={tutorTarget} />
-          </SeulementEnLecture>
-        </div>
-
+    <LessonTabsProvider initialTab={onglet === 'exercices' ? 'exercices' : 'cours'}>
+      <ModeChapitreProvider
+        coursId={coursId}
+        deck={deck}
+        exercices={exercicesCorriges(cours)}
+        etapes={etapesParBloc(cours)}
+        sectionTitles={sectionTitles}
+        chemin={`/cours/${encodeURIComponent(coursId)}`}
+        parcoursHref="/ma-classe/cours"
+        initialMode={mode}
+        initialIndex={indexDiapo(deck, diapoDemandee)}
+      >
         <SeulementEnLecture>
-          <ChapterToolsSheet sections={railSections} target={tutorTarget} />
+          <SiteHeader crumbs={[...FIL, { label: cours.title }]} />
         </SeulementEnLecture>
-        {/* Interactive mode: the rail is hidden, the tutor opens in a drawer (#250). */}
-        <AideScene target={tutorTarget} exercices={exercicesParBloc(cours)} />
-      </ChapterInteractionProvider>
-      <TiroirDiapos />
-    </ModeChapitreProvider>
+        <BarreScene />
+
+        <ChapterInteractionProvider tutorRequestCap={tutorRequestCap()}>
+          <div className="mx-auto max-w-5xl px-4 pb-24 pt-6 sm:px-6 lg:grid group-data-[lesson-tab=exercices]/lesson:lg:block lg:grid-cols-[minmax(0,1fr)_312px] lg:gap-8 lg:pb-12 group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:max-w-7xl group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:pb-0 group-data-[chapitre-mode=interactif]/mode:max-lg:flex group-data-[chapitre-mode=interactif]/mode:max-lg:flex-col group-data-[chapitre-mode=interactif]/mode:lg:grid-cols-[auto_minmax(0,1fr)]">
+            <BandeDiapos />
+
+            {/* Interactive mode: the slide fills the screen, so its bar sits at the bottom (#246). */}
+            <main className="min-w-0 group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
+              <div className="mx-auto max-w-[68ch] group-data-[chapitre-mode=interactif]/mode:flex group-data-[chapitre-mode=interactif]/mode:w-full group-data-[chapitre-mode=interactif]/mode:flex-1 group-data-[chapitre-mode=interactif]/mode:flex-col">
+                {devoirAffiche && (
+                  <BandeauDevoirVue
+                    enseignant={devoirAffiche.enseignant}
+                    echeanceAt={devoirAffiche.echeanceAt}
+                  />
+                )}
+                {devoirAffiche?.consigne && devoirAffiche.sourceType !== 'cours' && (
+                  <p className="mb-4 whitespace-pre-wrap break-words">{devoirAffiche.consigne}</p>
+                )}
+                <LessonCourseTabs
+                  lesson={{ coursId }}
+                  title={cours.title}
+                  enabled={devoirId === undefined}
+                  initialTab={onglet === 'exercices' ? 'exercices' : 'cours'}
+                >
+                  <BasculeInteractif />
+                  {/* Reading mode only: the end slide draws its own completion (#240). */}
+                  <SeulementEnLecture>
+                    <ChapterProgress coursId={coursId} />
+                  </SeulementEnLecture>
+                  <ChapterView chapitre={cours} deck={deck} />
+                  {devoirAffiche?.sourceType === 'papier' && (
+                    <PaperHomework
+                      id={devoirAffiche.id}
+                      completed={devoirAffiche.statutRendu === 'rendu'}
+                    />
+                  )}
+                  <CommandesScene />
+                </LessonCourseTabs>
+              </div>
+            </main>
+
+            <div className="contents group-data-[lesson-tab=exercices]/lesson:hidden">
+              <SeulementEnLecture>
+                <ChapterRail sections={railSections} target={tutorTarget} />
+              </SeulementEnLecture>
+            </div>
+          </div>
+
+          <div className="contents group-data-[lesson-tab=exercices]/lesson:hidden">
+            <SeulementEnLecture>
+              <ChapterToolsSheet sections={railSections} target={tutorTarget} />
+            </SeulementEnLecture>
+          </div>
+          {/* Interactive mode: the rail is hidden, the tutor opens in a drawer (#250). */}
+          <AideScene target={tutorTarget} exercices={exercicesParBloc(cours)} />
+        </ChapterInteractionProvider>
+        <TiroirDiapos />
+      </ModeChapitreProvider>
+    </LessonTabsProvider>
   )
 }
 

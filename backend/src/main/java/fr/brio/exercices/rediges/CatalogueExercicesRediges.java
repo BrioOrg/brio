@@ -42,6 +42,13 @@ class CatalogueExercicesRediges {
                 .toList();
     }
 
+    List<ExerciceRedige> pourMatiere(String niveau, String matiere) {
+        return exercices.values().stream()
+                .filter(e -> e.niveau().equals(niveau) && e.matiere().equals(matiere))
+                .sorted(java.util.Comparator.comparing(ExerciceRedige::titre).thenComparing(ExerciceRedige::id))
+                .toList();
+    }
+
     private record LigneCatalogue(
             UUID id,
             int version,

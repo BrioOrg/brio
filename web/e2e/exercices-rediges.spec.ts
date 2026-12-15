@@ -24,6 +24,7 @@ test('opens the catalogue exercise and keeps the submitted copy and solution on 
     testInfo.project.name === 'mobile' ? 'e2e-sans-classe' : 'e2e-eleve'
   )
   await page.goto(CHAPTER)
+  await page.getByRole('tab', { name: 'Exercices', exact: true }).click()
   await page.getByRole('link', { name: CATALOGUE_TITLE }).click()
 
   await expect(page).toHaveURL(/\/exercices-rediges\//, { timeout: 20_000 })
@@ -78,6 +79,7 @@ test('a teacher publishes a written derivative exercise and a student submits an
 
   await useSession(context, baseURL, 'e2e-eleve')
   await page.goto(TEACHER_COURSE)
+  await page.getByRole('tab', { name: 'Exercices', exact: true }).click()
   await page.getByRole('link', { name: title }).click()
   await expect(page.getByRole('heading', { name: RESULT, exact: true })).toHaveCount(0)
   await page.getByRole('textbox', { name: 'Ta réponse' }).fill('2(x+1)')
@@ -122,6 +124,7 @@ test('a teacher reviews a written copy with a private photo and publishes person
 
   await useSession(context, baseURL, 'e2e-eleve')
   await page.goto(TEACHER_COURSE)
+  await page.getByRole('tab', { name: 'Exercices', exact: true }).click()
   await page.getByRole('link', { name: title }).click()
   await expect(page).toHaveURL(/\/exercices-rediges\//, { timeout: 20_000 })
   const exerciseUrl = page.url()
@@ -217,6 +220,7 @@ test('an author publishes a closed checklist and the student sees the marked cri
 
   await useSession(context, baseURL, 'e2e-eleve')
   await page.goto(TEACHER_COURSE)
+  await page.getByRole('tab', { name: 'Exercices', exact: true }).click()
   await page.getByRole('link', { name: title }).click()
   await expect(page.getByRole('heading', { name: RESULT, exact: true })).toHaveCount(0)
   await page

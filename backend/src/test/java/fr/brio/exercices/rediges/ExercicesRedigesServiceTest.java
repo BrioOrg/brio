@@ -1,6 +1,7 @@
 package fr.brio.exercices.rediges;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doAnswer;
@@ -9,6 +10,7 @@ import static org.mockito.Mockito.when;
 
 import fr.brio.contenu.api.ChapitreContentApi;
 import fr.brio.contenu.api.CoursAccesApi;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.context.ApplicationEventPublisher;
 import java.time.Clock;
 import java.time.Instant;
@@ -20,6 +22,64 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.junit.jupiter.api.Test;
 
 class ExercicesRedigesServiceTest {
+    @Test
+    void shouldListOnlyPublishedCatalogueExercisesInTheSelectedSubjectAndLevel() throws Exception {
+        var catalogue = new CatalogueExercicesRediges(new ObjectMapper());
+        var chapters = mock(ChapitreContentApi.class);
+        var service = new ExercicesRedigesService(mock(CoursAccesApi.class), chapters, catalogue,
+                mock(ExercicesRedigesRepository.class), Clock.systemUTC(), mock(RetourExerciceApi.class),
+                mock(ApplicationEventPublisher.class));
+
+        assertThat(service.listerCatalogue("5e", "mathematiques")).isEmpty();
+        when(chapters.estPublie("5e", "mathematiques", "developper-reduire")).thenReturn(true);
+
+        var exercises = service.listerCatalogue("5e", "mathematiques");
+        assertThat(exercises).hasSize(1);
+        assertThat(exercises.getFirst().titre()).isEqualTo("Le périmètre du jardin");
+        assertThat(exercises.getFirst().niveau()).isEqualTo("5e");
+        assertThat(exercises.getFirst().matiere()).isEqualTo("mathematiques");
+        assertThat(exercises.getFirst().slug()).isEqualTo("developper-reduire");
+        assertThat(service.listerCatalogue("5e", "francais")).isEmpty();
+        assertThat(service.listerCatalogue("3e", "mathematiques")).isEmpty();
+
+        var serialized = new ObjectMapper().valueToTree(exercises.getFirst());
+        assertThat(serialized.size()).isEqualTo(5);
+        assertThat(serialized.has("enonce")).isFalse();
+        assertThat(serialized.has("corrige")).isFalse();
+        assertThat(serialized.has("reponseAttendue")).isFalse();
+    }
+
+    @Test
+    void shouldRejectMissingOrBlankCatalogueScope() {
+        var service = new ExercicesRedigesService(mock(CoursAccesApi.class), mock(ChapitreContentApi.class),
+                mock(CatalogueExercicesRediges.class), mock(ExercicesRedigesRepository.class), Clock.systemUTC(),
+                mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));
+
+        for (String invalid : new String[] { null, "", "  ", "x".repeat(129) }) {
+            assertThatThrownBy(() -> service.listerCatalogue("5e", invalid))
+                    .isInstanceOf(ExerciceRedigeException.class)
+                    .hasMessage("Choisis un niveau et une matière.");
+            assertThatThrownBy(() -> service.listerCatalogue(invalid, "mathematiques"))
+                    .isInstanceOf(ExerciceRedigeException.class);
+        }
+    }
+
+    @Test
+    void shouldAccept128CharacterScopeValuesAndReject129CharactersForEitherParameter() throws Exception {
+        var service = new ExercicesRedigesService(mock(CoursAccesApi.class), mock(ChapitreContentApi.class),
+                new CatalogueExercicesRediges(new ObjectMapper()), mock(ExercicesRedigesRepository.class),
+                Clock.systemUTC(), mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));
+
+        assertThat(service.listerCatalogue("5e", "x".repeat(128))).isEmpty();
+        assertThat(service.listerCatalogue("x".repeat(128), "mathematiques")).isEmpty();
+        assertThatThrownBy(() -> service.listerCatalogue("5e", "x".repeat(129)))
+                .isInstanceOf(ExerciceRedigeException.class)
+                .hasMessage("Choisis un niveau et une matière.");
+        assertThatThrownBy(() -> service.listerCatalogue("x".repeat(129), "mathematiques"))
+                .isInstanceOf(ExerciceRedigeException.class)
+                .hasMessage("Choisis un niveau et une matière.");
+    }
+
     @Test
     void earlyClosureRemainsImmediateWhenPostgresRoundsTimestamps() {
         var now = Instant.parse("2026-11-27T09:00:00.123456789Z");

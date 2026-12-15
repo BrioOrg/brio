@@ -2,6 +2,7 @@ package fr.brio.exercices.rediges;
 
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceRedigeEleve;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceRedigeResume;
+import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceCatalogueResume;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.RemiseExerciceRedige;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -43,6 +44,16 @@ class ExercicesRedigesController {
             @RequestParam(required = false) String slug,
             @AuthenticationPrincipal UserDetails principal) {
         return prive(service.listerEleve(eleve(principal), coursId, niveau, matiere, slug));
+    }
+
+    @GetMapping("/catalogue")
+    @Operation(summary = "Liste les exercices Brio publiés du niveau et de la matière choisis")
+    ResponseEntity<List<ExerciceCatalogueResume>> listerExercicesCatalogue(
+            @RequestParam String niveau,
+            @RequestParam String matiere,
+            @AuthenticationPrincipal UserDetails principal) {
+        eleve(principal);
+        return prive(service.listerCatalogue(niveau, matiere));
     }
 
     @GetMapping("/{id}")

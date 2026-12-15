@@ -137,24 +137,36 @@ export function WrittenExerciseReader({
   }
 
   return (
-    <div className="space-y-5">
-      <Panel className="space-y-3">
+    <div
+      className={
+        exercise.soumission || exercise.cloture
+          ? 'space-y-6'
+          : 'grid items-start gap-6 lg:grid-cols-2'
+      }
+    >
+      <Panel className="space-y-4 bg-surface-raised">
+        <span className="inline-flex rounded-pill bg-mint px-3 py-1 text-sm font-extrabold text-on-tint">
+          01 · Lire l’énoncé
+        </span>
         {exercise.echeance && (
           <p className="font-prose text-sm text-ink-muted">
             {exercise.cloture ? 'Exercice clôturé le ' : 'À remettre avant le '}
             <time dateTime={exercise.echeance}>{formatExerciseDeadline(exercise.echeance)}</time>
           </p>
         )}
-        <h2 className="font-display text-lg font-extrabold text-ink">Énoncé</h2>
+        <h2 className="bip-heading text-ink">Énoncé</h2>
         <p className="whitespace-pre-wrap break-words font-prose text-base leading-relaxed text-ink">
           <RichTextRenderer text={exercise.enonce} />
         </p>
       </Panel>
 
       {!exercise.soumission && !exercise.cloture && (
-        <Panel>
+        <Panel className="border-2 border-ink">
           <form className="space-y-3" onSubmit={submit}>
-            <h2 className="font-display text-lg font-extrabold text-ink">Ta réponse</h2>
+            <span className="inline-flex rounded-pill bg-sun px-3 py-1 text-sm font-extrabold text-on-tint">
+              02 · À toi de jouer
+            </span>
+            <h2 className="bip-heading text-ink">Ta réponse</h2>
             {reviewedByTeacher || criterionFeedback ? (
               <textarea
                 aria-label="Ta réponse"
@@ -243,7 +255,9 @@ export function WrittenExerciseReader({
         </Panel>
       )}
 
-      <WrittenExerciseComparison exercise={exercise} />
+      <div className="lg:col-span-2">
+        <WrittenExerciseComparison exercise={exercise} />
+      </div>
     </div>
   )
 }

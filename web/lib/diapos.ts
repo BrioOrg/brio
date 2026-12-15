@@ -51,7 +51,11 @@ export function etatAuMontage(
   search: string,
   cookie: string | undefined
 ): EtatChapitre {
-  const diapos = new URLSearchParams(search).getAll('diapo')
+  const query = new URLSearchParams(search)
+  if (query.getAll('onglet').length === 1 && query.get('onglet') === 'exercices') {
+    return props.mode === 'lecture' ? props : { mode: 'lecture', index: props.index }
+  }
+  const diapos = query.getAll('diapo')
   const diapo = diapos.length === 1 ? diapos[0] : null
   const voulu: EtatChapitre =
     diapo !== null

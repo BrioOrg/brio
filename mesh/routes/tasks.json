@@ -57,6 +57,8 @@
     { "id": "visiteur-se-connecter", "label": "Se connecter", "persona": "visiteur", "chaude": true, "arrivee": "/connexion", "budget": 1, "cible": 1 },
     { "id": "visiteur-creer-compte-eleve", "label": "Créer un compte élève", "persona": "visiteur", "chaude": true, "arrivee": "/inscription", "budget": 1, "cible": 1 },
     { "id": "visiteur-rejoindre-classe", "label": "Rejoindre une classe avec un code", "persona": "visiteur", "chaude": true, "arrivee": "/rejoindre", "budget": 1, "cible": 1 },
-    { "id": "visiteur-creer-compte-enseignant", "label": "Créer un compte enseignant", "persona": "visiteur", "chaude": false, "arrivee": "/inscription/enseignant", "budget": 1, "cible": 1 }
+    { "id": "visiteur-creer-compte-enseignant", "label": "Créer un compte enseignant", "persona": "visiteur", "chaude": false, "arrivee": "/inscription/enseignant", "budget": 1, "cible": 1 },
+    { "id": "eleve-exercices-brio", "label": "Choisir la matière des exercices Brio", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/exercices", "budget": 2, "cible": 2 },
+    { "id": "eleve-exercices-classe", "label": "Choisir la matière des exercices de ma classe", "persona": "eleve", "chaude": false, "via": ["/ma-classe"], "arrivee": "/ma-classe/exercices", "budget": 2, "cible": 2 }
   ]
 }

@@ -13,6 +13,7 @@ import fr.brio.exercices.rediges.ExercicesRedigesContrats.EtatRetourIa;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceRedigeEleve;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceRedigeProf;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceRedigeResume;
+import fr.brio.exercices.rediges.ExercicesRedigesContrats.ExerciceCatalogueResume;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.RemiseExerciceRedige;
 import fr.brio.exercices.rediges.ExercicesRedigesContrats.RetourIa;
 import fr.brio.exercices.rediges.ExercicesRedigesRepository.Copie;
@@ -48,6 +49,17 @@ class ExercicesRedigesService {
         this.clock = clock;
         this.retourIa = retourIa;
         this.events = events;
+    }
+
+    @Transactional(readOnly = true)
+    public List<ExerciceCatalogueResume> listerCatalogue(String niveau, String matiere) {
+        if (!identifiantValide(niveau) || !identifiantValide(matiere)) {
+            throw new ExerciceRedigeException(HttpStatus.BAD_REQUEST, "MATIERE_INVALIDE", "Choisis un niveau et une matière.");
+        }
+        return catalogue.pourMatiere(niveau, matiere).stream()
+                .filter(e -> chapitres.estPublie(e.niveau(), e.matiere(), e.slug()))
+                .map(e -> new ExerciceCatalogueResume(e.id(), e.titre(), e.niveau(), e.matiere(), e.slug()))
+                .toList();
     }
 
     @Transactional(readOnly = true)

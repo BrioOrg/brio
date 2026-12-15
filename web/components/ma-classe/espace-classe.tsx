@@ -17,6 +17,7 @@ import { apiBaseUrl } from '@/lib/api-base-url'
 const ONGLETS = [
   { href: '/ma-classe', label: 'À faire' },
   { href: '/ma-classe/cours', label: 'Mes cours' },
+  { href: '/ma-classe/exercices', label: 'Exercices' },
 ]
 
 const ClasseChoisie = createContext<MaClasse | null>(null)
@@ -44,7 +45,8 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
       .then((cs) => {
         if (!vivant) return
         setClasses(cs)
-        setClasseId(cs[0]?.id ?? null)
+        const requestedClass = new URL(window.location.href).searchParams.get('classe')
+        setClasseId(cs.find((item) => item.id === requestedClass)?.id ?? cs[0]?.id ?? null)
       })
       .catch((e) => {
         if (vivant) setErreur(messageErreur(e, 'Impossible de charger ta classe.'))
@@ -100,7 +102,17 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
               <SelectInput
                 label="Classe"
                 value={classe.id}
-                onChange={(e) => setClasseId(e.target.value)}
+                onChange={(e) => {
+                  const selectedClass = e.target.value
+                  setClasseId(selectedClass)
+                  if (window.location.pathname === '/ma-classe/exercices') {
+                    window.history.replaceState(
+                      null,
+                      '',
+                      `/ma-classe/exercices?${new URLSearchParams({ classe: selectedClass })}`
+                    )
+                  }
+                }}
               >
                 {classes.map((c) => (
                   <option key={c.id} value={c.id}>

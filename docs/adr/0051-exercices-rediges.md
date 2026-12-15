@@ -6,6 +6,16 @@
 - **Deciders**: Discussion produit du 26 novembre 2026
 - **Suivi**: [#469](https://github.com/BrioOrg/brio/issues/469)
 
+## Amendement du 15 décembre 2026 — vocabulaire et navigation
+
+Le nom élève est **Exercices**, conformément à la décision produit du 27 novembre 2026.
+« Rédigé » reste un terme historique de ce document et des identifiants techniques, pas un
+libellé de navigation. Le mode de correction, dont le retour IA, est un attribut de l’exercice.
+L’[ADR 0055](0055-navigation-exercices-par-matiere.md) complète la décision : choix obligatoire
+de matière, bibliothèques Brio et classe séparées, regroupement enseignant par cours et liens
+entre l’exercice et son cours. Les règles de copie, de version et de correction ci-dessous restent
+applicables. Les associations multiples sont une évolution de modèle explicitement distincte.
+
 ## Contexte
 
 Les leçons de Brio et les cours d’enseignant utilisent des blocs d’exercice courts, dont le QCM,
