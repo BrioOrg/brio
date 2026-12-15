@@ -25,7 +25,9 @@ export function SiteHeader({ crumbs = [] }: { crumbs?: Crumb[] }) {
   const inShell = useContext(ShellContext)
 
   if (inShell) {
-    if (crumbs.length === 0) return null
+    // The primary navigation already names top-level sections. Only show a trail when it
+    // provides a path back to a parent page.
+    if (crumbs.length < 2) return null
     return (
       <div className="bip-width pt-4">
         <Trail crumbs={crumbs} />

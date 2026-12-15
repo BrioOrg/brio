@@ -11,4 +11,5 @@ public record SalonMessageVue(
         String corps,
         String statut,
         boolean estMoi,
+        boolean estEnseignant,
         Instant createdAt) {}

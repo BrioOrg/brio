@@ -47,6 +47,7 @@ export const SalonMessageVueSchema = z.object({
   corps: z.string(),
   statut: z.string(),
   estMoi: z.boolean(),
+  estEnseignant: z.boolean().default(false),
   createdAt: z.string(),
 })
 export type SalonMessageVue = z.infer<typeof SalonMessageVueSchema>

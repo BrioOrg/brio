@@ -31,8 +31,10 @@ export function DeposerCopie({ devoirId }: { devoirId: string }) {
   }
 
   return (
-    <div className="mt-3 border-t border-line pt-3">
-      <p className="font-display text-lg font-extrabold text-ink-muted">Déposer ma copie</p>
+    <details className="mt-3 border-t border-line pt-2">
+      <summary className="min-h-11 cursor-pointer rounded-sm py-2 font-prose text-sm font-extrabold text-accent-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+        Déposer ma copie
+      </summary>
       <div className="mt-1.5 flex items-center gap-2">
         <input
           ref={input}
@@ -41,7 +43,7 @@ export function DeposerCopie({ devoirId }: { devoirId: string }) {
           onChange={onChange}
           disabled={envoi}
           aria-label="Choisir une photo ou un scan de ma copie"
-          className="text-sm text-ink-muted file:mr-3 file:rounded-md file:border-0 file:bg-accent-soft file:px-3 file:py-1.5 file:font-display file:text-xs file:font-extrabold file:text-accent-ink"
+          className="min-w-0 w-full text-sm text-ink-muted file:mr-3 file:rounded-md file:border-0 file:bg-accent-soft file:px-3 file:py-1.5 file:font-display file:text-xs file:font-extrabold file:text-accent-ink"
         />
         {envoi && <span className="text-xs text-ink-muted">Envoi…</span>}
       </div>
@@ -55,6 +57,6 @@ export function DeposerCopie({ devoirId }: { devoirId: string }) {
           ))}
         </ul>
       )}
-    </div>
+    </details>
   )
 }

@@ -6,7 +6,8 @@ test('opens the simulator from mathematics tools and runs an urn experiment', as
   const maths = tools.getByRole('list', { name: 'Mathématiques' })
   await maths.getByRole('link', { name: /Simulateur de probabilités/ }).click()
 
-  await expect(page).toHaveURL('/explorer/probabilites')
+  // The first visit compiles this large route in next dev, as for the other reading routes.
+  await expect(page).toHaveURL('/explorer/probabilites', { timeout: 20_000 })
   await expect(
     page.getByRole('heading', { name: 'Simulateur de probabilités', level: 1 })
   ).toBeVisible()

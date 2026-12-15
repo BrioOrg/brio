@@ -20,6 +20,23 @@ jobs:
           java-version: '21'
           distribution: temurin
           cache: maven
+      - name: Cache Maven distribution
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/wrapper/dists
+          key: maven-wrapper-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('backend/.mvn/wrapper/maven-wrapper.properties') }}
+      - name: Bootstrap Maven
+        working-directory: backend
+        run: |
+          for attempt in 1 2 3; do
+            if MVNW_VERBOSE=true ./mvnw -B --version; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((attempt * 5))"
+            fi
+          done
+          exit 1
       - name: Build and test
         run: ./mvnw -B verify
         working-directory: backend

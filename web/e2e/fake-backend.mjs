@@ -93,8 +93,8 @@
  *   POST /api/admin/communaute/{type}/{id}/decision  masquer / rejeter / supprimer / restaurer
  *                                                 (masked only); a masked message leaves every read
  *   GET  /api/admin/communaute/contestations      [] (no member screen to contest yet, ADR 0044)
- *   anything else                                 404 (the catalogue too: the page falls back
- *                                                 to codes, nothing is invented)
+ *   GET /api/catalogue                            public math catalogue from content/, as ingested
+ *   anything else                                 404
  *
  * Add a route when a test needs one, never a value the real backend would not return.
  */
@@ -152,6 +152,9 @@ function asServed(chapitre) {
 
 /** The session cookie a spec sets to act as a logged-in student (Spring's default name). */
 export const E2E_SESSION = 'JSESSIONID=e2e-eleve'
+
+/** A class member whose chapter homework points to a source no longer in the catalogue. */
+export const E2E_SESSION_HORS_CATALOGUE = 'JSESSIONID=e2e-hors-catalogue'
 
 /** Another logged-in student, who has joined no class yet. */
 export const E2E_SESSION_SANS_CLASSE = 'JSESSIONID=e2e-sans-classe'
@@ -235,6 +238,7 @@ function sessionReinit(req) {
 function connecte(req) {
   return (
     cookies(req).includes(E2E_SESSION) ||
+    cookies(req).includes(E2E_SESSION_HORS_CATALOGUE) ||
     sansClasse(req) ||
     enseignant(req) ||
     adminBrio(req) ||
@@ -475,7 +479,11 @@ const salonMessages = [
     createdAt: '2026-10-12T08:05:00Z',
   },
 ]
-const salonMessageVue = (m) => ({ ...m, estMoi: m.auteurId === ELEVE.id })
+const salonMessageVue = (m) => ({
+  ...m,
+  estMoi: m.auteurId === ELEVE.id,
+  estEnseignant: m.auteurId === 'prof-1',
+})
 
 // PL-7 (#399): the teacher's salon. A class apart from 5e B, whose salon ma-classe.spec reads in
 // strict mode (one more message from M. Dubois there would break it). The teacher teaches 3e C, so
@@ -674,6 +682,7 @@ async function salonDe3eC(req, res, pathname) {
           corps: m.corps,
           statut: m.statut,
           estMoi: m.auteurId === lecteur,
+          estEnseignant: m.auteurId === ENSEIGNANT.id,
           createdAt: m.createdAt,
         }))
     )
@@ -791,7 +800,12 @@ async function salonDe3eC(req, res, pathname) {
     return send(
       res,
       200,
-      ouvert.messages.map((m) => ({ ...m, auteurNom: ENSEIGNANT.nom, estMoi: true }))
+      ouvert.messages.map((m) => ({
+        ...m,
+        auteurNom: ENSEIGNANT.nom,
+        estMoi: true,
+        estEnseignant: true,
+      }))
     )
   }
   if (ouvert && methode === 'POST') {
@@ -1850,8 +1864,58 @@ async function writtenExercises(req, res, pathname, searchParams) {
   return send(res, 200, writtenStudentView(exercise, submission))
 }
 
+/** Catalogue metadata comes from the same source documents as the chapter endpoints. */
+async function catalogueMathematiques() {
+  const labels = { '6e': 'Sixième', '5e': 'Cinquième', '4e': 'Quatrième', '3e': 'Troisième' }
+  return Promise.all(
+    NIVEAUX.map(async (niveau) => {
+      const ordre = JSON.parse(
+        await readFile(join(CONTENT_DIR, niveau, 'mathematiques', '_index.json'), 'utf8').catch(
+          (error) => {
+            if (error.code === 'ENOENT') return '[]'
+            throw error
+          }
+        )
+      )
+      const docs = await Promise.all(
+        ordre.map(async (slug, index) => {
+          const doc = JSON.parse(
+            await readFile(join(CONTENT_DIR, niveau, 'mathematiques', `${slug}.json`), 'utf8')
+          )
+          if ((doc.status ?? 'published') !== 'published') return null
+          return {
+            slug,
+            titre: doc.title,
+            dureeEstimeeMinutes: doc.estimatedDurationMinutes,
+            ordre: index + 1,
+          }
+        })
+      )
+      return {
+        niveauCode: niveau,
+        niveauLibelle: labels[niveau],
+        matieres: [
+          {
+            matiereCode: 'mathematiques',
+            matiereLibelle: 'Mathématiques',
+            chapitres: docs.filter(Boolean),
+          },
+        ],
+      }
+    })
+  )
+}
+
 const server = createServer(async (req, res) => {
   const { pathname, searchParams } = new URL(req.url ?? '/', 'http://localhost')
+
+  if (
+    req.method === 'GET' &&
+    pathname === '/api/catalogue' &&
+    searchParams.get('enseignant') !== 'true'
+  ) {
+    return send(res, 200, await catalogueMathematiques())
+  }
 
   // A session opened with a provisional password may only choose its password (ADR 0036 §5).
   const reinit = sessionReinit(req)
@@ -2077,7 +2141,16 @@ const server = createServer(async (req, res) => {
     }
     if (pathname === '/api/devoirs') {
       if (!connecte(req)) return send(res, 401)
-      return send(res, 200, sansClasse(req) ? [] : DEVOIRS)
+      return send(
+        res,
+        200,
+        sansClasse(req)
+          ? []
+          : (cookies(req).includes(E2E_SESSION_HORS_CATALOGUE)
+              ? [{ ...DEVOIRS[0], sourceRef: 'chapitre-indisponible' }]
+              : DEVOIRS
+            ).map((d) => ({ ...d, note: null, appreciation: null }))
+      )
     }
     if (pathname === '/api/cours') {
       if (!connecte(req)) return send(res, 401)

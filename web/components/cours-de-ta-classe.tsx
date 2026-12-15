@@ -1,7 +1,8 @@
 import Link from 'next/link'
 
 import { Icon } from '@/components/ui/icon'
-import { RowLink, tintAt } from '@/components/ui/row-link'
+import { MatiereBadge } from '@/components/ui/matiere-badge'
+import { styleMatiere } from '@/lib/matiere-style'
 import type { Catalogue, CoursVisible } from '@/lib/api'
 
 // Paris time, so the date a student reads doesn't depend on where the server runs.
@@ -11,55 +12,20 @@ const DATE_PUBLICATION = new Intl.DateTimeFormat('fr-FR', {
   timeZone: 'Europe/Paris',
 })
 
-// The title of the full list (« Cours du prof » tab) and of the capped block (« À faire » tab), whose
-// heading is that of its neighbours « À faire » and « Terminés ».
-const TITRE_LISTE = 'bip-heading mb-3 text-ink'
-const TITRE_BLOC = TITRE_LISTE
-
-/** The subject's label from the catalogue, or null when the catalogue doesn't list it. */
-function libelleMatiere(catalogue: Catalogue, cours: CoursVisible): string | null {
-  const niveau = catalogue.find((n) => n.niveauCode === cours.niveauCode)
-  const matiere = niveau?.matieres.find((m) => m.matiereCode === cours.matiereCode)
-  return matiere?.matiereLibelle ?? null
-}
-
-/**
- * The courses published to the selected class. The full tab groups them by subject,
- * while the capped preview keeps the latest courses in publication order.
- */
+/** The selected class's library, grouped by subject on its own page. */
 export function CoursDeTaClasse({
   cours,
   catalogue,
-  plafond,
 }: {
   cours: CoursVisible[]
   catalogue: Catalogue
-  /** Keep only the first `plafond` courses and link to the full list when there are more. */
-  plafond?: number
 }) {
-  const voirTous = plafond !== undefined && cours.length > plafond
   return (
-    <section
-      className={plafond === undefined ? 'mt-10' : undefined}
-      aria-labelledby="cours-classe-heading"
-    >
-      <h2 id="cours-classe-heading" className={plafond === undefined ? TITRE_LISTE : TITRE_BLOC}>
-        Les cours de ta classe
+    <section aria-labelledby="cours-classe-heading">
+      <h2 id="cours-classe-heading" className="bip-heading mb-3 text-ink">
+        Mes cours
       </h2>
-      {plafond === undefined ? (
-        <CoursesBySubject cours={cours} catalogue={catalogue} />
-      ) : (
-        <CourseGrid cours={cours.slice(0, plafond)} catalogue={catalogue} />
-      )}
-      {voirTous && (
-        <Link
-          href="/ma-classe/cours"
-          className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-extrabold text-accent-ink hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-        >
-          Voir tous les cours du prof
-          <Icon name="arrow-right" size={16} aria-hidden="true" />
-        </Link>
-      )}
+      <CoursesBySubject cours={cours} catalogue={catalogue} />
     </section>
   )
 }
@@ -73,7 +39,10 @@ function CoursesBySubject({ cours, catalogue }: { cours: CoursVisible[]; catalog
   const groups = new Map<string, { label: string; courses: CoursVisible[] }>()
   const otherCourses: CoursVisible[] = []
   for (const c of cours) {
-    const label = subjectLabels.get(c.matiereCode)
+    const fallback = styleMatiere(c.matiereCode).label
+    const label =
+      subjectLabels.get(c.matiereCode) ??
+      (fallback === 'Matière non précisée' ? undefined : fallback)
     if (!label) {
       otherCourses.push(c)
       continue
@@ -90,7 +59,7 @@ function CoursesBySubject({ cours, catalogue }: { cours: CoursVisible[]; catalog
       {sections.map(([code, group]) => (
         <div key={code}>
           <h3 className="mb-2 font-display text-lg font-extrabold text-ink">{group.label}</h3>
-          <CourseGrid cours={group.courses} />
+          <CourseGrid cours={group.courses} label={group.label} />
         </div>
       ))}
       {otherCourses.length > 0 && (
@@ -103,25 +72,30 @@ function CoursesBySubject({ cours, catalogue }: { cours: CoursVisible[]; catalog
   )
 }
 
-function CourseGrid({ cours, catalogue }: { cours: CoursVisible[]; catalogue?: Catalogue }) {
+function CourseGrid({ cours, label }: { cours: CoursVisible[]; label?: string }) {
   return (
-    <ul className="border-t border-line">
-      {cours.map((c, i) => {
-        const matiere = catalogue && libelleMatiere(catalogue, c)
-        const details = [
-          matiere,
-          c.enseignant ? `par ${c.enseignant}` : null,
-          `Publié le ${DATE_PUBLICATION.format(new Date(c.publieAt))}`,
-        ].filter(Boolean)
+    <ul className="grid gap-3 sm:grid-cols-2">
+      {cours.map((c) => {
+        const style = styleMatiere(c.matiereCode)
         return (
-          <li key={c.id} className="border-b border-line">
-            <RowLink
+          <li key={c.id} className="min-w-0">
+            <Link
               href={`/cours/${c.id}`}
-              icon="book-open"
-              tint={tintAt(i + 1)}
-              title={c.titre}
-              detail={details.join(' · ')}
-            />
+              className="group flex h-full flex-col overflow-hidden rounded-xl border-2 border-line bg-surface-panel text-ink hover:border-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              <span aria-hidden="true" className={`${style.tint} h-2`} />
+              <span className="flex flex-1 flex-col gap-3 p-4 sm:p-5">
+                <MatiereBadge matiere={{ code: c.matiereCode, libelle: label ?? style.label }} />
+                <span className="break-words font-display text-lg font-extrabold">{c.titre}</span>
+                <span className="mt-auto flex flex-col gap-1 font-prose text-sm text-ink-muted">
+                  {c.enseignant && <span>Par {c.enseignant}</span>}
+                  <span>Publié le {DATE_PUBLICATION.format(new Date(c.publieAt))}</span>
+                </span>
+                <span className="mt-2 flex items-center justify-between font-prose text-sm font-extrabold">
+                  Ouvrir le cours <Icon name="arrow-up-right" size={20} />
+                </span>
+              </span>
+            </Link>
           </li>
         )
       })}

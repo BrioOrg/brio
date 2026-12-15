@@ -1,5 +1,33 @@
 import { randomUUID } from 'node:crypto'
 import { test, expect } from '@playwright/test'
+test('keeps the complete teacher catalogue distinct from published student courses', async ({
+  request,
+}) => {
+  const teacher = await request.get('/api/catalogue?enseignant=true')
+  expect(teacher.ok()).toBe(true)
+  expect(await teacher.json()).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({
+        niveauCode: '5e',
+        matieres: expect.arrayContaining([
+          expect.objectContaining({ matiereCode: 'francais' }),
+          expect.objectContaining({ matiereCode: 'mathematiques' }),
+        ]),
+      }),
+    ])
+  )
+  const student = await request.get('/api/catalogue')
+  expect(student.ok()).toBe(true)
+  expect(await student.json()).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({
+        niveauCode: '5e',
+        matieres: [expect.objectContaining({ matiereCode: 'mathematiques' })],
+      }),
+    ])
+  )
+})
+
 test('a teacher reuses a short answer and personalises the library', async ({
   context,
   baseURL,

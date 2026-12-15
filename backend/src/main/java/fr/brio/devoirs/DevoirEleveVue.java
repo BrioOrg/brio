@@ -1,6 +1,7 @@
 package fr.brio.devoirs;
 
 import java.time.Instant;
+import java.math.BigDecimal;
 import java.util.UUID;
 
 /**
@@ -19,4 +20,6 @@ public record DevoirEleveVue(
         Instant echeanceAt,
         int nombreExercices,
         String statutRendu,
-        boolean corrige) {}
+        boolean corrige,
+        BigDecimal note,
+        String appreciation) {}

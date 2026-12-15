@@ -6,40 +6,32 @@ import { useClasseChoisie } from '@/components/ma-classe/espace-classe'
 import { SalonClasse } from '@/components/messagerie/salon-classe'
 import { EmptyState } from '@/components/ui/empty-state'
 import type { Catalogue, CoursVisible } from '@/lib/api'
-
-// The three tabs of Ma classe, each one scoped to the class picked in the header.
-
-// The latest courses shown under the homework to do; the tab « Cours du prof » lists them all.
-const PLAFOND_COURS_A_FAIRE = 3
+import type { MatiereRepere } from '@/lib/matiere-style'
 
 const coursDeLaClasse = (cours: CoursVisible[], classeId: string) =>
   cours.filter((c) => c.classeIds.includes(classeId))
 
 export function OngletAFaire({
   cheminsChapitres,
-  cours = [],
-  catalogue = [],
+  matieresSources = {},
 }: {
   cheminsChapitres: Record<string, string>
-  cours?: CoursVisible[]
-  catalogue?: Catalogue
+  matieresSources?: Record<string, MatiereRepere>
 }) {
   const { id } = useClasseChoisie()
-  const duneClasse = coursDeLaClasse(cours, id)
   return (
-    <DevoirsEleve
-      classeId={id}
-      cheminsChapitres={cheminsChapitres}
-      apresAFaire={
-        duneClasse.length > 0 ? (
-          <CoursDeTaClasse
-            cours={duneClasse}
-            catalogue={catalogue}
-            plafond={PLAFOND_COURS_A_FAIRE}
-          />
-        ) : null
-      }
-    />
+    <div className="grid items-start gap-6 lg:grid-cols-5">
+      <section aria-label="Mes devoirs" className="min-w-0 lg:col-span-3">
+        <DevoirsEleve
+          classeId={id}
+          cheminsChapitres={cheminsChapitres}
+          matieresSources={matieresSources}
+        />
+      </section>
+      <aside aria-label="Salon de la classe" className="min-w-0 lg:col-span-2">
+        <SalonClasse key={id} classeId={id} />
+      </aside>
+    </div>
   )
 }
 
@@ -60,5 +52,9 @@ export function OngletCours({ cours, catalogue }: { cours: CoursVisible[]; catal
 
 export function OngletSalon() {
   const { id } = useClasseChoisie()
-  return <SalonClasse classeId={id} />
+  return (
+    <div className="mx-auto w-full max-w-3xl">
+      <SalonClasse classeId={id} />
+    </div>
+  )
 }

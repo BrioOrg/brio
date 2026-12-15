@@ -16,8 +16,7 @@ import { apiBaseUrl } from '@/lib/api-base-url'
 
 const ONGLETS = [
   { href: '/ma-classe', label: 'À faire' },
-  { href: '/ma-classe/cours', label: 'Cours du prof' },
-  { href: '/ma-classe/salon', label: 'Salon' },
+  { href: '/ma-classe/cours', label: 'Mes cours' },
 ]
 
 const ClasseChoisie = createContext<MaClasse | null>(null)
@@ -84,11 +83,11 @@ export function EspaceClasse({ children }: { children: React.ReactNode }) {
         {classes !== null && classe && (
           <>
             <header className="flex flex-col gap-2">
-              <h1 className="bip-title text-ink">
-                {[classe.libelle, classe.etablissementNom, classe.anneeScolaire]
-                  .filter(Boolean)
-                  .join(' · ')}
-              </h1>
+              <h1 className="bip-title text-ink">{classe.libelle}</h1>
+              <p className="flex flex-wrap gap-x-4 gap-y-1 font-prose text-sm text-ink-muted">
+                {classe.etablissementNom && <span>{classe.etablissementNom}</span>}
+                {classe.anneeScolaire && <span>{classe.anneeScolaire}</span>}
+              </p>
               {classe.nomAffiche && (
                 <p className="font-prose text-sm text-ink-muted">
                   Dans cette classe tu es{' '}

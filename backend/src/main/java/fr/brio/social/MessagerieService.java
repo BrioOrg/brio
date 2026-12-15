@@ -138,6 +138,8 @@ public class MessagerieService {
         Set<UUID> auteurs = new HashSet<>();
         tous.forEach(m -> auteurs.add(m.getAuteurId()));
         Map<UUID, String> noms = resoudreNoms(salon.getClasseId(), auteurs);
+        Map<UUID, Boolean> professeurs = new HashMap<>();
+        auteurs.forEach(id -> professeurs.put(id, estEnseignant(id, salon.getClasseId())));
 
         List<SalonMessageVue> vues = new ArrayList<>();
         for (SalonMessage m : tous) {
@@ -151,6 +153,7 @@ public class MessagerieService {
                     m.getCorps(),
                     m.getStatut(),
                     m.getAuteurId().equals(userId),
+                    professeurs.get(m.getAuteurId()),
                     m.getCreatedAt()));
         }
         return vues;

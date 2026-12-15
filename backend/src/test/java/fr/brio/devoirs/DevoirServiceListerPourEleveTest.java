@@ -66,6 +66,8 @@ class DevoirServiceListerPourEleveTest {
         assertThat(vue.sourceRef()).isEqualTo("fractions");
         assertThat(vue.statutRendu()).isEqualTo("non_commence");
         assertThat(vue.corrige()).isFalse();
+        assertThat(vue.note()).isNull();
+        assertThat(vue.appreciation()).isNull();
     }
 
     @Test
@@ -79,6 +81,8 @@ class DevoirServiceListerPourEleveTest {
         DevoirEleveVue vue = service.listerPourEleve(eleve).get(0);
 
         assertThat(vue.corrige()).isTrue();
+        assertThat(vue.note()).isEqualByComparingTo(BigDecimal.TEN);
+        assertThat(vue.appreciation()).isEqualTo("Bien");
         assertThat(vue.enseignant()).isNull();
     }
 }

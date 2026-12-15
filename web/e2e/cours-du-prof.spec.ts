@@ -17,7 +17,7 @@ const TITRE_C005 = 'Les priorités opératoires, version M. Dubois'
 const COMPILATION = { timeout: 20_000 }
 
 const blocCours = (page: import('@playwright/test').Page) =>
-  page.getByRole('region', { name: 'Les cours de ta classe' })
+  page.getByRole('region', { name: 'Mes cours' })
 const filDAriane = (page: import('@playwright/test').Page) =>
   page.getByRole('navigation', { name: "Fil d'ariane" })
 
@@ -33,7 +33,7 @@ async function enLecture(context: import('@playwright/test').BrowserContext, bas
 }
 
 // C13 (corrigé) : un des 3 cours les plus récents, sans devoir, en 2 clics depuis l'Accueil.
-test('C13 : un cours récent sans devoir s’atteint en deux clics depuis l’Accueil', async ({
+test('C13 : un cours récent sans devoir s’atteint en trois clics depuis l’Accueil', async ({
   page,
 }) => {
   await page.goto('/')
@@ -46,6 +46,12 @@ test('C13 : un cours récent sans devoir s’atteint en deux clics depuis l’Ac
   clics++
   await expect(page).toHaveURL('/ma-classe', COMPILATION)
 
+  await page
+    .getByRole('navigation', { name: 'Espace de la classe' })
+    .getByRole('link', { name: 'Mes cours' })
+    .click()
+  clics++
+
   await blocCours(page)
     .getByRole('link', { name: new RegExp(TITRE_C003) })
     .click()
@@ -57,38 +63,31 @@ test('C13 : un cours récent sans devoir s’atteint en deux clics depuis l’Ac
     COMPILATION
   )
   await expect(page.getByRole('heading', { level: 1, name: TITRE_C003 })).toBeVisible()
-  expect(clics).toBe(2)
+  expect(clics).toBe(3)
 
   // Back from the course: the class space, with the block still there.
   await page.goBack()
-  await expect(page).toHaveURL('/ma-classe')
+  await expect(page).toHaveURL('/ma-classe/cours')
   await expect(blocCours(page)).toBeVisible()
 })
 
-test('plafond : 3 cours, du plus récent au plus ancien, puis « Voir tous les cours du prof »', async ({
+test('the overview links to the full class library without showing a course list', async ({
   page,
 }) => {
   await page.goto('/ma-classe')
-
-  const bloc = blocCours(page)
-  await expect(bloc).toBeVisible(COMPILATION)
-  const cartes = bloc.getByRole('listitem')
-  await expect(cartes).toHaveCount(3)
-  await expect(cartes.nth(0)).toContainText(TITRE_C003)
-  await expect(cartes.nth(1)).toContainText(TITRE_C004)
-  await expect(cartes.nth(2)).toContainText(TITRE_C001)
-  await expect(page.getByText(TITRE_C005)).toHaveCount(0)
-
-  await bloc.getByRole('link', { name: /Voir tous les cours du prof/ }).click()
-
+  await expect(blocCours(page)).toHaveCount(0)
+  await page
+    .getByRole('navigation', { name: 'Espace de la classe' })
+    .getByRole('link', { name: 'Mes cours' })
+    .click()
   await expect(page).toHaveURL('/ma-classe/cours', COMPILATION)
   for (const titre of [TITRE_C003, TITRE_C004, TITRE_C001, TITRE_C005]) {
     await expect(page.getByText(titre)).toBeVisible()
   }
 })
 
-// C1 : fil « Ma classe › Cours du prof › titre », deux entrées liées (desktop).
-test('C1 : le fil d’un cours a « Ma classe » et « Cours du prof », liés', async ({
+// C1 : fil « Ma classe › Mes cours › titre », deux entrées liées (desktop).
+test('C1 : le fil d’un cours a « Ma classe » et « Mes cours », liés', async ({
   page,
   context,
   baseURL,
@@ -106,13 +105,13 @@ test('C1 : le fil d’un cours a « Ma classe » et « Cours du prof », liés',
     '/ma-classe',
     COMPILATION
   )
-  await expect(fil.getByRole('link', { name: 'Cours du prof' })).toHaveAttribute(
+  await expect(fil.getByRole('link', { name: 'Mes cours' })).toHaveAttribute(
     'href',
     '/ma-classe/cours'
   )
   await expect(fil.getByText(TITRE_C003)).toHaveAttribute('aria-current', 'page')
 
-  await fil.getByRole('link', { name: 'Cours du prof' }).click()
+  await fil.getByRole('link', { name: 'Mes cours' }).click()
   await expect(page).toHaveURL('/ma-classe/cours', COMPILATION)
   await expect(page.getByText(TITRE_C003)).toBeVisible()
 })
@@ -128,7 +127,7 @@ test('C1 (mobile) : le fil se replie sur le titre, « Ma classe » reste la page
 
   const fil = filDAriane(page)
   await expect(fil.getByText(TITRE_C003)).toBeVisible(COMPILATION)
-  await expect(fil.getByRole('link', { name: 'Cours du prof' })).toBeHidden()
+  await expect(fil.getByRole('link', { name: 'Mes cours' })).toBeHidden()
   await expect(
     page
       .getByRole('navigation', { name: 'Navigation principale' })
@@ -141,9 +140,7 @@ for (const [nom, id] of [
   ['hors de portée (403)', COURS_HORS_PORTEE],
   ['inconnu (404)', COURS_INCONNU],
 ] as const) {
-  test(`C2 : un cours ${nom} ouvert directement offre « Voir les cours du prof »`, async ({
-    page,
-  }) => {
+  test(`C2 : un cours ${nom} ouvert directement offre « Voir mes cours »`, async ({ page }) => {
     await page.goto(`/cours/${id}`)
 
     await expect(page.getByRole('alert').filter({ hasText: 'Cours indisponible' })).toBeVisible(
@@ -151,20 +148,20 @@ for (const [nom, id] of [
     )
     await expect(page.getByRole('link', { name: 'Retour à mes devoirs' })).toHaveCount(0)
 
-    await page.getByRole('link', { name: /Voir les cours du prof/ }).click()
+    await page.getByRole('link', { name: /Voir mes cours/ }).click()
 
     await expect(page).toHaveURL('/ma-classe/cours', COMPILATION)
     await expect(page.getByText(TITRE_C001)).toBeVisible()
   })
 }
 
-test('C2 : le fil d’un cours indisponible garde le lien « Cours du prof » (desktop)', async ({
+test('C2 : le fil d’un cours indisponible garde le lien « Mes cours » (desktop)', async ({
   page,
 }, testInfo) => {
   test.skip(testInfo.project.name === 'mobile', 'le fil se replie sur mobile')
   await page.goto(`/cours/${COURS_INCONNU}`)
 
-  await expect(filDAriane(page).getByRole('link', { name: 'Cours du prof' })).toHaveAttribute(
+  await expect(filDAriane(page).getByRole('link', { name: 'Mes cours' })).toHaveAttribute(
     'href',
     '/ma-classe/cours',
     COMPILATION

@@ -5,7 +5,7 @@ import { getCatalogue, getCoursVisibles, type CoursVisible } from '@/lib/api'
 
 export const dynamic = 'force-dynamic'
 
-export default async function CoursDuProfPage() {
+export default async function MesCoursPage() {
   const cookieStore = await cookies()
   const [catalogue, cours] = await Promise.all([
     getCatalogue().catch(() => []),
