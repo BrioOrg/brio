@@ -93,6 +93,21 @@ describe('teacher exercise library', () => {
     ])
   })
 
+  it('identifies a future teacher subject by its actual code and fetches only that subject', async () => {
+    render(
+      <ClassExerciseLibrary
+        cours={[...courses, course('spanish-a', 'Vocabulaire espagnol', 'espagnol')]}
+        catalogue={catalogue}
+      />
+    )
+    expect(screen.getByRole('button', { name: 'espagnol', exact: true })).toBeVisible()
+    expect(mocks.list).not.toHaveBeenCalled()
+    await userEvent.click(screen.getByRole('button', { name: 'espagnol', exact: true }))
+    expect(await screen.findByRole('link', { name: 'Exercice spanish-a' })).toBeVisible()
+    expect(screen.queryByRole('region', { name: 'Calcul littéral' })).not.toBeInTheDocument()
+    expect(mocks.list.mock.calls.map(([lesson]) => lesson)).toEqual([{ coursId: 'spanish-a' }])
+  })
+
   it('clears the previous subject and aborts its request on class change', async () => {
     const view = render(<ClassExerciseLibrary cours={courses} catalogue={catalogue} />)
     await userEvent.click(screen.getByRole('button', { name: 'Mathématiques' }))

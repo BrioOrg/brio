@@ -39,5 +39,9 @@ n’est déduite d’un titre et aucun indicateur de progression n’est invent�
 
 ## Validation
 
-Les résultats des contrôles et les limites sont consignés dans la PR liée à #498. Les originaux
+Validation locale : build de production réussi, 803 tests backend, 108 tests ciblés web,
+puis 10 tests de bibliothèques après le cas des matières futures. Les parcours comptent
+35 réussites et un cas mobile préexistant ignoré, dont six contrôles à 360/768/1280 px dans
+les deux thèmes. Les jetons, contrastes, contrats réels et budgets de clics passent.
+Les résultats détaillés et les limites sont consignés dans la PR #499. Les originaux
 `docs/design/visuels/` et les jetons ne sont pas modifiés.

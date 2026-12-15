@@ -24,10 +24,12 @@ export function listCatalogueExercises(niveau: string, matiere: string, cookie: 
 }
 
 export function exerciseSubjectLabel(code: string, catalogue: Catalogue) {
-  return (
-    catalogue.flatMap((level) => level.matieres).find((subject) => subject.matiereCode === code)
-      ?.matiereLibelle ?? styleMatiere(code).label
-  )
+  const catalogueLabel = catalogue
+    .flatMap((level) => level.matieres)
+    .find((subject) => subject.matiereCode === code)?.matiereLibelle
+  if (catalogueLabel) return catalogueLabel
+  const knownLabel = styleMatiere(code).label
+  return knownLabel === 'Matière non précisée' ? code : knownLabel
 }
 
 export function catalogueExercisesHref(matiere: string, niveau: string) {
