@@ -11,7 +11,7 @@ import type { Catalogue } from '@/lib/api'
 // `cheminsChapitres`.
 
 /** The fields of a homework that say what it points to. */
-type SourceDevoir = { id: string; sourceType: string; sourceRef: string }
+type SourceDevoir = { id: string; sourceType: string; sourceRef?: string | null }
 
 /** A chapter homework only knows its slug: its URL comes from the catalogue (slug → path). */
 export function cheminsChapitres(catalogue: Catalogue): Record<string, string> {
@@ -26,17 +26,20 @@ export function cheminsChapitres(catalogue: Catalogue): Record<string, string> {
 
 /**
  * The page a homework opens, carrying its id so the page can show the homework banner. `null`
- * when it cannot be told: a chapter missing from the catalogue, or an unknown source type.
+ * when it cannot be told: a free instruction (no target, ADR 0056), a chapter missing from the
+ * catalogue, or an unknown source type.
  */
 export function lienDevoir(d: SourceDevoir, chemins: Record<string, string>): string | null {
+  const ref = d.sourceRef
+  if (!ref) return null
   if (d.sourceType === 'redige') {
-    return `/exercices-rediges/${encodeURIComponent(d.sourceRef)}?devoir=${encodeURIComponent(d.id)}`
+    return `/exercices-rediges/${encodeURIComponent(ref)}?devoir=${encodeURIComponent(d.id)}`
   }
   if (['cours', 'papier', 'exercice'].includes(d.sourceType)) {
-    return `/cours/${encodeURIComponent(d.sourceRef)}?devoir=${encodeURIComponent(d.id)}`
+    return `/cours/${encodeURIComponent(ref)}?devoir=${encodeURIComponent(d.id)}`
   }
-  if (d.sourceType === 'chapitre' && Object.hasOwn(chemins, d.sourceRef)) {
-    return `${chemins[d.sourceRef]}?devoir=${encodeURIComponent(d.id)}`
+  if (d.sourceType === 'chapitre' && Object.hasOwn(chemins, ref)) {
+    return `${chemins[ref]}?devoir=${encodeURIComponent(d.id)}`
   }
   return null
 }

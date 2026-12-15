@@ -27,6 +27,7 @@
  *   POST /api/cours/{id}/sections/{s}/lu          204/400/401/403/404, as CoursController (ADR 0050)
  *   GET  /api/progression/cours/{id}              a gauge for E2E_SESSION_COURS_EN_COURS on c001, else 204
  *   GET  /api/devoirs, /api/cours                 the test student's homework and courses (courses newest first)
+ *   PUT|DELETE /api/devoirs/{id}/coche           a 3e C student ticks a direct assignment: 204, else 404
  *   GET  /api/cours/{id}                          a published teacher course, as CoursController
  *                                                 serves it: 401 without a session, 400 for an id
  *                                                 UUID.fromString rejects (GlobalExceptionHandler's
@@ -398,11 +399,13 @@ const DEVOIRS = [
     classeId: CLASSE.id,
     titre: 'Réviser Pythagore',
     enseignant: 'M. Dubois',
+    sectionCles: [],
     sourceType: 'chapitre',
     sourceRef: 'theoreme-de-pythagore',
     echeanceAt: '2026-10-20T16:00:00Z',
     nombreExercices: 2,
     statutRendu: 'non_commence',
+    fait: false,
     corrige: false,
   },
   {
@@ -410,11 +413,14 @@ const DEVOIRS = [
     classeId: CLASSE.id,
     titre: 'Lire le cours sur les aires',
     enseignant: 'M. Dubois',
+    nature: 'exercice',
+    sectionCles: [],
     sourceType: 'cours',
     sourceRef: COURS_INCONNU_ID,
     echeanceAt: '2026-11-05T16:00:00Z',
     nombreExercices: 1,
     statutRendu: 'non_commence',
+    fait: false,
     corrige: false,
   },
   {
@@ -422,11 +428,14 @@ const DEVOIRS = [
     classeId: CLASSE.id,
     titre: 'Lire le cours sur les relatifs',
     enseignant: 'M. Dubois',
+    nature: 'exercice',
+    sectionCles: [],
     sourceType: 'cours',
     sourceRef: COURS_HORS_PORTEE.id,
     echeanceAt: '2026-10-24T16:00:00Z',
     nombreExercices: 1,
     statutRendu: 'non_commence',
+    fait: false,
     corrige: false,
   },
   {
@@ -434,11 +443,14 @@ const DEVOIRS = [
     classeId: CLASSE.id,
     titre: 'Relire le cours sur les fractions',
     enseignant: 'M. Dubois',
+    nature: 'exercice',
+    sectionCles: [],
     sourceType: 'cours',
     sourceRef: COURS[0].id,
     echeanceAt: '2026-10-19T16:00:00Z',
     nombreExercices: 2,
     statutRendu: 'non_commence',
+    fait: false,
     corrige: false,
   },
 ]
@@ -1501,18 +1513,26 @@ const subjectPreferences = new Map()
 const directAssignments = new Map()
 function directView(item, student) {
   const { id, classeId, titre, consigne, sourceType, sourceRef, echeanceAt, ouvreAt } = item
+  // Like DevoirExerciceService: a written or paper exercise is work to hand in (ADR 0056 §1).
+  const nature = sourceType === 'exercice' ? 'exercice' : 'rendu'
+  const rendu = item.done.has(student)
+  const coche = item.coches.has(student)
   return {
     id,
     classeId,
     titre,
     consigne,
+    nature,
+    sectionCles: [],
     sourceType,
     sourceRef,
     echeanceAt,
     ouvreAt,
     nombreExercices: 1,
     statut: 'publie',
-    statutRendu: item.done.has(student) ? 'rendu' : 'non_commence',
+    statutRendu: rendu ? 'rendu' : 'non_commence',
+    fait: rendu || coche,
+    ...(rendu ? { faitPar: 'auto' } : coche ? { faitPar: 'coche' } : {}),
     corrige: false,
   }
 }
@@ -1553,6 +1573,7 @@ async function directHomework(req, res, pathname, searchParams) {
       sourceType,
       ouvreAt: new Date().toISOString(),
       done: new Set(),
+      coches: new Set(),
     })
     return send(res, 201, { id })
   }
@@ -1572,23 +1593,35 @@ async function directHomework(req, res, pathname, searchParams) {
     const item = directAssignments.get(dashboard[1])
     if (!item || item.owner !== owner) return send(res, 404)
     const roster = item.classeId === PROF_CLASSE.id ? [PROF_INSCRIT] : Object.values(ELEVES_3EC)
-    const eleves = roster.map(({ compteId, nomAffiche }) => ({
-      eleveId: compteId,
-      nomAffiche,
-      statut: directView(item, compteId).statutRendu,
-    }))
+    const travaux =
+      item.sourceType === 'redige'
+        ? roster
+            .filter(({ compteId }) => item.done.has(compteId))
+            .map(({ compteId, nomAffiche }) => ({
+              eleveId: compteId,
+              nomAffiche,
+              nombreCopies: 0,
+              corrige: false,
+            }))
+            .sort((a, b) => a.nomAffiche.localeCompare(b.nomAffiche))
+        : []
+    const view = directView(item)
     return send(res, 200, {
       devoirId: item.id,
       titre: item.titre,
+      nature: view.nature,
       echeanceAt: item.echeanceAt,
-      total: eleves.length,
-      nbRendu: item.done.size,
-      nbEnCours: 0,
-      nbNonCommence: eleves.length - item.done.size,
-      eleves,
-      parCompetence: [],
-      exerciceRevueId: item.block.modeCorrection === 'enseignant' ? item.sourceRef : null,
+      travaux,
+      ...(item.block.modeCorrection === 'enseignant' ? { exerciceRevueId: item.sourceRef } : {}),
     })
+  }
+  const coche = pathname.match(/^\/api\/devoirs\/([^/]+)\/coche$/)
+  if (coche && (req.method === 'PUT' || req.method === 'DELETE')) {
+    const item = directAssignments.get(coche[1])
+    if (!student || item?.classeId !== PROF_CLASSE_3EC.id) return send(res, 404)
+    if (req.method === 'PUT') item.coches.add(student)
+    else item.coches.delete(student)
+    return send(res, 204)
   }
   const paper = pathname.match(/^\/api\/devoirs\/([^/]+)\/auto-evaluation$/)
   if (paper && req.method === 'POST') {
@@ -2032,7 +2065,11 @@ const server = createServer(async (req, res) => {
     return moderationAdmin(req, res, pathname)
   }
 
-  if (pathname.startsWith('/api/prof/devoirs') || pathname.endsWith('/auto-evaluation'))
+  if (
+    pathname.startsWith('/api/prof/devoirs') ||
+    pathname.endsWith('/auto-evaluation') ||
+    pathname.endsWith('/coche')
+  )
     return directHomework(req, res, pathname, searchParams)
   if (req.method === 'GET' && pathname === '/api/devoirs' && eleve3eC(req)) {
     return send(

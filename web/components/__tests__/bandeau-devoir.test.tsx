@@ -19,6 +19,8 @@ const devoir: DevoirEleveVue = {
   echeanceAt: '2026-10-03T10:00:00Z',
   nombreExercices: 1,
   statutRendu: 'non_commence',
+  sectionCles: [],
+  fait: false,
   corrige: false,
 }
 

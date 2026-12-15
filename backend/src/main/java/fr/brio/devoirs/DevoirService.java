@@ -1,12 +1,10 @@
 package fr.brio.devoirs;
 
-import fr.brio.devoirs.TableauDeBordDevoir.LigneEleve;
+import fr.brio.devoirs.TableauDeBordDevoir.TravailDepose;
 import fr.brio.devoirs.domain.DerivationRendu;
 import fr.brio.devoirs.domain.Devoir;
 import fr.brio.devoirs.domain.Rendu;
-import fr.brio.devoirs.domain.RenduExercice;
 import fr.brio.devoirs.domain.RenduPiece;
-import fr.brio.devoirs.domain.TableauDeBord;
 import fr.brio.devoirs.infrastructure.RenduPieceRepository;
 import fr.brio.devoirs.infrastructure.StockageCopies;
 import java.awt.image.BufferedImage;
@@ -15,19 +13,18 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.math.BigDecimal;
 import javax.imageio.ImageIO;
-import fr.brio.devoirs.domain.TableauDeBord.ReussiteCompetence;
-import fr.brio.devoirs.domain.TableauDeBord.ScoreCompetence;
+import fr.brio.devoirs.infrastructure.CocheRepository;
 import fr.brio.devoirs.infrastructure.DevoirRepository;
-import fr.brio.devoirs.infrastructure.RenduExerciceRepository;
 import fr.brio.devoirs.infrastructure.RenduRepository;
 import fr.brio.identite.api.EnseignantContexteQuery;
 import fr.brio.identite.api.InscriptionInfo;
 import fr.brio.identite.api.InscriptionsQuery;
+import java.time.Instant;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
-import java.util.Objects;
 import java.util.Optional;
-import java.util.OptionalDouble;
 import java.util.Set;
 import java.util.UUID;
 import java.util.function.Function;
@@ -36,16 +33,17 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Cœur métier des devoirs (F4, ADR 0020). Un enseignant crée un devoir pour une de ses classes ;
- * un élève voit ses devoirs et le statut de son rendu (dérivé de ses soumissions). Les autres
- * modules ne sont atteints que par leurs ports {@code api}, par identifiant.
+ * Cœur métier des devoirs (F4, ADR 0020, ADR 0056). Un élève voit ses devoirs, ce qui est fait
+ * (dérivé par Brio, ou coché par lui), et peut cocher ; l'enseignant voit les travaux déposés et les
+ * corrige. La création est dans {@link CreationDevoirService}. Les autres modules ne sont atteints
+ * que par leurs ports {@code api}, par identifiant.
  */
 @Service
 public class DevoirService {
 
     private final DevoirRepository devoirs;
     private final RenduRepository rendus;
-    private final RenduExerciceRepository renduExercices;
+    private final CocheRepository coches;
     private final EnseignantContexteQuery enseignantContexte;
     private final InscriptionsQuery inscriptions;
     private final RenduPieceRepository renduPieces;
@@ -54,42 +52,25 @@ public class DevoirService {
     DevoirService(
             DevoirRepository devoirs,
             RenduRepository rendus,
-            RenduExerciceRepository renduExercices,
+            CocheRepository coches,
             EnseignantContexteQuery enseignantContexte,
             InscriptionsQuery inscriptions,
             RenduPieceRepository renduPieces,
             StockageCopies stockage) {
         this.devoirs = devoirs;
         this.rendus = rendus;
-        this.renduExercices = renduExercices;
+        this.coches = coches;
         this.enseignantContexte = enseignantContexte;
         this.inscriptions = inscriptions;
         this.renduPieces = renduPieces;
         this.stockage = stockage;
     }
 
-    /** Crée un devoir. Refuse si l'auteur n'est pas l'enseignant de la classe visée. */
-    @Transactional
-    public UUID creerDevoir(UUID auteurId, NouveauDevoir nouveau) {
-        if (!enseignantContexte.classesEnseignees(auteurId).contains(nouveau.classeId())) {
-            throw new PasEnseignantDeLaClasseException(nouveau.classeId());
-        }
-        Devoir devoir =
-                new Devoir(
-                        nouveau.classeId(),
-                        auteurId,
-                        nouveau.titre(),
-                        nouveau.consigne(),
-                        nouveau.sourceType(),
-                        nouveau.sourceRef(),
-                        nouveau.sourceVersion(),
-                        nouveau.exerciceIds(),
-                        nouveau.ouvreAt(),
-                        nouveau.echeanceAt());
-        return devoirs.save(devoir).getId();
-    }
-
-    /** Les devoirs publiés des classes de l'élève, avec le statut de son rendu pour chacun. */
+    /**
+     * Les devoirs publiés des classes de l'élève, avec le statut de son rendu et ce qui est fait.
+     * Brio dérive « fait » quand il le peut (jamais pour une consigne) ; sinon la coche de l'élève
+     * compte (ADR 0056 §2).
+     */
     @Transactional(readOnly = true)
     public List<DevoirEleveVue> listerPourEleve(UUID eleveId) {
         Set<UUID> classes = inscriptions.classesDeLEleve(eleveId);
@@ -102,6 +83,7 @@ public class DevoirService {
                         .findByEleveIdAndDevoirIdIn(eleveId, liste.stream().map(Devoir::getId).toList())
                         .stream()
                         .collect(Collectors.toMap(Rendu::getDevoirId, Function.identity()));
+        Set<UUID> cochees = coches.cochesDe(eleveId, liste.stream().map(Devoir::getId).toList());
         Map<UUID, String> noms =
                 enseignantContexte.nomsDesEnseignants(
                         liste.stream().map(Devoir::getAuteurId).collect(Collectors.toSet()));
@@ -109,22 +91,56 @@ public class DevoirService {
                 .map(
                         d -> {
                             Optional<Rendu> rendu = Optional.ofNullable(rendusParDevoir.get(d.getId()));
+                            String statut = rendu.map(Rendu::getStatut).orElse(DerivationRendu.NON_COMMENCE);
+                            String faitPar = faitPar(d, statut, cochees.contains(d.getId()));
                             return new DevoirEleveVue(
                                     d.getId(),
                                     d.getClasseId(),
                                     d.getTitre(),
                                     d.getConsigne(),
                                     noms.get(d.getAuteurId()),
+                                    d.getNature(),
+                                    d.getSectionCles(),
                                     d.getSourceType(),
                                     d.getSourceRef(),
                                     d.getEcheanceAt(),
                                     d.nombreExercices(),
-                                    rendu.map(Rendu::getStatut).orElse(DerivationRendu.NON_COMMENCE),
+                                    statut,
+                                    faitPar != null,
+                                    faitPar,
                                     rendu.map(r -> r.getCorrigeAt() != null).orElse(false),
                                     rendu.map(Rendu::getNote).orElse(null),
                                     rendu.map(Rendu::getAppreciation).orElse(null));
                         })
                 .toList();
+    }
+
+    /** {@code auto} si Brio l'a dérivé, {@code coche} si l'élève l'a coché, nul sinon. */
+    static String faitPar(Devoir d, String statutRendu, boolean coche) {
+        if (!Devoir.CONSIGNE.equals(d.getNature()) && DerivationRendu.RENDU.equals(statutRendu)) {
+            return DevoirEleveVue.FAIT_AUTO;
+        }
+        return coche ? DevoirEleveVue.FAIT_COCHE : null;
+    }
+
+    /** L'élève coche un devoir de sa classe, pour s'organiser. Rien n'en est montré à l'enseignant. */
+    @Transactional
+    public void cocher(UUID eleveId, UUID devoirId) {
+        coches.cocher(devoirPourEleve(eleveId, devoirId).getId(), eleveId);
+    }
+
+    /** L'élève retire sa coche. Un devoir que Brio a dérivé fait reste fait. */
+    @Transactional
+    public void decocher(UUID eleveId, UUID devoirId) {
+        coches.decocher(devoirPourEleve(eleveId, devoirId).getId(), eleveId);
+    }
+
+    /** Un devoir publié d'une classe de l'élève ; sinon introuvable, sans dire s'il existe. */
+    private Devoir devoirPourEleve(UUID eleveId, UUID devoirId) {
+        return devoirs.findById(devoirId)
+                .filter(d -> "publie".equals(d.getStatut()))
+                .filter(d -> inscriptions.classesDeLEleve(eleveId).contains(d.getClasseId()))
+                .orElseThrow(() -> new DevoirNotFoundException(devoirId));
     }
 
     /** Les devoirs d'une classe (vue enseignant). Refuse si le demandeur n'est pas l'enseignant. */
@@ -139,6 +155,7 @@ public class DevoirService {
                                 new DevoirClasseVue(
                                         d.getId(),
                                         d.getTitre(),
+                                        d.getNature(),
                                         d.getOuvreAt(),
                                         d.getEcheanceAt(),
                                         d.getStatut(),
@@ -147,9 +164,9 @@ public class DevoirService {
     }
 
     /**
-     * Le tableau de bord d'un devoir pour son enseignant : le roster complet de la classe (y compris
-     * les élèves « pas commencé »), les compteurs, et la réussite par compétence. Refuse si le
-     * demandeur n'est pas l'enseignant de la classe.
+     * Le suivi d'un devoir pour son enseignant (ADR 0056 §3) : les travaux déposés (copies, exercice
+     * rédigé rendu) et leur correction. Ni statut ni score par élève. Refuse si le demandeur n'est pas
+     * l'enseignant de la classe.
      */
     @Transactional(readOnly = true)
     public TableauDeBordDevoir tableauDeBord(UUID devoirId, UUID demandeurId) {
@@ -158,60 +175,38 @@ public class DevoirService {
         if (!enseignantContexte.classesEnseignees(demandeurId).contains(devoir.getClasseId())) {
             throw new PasEnseignantDeLaClasseException(devoir.getClasseId());
         }
+        Map<UUID, String> noms =
+                inscriptions.elevesDeLaClasse(devoir.getClasseId()).stream()
+                        .collect(Collectors.toMap(InscriptionInfo::compteId, InscriptionInfo::nomAffiche, (a, b) -> a));
+        boolean redige = "redige".equals(devoir.getSourceType());
 
-        List<InscriptionInfo> roster = inscriptions.elevesDeLaClasse(devoir.getClasseId());
-        List<Rendu> rendusDevoir = rendus.findByDevoirId(devoirId);
-        Map<UUID, Rendu> parEleve =
-                rendusDevoir.stream().collect(Collectors.toMap(Rendu::getEleveId, r -> r));
-
-        List<LigneEleve> lignes =
-                roster.stream()
-                        .map(
-                                i -> {
-                                    Rendu r = parEleve.get(i.compteId());
-                                    String statut = r != null ? r.getStatut() : DerivationRendu.NON_COMMENCE;
-                                    Double score = r != null ? r.getScore() : null;
-                                    return new LigneEleve(i.compteId(), i.nomAffiche(), statut, score);
-                                })
-                        .toList();
-
-        int total = lignes.size();
-        int nbRendu = (int) lignes.stream().filter(l -> DerivationRendu.RENDU.equals(l.statut())).count();
-        int nbEnCours =
-                (int) lignes.stream().filter(l -> DerivationRendu.EN_COURS.equals(l.statut())).count();
-        int nbNonCommence = total - nbRendu - nbEnCours;
-        OptionalDouble moyenneOpt =
-                lignes.stream()
-                        .map(LigneEleve::score)
-                        .filter(Objects::nonNull)
-                        .mapToDouble(Double::doubleValue)
-                        .average();
-        Double moyenne = moyenneOpt.isPresent() ? moyenneOpt.getAsDouble() : null;
-
-        List<UUID> renduIds = rendusDevoir.stream().map(Rendu::getId).toList();
-        List<RenduExercice> faits =
-                renduIds.isEmpty() ? List.of() : renduExercices.findByRenduIdIn(renduIds);
-        List<ScoreCompetence> scores =
-                faits.stream()
-                        .flatMap(
-                                re ->
-                                        re.getCompetencies().stream()
-                                                .map(code -> new ScoreCompetence(code, re.getScore())))
-                        .toList();
-        List<ReussiteCompetence> parCompetence = TableauDeBord.parCompetence(scores);
-
+        List<TravailDepose> travaux = new ArrayList<>();
+        for (Rendu r : rendus.findByDevoirId(devoirId)) {
+            String nom = noms.get(r.getEleveId());
+            if (nom == null) {
+                continue; // élève parti de la classe : son travail n'est plus suivi ici
+            }
+            List<RenduPiece> copies = renduPieces.findByRenduIdOrderByOrdreAsc(r.getId());
+            boolean redigeRendu = redige && DerivationRendu.RENDU.equals(r.getStatut());
+            boolean corrige = r.getCorrigeAt() != null;
+            if (copies.isEmpty() && !redigeRendu && !corrige) {
+                continue; // rien de déposé : l'enseignant n'a pas à savoir où en est l'élève
+            }
+            Instant deposeAt = copies.stream()
+                    .map(RenduPiece::getUploadedAt)
+                    .max(Comparator.naturalOrder())
+                    .orElse(redigeRendu ? r.getRenduAt() : null);
+            travaux.add(new TravailDepose(r.getEleveId(), nom, copies.size(), deposeAt, corrige,
+                    r.getNote(), r.getAppreciation()));
+        }
+        travaux.sort(Comparator.comparing(TravailDepose::nomAffiche));
         return new TableauDeBordDevoir(
                 devoir.getId(),
                 devoir.getExerciceRevueId(),
                 devoir.getTitre(),
+                devoir.getNature(),
                 devoir.getEcheanceAt(),
-                total,
-                nbRendu,
-                nbEnCours,
-                nbNonCommence,
-                moyenne,
-                lignes,
-                parCompetence);
+                travaux);
     }
 
     /** Le détail d'un devoir. */

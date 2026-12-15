@@ -106,12 +106,14 @@ export function CreerDevoir() {
     setEnvoi(true)
     setErreur(null)
     try {
-      const id = await creerDevoir(apiBaseUrl(), {
-        classeId,
+      // One class and exercises of a course for now: the full form (natures, several classes)
+      // comes with the teacher screens (ADR 0056 §4).
+      const [id] = await creerDevoir(apiBaseUrl(), {
+        classeIds: [classeId],
         titre: titre.trim(),
         consigne: consigne.trim() || undefined,
-        sourceType: 'cours',
-        sourceRef: coursId,
+        nature: 'exercice',
+        coursId,
         exerciceIds: exercices.filter((e) => choisis.has(e.id)).map((e) => e.id),
         ouvreAt: new Date(ouvreAt).toISOString(),
         echeanceAt: new Date(echeanceAt).toISOString(),

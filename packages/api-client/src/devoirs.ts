@@ -12,14 +12,24 @@ import { signalerSessionExpiree } from './session-expiree.js'
  * chiffres réels — jamais de valeur fabriquée. Toutes les requêtes portent le cookie de session
  * (`credentials: 'include'`) ; la création prime et renvoie le token CSRF, comme le reste.
  *
+ * Un devoir est une seule tâche, d'une nature donnée (ADR 0056) : `exercice`, `lecture`, `rendu`
+ * ou `consigne`. « Fait » est dérivé par le serveur quand il le peut, sinon c'est la coche privée
+ * de l'élève, que l'enseignant ne voit jamais.
+ *
  * Contrats serveur (fr.brio.devoirs.web) :
- *   POST /api/prof/devoirs                        201 -> { id } · 403 pas l'enseignant de la classe
- *   GET  /api/prof/devoirs?classeId=…             200 -> DevoirClasseVue[]
- *   GET  /api/prof/devoirs/{id}/tableau-de-bord   200 -> TableauDeBordDevoir · 404 · 403
- *   GET  /api/devoirs                             200 -> DevoirEleveVue[] · 401 déconnecté
+ *   POST   /api/prof/devoirs                       201 -> { ids } (un par classe) · 400 · 403
+ *   GET    /api/prof/devoirs?classeId=…            200 -> DevoirClasseVue[]
+ *   GET    /api/prof/devoirs/{id}/tableau-de-bord  200 -> TableauDeBordDevoir (travaux déposés) · 404 · 403
+ *   GET    /api/devoirs                            200 -> DevoirEleveVue[] · 401 déconnecté
+ *   PUT    /api/devoirs/{id}/coche                 204 · 404
+ *   DELETE /api/devoirs/{id}/coche                 204 · 404
  */
 
 // --- Réponses validées à la frontière ---
+
+/** La nature d'un devoir (ADR 0056 §1). */
+export const NatureDevoirSchema = z.enum(['exercice', 'lecture', 'rendu', 'consigne'])
+export type NatureDevoir = z.infer<typeof NatureDevoirSchema>
 
 /** Un devoir tel que l'élève connecté le voit (vue « mes devoirs »). */
 export const DevoirEleveVueSchema = z.object({
@@ -28,11 +38,15 @@ export const DevoirEleveVueSchema = z.object({
   titre: z.string(),
   consigne: z.string().nullish(),
   enseignant: z.string().nullish(), // absent quand identite n'a pas de nom pour l'auteur
-  sourceType: z.string(), // 'cours' | 'chapitre' | 'exercice' | 'papier' | 'redige'
-  sourceRef: z.string(), // course id, chapter slug or written instance id
+  nature: NatureDevoirSchema.nullish(), // nulle pour un ancien devoir sur un chapitre
+  sectionCles: z.array(z.string()), // sections visées par une lecture, vide sinon
+  sourceType: z.string(), // 'cours' | 'chapitre' | 'exercice' | 'papier' | 'redige' | 'aucune'
+  sourceRef: z.string().nullish(), // course id, chapter slug or written instance id; null for a consigne
   echeanceAt: z.string(),
   nombreExercices: z.number(),
   statutRendu: z.string(), // 'non_commence' | 'en_cours' | 'rendu'
+  fait: z.boolean(),
+  faitPar: z.enum(['auto', 'coche']).nullish(), // auto : dérivé par Brio ; coche : coché par l'élève
   corrige: z.boolean(),
   note: z.number().nullish(),
   appreciation: z.string().nullish(),
@@ -43,6 +57,7 @@ export type DevoirEleveVue = z.infer<typeof DevoirEleveVueSchema>
 export const DevoirClasseVueSchema = z.object({
   id: z.string(),
   titre: z.string(),
+  nature: NatureDevoirSchema.nullish(),
   ouvreAt: z.string(),
   echeanceAt: z.string(),
   statut: z.string(),
@@ -50,51 +65,50 @@ export const DevoirClasseVueSchema = z.object({
 })
 export type DevoirClasseVue = z.infer<typeof DevoirClasseVueSchema>
 
-/** Une ligne élève du tableau de bord (statut + score dérivés). */
-export const LigneEleveSchema = z.object({
+/** Un travail déposé par un élève (copies, exercice rédigé rendu) et sa correction. */
+export const TravailDeposeSchema = z.object({
   eleveId: z.string(),
   nomAffiche: z.string(),
-  statut: z.string(), // 'non_commence' | 'en_cours' | 'rendu'
-  score: z.number().nullish(),
+  nombreCopies: z.number(),
+  deposeAt: z.string().nullish(),
+  corrige: z.boolean(),
+  note: z.number().nullish(),
+  appreciation: z.string().nullish(),
 })
-export type LigneEleve = z.infer<typeof LigneEleveSchema>
+export type TravailDepose = z.infer<typeof TravailDeposeSchema>
 
-/** La réussite agrégée sur une compétence, tous élèves confondus. */
-export const ReussiteCompetenceSchema = z.object({
-  code: z.string(),
-  tauxReussite: z.number(),
-  nombreReponses: z.number(),
-})
-export type ReussiteCompetence = z.infer<typeof ReussiteCompetenceSchema>
-
-/** Le tableau de bord d'un devoir (compteurs + par élève + par compétence). */
+/**
+ * Le suivi d'un devoir pour son enseignant (ADR 0056 §3) : les travaux déposés et leur correction.
+ * Ni statut ni score par élève : l'enseignant vérifie en classe.
+ */
 export const TableauDeBordDevoirSchema = z.object({
   devoirId: z.string(),
   exerciceRevueId: z.string().uuid().nullish(),
   titre: z.string(),
+  nature: NatureDevoirSchema.nullish(),
   echeanceAt: z.string(),
-  total: z.number(),
-  nbRendu: z.number(),
-  nbEnCours: z.number(),
-  nbNonCommence: z.number(),
-  moyenne: z.number().nullish(),
-  eleves: z.array(LigneEleveSchema),
-  parCompetence: z.array(ReussiteCompetenceSchema),
+  travaux: z.array(TravailDeposeSchema),
 })
 export type TableauDeBordDevoir = z.infer<typeof TableauDeBordDevoirSchema>
 
 // --- Entrée de création ---
 
-/** Ce que porte la création d'un devoir. Dates en ISO 8601. */
+/**
+ * Ce que porte la création d'un devoir, pour une ou plusieurs classes (un devoir par classe). La
+ * cible dépend de la nature : `exercice` → `coursId` + `exerciceIds`, ou `exerciceBibliothequeId` ;
+ * `lecture` → `coursId` (+ `sectionCles`, vide pour tout le cours) ; `rendu` →
+ * `exerciceBibliothequeId` ; `consigne` → rien. Dates en ISO 8601 ; `ouvreAt` absent vaut maintenant.
+ */
 export type CreerDevoirInput = {
-  classeId: string
+  classeIds: string[]
   titre: string
   consigne?: string
-  sourceType: 'cours' | 'chapitre'
-  sourceRef: string
-  sourceVersion?: number
-  exerciceIds: string[]
-  ouvreAt: string
+  nature: NatureDevoir
+  coursId?: string
+  exerciceIds?: string[]
+  sectionCles?: string[]
+  exerciceBibliothequeId?: string
+  ouvreAt?: string
   echeanceAt: string
 }
 
@@ -113,19 +127,40 @@ function devoirError(status: number, fallback: string): CoursApiError {
 }
 
 const CreationSchema = z.object({ id: z.string() })
+const CreationsSchema = z.object({ ids: z.array(z.string()) })
+const ErreurSchema = z.object({ error: z.string() })
 
-/** Crée un devoir et renvoie son id. L'auteur et l'établissement sont dérivés côté serveur. */
-export async function creerDevoir(baseUrl: string, input: CreerDevoirInput): Promise<string> {
-  return postDevoir(baseUrl, '/api/prof/devoirs', input)
+/**
+ * Crée le devoir dans chaque classe et renvoie les ids, dans l'ordre des classes. L'auteur est
+ * dérivé côté serveur. Un refus 400 porte un message prêt à afficher.
+ */
+export async function creerDevoir(baseUrl: string, input: CreerDevoirInput): Promise<string[]> {
+  const res = await envoyer(baseUrl, '/api/prof/devoirs', input)
+  if (res.status === 400) {
+    const corps = ErreurSchema.safeParse(await res.json().catch(() => null))
+    throw new CoursApiError(400, corps.success ? corps.data.error : 'Ce devoir est incomplet.')
+  }
+  if (!res.ok) throw devoirError(res.status, 'Impossible de créer le devoir.')
+  return CreationsSchema.parse(await res.json()).ids
 }
 
 export function assignerExercice(
   baseUrl: string,
-  input: Pick<CreerDevoirInput, 'classeId' | 'titre' | 'consigne' | 'echeanceAt'> & {
+  input: { classeId: string; titre: string; consigne?: string; echeanceAt: string } & {
     exerciceId: string
   }
 ): Promise<string> {
   return postDevoir(baseUrl, '/api/prof/devoirs/exercice', input)
+}
+
+/** L'élève coche (ou décoche) un de ses devoirs. Coche privée : l'enseignant ne la voit jamais. */
+export async function cocherDevoir(baseUrl: string, id: string, coche: boolean): Promise<void> {
+  const res = await fetch(`${baseUrl}/api/devoirs/${encodeURIComponent(id)}/coche`, {
+    method: coche ? 'PUT' : 'DELETE',
+    credentials: 'include',
+    headers: csrfHeaders(await ensureCsrfToken(baseUrl)),
+  })
+  if (!res.ok) throw devoirError(res.status, 'Impossible d’enregistrer ta coche.')
 }
 
 export async function terminerSurPapier(baseUrl: string, id: string): Promise<void> {
@@ -137,17 +172,21 @@ export async function terminerSurPapier(baseUrl: string, id: string): Promise<vo
   if (!res.ok) throw devoirError(res.status, 'Impossible de rendre ce devoir.')
 }
 
-async function postDevoir(baseUrl: string, path: string, input: object): Promise<string> {
+async function envoyer(baseUrl: string, path: string, input: object): Promise<Response> {
   const headers = {
     'Content-Type': 'application/json',
     ...csrfHeaders(await ensureCsrfToken(baseUrl)),
   }
-  const res = await fetch(`${baseUrl}${path}`, {
+  return fetch(`${baseUrl}${path}`, {
     method: 'POST',
     credentials: 'include',
     headers,
     body: JSON.stringify(input),
   })
+}
+
+async function postDevoir(baseUrl: string, path: string, input: object): Promise<string> {
+  const res = await envoyer(baseUrl, path, input)
   if (!res.ok) throw devoirError(res.status, 'Impossible de créer le devoir.')
   return CreationSchema.parse(await res.json()).id
 }
@@ -164,7 +203,7 @@ export async function listerDevoirsClasse(
   return z.array(DevoirClasseVueSchema).parse(await res.json())
 }
 
-/** Le tableau de bord d'un devoir (réservé à l'enseignant de la classe). */
+/** Le suivi d'un devoir : travaux déposés et correction (réservé à l'enseignant de la classe). */
 export async function getTableauDeBord(
   baseUrl: string,
   devoirId: string

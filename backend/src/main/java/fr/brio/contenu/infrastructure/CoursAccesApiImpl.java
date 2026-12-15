@@ -8,7 +8,9 @@ import fr.brio.contenu.domain.CoursPortee;
 import fr.brio.identite.api.EnseignantContexteQuery;
 import fr.brio.identite.api.InscriptionsQuery;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 import org.springframework.stereotype.Component;
@@ -72,6 +74,11 @@ class CoursAccesApiImpl implements CoursAccesApi {
                 .forEach(classe -> inscriptionsQuery.elevesDeLaClasse(classe)
                         .forEach(eleve -> eleves.putIfAbsent(eleve.compteId(), eleve.nomAffiche())));
         return Map.copyOf(eleves);
+    }
+
+    @Override
+    public Optional<List<String>> sectionsPubliees(UUID coursId) {
+        return coursLectureService.sectionsPubliees(coursId);
     }
 
     @Override

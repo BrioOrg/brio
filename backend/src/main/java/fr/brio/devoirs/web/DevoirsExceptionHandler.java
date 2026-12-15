@@ -1,6 +1,7 @@
 package fr.brio.devoirs.web;
 
 import fr.brio.devoirs.AccesPieceRefuseException;
+import fr.brio.devoirs.DevoirInvalideException;
 import fr.brio.devoirs.DevoirNotFoundException;
 import fr.brio.devoirs.PasEnseignantDeLaClasseException;
 import fr.brio.devoirs.PieceInvalideException;
@@ -27,6 +28,11 @@ class DevoirsExceptionHandler {
     @ExceptionHandler(PieceNotFoundException.class)
     ResponseEntity<Map<String, String>> handlePieceNotFound(PieceNotFoundException ex) {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of("error", ex.getMessage()));
+    }
+
+    @ExceptionHandler(DevoirInvalideException.class)
+    ResponseEntity<Map<String, String>> handleDevoirInvalide(DevoirInvalideException ex) {
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(Map.of("error", ex.getMessage()));
     }
 
     @ExceptionHandler(PieceInvalideException.class)

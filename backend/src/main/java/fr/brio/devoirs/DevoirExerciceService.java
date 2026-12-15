@@ -48,12 +48,37 @@ public class DevoirExerciceService {
         if (!enseignants.classesEnseignees(auteurId).contains(classeId)) {
             throw new PasEnseignantDeLaClasseException(classeId);
         }
+        return assignerDansClasse(auteurId, classeId, exerciceId, titre, consigne, null, Instant.now(), echeanceAt);
+    }
+
+    /**
+     * Publishes a fresh instance of a library exercise for one class and creates its homework. The
+     * nature follows the exercise: written or on paper is a {@code rendu}, anything else an {@code
+     * exercice} (ADR 0056 §1). {@code natureAttendue}, when given, must match. The caller has checked
+     * that the author teaches the class.
+     */
+    @Transactional
+    UUID assignerDansClasse(
+            UUID auteurId,
+            UUID classeId,
+            UUID exerciceId,
+            String titre,
+            String consigne,
+            String natureAttendue,
+            Instant ouvreAt,
+            Instant echeanceAt) {
         var instance = exercices.publier(auteurId, classeId, exerciceId);
         String source = instance.redige() ? "redige" : instance.papier() ? "papier" : "exercice";
+        String nature = instance.redige() || instance.papier() ? Devoir.RENDU : Devoir.EXERCICE;
+        if (natureAttendue != null && !natureAttendue.equals(nature)) {
+            throw new DevoirInvalideException(Devoir.RENDU.equals(nature)
+                    ? "Cet exercice est un travail à rendre, pas un exercice à faire dans Brio."
+                    : "Cet exercice se fait dans Brio : ce n'est pas un travail à rendre.");
+        }
         UUID ref = instance.redige() ? instance.exerciceId() : instance.coursId();
         Devoir devoir = new Devoir(
-                classeId, auteurId, titre, consigne, source, ref.toString(),
-                1, List.of(instance.exerciceId()), Instant.now(), echeanceAt);
+                classeId, auteurId, titre, consigne, nature, null, source, ref.toString(),
+                1, List.of(instance.exerciceId()), ouvreAt, echeanceAt);
         if (instance.revueEnseignant()) {
             devoir.activerRevue();
         }

@@ -1,5 +1,6 @@
 package fr.brio.devoirs.web;
 
+import fr.brio.devoirs.CreationDevoirService;
 import fr.brio.devoirs.DevoirClasseVue;
 import fr.brio.devoirs.DevoirService;
 import fr.brio.devoirs.NouveauDevoir;
@@ -33,34 +34,41 @@ import org.springframework.web.bind.annotation.RestController;
 class ProfDevoirsController {
 
     private final DevoirService devoirs;
+    private final CreationDevoirService creation;
 
-    ProfDevoirsController(DevoirService devoirs) {
+    ProfDevoirsController(DevoirService devoirs, CreationDevoirService creation) {
         this.devoirs = devoirs;
+        this.creation = creation;
     }
 
     @PostMapping(
             consumes = MediaType.APPLICATION_JSON_VALUE,
             produces = MediaType.APPLICATION_JSON_VALUE)
-    @Operation(summary = "Crée un devoir pour une de ses classes")
-    @ApiResponse(responseCode = "201", description = "Devoir créé")
+    @Operation(
+            summary = "Crée un devoir dans une ou plusieurs de ses classes",
+            description = "Une tâche d'une nature donnée (exercice, lecture, rendu, consigne), un devoir par "
+                    + "classe, en une seule transaction (ADR 0056).")
+    @ApiResponse(responseCode = "201", description = "Devoirs créés, un par classe")
+    @ApiResponse(responseCode = "400", description = "Cible manquante ou incohérente avec la nature")
     @ApiResponse(responseCode = "401", description = "Authentification requise")
-    @ApiResponse(responseCode = "403", description = "Réservé à l'enseignant de la classe")
-    ResponseEntity<Map<String, UUID>> creer(
+    @ApiResponse(responseCode = "403", description = "Réservé à l'enseignant de chaque classe")
+    ResponseEntity<Map<String, List<UUID>>> creer(
             @Valid @RequestBody CreerDevoirRequest req, Authentication auth) {
-        UUID id =
-                devoirs.creerDevoir(
+        List<UUID> ids =
+                creation.creer(
                         UUID.fromString(auth.getName()),
                         new NouveauDevoir(
-                                req.classeId(),
+                                req.classeIds(),
                                 req.titre(),
                                 req.consigne(),
-                                req.sourceType(),
-                                req.sourceRef(),
-                                req.sourceVersion(),
+                                req.nature(),
+                                req.coursId(),
                                 req.exerciceIds(),
+                                req.sectionCles(),
+                                req.exerciceBibliothequeId(),
                                 req.ouvreAt(),
                                 req.echeanceAt()));
-        return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", id));
+        return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("ids", ids));
     }
 
     @GetMapping(produces = MediaType.APPLICATION_JSON_VALUE)
@@ -73,8 +81,8 @@ class ProfDevoirsController {
     }
 
     @GetMapping(value = "/{id}/tableau-de-bord", produces = MediaType.APPLICATION_JSON_VALUE)
-    @Operation(summary = "Le tableau de bord d'un devoir (qui a rendu, réussite par compétence)")
-    @ApiResponse(responseCode = "200", description = "Tableau de bord")
+    @Operation(summary = "Le suivi d'un devoir : les travaux déposés et leur correction")
+    @ApiResponse(responseCode = "200", description = "Travaux déposés")
     @ApiResponse(responseCode = "401", description = "Authentification requise")
     @ApiResponse(responseCode = "403", description = "Réservé à l'enseignant de la classe")
     @ApiResponse(responseCode = "404", description = "Devoir introuvable")
