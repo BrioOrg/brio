@@ -53,6 +53,8 @@ const devoir = (
   echeanceAt: '2026-10-03T18:00:00Z',
   nombreExercices: 1,
   statutRendu: 'non_commence',
+  fait: false,
+  sectionCles: [],
   corrige: false,
   sourceType: 'cours',
   sourceRef: 'x',
@@ -198,6 +200,8 @@ describe('EspaceClasse', () => {
           sourceType: 'cours',
           sourceRef: AUTRE_COURS,
           statutRendu: 'rendu',
+          fait: true,
+          faitPar: 'auto',
         }),
         devoir('d4', 'Cours corrigé', 'c1', {
           sourceType: 'cours',
@@ -221,8 +225,8 @@ describe('EspaceClasse', () => {
         'href',
         '/4e/mathematiques/fractions?devoir=d2'
       )
-      // Terminés: the course stays one click away, as a finished chapter homework's does.
-      expect(screen.getByRole('heading', { name: 'Terminés' })).toBeInTheDocument()
+      // Terminés (folded): the course stays one click away once opened, as a chapter's does.
+      await userEvent.click(screen.getByRole('heading', { name: 'Terminés' }))
       expect(await lien('Cours déjà rendu', 'Ouvrir le cours')).toHaveAttribute(
         'href',
         `/cours/${AUTRE_COURS}?devoir=d3`
