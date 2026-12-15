@@ -11,7 +11,6 @@ import static org.mockito.Mockito.when;
 
 import fr.brio.identite.api.EnseignantContexteQuery;
 import fr.brio.identite.api.InscriptionsQuery;
-import fr.brio.social.api.ReponseUtileValidee;
 import fr.brio.social.domain.Fil;
 import fr.brio.social.domain.Message;
 import fr.brio.social.domain.Signalement;
@@ -26,8 +25,6 @@ import java.util.Set;
 import java.util.UUID;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.mockito.ArgumentCaptor;
-import org.springframework.context.ApplicationEventPublisher;
 
 class EntraideServiceTest {
 
@@ -38,7 +35,6 @@ class EntraideServiceTest {
     private SoumissionVueRepository soumissionsVues;
     private InscriptionsQuery inscriptions;
     private EnseignantContexteQuery enseignants;
-    private ApplicationEventPublisher evenements;
     private EntraideService service;
 
     @BeforeEach
@@ -50,10 +46,9 @@ class EntraideServiceTest {
         soumissionsVues = mock(SoumissionVueRepository.class);
         inscriptions = mock(InscriptionsQuery.class);
         enseignants = mock(EnseignantContexteQuery.class);
-        evenements = mock(ApplicationEventPublisher.class);
         service = new EntraideService(
                 fils, messages, signalements, sanctions, soumissionsVues,
-                inscriptions, enseignants, evenements);
+                inscriptions, enseignants);
     }
 
     // ---- marquer utile -----------------------------------------------------
@@ -69,11 +64,11 @@ class EntraideServiceTest {
 
         assertThatThrownBy(() -> service.marquerUtile(filId, UUID.randomUUID(), autre))
                 .isInstanceOf(AccesEntraideRefuseException.class);
-        verify(evenements, never()).publishEvent(any());
+        verify(fil, never()).resoudre();
     }
 
     @Test
-    void marking_an_answer_useful_rewards_its_author_and_resolves_the_thread() {
+    void marking_an_answer_useful_resolves_the_thread() {
         UUID filId = UUID.randomUUID();
         UUID auteurFil = UUID.randomUUID();
         UUID repondeur = UUID.randomUUID();
@@ -94,10 +89,16 @@ class EntraideServiceTest {
 
         verify(reponse).marquerUtile(any(), any());
         verify(fil).resoudre();
-        ArgumentCaptor<ReponseUtileValidee> capt = ArgumentCaptor.forClass(ReponseUtileValidee.class);
-        verify(evenements).publishEvent(capt.capture());
-        assertThat(capt.getValue().repondeurId()).isEqualTo(repondeur);
-        assertThat(capt.getValue().reponseId()).isEqualTo(messageId);
+    }
+
+    @Test
+    void class_entraide_cannot_announce_a_useful_answer_so_it_earns_no_xp() {
+        // Class entraide belongs to « Ma classe », which earns no XP (ADR 0056 §5). XP for a useful
+        // answer only follows a ReponseUtileValidee event; without a publisher the service cannot
+        // send one. The Communauté (CommunauteService) keeps its own.
+        assertThat(EntraideService.class.getDeclaredConstructors())
+                .allSatisfy(c -> assertThat(c.getParameterTypes())
+                        .doesNotContain(org.springframework.context.ApplicationEventPublisher.class));
     }
 
     @Test
@@ -117,7 +118,7 @@ class EntraideServiceTest {
 
         assertThatThrownBy(() -> service.marquerUtile(filId, messageId, auteurFil))
                 .isInstanceOf(MessageInvalideException.class);
-        verify(evenements, never()).publishEvent(any());
+        verify(sien, never()).marquerUtile(any(), any());
     }
 
     @Test
@@ -139,7 +140,6 @@ class EntraideServiceTest {
         assertThatThrownBy(() -> service.marquerUtile(filId, messageId, auteurFil))
                 .isInstanceOf(MessageInvalideException.class);
         verify(anonymise, never()).marquerUtile(any(), any());
-        verify(evenements, never()).publishEvent(any());
     }
 
     // ---- garde anti-triche -------------------------------------------------

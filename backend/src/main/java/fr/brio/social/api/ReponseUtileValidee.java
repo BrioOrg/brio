@@ -4,7 +4,8 @@ import java.time.Instant;
 import java.util.UUID;
 
 /**
- * Publié quand l'auteur d'un fil d'entraide marque une réponse comme utile.
+ * Publié quand l'auteur d'une question de la Communauté marque une réponse comme utile (ADR 0035).
+ * L'entraide de classe ne le publie plus : « Ma classe » ne rapporte pas d'XP (ADR 0056 §5).
  *
  * <p>Consommé par {@code progression}, qui crédite {@code repondeurId} de 15 XP
  * (source {@code entraide}, motif {@code entraide_utile}, plafond 3/jour), idempotent

@@ -26,8 +26,10 @@ import org.springframework.transaction.annotation.Transactional;
  * {@code progression.web}).
  *
  * <p>Facts are keyed by the editor's stable ids, so a republication that keeps its sections and
- * exercises keeps the gauge. Every fact is an {@code INSERT … ON CONFLICT DO NOTHING}, and XP is
- * awarded once per (student, source key): a replayed or doubled event earns nothing twice.
+ * exercises keeps the gauge. Every fact is an {@code INSERT … ON CONFLICT DO NOTHING}: a replayed or
+ * doubled event records nothing twice. A teacher course earns no XP: « Ma classe » has none
+ * (ADR 0056 §5); XP earned before stays in the journal. Its facts still feed the gauge,
+ * « Reprendre », the streak and mastery.
  * The student's follow-up row is locked first and completion is evaluated under that lock, before
  * any other per-student lock, so the last section and the last exercise landing together still see
  * each other and mark the course done. Locks follow the one order of {@link CompteurXp}.
@@ -35,11 +37,7 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 public class ProgressionCoursService {
 
-    static final String SOURCE_COURS_SECTION = "cours_section";
-    static final String SOURCE_COURS_EXERCICE = "cours_exercice";
-
     private final CoursProgressionRepository cours;
-    private final EvenementXpRepository evenements;
     private final CompteurXp compteur;
 
     ProgressionCoursService(
@@ -48,7 +46,6 @@ public class ProgressionCoursService {
             SoldeRepository soldes,
             SerieRepository series) {
         this.cours = cours;
-        this.evenements = evenements;
         this.compteur = new CompteurXp(evenements, soldes, series);
     }
 
@@ -63,7 +60,7 @@ public class ProgressionCoursService {
         }
     }
 
-    /** Records a section read, re-checks completion and awards its XP (+2, within the daily cap). */
+    /** Records a section read and re-checks completion. No XP (ADR 0056 §5). */
     @Transactional
     public void onSectionCoursLue(SectionCoursLue e) {
         Instant quand = e.survenuLe() != null ? e.survenuLe() : Instant.now();
@@ -71,15 +68,13 @@ public class ProgressionCoursService {
         cours.enregistrerSectionLue(e.eleveId(), e.coursId(), e.sectionId(), quand);
         evaluerCompletion(e.eleveId(), e.coursId(), dejaTermine, quand);
         compteur.enregistrerActivite(e.eleveId(), quand); // a section read is activity too (#95)
-        attribuer(e.eleveId(), SOURCE_COURS_SECTION, e.coursId() + "/" + e.sectionId(),
-                ProgressionService.MOTIF_SECTION, ProgressionService.XP_SECTION, quand);
     }
 
     /**
      * Records a solved course exercise by its stable key and re-checks completion. First of the
-     * three steps of a submission, so the follow-up lock is taken first; the listener then runs
-     * {@link ProgressionService#attribuerPourSoumission} (streak, mastery) and
-     * {@link #attribuerXpReussite} (balance), keeping the one lock order of {@link CompteurXp}.
+     * two steps of a submission, so the follow-up lock is taken first; the listener then runs
+     * {@link ProgressionService#attribuerPourSoumission} (streak, mastery), keeping the one lock
+     * order of {@link CompteurXp}. No XP (ADR 0056 §5).
      */
     @Transactional
     public void enregistrerReussite(SoumissionEnregistree e) {
@@ -90,21 +85,6 @@ public class ProgressionCoursService {
         boolean dejaTermine = suivre(e.eleveId(), e.coursId());
         cours.enregistrerExerciceReussi(e.eleveId(), e.coursId(), e.exerciceCle(), quand);
         evaluerCompletion(e.eleveId(), e.coursId(), dejaTermine, quand);
-    }
-
-    /** Awards a solved course exercise's XP once per stable key, within the daily cap. Last step. */
-    @Transactional
-    public void attribuerXpReussite(SoumissionEnregistree e) {
-        if (!reussiteDeCours(e)
-                // Transition: a solve already rewarded under the per-version UUID key earns nothing more.
-                || evenements.existsByEleveIdAndSourceTypeAndSourceRef(
-                        e.eleveId(), ProgressionService.SOURCE_EXERCICE, e.exerciceId().toString())) {
-            return;
-        }
-        boolean premier = e.premiereTentative();
-        attribuer(e.eleveId(), SOURCE_COURS_EXERCICE, e.coursId() + "/" + e.exerciceCle(),
-                premier ? ProgressionService.MOTIF_1ER_COUP : ProgressionService.MOTIF_APRES_ERREUR,
-                premier ? ProgressionService.XP_1ER_COUP : ProgressionService.XP_APRES_ERREUR, quand(e));
     }
 
     private static boolean reussiteDeCours(SoumissionEnregistree e) {
@@ -175,24 +155,6 @@ public class ProgressionCoursService {
         }
         if (conditionTerminee(structure.get(), cours.faits(eleveId, coursId))) {
             cours.marquerTermine(eleveId, coursId, quand);
-        }
-    }
-
-    /**
-     * XP once per (student, source), within the daily cap; course sections count toward it, unlike
-     * chapter sections (ADR 0050 §5). Like a chapter exercise, a fact recorded on a capped day earns
-     * its XP the next time it is done. The balance is locked before the cap is read, so awards of one
-     * student serialize and cannot overshoot it together.
-     */
-    private void attribuer(UUID eleveId, String sourceType, String sourceRef, String motif, short points,
-                           Instant quand) {
-        compteur.verrouillerSolde(eleveId);
-        if (evenements.existsByEleveIdAndSourceTypeAndSourceRef(eleveId, sourceType, sourceRef)
-                || compteur.plafondAtteint(eleveId, quand)) {
-            return;
-        }
-        if (cours.insererXp(eleveId, sourceType, sourceRef, motif, points, quand)) {
-            compteur.recalculerSolde(eleveId, quand);
         }
     }
 

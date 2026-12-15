@@ -22,7 +22,7 @@ import org.springframework.transaction.support.TransactionTemplate;
 
 /**
  * Rules of teacher-course progression on a real Postgres (ADR 0050 §4-§6): gauge, sticky
- * completion, republication by stable keys, XP without completion bonus, and isolation between
+ * completion, republication by stable keys, no XP (ADR 0056 §5), and isolation between
  * students. Each test uses fresh ids, so no cleanup is needed.
  */
 @SpringBootTest
@@ -162,77 +162,53 @@ class ProgressionCoursIntegrationTest {
         assertThat(compter("cours_sections_lues") + compter("cours_exercices_reussis")).isEqualTo(lignes);
     }
 
-    // ── P6 et XP ──────────────────────────────────────────────────────────────
+    // ── P6 et XP : « Ma classe » ne rapporte pas d'XP (ADR 0056 §5) ────────────
 
     @Test
-    void givenTheSameExerciseSolvedOnTwoVersionsThenItIsOneSolveAndOneAward() {
+    void givenTheSameExerciseSolvedOnTwoVersionsThenItIsOneSolve() {
         cours.enregistrerCours(publie(2, List.of("a"), List.of("e1")));
         soumettre(UUID.randomUUID(), "e1", true); // v1 UUID, tab left open
         soumettre(UUID.randomUUID(), "e1", true); // v2 UUID
 
         assertThat(compter("cours_exercices_reussis")).isEqualTo(1);
-        assertThat(xp("cours_exercice")).isEqualTo(10);
     }
 
     @Test
-    void givenACourseWhenItIsCompletedThenSectionsAndExercisesEarnXpAndThereIsNoBonus() {
+    void givenACourseWhenItIsCompletedThenItIsDoneAndTheStreakMovesButNoXpIsEarned() {
         cours.enregistrerCours(publie(1, List.of("a", "b"), List.of("e1")));
         lire("a");
-        lire("a"); // double signal
         lire("b");
-        soumettre(UUID.randomUUID(), "e1", false); // a miss costs nothing
-        soumettre(UUID.randomUUID(), "e1", true);  // solved after an error: +6
+        soumettre(UUID.randomUUID(), "e1", true);
 
-        assertThat(xp("cours_section")).isEqualTo(4);
-        assertThat(xp("cours_exercice")).isEqualTo(6);
-        assertThat(xpDe(eleve)).as("no completion bonus").isEqualTo(10);
-        assertThat(progression.pour(eleve).xpTotal()).isEqualTo(10);
         assertThat(cours.jauge(eleve, coursId).orElseThrow().termine()).isTrue();
+        assertThat(xpDe(eleve)).as("no XP in « Ma classe »").isZero();
+        assertThat(progression.pour(eleve).xpTotal()).isZero();
+        assertThat(progression.serie(eleve).joursConsecutifs()).as("the streak still counts the work (Q1)")
+                .isEqualTo(1);
     }
 
     @Test
-    void givenTheDailyCapReachedWhenACourseSectionIsReadThenItCountsButEarnsNothing() {
+    void givenCourseXpEarnedBeforeTheChangeWhenTheStudentKeepsWorkingThenItIsKeptAndNothingIsAdded() {
         jdbc.update("""
                 INSERT INTO progression.evenements_xp (id, eleve_id, source_type, source_ref, motif, points, created_at)
-                VALUES (gen_random_uuid(), ?, 'exercice', ?, 'reussi_1er_coup', 200, now())""",
-                eleve, UUID.randomUUID().toString());
-        cours.enregistrerCours(publie(1, List.of("a", "b"), List.of()));
+                VALUES (gen_random_uuid(), ?, 'cours_section', ?, 'section_terminee', 2, now() - interval '3 days')""",
+                eleve, coursId + "/a");
+        cours.enregistrerCours(publie(1, List.of("a", "b"), List.of("e1")));
 
         lire("a");
+        lire("b");
+        soumettre(UUID.randomUUID(), "e1", true);
 
-        assertThat(xp("cours_section")).as("course sections count toward the cap").isZero();
-        assertThat(cours.jauge(eleve, coursId).orElseThrow().sectionsLues()).isEqualTo(1);
-
-        // The next day (the capped award is gone from today's sum), the same section read earns it,
-        // as a chapter exercise solved again would.
-        jdbc.update("UPDATE progression.evenements_xp SET created_at = now() - interval '2 days' "
-                + "WHERE eleve_id = ? AND source_type = 'exercice'", eleve);
-        lire("a");
-        assertThat(xp("cours_section")).isEqualTo(2);
-        lire("a");
-        assertThat(xp("cours_section")).as("still once per section").isEqualTo(2);
-    }
-
-    @Test
-    void givenAnExerciseAlreadyRewardedUnderItsUuidWhenSolvedAgainThenNoSecondAward() {
-        UUID exerciceId = UUID.randomUUID();
-        jdbc.update("""
-                INSERT INTO progression.evenements_xp (id, eleve_id, source_type, source_ref, motif, points, created_at)
-                VALUES (gen_random_uuid(), ?, 'exercice', ?, 'reussi_1er_coup', 10, now())""",
-                eleve, exerciceId.toString());
-        cours.enregistrerCours(publie(1, List.of("a"), List.of("e1")));
-
-        soumettre(exerciceId, "e1", true);
-
+        assertThat(xp("cours_section")).as("earned XP is never taken back").isEqualTo(2);
         assertThat(xp("cours_exercice")).isZero();
-        assertThat(compter("cours_exercices_reussis")).as("the solve still counts in the gauge").isEqualTo(1);
+        assertThat(xpDe(eleve)).isEqualTo(2);
     }
 
     @Test
     void givenACourseSubmissionWhenProgressionAttributesItThenNoUuidKeyedAwardIsMade() {
         tx.executeWithoutResult(s -> progression.attribuerPourSoumission(soumission(UUID.randomUUID(), "e1", true)));
 
-        assertThat(xp("exercice")).as("the per-version UUID key is not used for a course").isZero();
+        assertThat(xp("exercice")).as("a course solve earns nothing under the chapter key either").isZero();
     }
 
     // ── C12 : chacun ses lignes ───────────────────────────────────────────────
@@ -270,13 +246,12 @@ class ProgressionCoursIntegrationTest {
         cours.onSectionCoursLue(new SectionCoursLue(eleve, coursId, section, Instant.now()));
     }
 
-    /** Same three steps as the listener, in one transaction: course solve, streak and mastery, XP. */
+    /** Same two steps as the listener, in one transaction: course solve, then streak and mastery. */
     private void soumettre(UUID exerciceId, String cle, boolean correct) {
         SoumissionEnregistree e = soumission(exerciceId, cle, correct);
         tx.executeWithoutResult(s -> {
             cours.enregistrerReussite(e);
             progression.attribuerPourSoumission(e);
-            cours.attribuerXpReussite(e);
         });
     }
 

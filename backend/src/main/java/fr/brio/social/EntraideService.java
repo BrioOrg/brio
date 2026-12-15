@@ -3,7 +3,6 @@ package fr.brio.social;
 import fr.brio.identite.api.EnseignantContexteQuery;
 import fr.brio.identite.api.InscriptionInfo;
 import fr.brio.identite.api.InscriptionsQuery;
-import fr.brio.social.api.ReponseUtileValidee;
 import fr.brio.social.domain.DebitPreventif;
 import fr.brio.social.domain.Fil;
 import fr.brio.social.domain.Message;
@@ -23,7 +22,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
-import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -49,7 +47,6 @@ public class EntraideService {
     private final SoumissionVueRepository soumissionsVues;
     private final InscriptionsQuery inscriptions;
     private final EnseignantContexteQuery enseignants;
-    private final ApplicationEventPublisher evenements;
 
     EntraideService(
             FilRepository fils,
@@ -58,8 +55,7 @@ public class EntraideService {
             SanctionRepository sanctions,
             SoumissionVueRepository soumissionsVues,
             InscriptionsQuery inscriptions,
-            EnseignantContexteQuery enseignants,
-            ApplicationEventPublisher evenements) {
+            EnseignantContexteQuery enseignants) {
         this.fils = fils;
         this.messages = messages;
         this.signalements = signalements;
@@ -67,7 +63,6 @@ public class EntraideService {
         this.soumissionsVues = soumissionsVues;
         this.inscriptions = inscriptions;
         this.enseignants = enseignants;
-        this.evenements = evenements;
     }
 
     // ---------------------------------------------------------------- écriture
@@ -100,7 +95,11 @@ public class EntraideService {
         return messages.save(new Message(filId, auteurId, texte)).getId();
     }
 
-    /** L'auteur du fil retient une réponse comme utile → 15 XP au répondeur (F2). */
+    /**
+     * L'auteur du fil retient une réponse comme utile et le fil est résolu. Sans XP : l'entraide de
+     * classe fait partie de « Ma classe », qui n'en rapporte pas (ADR 0056 §5). La Communauté garde
+     * la sienne ({@code CommunauteService}).
+     */
     @Transactional
     public void marquerUtile(UUID filId, UUID messageId, UUID demandeurId) {
         Fil fil = chargerFil(filId);
@@ -120,12 +119,11 @@ public class EntraideService {
             throw new MessageInvalideException("Cette réponse est trop ancienne pour être retenue.");
         }
         if (message.estUtile()) {
-            return; // déjà retenue — idempotent, pas de double XP
+            return; // déjà retenue — idempotent
         }
         Instant maintenant = Instant.now();
         message.marquerUtile(fil.getAuteurId(), maintenant);
         fil.resoudre();
-        evenements.publishEvent(new ReponseUtileValidee(message.getAuteurId(), message.getId(), maintenant));
     }
 
     /** Signale un message au modérateur de la classe (idempotent par signaleur). */

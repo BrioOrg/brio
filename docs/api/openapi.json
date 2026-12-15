@@ -2145,7 +2145,7 @@
       "post" : {
         "tags" : [ "Contenu" ],
         "summary" : "Marque une section d'un cours d'enseignant comme lue",
-        "description" : "Signal léger : enregistre la lecture d'une section pour l'élève connecté (jauge, « Reprendre » et XP de section du cours). Mêmes règles d'accès que la lecture du cours.",
+        "description" : "Signal léger : enregistre la lecture d'une section pour l'élève connecté (jauge, « Reprendre » et série). Mêmes règles d'accès que la lecture du cours.",
         "operationId" : "marquerSectionCoursLue",
         "parameters" : [ {
           "name" : "coursId",

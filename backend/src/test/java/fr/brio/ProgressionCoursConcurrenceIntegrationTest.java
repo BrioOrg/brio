@@ -38,9 +38,9 @@ import static org.awaitility.Awaitility.await;
  *       {@code termine_at} NULL (write skew) → red.</li>
  *   <li>P3 — drop the {@code WHERE … version <} guard from {@code projeterVersion}: v1 after v2
  *       leaves v1's structure → red.</li>
- *   <li>P7 — in {@code SoumissionXpListener}, award the course XP before
- *       {@code attribuerPourSoumission} (balance before mastery): a pair deadlocks, one award is
- *       lost → red.</li>
+ *   <li>P7 — a course solve that took the balance before the mastery rows deadlocked with a
+ *       chapter solve (#400 porte 5). Course solves no longer touch the balance (ADR 0056 §5); the
+ *       test keeps both flows sharing a competence, and fails if either loses its writes.</li>
  * </ul>
  */
 @SpringBootTest
@@ -56,7 +56,7 @@ class ProgressionCoursConcurrenceIntegrationTest {
 
     /** P1 — two tabs (or a double trigger) mark the same section read at once. */
     @Test
-    void givenTwoTabsWhenTheSameSectionIsMarkedReadAtOnceThenOneRowOneAwardNoError() throws Exception {
+    void givenTwoTabsWhenTheSameSectionIsMarkedReadAtOnceThenOneRowNoXpNoError() throws Exception {
         UUID eleve = UUID.randomUUID();
         UUID coursId = UUID.randomUUID();
         cours.enregistrerCours(new CoursPublie(coursId, 1, List.of("a", "b"), List.of()));
@@ -67,8 +67,8 @@ class ProgressionCoursConcurrenceIntegrationTest {
 
         assertThat(echecs).as("no thread may fail: its event would stay incomplete").isEmpty();
         assertThat(compter("cours_sections_lues", eleve, coursId)).isEqualTo(1);
-        assertThat(xp(eleve, "cours_section")).isEqualTo(2);
-        assertThat(progression.pour(eleve).xpTotal()).isEqualTo(2);
+        assertThat(xp(eleve, "cours_section")).as("« Ma classe » earns no XP (ADR 0056 §5)").isZero();
+        assertThat(progression.pour(eleve).xpTotal()).isZero();
     }
 
     /** P2 — the last section and the last required exercise are processed together. */
@@ -87,7 +87,6 @@ class ProgressionCoursConcurrenceIntegrationTest {
                     () -> tx.executeWithoutResult(s -> {
                         cours.enregistrerReussite(solve);
                         progression.attribuerPourSoumission(solve);
-                        cours.attribuerXpReussite(solve);
                     }));
 
             assertThat(echecs).as("iteration %d", i).isEmpty();
@@ -117,11 +116,13 @@ class ProgressionCoursConcurrenceIntegrationTest {
 
     /**
      * P7 — a course solve and a chapter solve of the same student on the same new competence, through
-     * the real listener: chapter flows lock mastery then balance, so the course flow must too, or
-     * PostgreSQL kills one of the two (deadlock) and its award is lost with no retry.
+     * the real listener: both flows lock the same rows in the one order of {@code CompteurXp}, or
+     * PostgreSQL kills one of the two (deadlock) and its writes are lost with no retry. Only the
+     * chapter solve earns XP (ADR 0056 §5); both count toward mastery.
      */
     @Test
-    void givenACourseSolveAndAChapterSolveOnTheSameNewCompetenceThenBothAreAwarded() throws Exception {
+    void givenACourseSolveAndAChapterSolveOnTheSameNewCompetenceThenBothCountAndOnlyTheChapterEarns()
+            throws Exception {
         for (int i = 0; i < 30; i++) {
             UUID eleve = UUID.randomUUID();
             UUID coursId = UUID.randomUUID();
@@ -142,7 +143,13 @@ class ProgressionCoursConcurrenceIntegrationTest {
                     assertThat(jdbc.queryForObject(
                             "SELECT coalesce(sum(points), 0) FROM progression.evenements_xp WHERE eleve_id = ?",
                             Integer.class, eleve))
-                            .as("iteration %d: both awards, none lost to a deadlock", iteration).isEqualTo(20));
+                            .as("iteration %d: the chapter award, none for the course", iteration).isEqualTo(10));
+            await().atMost(Duration.ofSeconds(10)).untilAsserted(() ->
+                    assertThat(progression.maitrise(eleve))
+                            .singleElement()
+                            .extracting(m -> m.echantillon())
+                            .as("iteration %d: both solves in the mastery sample, none lost", iteration)
+                            .isEqualTo(2));
         }
     }
 

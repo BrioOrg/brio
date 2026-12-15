@@ -137,8 +137,8 @@ public class ProgressionService {
             return; // an error costs nothing (ADR 0022 barème)
         }
         if (e.coursId() != null) {
-            // A teacher-course solve is keyed by the editor's stable id, not the per-version UUID:
-            // ProgressionCoursService records it and awards its XP (ADR 0050 §5).
+            // A teacher-course solve earns no XP (ADR 0056 §5); ProgressionCoursService records it
+            // by the editor's stable id for the gauge.
             return;
         }
 
@@ -167,7 +167,7 @@ public class ProgressionService {
     }
 
     /**
-     * Award XP to a student whose entraide answer was marked useful (ADR 0023): 15 XP,
+     * Award XP to a student whose Communauté answer was marked useful (ADR 0035): 15 XP,
      * idempotent per answer, capped at {@link #ENTRAIDE_MAX_PAR_JOUR} awards per day.
      * Cap-exempt from the global daily ceiling — it has its own, tighter count cap.
      */
