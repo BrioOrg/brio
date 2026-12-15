@@ -9,7 +9,6 @@ vi.mock('@brio/api-client', () => ({
   // The SiteHeader also asks whether a session exists before showing the logout button.
   getMoi: async () => null,
   // The TuteurPanel checks for an open control/exam on mount (ADR 0025/0027) — default: none.
-  controleActif: async () => ({ enControle: false, titre: null, echeanceAt: null }),
   examenActif: async () => ({ enExamen: false, annaleId: null, titre: null, endsAt: null }),
   // The rail's entraide tab loads the reader's classes on mount (ADR 0023) — default: none.
   mesClasses: async () => [],

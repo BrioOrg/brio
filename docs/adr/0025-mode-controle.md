@@ -1,6 +1,6 @@
 # 0025 — Mode contrôle (tuteur coupé pendant un contrôle)
 
-- **Status**: Accepted
+- **Status**: Superseded by [0056](0056-refonte-devoirs.md) (mode contrôle retiré, V52)
 - **Date**: 2026-09-29
 - **Deciders**: Gabrielle Clamaran
 

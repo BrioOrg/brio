@@ -5,7 +5,6 @@ import { buildDeck } from '@brio/content'
 
 vi.mock('@brio/api-client', () => ({
   createApiClient: vi.fn(),
-  controleActif: vi.fn().mockResolvedValue({ enControle: false, titre: null, echeanceAt: null }),
   examenActif: vi
     .fn()
     .mockResolvedValue({ enExamen: false, annaleId: null, titre: null, endsAt: null }),
@@ -48,7 +47,12 @@ const CHAPITRE: ChapitreResponse = {
       kind: 'lesson',
       blocks: [
         { id: 'p1', type: 'prose', text: 'Le théorème relie les côtés.' },
-        { id: 'def', type: 'callout', variant: 'definition', text: 'L’hypoténuse est le plus long.' },
+        {
+          id: 'def',
+          type: 'callout',
+          variant: 'definition',
+          text: 'L’hypoténuse est le plus long.',
+        },
         {
           id: 'ex1',
           type: 'exercise',
@@ -110,7 +114,10 @@ function visibles(container: HTMLElement): string[] {
 beforeEach(() => {
   window.scrollTo = vi.fn()
   window.history.replaceState(null, '', CHEMIN)
-  vi.mocked(askTuteurForTarget).mockResolvedValue({ reponse: 'Regarde la définition.', citations: [] })
+  vi.mocked(askTuteurForTarget).mockResolvedValue({
+    reponse: 'Regarde la définition.',
+    citations: [],
+  })
 })
 
 afterEach(() => {
@@ -129,9 +136,7 @@ describe('interactive mode — help drawer (#250)', () => {
 
     await user.type(within(tiroir).getByLabelText('Ta question au tuteur'), 'Un indice ?')
     await user.click(within(tiroir).getByRole('button', { name: /envoyer/i }))
-    await waitFor(() =>
-      expect(askTuteurForTarget).toHaveBeenCalledWith(TARGET, 'Un indice ?', EX1)
-    )
+    await waitFor(() => expect(askTuteurForTarget).toHaveBeenCalledWith(TARGET, 'Un indice ?', EX1))
   })
 
   it('opens with the floating button on a lesson slide, about the whole chapter', async () => {

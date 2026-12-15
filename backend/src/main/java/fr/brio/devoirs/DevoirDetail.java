@@ -10,7 +10,6 @@ public record DevoirDetail(
         UUID classeId,
         String titre,
         String consigne,
-        String type,
         String sourceType,
         String sourceRef,
         List<UUID> exerciceIds,
