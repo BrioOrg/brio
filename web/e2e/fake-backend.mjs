@@ -1766,6 +1766,20 @@ async function writtenExercises(req, res, pathname, searchParams) {
   }
 
   const teacherExercises = [...writtenDrafts.values()].filter(({ publie }) => publie)
+  if (req.method === 'GET' && pathname === '/api/exercices-rediges/catalogue') {
+    const niveau = searchParams.get('niveau')
+    const matiere = searchParams.get('matiere')
+    if (!niveau?.trim() || !matiere?.trim() || niveau.length > 128 || matiere.length > 128) {
+      return send(res, 400)
+    }
+    return send(
+      res,
+      200,
+      writtenCatalogue
+        .filter((exercise) => exercise.niveau === niveau && exercise.matiere === matiere)
+        .map(({ id, titre, niveau, matiere, slug }) => ({ id, titre, niveau, matiere, slug }))
+    )
+  }
   if (req.method === 'GET' && pathname === '/api/exercices-rediges') {
     const coursId = searchParams.get('coursId')
     if (coursId && sansClasse(req)) return send(res, 403)

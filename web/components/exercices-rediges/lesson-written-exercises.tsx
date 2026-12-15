@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 
+import { Button } from '@/components/ui/button'
+import { Icon } from '@/components/ui/icon'
 import {
   listLessonWrittenExercises,
   type WrittenExerciseLesson,
@@ -16,11 +18,17 @@ export function LessonWrittenExercises({ lesson }: { lesson: WrittenExerciseLess
 }
 
 function ExerciseLinks({ lesson }: { lesson: WrittenExerciseLesson }) {
-  const [exercises, setExercises] = useState<WrittenExerciseSummary[]>([])
+  const [exercises, setExercises] = useState<WrittenExerciseSummary[] | null>(null)
+  const [error, setError] = useState(false)
+  const [revision, setRevision] = useState(0)
   const coursId = 'coursId' in lesson ? lesson.coursId : undefined
   const niveau = 'niveau' in lesson ? lesson.niveau : undefined
   const matiere = 'matiere' in lesson ? lesson.matiere : undefined
   const slug = 'slug' in lesson ? lesson.slug : undefined
+  const courseHref = coursId
+    ? `/cours/${encodeURIComponent(coursId)}`
+    : `/${encodeURIComponent(niveau ?? '')}/${encodeURIComponent(matiere ?? '')}/${encodeURIComponent(slug ?? '')}`
+  const returnHref = `${courseHref}?onglet=exercices`
 
   useEffect(() => {
     const source = coursId
@@ -30,35 +38,56 @@ function ExerciseLinks({ lesson }: { lesson: WrittenExerciseLesson }) {
         : null
     if (!source) return
     const controller = new AbortController()
-    void listLessonWrittenExercises(source, controller.signal)
-      .then(setExercises)
-      // The exercise panel is optional. A failed request must not disrupt lesson reading.
-      .catch(() => {})
+    void listLessonWrittenExercises(source, controller.signal).then(
+      (items) => {
+        if (!controller.signal.aborted) setExercises(items)
+      },
+      () => {
+        if (!controller.signal.aborted) setError(true)
+      }
+    )
     return () => controller.abort()
-  }, [coursId, niveau, matiere, slug])
+  }, [coursId, niveau, matiere, slug, revision])
 
-  if (exercises.length === 0) return null
+  if (error) {
+    return (
+      <div className="space-y-3">
+        <p role="alert">Impossible de charger les exercices pour le moment.</p>
+        <Button
+          variant="secondary"
+          onClick={() => {
+            setError(false)
+            setRevision((value) => value + 1)
+          }}
+        >
+          Réessayer
+        </Button>
+      </div>
+    )
+  }
+  if (!exercises) return <p role="status">Chargement des exercices…</p>
+  if (exercises.length === 0) {
+    return <p className="text-ink-muted">Aucun exercice n’est encore disponible pour ce cours.</p>
+  }
 
   return (
-    <nav
-      aria-label="Exercices rédigés"
-      className="mb-4 rounded-xl border-2 border-line bg-surface-panel px-4 py-3"
-    >
-      <p aria-hidden="true" className="font-display text-sm font-extrabold text-ink">
-        Exercices rédigés
-      </p>
-      <ul className="flex flex-wrap gap-x-4">
-        {exercises.map(({ id, titre }) => (
+    <nav aria-label="Exercices du cours">
+      <ol className="space-y-3">
+        {exercises.map(({ id, titre }, index) => (
           <li key={id}>
             <Link
-              href={`/exercices-rediges/${id}`}
-              className="inline-flex min-h-11 items-center rounded-sm font-prose text-sm font-semibold text-accent-ink underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              href={`/exercices-rediges/${id}?retour=${encodeURIComponent(returnHref)}`}
+              className="bip-card flex min-h-14 items-center gap-4 bg-surface-panel p-4 text-ink transition-colors hover:bg-surface-raised focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
-              {titre}
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-sun font-display text-lg font-extrabold text-on-tint">
+                {index + 1}
+              </span>
+              <span className="min-w-0 flex-1 font-display text-lg font-extrabold">{titre}</span>
+              <Icon name="arrow-right" size={20} aria-hidden="true" />
             </Link>
           </li>
         ))}
-      </ul>
+      </ol>
     </nav>
   )
 }

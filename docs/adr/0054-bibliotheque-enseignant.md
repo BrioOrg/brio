@@ -23,3 +23,10 @@ Un devoir direct reçoit une publication dédiée, réservée à sa classe, sans
 La migration copie les blocs des brouillons actifs sans changer le contenu d’origine. Les anciennes activités rédigées restent accessibles avec leurs copies et peuvent être dupliquées dans Mes ressources. Les publications et devoirs déjà diffusés ne sont pas réécrits.
 
 Chaque attribution consomme de l’espace pour son instantané. Le moteur de correction, les droits de lecture des cours et la conservation des copies restent communs aux deux parcours.
+
+## Complément du 15 décembre 2026
+
+L’[ADR 0055](0055-navigation-exercices-par-matiere.md) définit la bibliothèque d’exercices côté
+élève : matière obligatoire et regroupement par cours visible dans la classe. Les devoirs directs
+conservent leur entrée « À faire » et ne rendent pas leur cours technique visible dans cette
+bibliothèque. Cette navigation ne fusionne aucune publication ni aucune copie.

@@ -1,5 +1,12 @@
 # Design
 
+The current application uses **Bip**, expressed by the semantic tokens in
+`web/app/tokens.css` and described in [ADR 0052](../adr/0052-bip.md).
+The original Arcade mockups below remain frozen historical references.
+The approved subject-first exercise navigation and its two visual treatments are recorded in
+[ADR 0055](../adr/0055-navigation-exercices-par-matiere.md) and
+[the December exercise review](exercices-2026-12.md).
+
 This directory holds the **normative visual reference** for brio and the documents
 derived from it.
 

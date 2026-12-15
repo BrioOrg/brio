@@ -3850,6 +3850,43 @@
         }
       }
     },
+    "/api/exercices-rediges/catalogue" : {
+      "get" : {
+        "tags" : [ "Exercices rédigés" ],
+        "summary" : "Liste les exercices Brio publiés du niveau et de la matière choisis",
+        "operationId" : "listerExercicesCatalogue",
+        "parameters" : [ {
+          "name" : "niveau",
+          "in" : "query",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "name" : "matiere",
+          "in" : "query",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/ExerciceCatalogueResume"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/entraide/{filId}" : {
       "get" : {
         "tags" : [ "Entraide" ],
@@ -6396,6 +6433,27 @@
             "format" : "uuid"
           },
           "titre" : {
+            "type" : "string"
+          }
+        }
+      },
+      "ExerciceCatalogueResume" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "titre" : {
+            "type" : "string"
+          },
+          "niveau" : {
+            "type" : "string"
+          },
+          "matiere" : {
+            "type" : "string"
+          },
+          "slug" : {
             "type" : "string"
           }
         }

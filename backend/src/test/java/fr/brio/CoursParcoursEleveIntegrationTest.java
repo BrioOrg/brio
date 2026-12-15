@@ -285,6 +285,38 @@ class CoursParcoursEleveIntegrationTest {
     }
 
     @Test
+    void shouldRequireAnExplicitSubjectAndLevelForCatalogueExerciseBrowsing() throws Exception {
+        var file = Path.of("../content/chapitres/5e/mathematiques/developper-reduire.json");
+        chapitreIngestor.ingestDocument(objectMapper.readTree(Files.readString(file)), "5e", "mathematiques", 0);
+
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", "mathematiques").with(student))
+                .andExpect(status().isOk())
+                .andExpect(header().string("Cache-Control", "no-store"))
+                .andExpect(jsonPath("$[0].titre").value("Le périmètre du jardin"))
+                .andExpect(jsonPath("$[0].matiere").value("mathematiques"))
+                .andExpect(jsonPath("$[0].slug").value("developper-reduire"))
+                .andExpect(jsonPath("$[0].corrige").doesNotExist())
+                .andExpect(jsonPath("$[0].reponseAttendue").doesNotExist());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", "francais").with(student))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(0));
+        mockMvc.perform(get("/api/exercices-rediges/catalogue").param("niveau", "5e").with(student))
+                .andExpect(status().isBadRequest());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue").param("matiere", "mathematiques").with(student))
+                .andExpect(status().isBadRequest());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", " ").with(student))
+                .andExpect(status().isBadRequest());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", "mathematiques").with(teacher))
+                .andExpect(status().isForbidden());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", "mathematiques"))
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
     void unExerciceDuCatalogueNeReveleLeCorrigeQuApresLaRemise() throws Exception {
         var file = Path.of("../content/chapitres/5e/mathematiques/developper-reduire.json");
         var chapter = objectMapper.readTree(Files.readString(file));

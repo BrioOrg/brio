@@ -19,6 +19,8 @@ final class ExercicesRedigesContrats {
 
     record ExerciceRedigeResume(UUID id, String titre) {}
 
+    record ExerciceCatalogueResume(UUID id, String titre, String niveau, String matiere, String slug) {}
+
     record EcritureExerciceRedige(
             @NotNull UUID coursId,
             @NotNull @Size(max = 160) String titre,
