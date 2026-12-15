@@ -1,6 +1,6 @@
 # 0056 — Refonte des devoirs : une tâche par devoir, coche privée, sans XP ni contrôle
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-15
 - **Deciders**: Pierce (produit, décisions prises dans le chat du 2026-12-15)
 
@@ -112,9 +112,13 @@ Le module `progression` n'attribue plus d'XP pour une source de cours d'enseigna
 - les branches `attribuerXpReussite` (exercice de cours) et l'attribution `cours_section` (+2) de
   `ProgressionCoursService` sont retirées. Cela couvre tous les exercices de devoir, puisqu'un
   devoir ne vise plus que des cours d'enseignant (§1) ;
-- les chapitres du catalogue, l'entraide et les séries ne changent pas ;
+- les fils d'entraide de classe (ADR 0023) se passent dans « Ma classe » : une réponse marquée
+  utile n'y rapporte plus d'XP (Q2). La Communauté (ADR 0035) est un autre espace et garde son XP.
+  Les deux publient aujourd'hui le même `social.api.ReponseUtileValidee`
+  (`EntraideService`, `CommunauteService`) : la PR 1 doit les distinguer avant de couper l'XP ;
+- les chapitres du catalogue, la Communauté et les séries ne changent pas ;
 - la jauge de cours, « Reprendre », la série (activité) et la maîtrise restent alimentées par les
-  cours d'enseignant. Ce ne sont pas de l'XP. *Question ouverte Q1 ci-dessous* ;
+  cours d'enseignant. Ce ne sont pas de l'XP (Q1) ;
 - l'**XP déjà acquise n'est pas reprise** : le journal reste tel quel. Retirer des points à des
   mineurs sans action de leur part serait plus déroutant qu'utile.
 
@@ -197,7 +201,8 @@ CREATE INDEX idx_coches_eleve_id ON devoirs.coches (eleve_id);
 - `devoirs` écoute un événement de plus (`SectionCoursLue`).
 
 ### Follow-ups (étape 2, une PR chacune, dans cet ordre)
-1. **XP** : retrait de l'XP des cours d'enseignant (`progression`) + tests (§5).
+1. **XP** : retrait de l'XP des cours d'enseignant et de l'entraide de classe (`progression`,
+   `social`) + tests (§5).
 2. **Contrôle** : V52, retrait de `ControleQuery` et de la branche du tuteur, api-client, tests (§6).
 3. **Modèle** : V53, `nature`, `lecture` (écoute de `SectionCoursLue`), coches, création
    multi-classes, tableau de bord réduit, OpenAPI + api-client (§1 à §4).
@@ -207,13 +212,13 @@ CREATE INDEX idx_coches_eleve_id ON devoirs.coches (eleve_id);
 
 Les PR 2 et 3 portent chacune une migration : 2 (V52) est mergée **avant** 3 (V53).
 
-## Questions ouvertes
+## Questions tranchées (2026-12-15)
 
 - **Q1** — La série et la maîtrise doivent-elles aussi ignorer les cours d'enseignant ?
-  Recommandation : non. La maîtrise par compétence profite du travail de classe, et la série
-  mesure l'activité, pas une récompense.
-- **Q2** — Les fils d'entraide (ADR 0023, 0035) se passent-ils dans « Ma classe » ? Si oui, leur
-  XP tombe aussi sous §5. À vérifier avant la PR 1.
+  **Non.** La maîtrise par compétence profite du travail de classe, et la série mesure
+  l'activité, pas une récompense.
+- **Q2** — Les fils d'entraide de classe (ADR 0023) se passent-ils dans « Ma classe » ? **Oui.**
+  Leur XP tombe sous §5 ; celle de la Communauté (ADR 0035) reste.
 
 ## Alternatives considered
 
