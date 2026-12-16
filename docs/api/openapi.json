@@ -1235,38 +1235,6 @@
         }
       }
     },
-    "/api/prof/devoirs/exercice" : {
-      "post" : {
-        "tags" : [ "devoir-exercice-controller" ],
-        "operationId" : "assigner",
-        "requestBody" : {
-          "content" : {
-            "application/json" : {
-              "schema" : {
-                "$ref" : "#/components/schemas/AssignerExerciceRequest"
-              }
-            }
-          },
-          "required" : true
-        },
-        "responses" : {
-          "201" : {
-            "description" : "Created",
-            "content" : {
-              "*/*" : {
-                "schema" : {
-                  "type" : "object",
-                  "additionalProperties" : {
-                    "type" : "string",
-                    "format" : "uuid"
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "/api/prof/cours" : {
       "get" : {
         "tags" : [ "Édition de cours" ],
@@ -5075,34 +5043,6 @@
             "type" : "string"
           }
         }
-      },
-      "AssignerExerciceRequest" : {
-        "type" : "object",
-        "properties" : {
-          "classeId" : {
-            "type" : "string",
-            "format" : "uuid"
-          },
-          "exerciceId" : {
-            "type" : "string",
-            "format" : "uuid"
-          },
-          "titre" : {
-            "type" : "string",
-            "maxLength" : 300,
-            "minLength" : 0
-          },
-          "consigne" : {
-            "type" : "string",
-            "maxLength" : 4000,
-            "minLength" : 0
-          },
-          "echeanceAt" : {
-            "type" : "string",
-            "format" : "date-time"
-          }
-        },
-        "required" : [ "classeId", "echeanceAt", "exerciceId", "titre" ]
       },
       "CreerCoursRequest" : {
         "type" : "object",

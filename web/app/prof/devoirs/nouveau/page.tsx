@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   title: 'Nouveau devoir — Brio',
 }
 
-export default function NouveauDevoirPage() {
-  return <CreerDevoir />
+// `?exercice=<id>`: the library's « Donner » opens the form with that exercise chosen.
+export default async function NouveauDevoirPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ exercice?: string | string[] }>
+}) {
+  const { exercice } = await searchParams
+  return <CreerDevoir exerciceInitial={typeof exercice === 'string' ? exercice : undefined} />
 }

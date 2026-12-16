@@ -28,6 +28,9 @@
  *   GET  /api/progression/cours/{id}              a gauge for E2E_SESSION_COURS_EN_COURS on c001, else 204
  *   GET  /api/devoirs, /api/cours                 the test student's homework and courses (courses newest first)
  *   PUT|DELETE /api/devoirs/{id}/coche           a 3e C student ticks a direct assignment: 204, else 404
+ *   POST /api/prof/devoirs                        a teacher gives a library exercise or a consigne to
+ *                                                 their classes: 201 { ids }, 400 { error }, 403;
+ *                                                 a course is refused (scopes are not modelled)
  *   GET  /api/cours/{id}                          a published teacher course, as CoursController
  *                                                 serves it: 401 without a session, 400 for an id
  *                                                 UUID.fromString rejects (GlobalExceptionHandler's
@@ -1513,8 +1516,7 @@ const subjectPreferences = new Map()
 const directAssignments = new Map()
 function directView(item, student) {
   const { id, classeId, titre, consigne, sourceType, sourceRef, echeanceAt, ouvreAt } = item
-  // Like DevoirExerciceService: a written or paper exercise is work to hand in (ADR 0056 §1).
-  const nature = sourceType === 'exercice' ? 'exercice' : 'rendu'
+  const { nature } = item
   const rendu = item.done.has(student)
   const coche = item.coches.has(student)
   return {
@@ -1525,10 +1527,10 @@ function directView(item, student) {
     nature,
     sectionCles: [],
     sourceType,
-    sourceRef,
+    ...(sourceRef ? { sourceRef } : {}),
     echeanceAt,
     ouvreAt,
-    nombreExercices: 1,
+    nombreExercices: sourceType === 'aucune' ? 0 : 1,
     statut: 'publie',
     statutRendu: rendu ? 'rendu' : 'non_commence',
     fait: rendu || coche,
@@ -1542,40 +1544,75 @@ async function directHomework(req, res, pathname, searchParams) {
   const student = eleve3eC(req)?.compteId
   if (!connecte(req)) return send(res, 401)
   if (pathname.startsWith('/api/prof/') && !owner) return send(res, 403)
-  if (req.method === 'POST' && pathname === '/api/prof/devoirs/exercice') {
+  if (req.method === 'POST' && pathname === '/api/prof/devoirs') {
+    // As CreationDevoirService (ADR 0056 §4): one homework per class, all or none.
     const input = await corps(req)
-    if (![PROF_CLASSE.id, PROF_CLASSE_3EC.id].includes(input?.classeId)) return send(res, 403)
-    if (!(Date.parse(input.echeanceAt) > Date.now()) || !input.titre?.trim()) return send(res, 400)
-    const item = libraryExercises.get(input.exerciceId)
-    if (!item || item.archive || item.owner !== owner) return send(res, 404)
-    const { block, titre } = structuredClone(item)
-    const id = randomUUID(),
-      sourceRef = randomUUID()
-    const sourceType =
-      block.type === 'written' ? 'redige' : block.exerciseType === 'paper' ? 'papier' : 'exercice'
-    if (sourceType === 'redige')
-      writtenDrafts.set(sourceRef, {
-        ...block,
-        id: sourceRef,
-        titre,
-        coursId: randomUUID(),
-        owner,
-        version: 1,
-        publie: true,
-        assignmentId: id,
-      })
-    directAssignments.set(id, {
-      ...input,
-      id,
-      block,
+    const classes = [...new Set(input?.classeIds ?? [])]
+    const refus = (error) => send(res, 400, { error })
+    if (classes.length === 0) return refus('Choisissez au moins une classe.')
+    if (!classes.every((c) => [PROF_CLASSE.id, PROF_CLASSE_3EC.id].includes(c)))
+      return send(res, 403)
+    if (!input.titre?.trim()) return refus('Donnez un titre au devoir.')
+    if (!(Date.parse(input.echeanceAt) > Date.now()))
+      return refus('L’échéance doit être dans le futur.')
+    const commun = {
+      titre: input.titre.trim(),
+      consigne: input.consigne,
+      echeanceAt: input.echeanceAt,
+      nature: input.nature,
       owner,
-      sourceRef,
-      sourceType,
       ouvreAt: new Date().toISOString(),
-      done: new Set(),
-      coches: new Set(),
-    })
-    return send(res, 201, { id })
+    }
+    const creer = (classeId, champs) => {
+      const id = randomUUID()
+      directAssignments.set(id, {
+        ...commun,
+        ...champs,
+        id,
+        classeId,
+        done: new Set(),
+        coches: new Set(),
+      })
+      return id
+    }
+    if (input.nature === 'consigne') {
+      if (!input.consigne?.trim()) return refus('Écrivez la consigne.')
+      const ids = classes.map((c) => creer(c, { sourceType: 'aucune', sourceRef: null }))
+      return send(res, 201, { ids })
+    }
+    if (input.exerciceBibliothequeId) {
+      const item = libraryExercises.get(input.exerciceBibliothequeId)
+      if (!item || item.archive || item.owner !== owner) return send(res, 404)
+      const { block, titre } = item
+      const sourceType =
+        block.type === 'written' ? 'redige' : block.exerciseType === 'paper' ? 'papier' : 'exercice'
+      if ((sourceType === 'exercice') !== (input.nature === 'exercice'))
+        return refus(
+          sourceType === 'exercice'
+            ? 'Cet exercice se fait dans Brio : ce n’est pas un travail à rendre.'
+            : 'Cet exercice est un travail à rendre, pas un exercice à faire dans Brio.'
+        )
+      // A fresh frozen instance per class, as PublicationDevoir publishes one per class.
+      const ids = classes.map((classeId) => {
+        const sourceRef = randomUUID()
+        const id = creer(classeId, { block: structuredClone(block), sourceRef, sourceType })
+        if (sourceType === 'redige')
+          writtenDrafts.set(sourceRef, {
+            ...structuredClone(block),
+            id: sourceRef,
+            titre,
+            coursId: randomUUID(),
+            owner,
+            version: 1,
+            publie: true,
+            assignmentId: id,
+          })
+        return id
+      })
+      return send(res, 201, { ids })
+    }
+    // Courses scoped to the teacher's classes are not modelled here.
+    return refus('Ce cours n’est pas publié pour toutes les classes choisies.')
   }
   if (req.method === 'GET' && pathname === '/api/prof/devoirs') {
     const group = searchParams.get('classeId')
@@ -1612,7 +1649,7 @@ async function directHomework(req, res, pathname, searchParams) {
       nature: view.nature,
       echeanceAt: item.echeanceAt,
       travaux,
-      ...(item.block.modeCorrection === 'enseignant' ? { exerciceRevueId: item.sourceRef } : {}),
+      ...(item.block?.modeCorrection === 'enseignant' ? { exerciceRevueId: item.sourceRef } : {}),
     })
   }
   const coche = pathname.match(/^\/api\/devoirs\/([^/]+)\/coche$/)

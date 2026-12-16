@@ -47,7 +47,7 @@ class CreationDevoirServiceTest {
         enseignants = mock(EnseignantContexteQuery.class);
         cours = mock(CoursAccesApi.class);
         bibliotheque = mock(ExerciceDevoirApi.class);
-        DevoirExerciceService exercices = new DevoirExerciceService(bibliotheque, enseignants,
+        DevoirExerciceService exercices = new DevoirExerciceService(bibliotheque,
                 mock(InscriptionsQuery.class), devoirs, mock(RenduRepository.class));
         service = new CreationDevoirService(devoirs, enseignants, cours, exercices);
         when(enseignants.classesEnseignees(prof)).thenReturn(Set.of(classeA, classeB));
