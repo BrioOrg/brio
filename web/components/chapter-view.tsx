@@ -1,5 +1,6 @@
 import { calculSteps, type Diapo } from '@brio/content'
 
+import { formatLectureDuration } from '@/lib/lecture-duration'
 import { type CourseSection } from '@/components/exercice-widget'
 import { Icon } from '@/components/ui/icon'
 import { ChapterCover } from '@/components/chapitre-interactif/sommaire'
@@ -76,7 +77,7 @@ export function ChapterView({
             {chapitre.estimatedDurationMinutes != null && (
               <span className="inline-flex items-center gap-1.5">
                 <Icon name="book-open" size={14} aria-hidden="true" />
-                Lecture ≈ {chapitre.estimatedDurationMinutes} min
+                Lecture ≈ {formatLectureDuration(chapitre.estimatedDurationMinutes)}
               </span>
             )}
           </p>

@@ -1,5 +1,6 @@
 'use client'
 
+import { formatLectureDuration } from '@/lib/lecture-duration'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { getParcours } from '@/lib/progression'
@@ -168,7 +169,7 @@ export function ChapterAtlas({
                         </svg>
                         <span>
                           <span className="sr-only">Lecture ≈ </span>
-                          {chapter.dureeEstimeeMinutes} min
+                          {formatLectureDuration(chapter.dureeEstimeeMinutes)}
                         </span>
                       </span>
                     )}
