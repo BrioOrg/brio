@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 59,
+  "estimatedDurationMinutes": 63,
   "status": "draft",
   "sections": [
     {
-      "id": "evenements",
-      "title": "Décrire des évènements",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,38 @@
             "étudier deux épreuves et comparer fréquences et probabilités"
           ]
         },
+        {
+          "id": "auto-fraction-decimale",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 3/4 sous forme décimale.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.75,
+          "tolerance": 0,
+          "explanation": "3 ÷ 4 = 0,75."
+        },
+        {
+          "id": "auto-issues",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance un dé à 6 faces. Combien d'issues donnent un nombre impair ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 3,
+          "tolerance": 0,
+          "explanation": "1, 3 et 5 : trois issues."
+        }
+      ]
+    },
+    {
+      "id": "evenements",
+      "title": "Décrire des évènements",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
         {
           "id": "intro-univers",
           "type": "prose",
@@ -178,7 +210,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Évènement contraire",
-          "text": "La probabilité du contraire de A est **1 − p(A)**. Une issue réalise soit A, soit son contraire, jamais les deux."
+          "text": "On note p(A) la probabilité de A. La probabilité du contraire de A est **1 − p(A)**. Une issue réalise soit A, soit son contraire, jamais les deux."
         },
         {
           "id": "exemple-contraire",
@@ -298,7 +330,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "(P ; F) et (F ; P) sont deux issues",
-          "text": "Avec deux pièces, « un pile et un face » se réalise de deux façons. Sa probabilité est 2/4 = 1/2, et non 1/3."
+          "text": "Avec deux pièces, « un pile et un face » se réalise de deux façons. Sa probabilité est 2/4 = 1/2, et non 1/3. De même, « obtenir deux fois le même côté » regroupe **deux** issues, (P ; P) et (F ; F) : on les compte toutes."
         },
         {
           "id": "ex-compter-issues",
@@ -361,7 +393,7 @@
       "id": "frequences",
       "title": "Fréquences et probabilités",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "intro-frequences",
@@ -372,7 +404,7 @@
           "id": "chart-des",
           "type": "chart",
           "kind": "bar",
-          "title": "Un dé équilibré lancé 60 fois : fréquence de chaque face, en %",
+          "title": "Fréquences sur 60 lancers (%)",
           "series": [
             {
               "label": "Fréquence observée",
@@ -407,12 +439,55 @@
           "alt": "Diagramme en barres. Fréquences observées pour un dé lancé 60 fois : 1 : 15 %, 2 : 20 %, 3 : 10 %, 4 : 20 %, 5 : 15 %, 6 : 20 %.",
           "xLabel": "Face",
           "yLabel": "%",
-          "yStep": 5
+          "yStep": 5,
+          "yMax": 20
+        },
+        {
+          "id": "chart-des-probabilites",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Probabilité de chaque face (%)",
+          "series": [
+            {
+              "label": "Probabilité",
+              "data": [
+                {
+                  "label": "1",
+                  "value": 16.7
+                },
+                {
+                  "label": "2",
+                  "value": 16.7
+                },
+                {
+                  "label": "3",
+                  "value": 16.7
+                },
+                {
+                  "label": "4",
+                  "value": 16.7
+                },
+                {
+                  "label": "5",
+                  "value": 16.7
+                },
+                {
+                  "label": "6",
+                  "value": 16.7
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. La probabilité de chaque face d'un dé équilibré, de 1 à 6, est environ 16,7 %. Les six barres ont la même hauteur.",
+          "xLabel": "Face",
+          "yLabel": "%",
+          "yStep": 5,
+          "yMax": 20
         },
         {
           "id": "lire-des",
           "type": "prose",
-          "text": "La probabilité de chaque face est 1/6, soit environ 17 %. Les fréquences observées vont de 10 % à 20 % : avec 60 lancers seulement, de tels écarts sont normaux."
+          "text": "Un dé équilibré a été lancé 60 fois. Compare les deux diagrammes. Pour les probabilités, les six barres ont la même hauteur : 1/6, soit environ 17 %. Les fréquences observées, elles, vont de 10 % à 20 % : avec 60 lancers seulement, de tels écarts sont normaux."
         },
         {
           "id": "prop-fluctuation",
@@ -420,6 +495,12 @@
           "variant": "definition",
           "title": "Fluctuation",
           "text": "Quand on refait la même expérience, les fréquences changent d'une fois à l'autre. Plus le nombre de répétitions est **grand**, plus elles se rapprochent, en général, des probabilités."
+        },
+        {
+          "id": "simulateur-de",
+          "type": "simulateur-probabilites",
+          "experiment": "die",
+          "consigne": "Lance le dé 60 fois et note les fréquences, puis recommence. Que remarques-tu ? Essaie ensuite avec beaucoup plus de lancers."
         },
         {
           "id": "warning-memoire",
@@ -535,7 +616,7 @@
           "id": "ex-attendu",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "On lance 600 fois un dé équilibré à 6 faces. Autour de quel nombre de 6 doit-on s'attendre ?",
+          "prompt": "On lance 600 fois un dé équilibré à 6 faces. Environ combien de fois peut-on s'attendre à obtenir la face 6 ?",
           "competencies": ["c4.ogd.probabilites.comparer-distributions"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -551,8 +632,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 9,
-          "statement": "Un jeu consiste à lancer deux pièces équilibrées. On gagne si on obtient deux faces identiques. 1) Donne toutes les issues. 2) Écris l'évènement « gagner » comme un ensemble, puis calcule sa probabilité. 3) Quel est l'évènement contraire ? Quelle est sa probabilité ? 4) Sur 40 parties, Emma a gagné 24 fois. Calcule la fréquence de ses victoires. Le jeu est-il truqué ?",
-          "solution": "1) (P ; P), (P ; F), (F ; P), (F ; F). 2) Gagner = {(P ; P) ; (F ; F)} : 2 issues sur 4, soit 1/2. 3) « Obtenir deux faces différentes » : 1 − 1/2 = 1/2. 4) 24 ÷ 40 = 0,6. C'est un peu plus que 0,5. Mais avec 40 parties, un tel écart peut venir du hasard. On ne peut pas conclure."
+          "statement": "Un jeu consiste à lancer deux pièces équilibrées. On gagne si les deux pièces donnent le même résultat. 1) Donne toutes les issues. 2) Écris l'évènement « gagner » comme un ensemble, puis calcule sa probabilité. 3) Quel est l'évènement contraire ? Quelle est sa probabilité ? 4) Sur 40 parties, Emma a gagné 24 fois. Calcule la fréquence de ses victoires. Le jeu est-il truqué ?",
+          "solution": "1) (P ; P), (P ; F), (F ; P), (F ; F). 2) Gagner = {(P ; P) ; (F ; F)} : 2 issues sur 4, soit 1/2. 3) « Obtenir deux résultats différents » : 1 − 1/2 = 1/2. 4) 24 ÷ 40 = 0,6. C'est un peu plus que 0,5. Mais avec 40 parties, un tel écart peut venir du hasard. On ne peut pas conclure."
         }
       ]
     }

@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 50,
+  "estimatedDurationMinutes": 54,
   "status": "draft",
   "sections": [
     {
-      "id": "programmes",
-      "title": "Appliquer et remonter un programme",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 16,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,54 @@
             "exprimer et représenter une grandeur en fonction d'une autre"
           ]
         },
+        {
+          "id": "auto-enchainement",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 4 × (9 − 2) + 1.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 29,
+          "tolerance": 0,
+          "explanation": "Entre parenthèses : 7. Puis 4 × 7 = 28 et 28 + 1 = 29."
+        },
+        {
+          "id": "auto-developper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Développe 3(x + 5).",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-un",
+              "text": "3x + 5",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "3x + 15",
+              "correct": true
+            },
+            {
+              "id": "choix-tout",
+              "text": "18x",
+              "correct": false
+            }
+          ],
+          "explanation": "3 multiplie les deux termes : 3 × x et 3 × 5."
+        }
+      ]
+    },
+    {
+      "id": "programmes",
+      "title": "Appliquer et remonter un programme",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
         {
           "id": "intro-magie",
           "type": "prose",
@@ -58,7 +106,7 @@
               "text": "Prendre les étapes dans l'ordre **inverse**."
             },
             {
-              "text": "Remplacer chaque opération par l'opération **contraire** : − au lieu de +, ÷ au lieu de ×."
+              "text": "Remplacer chaque opération par l'opération **contraire** : + et − s'échangent, × et ÷ aussi."
             },
             {
               "text": "Vérifier en appliquant le programme."
@@ -177,7 +225,7 @@
       "id": "dependance",
       "title": "Une grandeur en fonction d'une autre",
       "kind": "lesson",
-      "estimatedDurationMinutes": 15,
+      "estimatedDurationMinutes": 17,
       "blocks": [
         {
           "id": "intro-bougie",
@@ -192,9 +240,15 @@
           "text": "Exprimer une grandeur **en fonction d'**une autre, c'est donner une formule qui permet de calculer la première quand on connait la seconde. La hauteur h en fonction de la durée x est h = 18 − 2x."
         },
         {
+          "id": "table-bougie",
+          "type": "table",
+          "headers": ["Durée x (h)", "0", "3", "6", "9"],
+          "rows": [["Hauteur 18 − 2x (cm)", "18", "12", "6", "0"]]
+        },
+        {
           "id": "fig-bougie",
           "type": "figure",
-          "alt": "La hauteur de la bougie en fonction de la durée. La courbe est une droite qui part de 18 cm à 0 h et arrive à 0 cm à 9 h.",
+          "alt": "La hauteur de la bougie en fonction de la durée. La courbe est un segment de droite qui part de 18 cm à 0 h et arrive à 0 cm à 9 h.",
           "caption": "La hauteur de la bougie en fonction de la durée.",
           "spec": {
             "axes": {
@@ -249,7 +303,14 @@
           "text": "Dans « la hauteur en fonction de la durée », la hauteur est sur l'axe **vertical**. Et la formule a des limites : après 9 h, la bougie est entièrement brulée, et 18 − 2x donnerait un nombre négatif."
         },
         {
-          "id": "ex-hauteur-bougie",
+          "id": "tip-doubler",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Et si x double ?",
+          "text": "Remplace x par 2x dans la formule, avec des parenthèses : 5x² devient 5 × (2x)² = 20x². Le résultat n'est pas toujours doublé."
+        },
+        {
+          "id": "ex-volume-cuve",
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Une cuve contient 90 L d'eau et se vide de 6 L par minute. Combien de litres contient-elle après 11 minutes ?",
@@ -451,7 +512,7 @@
           "prompt": "Programme A : « multiplier par 3, puis ajouter 4 ». Programme B : « ajouter 6, puis multiplier par 2 ». Quel nombre de départ donne le même résultat avec les deux ?",
           "competencies": [
             "c4.ogd.fonctions.appliquer-programme",
-            "c4.ogd.fonctions.remonter-programme"
+            "c4.num.equations.modeliser-premier-degre"
           ],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,

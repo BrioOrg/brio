@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 55,
+  "estimatedDurationMinutes": 60,
   "status": "draft",
   "sections": [
     {
-      "id": "formules",
-      "title": "Produire une formule",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 8,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -25,9 +25,57 @@
           ]
         },
         {
+          "id": "auto-substituer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 4x + 3 pour x = 5.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 23,
+          "tolerance": 0,
+          "explanation": "4x signifie 4 × x : 4 × 5 + 3 = 23."
+        },
+        {
+          "id": "auto-reduire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Réduis 6x + 3x.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dixhuit",
+              "text": "18x",
+              "correct": false
+            },
+            {
+              "id": "choix-neuf",
+              "text": "9x",
+              "correct": true
+            },
+            {
+              "id": "choix-carre",
+              "text": "9x²",
+              "correct": false
+            }
+          ],
+          "explanation": "6 fois x plus 3 fois x font 9 fois x."
+        }
+      ]
+    },
+    {
+      "id": "formules",
+      "title": "Produire une formule",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
           "id": "intro-allumettes",
           "type": "prose",
-          "text": "Avec des allumettes, on aligne des carrés qui se touchent. 1 carré demande 4 allumettes, 2 carrés en demandent 7, 3 carrés en demandent 10. Pour n carrés, faut-il compter une à une ? Une formule répond pour tous les n à la fois."
+          "text": "Avec des allumettes, on aligne des carrés collés : deux carrés voisins ont un côté en commun. 1 carré demande 4 allumettes, 2 carrés en demandent 7, 3 carrés en demandent 10. Pour n carrés, faut-il compter une à une ? Une formule répond pour tous les n à la fois."
         },
         {
           "id": "exemple-allumettes",
@@ -116,7 +164,7 @@
       "id": "developper",
       "title": "Développer et factoriser",
       "kind": "lesson",
-      "estimatedDurationMinutes": 18,
+      "estimatedDurationMinutes": 19,
       "blocks": [
         {
           "id": "prop-distributivite",
@@ -169,18 +217,36 @@
           ]
         },
         {
+          "id": "exemple-factoriser-x",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Factoriser $5x^2 + 3x$",
+          "lines": [
+            {
+              "latex": "5x^2 + 3x"
+            },
+            {
+              "latex": "x \\times 5x + x \\times 3",
+              "note": "x est un facteur commun, car x² = x × x"
+            },
+            {
+              "latex": "x(5x + 3)"
+            }
+          ]
+        },
+        {
           "id": "warning-developper",
           "type": "callout",
           "variant": "warning",
-          "title": "Deux pièges",
-          "text": "Le facteur multiplie **tous** les termes de la parenthèse : 5(2x − 3) n'est pas 10x − 3. Et avec un facteur négatif, attention aux signes : −2(x − 4) = −2x + 8."
+          "title": "Trois pièges",
+          "text": "Le facteur multiplie **tous** les termes de la parenthèse : 5(2x − 3) n'est pas 10x − 3. Et avec un facteur négatif, attention aux signes : −2(x − 4) = −2x + 8. Enfin, 5x² et 3x ne s'additionnent pas : 5x² + 3x n'est pas 8x³."
         },
         {
           "id": "tip-reduire",
           "type": "callout",
           "variant": "tip",
           "title": "Réduire",
-          "text": "On ne regroupe que des termes semblables : 7x + 2x = 9x, mais 7x + 2 ne se réduit pas."
+          "text": "On ne regroupe que des termes semblables : 7x + 2x = 9x, mais 7x + 2 ne se réduit pas. Dans 9x, le nombre 9 s'appelle le **coefficient** de x."
         },
         {
           "id": "ex-developper",
@@ -335,20 +401,20 @@
           "type": "callout",
           "variant": "warning",
           "title": "Vrai ou faux ?",
-          "text": "Pour prouver qu'une affirmation est **vraie** pour tous les nombres, des exemples ne suffisent pas. Pour prouver qu'elle est **fausse**, un seul **contre-exemple** suffit. Et deux nombres différents demandent deux lettres différentes."
+          "text": "Pour prouver qu'une affirmation est **vraie** pour tous les nombres, des exemples ne suffisent pas. Pour prouver qu'elle est **fausse**, un seul **contre-exemple** suffit. Et deux nombres choisis **indépendamment** l'un de l'autre demandent deux lettres : 2n + 1 et 2p + 1. Deux entiers consécutifs s'écrivent avec une seule lettre : n et n + 1."
         },
         {
           "id": "ex-consecutifs",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "On veut prouver que la somme de trois entiers consécutifs est un multiple de 3. Complète.",
+          "prompt": "On veut prouver que la somme de cinq entiers consécutifs est un multiple de 5. Complète.",
           "competencies": ["c4.num.litteral.demontrer-propriete"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "template": "n + (n + 1) + (n + 2) = {}n + {} = {}(n + {})",
-          "bank": ["1", "2", "3", "3", "3", "6"],
-          "expected": ["3", "3", "3", "1"],
-          "explanation": "On réduit : n + n + n = 3n et 1 + 2 = 3. Puis on factorise : 3n + 3 = 3(n + 1). C'est 3 multiplié par un entier, donc un multiple de 3."
+          "template": "n + (n + 1) + (n + 2) + (n + 3) + (n + 4) = {}n + {} = {}(n + {})",
+          "bank": ["2", "5", "10", "4", "5"],
+          "expected": ["5", "10", "5", "2"],
+          "explanation": "On réduit : cinq fois n donne 5n, et 1 + 2 + 3 + 4 = 10. Puis on factorise : 5n + 10 = 5(n + 2). C'est 5 multiplié par un entier, donc un multiple de 5."
         },
         {
           "id": "ex-contre-exemple",
@@ -412,19 +478,35 @@
       "id": "exercices",
       "title": "Exercices et problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 18,
+      "estimatedDurationMinutes": 20,
       "blocks": [
         {
           "id": "ex-formule-carrelage",
           "type": "exercise",
-          "exerciseType": "numeric",
-          "prompt": "Un motif numéro n compte 5n + 2 carreaux. Quel est le numéro du motif qui compte 57 carreaux ?",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une suite de motifs, le motif numéro 1 compte 7 carreaux, et chaque motif en compte 5 de plus que le précédent. Combien de carreaux compte le motif numéro n ?",
           "competencies": ["c4.num.litteral.produire-formule"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 11,
-          "tolerance": 0,
-          "explanation": "On cherche n tel que 5n + 2 = 57. 5n = 55, donc n = 11."
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sept",
+              "text": "5n + 7",
+              "correct": false
+            },
+            {
+              "id": "choix-inv",
+              "text": "7n + 5",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "5n + 2",
+              "correct": true
+            }
+          ],
+          "explanation": "On part de 7 et on ajoute 5 à chaque motif suivant, soit n − 1 fois : 7 + 5(n − 1) = 5n + 2. Test pour n = 1 : 5 + 2 = 7. Les deux autres formules donnent 12 pour le motif 1."
         },
         {
           "id": "ex-calcul-astucieux",
@@ -480,6 +562,22 @@
           "answer": 12,
           "tolerance": 0,
           "explanation": "Avec x au départ : 3(x + 4) − 3x = 3x + 12 − 3x = 12. Le résultat ne dépend pas de x."
+        },
+        {
+          "id": "ex-somme-multiples",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "On veut prouver que la somme de deux multiples de 7 est un multiple de 7. Complète.",
+          "competencies": [
+            "c4.num.litteral.demontrer-propriete",
+            "c4.num.litteral.developper-factoriser"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "7n + 7p = {}({} + p)",
+          "bank": ["p", "14", "7", "n", "7n"],
+          "expected": ["7", "n"],
+          "explanation": "7 est un facteur commun : 7n + 7p = 7(n + p). n + p est un entier, donc la somme est un multiple de 7."
         },
         {
           "id": "ex-rediger-demontrer",

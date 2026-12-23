@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 45,
+  "estimatedDurationMinutes": 50,
   "status": "draft",
   "sections": [
     {
-      "id": "translation",
-      "title": "Faire glisser une figure",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,70 @@
             "utiliser ce que la translation conserve"
           ]
         },
+        {
+          "id": "auto-parallelogramme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un parallélogramme, que peut-on dire des côtés opposés ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "Ils sont parallèles et de même longueur",
+              "correct": true
+            },
+            {
+              "id": "choix-perp",
+              "text": "Ils sont perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-mil",
+              "text": "Ils se coupent en leur milieu",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont les **diagonales** qui se coupent en leur milieu, pas les côtés."
+        },
+        {
+          "id": "auto-symetrie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle transformation fait faire un demi-tour à une figure ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-axe",
+              "text": "La symétrie axiale",
+              "correct": false
+            },
+            {
+              "id": "choix-centre",
+              "text": "La symétrie centrale",
+              "correct": true
+            },
+            {
+              "id": "choix-agr",
+              "text": "Un agrandissement",
+              "correct": false
+            }
+          ],
+          "explanation": "La symétrie centrale fait tourner la figure d'un demi-tour autour de son centre. La symétrie axiale la retourne."
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Faire glisser une figure",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
         {
           "id": "intro-glisser",
           "type": "prose",
@@ -39,7 +103,7 @@
         {
           "id": "fig-translation",
           "type": "figure",
-          "alt": "Un quadrillage. Une flèche va de A à B : 4 carreaux vers la droite et 1 vers le haut. Le triangle MNP et son image sont décalés du même déplacement.",
+          "alt": "Un repère quadrillé. Une flèche va de A à B : 4 carreaux vers la droite et 1 vers le haut. Le triangle MNP et son image sont décalés du même déplacement.",
           "caption": "La translation qui transforme A en B : 4 carreaux à droite, 1 vers le haut.",
           "spec": {
             "axes": {
@@ -74,10 +138,10 @@
               },
               {
                 "name": "M",
-                "x": 1,
+                "x": 2,
                 "y": 1,
                 "label": {
-                  "placement": "below-left"
+                  "placement": "left"
                 }
               },
               {
@@ -85,15 +149,15 @@
                 "x": 4,
                 "y": 1,
                 "label": {
-                  "placement": "below-right"
+                  "placement": "right"
                 }
               },
               {
                 "name": "P",
-                "x": 2,
-                "y": 4,
+                "x": 3,
+                "y": 3,
                 "label": {
-                  "placement": "above-left"
+                  "placement": "above"
                 }
               }
             ],
@@ -124,7 +188,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Le parallélogramme",
-          "text": "Si la translation qui transforme A en B transforme M en M′, et si M n'est pas sur la droite (AB), alors **ABM′M** est un **parallélogramme**."
+          "text": "Si la translation qui transforme A en B transforme M en M′, et si M n'est pas sur la droite (AB), alors **ABM′M** est un **parallélogramme**. Inversement, si ABM′M est un parallélogramme, alors la translation qui transforme A en B transforme M en M′."
         },
         {
           "id": "methode-image",
@@ -141,6 +205,13 @@
               "text": "Vérifier : ABM′M est un parallélogramme."
             }
           ]
+        },
+        {
+          "id": "tip-quadrillage",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Sur un quadrillage",
+          "text": "Compte le déplacement de A à B : combien de carreaux à droite ou à gauche, combien vers le haut ou vers le bas. Fais le même déplacement à partir de M."
         },
         {
           "id": "warning-ordre-sommets",
@@ -265,7 +336,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Image d'une droite",
-          "text": "L'image d'une droite par une translation est une droite **parallèle** à celle-ci."
+          "text": "L'image d'une droite par une translation est une droite **parallèle** à celle-ci. Si le déplacement se fait le long de la droite, elle est sa propre image."
         },
         {
           "id": "fig-angles",
@@ -388,7 +459,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Superposable, mais pas retournée",
-          "text": "Une figure et son image par une translation ont la même orientation. Si la figure est retournée comme dans un miroir, c'est une symétrie axiale. Si elle a fait un demi-tour, c'est une symétrie centrale."
+          "text": "Par une translation, la figure n'est ni tournée ni retournée. Si la figure est retournée comme dans un miroir, c'est une symétrie axiale. Si elle a fait un demi-tour, c'est une symétrie centrale."
         },
         {
           "id": "ex-longueur-image",
@@ -478,13 +549,13 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 17,
+      "estimatedDurationMinutes": 19,
       "blocks": [
         {
           "id": "ex-frise",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Dans une frise, chaque motif est l'image du précédent par une translation de 3,5 cm vers la droite. À quelle distance du premier motif se trouve le 9e ?",
+          "prompt": "Dans une frise, chaque motif est l'image du précédent par une translation de 3,5 cm vers la droite. De combien de centimètres faut-il faire glisser le premier motif pour obtenir le 9e ?",
           "competencies": ["c4.geo.transformations.construire-translation"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -521,6 +592,19 @@
           "tolerance": 0,
           "unit": "cm²",
           "explanation": "La translation conserve les aires : 3 × 5 = 15 cm² pour chacun, donc 30 cm² en tout."
+        },
+        {
+          "id": "ex-angle-correspondant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux droites parallèles (d) et (d′) sont coupées par une sécante en A et en B. La translation qui transforme A en B transforme (d) en (d′). Un angle en A mesure 65°. Combien mesure l'angle correspondant en B ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La translation conserve les angles : l'angle correspondant en B est l'image de l'angle en A, il mesure 65°. 180 − 65 = 115° est la mesure de l'angle voisin."
         },
         {
           "id": "ex-rediger-translation",

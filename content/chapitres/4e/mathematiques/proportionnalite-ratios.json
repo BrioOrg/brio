@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 58,
+  "estimatedDurationMinutes": 65,
   "status": "draft",
   "sections": [
     {
-      "id": "quotients",
-      "title": "Les grandeurs quotients",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,40 @@
             "calculer une quatrième proportionnelle et partager une quantité"
           ]
         },
+        {
+          "id": "auto-prix-double",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "3 kg de carottes coutent 6 €. Combien coutent 9 kg ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 18,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "9 kg, c'est 3 fois plus : 3 × 6 = 18 €."
+        },
+        {
+          "id": "auto-minutes",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Combien de minutes y a-t-il dans trois quarts d'heure ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 45,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "60 ÷ 4 = 15, puis 3 × 15 = 45 minutes."
+        }
+      ]
+    },
+    {
+      "id": "quotients",
+      "title": "Les grandeurs quotients",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
         {
           "id": "intro-quotients",
           "type": "prose",
@@ -48,7 +82,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Regarde les unités",
-          "text": "Pour obtenir des km/h, la durée doit être en **heures** : 30 min = 0,5 h, et non 0,30 h. Et pour comparer deux prix, il faut la même unité, par exemple €/kg."
+          "text": "Pour obtenir des km/h, la durée doit être en **heures** : 30 min = 0,5 h et non 0,30 h. Et pour comparer deux prix, il faut la même unité, par exemple €/kg."
         },
         {
           "id": "ex-prix-kilo",
@@ -102,14 +136,14 @@
           "type": "callout",
           "variant": "definition",
           "title": "Rapport",
-          "text": "Le **rapport** de a à b est le quotient a/b. Si les deux grandeurs ont la **même unité**, le rapport n'a pas d'unité. Un arbre de 6 m et un arbuste de 1,5 m : le rapport est 6 ÷ 1,5 = 4. L'arbre est 4 fois plus haut."
+          "text": "Le **rapport** de a à b (b non nul) est le quotient a/b. Si les deux grandeurs ont la **même unité**, le rapport n'a pas d'unité. Un arbre de 6 m et un arbuste de 1,5 m : le rapport est 6 ÷ 1,5 = 4. L'arbre est 4 fois plus haut."
         },
         {
           "id": "def-ratio",
           "type": "callout",
           "variant": "definition",
           "title": "Ratio",
-          "text": "Deux nombres a et b sont **dans le ratio 2 : 3** si $\\dfrac{a}{2} = \\dfrac{b}{3}$. Pour 2 parts de l'un, il y a 3 parts de l'autre. Trois nombres peuvent aussi être dans un ratio, comme 2 : 3 : 7."
+          "text": "Deux nombres a et b sont **dans le ratio 2 : 3** si $\\dfrac{a}{2} = \\dfrac{b}{3}$. Pour 2 parts de l'un, il y a 3 parts de l'autre. Trois nombres a, b et c sont dans le ratio 2 : 3 : 7 si $\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{7}$."
         },
         {
           "id": "exemple-ratio",
@@ -123,7 +157,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Un ratio n'est pas une fraction du total",
-          "text": "Dans le ratio 1 : 3, le vinaigre est **1/4** du total, pas 1/3. On compte d'abord toutes les parts. Et l'**ordre** compte : 1 : 3 n'est pas 3 : 1."
+          "text": "Dans le ratio 1 : 3, le vinaigre est **1/4** du total, pas 1/3. On compte d'abord toutes les parts. Et l'**ordre** compte : 1 : 3 n'est pas 3 : 1. Enfin, on garde un ratio en **multipliant** ou en divisant les deux nombres par le même nombre, jamais en ajoutant : 2 : 3 donne 20 : 30, mais pas 12 : 13."
         },
         {
           "id": "ex-ratio-sirop",
@@ -307,8 +341,13 @@
       "id": "partager",
       "title": "Partager proportionnellement",
       "kind": "lesson",
-      "estimatedDurationMinutes": 7,
+      "estimatedDurationMinutes": 8,
       "blocks": [
+        {
+          "id": "intro-partage",
+          "type": "prose",
+          "text": "Partager une somme **proportionnellement** à 4 et 5, c'est la partager dans le ratio 4 : 5. Les parts et les nombres 4 et 5 forment un tableau de proportionnalité."
+        },
         {
           "id": "methode-partage",
           "type": "steps",
@@ -367,7 +406,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 19,
+      "estimatedDurationMinutes": 23,
       "blocks": [
         {
           "id": "ex-meilleur-achat",
@@ -424,6 +463,32 @@
           "answer": 21,
           "tolerance": 0,
           "explanation": "La différence compte 8 − 3 = 5 parts. Une part vaut 35 ÷ 5 = 7. Le plus petit est 3 × 7 = 21, et l'autre 56."
+        },
+        {
+          "id": "ex-rapport-hauteurs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une tour mesure 45 m et une maison 7,5 m. Combien de fois la tour est-elle plus haute que la maison ?",
+          "competencies": ["c4.ogd.proportionnalite.comparer-rapports"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "fois",
+          "explanation": "Le rapport des hauteurs est 45 ÷ 7,5 = 6. La différence, 37,5 m, ne répond pas à la question."
+        },
+        {
+          "id": "ex-quatrieme-recette",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour 6 personnes, une recette demande 450 g de riz. Quelle masse de riz faut-il pour 10 personnes ?",
+          "competencies": ["c4.ogd.proportionnalite.determiner-quatrieme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 750,
+          "tolerance": 0,
+          "unit": "g",
+          "explanation": "450 ÷ 6 = 75 g par personne, et 10 × 75 = 750 g. On n'ajoute pas 4 aux deux nombres."
         },
         {
           "id": "ex-rediger-ratio",

@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 52,
+  "estimatedDurationMinutes": 58,
   "status": "draft",
   "sections": [
     {
-      "id": "cercle",
-      "title": "Le cercle circonscrit d'un triangle rectangle",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,55 @@
             "construire un rectangle sans équerre"
           ]
         },
+        {
+          "id": "auto-angles",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle a un angle de 90° et un angle de 25°. Combien mesure le troisième ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "180 − 90 − 25 = 65°."
+        },
+        {
+          "id": "auto-diagonales",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle propriété ont les diagonales d'un rectangle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-long",
+              "text": "Elles ont la même longueur et le même milieu",
+              "correct": true
+            },
+            {
+              "id": "choix-perp",
+              "text": "Elles sont toujours perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-par",
+              "text": "Elles sont parallèles",
+              "correct": false
+            }
+          ],
+          "explanation": "Elles ne sont perpendiculaires que si le rectangle est un carré."
+        }
+      ]
+    },
+    {
+      "id": "cercle",
+      "title": "Le cercle circonscrit d'un triangle rectangle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
         {
           "id": "intro-rectangle",
           "type": "prose",
@@ -84,7 +133,7 @@
             "circles": [
               {
                 "center": "O",
-                "radius": 5
+                "through": "A"
               }
             ],
             "angleMarks": [
@@ -204,14 +253,14 @@
           "type": "callout",
           "variant": "example",
           "title": "Rédiger",
-          "text": "**On sait que** R est sur le cercle de diamètre [ST]. **Or**, si un point est sur un cercle de diamètre [AB], le triangle formé avec A et B est rectangle en ce point. **Donc** RST est rectangle en R."
+          "text": "**On sait que** R est sur le cercle de diamètre [ST] et qu'il est distinct de S et de T. **Or**, si un point autre que A et B est sur un cercle de diamètre [AB], le triangle formé avec A et B est rectangle en ce point. **Donc** RST est rectangle en R."
         },
         {
           "id": "warning-diametre",
           "type": "callout",
           "variant": "warning",
           "title": "Un diamètre, sinon rien",
-          "text": "Un triangle dont les trois sommets sont sur un cercle n'est pas forcément rectangle : tous les triangles ont un cercle circonscrit ! Il faut qu'un **côté** soit un **diamètre**."
+          "text": "Un triangle dont les trois sommets sont sur un cercle n'est pas forcément rectangle : tous les triangles ont un cercle circonscrit ! Il faut qu'un **côté** soit un **diamètre**. Si le centre du cercle est à l'intérieur du triangle, le triangle n'est pas rectangle."
         },
         {
           "id": "ex-sommet-droit",
@@ -306,7 +355,7 @@
               "text": "Tracer un cercle de centre O."
             },
             {
-              "text": "Tracer deux diamètres [AC] et [BD]."
+              "text": "Tracer deux diamètres **différents** [AC] et [BD]."
             },
             {
               "text": "Relier les quatre extrémités : ABCD est un rectangle."
@@ -381,7 +430,7 @@
             "circles": [
               {
                 "center": "O",
-                "radius": 5
+                "through": "A"
               }
             ]
           }
@@ -391,7 +440,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Rectangle, pas toujours carré",
-          "text": "Deux diamètres quelconques donnent un rectangle. Pour obtenir un **carré**, il faut en plus que les deux diamètres soient perpendiculaires."
+          "text": "Deux diamètres différents donnent toujours un rectangle. Pour obtenir un **carré**, il faut en plus que les deux diamètres soient perpendiculaires."
         },
         {
           "id": "ex-pourquoi-rectangle",
@@ -426,10 +475,7 @@
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Deux diamètres [AC] et [BD] d'un même cercle forment le rectangle ABCD. AC = 10 cm et AB = 8 cm. Calcule BC.",
-          "competencies": [
-            "c4.geo.triangles.construire-rectangle",
-            "c4.geo.triangles.utiliser-cercle-circonscrit"
-          ],
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 6,
@@ -449,7 +495,7 @@
           "choices": [
             {
               "id": "choix-milieu",
-              "text": "Croiser les cordes en leurs milieux et planter un piquet à chaque extrémité",
+              "text": "Tendre les cordes, les croiser en leurs milieux et planter un piquet à chaque extrémité",
               "correct": true
             },
             {
@@ -471,20 +517,20 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 16,
+      "estimatedDurationMinutes": 20,
       "blocks": [
         {
           "id": "ex-cote-inscrit",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "R est un point du cercle de diamètre [ST]. Le rayon du cercle est 6,5 cm et RS = 5 cm. Calcule RT.",
+          "prompt": "K est un point du cercle de diamètre [LM]. Le rayon du cercle est 6,5 cm et KL = 5 cm. Calcule KM.",
           "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 12,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Le diamètre ST mesure 13 cm. RST est rectangle en R. RT² = 13² − 5² = 169 − 25 = 144, donc RT = 12 cm. Le rayon n'est pas l'hypoténuse : il faut le doubler."
+          "explanation": "Le diamètre LM mesure 13 cm. KLM est rectangle en K. KM² = 13² − 5² = 169 − 25 = 144, donc KM = 12 cm. Le rayon n'est pas l'hypoténuse : il faut le doubler."
         },
         {
           "id": "ex-antenne",
@@ -508,7 +554,7 @@
             },
             {
               "id": "choix-hyp",
-              "text": "Au milieu de la route droite qui joint les deux villages les plus éloignés",
+              "text": "Au milieu du segment qui joint les deux villages les plus éloignés",
               "correct": true
             }
           ],
@@ -526,6 +572,47 @@
           "tolerance": 0,
           "unit": "cm²",
           "explanation": "C est sur le cercle de diamètre [AB], donc ABC est rectangle en C. Les côtés de l'angle droit sont [AC] et [BC] : 9 × 4 ÷ 2 = 18 cm²."
+        },
+        {
+          "id": "ex-diametre-rectangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour tracer un rectangle ABCD sans équerre, Nour trace un cercle de centre O et de rayon 3,5 cm, puis deux diamètres [AC] et [BD]. Combien mesure [BD] ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "[BD] est un diamètre : 2 × 3,5 = 7 cm. Les deux diagonales du rectangle ont la même longueur."
+        },
+        {
+          "id": "ex-diagonales-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux segments [AC] et [BD] ont la même longueur. Ils se coupent au milieu de [AC], mais pas au milieu de [BD]. ABCD est-il un rectangle ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car les diagonales ont la même longueur",
+              "correct": false
+            },
+            {
+              "id": "choix-sec",
+              "text": "Oui, car les diagonales se coupent",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car les diagonales n'ont pas le même milieu",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut **les deux** : le même milieu et la même longueur. Sans milieu commun, ABCD n'est même pas un parallélogramme."
         },
         {
           "id": "ex-rediger-cercle",

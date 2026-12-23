@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 52,
+  "estimatedDurationMinutes": 60,
   "status": "draft",
   "sections": [
     {
-      "id": "multiplier",
-      "title": "Multiplier deux nombres relatifs",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,38 @@
             "traduire un calcul en programme de calcul, et inversement"
           ]
         },
+        {
+          "id": "auto-somme-relatifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule −9 + 5.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -4,
+          "tolerance": 0,
+          "explanation": "Les signes sont contraires : 9 − 5 = 4, et le signe est celui de −9."
+        },
+        {
+          "id": "auto-soustraire-relatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 3 − (−8).",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 11,
+          "tolerance": 0,
+          "explanation": "Soustraire −8, c'est ajouter 8 : 3 + 8 = 11."
+        }
+      ]
+    },
+    {
+      "id": "multiplier",
+      "title": "Multiplier deux nombres relatifs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
         {
           "id": "intro-pertes",
           "type": "prose",
@@ -78,6 +110,13 @@
           "text": "Le produit de deux nombres de **même signe** est **positif**. Le produit de deux nombres de **signes contraires** est **négatif**."
         },
         {
+          "id": "tip-plusieurs-facteurs",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Plus de deux facteurs",
+          "text": "On calcule de proche en proche. Avec des facteurs non nuls, le produit est positif si le nombre de facteurs négatifs est **pair**, et négatif s'il est **impair**. Exemple : (−1) × (−2) × (−4) = 2 × (−4) = −8."
+        },
+        {
           "id": "warning-somme-produit",
           "type": "callout",
           "variant": "warning",
@@ -100,7 +139,7 @@
           "id": "ex-choisir-negatif",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Quel calcul a un résultat négatif ?",
+          "prompt": "Quel calcul a un résultat **strictement négatif** ?",
           "competencies": ["c4.num.relatifs.multiplier-nombres"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -122,7 +161,7 @@
               "correct": false
             }
           ],
-          "explanation": "Un seul facteur est négatif dans (−2) × 9 = −18. (−2) × (−9) = 18 est positif, et (−2) × 0 = 0 n'est ni strictement positif ni strictement négatif."
+          "explanation": "Un seul facteur est négatif dans (−2) × 9 = −18. (−2) × (−9) = 18 est positif, et (−2) × 0 = 0 n'est pas strictement négatif."
         },
         {
           "id": "ex-produit-decimal",
@@ -154,7 +193,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Signe d'un quotient",
-          "text": "On divise les distances à zéro. Le quotient de deux nombres de même signe est positif ; le quotient de deux nombres de signes contraires est négatif. On ne divise **jamais** par 0."
+          "text": "On divise les distances à zéro. Le quotient de deux nombres de même signe est positif ; le quotient de deux nombres de signes contraires est négatif. On ne divise **jamais** par 0. En revanche, 0 divisé par un nombre non nul donne 0."
         },
         {
           "id": "table-quotients",
@@ -236,7 +275,7 @@
       "id": "enchainer",
       "title": "Enchainer les opérations",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "methode-priorites",
@@ -288,7 +327,14 @@
           "type": "callout",
           "variant": "definition",
           "title": "Nommer un calcul",
-          "text": "On nomme un calcul d'après la **dernière** opération effectuée. 5 + 2 × 3 est une **somme** : celle de 5 et du produit de 2 par 3. (5 + 2) × 3 est un **produit** : celui de la somme de 5 et de 2 par 3."
+          "text": "On nomme un calcul d'après la **dernière** opération effectuée. 5 + 2 × 3 est une **somme** : celle de 5 et du produit de 2 par 3. (5 + 2) × 3 est un **produit** : celui de la somme de 5 et de 2 par 3. 5 × 2 − 3 est une **différence**. (5 + 1) ÷ 2 est un **quotient**."
+        },
+        {
+          "id": "exemple-programme",
+          "type": "callout",
+          "variant": "example",
+          "title": "D'un programme à un calcul",
+          "text": "« Choisir −3. Ajouter 7. Multiplier le résultat par 2. » se traduit par (−3 + 7) × 2 = 8. Les parenthèses montrent que l'addition est faite d'abord. Sans elles, −3 + 7 × 2 correspond à : « Choisir 7. Multiplier par 2. Ajouter −3. »"
         },
         {
           "id": "ex-enchainer-somme",
@@ -340,7 +386,7 @@
               "correct": true
             }
           ],
-          "explanation": "On effectue d'abord le produit (−4) × 6, puis on soustrait 10. La dernière opération est une soustraction : c'est une différence."
+          "explanation": "On effectue d'abord le produit (−4) × 6, puis on soustrait 10. La dernière opération est une soustraction : c'est une différence. Il y a trois nombres, mais (−4) et 6 sont des facteurs, pas des termes."
         },
         {
           "id": "ex-traduire-programme",
@@ -376,7 +422,7 @@
       "id": "exercices",
       "title": "Exercices et problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 19,
+      "estimatedDurationMinutes": 23,
       "blocks": [
         {
           "id": "ex-temperature",
@@ -438,7 +484,7 @@
           "id": "ex-signe-longue",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "On multiplie entre eux 7 nombres négatifs. Quel est le signe du produit ?",
+          "prompt": "On multiplie entre eux 7 nombres **strictement négatifs**. Quel est le signe du produit ?",
           "competencies": ["c4.num.relatifs.multiplier-nombres"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 3,
@@ -461,6 +507,47 @@
             }
           ],
           "explanation": "On les groupe par deux : chaque paire donne un produit positif. Il reste un facteur négatif seul, donc le produit est négatif. Seul le nombre de facteurs négatifs compte, pas leur valeur."
+        },
+        {
+          "id": "ex-calcul-vers-programme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel programme correspond au calcul (−6) × 2 + 5 ?",
+          "competencies": ["c4.num.relatifs.nommer-enchainement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-avant",
+              "text": "Choisir −6. Ajouter 5. Multiplier le résultat par 2.",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "Choisir −6. Multiplier par 2. Ajouter 5.",
+              "correct": true
+            },
+            {
+              "id": "choix-deux",
+              "text": "Choisir 2. Ajouter 5. Multiplier le résultat par −6.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans parenthèses, la multiplication passe d'abord : −6 × 2, puis + 5. Les deux autres programmes ajoutent 5 avant de multiplier : il faudrait des parenthèses."
+        },
+        {
+          "id": "ex-dette-partagee",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quatre associés partagent également une perte : le bilan est −62 €. Quel est le bilan de chacun, en euros ?",
+          "competencies": ["c4.num.relatifs.diviser-nombres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": -15.5,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "(−62) ÷ 4 = −15,5 : les signes sont contraires, le quotient est négatif. Chacun perd 15,50 €."
         },
         {
           "id": "ex-rediger-relatifs",

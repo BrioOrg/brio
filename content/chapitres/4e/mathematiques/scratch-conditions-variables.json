@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 56,
+  "estimatedDurationMinutes": 62,
   "status": "draft",
   "sections": [
     {
-      "id": "variables",
-      "title": "Manipuler une variable",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,55 @@
             "écrire et modifier un programme simple"
           ]
         },
+        {
+          "id": "auto-inegalite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour quel nombre x l'inégalité x < 5 est-elle vraie ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cinq",
+              "text": "x = 5",
+              "correct": false
+            },
+            {
+              "id": "choix-six",
+              "text": "x = 6",
+              "correct": false
+            },
+            {
+              "id": "choix-moins",
+              "text": "x = −8",
+              "correct": true
+            }
+          ],
+          "explanation": "−8 est plus petit que 5. 5 n'est pas **strictement** plus petit que 5."
+        },
+        {
+          "id": "auto-repeter",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un lutin répète 8 fois « avancer de 25 pas ». De combien de pas avance-t-il en tout ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 200,
+          "tolerance": 0,
+          "unit": "pas",
+          "explanation": "8 × 25 = 200 pas."
+        }
+      ]
+    },
+    {
+      "id": "variables",
+      "title": "Manipuler une variable",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
         {
           "id": "intro-boite",
           "type": "prose",
@@ -159,7 +208,7 @@
           "id": "code-parc",
           "type": "code",
           "language": "scratch",
-          "code": "quand le drapeau vert est cliqué\ndemander « Quelle est ta taille en cm ? » et attendre\nmettre taille à (réponse)\nsi (taille < 120) alors\n    dire « Attraction interdite »\nsinon\n    dire « Bienvenue ! »\nfin"
+          "code": "quand le drapeau vert est cliqué\ndemander « Ta taille en cm ? » et attendre\nmettre taille à (réponse)\nsi (taille < 120) alors\n    dire « Attraction interdite »\nsinon\n    dire « Bienvenue ! »\nfin"
         },
         {
           "id": "def-si",
@@ -242,7 +291,7 @@
           "id": "code-livraison",
           "type": "code",
           "language": "scratch",
-          "code": "quand le drapeau vert est cliqué\ndemander « Montant de la commande ? » et attendre\nmettre total à (réponse)\nsi (total < 40) alors\n    ajouter 6 à total\nfin\ndire (total)"
+          "code": "quand le drapeau vert est cliqué\ndemander « Montant ? » et attendre\nmettre total à (réponse)\nsi (total < 40) alors\n    ajouter 6 à total\nfin\ndire (total)"
         },
         {
           "id": "ex-livraison",
@@ -269,7 +318,7 @@
       "id": "ecrire",
       "title": "Écrire et modifier un programme",
       "kind": "lesson",
-      "estimatedDurationMinutes": 15,
+      "estimatedDurationMinutes": 16,
       "blocks": [
         {
           "id": "methode-ecrire",
@@ -309,6 +358,13 @@
           "variant": "warning",
           "title": "Modifier sans casser",
           "text": "Quand tu modifies un programme, change une seule chose à la fois et teste. Pour passer de 2 à 3 notes, il faut une troisième question, une troisième variable **et** diviser par 3."
+        },
+        {
+          "id": "rappel-polygone",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Rappel : tracer un polygone",
+          "text": "« Répéter 4 fois » exécute 4 fois le bloc. En faisant le tour d'une figure, le lutin tourne de 360° en tout. Pour un carré : 360 ÷ 4 = 90° à chaque sommet. On cherche l'angle dont le lutin **tourne**, pas l'angle de la figure."
         },
         {
           "id": "ex-modifier-moyenne",
@@ -416,7 +472,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 18,
+      "estimatedDurationMinutes": 21,
       "blocks": [
         {
           "id": "code-tirelire",
@@ -451,7 +507,7 @@
           "choices": [
             {
               "id": "choix-mettre",
-              "text": "Remplacer « ajouter 4 » par « mettre à 55 »",
+              "text": "Mettre argent à 55 au début, au lieu de 15",
               "correct": false
             },
             {
@@ -465,7 +521,7 @@
               "correct": true
             }
           ],
-          "explanation": "Il faut ajouter 55 − 15 = 40, soit 10 fois 4. En répétant 12 fois, on trouve 15 + 48 = 63. « Ajouter 4 » remplacé par « mettre à 55 » dirait bien 55, mais le programme ne calculerait plus rien : la tirelire n'augmenterait plus de 4 à chaque tour."
+          "explanation": "Il faut ajouter 55 − 15 = 40, soit 10 fois 4. En répétant 12 fois, on trouve 15 + 48 = 63. En mettant argent à 55 au début, on trouve 55 + 24 = 79 : les 6 ajouts ont lieu quand même."
         },
         {
           "id": "ex-modifier-carre",
@@ -482,6 +538,34 @@
           "tolerance": 0,
           "unit": "°",
           "explanation": "Le lutin fait un tour complet, 360°, en 3 fois : 360 ÷ 3 = 120°. 60° est l'angle du triangle, pas celui dont le lutin tourne."
+        },
+        {
+          "id": "ex-condition-note",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme doit dire « Erreur » si la note tapée n'est pas comprise entre 0 et 20. Quelle condition convient ?",
+          "competencies": ["c4.algo.programmes.ecrire-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-et",
+              "text": "(note < 0) et (note > 20)",
+              "correct": false
+            },
+            {
+              "id": "choix-dans",
+              "text": "(note > 0) ou (note < 20)",
+              "correct": false
+            },
+            {
+              "id": "choix-ou",
+              "text": "(note < 0) ou (note > 20)",
+              "correct": true
+            }
+          ],
+          "explanation": "La note est fausse si elle est trop petite **ou** trop grande. Aucun nombre n'est à la fois plus petit que 0 et plus grand que 20. La condition (note > 0) ou (note < 20) est vraie pour tous les nombres."
         },
         {
           "id": "ex-rediger-programme",

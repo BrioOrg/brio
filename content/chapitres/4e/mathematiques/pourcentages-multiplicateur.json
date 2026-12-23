@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 52,
+  "estimatedDurationMinutes": 56,
   "status": "draft",
   "sections": [
     {
-      "id": "pourcentages",
-      "title": "Calculer avec des pourcentages",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,39 @@
             "retrouver un prix de départ"
           ]
         },
+        {
+          "id": "auto-dix-pourcent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 10 % de 45 €.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 4.5,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "10 % d'un nombre, c'est ce nombre divisé par 10."
+        },
+        {
+          "id": "auto-ecriture",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 7 % sous forme décimale.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.07,
+          "tolerance": 0,
+          "explanation": "7 % = 7/100 = 0,07. 0,7 serait 70 %."
+        }
+      ]
+    },
+    {
+      "id": "pourcentages",
+      "title": "Calculer avec des pourcentages",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
         {
           "id": "intro-pourcent",
           "type": "prose",
@@ -42,6 +75,13 @@
           "variant": "definition",
           "title": "Trouver un pourcentage",
           "text": "On divise la **partie** par le **tout**, puis on multiplie par 100. 12 élèves sur 40 : 12 ÷ 40 = 0,3 = 30 %."
+        },
+        {
+          "id": "exemple-retrouver-tout",
+          "type": "callout",
+          "variant": "example",
+          "title": "Retrouver le tout",
+          "text": "30 % d'une somme valent 12 €. Donc 0,3 × somme = 12, et somme = 12 ÷ 0,3 = 40 €."
         },
         {
           "id": "tip-mental",
@@ -212,7 +252,7 @@
       "id": "evolutions",
       "title": "Retrouver, comparer, enchainer",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "calcul-prix-depart",
@@ -240,6 +280,13 @@
           "variant": "warning",
           "title": "Le chemin du retour",
           "text": "Pour revenir en arrière, on **divise** par le coefficient. Enlever 20 % à 90 € donnerait 72 €, pas 75 € : les 20 % ne portent pas sur le même prix."
+        },
+        {
+          "id": "exemple-taux",
+          "type": "callout",
+          "variant": "example",
+          "title": "Trouver le pourcentage d'évolution",
+          "text": "Un prix passe de 40 € à 46 €. Coefficient : arrivée ÷ **départ** = 46 ÷ 40 = 1,15. C'est une hausse de 15 %."
         },
         {
           "id": "exemple-deux-evolutions",
@@ -330,7 +377,7 @@
           "id": "ex-population",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Une ville de 40 000 habitants augmente de 5 % en un an, puis de 10 % l'année suivante. Combien compte-t-elle alors d'habitants ?",
+          "prompt": "La population d'une ville de 40 000 habitants augmente de 5 % en un an, puis de 10 % l'année suivante. Combien la ville compte-t-elle alors d'habitants ?",
           "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -375,7 +422,7 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 8,
-          "statement": "Un magasin augmente le prix d'un casque de 25 %, puis affiche « −25 % ». Le casque coutait 80 € au départ. 1) Calcule le prix après la hausse, puis après la remise. 2) Le client paie-t-il moins, autant ou plus qu'au départ ? 3) Calcule le coefficient multiplicateur global. Quel pourcentage d'évolution cela représente-t-il ? 4) Le résultat dépend-il du prix de départ ?",
+          "statement": "Un magasin augmente le prix d'un casque de 25 %, puis affiche « −25 % ». Le casque coutait 80 € au départ. 1) Calcule le prix après la hausse, puis après la remise. 2) Le client paie-t-il moins, autant ou plus qu'au départ ? 3) Calcule le coefficient multiplicateur global. Quel pourcentage d'évolution cela représente-t-il ? 4) Le pourcentage d'évolution trouvé dépend-il du prix de départ ?",
           "solution": "1) 80 × 1,25 = 100 €, puis 100 × 0,75 = 75 €. 2) Il paie 5 € de moins. 3) 1,25 × 0,75 = 0,9375 : c'est une baisse de 6,25 %. 4) Non : quel que soit le prix x, le prix final est 0,9375 × x. Le pourcentage est toujours le même."
         }
       ]

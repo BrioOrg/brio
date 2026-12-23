@@ -331,11 +331,11 @@ describe('buildDeck on the catalogue', () => {
       movedOntoExercise: decks.flat().filter((d) => d.kind === 'exercice' && d.blockIds.length > 1)
         .length,
     }).toEqual({
-      slides: 2091,
+      slides: 2161,
       fewest: 16,
-      median: 25,
+      median: 27,
       most: 38,
-      blocksPerSlide: { 0: 89, 1: 1624, 2: 277, 3: 84, 4: 13, 5: 4 },
+      blocksPerSlide: { 0: 89, 1: 1690, 2: 272, 3: 91, 4: 15, 5: 3, 6: 1 },
       movedOntoExercise: 51,
     })
   })

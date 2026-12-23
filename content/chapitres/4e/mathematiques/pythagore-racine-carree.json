@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 55,
+  "estimatedDurationMinutes": 59,
   "status": "draft",
   "sections": [
     {
-      "id": "racine",
-      "title": "La racine carrée",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 9,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,39 @@
             "calculer une longueur avec le théorème de Pythagore"
           ]
         },
+        {
+          "id": "auto-carre-neuf",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 11².",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 121,
+          "tolerance": 0,
+          "explanation": "11 × 11 = 121."
+        },
+        {
+          "id": "auto-aire-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est l'aire d'un carré de 6 cm de côté ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 36,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "6 × 6 = 36 cm²."
+        }
+      ]
+    },
+    {
+      "id": "racine",
+      "title": "La racine carrée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
         {
           "id": "intro-cote-carre",
           "type": "prose",
@@ -140,8 +173,17 @@
         {
           "id": "table-carres",
           "type": "table",
-          "headers": ["Nombre", "5", "6", "7", "8", "9", "10"],
-          "rows": [["Carré", "25", "36", "49", "64", "81", "100"]]
+          "headers": ["Nombre", "Carré", "Nombre", "Carré"],
+          "rows": [
+            ["0", "0", "7", "49"],
+            ["1", "1", "8", "64"],
+            ["2", "4", "9", "81"],
+            ["3", "9", "10", "100"],
+            ["4", "16", "11", "121"],
+            ["5", "25", "12", "144"],
+            ["6", "36", "13", "169"]
+          ],
+          "caption": "Les carrés à connaitre par cœur vont de 0 à 12."
         },
         {
           "id": "tip-calculatrice",
@@ -151,7 +193,7 @@
           "text": "La touche √ donne √20 ≈ 4,47. C'est une valeur **approchée** : on écrit ≈ et non =. La valeur exacte s'écrit √20."
         },
         {
-          "id": "ex-encadrer-trente",
+          "id": "ex-encadrer-quarante-deux",
           "type": "exercise",
           "exerciseType": "fill-blank",
           "prompt": "Encadre √42 par deux entiers consécutifs.",
@@ -164,7 +206,7 @@
           "explanation": "36 < 42 < 49, donc 6 < √42 < 7."
         },
         {
-          "id": "ex-encadrer-cent",
+          "id": "ex-encadrer-quatre-vingt-dix",
           "type": "exercise",
           "exerciseType": "fill-blank",
           "prompt": "Encadre √90 par deux entiers consécutifs.",
@@ -187,8 +229,8 @@
           "multiple": false,
           "choices": [
             {
-              "id": "choix-sept",
-              "text": "7",
+              "id": "choix-neuf",
+              "text": "9",
               "correct": false
             },
             {
@@ -202,7 +244,7 @@
               "correct": false
             }
           ],
-          "explanation": "65 est juste après 64 = 8², donc √65 est un peu plus grand que 8. 49 = 7² est bien plus loin."
+          "explanation": "64 < 65 < 81, donc √65 est entre 8 et 9. 65 est juste après 64, donc √65 est tout près de 8. 32 est à peu près la moitié de 65, pas sa racine carrée."
         }
       ]
     },
@@ -271,7 +313,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Théorème de Pythagore",
-          "text": "**Si** un triangle est rectangle, **alors** le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Ici : $FG^2 = EF^2 + EG^2$."
+          "text": "**Si** un triangle est rectangle, **alors** le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Ici : $FG^2 = EF^2 + EG^2$. On admet ce théorème."
         },
         {
           "id": "calcul-hypotenuse",
@@ -370,7 +412,7 @@
           "id": "ex-cote-droit",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "UVW est rectangle en U, avec VW = 26 cm et UV = 10 cm. Calcule UW.",
+          "prompt": "UVW est rectangle en U, avec VW = 26 cm et UV = 10 cm. Calcule UW. Tu peux utiliser la calculatrice.",
           "competencies": ["c4.geo.pythagore.calculer-longueur"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -383,7 +425,7 @@
           "id": "ex-hypotenuse-arrondie",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "KLM est rectangle en K, avec KL = 4 cm et KM = 7 cm. Calcule LM, arrondi au dixième.",
+          "prompt": "KLM est rectangle en K, avec KL = 4 cm et KM = 7 cm. Calcule LM, arrondi au dixième. Tu peux utiliser la calculatrice.",
           "competencies": ["c4.geo.pythagore.calculer-longueur"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -398,13 +440,13 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 19,
+      "estimatedDurationMinutes": 21,
       "blocks": [
         {
           "id": "ex-echelle",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Une échelle de 5 m est posée contre un mur vertical. Son pied est à 1,4 m du mur, sur un sol horizontal. À quelle hauteur touche-t-elle le mur ?",
+          "prompt": "Une échelle de 5 m est posée contre un mur vertical. Son pied est à 1,4 m du mur, sur un sol horizontal. À quelle hauteur touche-t-elle le mur ? Tu peux utiliser la calculatrice.",
           "competencies": ["c4.geo.pythagore.calculer-longueur"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -417,7 +459,7 @@
           "id": "ex-raccourci",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un champ rectangulaire mesure 80 m sur 150 m. Au lieu de suivre deux côtés, Sami traverse en diagonale. Combien de mètres gagne-t-il ?",
+          "prompt": "Un champ rectangulaire mesure 80 m sur 150 m. Au lieu de suivre deux côtés, Sami traverse en diagonale. Combien de mètres gagne-t-il ? Tu peux utiliser la calculatrice.",
           "competencies": ["c4.geo.pythagore.calculer-longueur"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
@@ -430,7 +472,7 @@
           "id": "ex-diagonale-carre",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Un carré a un côté de 3 cm. Encadre la longueur de sa diagonale par deux entiers consécutifs.",
+          "prompt": "Un carré a un côté de 3 cm. Encadre la longueur d de sa diagonale par deux entiers consécutifs.",
           "competencies": ["c4.geo.pythagore.calculer-longueur", "c4.num.racines.encadrer-racine"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -451,6 +493,19 @@
           "tolerance": 0,
           "unit": "cm²",
           "explanation": "L'aire est √7 × √7 = 7 cm²."
+        },
+        {
+          "id": "ex-carre-aire-encadrer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Une place carrée a une aire de 130 m². Encadre son côté c, en mètres, par deux entiers consécutifs.",
+          "competencies": ["c4.num.racines.encadrer-racine", "c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "{} < c < {}",
+          "bank": ["10", "11", "12", "65", "13"],
+          "expected": ["11", "12"],
+          "explanation": "c = √130. Comme 121 < 130 < 144, on a 11 < c < 12. 65 est la moitié de 130, pas sa racine carrée."
         },
         {
           "id": "ex-rediger-pythagore",

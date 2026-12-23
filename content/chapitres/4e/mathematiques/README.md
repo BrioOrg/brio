@@ -23,10 +23,10 @@ Les codes sont écrits sans leur préfixe `c4.`.
 | 1 | `multiplier-diviser-relatifs` | Multiplier et diviser des nombres relatifs | `num.relatifs.multiplier-nombres`, `num.relatifs.diviser-nombres`, `num.relatifs.enchainer-operations`, `num.relatifs.nommer-enchainement` |  | 📝 |
 | 2 | `produit-fractions` | Nombres rationnels et produit de fractions | `num.fractions.simplifier-ecriture`, `num.fractions.definir-rationnel`, `num.fractions.multiplier-rationnels`, `num.fractions.prendre-fraction` | 1 | 📝 |
 | 3 | `division-fractions` | Inverse et division de fractions | `num.fractions.determiner-inverse`, `num.fractions.diviser-rationnels`, `num.fractions.resoudre-quatre-operations`, `num.fractions.enchainer-operations` | 2 | 📝 |
-| 4 | `puissances-exposant-positif` | Les puissances d'exposant positif | `num.puissances.definir-exposant-positif`, `num.puissances.multiplier-puissances`, `num.puissances.resoudre-problemes` | 1 | 📝 |
+| 4 | `puissances-exposant-positif` | Les puissances d'exposant positif | `num.puissances.definir-exposant-positif`, `num.puissances.multiplier-puissances`, `num.puissances.resoudre-problemes` | 1, 2 | 📝 |
 | 5 | `pythagore-racine-carree` | Racine carrée et théorème de Pythagore | `num.racines.definir-racine`, `num.racines.encadrer-racine`, `geo.pythagore.calculer-longueur` | 4 | 📝 |
 | 6 | `reciproque-contraposee` | Réciproque et contraposée de Pythagore | `geo.pythagore.distinguer-reciproque`, `geo.pythagore.tester-rectangle` | 5 | 📝 |
-| 7 | `droite-des-milieux` | La droite des milieux | `geo.triangles.utiliser-droite-milieux` |  | 📝 |
+| 7 | `droite-des-milieux` | La droite des milieux | `geo.triangles.utiliser-droite-milieux` | 6 | 📝 |
 | 8 | `triangle-rectangle-cercle` | Triangle rectangle et cercle | `geo.triangles.utiliser-cercle-circonscrit`, `geo.triangles.construire-rectangle` | 6, 7 | 📝 |
 | 9 | `calcul-litteral-demontrer` | Calcul littéral : développer, factoriser, démontrer | `num.litteral.produire-formule`, `num.litteral.developper-factoriser`, `num.litteral.demontrer-propriete` | 1 | 📝 |
 | 10 | `equations-ax-b` | Équations du premier degré | `num.equations.resoudre-premier-degre`, `num.equations.modeliser-premier-degre`, `num.equations.approcher-solution` | 9 | 📝 |

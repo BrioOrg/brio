@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 58,
+  "estimatedDurationMinutes": 65,
   "status": "draft",
   "sections": [
     {
-      "id": "inverse",
-      "title": "L'inverse d'un nombre",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 9,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -25,6 +25,38 @@
           ]
         },
         {
+          "id": "auto-meme-denominateur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "$\\frac{3}{7}$ + $\\frac{2}{7}$ est égal à $\\frac{\\dots}{7}$. Quel est le nombre qui manque ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "Les dénominateurs sont égaux : on additionne les numérateurs, 3 + 2 = 5."
+        },
+        {
+          "id": "auto-denominateur-commun",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "$\\frac{2}{3}$ est égal à $\\frac{\\dots}{12}$. Quel est le nombre qui manque ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "12 = 3 × 4, donc on multiplie aussi 2 par 4 : 8."
+        }
+      ]
+    },
+    {
+      "id": "inverse",
+      "title": "L'inverse d'un nombre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
           "id": "intro-inverse",
           "type": "prose",
           "text": "4 × 0,25 = 1 ; 10 × 0,1 = 1. Ces nombres vont par deux : quand on les multiplie, on obtient 1."
@@ -34,34 +66,34 @@
           "type": "callout",
           "variant": "definition",
           "title": "Inverse",
-          "text": "Deux nombres sont **inverses** l'un de l'autre quand leur produit est égal à 1. L'inverse d'un nombre a non nul se note 1/a ou $a^{-1}$. Le nombre 0 n'a pas d'inverse."
+          "text": "Deux nombres sont **inverses** l'un de l'autre quand leur produit est égal à 1. L'inverse d'un nombre a non nul se note $\\frac{1}{a}$ ou $a^{-1}$. Le nombre 0 n'a pas d'inverse."
         },
         {
           "id": "prop-inverse-fraction",
           "type": "callout",
           "variant": "definition",
           "title": "Inverse d'une fraction",
-          "text": "Si a et b ne sont pas nuls, l'inverse de a/b est b/a, car a/b × b/a = 1. L'inverse de 7/3 est 3/7."
+          "text": "Si a et b ne sont pas nuls, l'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$, car $\\frac{a}{b}$ × $\\frac{b}{a}$ = 1. L'inverse de $\\frac{7}{3}$ est $\\frac{3}{7}$."
         },
         {
           "id": "warning-inverse-oppose",
           "type": "callout",
           "variant": "warning",
           "title": "Inverse et opposé",
-          "text": "L'**opposé** change le signe : l'opposé de 7/3 est −7/3. L'**inverse** échange le numérateur et le dénominateur, et **garde le signe** : l'inverse de −7/3 est −3/7."
+          "text": "L'**opposé** change le signe : l'opposé de $\\frac{7}{3}$ est −$\\frac{7}{3}$. L'**inverse** échange le numérateur et le dénominateur, et **garde le signe** : l'inverse de −$\\frac{7}{3}$ est −$\\frac{3}{7}$."
         },
         {
           "id": "ex-inverse-fraction",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Donne l'inverse de 5/8.",
+          "prompt": "Donne l'inverse de $\\frac{5}{8}$.",
           "competencies": ["c4.num.fractions.determiner-inverse"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 1,
           "template": "{}/{}",
-          "bank": ["5", "8", "−5", "−8"],
+          "bank": ["5", "8", "3", "40"],
           "expected": ["8", "5"],
-          "explanation": "5/8 × 8/5 = 40/40 = 1. On échange le numérateur et le dénominateur, sans changer le signe."
+          "explanation": "$\\frac{5}{8}$ × $\\frac{8}{5}$ = $\\frac{40}{40}$ = 1. On échange le numérateur et le dénominateur."
         },
         {
           "id": "ex-inverse-decimal",
@@ -73,7 +105,7 @@
           "estimatedDurationMinutes": 2,
           "answer": 5,
           "tolerance": 0,
-          "explanation": "0,2 × 5 = 1. On peut aussi écrire 0,2 = 1/5, dont l'inverse est 5."
+          "explanation": "0,2 × 5 = 1. On peut aussi écrire 0,2 = $\\frac{1}{5}$, dont l'inverse est 5."
         },
         {
           "id": "ex-inverse-negatif",
@@ -92,16 +124,16 @@
             },
             {
               "id": "choix-quart",
-              "text": "1/4",
+              "text": "$\\frac{1}{4}$",
               "correct": false
             },
             {
               "id": "choix-mquart",
-              "text": "−1/4",
+              "text": "−$\\frac{1}{4}$",
               "correct": true
             }
           ],
-          "explanation": "(−4) × (−1/4) = 1. 4 est l'opposé de −4, pas son inverse. (−4) × 1/4 donne −1."
+          "explanation": "(−4) × (−$\\frac{1}{4}$) = 1. 4 est l'opposé de −4, pas son inverse. (−4) × $\\frac{1}{4}$ donne −1."
         }
       ]
     },
@@ -109,12 +141,12 @@
       "id": "diviser",
       "title": "Diviser par une fraction",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 16,
       "blocks": [
         {
           "id": "intro-division",
           "type": "prose",
-          "text": "Combien de verres de 1/4 de litre peut-on remplir avec 3 litres ? Dans un litre, il y a 4 quarts. Dans 3 litres, il y en a 3 × 4 = 12. Donc 3 ÷ 1/4 = 3 × 4 : diviser par 1/4 revient à multiplier par 4."
+          "text": "Combien de verres de $\\frac{1}{4}$ de litre peut-on remplir avec 3 litres ? Dans un litre, il y a 4 quarts. Dans 3 litres, il y en a 3 × 4 = 12. Donc 3 ÷ $\\frac{1}{4}$ = 3 × 4 : diviser par $\\frac{1}{4}$ revient à multiplier par 4."
         },
         {
           "id": "prop-division",
@@ -160,36 +192,50 @@
           "text": "Dans une division, le premier nombre ne change pas. Seul le **diviseur**, celui qui est après le signe ÷, est remplacé par son inverse."
         },
         {
+          "id": "warning-diviser-agrandit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Diviser ne rend pas toujours plus petit",
+          "text": "Quand on divise un nombre strictement positif par une fraction comprise entre 0 et 1, le résultat est **plus grand** : 3 ÷ $\\frac{1}{4}$ = 12. Diviser par $\\frac{1}{4}$ n'est pas prendre le quart."
+        },
+        {
+          "id": "exemple-retrouver-tout",
+          "type": "callout",
+          "variant": "example",
+          "title": "Retrouver le tout",
+          "text": "Les $\\frac{2}{3}$ d'un nombre valent 18. Donc $\\frac{2}{3}$ × ? = 18, et ? = 18 ÷ $\\frac{2}{3}$ = 18 × $\\frac{3}{2}$ = 27. On ne prend pas les $\\frac{2}{3}$ de 18 : 18 est déjà la partie, pas le tout."
+        },
+        {
           "id": "ex-division-simple",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Calcule 2/7 ÷ 3/5. Donne une fraction simplifiée.",
+          "prompt": "Calcule $\\frac{2}{7}$ ÷ $\\frac{3}{5}$. Donne une fraction simplifiée le plus possible.",
           "competencies": ["c4.num.fractions.diviser-rationnels"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
           "template": "{}/{}",
           "bank": ["6", "35", "10", "21", "15"],
           "expected": ["10", "21"],
-          "explanation": "2/7 ÷ 3/5 = 2/7 × 5/3 = 10/21. 6/35 est le produit des deux fractions, pas leur quotient."
+          "explanation": "$\\frac{2}{7}$ ÷ $\\frac{3}{5}$ = $\\frac{2}{7}$ × $\\frac{5}{3}$ = $\\frac{10}{21}$. $\\frac{6}{35}$ est le produit des deux fractions, pas leur quotient."
         },
         {
           "id": "ex-division-entier",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Calcule 4/9 ÷ 6. Donne une fraction simplifiée le plus possible.",
+          "prompt": "Calcule $\\frac{4}{9}$ ÷ 6. Donne une fraction simplifiée le plus possible.",
           "competencies": ["c4.num.fractions.diviser-rationnels"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "template": "{}/{}",
           "bank": ["2", "27", "24", "9", "8", "3"],
           "expected": ["2", "27"],
-          "explanation": "L'inverse de 6 est 1/6 : 4/9 × 1/6 = 4/54 = 2/27. En multipliant par 6, on trouverait 8/3, qui est plus grand que 4/9 : impossible."
+          "explanation": "L'inverse de 6 est $\\frac{1}{6}$ : $\\frac{4}{9}$ × $\\frac{1}{6}$ = $\\frac{4}{54}$ = $\\frac{2}{27}$. En multipliant par 6, on trouverait $\\frac{8}{3}$, qui est plus grand que $\\frac{4}{9}$ : impossible."
         },
         {
           "id": "ex-division-verres",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Avec 6 litres de jus, combien de verres de 3/8 de litre peut-on remplir ?",
+          "prompt": "Avec 6 litres de jus, combien de verres de $\\frac{3}{8}$ de litre peut-on remplir ?",
           "competencies": [
             "c4.num.fractions.diviser-rationnels",
             "c4.num.fractions.resoudre-quatre-operations"
@@ -199,13 +245,13 @@
           "answer": 16,
           "tolerance": 0,
           "unit": "verres",
-          "explanation": "6 ÷ 3/8 = 6 × 8/3 = 48/3 = 16 verres."
+          "explanation": "6 ÷ $\\frac{3}{8}$ = 6 × $\\frac{8}{3}$ = $\\frac{48}{3}$ = 16 verres."
         },
         {
           "id": "ex-diviser-agrandit",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "On divise 10 par 2/3. Sans calculer, que peut-on dire du résultat ?",
+          "prompt": "On divise 10 par $\\frac{2}{3}$. Sans calculer, que peut-on dire du résultat ?",
           "competencies": ["c4.num.fractions.diviser-rationnels"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -223,11 +269,11 @@
             },
             {
               "id": "choix-six",
-              "text": "C'est les 2/3 de 10",
+              "text": "C'est les $\\frac{2}{3}$ de 10",
               "correct": false
             }
           ],
-          "explanation": "2/3 est plus petit que 1 : il y a plus de 10 paquets de 2/3 dans 10. En effet 10 × 3/2 = 15. Prendre les 2/3 de 10, c'est multiplier par 2/3."
+          "explanation": "$\\frac{2}{3}$ est plus petit que 1 : il y a plus de 10 paquets de $\\frac{2}{3}$ dans 10. En effet 10 × $\\frac{3}{2}$ = 15. Prendre les $\\frac{2}{3}$ de 10, c'est multiplier par $\\frac{2}{3}$."
         }
       ]
     },
@@ -284,45 +330,45 @@
           "type": "callout",
           "variant": "warning",
           "title": "Une somme ne se calcule pas comme un produit",
-          "text": "1/2 + 1/3 = 3/6 + 2/6 = 5/6, et non 2/5. On n'additionne jamais les dénominateurs."
+          "text": "$\\frac{1}{2}$ + $\\frac{1}{3}$ = $\\frac{3}{6}$ + $\\frac{2}{6}$ = $\\frac{5}{6}$, et non $\\frac{2}{5}$. On n'additionne jamais les dénominateurs."
         },
         {
           "id": "ex-enchainer-priorite",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Calcule 5/6 − 2/3 × 1/2. Donne une fraction simplifiée.",
+          "prompt": "Calcule $\\frac{5}{6}$ − $\\frac{2}{3}$ × $\\frac{1}{2}$. Donne une fraction simplifiée le plus possible.",
           "competencies": ["c4.num.fractions.enchainer-operations"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "template": "{}/{}",
           "bank": ["1", "2", "12", "3", "6"],
           "expected": ["1", "2"],
-          "explanation": "2/3 × 1/2 = 2/6. Puis 5/6 − 2/6 = 3/6 = 1/2. En commençant par la soustraction, on trouverait 1/12."
+          "explanation": "$\\frac{2}{3}$ × $\\frac{1}{2}$ = $\\frac{2}{6}$. Puis $\\frac{5}{6}$ − $\\frac{2}{6}$ = $\\frac{3}{6}$ = $\\frac{1}{2}$. En commençant par la soustraction, on trouverait $\\frac{1}{12}$."
         },
         {
           "id": "ex-enchainer-parentheses",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Calcule (1/4 + 2/3) ÷ 11/6. Donne une fraction simplifiée le plus possible.",
+          "prompt": "Calcule ($\\frac{1}{4}$ + $\\frac{2}{3}$) ÷ $\\frac{11}{6}$. Donne une fraction simplifiée le plus possible.",
           "competencies": ["c4.num.fractions.enchainer-operations"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
           "template": "{}/{}",
           "bank": ["1", "2", "121", "72", "3"],
           "expected": ["1", "2"],
-          "explanation": "1/4 + 2/3 = 3/12 + 8/12 = 11/12. Puis 11/12 × 6/11 = 6/12 = 1/2. En multipliant par 11/6 au lieu de 6/11, on trouverait 121/72."
+          "explanation": "$\\frac{1}{4}$ + $\\frac{2}{3}$ = $\\frac{3}{12}$ + $\\frac{8}{12}$ = $\\frac{11}{12}$. Puis $\\frac{11}{12}$ × $\\frac{6}{11}$ = $\\frac{6}{12}$ = $\\frac{1}{2}$. En multipliant par $\\frac{11}{6}$ au lieu de $\\frac{6}{11}$, on trouverait $\\frac{121}{72}$."
         },
         {
           "id": "ex-enchainer-entier",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Calcule 3 − 5/4 × 2/5. Donne la réponse sous forme décimale.",
+          "prompt": "Calcule 3 − $\\frac{5}{4}$ × $\\frac{2}{5}$. Donne la réponse sous forme décimale.",
           "competencies": ["c4.num.fractions.enchainer-operations"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 2.5,
           "tolerance": 0,
-          "explanation": "5/4 × 2/5 = 10/20 = 1/2. Puis 3 − 1/2 = 2,5."
+          "explanation": "$\\frac{5}{4}$ × $\\frac{2}{5}$ = $\\frac{10}{20}$ = $\\frac{1}{2}$. Puis 3 − $\\frac{1}{2}$ = 2,5."
         }
       ]
     },
@@ -330,13 +376,13 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 22,
+      "estimatedDurationMinutes": 25,
       "blocks": [
         {
           "id": "ex-ruban",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un ruban de 9/2 m est coupé en morceaux de 3/4 m. Combien de morceaux obtient-on ?",
+          "prompt": "Un ruban de $\\frac{9}{2}$ m est coupé en morceaux de $\\frac{3}{4}$ m. Combien de morceaux obtient-on ?",
           "competencies": [
             "c4.num.fractions.diviser-rationnels",
             "c4.num.fractions.resoudre-quatre-operations"
@@ -346,26 +392,26 @@
           "answer": 6,
           "tolerance": 0,
           "unit": "morceaux",
-          "explanation": "9/2 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6 morceaux."
+          "explanation": "$\\frac{9}{2}$ ÷ $\\frac{3}{4}$ = $\\frac{9}{2}$ × $\\frac{4}{3}$ = $\\frac{36}{6}$ = 6 morceaux."
         },
         {
           "id": "ex-pizza",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Trois amis mangent respectivement 1/4, 1/3 et 1/6 d'une pizza. Quelle fraction de la pizza reste-t-il ?",
+          "prompt": "Trois amis mangent respectivement $\\frac{1}{4}$, $\\frac{1}{3}$ et $\\frac{1}{6}$ d'une pizza. Quelle fraction de la pizza reste-t-il ? Donne une fraction simplifiée le plus possible.",
           "competencies": ["c4.num.fractions.resoudre-quatre-operations"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "template": "{}/{}",
           "bank": ["1", "4", "3", "13", "10"],
           "expected": ["1", "4"],
-          "explanation": "1/4 + 1/3 + 1/6 = 3/12 + 4/12 + 2/12 = 9/12 = 3/4. Il reste 1 − 3/4 = 1/4. En additionnant les dénominateurs, on trouverait 3/13 mangés : c'est faux."
+          "explanation": "$\\frac{1}{4}$ + $\\frac{1}{3}$ + $\\frac{1}{6}$ = $\\frac{3}{12}$ + $\\frac{4}{12}$ + $\\frac{2}{12}$ = $\\frac{9}{12}$ = $\\frac{3}{4}$. Il reste 1 − $\\frac{3}{4}$ = $\\frac{1}{4}$. En additionnant les dénominateurs, on trouverait $\\frac{3}{13}$ mangés : c'est faux."
         },
         {
           "id": "ex-trouver-total",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Les 3/5 d'un nombre valent 42. Quel est ce nombre ?",
+          "prompt": "Les $\\frac{3}{5}$ d'un nombre valent 42. Quel est ce nombre ?",
           "competencies": [
             "c4.num.fractions.resoudre-quatre-operations",
             "c4.num.fractions.diviser-rationnels"
@@ -374,13 +420,13 @@
           "estimatedDurationMinutes": 3,
           "answer": 70,
           "tolerance": 0,
-          "explanation": "3/5 × ? = 42, donc ? = 42 ÷ 3/5 = 42 × 5/3 = 70. Vérification : 3/5 × 70 = 42. Prendre les 3/5 de 42 serait une erreur : 42 est déjà la partie, pas le total."
+          "explanation": "$\\frac{3}{5}$ × ? = 42, donc ? = 42 ÷ $\\frac{3}{5}$ = 42 × $\\frac{5}{3}$ = 70. Vérification : $\\frac{3}{5}$ × 70 = 42. Prendre les $\\frac{3}{5}$ de 42 serait une erreur : 42 est déjà la partie, pas le total."
         },
         {
           "id": "ex-vitesse-tortue",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Une tortue parcourt 3/10 km en 3/4 d'heure. Quelle est sa vitesse en km/h ? Donne la réponse sous forme décimale.",
+          "prompt": "Une tortue parcourt $\\frac{3}{10}$ km en $\\frac{3}{4}$ d'heure. La vitesse est le quotient de la distance par la durée. Quelle est sa vitesse, en km/h ? Donne la réponse sous forme décimale.",
           "competencies": [
             "c4.num.fractions.resoudre-quatre-operations",
             "c4.num.fractions.diviser-rationnels"
@@ -390,13 +436,13 @@
           "answer": 0.4,
           "tolerance": 0,
           "unit": "km/h",
-          "explanation": "On divise la distance par la durée : 3/10 ÷ 3/4 = 3/10 × 4/3 = 12/30 = 0,4 km/h."
+          "explanation": "On divise la distance par la durée : $\\frac{3}{10}$ ÷ $\\frac{3}{4}$ = $\\frac{3}{10}$ × $\\frac{4}{3}$ = $\\frac{12}{30}$ = 0,4 km/h."
         },
         {
           "id": "ex-fraction-trajet",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Un car roule 1/3 du trajet le matin et les 3/4 du **reste** l'après-midi. Quelle fraction du trajet reste-t-il à parcourir le soir ?",
+          "prompt": "Un car roule $\\frac{1}{3}$ du trajet le matin et les $\\frac{3}{4}$ du **reste** l'après-midi. Quelle fraction du trajet reste-t-il à parcourir le soir ? Donne une fraction simplifiée le plus possible.",
           "competencies": [
             "c4.num.fractions.resoudre-quatre-operations",
             "c4.num.fractions.enchainer-operations"
@@ -406,7 +452,47 @@
           "template": "{}/{} du trajet",
           "bank": ["1", "6", "2", "12", "4"],
           "expected": ["1", "6"],
-          "explanation": "Après le matin, il reste 2/3. L'après-midi, il parcourt 3/4 × 2/3 = 1/2 du trajet. Il reste 1 − 1/3 − 1/2 = 1/6."
+          "explanation": "Après le matin, il reste $\\frac{2}{3}$. L'après-midi, il parcourt $\\frac{3}{4}$ × $\\frac{2}{3}$ = $\\frac{1}{2}$ du trajet. Il reste 1 − $\\frac{1}{3}$ − $\\frac{1}{2}$ = $\\frac{1}{6}$."
+        },
+        {
+          "id": "ex-notation-inverse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $4^{-1}$. Donne la réponse sous forme décimale.",
+          "competencies": ["c4.num.fractions.determiner-inverse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.25,
+          "tolerance": 0,
+          "explanation": "$4^{-1}$ est une notation de l'inverse de 4 : $\\frac{1}{4}$ = 0,25. Ce n'est pas −4, qui est l'opposé."
+        },
+        {
+          "id": "ex-produit-un",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quel nombre faut-il multiplier −$\\frac{3}{5}$ pour obtenir 1 ?",
+          "competencies": ["c4.num.fractions.determiner-inverse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-opp",
+              "text": "$\\frac{3}{5}$",
+              "correct": false
+            },
+            {
+              "id": "choix-inv",
+              "text": "−$\\frac{5}{3}$",
+              "correct": true
+            },
+            {
+              "id": "choix-sans",
+              "text": "$\\frac{5}{3}$",
+              "correct": false
+            }
+          ],
+          "explanation": "C'est l'inverse de −$\\frac{3}{5}$ : −$\\frac{5}{3}$, car −$\\frac{3}{5}$ × (−$\\frac{5}{3}$) = 1. Avec $\\frac{5}{3}$, on obtiendrait −1. $\\frac{3}{5}$ est l'opposé."
         },
         {
           "id": "ex-rediger-division",
@@ -416,8 +502,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 7,
-          "statement": "Un pâtissier a 5/2 kg de farine. Un gâteau en demande 3/8 kg. 1) Combien de gâteaux entiers peut-il faire ? 2) Quelle masse de farine lui reste-t-il ? Donne une fraction de kilogramme.",
-          "solution": "1) 5/2 ÷ 3/8 = 5/2 × 8/3 = 40/6 = 20/3, soit environ 6,7. Il peut faire 6 gâteaux entiers. 2) 6 gâteaux demandent 6 × 3/8 = 18/8 = 9/4 kg. Il reste 5/2 − 9/4 = 10/4 − 9/4 = 1/4 kg."
+          "statement": "Un pâtissier a $\\frac{5}{2}$ kg de farine. Un gâteau en demande $\\frac{3}{8}$ kg. 1) Combien de gâteaux entiers peut-il faire ? 2) Quelle masse de farine lui reste-t-il ? Donne une fraction de kilogramme.",
+          "solution": "1) $\\frac{5}{2}$ ÷ $\\frac{3}{8}$ = $\\frac{5}{2}$ × $\\frac{8}{3}$ = $\\frac{40}{6}$ = $\\frac{20}{3}$, soit environ 6,7. Il peut faire 6 gâteaux entiers. 2) 6 gâteaux demandent 6 × $\\frac{3}{8}$ = $\\frac{18}{8}$ = $\\frac{9}{4}$ kg. Il reste $\\frac{5}{2}$ − $\\frac{9}{4}$ = $\\frac{10}{4}$ − $\\frac{9}{4}$ = $\\frac{1}{4}$ kg."
         }
       ]
     }

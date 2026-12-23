@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 65,
+  "estimatedDurationMinutes": 75,
   "status": "draft",
   "sections": [
     {
-      "id": "moyenne",
-      "title": "La moyenne pondérée",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -25,6 +25,39 @@
           ]
         },
         {
+          "id": "auto-moyenne-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est la moyenne de 7, 9 et 14 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "7 + 9 + 14 = 30, et 30 ÷ 3 = 10."
+        },
+        {
+          "id": "auto-effectif-total",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un sondage, 5 élèves choisissent le judo, 8 le foot et 7 la danse. Quel est l'effectif total ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "élèves",
+          "explanation": "5 + 8 + 7 = 20 élèves."
+        }
+      ]
+    },
+    {
+      "id": "moyenne",
+      "title": "La moyenne pondérée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
           "id": "intro-fratrie",
           "type": "prose",
           "text": "Dans une classe de 20 élèves, 6 n'ont ni frère ni sœur, 8 en ont un ou une, 5 en ont deux et 1 en a quatre. Écrire 20 nombres serait long : on multiplie chaque valeur par le nombre de fois où elle apparait."
@@ -34,7 +67,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Moyenne pondérée",
-          "text": "On multiplie chaque valeur par son **effectif**, on ajoute les produits, puis on divise par l'**effectif total**."
+          "text": "On multiplie chaque valeur par son **effectif**, on ajoute les produits, puis on divise par l'**effectif total**. Des notes peuvent avoir un **coefficient** : il joue le rôle de l'effectif. 14 (coefficient 2) et 8 (coefficient 1) : (14 × 2 + 8 × 1) ÷ (2 + 1) = 12."
         },
         {
           "id": "table-fratrie",
@@ -116,7 +149,7 @@
           "id": "ex-moyenne-diagramme",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Le diagramme donne le nombre de buts d'une équipe pendant 12 matchs. 0 but : 2 matchs ; 1 but : 5 ; 2 buts : 4 ; 3 buts : 1. Combien de buts marque-t-elle en moyenne par match ? Arrondis au dixième.",
+          "prompt": "Le diagramme donne le nombre de buts d'une équipe pendant 12 matchs. Combien de buts marque-t-elle en moyenne par match ? Arrondis au dixième.",
           "competencies": ["c4.ogd.statistiques.calculer-moyenne-ponderee"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -179,14 +212,14 @@
           "type": "callout",
           "variant": "definition",
           "title": "Étendue",
-          "text": "L'**étendue** est la différence entre la plus grande et la plus petite **valeur**. Plus elle est petite, plus les valeurs sont resserrées."
+          "text": "L'**étendue** est la différence entre la plus grande et la plus petite **valeur**. Plus elle est petite, plus les valeurs sont resserrées. Dans le diagramme des buts, les valeurs vont de 0 à 3 buts : l'étendue est 3 buts, quelle que soit la hauteur des barres. Dans un diagramme circulaire, les valeurs sont les noms des secteurs, pas leur taille."
         },
         {
           "id": "warning-valeurs",
           "type": "callout",
           "variant": "warning",
           "title": "Valeurs, pas effectifs",
-          "text": "Il faut **ranger** avant de chercher le milieu. Et pour l'étendue, on soustrait des **valeurs** : dans un tableau ou un diagramme, on ne soustrait pas les effectifs."
+          "text": "Il faut **ranger** avant de chercher le milieu. Et pour l'étendue, on soustrait des **valeurs** : dans un tableau ou un diagramme, on ne soustrait pas les effectifs. Avec des températures de −3 °C à 5 °C, l'étendue est 5 − (−3) = 8 °C."
         },
         {
           "id": "ex-mediane-impaire",
@@ -225,7 +258,7 @@
           "choices": [
             {
               "id": "choix-tous",
-              "text": "Le joueur le plus fréquent mesure 1,82 m",
+              "text": "La taille la plus fréquente est 1,82 m",
               "correct": false
             },
             {
@@ -287,14 +320,14 @@
           "type": "callout",
           "variant": "definition",
           "title": "Ce qu'il faut retenir",
-          "text": "Une valeur extrême change beaucoup la **moyenne** et l'**étendue**. Elle change peu la **médiane**."
+          "text": "Une valeur extrême change beaucoup la **moyenne** et l'**étendue**. **En général**, elle change peu la **médiane**."
         },
         {
           "id": "tip-tableur",
           "type": "callout",
           "variant": "tip",
           "title": "Au tableur",
-          "text": "Si les valeurs sont dans les cellules A1 à A20 : =MOYENNE(A1:A20) ; =MEDIANE(A1:A20) ; =MAX(A1:A20)-MIN(A1:A20). Le tableur n'a pas besoin que les valeurs soient rangées. Le signe = est indispensable."
+          "text": "Si les valeurs sont dans les cellules A1 à A20 : =MOYENNE(A1:A20) ; =MEDIANE(A1:A20) ; =MAX(A1:A20)-MIN(A1:A20). Le tableur n'a pas besoin que les valeurs soient rangées. Le signe = est indispensable. Pour compter les cellules, attention : de A5 à A12, il y en a 12 − 5 + 1 = 8, car on compte aussi la première."
         },
         {
           "id": "warning-comparer",
@@ -436,7 +469,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 22,
+      "estimatedDurationMinutes": 30,
       "blocks": [
         {
           "id": "ex-note-manquante",
@@ -513,7 +546,7 @@
           "id": "ex-choisir-pile",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Durée de vie de deux marques de piles. Marque X : moyenne 40 h, étendue 4 h. Marque Y : moyenne 41 h, étendue 30 h. Pour une lampe qui doit tenir 35 h à coup sûr, laquelle choisir ?",
+          "prompt": "On a testé des piles de deux marques. Marque X : durée moyenne 40 h, étendue 4 h. Marque Y : durée moyenne 41 h, étendue 30 h. On veut une lampe qui tienne au moins 35 h. Quelle marque est la plus sûre ?",
           "competencies": ["c4.ogd.statistiques.comparer-series"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 3,
@@ -521,7 +554,7 @@
           "choices": [
             {
               "id": "choix-x",
-              "text": "X : aucune pile ne peut durer moins de 36 h",
+              "text": "X : aucune pile testée n'a duré moins de 36 h",
               "correct": true
             },
             {
@@ -535,7 +568,63 @@
               "correct": false
             }
           ],
-          "explanation": "Pour X, la moyenne est 40 h et l'écart entre les valeurs extrêmes est 4 h : aucune valeur n'est plus de 4 h en dessous de la moyenne, donc toutes dépassent ou valent 36 h. Pour Y, certaines piles peuvent durer beaucoup moins."
+          "explanation": "Pour X, la moyenne est 40 h et l'écart entre les valeurs extrêmes est 4 h : aucune valeur n'est plus de 4 h en dessous de la moyenne, donc toutes dépassent ou valent 36 h. Pour Y, certaines piles ont pu durer beaucoup moins."
+        },
+        {
+          "id": "ex-mediane-tableau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "15 familles répondent à une question : 4 n'ont pas d'animal, 5 en ont un, 3 en ont deux et 3 en ont trois. Quel est le nombre médian d'animaux ?",
+          "competencies": ["c4.ogd.statistiques.determiner-mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 1,
+          "tolerance": 0,
+          "explanation": "Il y a 15 valeurs rangées : la médiane est la 8e. Les 4 premières valent 0 et les 5 suivantes valent 1 : la 8e vaut 1."
+        },
+        {
+          "id": "ex-etendue-inconnue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L'étendue des tailles d'une équipe est 27 cm. Le plus petit joueur mesure 158 cm. Combien mesure le plus grand ?",
+          "competencies": ["c4.ogd.statistiques.calculer-etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 185,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Plus grande valeur − 158 = 27, donc la plus grande valeur est 158 + 27 = 185 cm."
+        },
+        {
+          "id": "ex-moyenne-ponderee-tableur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un tableur, les valeurs sont en B1:B5 et leurs effectifs en C1:C5. La cellule D6 contient la somme des produits valeur × effectif. Quelle formule donne la moyenne ?",
+          "competencies": [
+            "c4.ogd.statistiques.utiliser-tableur",
+            "c4.ogd.statistiques.calculer-moyenne-ponderee"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cinq",
+              "text": "=D6/5",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "=D6/SOMME(C1:C5)",
+              "correct": true
+            },
+            {
+              "id": "choix-moy",
+              "text": "=MOYENNE(B1:B5)",
+              "correct": false
+            }
+          ],
+          "explanation": "On divise par l'effectif total, la somme des effectifs. 5 est le nombre de valeurs différentes, et MOYENNE(B1:B5) ne tient pas compte des effectifs."
         },
         {
           "id": "ex-rediger-stat",

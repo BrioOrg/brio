@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 50,
+  "estimatedDurationMinutes": 59,
   "status": "draft",
   "sections": [
     {
-      "id": "logique",
-      "title": "Propriété, réciproque, contraposée",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,54 @@
             "prouver qu'un triangle n'est pas rectangle"
           ]
         },
+        {
+          "id": "auto-somme-carres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 5² + 12².",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 169,
+          "tolerance": 0,
+          "explanation": "25 + 144 = 169. On calcule chaque carré avant d'additionner."
+        },
+        {
+          "id": "auto-hypotenuse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle EFG est rectangle en G. Quelle est son hypoténuse ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-eg",
+              "text": "[EG]",
+              "correct": false
+            },
+            {
+              "id": "choix-fg",
+              "text": "[FG]",
+              "correct": false
+            },
+            {
+              "id": "choix-ef",
+              "text": "[EF]",
+              "correct": true
+            }
+          ],
+          "explanation": "L'hypoténuse est le côté opposé à l'angle droit G : [EF]."
+        }
+      ]
+    },
+    {
+      "id": "logique",
+      "title": "Propriété, réciproque, contraposée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
         {
           "id": "intro-pluie",
           "type": "prose",
@@ -48,9 +96,13 @@
           "type": "table",
           "headers": ["Phrase", "Forme", "Vraie ?"],
           "rows": [
-            ["Si un nombre se termine par 0, alors il est pair.", "propriété", "oui"],
-            ["Si un nombre est pair, alors il se termine par 0.", "réciproque", "non : 14"],
-            ["Si un nombre est impair, alors il ne se termine pas par 0.", "contraposée", "oui"]
+            ["Si un nombre entier se termine par 0, alors il est pair.", "propriété", "oui"],
+            ["Si un nombre entier est pair, alors il se termine par 0.", "réciproque", "non : 14"],
+            [
+              "Si un nombre entier est impair, alors il ne se termine pas par 0.",
+              "contraposée",
+              "oui"
+            ]
           ]
         },
         {
@@ -58,7 +110,14 @@
           "type": "callout",
           "variant": "tip",
           "title": "Le contre-exemple",
-          "text": "Un seul **contre-exemple** suffit pour prouver qu'une phrase « si… alors… » est fausse. Ici, 14 est pair et ne se termine pas par 0."
+          "text": "Un seul **contre-exemple** suffit pour prouver qu'une phrase « si… alors… » est fausse. Un contre-exemple vérifie la partie « si », mais pas la partie « alors ». Ici, 14 est pair et ne se termine pas par 0."
+        },
+        {
+          "id": "warning-nier",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Nier sans échanger ne suffit pas",
+          "text": "« Si un nombre entier ne se termine pas par 0, alors il n'est pas pair » n'est **ni** la réciproque, **ni** la contraposée de la propriété du tableau. Et cette phrase est fausse : 14 ne se termine pas par 0, mais il est pair."
         },
         {
           "id": "ex-trouver-reciproque",
@@ -120,7 +179,7 @@
           "id": "ex-trouver-contraposee",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Propriété : « Si un nombre est divisible par 9, alors il est divisible par 3. » Quelle est sa contraposée ?",
+          "prompt": "Propriété : « Si un nombre entier est divisible par 9, alors il est divisible par 3. » Quelle est sa contraposée ?",
           "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -128,17 +187,17 @@
           "choices": [
             {
               "id": "choix-recip",
-              "text": "Si un nombre est divisible par 3, alors il est divisible par 9.",
+              "text": "Si un nombre entier est divisible par 3, alors il est divisible par 9.",
               "correct": false
             },
             {
               "id": "choix-nega",
-              "text": "Si un nombre n'est pas divisible par 9, alors il n'est pas divisible par 3.",
+              "text": "Si un nombre entier n'est pas divisible par 9, alors il n'est pas divisible par 3.",
               "correct": false
             },
             {
               "id": "choix-contr",
-              "text": "Si un nombre n'est pas divisible par 3, alors il n'est pas divisible par 9.",
+              "text": "Si un nombre entier n'est pas divisible par 3, alors il n'est pas divisible par 9.",
               "correct": true
             }
           ],
@@ -150,7 +209,7 @@
       "id": "tester",
       "title": "Un triangle est-il rectangle ?",
       "kind": "lesson",
-      "estimatedDurationMinutes": 18,
+      "estimatedDurationMinutes": 19,
       "blocks": [
         {
           "id": "th-direct",
@@ -164,7 +223,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Sa réciproque est vraie",
-          "text": "**Si** le carré du plus grand côté d'un triangle est égal à la somme des carrés des deux autres, **alors** ce triangle est rectangle. Le plus grand côté est l'hypoténuse."
+          "text": "**Si** le carré du plus grand côté d'un triangle est égal à la somme des carrés des deux autres, **alors** ce triangle est rectangle. Le plus grand côté est l'hypoténuse. On admet cette réciproque."
         },
         {
           "id": "th-contraposee",
@@ -198,6 +257,70 @@
           "variant": "example",
           "title": "Un triangle rectangle",
           "text": "AB = 8 cm, AC = 6 cm, BC = 10 cm. D'une part, BC² = 100. D'autre part, AB² + AC² = 64 + 36 = 100. Les résultats sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en A, le sommet opposé à [BC]."
+        },
+        {
+          "id": "fig-triangle-rectangle",
+          "type": "figure",
+          "alt": "Un triangle ABC rectangle en A, avec AB = 8 cm, AC = 6 cm et BC = 10 cm.",
+          "caption": "L'angle droit est au sommet opposé au plus grand côté, [BC].",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 8,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 0,
+                "y": 6,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "A",
+                "from": "B",
+                "to": "C",
+                "right": true
+              }
+            ],
+            "labels": [
+              {
+                "text": "8 cm",
+                "x": 4,
+                "y": -0.8
+              },
+              {
+                "text": "6 cm",
+                "x": -1.1,
+                "y": 3
+              },
+              {
+                "text": "10 cm",
+                "x": 5,
+                "y": 3.6
+              }
+            ]
+          }
         },
         {
           "id": "exemple-non-rectangle",
@@ -334,7 +457,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 21,
+      "estimatedDurationMinutes": 26,
       "blocks": [
         {
           "id": "ex-corde-egyptienne",
@@ -397,7 +520,10 @@
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Un triangle a deux côtés de 15 cm et 36 cm. Quelle doit être la longueur du plus grand côté pour qu'il soit rectangle ?",
-          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "competencies": [
+            "c4.geo.pythagore.tester-rectangle",
+            "c4.geo.pythagore.calculer-longueur"
+          ],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 39,
@@ -434,6 +560,62 @@
           "explanation": "9² + 40² = 81 + 1 600 = 1 681 = 41². La diagonale partage le parallélogramme en triangles rectangles : il a un angle droit, c'est donc un rectangle. Ses côtés ne sont pas égaux : ce n'est pas un losange."
         },
         {
+          "id": "ex-raisonnement-faux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « Le triangle a pour côtés 12 cm, 35 cm et 37 cm. 12² + 35² = 37². Donc, d'après la contraposée, il est rectangle. » Quelle est l'erreur ?",
+          "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-calc",
+              "text": "Le calcul est faux",
+              "correct": false
+            },
+            {
+              "id": "choix-concl",
+              "text": "Le triangle n'est pas rectangle",
+              "correct": false
+            },
+            {
+              "id": "choix-nom",
+              "text": "C'est la réciproque qu'il faut citer, pas la contraposée",
+              "correct": true
+            }
+          ],
+          "explanation": "144 + 1 225 = 1 369 = 37² : le calcul et la conclusion sont justes. Quand l'égalité est vraie, on conclut avec la **réciproque**. La contraposée sert quand l'égalité est fausse."
+        },
+        {
+          "id": "ex-vraie-reciproque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle propriété vraie a une réciproque **vraie** aussi ?",
+          "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-pair",
+              "text": "Si un nombre entier est multiple de 10, alors il est multiple de 5.",
+              "correct": false
+            },
+            {
+              "id": "choix-tri",
+              "text": "Si un triangle a trois côtés égaux, alors il a trois angles égaux.",
+              "correct": true
+            },
+            {
+              "id": "choix-los",
+              "text": "Si un quadrilatère est un carré, alors c'est un losange.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un triangle qui a trois angles égaux est équilatéral : la réciproque est vraie. 15 est multiple de 5 mais pas de 10. Un losange n'est pas toujours un carré."
+        },
+        {
           "id": "ex-rediger-reciproque",
           "type": "exercise",
           "exerciseType": "paper",
@@ -441,8 +623,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 9,
-          "statement": "ABC est un triangle avec AB = 6,5 cm, AC = 6 cm et BC = 2,5 cm. 1) Démontre que ABC est rectangle, et précise en quel sommet. 2) Calcule son aire. 3) Énonce la propriété que tu as utilisée, puis sa contraposée.",
-          "solution": "1) Le plus grand côté est [AB]. AB² = 6,5² = 42,25 et AC² + BC² = 36 + 6,25 = 42,25. Les résultats sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en C. 2) Les côtés de l'angle droit sont [AC] et [BC] : l'aire est 6 × 2,5 ÷ 2 = 7,5 cm². 3) Propriété : si le carré du plus grand côté est égal à la somme des carrés des deux autres, alors le triangle est rectangle. Contraposée : si un triangle n'est pas rectangle, alors le carré du plus grand côté n'est pas égal à la somme des carrés des deux autres."
+          "statement": "ABC est un triangle avec AB = 6,5 cm, AC = 6 cm et BC = 2,5 cm. 1) Démontre que ABC est rectangle, et précise en quel sommet. 2) Calcule son aire. 3) Énonce la propriété que tu as utilisée. Est-ce le théorème de Pythagore, sa réciproque ou sa contraposée ? Explique.",
+          "solution": "1) Le plus grand côté est [AB]. AB² = 6,5² = 42,25 et AC² + BC² = 36 + 6,25 = 42,25. Les résultats sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en C. 2) Les côtés de l'angle droit sont [AC] et [BC] : l'aire est 6 × 2,5 ÷ 2 = 7,5 cm². 3) « Si le carré du plus grand côté d'un triangle est égal à la somme des carrés des deux autres, alors ce triangle est rectangle. » C'est la réciproque : on part de l'égalité pour conclure que le triangle est rectangle."
         }
       ]
     }

@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 55,
+  "estimatedDurationMinutes": 63,
   "status": "draft",
   "sections": [
     {
-      "id": "resoudre",
-      "title": "Résoudre ax + b = c",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -25,6 +25,38 @@
           ]
         },
         {
+          "id": "auto-trou-addition",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel nombre faut-il ajouter à 8 pour obtenir 3 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -5,
+          "tolerance": 0,
+          "explanation": "3 − 8 = −5. Vérification : 8 + (−5) = 3."
+        },
+        {
+          "id": "auto-trou-produit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel nombre faut-il multiplier par 7 pour obtenir 63 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "63 ÷ 7 = 9."
+        }
+      ]
+    },
+    {
+      "id": "resoudre",
+      "title": "Résoudre ax + b = c",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
           "id": "intro-balance",
           "type": "prose",
           "text": "Une balance est en équilibre : trois boites identiques et 2 kg d'un côté, 14 kg de l'autre. Retire 2 kg de chaque côté : l'équilibre reste. Trois boites pèsent 12 kg, donc une boite pèse 4 kg. Tu viens de résoudre 3x + 2 = 14."
@@ -34,14 +66,14 @@
           "type": "callout",
           "variant": "definition",
           "title": "Équation, solution",
-          "text": "Une **équation** est une égalité qui contient un nombre inconnu, noté par une lettre. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue qui rendent l'égalité vraie : ce sont les **solutions**."
+          "text": "Une **équation** est une égalité qui contient un nombre inconnu, noté par une lettre. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue qui rendent l'égalité vraie : ce sont les **solutions**. Ce qui est écrit de chaque côté du signe = s'appelle un **membre**."
         },
         {
           "id": "prop-operations",
           "type": "callout",
           "variant": "definition",
           "title": "Ce qu'on a le droit de faire",
-          "text": "Une équation garde les mêmes solutions quand on **ajoute ou soustrait** un même nombre aux deux membres, ou quand on **multiplie ou divise** les deux membres par un même nombre **non nul**."
+          "text": "Une équation garde les mêmes solutions quand on **ajoute ou soustrait** un même nombre (ou une même expression, comme 4x) aux deux membres, ou quand on **multiplie ou divise** les deux membres par un même nombre **non nul**."
         },
         {
           "id": "exemple-resoudre",
@@ -70,7 +102,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "D'abord le terme seul",
-          "text": "Dans 5x − 7 = 13, on s'occupe d'abord du −7, puis du 5. Et on fait la **même** opération dans les **deux** membres. Pour faire disparaitre −7, on ajoute 7 ; pour faire disparaitre un facteur 5, on **divise** par 5, on ne soustrait pas 5."
+          "text": "Dans 5x − 7 = 13, on s'occupe d'abord du −7, puis du 5. Et on fait la **même** opération dans les **deux** membres. Pour faire disparaitre −7, on ajoute 7 ; pour faire disparaitre un facteur 5, on **divise** par 5, on ne soustrait pas 5. Dans 4 − 2x = 18, le signe fait partie du terme : −2x = 14, puis on divise par **−2**, pas par 2 : x = −7."
         },
         {
           "id": "ex-equation-simple",
@@ -179,7 +211,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Deux tarifs",
-          "text": "Au ciné-club, la carte coute 15 € puis chaque séance 4 €. Sans carte, une séance coute 7 €. Pour x séances, les prix sont 15 + 4x et 7x. Ils sont égaux quand 15 + 4x = 7x, c'est-à-dire 3x = 15, donc pour 5 séances."
+          "text": "Au ciné-club, la carte coute 15 € puis chaque séance 4 €. Sans carte, une séance coute 7 €. Pour x séances, les prix sont 15 + 4x et 7x. Ils sont égaux quand 15 + 4x = 7x, c'est-à-dire 3x = 15, donc pour 5 séances. Vérification : 15 + 4 × 5 = 35 et 7 × 5 = 35."
         },
         {
           "id": "warning-regrouper",
@@ -220,13 +252,13 @@
           "id": "ex-deux-membres",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Résous l'équation 9x − 4 = 5x + 16.",
+          "prompt": "Résous l'équation 9x − 4 = 5x + 24.",
           "competencies": ["c4.num.equations.modeliser-premier-degre"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 5,
+          "answer": 7,
           "tolerance": 0,
-          "explanation": "On soustrait 5x : 4x − 4 = 16. On ajoute 4 : 4x = 20. Donc x = 5."
+          "explanation": "On soustrait 5x : 4x − 4 = 24. On ajoute 4 : 4x = 28. Donc x = 7."
         },
         {
           "id": "ex-ages",
@@ -247,7 +279,7 @@
       "id": "approcher",
       "title": "Chercher avec un tableur",
       "kind": "lesson",
-      "estimatedDurationMinutes": 9,
+      "estimatedDurationMinutes": 10,
       "blocks": [
         {
           "id": "intro-tableur",
@@ -267,6 +299,13 @@
           "variant": "example",
           "title": "Quand on ne tombe pas juste",
           "text": "Pour x² = 7 : 2² = 4 et 3² = 9, donc une solution est entre 2 et 3. On recommence avec 2,1 ; 2,2 ; … On trouve 2,6² = 6,76 et 2,7² = 7,29 : elle est entre 2,6 et 2,7."
+        },
+        {
+          "id": "exemple-algorithme",
+          "type": "callout",
+          "variant": "example",
+          "title": "Avec un algorithme",
+          "text": "Pour x² = 7 : partir de x = 2. **Tant que** x² est plus petit que 7, ajouter 0,1 à x. L'algorithme s'arrête à x = 2,7 car 2,7² = 7,29. Au tour d'avant, 2,6² = 6,76 était trop petit : la solution est entre 2,6 et 2,7."
         },
         {
           "id": "warning-conjecture",
@@ -349,7 +388,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 19,
+      "estimatedDurationMinutes": 24,
       "blocks": [
         {
           "id": "ex-perimetre-equation",
@@ -396,29 +435,69 @@
           "id": "ex-verifier-solution",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Lequel de ces nombres est solution de l'équation 5x − 2 = 3x + 8 ?",
-          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "prompt": "Lequel de ces nombres est solution de l'équation 5x − 2 = 3x + 14 ?",
+          "competencies": ["c4.num.equations.modeliser-premier-degre"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
           "multiple": false,
           "choices": [
             {
               "id": "choix-un",
-              "text": "1",
+              "text": "2",
               "correct": false
+            },
+            {
+              "id": "choix-huit",
+              "text": "8",
+              "correct": true
             },
             {
               "id": "choix-dix",
-              "text": "10",
+              "text": "12",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour x = 8 : 5 × 8 − 2 = 38 et 3 × 8 + 14 = 38. Pour x = 2, on trouve 8 et 20. Pour x = 12, on trouve 58 et 50."
+        },
+        {
+          "id": "ex-tableur-encadrer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On cherche x > 0 tel que x² + x = 40. Un tableur affiche 39,44 pour x = 5,8 et 40,71 pour x = 5,9. Quel encadrement est juste ?",
+          "competencies": ["c4.num.equations.approcher-solution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "5,8 < x < 5,9",
+              "correct": true
+            },
+            {
+              "id": "choix-avant",
+              "text": "5,7 < x < 5,8",
               "correct": false
             },
             {
-              "id": "choix-cinq",
-              "text": "5",
-              "correct": true
+              "id": "choix-apres",
+              "text": "5,9 < x < 6",
+              "correct": false
             }
           ],
-          "explanation": "Pour x = 5 : 5 × 5 − 2 = 23 et 3 × 5 + 8 = 23. Pour x = 1, on trouve 3 et 11. Pour x = 10, on trouve 48 et 38."
+          "explanation": "40 est compris entre 39,44 et 40,71 : x est donc entre 5,8 et 5,9."
+        },
+        {
+          "id": "ex-algorithme-arret",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un algorithme part de x = 1. Tant que x² est plus petit que 30, il ajoute 1 à x. Pour quelle valeur de x s'arrête-t-il ?",
+          "competencies": ["c4.num.equations.approcher-solution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "explanation": "5² = 25 est plus petit que 30 : il continue. 6² = 36 ne l'est pas : il s'arrête à 6. La solution de x² = 30 est donc entre 5 et 6."
         },
         {
           "id": "ex-rediger-equation",

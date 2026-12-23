@@ -5,14 +5,14 @@
   "subject": "mathematiques",
   "level": "4e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 52,
+  "estimatedDurationMinutes": 63,
   "status": "draft",
   "sections": [
     {
-      "id": "reconnaitre",
-      "title": "Reconnaitre une pyramide et un cône",
+      "id": "automatismes",
+      "title": "Automatismes",
       "kind": "lesson",
-      "estimatedDurationMinutes": 10,
+      "estimatedDurationMinutes": 2,
       "blocks": [
         {
           "id": "objectifs",
@@ -24,6 +24,40 @@
             "calculer leur volume"
           ]
         },
+        {
+          "id": "auto-volume-pave",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel est le volume d'un pavé droit de 5 cm sur 4 cm sur 3 cm ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 60,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "5 × 4 × 3 = 60 cm³."
+        },
+        {
+          "id": "auto-diametre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un disque a un diamètre de 14 cm. Quel est son rayon ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le rayon est la moitié du diamètre : 7 cm."
+        }
+      ]
+    },
+    {
+      "id": "reconnaitre",
+      "title": "Reconnaitre une pyramide et un cône",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
         {
           "id": "intro-solides",
           "type": "prose",
@@ -71,11 +105,21 @@
           "text": "Un **cône de révolution** est le solide obtenu en faisant tourner un triangle **rectangle** autour d'un côté de son **angle droit**. Sa base est un **disque**. Le segment qui joint le sommet à un point du cercle de base s'appelle une **génératrice**."
         },
         {
+          "id": "solide-cone",
+          "type": "solid",
+          "kind": "cone",
+          "alt": "Un cône de révolution de sommet S. Sa base est le disque de centre O.",
+          "caption": "Un cône de révolution : une base ronde et un sommet. Fais-le tourner.",
+          "radius": 3,
+          "height": 5,
+          "names": ["O", "S"]
+        },
+        {
           "id": "def-hauteur",
           "type": "callout",
           "variant": "definition",
           "title": "Hauteur",
-          "text": "La **hauteur** est la distance du sommet au plan de la base. Elle se mesure **perpendiculairement** à la base."
+          "text": "La **hauteur** est la distance du sommet au plan de la base. Elle se mesure **perpendiculairement** à la base. Dans un cône de révolution, elle arrive au **centre** du disque de base : la hauteur, un rayon et une génératrice forment un triangle **rectangle**, dont la génératrice est l'**hypoténuse**. On peut utiliser le théorème de Pythagore."
         },
         {
           "id": "tip-compter",
@@ -158,7 +202,7 @@
       "id": "representer",
       "title": "Changer de représentation",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 16,
       "blocks": [
         {
           "id": "table-representations",
@@ -175,15 +219,117 @@
               "un disque et un secteur de disque",
               "un disque avec un point au centre"
             ],
-            ["cylindre", "deux disques et un rectangle", "un disque"]
+            ["cylindre", "deux disques et un rectangle", "un disque"],
+            ["pavé droit", "six rectangles", "un rectangle"]
           ]
+        },
+        {
+          "id": "fig-patron-pyramide",
+          "type": "figure",
+          "alt": "Le patron d'une pyramide à base carrée : un carré ABCD entouré de quatre triangles isocèles égaux, un sur chaque côté.",
+          "caption": "Un patron de pyramide à base carrée : un carré et quatre triangles isocèles.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 4,
+                "y": 4,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "D",
+                "x": 0,
+                "y": 4,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "e",
+                "x": 2,
+                "y": -4,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "f",
+                "x": 8,
+                "y": 2,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "g",
+                "x": 2,
+                "y": 8,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "h",
+                "x": -4,
+                "y": 2,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C", "D"],
+                "tone": 1,
+                "fill": "soft"
+              },
+              {
+                "vertices": ["A", "e", "B"]
+              },
+              {
+                "vertices": ["B", "f", "C"]
+              },
+              {
+                "vertices": ["C", "g", "D"]
+              },
+              {
+                "vertices": ["D", "h", "A"]
+              }
+            ]
+          }
         },
         {
           "id": "tip-perspective",
           "type": "callout",
           "variant": "tip",
           "title": "En perspective cavalière",
-          "text": "Les arêtes cachées sont en **pointillés**. Les arêtes parallèles restent parallèles. La base d'une pyramide, posée à plat, est dessinée déformée : un carré devient un parallélogramme, un disque devient un ovale."
+          "text": "Les arêtes cachées sont en **pointillés**. Les arêtes parallèles restent parallèles. La base d'une pyramide, posée à plat, est dessinée déformée : un carré devient un parallélogramme, un disque devient un ovale. Le solide que tu fais tourner à l'écran n'est pas dessiné en perspective cavalière."
         },
         {
           "id": "prop-patron-cone",
@@ -191,6 +337,57 @@
           "variant": "definition",
           "title": "Le patron d'un cône",
           "text": "La surface latérale d'un cône, déroulée, est un **secteur de disque**. Son rayon est la **génératrice**, et la longueur de son arc est le **périmètre du disque de base**."
+        },
+        {
+          "id": "fig-patron-cone",
+          "type": "figure",
+          "alt": "Le patron d'un cône : un secteur de disque de centre S, et un disque de centre O qui touche son arc.",
+          "caption": "Un patron de cône : un secteur de disque et le disque de base.",
+          "spec": {
+            "points": [
+              {
+                "name": "S",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "O",
+                "x": 0,
+                "y": -7,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "t",
+                "x": 0,
+                "y": -5,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              }
+            ],
+            "circles": [
+              {
+                "center": "O",
+                "through": "t"
+              }
+            ],
+            "arcs": [
+              {
+                "center": "S",
+                "radius": 5,
+                "startAngle": 198,
+                "endAngle": 342,
+                "closed": "sector"
+              }
+            ]
+          }
         },
         {
           "id": "warning-patron",
@@ -273,10 +470,7 @@
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Un cône a un rayon de 9 cm et une hauteur de 12 cm. Quelle est la longueur d'une génératrice ?",
-          "competencies": [
-            "c4.geo.espace.relier-representations",
-            "c4.geo.espace.reconnaitre-pyramide-cone"
-          ],
+          "competencies": ["c4.geo.espace.relier-representations"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 15,
@@ -295,7 +489,7 @@
         {
           "id": "intro-tiers",
           "type": "prose",
-          "text": "Remplis de sable une pyramide creuse, puis verse-la dans un prisme de même base et de même hauteur. Il faut le faire trois fois. Même expérience avec un cône et un cylindre : trois fois aussi."
+          "text": "Remplis de sable une pyramide creuse, puis verse-la dans un prisme de même base et de même hauteur. Il faut le faire trois fois. Même expérience avec un cône et un cylindre : trois fois aussi. On admet que c'est toujours vrai."
         },
         {
           "id": "prop-volume",
@@ -363,7 +557,7 @@
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 16,
+      "estimatedDurationMinutes": 22,
       "blocks": [
         {
           "id": "ex-louvre",
@@ -403,6 +597,62 @@
           "tolerance": 0,
           "unit": "m³",
           "explanation": "Base : 3 × 2 = 6 m². V = 6 × 1,5 ÷ 3 = 3 m³."
+        },
+        {
+          "id": "ex-aretes-sommets",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pyramide a 7 sommets en tout. Combien a-t-elle d'arêtes ?",
+          "competencies": ["c4.geo.espace.reconnaitre-pyramide-cone"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "explanation": "Un sommet est la pointe : la base a donc 6 sommets et 6 côtés. Il y a 6 arêtes autour de la base et 6 vers la pointe : 12."
+        },
+        {
+          "id": "ex-rayon-secteur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cône a une hauteur de 12 cm et une génératrice de 13 cm. On trace son patron. Quel est le rayon du secteur de disque ?",
+          "competencies": ["c4.geo.espace.relier-representations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 13,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le rayon du secteur est la **génératrice** : 13 cm. La hauteur n'apparait pas sur le patron."
+        },
+        {
+          "id": "ex-choisir-solide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un solide a une seule base, et toutes ses autres faces sont des triangles qui se rejoignent en un point. Quel est ce solide ?",
+          "competencies": [
+            "c4.geo.espace.reconnaitre-pyramide-cone",
+            "c4.geo.espace.relier-representations"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cone",
+              "text": "Un cône",
+              "correct": false
+            },
+            {
+              "id": "choix-pyr",
+              "text": "Une pyramide",
+              "correct": true
+            },
+            {
+              "id": "choix-prisme",
+              "text": "Un prisme droit",
+              "correct": false
+            }
+          ],
+          "explanation": "Des faces latérales triangulaires qui se rejoignent : c'est une pyramide. Un cône n'a pas de face triangulaire, et un prisme a deux bases et des faces rectangulaires."
         },
         {
           "id": "ex-rediger-cone",
