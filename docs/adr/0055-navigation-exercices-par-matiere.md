@@ -1,6 +1,6 @@
 # 0055 — Exercices par matière, séparés par source
 
-- **Status**: Accepted
+- **Status**: Accepted — bibliothèque Brio remplacée par [0057](0057-s-entrainer.md)
 - **Date**: 2026-12-15
 - **Deciders**: validation produit dans le chat, [#498](https://github.com/BrioOrg/brio/issues/498)
 

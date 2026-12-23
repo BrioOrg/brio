@@ -10,6 +10,8 @@ const catalogueExerciseSchema = z.object({
   niveau: z.string(),
   matiere: z.string(),
   slug: z.string(),
+  /** The student already handed it in. */
+  remis: z.boolean(),
 })
 
 export type CatalogueExercise = z.infer<typeof catalogueExerciseSchema>
@@ -30,10 +32,6 @@ export function exerciseSubjectLabel(code: string, catalogue: Catalogue) {
   if (catalogueLabel) return catalogueLabel
   const knownLabel = styleMatiere(code).label
   return knownLabel === 'Matière non précisée' ? code : knownLabel
-}
-
-export function catalogueExercisesHref(matiere: string, niveau: string) {
-  return `/explorer/exercices?${new URLSearchParams({ matiere, niveau })}`
 }
 
 export function classExercisesHref(classe: string, matiere?: string) {

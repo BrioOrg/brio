@@ -30,37 +30,37 @@ describe('BottomNav', () => {
     expect(screen.getByRole('button', { name: /Communauté/ })).toBeInTheDocument()
   })
 
-  // critère 4 (#395) : six emplacements, Annales après Explorer, chacun un lien direct (ou
+  // critère 4 (#395) : six emplacements, S’entraîner après Explorer, chacun un lien direct (ou
   // l'onglet désactivé Communauté), aucun déplacé dans un menu.
-  it('keeps the six spaces in order, with Annales after Explorer and Communauté before Profil', async () => {
+  it('keeps the six spaces in order, with S’entraîner after Explorer and Communauté before Profil', async () => {
     await setup()
     const noms = screen.getAllByRole('listitem').map((li) => li.textContent)
     expect(noms).toEqual([
       'Accueil',
       'Ma classe',
       'Bibliothèque',
-      'Annales',
+      'S’entraîner',
       'Communauté — bientôt disponible',
       'Profil',
     ])
   })
 
-  // critère 2 (#395) : l'entrée Annales est un lien, jamais un bouton désactivé, même quand la
+  // critère 2 (#395) : l'entrée S’entraîner est un lien, jamais un bouton désactivé, même quand la
   // Communauté est inactive ; son nom accessible est son libellé (critère 8 : rien d'autre).
-  it('wires Annales as a link to its route while the Communauté is off', async () => {
+  it('wires S’entraîner as a link to its route while the Communauté is off', async () => {
     await setup()
-    const annales = screen.getByRole('link', { name: 'Annales' })
-    expect(annales).toHaveAttribute('href', '/annales')
-    expect(annales).toHaveTextContent(/^Annales$/)
-    expect(screen.queryByRole('button', { name: /Annales/ })).not.toBeInTheDocument()
+    const annales = screen.getByRole('link', { name: 'S’entraîner' })
+    expect(annales).toHaveAttribute('href', '/entrainement')
+    expect(annales).toHaveTextContent(/^S’entraîner$/)
+    expect(screen.queryByRole('button', { name: /S’entraîner/ })).not.toBeInTheDocument()
   })
 
-  // critère 5 (#395) : sur /annales, Annales est le seul lien courant de la barre.
-  it('marks Annales, and only Annales, current on /annales', async () => {
+  // critère 5 (#395) : sur /annales, S’entraîner est le seul lien courant de la barre.
+  it('marks S’entraîner, and only S’entraîner, current on /annales', async () => {
     await setup('/annales')
     const nav = screen.getByRole('navigation', { name: 'Navigation principale' })
-    const annales = within(nav).getByRole('link', { name: 'Annales' })
-    expect(annales).toHaveAttribute('href', '/annales')
+    const annales = within(nav).getByRole('link', { name: 'S’entraîner' })
+    expect(annales).toHaveAttribute('href', '/entrainement')
     expect(annales).toHaveAttribute('aria-current', 'page')
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
@@ -79,8 +79,8 @@ describe('BottomNav', () => {
     expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Bibliothèque' }))
   })
 
-  // critères 2 et 4 (#395) : Communauté active, six liens, Annales compris.
-  it('lists six links, Annales among them, once the Communauté is on', async () => {
+  // critères 2 et 4 (#395) : Communauté active, six liens, S’entraîner compris.
+  it('lists six links, S’entraîner among them, once the Communauté is on', async () => {
     pathname = '/'
     const { BottomNav } = await import('../bottom-nav')
     const { navigationEleve } = await import('@/lib/app-sections')
@@ -90,7 +90,7 @@ describe('BottomNav', () => {
       within(nav)
         .getAllByRole('link')
         .map((a) => a.textContent)
-    ).toEqual(['Accueil', 'Ma classe', 'Bibliothèque', 'Annales', 'Communauté', 'Profil'])
+    ).toEqual(['Accueil', 'Ma classe', 'Bibliothèque', 'S’entraîner', 'Communauté', 'Profil'])
     expect(within(nav).queryByRole('button')).not.toBeInTheDocument()
   })
 

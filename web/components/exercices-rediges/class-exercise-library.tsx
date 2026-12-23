@@ -100,7 +100,7 @@ function ExercisesForClass({
   const retour = classExercisesHref(classId, subject ?? undefined)
 
   return (
-    <section aria-labelledby="class-exercises-heading" className="grid gap-5">
+    <section aria-labelledby="class-exercises-heading" className="grid gap-5 lg:col-span-5">
       <header className="grid gap-2">
         <h2 id="class-exercises-heading" className="bip-title">
           Exercices de ta classe

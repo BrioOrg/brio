@@ -15,6 +15,7 @@ import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
+import { useSerie } from '@/components/entrainement/serie-context'
 import { useModeChapitre } from '@/components/chapitre-interactif/mode-context'
 import { popPastille } from '@/components/chapitre-interactif/celebration'
 import { jouer } from '@/components/chapitre-interactif/sons'
@@ -23,7 +24,12 @@ import { useCelebrate, type AvantReponse } from '@/components/chapitre-interacti
 type Choice = { id: string; text: string }
 
 /** The part of the course a wrong answer sends the student back to (#253). */
-export type CourseSection = { id: string; title: string }
+export type CourseSection = {
+  id: string
+  title: string
+  /** Where it is when the exercise is not on the course's own page. */
+  href?: string
+}
 
 type ExerciceWidgetProps = {
   id?: string
@@ -171,6 +177,7 @@ export function ExerciceWidget({
   // What progression had reported before this answer: the rewards celebrate only what came after.
   const avantReponse = useRef<AvantReponse>({ gain: 0, serie: 0 })
   const entraide = useEntraideActive()
+  const signalerSerie = useSerie()
   const [selectedIds, setSelectedIds] = useState<string[]>([])
   const [numericValue, setNumericValue] = useState('')
   const [shortAnswerText, setShortAnswerText] = useState('')
@@ -351,6 +358,7 @@ export function ExerciceWidget({
       const res = await soumettre(exerciceId, answer)
       setResult(res)
       if (id) {
+        signalerSerie?.(id, res.correct === true)
         ctx?.signalerExercice(id, res.correct === true ? 'resolu' : 'tente')
         if (courant) ctx?.setFeuilleOuverte(id)
       }
@@ -690,7 +698,7 @@ function GainXp({ xpGain, interactif = false }: { xpGain?: number | null; intera
 function LienRevoir({ courseSection }: { courseSection: CourseSection }) {
   return (
     <a
-      href={`#${courseSection.id}`}
+      href={courseSection.href ?? `#${courseSection.id}`}
       className="mt-2 inline-flex items-center gap-1.5 font-display text-sm font-bold text-accent-ink hover:underline"
     >
       <Icon name="book-open" weight="bold" size={16} aria-hidden="true" />

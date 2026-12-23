@@ -63,20 +63,23 @@ describe('AppLayout', () => {
     expect(screen.getByRole('button', { name: /Communauté/ })).toBeDisabled()
   })
 
-  // critère 2 (#395) : l'entrée Annales est un lien vers /annales dans les deux navigations
+  // critère 2 (#395) : l'entrée S’entraîner est un lien vers /annales dans les deux navigations
   // (colonne latérale et barre du bas), que la Communauté soit active, inactive ou indisponible.
   it.each([
     ['the setting is on', () => Promise.resolve(reponse(200, { active: true }))],
     ['the setting is off', () => Promise.resolve(reponse(200, { active: false }))],
     ['the backend answers an error', () => Promise.resolve(reponse(500))],
     ['the backend cannot be reached', () => Promise.reject(new Error('réseau'))],
-  ])('links Annales in both navigations when %s', async (_cas, appel) => {
+  ])('links S’entraîner in both navigations when %s', async (_cas, appel) => {
     await rendre(vi.fn().mockImplementation(appel))
     const navs = screen.getAllByRole('navigation', { name: 'Navigation principale' })
     expect(navs).toHaveLength(2)
     for (const nav of navs) {
-      expect(within(nav).getByRole('link', { name: 'Annales' })).toHaveAttribute('href', '/annales')
-      expect(within(nav).queryByRole('button', { name: /Annales/ })).not.toBeInTheDocument()
+      expect(within(nav).getByRole('link', { name: 'S’entraîner' })).toHaveAttribute(
+        'href',
+        '/entrainement'
+      )
+      expect(within(nav).queryByRole('button', { name: /S’entraîner/ })).not.toBeInTheDocument()
     }
   })
 

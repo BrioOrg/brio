@@ -1,7 +1,7 @@
 import { expect, test, type Locator, type Page } from '@playwright/test'
 
-// The annales in the main navigation (#395, PL-5, ADR 0047): one click on desktop, one tap on
-// mobile, from every screen of the student shell. Both navigations are in the page, one hidden
+// The annales in the main navigation (#395, PL-5, ADR 0047): through « S'entraîner » (ADR 0057),
+// one click on desktop or one tap on mobile away from every screen of the student shell. Both navigations are in the page, one hidden
 // by width, so a role query only finds the one shown.
 // The fake backend does not serve /api/annales: the page shows its error, its title stays.
 
@@ -43,13 +43,12 @@ async function expectCible44(element: Locator) {
 test.describe('desktop', () => {
   for (const ecran of ECRANS) {
     // critère 1
-    test(`one click on the top bar opens the annales from ${ecran}`, async ({
-      page,
-      baseURL,
-    }, testInfo) => {
+    test(`the top bar leads to the annales from ${ecran}`, async ({ page, baseURL }, testInfo) => {
       test.skip(testInfo.project.name === 'mobile', 'desktop layout')
       await ouvrir(page, ecran, baseURL)
-      await navigation(page).getByRole('link', { name: 'Annales' }).click()
+      await navigation(page).getByRole('link', { name: 'S’entraîner' }).click()
+      await expect(page).toHaveURL('/entrainement', { timeout: 20_000 })
+      await page.getByRole('link', { name: /Les annales/ }).click()
       await expectAnnales(page)
     })
   }
@@ -58,30 +57,32 @@ test.describe('desktop', () => {
 test.describe('mobile', () => {
   for (const ecran of ECRANS) {
     // critère 2
-    test(`one tap on the bottom bar opens the annales from ${ecran}`, async ({
+    test(`the bottom bar leads to the annales from ${ecran}`, async ({
       page,
       baseURL,
     }, testInfo) => {
       test.skip(testInfo.project.name !== 'mobile', 'mobile layout')
       await ouvrir(page, ecran, baseURL)
-      await navigation(page).getByRole('link', { name: 'Annales' }).tap()
+      await navigation(page).getByRole('link', { name: 'S’entraîner' }).tap()
+      await expect(page).toHaveURL('/entrainement', { timeout: 20_000 })
+      await page.getByRole('link', { name: /Les annales/ }).tap()
       await expectAnnales(page)
     })
   }
 
   // critère 2 : a named link (never a disabled button), reachable by keyboard, 44 × 44 at least,
   // like every other space of the bar, and the six spaces fit the screen.
-  test('the Annales entry is a link with a 44 px touch target', async ({ page }, testInfo) => {
+  test('the S’entraîner entry is a link with a 44 px touch target', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'mobile', 'mobile layout')
     await page.goto('/')
     const nav = navigation(page)
-    const annales = nav.getByRole('link', { name: 'Annales' })
-    await expect(annales).toHaveCount(1)
-    await expect(annales).toHaveAttribute('href', '/annales')
-    await expect(nav.getByRole('button', { name: /Annales/ })).toHaveCount(0)
+    const entree = nav.getByRole('link', { name: 'S’entraîner' })
+    await expect(entree).toHaveCount(1)
+    await expect(entree).toHaveAttribute('href', '/entrainement')
+    await expect(nav.getByRole('button', { name: /S’entraîner/ })).toHaveCount(0)
 
-    await annales.focus()
-    await expect(annales).toBeFocused()
+    await entree.focus()
+    await expect(entree).toBeFocused()
 
     const cibles = [
       ...(await nav.getByRole('link').all()),
@@ -114,7 +115,7 @@ test.describe('mobile', () => {
 })
 
 // critère 5, on both projects
-test('on /annales, Annales is the only current section without a redundant breadcrumb', async ({
+test('on /annales, S’entraîner is the only current section without a redundant breadcrumb', async ({
   page,
 }) => {
   await page.goto('/annales')
@@ -123,7 +124,7 @@ test('on /annales, Annales is the only current section without a redundant bread
   const nav = navigation(page)
   const courants = nav.locator('[aria-current="page"]')
   await expect(courants).toHaveCount(1)
-  await expect(courants).toHaveAccessibleName('Annales')
+  await expect(courants).toHaveAccessibleName('S’entraîner')
   await expect(nav.getByRole('link', { name: 'Bibliothèque' })).not.toHaveAttribute('aria-current')
 
   await expect(page.getByRole('navigation', { name: "Fil d'ariane" })).toHaveCount(0)
@@ -138,5 +139,5 @@ test('the interactive mode of a chapter shows no link to the annales', async ({ 
   await expect(page.locator('[data-chapitre-mode=interactif]').first()).toBeAttached()
 
   await expect(page.locator('a[href="/annales"]:visible')).toHaveCount(0)
-  await expect(page.getByRole('link', { name: 'Annales' })).toHaveCount(0)
+  await expect(page.getByRole('link', { name: 'S’entraîner', exact: true })).toHaveCount(0)
 })

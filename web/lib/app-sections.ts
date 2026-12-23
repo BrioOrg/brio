@@ -57,8 +57,8 @@ const BIBLIOTHEQUE_SECTION: AppSection = {
 }
 
 // Accueil is "/" and nothing under it. The Bibliothèque is the fallback — except Paramètres, which
-// is no section (it is reached from the burger menu). Annales claims /annales; a subject opened
-// from it is a catalogue URL, so it stays in the Bibliothèque.
+// is no section (it is reached from the burger menu). S'entraîner holds the exercises and the annales
+// (ADR 0057); a subject opened from the annales is a catalogue URL, so it stays in the Bibliothèque.
 // The student bottom bar holds at most 6 slots (sections + upcoming tabs, ADR 0046): any new
 // student section needs a new ADR.
 export const APP_SECTIONS: AppSection[] = [
@@ -71,7 +71,13 @@ export const APP_SECTIONS: AppSection[] = [
     routes: ['/ma-classe', '/devoirs', '/cours'],
   },
   BIBLIOTHEQUE_SECTION,
-  { key: 'annales', label: 'Annales', icon: 'barbell', href: '/annales', routes: ['/annales'] },
+  {
+    key: 'entrainement',
+    label: 'S’entraîner',
+    icon: 'barbell',
+    href: '/entrainement',
+    routes: ['/entrainement', '/exercices-rediges', '/annales'],
+  },
   { key: 'profil', label: 'Profil', icon: 'user', href: '/profil', routes: ['/profil'] },
 ]
 

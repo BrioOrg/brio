@@ -1,9 +1,11 @@
 'use client'
 
 import * as Tabs from '@radix-ui/react-tabs'
+import Link from 'next/link'
 import { createContext, useContext, useState } from 'react'
 
 import { useModeChapitre } from '@/components/chapitre-interactif/mode-context'
+import { Icon } from '@/components/ui/icon'
 import type { WrittenExerciseLesson } from '@/lib/exercices-rediges'
 import { LessonWrittenExercises } from './lesson-written-exercises'
 
@@ -88,6 +90,18 @@ export function LessonCourseTabs({
       <Tabs.Content value="exercices" className="space-y-5">
         <h1 className="bip-title text-ink">{title}</h1>
         <h2 className="bip-heading text-ink">Exercices</h2>
+        {'slug' in lesson && (
+          <Link
+            href={`/entrainement/${lesson.niveau}/${lesson.matiere}/${lesson.slug}`}
+            className="bip-card bip-sun flex min-h-14 items-center gap-4 p-4"
+          >
+            <Icon name="barbell" size={24} />
+            <span className="min-w-0 flex-1 font-display text-lg font-extrabold">
+              S’entraîner sur ce chapitre
+            </span>
+            <Icon name="arrow-right" size={20} />
+          </Link>
+        )}
         <LessonWrittenExercises lesson={lesson} />
       </Tabs.Content>
     </Tabs.Root>

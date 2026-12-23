@@ -44,13 +44,13 @@ describe('AppTopBar', () => {
     }
   })
 
-  // critères 1, 5 et 6 (#395) : l'entrée Annales mène à /annales ; elle est le seul lien courant
+  // critères 1, 5 et 6 (#395) : l'entrée S’entraîner mène à /annales ; elle est le seul lien courant
   // sur /annales, et un sujet ouvert depuis les annales reste dans Explorer.
-  it('links to Annales and marks it the only current section on /annales', async () => {
+  it('links to S’entraîner and marks it the only current section on /annales', async () => {
     await setup('/annales')
     const nav = screen.getByRole('navigation', { name: 'Navigation principale' })
-    const annales = within(nav).getByRole('link', { name: 'Annales' })
-    expect(annales).toHaveAttribute('href', '/annales')
+    const annales = within(nav).getByRole('link', { name: 'S’entraîner' })
+    expect(annales).toHaveAttribute('href', '/entrainement')
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
     expect(courants[0]).toBe(annales)
@@ -62,7 +62,9 @@ describe('AppTopBar', () => {
     const courants = nav.querySelectorAll('[aria-current="page"]')
     expect(courants).toHaveLength(1)
     expect(courants[0]).toBe(within(nav).getByRole('link', { name: 'Bibliothèque' }))
-    expect(within(nav).getByRole('link', { name: 'Annales' })).not.toHaveAttribute('aria-current')
+    expect(within(nav).getByRole('link', { name: 'S’entraîner' })).not.toHaveAttribute(
+      'aria-current'
+    )
   })
 
   it('treats catalogue routes as Explorer', async () => {

@@ -37,22 +37,13 @@ async function publishExercise(context: BrowserContext, coursId: string, title: 
   return exercise.id
 }
 
-test('requires a subject choice before showing even the only Brio exercise', async ({ page }) => {
+test('sends the former Brio library to the same subject and level in S’entraîner', async ({
+  page,
+}) => {
   await page.goto('/explorer/exercices')
-
-  await expect(page.getByRole('heading', { name: 'Exercices Brio', exact: true })).toBeVisible()
-  await expect(
-    page.getByRole('heading', { name: 'Choisis une matière', exact: true })
-  ).toBeVisible()
-  await expect(page.getByRole('link', { name: new RegExp(BRIO_TITLE) })).toHaveCount(0)
-  await page.getByRole('link', { name: 'Mathématiques', exact: true }).click()
-
-  await expect(page).toHaveURL(/[?&]matiere=mathematiques(?:&|$)/)
-  await expect(page.getByRole('link', { name: new RegExp(BRIO_TITLE) })).toBeVisible()
-
-  // An unsupported subject in a saved or edited URL cannot fall back to maths.
-  await page.goto('/explorer/exercices?matiere=francais&niveau=5e')
-  await expect(page.getByRole('link', { name: new RegExp(BRIO_TITLE) })).toHaveCount(0)
+  await expect(page).toHaveURL('/entrainement')
+  await page.goto('/explorer/exercices?matiere=mathematiques&niveau=5e')
+  await expect(page).toHaveURL('/entrainement/5e/mathematiques')
 })
 
 test('keeps the Brio exercise library return separate from its named course link', async ({
@@ -62,7 +53,7 @@ test('keeps the Brio exercise library return separate from its named course link
 }) => {
   // Keep the unsubmitted reader independent of the correction journeys running in parallel.
   await useSession(context, baseURL, 'e2e-hors-catalogue')
-  const library = '/explorer/exercices?matiere=mathematiques&niveau=5e'
+  const library = '/entrainement/5e/mathematiques/developper-reduire'
   await page.goto(library)
   await page.getByRole('link', { name: new RegExp(BRIO_TITLE) }).click()
 
@@ -111,7 +102,7 @@ test('groups teacher exercises by course after choosing the subject and keeps Br
   ).toHaveAttribute('href', `/cours/${FIRST_COURSE.id}`)
   await expect(page.getByRole('link', { name: new RegExp(BRIO_TITLE) })).toHaveCount(0)
 
-  await page.goto('/explorer/exercices?matiere=mathematiques&niveau=5e')
+  await page.goto('/entrainement/5e/mathematiques/developper-reduire')
   await expect(page.getByRole('link', { name: new RegExp(BRIO_TITLE) })).toBeVisible()
   await expect(page.getByRole('link', { name: firstTitle, exact: true })).toHaveCount(0)
   await expect(page.getByRole('link', { name: secondTitle, exact: true })).toHaveCount(0)

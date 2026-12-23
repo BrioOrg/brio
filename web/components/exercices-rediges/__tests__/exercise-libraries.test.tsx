@@ -14,7 +14,7 @@ vi.mock('@/lib/exercices-rediges', async (importOriginal) => ({
 }))
 
 import { ClassExerciseLibrary } from '../class-exercise-library'
-import { CatalogueExerciseCards } from '../catalogue-exercise-cards'
+import { ExercicesBrio } from '@/components/entrainement/exercices-brio'
 
 const catalogue: Catalogue = [
   {
@@ -148,26 +148,21 @@ describe('teacher exercise library', () => {
   })
 })
 
-it('Brio cards name the real course and preserve the source return URL', () => {
+it('says which Brio exercises are done and preserves the source return URL', () => {
+  const exercise = { niveau: '5e', matiere: 'mathematiques', slug: 'calcul' }
   render(
-    <CatalogueExerciseCards
-      catalogue={catalogue}
-      retour="/explorer/exercices?matiere=mathematiques&niveau=5e"
-      exercises={[
-        {
-          id: 'public',
-          titre: 'Le jardin',
-          niveau: '5e',
-          matiere: 'mathematiques',
-          slug: 'calcul',
-        },
+    <ExercicesBrio
+      retour="/entrainement/5e/mathematiques/calcul"
+      exercices={[
+        { ...exercise, id: 'public', titre: 'Le jardin', remis: false },
+        { ...exercise, id: 'done', titre: 'La piscine', remis: true },
       ]}
     />
   )
   expect(screen.getByRole('list', { name: 'Exercices Brio' })).toBeVisible()
-  expect(screen.getByText('Calcul littéral')).toBeVisible()
-  expect(screen.getByRole('link', { name: /Le jardin/ })).toHaveAttribute(
+  expect(screen.getByRole('link', { name: 'Le jardin Ouvrir' })).toHaveAttribute(
     'href',
-    '/exercices-rediges/public?retour=%2Fexplorer%2Fexercices%3Fmatiere%3Dmathematiques%26niveau%3D5e'
+    '/exercices-rediges/public?retour=%2Fentrainement%2F5e%2Fmathematiques%2Fcalcul'
   )
+  expect(screen.getByRole('link', { name: 'La piscine Fait' })).toBeVisible()
 })
