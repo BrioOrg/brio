@@ -165,7 +165,11 @@
             "côtés de l’angle droit",
             "cathètes",
             "les cathètes",
-            "cathète"
+            "cathète",
+            "côtés adjacents à l'angle droit",
+            "côtés adjacents à l’angle droit",
+            "les côtés adjacents à l'angle droit",
+            "les côtés adjacents à l’angle droit"
           ],
           "caseSensitive": false,
           "explanation": "Ce sont les côtés de l'angle droit (on dit aussi les cathètes). Le troisième côté, opposé à l'angle droit, est l'hypoténuse."

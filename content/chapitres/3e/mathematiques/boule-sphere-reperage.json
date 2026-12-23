@@ -170,7 +170,7 @@
           "answer": 718,
           "tolerance": 0,
           "unit": "cm³",
-          "explanation": "Boule : 4/3 × π × 7³ = 1372π/3. Demi-boule : 686π/3 ≈ 718 cm³. Si on arrondit la boule à 1 437 avant de diviser par 2, on trouve 719 : on arrondit seulement à la fin."
+          "explanation": "Boule : 4/3 × π × 7³ = 1 372π/3. Demi-boule : 686π/3 ≈ 718 cm³. Si on arrondit la boule à 1 437 avant de diviser par 2, on trouve 719 : on arrondit seulement à la fin."
         },
         {
           "id": "ex-appartenir-sphere",
