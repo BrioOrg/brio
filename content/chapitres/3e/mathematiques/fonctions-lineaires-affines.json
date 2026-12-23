@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 69,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -62,7 +62,7 @@
               "correct": true
             }
           ],
-          "explanation": "2x = 8, donc x = 4. On trouve 5 si on ajoute 1 au lieu de le soustraire."
+          "explanation": "2x = 8, donc x = 4. On trouve 5 si on ajoute 1 au lieu de le soustraire. On trouve 10 si on calcule 9 + 1 sans diviser par 2."
         }
       ]
     },
@@ -465,7 +465,7 @@
               "text": "Choisir la variable x et écrire ce qu'elle représente, avec son unité."
             },
             {
-              "text": "Repérer la partie qui dépend de x (a) et la partie fixe (b)."
+              "text": "Repérer ce qui s'ajoute ou se retire pour chaque unité de x (c'est a, avec son signe) et la partie fixe (c'est b)."
             },
             {
               "text": "Écrire la formule et la tester sur un cas simple."
@@ -487,7 +487,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Les pourcentages aussi",
-          "text": "Augmenter un prix x de 15 %, c'est le multiplier par 1,15. Cette évolution se modélise par la fonction linéaire f(x) = 1,15x."
+          "text": "Augmenter un prix x de 15 %, c'est le multiplier par 1,15. Cette évolution se modélise par la fonction linéaire f(x) = 1,15x. Baisser un prix de 30 %, c'est en garder 70 % : f(x) = 0,7x."
         },
         {
           "id": "ex-modeliser-reservoir",
@@ -515,7 +515,7 @@
               "correct": false
             }
           ],
-          "explanation": "Chaque minute, on retire 20 L, donc on retire 20x litres après x minutes. V(x) = 480x donnerait 0 L au départ, ce qui est faux."
+          "explanation": "Chaque minute, on retire 20 L, donc on retire 20x litres après x minutes. V(x) = 480x donnerait 0 L au départ, ce qui est faux. Avec 500 + 20x, la cuve se remplirait."
         },
         {
           "id": "ex-modeliser-duree",
@@ -733,7 +733,7 @@
               "correct": false
             }
           ],
-          "explanation": "La droite passe par (0 ; 2), pas par l'origine. On vérifie : 4 ÷ 1 = 4 mais 6 ÷ 2 = 3, les quotients sont différents. Ajouter toujours le même nombre caractérise une fonction affine."
+          "explanation": "La droite passe par (0 ; 2), pas par l'origine. On vérifie : 4 ÷ 1 = 4 mais 6 ÷ 2 = 3, les quotients sont différents. Quand x augmente de 1, on ajoute toujours 2 : cela montre que la fonction est affine, pas qu'elle est linéaire."
         },
         {
           "id": "ex-temperature-fahrenheit",

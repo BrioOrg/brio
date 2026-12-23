@@ -34,14 +34,14 @@ prérequis de la dernière colonne.
 | 12 | `factoriser-demontrer` | Factoriser et démontrer | `num.litteral.factoriser`, `num.litteral.demontrer` | 5 | ✅ |
 | 13 | `evolutions-ratios` | Pourcentages d'évolution et ratios | `ogd.proportionnalite.quatrieme`, `ogd.proportionnalite.pourcentages`, `ogd.proportionnalite.ratio` | 1 | ✅ |
 | 14 | `homothetie-agrandissement` | Homothétie, agrandissement, réduction | `geo.transformations.homothetie`, `gm.agrandissement.effets` | 4, 7 | 📝 |
-| 15 | `fonctions-lineaires-affines` | Fonctions linéaires et affines | `ogd.fonctions.lineaires-affines`, `ogd.fonctions.modeliser`, `ogd.proportionnalite.reconnaitre`, `ogd.proportionnalite.graphique` | 9, 10, 13 | 📝 |
-| 16 | `probabilites-deux-epreuves` | Probabilités : une et deux épreuves | `ogd.probabilites.proprietes`, `ogd.probabilites.calculer`, `ogd.probabilites.frequences` | 3 | 📝 |
-| 17 | `equations-produit-carre` | Équations produit nul et x² = a | `num.equations.carre`, `num.racines.carree` | 9, 12 | 📝 |
-| 18 | `translation-rotation` | Translations, rotations et frises | `geo.transformations.translation`, `geo.transformations.rotation`, `geo.transformations.conservation` | | 🔲 |
-| 19 | `solides-sections` | Solides : volumes et sections | `geo.espace.representer`, `geo.espace.sections`, `gm.volumes.pyramide-cone` | 2, 14 | 🔲 |
-| 20 | `boule-sphere-reperage` | La boule, la sphère et le globe | `gm.volumes.boule`, `geo.reperage.espace` | 19 | 🔲 |
-| 21 | `grandeurs-composees` | Vitesse, débit, masse volumique | `gm.grandeurs-composees.vitesse`, `gm.grandeurs-composees.produits`, `gm.unites.convertir`, `gm.aires-perimetres.composees` | 7, 13 | 🔲 |
-| 22 | `scratch-variables-evenements` | Scratch : variables, boucles, évènements | `algo.programmes.ecrire`, `algo.programmes.evenements`, `algo.programmes.variables`, `algo.programmes.boucles-conditions`, `algo.programmes.decomposer` | 5 | 🚧 |
+| 15 | `fonctions-lineaires-affines` | Fonctions linéaires et affines | `ogd.fonctions.lineaires-affines`, `ogd.fonctions.modeliser`, `ogd.proportionnalite.reconnaitre`, `ogd.proportionnalite.graphique` | 9, 10, 13 | ✅ |
+| 16 | `probabilites-deux-epreuves` | Probabilités : une et deux épreuves | `ogd.probabilites.proprietes`, `ogd.probabilites.calculer`, `ogd.probabilites.frequences` | 3 | ✅ |
+| 17 | `equations-produit-carre` | Équations produit nul et x² = a | `num.equations.carre`, `num.racines.carree` | 9, 12 | ✅ |
+| 18 | `translation-rotation` | Translations, rotations et frises | `geo.transformations.translation`, `geo.transformations.rotation`, `geo.transformations.conservation` | | 📝 |
+| 19 | `solides-sections` | Solides : volumes et sections | `geo.espace.representer`, `geo.espace.sections`, `gm.volumes.pyramide-cone` | 2, 14 | 📝 |
+| 20 | `boule-sphere-reperage` | La boule, la sphère et le globe | `gm.volumes.boule`, `geo.reperage.espace` | 19 | 📝 |
+| 21 | `grandeurs-composees` | Vitesse, débit, masse volumique | `gm.grandeurs-composees.vitesse`, `gm.grandeurs-composees.produits`, `gm.unites.convertir`, `gm.aires-perimetres.composees` | 7, 13 | 📝 |
+| 22 | `scratch-variables-evenements` | Scratch : variables, boucles, évènements | `algo.programmes.ecrire`, `algo.programmes.evenements`, `algo.programmes.variables`, `algo.programmes.boucles-conditions`, `algo.programmes.decomposer` | 5 | 📝 |
 
 ## Points d'attention
 

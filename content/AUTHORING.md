@@ -120,6 +120,13 @@ sans attestation devra alors passer la checklist ci-dessous.
    `numeric`, `short-answer` et `fill-blank` ; auto-évalué : `paper` (deux au plus par chapitre).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
+   - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :
+     « l'exercice précédent » ou « ce tableau » n'y sont plus visibles. Répéter les données dans
+     l'énoncé. Seule une figure (`figure`, `chart`, `tree`, `solid`) placée juste avant l'exercice
+     le suit sur sa diapo.
+   - **`fill-blank` : un seul remplissage juste.** La correction compare trou par trou, dans
+     l'ordre. Un gabarit `{} + {}` ou `{} × {}` accepte deux ordres : fixer l'un des termes, ou
+     imposer l'ordre dans la consigne.
 
 3. **Les contraintes de rendu actives** :
    - Pas d'images : les figures sont déclaratives (voir « Figures » ci-dessous).

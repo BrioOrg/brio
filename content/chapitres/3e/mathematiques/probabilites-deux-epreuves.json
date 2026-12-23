@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 70,
-  "status": "draft",
+  "estimatedDurationMinutes": 71,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -61,7 +61,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Expérience, issue, évènement",
-          "text": "Une **expérience aléatoire** a plusieurs résultats possibles, les **issues**, et on ne peut pas prévoir lequel se produira. Un **évènement** est une condition qui peut être réalisée par une ou plusieurs issues."
+          "text": "Une **expérience aléatoire** a plusieurs résultats possibles, les **issues**, et on ne peut pas prévoir lequel se produira. Un **évènement** est une condition qui est réalisée, ou non, selon l'issue obtenue."
         },
         {
           "id": "def-probabilite",
@@ -102,7 +102,7 @@
           "id": "ex-une-epreuve",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un sac contient 7 jetons noirs, 5 blancs et 8 gris, indiscernables au toucher. On tire un jeton au hasard. Quelle est la probabilité d'obtenir un jeton blanc ?",
+          "prompt": "Un sac contient 7 jetons noirs, 5 blancs et 8 gris, indiscernables au toucher. On tire un jeton au hasard. Quelle est la probabilité d'obtenir un jeton blanc ? Donne la réponse sous forme décimale.",
           "competencies": ["c4.ogd.probabilites.calculer"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
@@ -168,7 +168,7 @@
       "id": "deux-epreuves",
       "title": "Expériences à deux épreuves",
       "kind": "lesson",
-      "estimatedDurationMinutes": 26,
+      "estimatedDurationMinutes": 27,
       "blocks": [
         {
           "id": "intro-deux-epreuves",
@@ -319,6 +319,13 @@
           "text": "**Sans remise**, il reste une boule de moins au second tirage et les probabilités changent. Après une première boule rouge, il resterait 2 rouges et 2 bleues : la probabilité de tirer encore une rouge serait 2/4 et non 3/5."
         },
         {
+          "id": "tip-au-moins",
+          "type": "callout",
+          "variant": "tip",
+          "title": "« Au moins un »",
+          "text": "Pour calculer la probabilité d'obtenir « au moins un », pense à l'évènement contraire : « aucun »."
+        },
+        {
           "id": "ex-deux-des-somme",
           "type": "exercise",
           "exerciseType": "numeric",
@@ -386,13 +393,13 @@
           "id": "ex-sans-remise",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un sac contient 3 bonbons à la fraise et 2 au citron. On en prend un au hasard, on le mange, puis on en prend un second. Quelle est la probabilité de manger deux bonbons à la fraise ?",
+          "prompt": "Un sac contient 4 bonbons à la fraise et 2 au citron. On en prend un au hasard, on le mange, puis on en prend un second. Quelle est la probabilité de manger deux bonbons à la fraise ? Donne la réponse sous forme décimale.",
           "competencies": ["c4.ogd.probabilites.calculer"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
-          "answer": 0.3,
+          "answer": 0.4,
           "tolerance": 0,
-          "explanation": "La première probabilité est 3/5. Il reste ensuite 4 bonbons, dont 2 à la fraise : 2/4. Donc 3/5 × 2/4 = 6/20 = 0,3. Avec 3/5 deux fois, on supposerait que le premier bonbon est remis."
+          "explanation": "La première probabilité est 4/6. Il reste ensuite 5 bonbons, dont 3 à la fraise : 3/5. Donc 4/6 × 3/5 = 12/30 = 0,4. Avec 4/6 deux fois, on supposerait que le premier bonbon est remis."
         }
       ]
     },
@@ -444,32 +451,32 @@
           "explanation": "160 ÷ 250 = 0,64."
         },
         {
-          "id": "ex-piece-memoire",
+          "id": "ex-de-memoire",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Une pièce équilibrée vient de tomber quatre fois de suite sur « face ». Au prochain lancer :",
+          "prompt": "Un dé équilibré à 6 faces vient de donner trois fois de suite un 6. Au prochain lancer, la probabilité d'obtenir un 6 est :",
           "competencies": ["c4.ogd.probabilites.frequences", "c4.ogd.probabilites.proprietes"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
           "multiple": false,
           "choices": [
             {
-              "id": "choix-pile",
-              "text": "« pile » est plus probable, pour équilibrer",
+              "id": "choix-moins",
+              "text": "inférieure à 1/6, car le 6 est déjà beaucoup sorti",
               "correct": false
             },
             {
-              "id": "choix-face",
-              "text": "« face » est plus probable, car la série continue",
+              "id": "choix-plus",
+              "text": "supérieure à 1/6, car la série continue",
               "correct": false
             },
             {
               "id": "choix-egal",
-              "text": "« pile » et « face » ont la même probabilité",
+              "text": "égale à 1/6",
               "correct": true
             }
           ],
-          "explanation": "Chaque lancer est indépendant des précédents. La fréquence se rapproche de 0,5 sur un très grand nombre de lancers, sans que la pièce compense."
+          "explanation": "Le dé n'a pas de mémoire : chaque lancer est indépendant des précédents. La fréquence du 6 se rapproche de 1/6 sur un très grand nombre de lancers, sans que le dé compense ni continue une série."
         },
         {
           "id": "ex-de-truque",
@@ -523,7 +530,7 @@
           "id": "ex-produit-pair",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "On lance deux dés équilibrés à 6 faces et on multiplie les résultats. Quelle est la probabilité d'obtenir un produit **impair** ?",
+          "prompt": "On lance deux dés équilibrés à 6 faces et on multiplie les résultats. Quelle est la probabilité d'obtenir un produit **impair** ? Donne la réponse sous forme décimale.",
           "competencies": ["c4.ogd.probabilites.calculer"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
@@ -563,13 +570,13 @@
           "id": "ex-menu",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Une cantine propose 3 entrées, 2 plats et 4 desserts. On compose un menu avec une entrée, un plat et un dessert, au hasard. Combien y a-t-il de menus possibles ?",
+          "prompt": "Une cantine propose 5 plats et 4 desserts. On choisit au hasard un plat, puis un dessert. Le gratin et la compote sont au menu. Quelle est la probabilité d'obtenir les deux ? Donne la réponse sous forme décimale.",
           "competencies": ["c4.ogd.probabilites.calculer"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
-          "answer": 24,
+          "answer": 0.05,
           "tolerance": 0,
-          "explanation": "Pour chaque entrée, 2 plats, puis 4 desserts : 3 × 2 × 4 = 24 menus. Dans l'arbre, on multiplie le nombre de branches."
+          "explanation": "Il y a 5 × 4 = 20 menus équiprobables, et un seul convient : 1/20 = 0,05. En ajoutant 5 + 4, on ne compterait pas tous les menus."
         },
         {
           "id": "ex-rediger-roue",
@@ -580,7 +587,7 @@
           "difficulty": "standard",
           "estimatedDurationMinutes": 8,
           "statement": "Une roue équilibrée a 4 secteurs identiques numérotés 1, 2, 3 et 4. On la fait tourner deux fois et on ajoute les résultats. 1) Fais un tableau à double entrée des sommes possibles. 2) Quelle somme est la plus probable ? Quelle est sa probabilité ? 3) Calcule la probabilité d'obtenir une somme supérieure ou égale à 6.",
-          "solution": "1) Le tableau a 4 × 4 = 16 cases équiprobables. Les sommes vont de 2 à 8. 2) La somme 5 apparait 4 fois, plus que toutes les autres. Sa probabilité est 4/16 = 1/4. 3) La somme 6 apparait 3 fois, la somme 7 apparait 2 fois et la somme 8 une fois : 6 cases sur 16, soit 6/16 = 3/8."
+          "solution": "1) Le tableau a 4 × 4 = 16 cases équiprobables. Ses lignes sont : 2, 3, 4, 5 ; puis 3, 4, 5, 6 ; puis 4, 5, 6, 7 ; puis 5, 6, 7, 8. Les sommes vont de 2 à 8. 2) La somme 5 apparait 4 fois, plus que toutes les autres. Sa probabilité est 4/16 = 1/4. 3) La somme 6 apparait 3 fois, la somme 7 apparait 2 fois et la somme 8 une fois : 6 cases sur 16, soit 6/16 = 3/8."
         }
       ]
     }

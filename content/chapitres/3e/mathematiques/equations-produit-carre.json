@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 66,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -128,8 +128,8 @@
               "correct": true
             },
             {
-              "id": "choix-3435",
-              "text": "Entre 34 et 36",
+              "id": "choix-35",
+              "text": "Entre 35 et 36",
               "correct": false
             },
             {
@@ -329,7 +329,7 @@
         {
           "id": "intro-produit-nul",
           "type": "prose",
-          "text": "Si on multiplie deux nombres et qu'on trouve 0, c'est que l'un des deux est nul. Cette remarque simple permet de résoudre des équations que l'on ne saurait pas traiter autrement."
+          "text": "Si on multiplie deux nombres et qu'on trouve 0, c'est qu'au moins un des deux est nul. Cette remarque simple permet de résoudre des équations que l'on ne saurait pas traiter autrement."
         },
         {
           "id": "def-produit-nul",
@@ -390,7 +390,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Le second membre doit être 0",
-          "text": "Pour (x − 1)(x − 2) = 6, la propriété ne s'applique pas : deux nombres dont le produit est 6 ne valent pas forcément 6. Développer, puis tout ramener dans un seul membre."
+          "text": "Pour (x − 1)(x − 2) = 6, la propriété ne s'applique pas. Écrire x − 1 = 6 ou x − 2 = 6 est faux : pour x = 7, le produit vaut 6 × 5 = 30. Il faut d'abord obtenir un **produit** égal à **0**."
         },
         {
           "id": "ex-produit-nul",
@@ -533,7 +533,7 @@
               "correct": false
             }
           ],
-          "explanation": "Le produit est déjà égal à zéro : on applique la propriété. Développer donne 3x² + 5x − 2 = 0, que l'on ne sait pas résoudre directement. Diviser par x ne simplifie rien."
+          "explanation": "Le produit est déjà égal à zéro : on applique la propriété. Développer donne 3x² + 5x − 2 = 0, que l'on ne sait pas résoudre directement. On ne divise pas par x : x pourrait être nul, et cela ne simplifie rien."
         },
         {
           "id": "ex-nombre-egal-carre",

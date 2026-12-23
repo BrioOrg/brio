@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "id": "scratch-variables-evenements",
+  "title": "Scratch : variables, boucles, évènements",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 79,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "suivre et modifier une variable dans un programme ;",
+            "utiliser des boucles et des conditions ;",
+            "déclencher des scripts par des évènements et découper un problème."
+          ]
+        },
+        {
+          "id": "auto-programme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Choisir 4 ; ajouter 3 ; multiplier par 2. Quel nombre obtient-on ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 14,
+          "tolerance": 0,
+          "explanation": "4 + 3 = 7, puis 7 × 2 = 14."
+        },
+        {
+          "id": "auto-carre-angle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "De combien de degrés faut-il tourner à chaque coin pour tracer un carré ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 90,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Un carré a quatre coins : 360 ÷ 4 = 90°."
+        }
+      ]
+    },
+    {
+      "id": "variables",
+      "title": "Les variables",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "def-variable",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Variable",
+          "text": "Une **variable** est une boite qui porte un nom et contient une valeur. « Mettre x à 5 » **remplace** le contenu de la boite. « Ajouter 2 à x » le **modifie** : x devient x + 2."
+        },
+        {
+          "id": "code-suivi",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre x à 10\najouter 4 à x\nmettre y à (x * 2)\nmettre x à 1\ndire (y)"
+        },
+        {
+          "id": "methode-tableau",
+          "type": "steps",
+          "title": "Suivre un programme pas à pas",
+          "steps": [
+            {
+              "text": "Faire un tableau avec une colonne par variable."
+            },
+            {
+              "text": "Lire les instructions dans l'ordre et noter chaque changement."
+            },
+            {
+              "text": "Ici : x vaut 10, puis 14. y vaut 28. x devient 1, mais y ne change pas : il vaut toujours 28. Le programme dit 28."
+            }
+          ]
+        },
+        {
+          "id": "warning-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une variable ne se met pas à jour toute seule",
+          "text": "« Mettre y à (x × 2) » calcule une fois, avec la valeur de x **à ce moment-là**. Si x change ensuite, y garde son ancienne valeur. L'ordre des instructions compte."
+        },
+        {
+          "id": "tip-reponse",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Demander une valeur",
+          "text": "« Demander … et attendre » pose une question. Ce que tape l'utilisateur est rangé dans **réponse**. Range-la dans une variable si tu poses une autre question ensuite."
+        },
+        {
+          "id": "code-echange",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre a à 7\nmettre b à 2\nmettre a à (a + b)\nmettre b à (a - b)\ndire (b)"
+        },
+        {
+          "id": "ex-suivre-variables",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Que dit le programme ci-dessus, qui commence par « mettre a à 7 » ?",
+          "competencies": ["c4.algo.programmes.variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "a vaut 7 et b vaut 2. Puis a vaut 9. Puis b vaut 9 − 2 = 7. Le programme dit la valeur de b : 7. Il faut utiliser la nouvelle valeur de a.",
+          "program": {
+            "ref": "code-echange"
+          }
+        },
+        {
+          "id": "code-calcul",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\ndemander « Choisis un nombre » et attendre\nmettre x à (réponse)\nmettre résultat à (((x + 3) * x) - 5)\ndire (résultat)"
+        },
+        {
+          "id": "ex-programme-calcul",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme demande un nombre x, puis dit le résultat de ((x + 3) × x) − 5. L'utilisateur tape 4. Que dit le programme ?",
+          "competencies": ["c4.algo.programmes.variables", "c4.algo.programmes.ecrire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 23,
+          "tolerance": 0,
+          "explanation": "(4 + 3) × 4 = 28, puis 28 − 5 = 23.",
+          "program": {
+            "ref": "code-calcul",
+            "inputs": ["4"]
+          }
+        },
+        {
+          "id": "ex-ajouter-mettre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La variable score vaut 8. On veut qu'elle augmente de 1. Quelle instruction convient ?",
+          "competencies": ["c4.algo.programmes.variables"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mettre",
+              "text": "mettre score à 1",
+              "correct": false
+            },
+            {
+              "id": "choix-ajouter",
+              "text": "ajouter 1 à score",
+              "correct": true
+            },
+            {
+              "id": "choix-dire",
+              "text": "dire (score + 1)",
+              "correct": false
+            }
+          ],
+          "explanation": "« Mettre score à 1 » efface le 8. « Dire (score + 1) » affiche 9, mais la variable vaut toujours 8."
+        }
+      ]
+    },
+    {
+      "id": "boucles",
+      "title": "Boucles et conditions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "def-boucles",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux sortes de boucles",
+          "text": "« **Répéter n fois** » : on connait à l'avance le nombre de tours. « **Répéter jusqu'à ce que** » : on s'arrête quand une condition devient vraie. La condition est testée **avant** chaque tour."
+        },
+        {
+          "id": "code-boucle",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre total à 0\nmettre n à 1\nrépéter 4 fois\n    ajouter n à total\n    ajouter 1 à n\nfin\ndire (total)"
+        },
+        {
+          "id": "table-boucle",
+          "type": "table",
+          "headers": ["Après le tour", "total", "n"],
+          "rows": [
+            ["départ", "0", "1"],
+            ["1", "1", "2"],
+            ["2", "3", "3"],
+            ["3", "6", "4"],
+            ["4", "10", "5"]
+          ],
+          "caption": "Le programme dit 10, la somme 1 + 2 + 3 + 4."
+        },
+        {
+          "id": "def-condition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Instruction conditionnelle",
+          "text": "« **Si** … **alors** … **sinon** … » choisit entre deux suites d'instructions, selon qu'une condition est vraie ou fausse. Une seule des deux est exécutée."
+        },
+        {
+          "id": "code-tarif",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\ndemander « Quel âge as-tu ? » et attendre\nmettre âge à (réponse)\nsi (âge < 12) alors\n    dire « 5 euros »\nsinon\n    dire « 8 euros »\nfin"
+        },
+        {
+          "id": "warning-bornes",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Teste le cas limite",
+          "text": "Avec « âge < 12 », une personne de 12 ans paie 8 euros, car 12 n'est pas **strictement** inférieur à 12. Quand tu écris une condition, essaie toujours la valeur limite."
+        },
+        {
+          "id": "code-doubler",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre x à 3\nmettre tours à 0\nrépéter jusqu'à ce que (x > 50)\n    mettre x à (x * 2)\n    ajouter 1 à tours\nfin\ndire (tours)"
+        },
+        {
+          "id": "ex-boucle-jusqua",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme met x à 3 et tours à 0. Il répète « doubler x, ajouter 1 à tours » jusqu'à ce que x > 50, puis dit la valeur de tours. Que dit-il ?",
+          "competencies": ["c4.algo.programmes.boucles-conditions", "c4.algo.programmes.variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "x vaut 6, 12, 24, 48, puis 96. Après 4 tours, x vaut 48, qui n'est pas supérieur à 50 : on continue. Il faut 5 tours.",
+          "program": {
+            "ref": "code-doubler"
+          }
+        },
+        {
+          "id": "code-dans-boucle",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre x à 2\nrépéter 3 fois\n    mettre x à ((x * 3) - 1)\nfin\ndire (x)"
+        },
+        {
+          "id": "ex-boucle-fois",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme met x à 2. Il répète 3 fois : « mettre x à (x × 3) − 1 ». Puis il dit x. Que dit-il ?",
+          "competencies": ["c4.algo.programmes.boucles-conditions", "c4.algo.programmes.variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 41,
+          "tolerance": 0,
+          "explanation": "Tour 1 : 2 × 3 − 1 = 5. Tour 2 : 5 × 3 − 1 = 14. Tour 3 : 14 × 3 − 1 = 41. Chaque tour repart de la nouvelle valeur.",
+          "program": {
+            "ref": "code-dans-boucle"
+          }
+        },
+        {
+          "id": "ex-cas-limite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La livraison est gratuite **à partir de** 30 euros d'achat, 30 compris. Quelle condition écrire avant « dire gratuit » ?",
+          "competencies": ["c4.algo.programmes.boucles-conditions", "c4.algo.programmes.ecrire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sup",
+              "text": "(prix > 30)",
+              "correct": false
+            },
+            {
+              "id": "choix-inf",
+              "text": "(prix < 30)",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "(non (prix < 30))",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour 30 euros exactement, la livraison doit être gratuite. « prix > 30 » est faux pour 30. « Non (prix < 30) » veut dire supérieur ou égal à 30. « prix < 30 » donne la gratuité aux petits achats."
+        }
+      ]
+    },
+    {
+      "id": "evenements",
+      "title": "Les évènements",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-evenements",
+          "type": "prose",
+          "text": "Dans un jeu, on ne sait pas à l'avance quand le joueur appuiera sur une touche. Un programme peut contenir **plusieurs scripts**. Chacun attend son évènement et démarre quand il se produit."
+        },
+        {
+          "id": "table-evenements",
+          "type": "table",
+          "headers": ["Évènement (chapeau du script)", "Quand le script démarre"],
+          "rows": [
+            ["quand le drapeau vert est cliqué", "au lancement du programme"],
+            ["quand la touche espace est pressée", "à chaque appui sur la touche"],
+            ["quand ce sprite est cliqué", "à chaque clic sur le personnage"],
+            ["quand je reçois un message", "quand un autre script envoie ce message"]
+          ]
+        },
+        {
+          "id": "code-jeu",
+          "type": "code",
+          "language": "text",
+          "code": "Script 1 — quand le drapeau vert est cliqué :\n    mettre score à 0\n\nScript 2 — quand la touche « flèche droite » est pressée :\n    avancer de 10 pas\n\nScript 3 — quand ce sprite est cliqué :\n    ajouter 1 à score"
+        },
+        {
+          "id": "exemple-jeu",
+          "type": "callout",
+          "variant": "example",
+          "title": "Un petit jeu",
+          "text": "Dans ce programme, le script 1 prépare la partie. Les scripts 2 et 3 attendent le joueur. Un clic sur le sprite lance le script 3, même si le script 2 vient d'être utilisé : l'ordre d'écriture des scripts ne compte pas."
+        },
+        {
+          "id": "warning-initialiser",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Remets les variables à zéro",
+          "text": "Sans le script 1, le score de la partie précédente resterait. On **initialise** les variables au début du programme. Et on ne le fait pas dans le script 3 : le score retomberait à 0 à chaque clic."
+        },
+        {
+          "id": "ex-score-evenements",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Au clic sur le drapeau vert, score est mis à 0. À chaque appui sur la touche A, on ajoute 3 à score. À chaque appui sur la touche B, on enlève 1 à score. Un joueur clique sur le drapeau, puis appuie sur A, A, B, A, B. Combien vaut score ?",
+          "competencies": ["c4.algo.programmes.evenements", "c4.algo.programmes.variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "Trois appuis sur A : 3 × 3 = 9. Deux appuis sur B : − 2. Le score vaut 9 − 2 = 7."
+        },
+        {
+          "id": "ex-drapeau-milieu",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Au clic sur le drapeau vert, score est mis à 0. À chaque clic sur le sprite, on ajoute 5 à score. Un joueur clique sur le drapeau, puis 3 fois sur le sprite, puis encore sur le drapeau, puis 2 fois sur le sprite. Combien vaut score ?",
+          "competencies": ["c4.algo.programmes.evenements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "Le second clic sur le drapeau remet score à 0. Seuls les 2 derniers clics comptent : 2 × 5 = 10."
+        },
+        {
+          "id": "ex-choisir-evenement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On veut qu'un personnage saute chaque fois que le joueur appuie sur la barre d'espace. Par quel bloc commencer le script du saut ?",
+          "competencies": ["c4.algo.programmes.evenements", "c4.algo.programmes.ecrire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-touche",
+              "text": "quand la touche espace est pressée",
+              "correct": true
+            },
+            {
+              "id": "choix-drapeau",
+              "text": "quand le drapeau vert est cliqué",
+              "correct": false
+            },
+            {
+              "id": "choix-clic",
+              "text": "quand ce sprite est cliqué",
+              "correct": false
+            }
+          ],
+          "explanation": "Le saut doit démarrer à chaque appui sur la touche. Avec le drapeau vert, il n'aurait lieu qu'une fois, au lancement. Le clic sur le sprite est un autre évènement."
+        }
+      ]
+    },
+    {
+      "id": "decomposer",
+      "title": "Découper un problème",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "intro-decomposer",
+          "type": "prose",
+          "text": "Un gros problème se résout mieux en petits morceaux. On découpe, on écrit un script pour chaque morceau, on teste chacun, puis on assemble."
+        },
+        {
+          "id": "methode-decomposer",
+          "type": "steps",
+          "title": "Découper un problème",
+          "steps": [
+            {
+              "text": "Écrire en français ce que le programme doit faire."
+            },
+            {
+              "text": "Repérer les morceaux indépendants et ceux qui se répètent."
+            },
+            {
+              "text": "Écrire et tester un morceau à la fois."
+            },
+            {
+              "text": "Assembler, puis tester l'ensemble avec des cas simples et des cas limites."
+            }
+          ]
+        },
+        {
+          "id": "exemple-frise",
+          "type": "callout",
+          "variant": "example",
+          "title": "Dessiner 5 carrés alignés",
+          "text": "On découpe : 1) tracer **un** carré ; 2) se déplacer sans tracer jusqu'au départ du suivant ; 3) répéter 5 fois les étapes 1 et 2. La boucle du carré est placée **à l'intérieur** de la grande boucle."
+        },
+        {
+          "id": "code-carres",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\neffacer tout\nrépéter 5 fois\n    stylo en position d'écriture\n    répéter 4 fois\n        avancer de 40 pas\n        tourner à droite de 90 degrés\n    fin\n    relever le stylo\n    avancer de 60 pas\nfin"
+        },
+        {
+          "id": "tip-boucles-imbriquees",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des boucles imbriquées",
+          "text": "Le côté est tracé 5 × 4 = 20 fois : pour des boucles imbriquées, on **multiplie** les nombres de tours. Entre deux carrés, il reste 60 − 40 = 20 pas d'espace."
+        },
+        {
+          "id": "ex-polygone",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour tracer un pentagone régulier, un programme répète 5 fois : « avancer de 50 pas, tourner à droite de ? degrés ». Quel angle faut-il écrire ?",
+          "competencies": ["c4.algo.programmes.ecrire", "c4.algo.programmes.boucles-conditions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 72,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Le lutin fait un tour complet : 360 ÷ 5 = 72°. L'angle intérieur du pentagone, 108°, n'est pas l'angle dont le lutin tourne."
+        },
+        {
+          "id": "ex-boucles-imbriquees",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme répète 6 fois : « tracer un triangle équilatéral de côté 30 pas, puis se déplacer sans tracer ». Quelle est la longueur totale tracée, en pas ?",
+          "competencies": [
+            "c4.algo.programmes.decomposer",
+            "c4.algo.programmes.boucles-conditions"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 540,
+          "tolerance": 0,
+          "explanation": "Un triangle demande 3 × 30 = 90 pas. Pour 6 triangles : 6 × 90 = 540 pas. Les déplacements stylo relevé ne tracent rien."
+        },
+        {
+          "id": "ex-choisir-decoupage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On veut dessiner une rue de 8 maisons identiques. Chaque maison est un carré surmonté d'un triangle. Quel découpage est le plus efficace ?",
+          "competencies": ["c4.algo.programmes.decomposer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-huit",
+              "text": "Écrire à la suite les instructions des 8 maisons",
+              "correct": false
+            },
+            {
+              "id": "choix-bloc",
+              "text": "Écrire « tracer un carré », « tracer un toit », les réunir en « maison », puis répéter 8 fois",
+              "correct": true
+            },
+            {
+              "id": "choix-carres",
+              "text": "Tracer 8 carrés l'un sur l'autre, puis 8 triangles l'un sur l'autre",
+              "correct": false
+            }
+          ],
+          "explanation": "On écrit et on teste chaque morceau une seule fois. Pour changer la forme du toit, on modifie un seul endroit. Le dernier choix oublie de se déplacer entre deux maisons."
+        },
+        {
+          "id": "ex-ordre-decoupage",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "On programme un quiz de 10 questions qui affiche le score final. Complète le découpage.",
+          "competencies": ["c4.algo.programmes.decomposer", "c4.algo.programmes.ecrire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "1) {} ; 2) répéter 10 fois : {} ; 3) {}.",
+          "bank": [
+            "mettre le score à 0",
+            "poser une question et compter le point",
+            "afficher le score"
+          ],
+          "expected": [
+            "mettre le score à 0",
+            "poser une question et compter le point",
+            "afficher le score"
+          ],
+          "explanation": "On initialise le score une seule fois, avant la boucle. On l'affiche une seule fois, après. Remettre le score à 0 dans la boucle effacerait les points."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 20,
+      "blocks": [
+        {
+          "id": "code-epargne",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre somme à 100\nmettre mois à 0\nrépéter jusqu'à ce que (somme > 199)\n    ajouter 15 à somme\n    ajouter 1 à mois\nfin\ndire (mois)"
+        },
+        {
+          "id": "ex-epargne",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Zoé a 100 € et économise 15 € par mois. Un programme répète « ajouter 15 à somme, ajouter 1 à mois » jusqu'à ce que somme > 199, puis dit le nombre de mois. Que dit-il ?",
+          "competencies": ["c4.algo.programmes.boucles-conditions", "c4.algo.programmes.variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "Après 6 mois : 100 + 90 = 190, ce n'est pas supérieur à 199. Après 7 mois : 205. Le programme dit 7.",
+          "program": {
+            "ref": "code-epargne"
+          }
+        },
+        {
+          "id": "ex-boucle-infinie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme met x à 1, puis répète « ajouter 2 à x » jusqu'à ce que x = 10. Que se passe-t-il ?",
+          "competencies": ["c4.algo.programmes.boucles-conditions"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dix",
+              "text": "Il s'arrête quand x vaut 10",
+              "correct": false
+            },
+            {
+              "id": "choix-infini",
+              "text": "Il ne s'arrête jamais",
+              "correct": true
+            },
+            {
+              "id": "choix-neuf",
+              "text": "Il s'arrête quand x vaut 9",
+              "correct": false
+            }
+          ],
+          "explanation": "x prend les valeurs 1, 3, 5, 7, 9, 11… : uniquement des nombres impairs. La condition x = 10 n'est jamais vraie. Avec la condition x > 9, le programme s'arrêterait."
+        },
+        {
+          "id": "ex-script-manquant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un jeu, on ajoute 1 à score quand le chat touche la souris, et on affiche « Gagné » quand score vaut 10. À la deuxième partie, le score commence à 10. Que manque-t-il ?",
+          "competencies": ["c4.algo.programmes.evenements", "c4.algo.programmes.decomposer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-pas",
+              "text": "Une boucle qui fait avancer le chat",
+              "correct": false
+            },
+            {
+              "id": "choix-stop",
+              "text": "Un script qui arrête le jeu",
+              "correct": false
+            },
+            {
+              "id": "choix-init",
+              "text": "« Mettre score à 0 » au clic sur le drapeau vert",
+              "correct": true
+            }
+          ],
+          "explanation": "La variable garde sa valeur d'une partie à l'autre. Il faut l'initialiser au lancement. Arrêter le jeu ne remettrait pas le score à 0."
+        },
+        {
+          "id": "ex-rediger-devine",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "statement": "On veut programmer le jeu « Devine mon nombre ». L'ordinateur choisit un nombre secret entre 1 et 100. Le joueur propose des nombres et le programme répond « trop grand », « trop petit » ou « gagné ». À la fin, il affiche le nombre d'essais. 1) Quelles variables faut-il ? 2) Découpe le problème en étapes. 3) Écris le programme, avec des blocs ou en français.",
+          "solution": "1) Il faut les variables secret et essais ; la proposition du joueur est dans réponse. 2) Initialiser : choisir secret et mettre essais à 0. Répéter jusqu'à ce que le joueur ait trouvé : demander un nombre, ajouter 1 à essais, comparer. À la fin, afficher essais. 3) Par exemple : mettre essais à 0 ; mettre secret à un nombre aléatoire entre 1 et 100 ; répéter jusqu'à ce que réponse = secret : demander un nombre et attendre, ajouter 1 à essais, si réponse > secret alors dire « trop grand », si réponse < secret alors dire « trop petit » ; fin ; dire « gagné », puis dire essais."
+        }
+      ]
+    }
+  ]
+}

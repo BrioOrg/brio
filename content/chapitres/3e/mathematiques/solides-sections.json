@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "id": "solides-sections",
+  "title": "Solides : volumes et sections",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 69,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "représenter un solide : perspective cavalière, patron, vues ;",
+            "calculer le volume d'une pyramide et d'un cône ;",
+            "reconnaitre la section d'un solide par un plan."
+          ]
+        },
+        {
+          "id": "auto-pave",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule le volume d'un pavé droit de 5 cm sur 4 cm sur 3 cm.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 60,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "5 × 4 × 3 = 60 cm³."
+        },
+        {
+          "id": "auto-disque",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule l'aire d'un disque de rayon 10 cm. Arrondis à l'unité.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 314,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "π × 10² = 100π ≈ 314 cm². On n'utilise pas 2 × π × r, qui donne le périmètre."
+        }
+      ]
+    },
+    {
+      "id": "representer",
+      "title": "Représenter un solide",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-representer",
+          "type": "prose",
+          "text": "Une feuille est plate, un solide ne l'est pas. Toute représentation perd donc une information. La **perspective cavalière** montre l'allure, le **patron** montre toutes les faces en vraie grandeur, et les **vues** montrent ce qu'on voit de face, de dessus ou de côté."
+        },
+        {
+          "id": "def-perspective",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Perspective cavalière",
+          "text": "Les faces **avant** et **arrière** sont dessinées en vraie forme. Les arêtes parallèles restent parallèles. Les arêtes cachées sont en pointillés. Les arêtes fuyantes sont raccourcies : les autres faces sont donc déformées."
+        },
+        {
+          "id": "def-pyramide-cone",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Pyramide et cône de révolution",
+          "text": "Une **pyramide** a une base polygonale et un sommet ; ses faces latérales sont des triangles. Un **cône de révolution** s'obtient en faisant tourner un triangle rectangle autour d'un côté de l'angle droit ; sa base est un disque. La **hauteur** est la distance entre le sommet et le plan de la base : elle est perpendiculaire à la base."
+        },
+        {
+          "id": "solide-pyramide",
+          "type": "solid",
+          "kind": "pyramide",
+          "alt": "Une pyramide de sommet S et de base carrée ABCD, de côté 4 et de hauteur 5. On peut la faire tourner.",
+          "caption": "Fais tourner la pyramide SABCD : 5 faces, 8 arêtes, 5 sommets.",
+          "base": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ],
+          "height": 5,
+          "names": ["A", "B", "C", "D", "S"]
+        },
+        {
+          "id": "exemple-patron",
+          "type": "callout",
+          "variant": "example",
+          "title": "Le patron d'une pyramide",
+          "text": "Le patron d'une pyramide à base carrée est formé d'un carré et de quatre triangles isocèles, un sur chaque côté du carré, si le sommet est au-dessus du centre de la base. Le patron d'un cône est formé d'un disque et d'un secteur de disque."
+        },
+        {
+          "id": "warning-perspective",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La perspective déforme",
+          "text": "Sur le dessin d'un cube en perspective cavalière, la face de dessus est un parallélogramme. En réalité, c'est un carré. Ne mesure jamais une longueur ou un angle sur une face fuyante."
+        },
+        {
+          "id": "ex-aretes-pyramide",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pyramide a pour base un hexagone. Combien a-t-elle d'arêtes ?",
+          "competencies": ["c4.geo.espace.representer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 12,
+          "tolerance": 0,
+          "explanation": "6 arêtes autour de la base et 6 qui montent vers le sommet : 12 arêtes."
+        },
+        {
+          "id": "ex-patron-cone",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De quelles figures est formé le patron d'un cône de révolution ?",
+          "competencies": ["c4.geo.espace.representer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-triangle",
+              "text": "Un disque et un triangle",
+              "correct": false
+            },
+            {
+              "id": "choix-secteur",
+              "text": "Un disque et un secteur de disque",
+              "correct": true
+            },
+            {
+              "id": "choix-rectangle",
+              "text": "Deux disques et un rectangle",
+              "correct": false
+            }
+          ],
+          "explanation": "Déroulée, la surface latérale est un secteur de disque, dont le centre est le sommet du cône. Son bord est un arc, pas un segment : ce n'est pas un triangle. Deux disques et un rectangle forment le patron d'un cylindre."
+        },
+        {
+          "id": "ex-vues-solide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un solide a pour vue de face un triangle, et pour vue de dessus un disque. Quel solide est-ce ?",
+          "competencies": ["c4.geo.espace.representer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cone",
+              "text": "Un cône",
+              "correct": true
+            },
+            {
+              "id": "choix-cylindre",
+              "text": "Un cylindre",
+              "correct": false
+            },
+            {
+              "id": "choix-pyramide",
+              "text": "Une pyramide",
+              "correct": false
+            }
+          ],
+          "explanation": "De face, un cône se présente comme un triangle isocèle, et de dessus comme un disque. De face, un cylindre donne un rectangle. De dessus, une pyramide donne un polygone."
+        }
+      ]
+    },
+    {
+      "id": "volumes",
+      "title": "Volume d'une pyramide et d'un cône",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "intro-tiers",
+          "type": "prose",
+          "text": "Remplis d'eau une pyramide et verse-la dans un prisme de même base et de même hauteur : il faut le faire exactement **trois** fois. Même chose avec un cône et un cylindre."
+        },
+        {
+          "id": "def-volume",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Volume",
+          "text": "Le volume d'une pyramide ou d'un cône de base d'aire $\\mathcal{B}$ et de hauteur $h$ est $V = \\dfrac{\\mathcal{B} \\times h}{3}$. Pour un cône de rayon $r$ : $V = \\dfrac{\\pi \\times r^2 \\times h}{3}$."
+        },
+        {
+          "id": "calcul-cone",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Volume d'un cône de rayon 3 cm et de hauteur 7 cm",
+          "lines": [
+            {
+              "latex": "\\dfrac{\\pi \\times 3^2 \\times 7}{3}"
+            },
+            {
+              "latex": "= \\dfrac{63\\pi}{3}",
+              "note": "9 × 7 = 63"
+            },
+            {
+              "latex": "= 21\\pi",
+              "note": "valeur exacte"
+            },
+            {
+              "latex": "\\approx 66",
+              "note": "valeur arrondie à l'unité"
+            }
+          ],
+          "conclusion": "Le volume est exactement 21π cm³, soit environ 66 cm³."
+        },
+        {
+          "id": "warning-hauteur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quelle hauteur ?",
+          "text": "La hauteur est perpendiculaire à la base. Ce n'est ni l'arête latérale d'une pyramide, ni la **génératrice** d'un cône, c'est-à-dire le segment qui joint le sommet à un point du cercle de base. Si on ne connait que la génératrice, on calcule la hauteur avec le théorème de Pythagore."
+        },
+        {
+          "id": "warning-diametre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Rayon ou diamètre ?",
+          "text": "L'énoncé donne souvent le diamètre. Divise-le par 2 avant d'élever au carré, et n'oublie pas de diviser le résultat par 3."
+        },
+        {
+          "id": "ex-volume-pyramide",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pyramide a pour base un rectangle de 6 cm sur 5 cm, et pour hauteur 8 cm. Calcule son volume.",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 80,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "L'aire de la base est 30 cm². V = 30 × 8 ÷ 3 = 80 cm³. Sans diviser par 3, on obtient le volume du pavé droit : 240 cm³."
+        },
+        {
+          "id": "ex-volume-cone",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cône a une base de **diamètre** 12 cm et une hauteur de 10 cm. Calcule son volume, arrondi à l'unité.",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 377,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "Le rayon est 6 cm. V = π × 6² × 10 ÷ 3 = 120π ≈ 377 cm³. Avec 12 au lieu de 6, on trouverait un volume quatre fois trop grand."
+        },
+        {
+          "id": "ex-hauteur-pyramide",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pyramide a un volume de 200 cm³. Sa base est un carré de côté 10 cm. Calcule sa hauteur.",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "100 × h ÷ 3 = 200, donc 100 × h = 600 et h = 6 cm."
+        },
+        {
+          "id": "ex-cone-generatrice",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cône a un rayon de 5 cm et une génératrice de 13 cm. Calcule sa hauteur.",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le rayon, la hauteur et la génératrice forment un triangle rectangle dont la génératrice est l'hypoténuse. h² = 13² − 5² = 169 − 25 = 144, donc h = 12 cm."
+        }
+      ]
+    },
+    {
+      "id": "sections",
+      "title": "Couper un solide par un plan",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "intro-sections",
+          "type": "prose",
+          "text": "Coupe un concombre : la tranche est un disque si tu coupes perpendiculairement à l'axe. La **section** d'un solide par un plan est la figure formée par les points communs au solide et au plan."
+        },
+        {
+          "id": "solide-section-pave",
+          "type": "solid",
+          "kind": "pave",
+          "alt": "Un pavé droit de largeur 6, de hauteur 4 et de profondeur 3, coupé par un plan parallèle à la face de côté. La section est un rectangle.",
+          "caption": "Section d'un pavé par un plan parallèle à une face : un rectangle, superposable à cette face.",
+          "width": 6,
+          "height": 4,
+          "depth": 3,
+          "section": {
+            "parallelTo": "side",
+            "at": 2
+          }
+        },
+        {
+          "id": "def-section-cylindre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Section d'un cylindre",
+          "text": "Par un plan **parallèle à la base** : un disque de même rayon que la base. Par un plan **parallèle à l'axe** : un rectangle, dont un côté est la hauteur du cylindre."
+        },
+        {
+          "id": "solide-section-pyramide",
+          "type": "solid",
+          "kind": "pyramide",
+          "alt": "Une pyramide à base carrée de côté 6 et de hauteur 6, coupée par un plan parallèle à la base, à la hauteur 3. La section est un carré plus petit.",
+          "caption": "Section d'une pyramide par un plan parallèle à la base : une réduction de la base.",
+          "base": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "height": 6,
+          "section": {
+            "at": 3
+          }
+        },
+        {
+          "id": "def-section-pyramide",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Section d'une pyramide ou d'un cône",
+          "text": "Par un plan **parallèle à la base**, la section est une **réduction** de la base. Le petit solide situé du côté du sommet est aussi une réduction du grand. Le rapport est la distance du sommet au plan de coupe, divisée par la hauteur totale."
+        },
+        {
+          "id": "exemple-tronc",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Une pyramide a une hauteur de 12 cm et une base carrée de côté 9 cm. On la coupe à 4 cm du sommet, parallèlement à la base. Le rapport est 4/12 = 1/3 : la section est un carré de côté 9 ÷ 3 = 3 cm."
+        },
+        {
+          "id": "warning-sommet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On mesure depuis le sommet",
+          "text": "Si on coupe à 4 cm **de la base**, la distance au sommet est 12 − 4 = 8 cm, et le rapport est 8/12 = 2/3. Lis bien d'où part la mesure."
+        },
+        {
+          "id": "ex-section-cylindre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On coupe un cylindre par un plan parallèle à son axe. Quelle est la nature de la section ?",
+          "competencies": ["c4.geo.espace.sections"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-disque",
+              "text": "Un disque",
+              "correct": false
+            },
+            {
+              "id": "choix-triangle",
+              "text": "Un triangle",
+              "correct": false
+            },
+            {
+              "id": "choix-rectangle",
+              "text": "Un rectangle",
+              "correct": true
+            }
+          ],
+          "explanation": "Un plan parallèle à l'axe coupe le cylindre suivant un rectangle. On obtient un disque avec un plan parallèle à la base. Aucune section d'un cylindre n'est un triangle."
+        },
+        {
+          "id": "ex-section-cone",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cône a une hauteur de 15 cm et une base de rayon 6 cm. On le coupe par un plan parallèle à la base, à 5 cm du **sommet**. Quel est le rayon de la section ?",
+          "competencies": ["c4.geo.espace.sections"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le rapport de réduction est 5/15 = 1/3. Le rayon de la section est 6 ÷ 3 = 2 cm."
+        },
+        {
+          "id": "ex-section-base",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pyramide de hauteur 10 cm a une base carrée de côté 8 cm. On la coupe par un plan parallèle à la base, à 4 cm **de la base**. Quel est le côté de la section ?",
+          "competencies": ["c4.geo.espace.sections"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 4.8,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "La distance du sommet au plan est 10 − 4 = 6 cm. Le rapport est 6/10 = 0,6 et le côté mesure 0,6 × 8 = 4,8 cm. On trouve 3,2 cm si on oublie de mesurer depuis le sommet."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 21,
+      "blocks": [
+        {
+          "id": "ex-tente",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une tente a la forme d'une pyramide à base carrée de côté 3 m et de hauteur 2 m. Quel est son volume ?",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "m³",
+          "explanation": "3 × 3 × 2 ÷ 3 = 6 m³."
+        },
+        {
+          "id": "ex-sable",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un tas de sable a la forme d'un cône de 4 m de diamètre et de 1,5 m de hauteur. Calcule son volume, arrondi au dixième.",
+          "competencies": ["c4.gm.volumes.pyramide-cone"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6.3,
+          "tolerance": 0.05,
+          "unit": "m³",
+          "explanation": "Le rayon est 2 m. V = π × 2² × 1,5 ÷ 3 = 2π ≈ 6,3 m³."
+        },
+        {
+          "id": "ex-verre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un verre a la forme d'un cône, pointe en bas, de 12 cm de hauteur. Il contient 320 mL quand il est plein. On le remplit jusqu'à mi-hauteur, soit 6 cm. Combien de millilitres contient-il ?",
+          "competencies": ["c4.geo.espace.sections", "c4.gm.volumes.pyramide-cone"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 5,
+          "answer": 40,
+          "tolerance": 0,
+          "unit": "mL",
+          "explanation": "Le liquide forme un cône, réduction du verre dans le rapport 6/12 = 0,5. Le volume est multiplié par 0,5³ = 0,125 : 320 × 0,125 = 40 mL. Le verre est loin d'être à moitié plein."
+        },
+        {
+          "id": "ex-section-cube",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On coupe un cube d'arête 5 cm par un plan parallèle à une face. Quelle est la section ?",
+          "competencies": ["c4.geo.espace.sections"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-carre",
+              "text": "Un carré de côté 5 cm",
+              "correct": true
+            },
+            {
+              "id": "choix-petit",
+              "text": "Un carré plus petit, qui dépend de l'endroit de la coupe",
+              "correct": false
+            },
+            {
+              "id": "choix-rect",
+              "text": "Un rectangle non carré",
+              "correct": false
+            }
+          ],
+          "explanation": "La section est superposable à la face parallèle, où que l'on coupe. C'est dans une pyramide que la taille de la section dépend de l'endroit de la coupe."
+        },
+        {
+          "id": "ex-vraie-grandeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un cube ABCDEFGH dessiné en perspective cavalière, ABCD est la face avant. Quelle face est dessinée en vraie forme, en plus de ABCD ?",
+          "competencies": ["c4.geo.espace.representer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dessus",
+              "text": "La face de dessus",
+              "correct": false
+            },
+            {
+              "id": "choix-cote",
+              "text": "La face de droite",
+              "correct": false
+            },
+            {
+              "id": "choix-arriere",
+              "text": "La face arrière EFGH",
+              "correct": true
+            }
+          ],
+          "explanation": "Les faces avant et arrière sont parallèles à la feuille : elles gardent leur forme. Les faces de dessus et de côté ont des arêtes fuyantes : elles sont dessinées comme des parallélogrammes."
+        },
+        {
+          "id": "ex-rediger-pyramide",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "SABCD est une pyramide de base carrée ABCD, de côté 6 cm. Sa hauteur [SA] mesure 8 cm. 1) Calcule son volume. 2) Le triangle SAB est rectangle en A. Calcule SB. 3) On coupe la pyramide par un plan parallèle à la base, à 4 cm du sommet. Quel est le volume de la petite pyramide obtenue ?",
+          "solution": "1) V = 6 × 6 × 8 ÷ 3 = 96 cm³. 2) D'après le théorème de Pythagore, SB² = 8² + 6² = 100, donc SB = 10 cm. 3) Le rapport de réduction est 4/8 = 1/2. Le volume est multiplié par (1/2)³ = 1/8 : 96 ÷ 8 = 12 cm³."
+        }
+      ]
+    }
+  ]
+}

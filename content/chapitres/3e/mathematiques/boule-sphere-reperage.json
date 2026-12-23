@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "id": "boule-sphere-reperage",
+  "title": "La boule, la sphère et le globe",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 63,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer une boule et une sphère ;",
+            "calculer le volume d'une boule ;",
+            "se repérer dans un pavé droit et sur la Terre."
+          ]
+        },
+        {
+          "id": "auto-cube",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 6³.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 216,
+          "tolerance": 0,
+          "explanation": "6 × 6 × 6 = 36 × 6 = 216."
+        },
+        {
+          "id": "auto-rayon",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cercle a un diamètre de 25 cm. Quel est son rayon ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 12.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "25 ÷ 2 = 12,5 cm."
+        }
+      ]
+    },
+    {
+      "id": "boule",
+      "title": "Sphère et boule",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "intro-boule",
+          "type": "prose",
+          "text": "Une bulle de savon est creuse, une bille est pleine. La première fait penser à une sphère, la seconde à une boule."
+        },
+        {
+          "id": "def-sphere",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sphère et boule",
+          "text": "La **sphère** de centre O et de rayon r est l'ensemble des points de l'espace situés à la distance r de O. La **boule** contient aussi tous les points situés à une distance **inférieure** à r."
+        },
+        {
+          "id": "def-section-sphere",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Section d'une sphère par un plan",
+          "text": "La section d'une sphère par un plan est un **cercle**. Si le plan passe par le centre, c'est un **grand cercle**, de même rayon que la sphère. Si le plan ne touche la sphère qu'en un point, on dit qu'il est tangent."
+        },
+        {
+          "id": "solide-boule",
+          "type": "solid",
+          "kind": "boule",
+          "alt": "Une boule de centre O et de rayon 5, coupée par un plan à la distance 3 du centre. La section est un disque plus petit que la boule.",
+          "caption": "Une boule de rayon 5 coupée à la distance 3 de son centre : la section est un disque de rayon 4.",
+          "radius": 5,
+          "names": ["O"],
+          "section": {
+            "at": 3
+          }
+        },
+        {
+          "id": "exemple-section",
+          "type": "callout",
+          "variant": "example",
+          "title": "Rayon de la section",
+          "text": "On note H le centre de la section et M un point de son bord. Le triangle OHM est rectangle en H, avec OM = 5 et OH = 3. Donc HM² = 5² − 3² = 16 et HM = 4."
+        },
+        {
+          "id": "def-volume-boule",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Volume d'une boule",
+          "text": "Le volume d'une boule de rayon $r$ est $V = \\dfrac{4}{3} \\times \\pi \\times r^3$."
+        },
+        {
+          "id": "calcul-boule",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Volume d'une boule de rayon 3 cm",
+          "lines": [
+            {
+              "latex": "\\dfrac{4}{3} \\times \\pi \\times 3^3"
+            },
+            {
+              "latex": "= \\dfrac{4 \\times 27}{3} \\times \\pi",
+              "note": "3³ = 27"
+            },
+            {
+              "latex": "= 36\\pi",
+              "note": "valeur exacte"
+            },
+            {
+              "latex": "\\approx 113",
+              "note": "valeur arrondie à l'unité"
+            }
+          ],
+          "conclusion": "Le volume est 36π cm³, soit environ 113 cm³."
+        },
+        {
+          "id": "warning-boule",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois pièges",
+          "text": "Utilise le **rayon**, pas le diamètre. Calcule le **cube** du rayon : 3³ = 27, pas 3 × 3 = 9. Et pour une demi-boule, divise le résultat par 2."
+        },
+        {
+          "id": "ex-volume-boule",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule le volume d'une boule de rayon 6 cm, arrondi à l'unité.",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 905,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "V = 4/3 × π × 6³ = 288π ≈ 905 cm³."
+        },
+        {
+          "id": "ex-volume-ballon",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un ballon a un diamètre de 22 cm. Calcule son volume, arrondi à l'unité.",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5575,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "Le rayon est 11 cm. V = 4/3 × π × 11³ ≈ 5 575 cm³. Avec 22 au lieu de 11, le résultat serait 8 fois trop grand."
+        },
+        {
+          "id": "ex-demi-boule",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un bol a la forme d'une demi-boule de rayon 7 cm. Quel est son volume, arrondi à l'unité ?",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 718,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "Volume de la boule : 4/3 × π × 7³ ≈ 1 437 cm³. On prend la moitié : environ 718 cm³. Il faut arrondir seulement à la fin."
+        },
+        {
+          "id": "ex-appartenir-sphere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une sphère a pour centre O et pour rayon 8 cm. Le point M est à 5 cm de O. Où est M ?",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sphere",
+              "text": "Sur la sphère",
+              "correct": false
+            },
+            {
+              "id": "choix-boule",
+              "text": "Dans la boule, mais pas sur la sphère",
+              "correct": true
+            },
+            {
+              "id": "choix-dehors",
+              "text": "En dehors de la boule",
+              "correct": false
+            }
+          ],
+          "explanation": "5 est inférieur à 8 : M est à l'intérieur de la boule. Pour être sur la sphère, il devrait être exactement à 8 cm de O."
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "title": "Se repérer sur la Terre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-globe",
+          "type": "prose",
+          "text": "On assimile la Terre à une sphère de rayon 6 370 km environ. Pour indiquer un lieu, deux nombres suffisent : sa latitude et sa longitude."
+        },
+        {
+          "id": "def-parallele-meridien",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Parallèles et méridiens",
+          "text": "L'**équateur** est le grand cercle à égale distance des deux pôles. Un **parallèle** est un cercle parallèle à l'équateur. Un **méridien** est un demi-cercle qui joint les deux pôles. Le méridien de référence passe par Greenwich, près de Londres."
+        },
+        {
+          "id": "def-latitude-longitude",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Latitude et longitude",
+          "text": "La **latitude** est l'angle compté depuis l'équateur, de 0° à 90°, vers le **nord** ou vers le **sud**. La **longitude** est l'angle compté depuis le méridien de Greenwich, de 0° à 180°, vers l'**est** ou vers l'**ouest**. On donne la latitude en premier."
+        },
+        {
+          "id": "solide-globe",
+          "type": "solid",
+          "kind": "boule",
+          "alt": "Un globe avec l'équateur, le parallèle 40 degrés nord, les méridiens 0 et 30 degrés est. Le point P est à la latitude 40 degrés nord et à la longitude 30 degrés est.",
+          "caption": "P : 40° N, 30° E. Fais tourner le globe pour retrouver le méridien 0°.",
+          "radius": 5,
+          "equator": true,
+          "parallels": [40],
+          "meridians": [0, 30],
+          "points": [
+            {
+              "name": "P",
+              "latitude": 40,
+              "longitude": 30
+            }
+          ]
+        },
+        {
+          "id": "exemple-villes",
+          "type": "callout",
+          "variant": "example",
+          "title": "Quelques villes",
+          "text": "Paris : 49° N, 2° E environ. New York : 41° N, 74° O. Rio de Janeiro : 23° S, 43° O. Tokyo : 36° N, 140° E."
+        },
+        {
+          "id": "warning-latitude",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne confonds pas les deux",
+          "text": "La latitude dit si on est plus ou moins près d'un pôle. Tous les points d'un même parallèle ont la même latitude. Tous les points d'un même méridien ont la même longitude. À l'équateur, la latitude est 0°."
+        },
+        {
+          "id": "ex-hemisphere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville a pour coordonnées 34° S, 151° E. Où se trouve-t-elle ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sud",
+              "text": "Au sud de l'équateur et à l'est de Greenwich",
+              "correct": true
+            },
+            {
+              "id": "choix-nord",
+              "text": "Au nord de l'équateur et à l'est de Greenwich",
+              "correct": false
+            },
+            {
+              "id": "choix-ouest",
+              "text": "Au sud de l'équateur et à l'ouest de Greenwich",
+              "correct": false
+            }
+          ],
+          "explanation": "S signifie sud : la ville est au sud de l'équateur. E signifie est : elle est à l'est du méridien de Greenwich. C'est Sydney, en Australie."
+        },
+        {
+          "id": "ex-meme-parallele",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux villes sont sur le même parallèle. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-long",
+              "text": "Elles ont la même longitude",
+              "correct": false
+            },
+            {
+              "id": "choix-dist",
+              "text": "Elles sont à la même distance de Greenwich",
+              "correct": false
+            },
+            {
+              "id": "choix-lat",
+              "text": "Elles ont la même latitude",
+              "correct": true
+            }
+          ],
+          "explanation": "Un parallèle regroupe les points de même latitude. Les points de même longitude forment un méridien. La distance à Greenwich dépend de la longitude, qui peut changer."
+        },
+        {
+          "id": "ex-ecart-latitude",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux villes sont sur le même méridien. L'une est à 48° N, l'autre à 15° S. Quel est l'angle au centre de la Terre entre ces deux villes ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 63,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Elles sont de part et d'autre de l'équateur : on ajoute les angles, 48 + 15 = 63°. Si elles étaient du même côté, on soustrairait."
+        }
+      ]
+    },
+    {
+      "id": "pave",
+      "title": "Se repérer dans un pavé droit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-coordonnees-espace",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trois nombres dans l'espace",
+          "text": "Dans un pavé droit, on choisit un sommet comme **origine** et les trois arêtes qui en partent comme axes. Un point est repéré par trois nombres : son **abscisse**, son **ordonnée** et son **altitude** (ou cote)."
+        },
+        {
+          "id": "fig-pave",
+          "type": "figure",
+          "alt": "Un pavé droit OABCDEFG en perspective. Le sommet O est en bas à gauche de la face avant. Largeur 6, hauteur 4, profondeur 3.",
+          "caption": "Avec O comme origine : abscisse de O vers A (largeur 6), ordonnée de O vers D (profondeur 3), altitude de O vers C (hauteur 4).",
+          "spec": {
+            "solids": [
+              {
+                "kind": "pave",
+                "x": 0,
+                "y": 0,
+                "width": 6,
+                "height": 4,
+                "depth": 3,
+                "names": ["O", "A", "B", "C", "D", "E", "F", "G"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "exemple-pave",
+          "type": "callout",
+          "variant": "example",
+          "title": "Lire des coordonnées",
+          "text": "Dans ce pavé, A a pour coordonnées (6 ; 0 ; 0), C (0 ; 0 ; 4) et D (0 ; 3 ; 0). Le sommet B, au-dessus de A, a pour coordonnées (6 ; 0 ; 4)."
+        },
+        {
+          "id": "ex-coordonnees-pave",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une salle a la forme d'un pavé droit de 8 m de large, 5 m de profondeur et 3 m de haut. L'origine est un coin au sol. Une lampe est fixée au **centre du plafond**. Quelles sont ses coordonnées (abscisse ; ordonnée ; altitude) ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-coin",
+              "text": "(8 ; 5 ; 3)",
+              "correct": false
+            },
+            {
+              "id": "choix-centre",
+              "text": "(4 ; 2,5 ; 3)",
+              "correct": true
+            },
+            {
+              "id": "choix-milieu",
+              "text": "(4 ; 2,5 ; 1,5)",
+              "correct": false
+            }
+          ],
+          "explanation": "Le centre du plafond est à la moitié de la largeur et de la profondeur, et à la hauteur du plafond : 3 m. (8 ; 5 ; 3) est un coin du plafond, et (4 ; 2,5 ; 1,5) est le centre de la salle."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-balles-boite",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une boite cylindrique contient exactement 3 balles de rayon 3,5 cm, empilées. Elles touchent les bords, le fond et le couvercle. Quelle est la hauteur de la boite ?",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 21,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Chaque balle a un diamètre de 7 cm : 3 × 7 = 21 cm. Avec le rayon, on ne trouverait que la moitié."
+        },
+        {
+          "id": "ex-espace-vide",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une boite cylindrique de rayon 5 cm et de hauteur 10 cm contient une boule de rayon 5 cm. Quel est le volume du vide, arrondi à l'unité ?",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 5,
+          "answer": 262,
+          "tolerance": 0,
+          "unit": "cm³",
+          "explanation": "Cylindre : π × 5² × 10 = 250π. Boule : 4/3 × π × 5³ = 500π/3. Vide : 250π − 500π/3 = 250π/3 ≈ 262 cm³. La boule occupe les deux tiers de la boite."
+        },
+        {
+          "id": "ex-rayon-double",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On double le rayon d'une boule. Par combien son volume est-il multiplié ?",
+          "competencies": ["c4.gm.volumes.boule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "Les longueurs sont multipliées par 2, donc le volume par 2³ = 8."
+        },
+        {
+          "id": "ex-longueur-equateur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La Terre a un rayon d'environ 6 370 km. Un avion ferait le tour de la Terre en suivant l'équateur. Quelle distance parcourrait-il au sol, arrondie au **millier** de kilomètres ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 40000,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "L'équateur est un grand cercle : 2 × π × 6 370 ≈ 40 024 km, soit environ 40 000 km."
+        },
+        {
+          "id": "ex-distance-meridien",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux villes sont sur le même méridien, à 50° N et à 20° N. Un méridien complet, d'un pôle à l'autre, mesure environ 20 000 km pour 180°. Quelle distance sépare les deux villes, arrondie à la centaine de kilomètres ?",
+          "competencies": ["c4.geo.reperage.espace"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 3300,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "L'écart est 50 − 20 = 30°. La longueur de l'arc est proportionnelle à l'angle : 20 000 × 30 ÷ 180 ≈ 3 333 km, soit environ 3 300 km."
+        },
+        {
+          "id": "ex-rediger-glace",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Un cornet de glace est formé d'un cône de 4 cm de rayon et de 12 cm de hauteur, entièrement rempli, surmonté d'une demi-boule de même rayon. 1) Calcule la valeur exacte du volume du cône, puis de la demi-boule. 2) Quel est le volume total, arrondi à l'unité ?",
+          "solution": "1) Cône : π × 4² × 12 ÷ 3 = 64π cm³. Boule : 4/3 × π × 4³ = 256π/3, donc la demi-boule a un volume de 128π/3 cm³. 2) 64π + 128π/3 = 320π/3 ≈ 335 cm³."
+        }
+      ]
+    }
+  ]
+}
