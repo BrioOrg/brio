@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 77,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -160,7 +160,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Théorème de Thalès",
-          "text": "Les droites (MB) et (NC) sont sécantes en A. **Si** les droites (MN) et (BC) sont **parallèles**, **alors** les longueurs des triangles AMN et ABC sont proportionnelles : $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}$."
+          "text": "Les droites (MB) et (NC) sont sécantes en A. **Si** les droites (MN) et (BC) sont **parallèles**, **alors** les longueurs des triangles AMN et ABC sont proportionnelles : $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}$. On admet ce théorème et sa réciproque."
         },
         {
           "id": "tip-ecrire",
@@ -341,7 +341,7 @@
           "id": "ex-rediger-hypotheses",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Complète la phrase qui vérifie les conditions du théorème pour le papillon précédent.",
+          "prompt": "Complète la phrase qui vérifie les conditions du théorème pour le papillon de l'exercice précédent, où (EG) et (FH) se coupent en O.",
           "competencies": ["c4.geo.thales.calculer"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
@@ -414,7 +414,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Le piège du morceau restant",
-          "text": "Si l'énoncé donne AM et MB, calcule d'abord **AB = AM + MB**. Le quotient $\\dfrac{AM}{MB}$ n'est pas égal à $\\dfrac{MN}{BC}$, car [MB] n'est pas un côté du triangle ABC."
+          "text": "Dans les triangles emboités, si l'énoncé donne AM et MB, calcule d'abord **AB = AM + MB**. Le quotient $\\dfrac{AM}{MB}$ n'est pas égal à $\\dfrac{MN}{BC}$, car [MB] n'est pas un côté du triangle ABC. Dans le papillon, A est entre M et B : AB = MB − AM."
         },
         {
           "id": "ex-calculer-an",
@@ -459,14 +459,14 @@
           "id": "ex-morceau-restant",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 6 cm, MB = 3 cm et BC = 12 cm. Calcule MN.",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 6 cm, MB = 2 cm et BC = 12 cm. Calcule MN.",
           "competencies": ["c4.geo.thales.calculer"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 8,
+          "answer": 9,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "On calcule d'abord $AB = 6 + 3 = 9$ cm. Puis $\\dfrac{6}{9} = \\dfrac{MN}{12}$, donc $MN = \\dfrac{6 \\times 12}{9} = 8$ cm. Avec $\\dfrac{6}{3}$, on trouverait 24 cm : MN serait plus grand que BC, c'est impossible."
+          "explanation": "On calcule d'abord $AB = 6 + 2 = 8$ cm. Puis $\\dfrac{6}{8} = \\dfrac{MN}{12}$, donc $MN = \\dfrac{6 \\times 12}{8} = 9$ cm. Avec $\\dfrac{6}{2}$, on trouverait 36 cm : MN serait plus grand que BC, c'est impossible."
         },
         {
           "id": "ex-papillon-longueur",
@@ -513,9 +513,9 @@
           ]
         },
         {
-          "id": "note-contraposee",
+          "id": "def-contraposee",
           "type": "callout",
-          "variant": "note",
+          "variant": "definition",
           "title": "Et si les quotients sont différents ?",
           "text": "Si les droites étaient parallèles, le théorème de Thalès donnerait des quotients égaux. Ils sont différents, donc les droites ne sont pas parallèles. C'est le théorème lui-même qui le prouve, pas la réciproque."
         },
@@ -524,7 +524,89 @@
           "type": "callout",
           "variant": "warning",
           "title": "Ne compare pas des valeurs arrondies",
-          "text": "$\\dfrac{5}{8} = 0{,}625$ et $\\dfrac{7}{11} \\approx 0{,}636$. Arrondis au dixième, ces quotients semblent égaux, mais ils ne le sont pas. Compare des fractions ou les produits en croix."
+          "text": "$\\dfrac{2}{3} \\approx 0{,}667$ et $\\dfrac{7}{10} = 0{,}7$. Arrondis au dixième, ces quotients semblent égaux, mais ils ne le sont pas. Compare des fractions ou les produits en croix."
+        },
+        {
+          "id": "warning-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Vérifie l'ordre des points",
+          "text": "**A, M, B** et **A, N, C** : même ordre, les triangles sont emboités. **M, A, B** et **N, A, C** : même ordre aussi, c'est le papillon. **A, M, B** et **N, A, C** : les ordres sont différents, la réciproque ne s'applique pas, même si les quotients sont égaux."
+        },
+        {
+          "id": "fig-ordre",
+          "type": "figure",
+          "alt": "Les droites (AB) et (AC) se coupent en A. M est entre A et B, mais N est de l'autre côté de A par rapport à C. Les droites (MN) et (BC) ne sont pas parallèles.",
+          "caption": "Ici, M est entre A et B, mais A est entre N et C : (MN) et (BC) ne sont pas parallèles.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 9,
+                "y": 0,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "M",
+                "x": 3,
+                "y": 0,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "C",
+                "x": 3,
+                "y": 6,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "N",
+                "x": -1,
+                "y": -2,
+                "label": {
+                  "placement": "below-left"
+                }
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B"
+              },
+              {
+                "from": "N",
+                "to": "C"
+              },
+              {
+                "from": "M",
+                "to": "N",
+                "tone": 3
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "tone": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "exemple-reciproque",
+          "type": "prose",
+          "text": "Dans la figure, on a pourtant l'égalité des quotients : N est au tiers de la longueur AC, et M au tiers de AB. C'est bien l'ordre des points qui manque."
         },
         {
           "id": "ex-reciproque-oui",
@@ -583,6 +665,34 @@
           "explanation": "Produits en croix : $5 \\times 11 = 55$ et $8 \\times 7 = 56$. Les quotients sont différents, donc les droites ne sont pas parallèles. Deux valeurs arrondies égales ne prouvent rien, et MN n'est pas nécessaire."
         },
         {
+          "id": "ex-reciproque-papillon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les droites (EG) et (FH) se coupent en O, qui est entre E et G et entre F et H. On donne OE = 2 cm, OG = 5 cm, OF = 4 cm et OH = 10 cm. Les droites (EF) et (GH) sont-elles parallèles ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cote",
+              "text": "On ne peut pas conclure : E et G ne sont pas du même côté de O",
+              "correct": false
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car $\\dfrac{2}{5} = \\dfrac{4}{10}$",
+              "correct": true
+            },
+            {
+              "id": "choix-ecart",
+              "text": "Non, car OG − OE et OH − OF sont différents",
+              "correct": false
+            }
+          ],
+          "explanation": "Les points E, O, G et F, O, H sont alignés dans le même ordre : la réciproque s'applique aussi au papillon. Les quotients sont égaux, donc (EF) et (GH) sont parallèles. On compare des quotients, pas des différences."
+        },
+        {
           "id": "ex-reciproque-ordre",
           "type": "exercise",
           "exerciseType": "multiple-choice",
@@ -621,7 +731,7 @@
           "answer": 7.5,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Il faut $\\dfrac{AN}{10} = \\dfrac{4{,}5}{6} = 0{,}75$, donc $AN = 0{,}75 \\times 10 = 7{,}5$ cm."
+          "explanation": "On calcule $\\dfrac{4{,}5}{6} = 0{,}75$. Il faut donc $\\dfrac{AN}{10} = 0{,}75$ et $AN = 0{,}75 \\times 10 = 7{,}5$ cm."
         }
       ]
     },
@@ -698,6 +808,23 @@
                 "to": "S"
               }
             ],
+            "labels": [
+              {
+                "text": "1,5 m",
+                "x": 3.3,
+                "y": 0.7
+              },
+              {
+                "text": "2 m",
+                "x": 1,
+                "y": -0.5
+              },
+              {
+                "text": "14 m",
+                "x": 7,
+                "y": -1.4
+              }
+            ],
             "angleMarks": [
               {
                 "vertex": "P",
@@ -725,7 +852,7 @@
           "answer": 10.5,
           "tolerance": 0,
           "unit": "m",
-          "explanation": "Le bâton et l'arbre sont verticaux, donc (PQ) et (RS) sont parallèles. $\\dfrac{OP}{OR} = \\dfrac{PQ}{RS}$, donc $\\dfrac{2}{14} = \\dfrac{1{,}5}{RS}$ et $RS = \\dfrac{1{,}5 \\times 14}{2} = 10{,}5$ m."
+          "explanation": "(PR) et (QS) sont sécantes en O. Le bâton et l'arbre sont verticaux, donc (PQ) et (RS) sont parallèles. $\\dfrac{OP}{OR} = \\dfrac{PQ}{RS}$, donc $\\dfrac{2}{14} = \\dfrac{1{,}5}{RS}$ et $RS = \\dfrac{1{,}5 \\times 14}{2} = 10{,}5$ m."
         },
         {
           "id": "ex-largeur-riviere",
@@ -738,7 +865,7 @@
           "answer": 18,
           "tolerance": 0,
           "unit": "m",
-          "explanation": "A et D sont sur une droite passant par O, B et C sur l'autre : $\\dfrac{OA}{OD} = \\dfrac{OB}{OC} = \\dfrac{AB}{CD}$. Donc $\\dfrac{12}{18} = \\dfrac{AB}{27}$ et $AB = \\dfrac{12 \\times 27}{18} = 18$ m."
+          "explanation": "(AD) et (BC) sont sécantes en O, (AB) et (CD) sont parallèles : $\\dfrac{OA}{OD} = \\dfrac{OB}{OC} = \\dfrac{AB}{CD}$. Donc $\\dfrac{12}{18} = \\dfrac{AB}{27}$ et $AB = \\dfrac{12 \\times 27}{18} = 18$ m."
         },
         {
           "id": "ex-etageres",
@@ -800,14 +927,14 @@
           "id": "ex-perimetre-amn",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AB = 10 cm, AC = 15 cm, BC = 20 cm et AM = 4 cm. Calcule le périmètre du triangle AMN.",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AB = 12 cm, AC = 15 cm, BC = 18 cm et AM = 4 cm. Calcule le périmètre du triangle AMN.",
           "competencies": ["c4.geo.thales.calculer"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 5,
-          "answer": 18,
+          "answer": 15,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Le coefficient de réduction est $\\dfrac{4}{10} = 0{,}4$. Donc AN = 0,4 × 15 = 6 cm et MN = 0,4 × 20 = 8 cm. Le périmètre est 4 + 6 + 8 = 18 cm."
+          "explanation": "Le coefficient de réduction est $\\dfrac{4}{12} = \\dfrac{1}{3}$. Donc AN = 15 ÷ 3 = 5 cm et MN = 18 ÷ 3 = 6 cm. Le périmètre est 4 + 5 + 6 = 15 cm."
         },
         {
           "id": "ex-rediger-preuve",

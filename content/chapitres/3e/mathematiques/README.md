@@ -23,7 +23,7 @@ prérequis de la dernière colonne.
 | 1 | `calcul-relatifs-fractions` | Calculer avec les relatifs et les fractions | `num.relatifs.multiplication-division`, `num.relatifs.enchainements`, `num.fractions.multiplication-division`, `num.calcul.mental` | | 📝 |
 | 2 | `theoreme-de-pythagore` | Le théorème de Pythagore et sa réciproque | `geo.pythagore.calculer`, `geo.pythagore.reciproque` | | ♻️ |
 | 3 | `nombres-premiers-decomposition` | Nombres premiers et fractions irréductibles | `num.arithmetique.decomposition`, `num.fractions.irreductible` | 1 | 🔲 |
-| 4 | `theoreme-de-thales` | Le théorème de Thalès et sa réciproque | `geo.thales.calculer`, `geo.thales.reciproque` | 1 | 📝 |
+| 4 | `theoreme-de-thales` | Le théorème de Thalès et sa réciproque | `geo.thales.calculer`, `geo.thales.reciproque` | 1 | ✅ |
 | 5 | `double-distributivite` | Calcul littéral : réduire et développer | `num.litteral.produire`, `num.litteral.substituer`, `num.litteral.reduire`, `num.litteral.developper` | 1 | 🔲 |
 | 6 | `mediane-etendue` | Statistiques : moyenne, médiane, étendue | `ogd.statistiques.recueillir`, `ogd.statistiques.lire`, `ogd.statistiques.moyenne`, `ogd.statistiques.mediane`, `ogd.statistiques.etendue` | | 🔲 |
 | 7 | `puissances-notation-scientifique` | Puissances et notation scientifique | `num.puissances.exposants`, `num.puissances.dix`, `num.puissances.ecriture-scientifique`, `num.calcul.instrumente` | 1 | 🔲 |
