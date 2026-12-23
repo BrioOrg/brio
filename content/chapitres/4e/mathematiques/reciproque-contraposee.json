@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "reciproque-contraposee",
+  "title": "Réciproque et contraposée de Pythagore",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 50,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "logique",
+      "title": "Propriété, réciproque, contraposée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer une propriété, sa réciproque et sa contraposée",
+            "prouver qu'un triangle est rectangle",
+            "prouver qu'un triangle n'est pas rectangle"
+          ]
+        },
+        {
+          "id": "intro-pluie",
+          "type": "prose",
+          "text": "« **Si** il pleut, **alors** la cour est mouillée. » Cette phrase est vraie. Mais si la cour est mouillée, a-t-il plu ? Pas forcément : on l'a peut-être lavée. Dans une phrase « si… alors… », le sens compte."
+        },
+        {
+          "id": "def-reciproque",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Réciproque",
+          "text": "La **réciproque** de « si A, alors B » est « si B, alors A ». On échange les deux parties. Une propriété peut être vraie et sa réciproque fausse."
+        },
+        {
+          "id": "def-contraposee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Contraposée",
+          "text": "La **contraposée** de « si A, alors B » est « si B est fausse, alors A est fausse ». Elle dit la même chose que la propriété : si l'une est vraie, l'autre l'est aussi."
+        },
+        {
+          "id": "table-logique",
+          "type": "table",
+          "headers": ["Phrase", "Forme", "Vraie ?"],
+          "rows": [
+            ["Si un nombre se termine par 0, alors il est pair.", "propriété", "oui"],
+            ["Si un nombre est pair, alors il se termine par 0.", "réciproque", "non : 14"],
+            ["Si un nombre est impair, alors il ne se termine pas par 0.", "contraposée", "oui"]
+          ]
+        },
+        {
+          "id": "tip-contre-exemple",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le contre-exemple",
+          "text": "Un seul **contre-exemple** suffit pour prouver qu'une phrase « si… alors… » est fausse. Ici, 14 est pair et ne se termine pas par 0."
+        },
+        {
+          "id": "ex-trouver-reciproque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Propriété : « Si un quadrilatère est un carré, alors il a quatre angles droits. » Quelle est sa réciproque ?",
+          "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-contr",
+              "text": "Si un quadrilatère n'a pas quatre angles droits, alors ce n'est pas un carré.",
+              "correct": false
+            },
+            {
+              "id": "choix-recip",
+              "text": "Si un quadrilatère a quatre angles droits, alors c'est un carré.",
+              "correct": true
+            },
+            {
+              "id": "choix-nega",
+              "text": "Si un quadrilatère n'est pas un carré, alors il n'a pas quatre angles droits.",
+              "correct": false
+            }
+          ],
+          "explanation": "La réciproque échange les deux parties, sans négation. La première phrase est la contraposée. La troisième nie les deux parties sans les échanger."
+        },
+        {
+          "id": "ex-reciproque-vraie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La phrase « Si un quadrilatère a quatre angles droits, alors c'est un carré » est-elle vraie ?",
+          "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car tous les carrés ont quatre angles droits",
+              "correct": false
+            },
+            {
+              "id": "choix-rect",
+              "text": "Non : un rectangle de 3 cm sur 5 cm est un contre-exemple",
+              "correct": true
+            },
+            {
+              "id": "choix-los",
+              "text": "Non : un losange est un contre-exemple",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce rectangle a quatre angles droits, mais ses côtés ne sont pas tous égaux. Un losange non carré n'a pas quatre angles droits : il ne contredit pas la phrase. Que tous les carrés aient quatre angles droits, c'est l'autre sens."
+        },
+        {
+          "id": "ex-trouver-contraposee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Propriété : « Si un nombre est divisible par 9, alors il est divisible par 3. » Quelle est sa contraposée ?",
+          "competencies": ["c4.geo.pythagore.distinguer-reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-recip",
+              "text": "Si un nombre est divisible par 3, alors il est divisible par 9.",
+              "correct": false
+            },
+            {
+              "id": "choix-nega",
+              "text": "Si un nombre n'est pas divisible par 9, alors il n'est pas divisible par 3.",
+              "correct": false
+            },
+            {
+              "id": "choix-contr",
+              "text": "Si un nombre n'est pas divisible par 3, alors il n'est pas divisible par 9.",
+              "correct": true
+            }
+          ],
+          "explanation": "On nie les deux parties **et** on les échange. La première phrase est la réciproque, fausse : 6 est un contre-exemple. La deuxième est fausse aussi : 6 n'est pas divisible par 9, mais il l'est par 3."
+        }
+      ]
+    },
+    {
+      "id": "tester",
+      "title": "Un triangle est-il rectangle ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "th-direct",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le théorème de Pythagore",
+          "text": "**Si** un triangle est rectangle, **alors** le carré du plus grand côté est égal à la somme des carrés des deux autres."
+        },
+        {
+          "id": "th-reciproque",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sa réciproque est vraie",
+          "text": "**Si** le carré du plus grand côté d'un triangle est égal à la somme des carrés des deux autres, **alors** ce triangle est rectangle. Le plus grand côté est l'hypoténuse."
+        },
+        {
+          "id": "th-contraposee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sa contraposée",
+          "text": "**Si** le carré du plus grand côté n'est **pas** égal à la somme des carrés des deux autres, **alors** le triangle n'est **pas** rectangle."
+        },
+        {
+          "id": "methode-tester",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Repérer le plus grand côté."
+            },
+            {
+              "text": "Calculer son carré."
+            },
+            {
+              "text": "Calculer, à part, la somme des carrés des deux autres côtés."
+            },
+            {
+              "text": "Comparer. Résultats égaux : la réciproque dit que le triangle est rectangle. Résultats différents : la contraposée dit qu'il ne l'est pas."
+            }
+          ]
+        },
+        {
+          "id": "exemple-rectangle",
+          "type": "callout",
+          "variant": "example",
+          "title": "Un triangle rectangle",
+          "text": "AB = 8 cm, AC = 6 cm, BC = 10 cm. D'une part, BC² = 100. D'autre part, AB² + AC² = 64 + 36 = 100. Les résultats sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en A, le sommet opposé à [BC]."
+        },
+        {
+          "id": "exemple-non-rectangle",
+          "type": "callout",
+          "variant": "example",
+          "title": "Un triangle qui ne l'est pas",
+          "text": "DE = 5 cm, DF = 7 cm, EF = 9 cm. EF² = 81 et DE² + DF² = 25 + 49 = 74. Les résultats sont différents : d'après la contraposée du théorème de Pythagore, DEF n'est pas rectangle."
+        },
+        {
+          "id": "warning-exacte",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Égal, pas « presque égal »",
+          "text": "Il faut une égalité **exacte** entre les carrés. Et on compare le carré du **plus grand** côté : partir d'un autre côté fait croire à tort que le triangle n'est pas rectangle."
+        },
+        {
+          "id": "ex-triangle-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un triangle a pour côtés 20 cm, 21 cm et 29 cm. Est-il rectangle ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car 29² = 20² + 21²",
+              "correct": true
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car 20² + 29² est différent de 21²",
+              "correct": false
+            },
+            {
+              "id": "choix-som",
+              "text": "Non, car 20 + 21 est différent de 29",
+              "correct": false
+            }
+          ],
+          "explanation": "29² = 841 et 20² + 21² = 400 + 441 = 841. Les résultats sont égaux. Il faut isoler le carré du plus grand côté, 29, et comparer des carrés, pas des longueurs."
+        },
+        {
+          "id": "ex-presque-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un triangle a pour côtés 6 cm, 9 cm et 11 cm. Est-il rectangle ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-presque",
+              "text": "Oui, car 117 est proche de 121",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car 11² = 121 et 6² + 9² = 117",
+              "correct": true
+            },
+            {
+              "id": "choix-mesure",
+              "text": "On ne peut pas savoir sans mesurer un angle",
+              "correct": false
+            }
+          ],
+          "explanation": "121 est différent de 117 : d'après la contraposée du théorème de Pythagore, le triangle n'est pas rectangle. « Presque égal » ne suffit pas, et il n'est pas utile de mesurer."
+        },
+        {
+          "id": "ex-quel-sommet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle GHI, GH = 24 cm, HI = 7 cm et GI = 25 cm. En quel sommet est l'angle droit ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-g",
+              "text": "En G",
+              "correct": false
+            },
+            {
+              "id": "choix-i",
+              "text": "En I",
+              "correct": false
+            },
+            {
+              "id": "choix-h",
+              "text": "En H",
+              "correct": true
+            }
+          ],
+          "explanation": "25² = 625 et 24² + 7² = 576 + 49 = 625 : le triangle est rectangle. L'hypoténuse est [GI], donc l'angle droit est au sommet opposé, H."
+        },
+        {
+          "id": "ex-quel-theoreme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un triangle a pour côtés 4 cm, 5 cm et 6 cm. On trouve 36 et 41. Quelle propriété permet de conclure ?",
+          "competencies": [
+            "c4.geo.pythagore.distinguer-reciproque",
+            "c4.geo.pythagore.tester-rectangle"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dir",
+              "text": "Le théorème de Pythagore, pour calculer un côté",
+              "correct": false
+            },
+            {
+              "id": "choix-contr",
+              "text": "La contraposée du théorème : il n'est pas rectangle",
+              "correct": true
+            },
+            {
+              "id": "choix-recip",
+              "text": "La réciproque du théorème : il est rectangle",
+              "correct": false
+            }
+          ],
+          "explanation": "L'égalité est fausse, donc le triangle n'est pas rectangle : c'est la contraposée. La réciproque demande que l'égalité soit vraie. Le théorème direct demande de savoir déjà que le triangle est rectangle."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 21,
+      "blocks": [
+        {
+          "id": "ex-corde-egyptienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une corde fermée porte 12 nœuds espacés régulièrement. On la tend en triangle de côtés 3, 4 et 5 intervalles. Pourquoi obtient-on un angle droit ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perim",
+              "text": "Car 3 + 4 + 5 = 12",
+              "correct": false
+            },
+            {
+              "id": "choix-suite",
+              "text": "Car 3 ; 4 ; 5 sont trois entiers qui se suivent",
+              "correct": false
+            },
+            {
+              "id": "choix-carres",
+              "text": "Car 5² = 3² + 4²",
+              "correct": true
+            }
+          ],
+          "explanation": "25 = 9 + 16 : la réciproque du théorème de Pythagore s'applique. Des entiers qui se suivent ne suffisent pas : 4 ; 5 ; 6 ne donne pas un triangle rectangle."
+        },
+        {
+          "id": "ex-etagere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une étagère de 30 cm est fixée contre un mur vertical. Un support relie le bout de l'étagère à un point du mur situé 40 cm plus bas. Il mesure 52 cm. L'étagère est-elle perpendiculaire au mur ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, car le support devrait mesurer 50 cm",
+              "correct": true
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car 52 est plus grand que 30 et que 40",
+              "correct": false
+            },
+            {
+              "id": "choix-oui2",
+              "text": "Oui, car 30 + 40 est plus grand que 52",
+              "correct": false
+            }
+          ],
+          "explanation": "30² + 40² = 900 + 1 600 = 2 500 = 50², alors que 52² = 2 704. L'égalité est fausse : l'étagère n'est pas perpendiculaire au mur."
+        },
+        {
+          "id": "ex-trouver-hypotenuse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle a deux côtés de 15 cm et 36 cm. Quelle doit être la longueur du plus grand côté pour qu'il soit rectangle ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 39,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "15² + 36² = 225 + 1 296 = 1 521 = 39². Avec 39 cm, l'égalité est vraie et le triangle est rectangle."
+        },
+        {
+          "id": "ex-parallelogramme-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un parallélogramme a des côtés de 9 cm et 40 cm, et une diagonale de 41 cm. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.pythagore.tester-rectangle"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rien",
+              "text": "C'est un parallélogramme quelconque",
+              "correct": false
+            },
+            {
+              "id": "choix-rect",
+              "text": "C'est un rectangle",
+              "correct": true
+            },
+            {
+              "id": "choix-los",
+              "text": "C'est un losange",
+              "correct": false
+            }
+          ],
+          "explanation": "9² + 40² = 81 + 1 600 = 1 681 = 41². La diagonale partage le parallélogramme en triangles rectangles : il a un angle droit, c'est donc un rectangle. Ses côtés ne sont pas égaux : ce n'est pas un losange."
+        },
+        {
+          "id": "ex-rediger-reciproque",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "ABC est un triangle avec AB = 6,5 cm, AC = 6 cm et BC = 2,5 cm. 1) Démontre que ABC est rectangle, et précise en quel sommet. 2) Calcule son aire. 3) Énonce la propriété que tu as utilisée, puis sa contraposée.",
+          "solution": "1) Le plus grand côté est [AB]. AB² = 6,5² = 42,25 et AC² + BC² = 36 + 6,25 = 42,25. Les résultats sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en C. 2) Les côtés de l'angle droit sont [AC] et [BC] : l'aire est 6 × 2,5 ÷ 2 = 7,5 cm². 3) Propriété : si le carré du plus grand côté est égal à la somme des carrés des deux autres, alors le triangle est rectangle. Contraposée : si un triangle n'est pas rectangle, alors le carré du plus grand côté n'est pas égal à la somme des carrés des deux autres."
+        }
+      ]
+    }
+  ]
+}

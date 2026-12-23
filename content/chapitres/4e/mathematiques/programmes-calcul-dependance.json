@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "id": "programmes-calcul-dependance",
+  "title": "Programmes de calcul et dépendance",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 50,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "programmes",
+      "title": "Appliquer et remonter un programme",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "appliquer un programme de calcul à un nombre ou à une variable",
+            "retrouver le nombre de départ",
+            "exprimer et représenter une grandeur en fonction d'une autre"
+          ]
+        },
+        {
+          "id": "intro-magie",
+          "type": "prose",
+          "text": "« Choisis un nombre. Multiplie-le par 4. Ajoute 6. Dis-moi ton résultat, et je trouve ton nombre ! » Ce n'est pas de la magie : il suffit de faire le chemin à l'envers."
+        },
+        {
+          "id": "table-programme",
+          "type": "table",
+          "headers": ["Étape", "Avec 5", "Avec x"],
+          "rows": [
+            ["Choisir un nombre", "5", "x"],
+            ["Multiplier par 4", "20", "4x"],
+            ["Ajouter 6", "26", "4x + 6"]
+          ]
+        },
+        {
+          "id": "def-programme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Avec une variable",
+          "text": "Appliquer un programme à une **variable** x, c'est écrire tous ses résultats d'un coup, par une **formule**. Ici, le programme transforme x en 4x + 6."
+        },
+        {
+          "id": "methode-remonter",
+          "type": "steps",
+          "title": "Remonter un programme",
+          "steps": [
+            {
+              "text": "Partir du résultat."
+            },
+            {
+              "text": "Prendre les étapes dans l'ordre **inverse**."
+            },
+            {
+              "text": "Remplacer chaque opération par l'opération **contraire** : − au lieu de +, ÷ au lieu de ×."
+            },
+            {
+              "text": "Vérifier en appliquant le programme."
+            }
+          ]
+        },
+        {
+          "id": "exemple-remonter",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Avec le programme « multiplier par 4, ajouter 6 », on obtient 38. On remonte : 38 − 6 = 32, puis 32 ÷ 4 = 8. Vérification : 8 × 4 + 6 = 38."
+        },
+        {
+          "id": "warning-parentheses",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des parenthèses si besoin",
+          "text": "« Ajouter 6, **puis** multiplier par 4 » donne 4(x + 6) = 4x + 24, et non x + 6 × 4. L'ordre des étapes change le résultat."
+        },
+        {
+          "id": "ex-appliquer-nombre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme : « Choisir un nombre. Soustraire 3. Multiplier le résultat par 5. » On choisit 11. Quel résultat obtient-on ?",
+          "competencies": ["c4.ogd.fonctions.appliquer-programme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 40,
+          "tolerance": 0,
+          "explanation": "11 − 3 = 8, puis 8 × 5 = 40."
+        },
+        {
+          "id": "ex-appliquer-variable",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Programme : « Choisir un nombre x. Ajouter 2. Multiplier le résultat par 7. » Quelle expression obtient-on ?",
+          "competencies": ["c4.ogd.fonctions.appliquer-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sans",
+              "text": "7x + 2",
+              "correct": false
+            },
+            {
+              "id": "choix-avec",
+              "text": "7x + 14",
+              "correct": true
+            },
+            {
+              "id": "choix-add",
+              "text": "x + 14",
+              "correct": false
+            }
+          ],
+          "explanation": "On obtient 7(x + 2) = 7x + 14. Le 7 multiplie aussi le 2. x + 14 oublie de multiplier x."
+        },
+        {
+          "id": "ex-remonter",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme : « Choisir un nombre. Multiplier par 6. Soustraire 10. » On obtient 44. Quel était le nombre de départ ?",
+          "competencies": ["c4.ogd.fonctions.remonter-programme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "On remonte : 44 + 10 = 54, puis 54 ÷ 6 = 9. Vérification : 9 × 6 − 10 = 44."
+        },
+        {
+          "id": "ex-remonter-parentheses",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme : « Choisir un nombre. Ajouter 9. Multiplier le résultat par 4. » On obtient 22. Quel était le nombre de départ ?",
+          "competencies": ["c4.ogd.fonctions.remonter-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -3.5,
+          "tolerance": 0,
+          "explanation": "On remonte : 22 ÷ 4 = 5,5 ; puis 5,5 − 9 = −3,5. Vérification : (−3,5 + 9) × 4 = 5,5 × 4 = 22."
+        },
+        {
+          "id": "ex-ordre-remonter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Programme : « Diviser par 2, puis ajouter 8. » Que faut-il faire pour remonter ?",
+          "competencies": ["c4.ogd.fonctions.remonter-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-memeordre",
+              "text": "Multiplier par 2, puis soustraire 8",
+              "correct": false
+            },
+            {
+              "id": "choix-inverse",
+              "text": "Soustraire 8, puis multiplier par 2",
+              "correct": true
+            },
+            {
+              "id": "choix-div",
+              "text": "Soustraire 8, puis diviser par 2",
+              "correct": false
+            }
+          ],
+          "explanation": "La dernière étape est défaite en premier : on soustrait 8, puis on multiplie par 2. On inverse à la fois l'ordre et les opérations."
+        }
+      ]
+    },
+    {
+      "id": "dependance",
+      "title": "Une grandeur en fonction d'une autre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "intro-bougie",
+          "type": "prose",
+          "text": "Une bougie mesure 18 cm. Allumée, elle raccourcit de 2 cm par heure. Sa hauteur **dépend** de la durée. Après x heures, elle mesure 18 − 2x centimètres."
+        },
+        {
+          "id": "def-fonction-de",
+          "type": "callout",
+          "variant": "definition",
+          "title": "« En fonction de »",
+          "text": "Exprimer une grandeur **en fonction d'**une autre, c'est donner une formule qui permet de calculer la première quand on connait la seconde. La hauteur h en fonction de la durée x est h = 18 − 2x."
+        },
+        {
+          "id": "fig-bougie",
+          "type": "figure",
+          "alt": "La hauteur de la bougie en fonction de la durée. La courbe est une droite qui part de 18 cm à 0 h et arrive à 0 cm à 9 h.",
+          "caption": "La hauteur de la bougie en fonction de la durée.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1,
+                "title": "Durée (h)"
+              },
+              "y": {
+                "from": 0,
+                "to": 18,
+                "step": 2,
+                "title": "Hauteur (cm)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "−2x + 18",
+                "domain": [0, 9],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-graphique",
+          "type": "steps",
+          "title": "Construire un graphique",
+          "steps": [
+            {
+              "text": "Calculer quelques valeurs avec la formule, dans un tableau."
+            },
+            {
+              "text": "Placer en **abscisse** (axe horizontal) la grandeur dont on part, ici la durée."
+            },
+            {
+              "text": "Placer en **ordonnée** (axe vertical) la grandeur qui en dépend."
+            },
+            {
+              "text": "Placer les points, puis les relier si toutes les valeurs intermédiaires ont un sens."
+            }
+          ]
+        },
+        {
+          "id": "warning-sens",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Qui dépend de qui ?",
+          "text": "Dans « la hauteur en fonction de la durée », la hauteur est sur l'axe **vertical**. Et la formule a des limites : après 9 h, la bougie est entièrement brulée, et 18 − 2x donnerait un nombre négatif."
+        },
+        {
+          "id": "ex-hauteur-bougie",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cuve contient 90 L d'eau et se vide de 6 L par minute. Combien de litres contient-elle après 11 minutes ?",
+          "competencies": [
+            "c4.ogd.fonctions.produire-formule",
+            "c4.ogd.fonctions.appliquer-programme"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 24,
+          "tolerance": 0,
+          "unit": "L",
+          "explanation": "Après x minutes, elle contient 90 − 6x litres. Pour x = 11 : 90 − 66 = 24 L."
+        },
+        {
+          "id": "ex-formule-taxi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un taxi facture 3 € de prise en charge, puis 1,80 € par kilomètre. Quel est le prix, en euros, en fonction du nombre x de kilomètres ?",
+          "competencies": ["c4.ogd.fonctions.produire-formule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "1,8x + 3",
+              "correct": true
+            },
+            {
+              "id": "choix-inv",
+              "text": "3x + 1,8",
+              "correct": false
+            },
+            {
+              "id": "choix-fact",
+              "text": "4,8x",
+              "correct": false
+            }
+          ],
+          "explanation": "Le prix par kilomètre se multiplie par x ; la prise en charge ne se paie qu'une fois. 3x + 1,8 échange les deux. 4,8x ferait payer la prise en charge à chaque kilomètre."
+        },
+        {
+          "id": "fig-velo",
+          "type": "figure",
+          "alt": "La distance parcourue par une cycliste en fonction de la durée, sur 6 heures. De 0 à 2 h, la distance passe de 0 à 30 km. De 2 h à 3 h, elle reste à 30 km. De 3 h à 6 h, elle passe de 30 à 60 km.",
+          "caption": "La distance parcourue par une cycliste.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 6,
+                "step": 1,
+                "title": "Durée (h)"
+              },
+              "y": {
+                "from": 0,
+                "to": 60,
+                "step": 10,
+                "title": "Distance (km)"
+              },
+              "grid": true
+            },
+            "points": [
+              {
+                "name": "a",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false
+              },
+              {
+                "name": "b",
+                "x": 2,
+                "y": 30,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false
+              },
+              {
+                "name": "c",
+                "x": 3,
+                "y": 30,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false
+              },
+              {
+                "name": "d",
+                "x": 6,
+                "y": 60,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false
+              }
+            ],
+            "segments": [
+              {
+                "from": "a",
+                "to": "b"
+              },
+              {
+                "from": "b",
+                "to": "c"
+              },
+              {
+                "from": "c",
+                "to": "d"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-graphique",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le graphique montre la distance parcourue par une cycliste en fonction de la durée. Combien de temps dure sa pause, en heures ?",
+          "competencies": ["c4.ogd.fonctions.representer-dependance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 1,
+          "tolerance": 0,
+          "unit": "h",
+          "explanation": "Pendant la pause, la distance ne change pas : la courbe est horizontale entre 2 h et 3 h. La pause dure 1 h."
+        },
+        {
+          "id": "ex-choisir-axe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On veut représenter la température d'un four en fonction du temps. Que place-t-on sur l'axe horizontal ?",
+          "competencies": ["c4.ogd.fonctions.representer-dependance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-temp",
+              "text": "La température",
+              "correct": false
+            },
+            {
+              "id": "choix-peu",
+              "text": "L'une ou l'autre, cela revient au même",
+              "correct": false
+            },
+            {
+              "id": "choix-temps",
+              "text": "Le temps",
+              "correct": true
+            }
+          ],
+          "explanation": "La température dépend du temps. La grandeur dont on part, le temps, se place en abscisse, sur l'axe horizontal. Échanger les axes représenterait le temps en fonction de la température."
+        },
+        {
+          "id": "ex-quelle-allure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On remplit une baignoire avec un débit constant, puis on ferme le robinet. Comment est la courbe de la hauteur d'eau en fonction du temps ?",
+          "competencies": ["c4.ogd.fonctions.representer-dependance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-desc",
+              "text": "Elle monte, puis redescend",
+              "correct": false
+            },
+            {
+              "id": "choix-plat",
+              "text": "Elle monte, puis reste horizontale",
+              "correct": true
+            },
+            {
+              "id": "choix-monte",
+              "text": "Elle monte tout le temps",
+              "correct": false
+            }
+          ],
+          "explanation": "Robinet fermé, la hauteur ne change plus : la courbe est horizontale. Elle ne redescendrait que si on vidait la baignoire."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "ex-deux-programmes",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme A : « multiplier par 3, puis ajouter 4 ». Programme B : « ajouter 6, puis multiplier par 2 ». Quel nombre de départ donne le même résultat avec les deux ?",
+          "competencies": [
+            "c4.ogd.fonctions.appliquer-programme",
+            "c4.ogd.fonctions.remonter-programme"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "A donne 3x + 4 et B donne 2(x + 6) = 2x + 12. 3x + 4 = 2x + 12 donne x = 8. Vérification : 28 des deux côtés."
+        },
+        {
+          "id": "ex-location",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Louer une trottinette coute 2 € fixes, plus 0,25 € par minute. Combien de minutes peut-on rouler avec 9 € ?",
+          "competencies": [
+            "c4.ogd.fonctions.produire-formule",
+            "c4.ogd.fonctions.remonter-programme"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 28,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "Le prix est 2 + 0,25x. On remonte : 9 − 2 = 7, puis 7 ÷ 0,25 = 28 minutes."
+        },
+        {
+          "id": "ex-perimetre-aire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un carré a un côté de x cm. Quelle phrase est vraie quand x double ?",
+          "competencies": [
+            "c4.ogd.fonctions.produire-formule",
+            "c4.ogd.fonctions.representer-dependance"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-aire",
+              "text": "Son périmètre double, mais son aire est multipliée par 4",
+              "correct": true
+            },
+            {
+              "id": "choix-deux",
+              "text": "Son périmètre et son aire doublent",
+              "correct": false
+            },
+            {
+              "id": "choix-quatre",
+              "text": "Son périmètre et son aire sont multipliés par 4",
+              "correct": false
+            }
+          ],
+          "explanation": "Le périmètre est 4x : il double. L'aire est x² : (2x)² = 4x², elle est multipliée par 4."
+        },
+        {
+          "id": "ex-rediger-dependance",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "Une piscine contient déjà 5 m³ d'eau. On la remplit avec un débit de 2 m³ par heure. Elle peut contenir 25 m³. 1) Exprime le volume d'eau V en fonction de la durée x, en heures. 2) Fais un tableau de valeurs pour x = 0 ; 2 ; 5 ; 8. 3) Représente V en fonction de x. 4) Au bout de combien de temps la piscine est-elle pleine ? Que devient la formule ensuite ?",
+          "solution": "1) V = 5 + 2x. 2) 5 ; 9 ; 15 ; 21. 3) On place x en abscisse et V en ordonnée ; les points sont alignés, sur une droite qui part de (0 ; 5). 4) 5 + 2x = 25 donne 2x = 20 et x = 10 : elle est pleine après 10 h. Ensuite, la formule ne convient plus : la piscine déborde et V reste égal à 25."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "equations-ax-b",
+  "title": "Équations du premier degré",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 55,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "resoudre",
+      "title": "Résoudre ax + b = c",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "résoudre une équation du type ax + b = c",
+            "mettre un problème en équation",
+            "chercher une solution avec un tableur ou un algorithme"
+          ]
+        },
+        {
+          "id": "intro-balance",
+          "type": "prose",
+          "text": "Une balance est en équilibre : trois boites identiques et 2 kg d'un côté, 14 kg de l'autre. Retire 2 kg de chaque côté : l'équilibre reste. Trois boites pèsent 12 kg, donc une boite pèse 4 kg. Tu viens de résoudre 3x + 2 = 14."
+        },
+        {
+          "id": "def-solution",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Équation, solution",
+          "text": "Une **équation** est une égalité qui contient un nombre inconnu, noté par une lettre. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue qui rendent l'égalité vraie : ce sont les **solutions**."
+        },
+        {
+          "id": "prop-operations",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ce qu'on a le droit de faire",
+          "text": "Une équation garde les mêmes solutions quand on **ajoute ou soustrait** un même nombre aux deux membres, ou quand on **multiplie ou divise** les deux membres par un même nombre **non nul**."
+        },
+        {
+          "id": "exemple-resoudre",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $5x - 7 = 13$",
+          "lines": [
+            {
+              "latex": "5x - 7 = 13"
+            },
+            {
+              "latex": "5x = 20",
+              "note": "on ajoute 7",
+              "op": "+7"
+            },
+            {
+              "latex": "x = 4",
+              "note": "on divise par 5",
+              "op": ":5"
+            }
+          ],
+          "conclusion": "Vérification : 5 × 4 − 7 = 13. La solution est 4."
+        },
+        {
+          "id": "warning-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "D'abord le terme seul",
+          "text": "Dans 5x − 7 = 13, on s'occupe d'abord du −7, puis du 5. Et on fait la **même** opération dans les **deux** membres. Pour faire disparaitre −7, on ajoute 7 ; pour faire disparaitre un facteur 5, on **divise** par 5, on ne soustrait pas 5."
+        },
+        {
+          "id": "ex-equation-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 4x + 9 = 37.",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "On soustrait 9 : 4x = 28. On divise par 4 : x = 7. Vérification : 4 × 7 + 9 = 37."
+        },
+        {
+          "id": "ex-equation-negatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 6x + 20 = 2.",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": -3,
+          "tolerance": 0,
+          "explanation": "On soustrait 20 : 6x = −18. On divise par 6 : x = −3."
+        },
+        {
+          "id": "ex-equation-decimal",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 8x − 5 = 15. Donne la réponse sous forme décimale.",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 2.5,
+          "tolerance": 0,
+          "explanation": "On ajoute 5 : 8x = 20. On divise par 8 : x = 2,5."
+        },
+        {
+          "id": "ex-coefficient-negatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 10 − 3x = 25.",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": -5,
+          "tolerance": 0,
+          "explanation": "On soustrait 10 : −3x = 15. On divise par −3 : x = −5. Vérification : 10 − 3 × (−5) = 10 + 15 = 25."
+        }
+      ]
+    },
+    {
+      "id": "modeliser",
+      "title": "Mettre un problème en équation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "methode-probleme",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Choisir l'inconnue et dire ce qu'elle représente, avec son unité."
+            },
+            {
+              "text": "Traduire l'énoncé par une égalité."
+            },
+            {
+              "text": "Résoudre l'équation."
+            },
+            {
+              "text": "Vérifier avec l'énoncé, puis répondre par une phrase."
+            }
+          ]
+        },
+        {
+          "id": "exemple-deux-membres",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $7x + 3 = 4x + 18$",
+          "lines": [
+            {
+              "latex": "7x + 3 = 4x + 18"
+            },
+            {
+              "latex": "3x + 3 = 18",
+              "note": "on soustrait 4x",
+              "op": "-4x"
+            },
+            {
+              "latex": "3x = 15",
+              "note": "on soustrait 3",
+              "op": "-3"
+            },
+            {
+              "latex": "x = 5",
+              "note": "on divise par 3",
+              "op": ":3"
+            }
+          ],
+          "conclusion": "Vérification : 7 × 5 + 3 = 38 et 4 × 5 + 18 = 38."
+        },
+        {
+          "id": "exemple-cinema",
+          "type": "callout",
+          "variant": "example",
+          "title": "Deux tarifs",
+          "text": "Au ciné-club, la carte coute 15 € puis chaque séance 4 €. Sans carte, une séance coute 7 €. Pour x séances, les prix sont 15 + 4x et 7x. Ils sont égaux quand 15 + 4x = 7x, c'est-à-dire 3x = 15, donc pour 5 séances."
+        },
+        {
+          "id": "warning-regrouper",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Regrouper les x",
+          "text": "Quand x apparait dans les deux membres, on **soustrait** l'un des termes en x des deux côtés. 7x et 4x ne s'additionnent pas : ils sont de part et d'autre du signe =."
+        },
+        {
+          "id": "ex-traduire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Inès a x euros. Elle dépense le tiers de cette somme, puis 6 €. Il lui reste 10 €. Quelle équation traduit la situation ?",
+          "competencies": ["c4.num.equations.modeliser-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "x − x/3 − 6 = 10",
+              "correct": true
+            },
+            {
+              "id": "choix-tiers",
+              "text": "x/3 − 6 = 10",
+              "correct": false
+            },
+            {
+              "id": "choix-plus",
+              "text": "x − 3 − 6 = 10",
+              "correct": false
+            }
+          ],
+          "explanation": "On part de x, on retire le tiers x/3, puis 6. x/3 − 6 garderait seulement le tiers, alors qu'il est dépensé. Le tiers de x n'est pas 3."
+        },
+        {
+          "id": "ex-deux-membres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 9x − 4 = 5x + 16.",
+          "competencies": ["c4.num.equations.modeliser-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "On soustrait 5x : 4x − 4 = 16. On ajoute 4 : 4x = 20. Donc x = 5."
+        },
+        {
+          "id": "ex-ages",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Tom a 8 ans et sa mère en a 36. Dans combien d'années l'âge de sa mère sera-t-il le triple de celui de Tom ?",
+          "competencies": ["c4.num.equations.modeliser-premier-degre"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "Dans x années : 36 + x = 3(8 + x), donc 36 + x = 24 + 3x. On trouve 12 = 2x et x = 6. Vérification : 42 = 3 × 14."
+        }
+      ]
+    },
+    {
+      "id": "approcher",
+      "title": "Chercher avec un tableur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "intro-tableur",
+          "type": "prose",
+          "text": "Certaines équations ne se résolvent pas avec ces opérations, comme x² + x = 20. On peut calculer le membre de gauche pour beaucoup de valeurs de x et chercher quand il vaut 20. C'est ce que fait un tableur."
+        },
+        {
+          "id": "table-tableur",
+          "type": "table",
+          "headers": ["x", "1", "2", "3", "4", "5"],
+          "rows": [["x² + x", "2", "6", "12", "20", "30"]],
+          "caption": "Pour x = 4, on trouve exactement 20 : 4 est une solution."
+        },
+        {
+          "id": "exemple-encadrer",
+          "type": "callout",
+          "variant": "example",
+          "title": "Quand on ne tombe pas juste",
+          "text": "Pour x² = 7 : 2² = 4 et 3² = 9, donc une solution est entre 2 et 3. On recommence avec 2,1 ; 2,2 ; … On trouve 2,6² = 6,76 et 2,7² = 7,29 : elle est entre 2,6 et 2,7."
+        },
+        {
+          "id": "warning-conjecture",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une solution trouvée n'est pas toujours la seule",
+          "text": "Un tableur montre des solutions, il ne prouve pas qu'il n'y en a pas d'autres. −5 est aussi une solution de x² + x = 20, car 25 − 5 = 20. Si aucune valeur ne tombe juste, on donne un **encadrement**."
+        },
+        {
+          "id": "ex-lire-tableau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un tableur calcule 3x − 5 pour x = 6 ; 7 ; 8 ; 9. Il affiche 13 ; 16 ; 19 ; 22. Quelle est la solution de 3x − 5 = 19 ?",
+          "competencies": ["c4.num.equations.approcher-solution"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "Le résultat 19 est obtenu pour x = 8. On vérifie : 3 × 8 − 5 = 19."
+        },
+        {
+          "id": "ex-encadrer-solution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour x³, un tableur affiche : 27 pour x = 3 et 64 pour x = 4. Que sait-on de la solution de x³ = 50 ?",
+          "competencies": ["c4.num.equations.approcher-solution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moy",
+              "text": "Elle est égale à 3,5",
+              "correct": false
+            },
+            {
+              "id": "choix-entre",
+              "text": "Elle est comprise entre 3 et 4",
+              "correct": true
+            },
+            {
+              "id": "choix-rien",
+              "text": "Elle n'existe pas, car 50 n'apparait pas",
+              "correct": false
+            }
+          ],
+          "explanation": "50 est compris entre 27 et 64, donc la solution est entre 3 et 4. 3,5³ = 42,875 : ce n'est pas 50. Que 50 n'apparaisse pas veut seulement dire que la solution n'est pas entière."
+        },
+        {
+          "id": "ex-affiner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On cherche x > 0 tel que x² = 12. On sait que 3,4² = 11,56 et 3,5² = 12,25. Quel encadrement est juste ?",
+          "competencies": ["c4.num.equations.approcher-solution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-a",
+              "text": "3,3 < x < 3,4",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "3,5 < x < 3,6",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "3,4 < x < 3,5",
+              "correct": true
+            }
+          ],
+          "explanation": "11,56 < 12 < 12,25 : x est donc entre 3,4 et 3,5. On peut continuer avec 3,41 ; 3,42 ; … pour être plus précis."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "ex-perimetre-equation",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un rectangle a une longueur qui dépasse sa largeur de 5 cm. Son périmètre est 46 cm. Quelle est sa largeur ?",
+          "competencies": [
+            "c4.num.equations.modeliser-premier-degre",
+            "c4.num.equations.resoudre-premier-degre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 9,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Si la largeur est x, le périmètre est 2(x + x + 5) = 4x + 10. 4x + 10 = 46 donne 4x = 36 et x = 9 cm."
+        },
+        {
+          "id": "ex-forfaits",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le club A demande 30 € d'inscription, puis 5 € par séance. Le club B demande 9 € d'inscription, puis 8 € par séance. Pour combien de séances paie-t-on le même prix ?",
+          "competencies": ["c4.num.equations.modeliser-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "séances",
+          "explanation": "30 + 5x = 9 + 8x donne 21 = 3x, donc x = 7. Vérification : 30 + 35 = 65 et 9 + 56 = 65."
+        },
+        {
+          "id": "ex-programme-inverse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On choisit un nombre, on le multiplie par 6, puis on ajoute 11. On obtient 53. Quel est ce nombre ?",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "6x + 11 = 53, donc 6x = 42 et x = 7."
+        },
+        {
+          "id": "ex-verifier-solution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces nombres est solution de l'équation 5x − 2 = 3x + 8 ?",
+          "competencies": ["c4.num.equations.resoudre-premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-un",
+              "text": "1",
+              "correct": false
+            },
+            {
+              "id": "choix-dix",
+              "text": "10",
+              "correct": false
+            },
+            {
+              "id": "choix-cinq",
+              "text": "5",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour x = 5 : 5 × 5 − 2 = 23 et 3 × 5 + 8 = 23. Pour x = 1, on trouve 3 et 11. Pour x = 10, on trouve 48 et 38."
+        },
+        {
+          "id": "ex-rediger-equation",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Une école achète des calculatrices à 18 € pièce et paie 12 € de livraison. Un autre site les vend 21 € pièce, livraison gratuite. 1) Exprime le prix payé sur chaque site pour x calculatrices. 2) Pour quel nombre de calculatrices les prix sont-ils égaux ? 3) L'école en veut 25. Quel site choisir, et combien économise-t-elle ?",
+          "solution": "1) Premier site : 18x + 12. Second site : 21x. 2) 18x + 12 = 21x donne 12 = 3x, donc x = 4. Les prix sont égaux pour 4 calculatrices (84 €). 3) Premier site : 18 × 25 + 12 = 462 €. Second site : 21 × 25 = 525 €. Le premier est moins cher, de 63 €."
+        }
+      ]
+    }
+  ]
+}
