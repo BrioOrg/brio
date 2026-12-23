@@ -21,7 +21,7 @@ prérequis de la dernière colonne.
 | # | Slug | Titre | Compétences | Après | Statut |
 |---|---|---|---|---|---|
 | 1 | `calcul-relatifs-fractions` | Calculer avec les relatifs et les fractions | `num.relatifs.multiplication-division`, `num.relatifs.enchainements`, `num.fractions.multiplication-division`, `num.calcul.mental` | | ✅ |
-| 2 | `theoreme-de-pythagore` | Le théorème de Pythagore et sa réciproque | `geo.pythagore.calculer`, `geo.pythagore.reciproque` | | 📝 |
+| 2 | `theoreme-de-pythagore` | Le théorème de Pythagore et sa réciproque | `geo.pythagore.calculer`, `geo.pythagore.reciproque` | | ✅ |
 | 3 | `nombres-premiers-decomposition` | Nombres premiers et fractions irréductibles | `num.arithmetique.decomposition`, `num.fractions.irreductible` | 1 | ✅ |
 | 4 | `theoreme-de-thales` | Le théorème de Thalès et sa réciproque | `geo.thales.calculer`, `geo.thales.reciproque` | 1 | ✅ |
 | 5 | `double-distributivite` | Calcul littéral : réduire et développer | `num.litteral.produire`, `num.litteral.substituer`, `num.litteral.reduire`, `num.litteral.developper` | 1 | ✅ |
@@ -45,10 +45,8 @@ prérequis de la dernière colonne.
 
 ## Points d'attention
 
-- **`theoreme-de-pythagore`** est le chapitre de démonstration du début du projet. Il contient un
-  exercice `ordering` et un `free-text`, que Brio ne corrige pas : avec 3 exercices corrigés sur 5,
-  un élève ne peut pas atteindre les 80 % qui terminent un chapitre (ADR 0022). Garder son `id` et
-  ceux de ses exercices encore utiles : des tests (web, e2e, backend) s'appuient sur eux.
+- **`theoreme-de-pythagore`** : des tests (web, e2e, backend) s'appuient sur l'`id` du chapitre, sur
+  ses exercices et sur l'ordre de ses huit premières diapos. Garder les uns et l'autre.
 - **`scratch-variables-evenements`** : le dessin Scratch (ADR 0031) ne connait que le chapeau
   « quand le drapeau vert est cliqué ». Les évènements au clavier et les messages se traitent en
   bloc `code` `"language": "text"` et en QCM, ou attendent une extension de l'ADR.

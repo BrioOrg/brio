@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 87,
-  "status": "draft",
+  "estimatedDurationMinutes": 90,
+  "status": "published",
   "sections": [
     {
       "id": "enonce-du-theoreme",
@@ -24,12 +24,12 @@
           "type": "callout",
           "variant": "definition",
           "title": "Hypoténuse",
-          "text": "Dans un triangle rectangle, l'*hypoténuse* est le côté opposé à l'angle droit. C'est toujours le côté le plus long."
+          "text": "Dans un triangle rectangle, l'*hypoténuse* est le côté opposé à l'angle droit. C'est toujours le côté le plus long. Les deux autres côtés sont les **côtés de l'angle droit** (on dit aussi les *cathètes*)."
         },
         {
           "id": "schema-triangle",
           "type": "figure",
-          "alt": "Triangle rectangle ABC, l'angle droit est en A et l'hypoténuse est le côté BC.",
+          "alt": "Triangle rectangle ABC, l'angle droit est en A et l'hypoténuse est le côté [BC].",
           "caption": "Le triangle ABC, rectangle en A. Chaque côté a la même couleur ici et dans l'égalité.",
           "spec": {
             "points": [
@@ -94,14 +94,14 @@
         {
           "id": "enonce-prose",
           "type": "prose",
-          "text": "Si un triangle est rectangle, alors le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés."
+          "text": "Si un triangle est rectangle, alors le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Nous admettons ce théorème."
         },
         {
           "id": "ex-reconnaitre-hypotenuse",
           "type": "exercise",
           "exerciseType": "multiple-choice",
           "prompt": "Dans un triangle RST rectangle en S, quel côté est l'hypoténuse ?",
-          "competencies": ["c4.geo.pythagore.calculer"],
+          "competencies": [],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
           "multiple": false,
@@ -135,7 +135,7 @@
         {
           "id": "methode-prose",
           "type": "prose",
-          "text": "Quand on connait les deux côtés de l'angle droit, on applique directement le théorème pour trouver l'hypoténuse."
+          "text": "Quand on connait les deux côtés de l'angle droit, on calcule l'hypoténuse. On vérifie que le triangle est rectangle et on repère l'hypoténuse. On écrit l'égalité avec les lettres, on remplace par les longueurs, on additionne les **carrés**, puis on prend la racine carrée. Attention : on n'additionne jamais les longueurs elles-mêmes."
         },
         {
           "id": "exemple-callout",
@@ -154,15 +154,18 @@
           "id": "ex-longueur-cotes",
           "type": "exercise",
           "exerciseType": "short-answer",
-          "prompt": "Comment appelle-t-on les deux côtés qui forment l'angle droit dans un triangle rectangle ?",
+          "prompt": "Dans un triangle rectangle, un côté est l'hypoténuse. Comment appelle-t-on les deux autres côtés ?",
           "competencies": [],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
           "acceptedAnswers": [
             "les côtés de l'angle droit",
             "cotes de l'angle droit",
+            "les côtés de l’angle droit",
+            "côtés de l’angle droit",
             "cathètes",
-            "les cathètes"
+            "les cathètes",
+            "cathète"
           ],
           "caseSensitive": false,
           "explanation": "Ce sont les côtés de l'angle droit (on dit aussi les cathètes). Le troisième côté, opposé à l'angle droit, est l'hypoténuse."
@@ -178,7 +181,7 @@
           "answer": 10,
           "tolerance": 0.01,
           "unit": "cm",
-          "explanation": "BC² = 6² + 8² = 36 + 64 = 100. BC = racine de 100 = 10 cm. Additionner 6 et 8 donnerait 14 cm, ce qui est faux."
+          "explanation": "Le carré de l'hypoténuse est 6² + 8² = 36 + 64 = 100. L'hypoténuse mesure donc racine de 100 = 10 cm. Additionner 6 et 8 donnerait 14 cm, ce qui est faux."
         },
         {
           "id": "ex-etapes-demonstration",
@@ -292,7 +295,8 @@
           "title": "Calculer $KM$",
           "lines": [
             {
-              "latex": "LM^2 = KL^2 + KM^2"
+              "latex": "LM^2 = KL^2 + KM^2",
+              "note": "KLM est rectangle en K : théorème de Pythagore"
             },
             {
               "latex": "17^2 = 15^2 + KM^2",
@@ -303,7 +307,7 @@
               "note": "on calcule les carrés"
             },
             {
-              "latex": "KM^2 = 64",
+              "latex": "64 = KM^2",
               "note": "on soustrait 225",
               "op": "-225"
             }
@@ -322,7 +326,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Ajouter ou soustraire ?",
-          "text": "On **ajoute** les carrés pour trouver l'hypoténuse. On les **soustrait** pour trouver un côté de l'angle droit. Contrôle : l'hypoténuse doit être plus longue que chacun des deux autres côtés. Et l'on n'additionne jamais les longueurs elles-mêmes : √(3² + 4²) = 5, pas 3 + 4."
+          "text": "On **ajoute** les carrés pour trouver l'hypoténuse. Pour un côté de l'angle droit, on part du carré de l'hypoténuse et on **soustrait** le carré du côté connu. Contrôle : l'hypoténuse doit être plus longue que chacun des deux autres côtés. Et l'on n'additionne jamais les longueurs elles-mêmes : √(3² + 4²) = 5, pas 3 + 4."
         },
         {
           "id": "ex-cote-angle-droit",
@@ -376,7 +380,7 @@
               "correct": false
             }
           ],
-          "explanation": "L'angle droit est en B, donc l'hypoténuse est [AC]. Son carré est seul d'un côté de l'égalité. Dans les deux autres choix, l'hypoténuse n'est pas isolée."
+          "explanation": "L'angle droit est en B, donc l'hypoténuse est [AC]. Son carré est seul d'un côté de l'égalité. Les deux autres choix mettent seul un côté de l'angle droit, comme s'il était l'hypoténuse."
         }
       ]
     },
@@ -403,7 +407,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Si l'égalité est fausse",
-          "text": "Si le carré du plus grand côté n'est **pas** égal à la somme des carrés des deux autres, alors le triangle n'est **pas** rectangle. S'il l'était, l'égalité serait vraie, d'après le théorème de Pythagore."
+          "text": "Si le carré du plus grand côté n'est **pas** égal à la somme des carrés des deux autres, alors le triangle n'est **pas** rectangle. S'il l'était, l'égalité serait vraie, d'après le théorème de Pythagore. L'égalité doit être **exacte** : deux résultats proches ne suffisent pas. Et avoir un côté plus grand que les autres ne prouve rien."
         },
         {
           "id": "methode-reciproque",
@@ -420,7 +424,7 @@
               "text": "Comparer les deux résultats."
             },
             {
-              "text": "Conclure en citant la propriété utilisée, et dire en quel sommet est l'angle droit."
+              "text": "Conclure. Résultats égaux : le triangle est rectangle, d'après la réciproque, et l'angle droit est opposé au plus grand côté. Résultats différents : il n'est pas rectangle."
             }
           ]
         },
@@ -442,7 +446,7 @@
           "id": "ex-verifier-rectangle",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Que peut-on conclure ?",
+          "prompt": "Un triangle a pour côtés 12 cm, 35 cm et 37 cm. Que peut-on conclure ?",
           "competencies": ["c4.geo.pythagore.reciproque"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -450,21 +454,21 @@
           "choices": [
             {
               "id": "choix-non",
-              "text": "Il n'est pas rectangle, car 8 + 15 est différent de 17",
+              "text": "Il n'est pas rectangle, car 12 + 35 est différent de 37",
               "correct": false
             },
             {
-              "id": "choix-rien",
-              "text": "On ne peut rien conclure sans figure",
+              "id": "choix-somme",
+              "text": "Il n'est pas rectangle, car 37² est différent de (12 + 35)²",
               "correct": false
             },
             {
               "id": "choix-oui",
-              "text": "Il est rectangle, car 17² = 8² + 15²",
+              "text": "Il est rectangle, car 37² = 12² + 35²",
               "correct": true
             }
           ],
-          "explanation": "17² = 289 et 8² + 15² = 64 + 225 = 289. D'après la réciproque du théorème de Pythagore, le triangle est rectangle. On compare des carrés, pas des longueurs, et une figure ne prouverait rien."
+          "explanation": "37² = 1 369 et 12² + 35² = 144 + 1 225 = 1 369. D'après la réciproque du théorème de Pythagore, le triangle est rectangle. On compare le carré du plus grand côté à la somme des **carrés** : ni à la somme des longueurs, ni au carré de cette somme."
         },
         {
           "id": "ex-non-rectangle",
@@ -528,7 +532,7 @@
       "id": "exercices",
       "title": "Exercices et problèmes",
       "kind": "exercises",
-      "estimatedDurationMinutes": 25,
+      "estimatedDurationMinutes": 28,
       "blocks": [
         {
           "id": "ex-echelle-mur",
@@ -588,27 +592,122 @@
           "id": "ex-isocele-hauteur",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un triangle isocèle a deux côtés de 13 cm et une base de 10 cm. Calcule la hauteur relative à la base.",
+          "prompt": "Un triangle isocèle a deux côtés de 41 cm et une base de 18 cm. Calcule la hauteur relative à la base.",
           "competencies": ["c4.geo.pythagore.calculer"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
-          "answer": 12,
+          "answer": 40,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "La hauteur coupe la base en son milieu : on obtient un triangle rectangle d'hypoténuse 13 cm et de côté 5 cm. h² = 169 − 25 = 144, donc h = 12 cm. On n'utilise pas la base entière."
+          "explanation": "La hauteur coupe la base en son milieu : on obtient un triangle rectangle d'hypoténuse 41 cm et de côté 9 cm. h² = 1 681 − 81 = 1 600, donc h = 40 cm. On n'utilise pas la base entière."
+        },
+        {
+          "id": "fig-deux-etapes",
+          "type": "figure",
+          "alt": "Un quadrilatère ABCD partagé par sa diagonale [AC]. L'angle ABC et l'angle ACD sont droits.",
+          "caption": "ABC est rectangle en B et ACD est rectangle en C.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 9,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "C",
+                "x": 12,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "D",
+                "x": 24,
+                "y": 16,
+                "label": {
+                  "placement": "above-right"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C", "D"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "C"
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "B",
+                "from": "A",
+                "to": "C",
+                "right": true
+              },
+              {
+                "vertex": "C",
+                "from": "A",
+                "to": "D",
+                "right": true
+              }
+            ]
+          }
         },
         {
           "id": "ex-deux-etapes",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "ABCD est un quadrilatère. Le triangle ABC est rectangle en B, avec AB = 9 cm et BC = 12 cm. Le triangle ACD est rectangle en C, avec CD = 8 cm. Calcule AD.",
+          "prompt": "ABCD est un quadrilatère. Le triangle ABC est rectangle en B, avec AB = 9 cm et BC = 12 cm. Le triangle ACD est rectangle en C, avec CD = 20 cm. Calcule AD.",
           "competencies": ["c4.geo.pythagore.calculer"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 5,
-          "answer": 17,
+          "answer": 25,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Dans ABC : AC² = 81 + 144 = 225, donc AC = 15 cm. Dans ACD, l'hypoténuse est [AD] : AD² = 225 + 64 = 289, donc AD = 17 cm."
+          "explanation": "Dans ABC : AC² = 81 + 144 = 225, donc AC = 15 cm. Dans ACD, l'hypoténuse est [AD] : AD² = 225 + 400 = 625, donc AD = 25 cm."
+        },
+        {
+          "id": "ex-etagere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une étagère a un montant de 45 cm et une planche de 28 cm, fixés l'un à l'autre par une extrémité. La distance entre leurs extrémités libres est 53 cm. Sont-ils perpendiculaires ?",
+          "competencies": ["c4.geo.pythagore.reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-somme",
+              "text": "Non, car 45 + 28 est différent de 53",
+              "correct": false
+            },
+            {
+              "id": "choix-grand",
+              "text": "Oui, car 53 est la plus grande longueur",
+              "correct": false
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car 53² = 45² + 28²",
+              "correct": true
+            }
+          ],
+          "explanation": "53² = 2 809 et 45² + 28² = 2 025 + 784 = 2 809. D'après la réciproque du théorème de Pythagore, l'angle est droit. Il y a une plus grande longueur même quand l'angle n'est pas droit."
         },
         {
           "id": "ex-justifier-rectangle",
