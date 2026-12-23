@@ -20,7 +20,7 @@ prérequis de la dernière colonne.
 
 | # | Slug | Titre | Compétences | Après | Statut |
 |---|---|---|---|---|---|
-| 1 | `calcul-relatifs-fractions` | Calculer avec les relatifs et les fractions | `num.relatifs.multiplication-division`, `num.relatifs.enchainements`, `num.fractions.multiplication-division`, `num.calcul.mental` | | 🔲 |
+| 1 | `calcul-relatifs-fractions` | Calculer avec les relatifs et les fractions | `num.relatifs.multiplication-division`, `num.relatifs.enchainements`, `num.fractions.multiplication-division`, `num.calcul.mental` | | 📝 |
 | 2 | `theoreme-de-pythagore` | Le théorème de Pythagore et sa réciproque | `geo.pythagore.calculer`, `geo.pythagore.reciproque` | | ♻️ |
 | 3 | `nombres-premiers-decomposition` | Nombres premiers et fractions irréductibles | `num.arithmetique.decomposition`, `num.fractions.irreductible` | 1 | 🔲 |
 | 4 | `theoreme-de-thales` | Le théorème de Thalès et sa réciproque | `geo.thales.calculer`, `geo.thales.reciproque` | 1 | 📝 |

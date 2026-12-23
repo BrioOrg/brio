@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "id": "calcul-relatifs-fractions",
+  "title": "Calculer avec les relatifs et les fractions",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 73,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "multiplier et diviser des nombres relatifs ;",
+            "multiplier et diviser des fractions ;",
+            "enchainer des opérations sans se tromper de priorité, et contrôler le résultat."
+          ]
+        },
+        {
+          "id": "auto-somme-relatifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−7) + 4.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -3,
+          "tolerance": 0,
+          "explanation": "Les signes sont contraires : on soustrait les distances à zéro, 7 − 4 = 3, et on garde le signe de −7. Le résultat est −3."
+        },
+        {
+          "id": "auto-somme-fractions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien vaut $\\dfrac{1}{2} + \\dfrac{1}{3}$ ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-2-5",
+              "text": "$\\dfrac{2}{5}$",
+              "correct": false
+            },
+            {
+              "id": "choix-5-6",
+              "text": "$\\dfrac{5}{6}$",
+              "correct": true
+            },
+            {
+              "id": "choix-1-6",
+              "text": "$\\dfrac{1}{6}$",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\dfrac{1}{2} + \\dfrac{1}{3} = \\dfrac{3}{6} + \\dfrac{2}{6} = \\dfrac{5}{6}$. On n'additionne pas les dénominateurs, et $\\dfrac{1}{6}$ est le produit, pas la somme."
+        }
+      ]
+    },
+    {
+      "id": "relatifs",
+      "title": "Multiplier et diviser des nombres relatifs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "intro-signes",
+          "type": "prose",
+          "text": "Perdre 3 points quatre fois de suite, c'est perdre 12 points : 4 × (−3) = −12. Continuons en diminuant le premier facteur de 1 à chaque ligne. Que se passe-t-il quand il devient négatif ?"
+        },
+        {
+          "id": "table-regularite",
+          "type": "table",
+          "headers": ["Produit", "Résultat"],
+          "rows": [
+            ["2 × (−3)", "−6"],
+            ["1 × (−3)", "−3"],
+            ["0 × (−3)", "0"],
+            ["(−1) × (−3)", "3"],
+            ["(−2) × (−3)", "6"]
+          ],
+          "caption": "Le résultat augmente de 3 à chaque ligne : après 0 vient 3."
+        },
+        {
+          "id": "def-regle-signes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Règle des signes",
+          "text": "Le produit de deux nombres relatifs **de même signe** est **positif**. Le produit de deux nombres relatifs **de signes contraires** est **négatif**. On multiplie ensuite les distances à zéro. La règle est la même pour un quotient."
+        },
+        {
+          "id": "exemple-signes",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemples",
+          "text": "(−6) × (−7) = 42 car les deux nombres sont négatifs. (−20) ÷ 5 = −4 car les signes sont contraires."
+        },
+        {
+          "id": "warning-somme-produit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Somme ou produit ?",
+          "text": "« Moins par moins donne plus » ne concerne que les produits et les quotients. (−6) + (−7) = −13 : la somme de deux nombres négatifs est négative."
+        },
+        {
+          "id": "ex-produit-negatifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−8) × (−5).",
+          "competencies": ["c4.num.relatifs.multiplication-division", "c4.num.calcul.mental"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 40,
+          "tolerance": 0,
+          "explanation": "Deux nombres de même signe : le produit est positif. 8 × 5 = 40."
+        },
+        {
+          "id": "ex-quotient-contraires",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−36) ÷ 9.",
+          "competencies": ["c4.num.relatifs.multiplication-division", "c4.num.calcul.mental"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -4,
+          "tolerance": 0,
+          "explanation": "Les signes sont contraires : le quotient est négatif. 36 ÷ 9 = 4, donc le résultat est −4."
+        },
+        {
+          "id": "ex-distinguer-somme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel calcul a un résultat positif ?",
+          "competencies": ["c4.num.relatifs.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-somme",
+              "text": "(−9) + (−2)",
+              "correct": false
+            },
+            {
+              "id": "choix-contraires",
+              "text": "(−9) × 2",
+              "correct": false
+            },
+            {
+              "id": "choix-quotient",
+              "text": "(−9) ÷ (−2)",
+              "correct": true
+            }
+          ],
+          "explanation": "(−9) ÷ (−2) = 4,5 : même signe, quotient positif. (−9) + (−2) = −11 est une somme de deux nombres négatifs. (−9) × 2 = −18 : signes contraires."
+        },
+        {
+          "id": "intro-plusieurs-facteurs",
+          "type": "prose",
+          "text": "Avec plusieurs facteurs, on compte les facteurs négatifs. Deux facteurs négatifs donnent un produit positif, donc ils se compensent. S'il y a un nombre **pair** de facteurs négatifs, le produit est positif ; s'il y en a un nombre **impair**, il est négatif."
+        },
+        {
+          "id": "ex-trois-facteurs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−2) × 5 × (−3) × (−1).",
+          "competencies": ["c4.num.relatifs.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": -30,
+          "tolerance": 0,
+          "explanation": "Il y a trois facteurs négatifs, un nombre impair : le produit est négatif. 2 × 5 × 3 × 1 = 30, donc le résultat est −30."
+        },
+        {
+          "id": "ex-signe-produit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On multiplie 7 nombres non nuls. Quatre sont négatifs et trois sont positifs. Quel est le signe du produit ?",
+          "competencies": ["c4.num.relatifs.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-positif",
+              "text": "Positif",
+              "correct": true
+            },
+            {
+              "id": "choix-negatif",
+              "text": "Négatif, car il y a plus de nombres négatifs",
+              "correct": false
+            },
+            {
+              "id": "choix-inconnu",
+              "text": "On ne peut pas savoir sans les nombres",
+              "correct": false
+            }
+          ],
+          "explanation": "Quatre est un nombre pair : les facteurs négatifs se compensent deux à deux et le produit est positif. Comparer le nombre de facteurs négatifs et positifs ne sert à rien."
+        }
+      ]
+    },
+    {
+      "id": "multiplier-fractions",
+      "title": "Multiplier des fractions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "intro-fraction-fraction",
+          "type": "prose",
+          "text": "Un jardin occupe les $\\dfrac{3}{4}$ d'un terrain. Les $\\dfrac{2}{5}$ du jardin sont un potager. Quelle part du terrain le potager occupe-t-il ? On prend les $\\dfrac{2}{5}$ **de** $\\dfrac{3}{4}$ : c'est un produit."
+        },
+        {
+          "id": "fig-potager",
+          "type": "figure",
+          "alt": "Un carré représente le terrain. Il est partagé en 4 colonnes et 5 lignes, soit 20 cases égales. Les 3 colonnes de gauche forment le jardin. Dans ces colonnes, les 2 lignes du bas sont colorées : 6 cases, le potager.",
+          "caption": "Le terrain est coupé en 4 × 5 = 20 cases. Le potager en occupe 2 × 3 = 6.",
+          "spec": {
+            "points": [
+              {
+                "name": "p00",
+                "x": 0,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "p40",
+                "x": 20,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "p45",
+                "x": 20,
+                "y": 20,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "p05",
+                "x": 0,
+                "y": 20,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "q30",
+                "x": 15,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "q32",
+                "x": 15,
+                "y": 8,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "q02",
+                "x": 0,
+                "y": 8,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b10",
+                "x": 5,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b20",
+                "x": 10,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b30",
+                "x": 15,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "h10",
+                "x": 5,
+                "y": 20,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "h20",
+                "x": 10,
+                "y": 20,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "h30",
+                "x": 15,
+                "y": 20,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g10",
+                "x": 0,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g20",
+                "x": 0,
+                "y": 8,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g30",
+                "x": 0,
+                "y": 12,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g40",
+                "x": 0,
+                "y": 16,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d10",
+                "x": 20,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d20",
+                "x": 20,
+                "y": 8,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d30",
+                "x": 20,
+                "y": 12,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d40",
+                "x": 20,
+                "y": 16,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["p00", "q30", "q32", "q02"],
+                "tone": 1,
+                "fill": "soft"
+              },
+              {
+                "vertices": ["p00", "p40", "p45", "p05"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "b10",
+                "to": "h10"
+              },
+              {
+                "from": "b20",
+                "to": "h20"
+              },
+              {
+                "from": "b30",
+                "to": "h30"
+              },
+              {
+                "from": "g10",
+                "to": "d10"
+              },
+              {
+                "from": "g20",
+                "to": "d20"
+              },
+              {
+                "from": "g30",
+                "to": "d30"
+              },
+              {
+                "from": "g40",
+                "to": "d40"
+              }
+            ]
+          }
+        },
+        {
+          "id": "def-produit-fractions",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Produit de deux fractions",
+          "text": "On multiplie les numérateurs entre eux et les dénominateurs entre eux : $\\dfrac{a}{b} \\times \\dfrac{c}{d} = \\dfrac{a \\times c}{b \\times d}$, avec $b$ et $d$ non nuls. Pas besoin de mettre au même dénominateur."
+        },
+        {
+          "id": "calcul-simplifier",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $\\dfrac{14}{15} \\times \\dfrac{25}{21}$",
+          "lines": [
+            {
+              "latex": "\\dfrac{14}{15} \\times \\dfrac{25}{21}"
+            },
+            {
+              "latex": "= \\dfrac{14 \\times 25}{15 \\times 21}",
+              "note": "on écrit le produit sans le calculer"
+            },
+            {
+              "latex": "= \\dfrac{2 \\times 7 \\times 5 \\times 5}{3 \\times 5 \\times 3 \\times 7}",
+              "note": "on décompose"
+            },
+            {
+              "latex": "= \\dfrac{2 \\times 5}{3 \\times 3}",
+              "note": "on simplifie par 5 et par 7"
+            },
+            {
+              "latex": "= \\dfrac{10}{9}",
+              "note": "on calcule"
+            }
+          ]
+        },
+        {
+          "id": "tip-simplifier-avant",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Simplifie avant de multiplier",
+          "text": "Les nombres restent petits et le résultat est déjà simplifié. Sinon, il faudrait simplifier 350 sur 315."
+        },
+        {
+          "id": "ex-produit-fractions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien vaut $\\dfrac{3}{5} \\times \\dfrac{2}{7}$ ?",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-6-35",
+              "text": "$\\dfrac{6}{35}$",
+              "correct": true
+            },
+            {
+              "id": "choix-21-10",
+              "text": "$\\dfrac{21}{10}$",
+              "correct": false
+            },
+            {
+              "id": "choix-5-12",
+              "text": "$\\dfrac{5}{12}$",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\dfrac{3 \\times 2}{5 \\times 7} = \\dfrac{6}{35}$. $\\dfrac{21}{10}$ vient d'un produit en croix, qui sert à comparer. $\\dfrac{5}{12}$ additionne au lieu de multiplier."
+        },
+        {
+          "id": "ex-simplifier-produit",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Calcule le produit de 8/9 par 3/4 et donne le résultat simplifié au maximum.",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "8/9 × 3/4 = {}/{}",
+          "bank": ["24", "2", "36", "3", "4"],
+          "expected": ["2", "3"],
+          "explanation": "$\\dfrac{8 \\times 3}{9 \\times 4} = \\dfrac{2 \\times 4 \\times 3}{3 \\times 3 \\times 4} = \\dfrac{2}{3}$ : on simplifie par 4 et par 3."
+        },
+        {
+          "id": "ex-produit-signe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien vaut $-\\dfrac{5}{6} \\times \\dfrac{3}{10}$ ?",
+          "competencies": [
+            "c4.num.fractions.multiplication-division",
+            "c4.num.relatifs.multiplication-division"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1-4",
+              "text": "$\\dfrac{1}{4}$",
+              "correct": false
+            },
+            {
+              "id": "choix-8-16",
+              "text": "$-\\dfrac{8}{16}$",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-1-4",
+              "text": "$-\\dfrac{1}{4}$",
+              "correct": true
+            }
+          ],
+          "explanation": "Les signes sont contraires : le produit est négatif. $\\dfrac{5 \\times 3}{6 \\times 10} = \\dfrac{15}{60} = \\dfrac{1}{4}$, donc le résultat est $-\\dfrac{1}{4}$."
+        }
+      ]
+    },
+    {
+      "id": "diviser-fractions",
+      "title": "Diviser par une fraction",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "def-inverse",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Inverse",
+          "text": "Deux nombres sont **inverses** l'un de l'autre si leur produit est égal à 1. L'inverse de $\\dfrac{a}{b}$ est $\\dfrac{b}{a}$ car $\\dfrac{a}{b} \\times \\dfrac{b}{a} = 1$, avec $a$ et $b$ non nuls. L'inverse de 4 est $\\dfrac{1}{4}$. Zéro n'a pas d'inverse."
+        },
+        {
+          "id": "warning-inverse-oppose",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Inverse et opposé",
+          "text": "L'**opposé** de 5 est −5 : leur somme vaut 0. L'**inverse** de 5 est 0,2 : leur produit vaut 1. Un nombre et son inverse ont toujours le même signe."
+        },
+        {
+          "id": "intro-diviser",
+          "type": "prose",
+          "text": "Combien de verres de $\\dfrac{1}{4}$ de litre remplit-on avec 3 litres ? Chaque litre donne 4 verres, donc 3 litres en donnent 12 : $3 \\div \\dfrac{1}{4} = 3 \\times 4$. Diviser par $\\dfrac{1}{4}$ revient à multiplier par 4."
+        },
+        {
+          "id": "def-diviser",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Diviser par un nombre",
+          "text": "Diviser par un nombre non nul revient à **multiplier par son inverse** : $\\dfrac{a}{b} \\div \\dfrac{c}{d} = \\dfrac{a}{b} \\times \\dfrac{d}{c}$."
+        },
+        {
+          "id": "calcul-diviser",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $\\dfrac{5}{6} \\div \\dfrac{10}{9}$",
+          "lines": [
+            {
+              "latex": "\\dfrac{5}{6} \\div \\dfrac{10}{9}"
+            },
+            {
+              "latex": "= \\dfrac{5}{6} \\times \\dfrac{9}{10}",
+              "note": "on multiplie par l'inverse du second nombre"
+            },
+            {
+              "latex": "= \\dfrac{5 \\times 3 \\times 3}{2 \\times 3 \\times 2 \\times 5}",
+              "note": "on décompose"
+            },
+            {
+              "latex": "= \\dfrac{3}{4}",
+              "note": "on simplifie par 5 et par 3"
+            }
+          ]
+        },
+        {
+          "id": "ex-inverse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l'inverse de $-\\dfrac{2}{3}$ ?",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-2-3",
+              "text": "$\\dfrac{2}{3}$",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-3-2",
+              "text": "$-\\dfrac{3}{2}$",
+              "correct": true
+            },
+            {
+              "id": "choix-3-2",
+              "text": "$\\dfrac{3}{2}$",
+              "correct": false
+            }
+          ],
+          "explanation": "$-\\dfrac{2}{3} \\times \\left(-\\dfrac{3}{2}\\right) = 1$. $\\dfrac{2}{3}$ est l'opposé. Avec $\\dfrac{3}{2}$, le produit vaudrait −1."
+        },
+        {
+          "id": "ex-diviser-entier",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $6 \\div \\dfrac{2}{3}$.",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "$6 \\times \\dfrac{3}{2} = \\dfrac{18}{2} = 9$. Le résultat est plus grand que 6 : on divise par un nombre positif plus petit que 1."
+        },
+        {
+          "id": "ex-diviser-fractions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien vaut $\\dfrac{3}{4} \\div \\dfrac{5}{2}$ ?",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-15-8",
+              "text": "$\\dfrac{15}{8}$",
+              "correct": false
+            },
+            {
+              "id": "choix-10-3",
+              "text": "$\\dfrac{10}{3}$",
+              "correct": false
+            },
+            {
+              "id": "choix-3-10",
+              "text": "$\\dfrac{3}{10}$",
+              "correct": true
+            }
+          ],
+          "explanation": "$\\dfrac{3}{4} \\times \\dfrac{2}{5} = \\dfrac{6}{20} = \\dfrac{3}{10}$. $\\dfrac{15}{8}$ est le produit, sans prendre l'inverse. $\\dfrac{10}{3}$ s'obtient en inversant la première fraction au lieu de la seconde."
+        }
+      ]
+    },
+    {
+      "id": "enchainer",
+      "title": "Enchainer les opérations",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "regle-priorites",
+          "type": "steps",
+          "title": "L'ordre des calculs",
+          "steps": [
+            {
+              "text": "Les calculs entre parenthèses, en commençant par les plus intérieures."
+            },
+            {
+              "text": "Les multiplications et les divisions, de gauche à droite."
+            },
+            {
+              "text": "Les additions et les soustractions, de gauche à droite."
+            }
+          ]
+        },
+        {
+          "id": "calcul-enchainement",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $\\dfrac{7}{4} - \\dfrac{3}{4} \\times \\dfrac{5}{9}$",
+          "lines": [
+            {
+              "latex": "\\dfrac{7}{4} - \\dfrac{3}{4} \\times \\dfrac{5}{9}"
+            },
+            {
+              "latex": "= \\dfrac{7}{4} - \\dfrac{5}{12}",
+              "note": "le produit d'abord, simplifié par 3"
+            },
+            {
+              "latex": "= \\dfrac{21}{12} - \\dfrac{5}{12}",
+              "note": "même dénominateur"
+            },
+            {
+              "latex": "= \\dfrac{16}{12}",
+              "note": "on soustrait"
+            },
+            {
+              "latex": "= \\dfrac{4}{3}",
+              "note": "on simplifie par 4"
+            }
+          ]
+        },
+        {
+          "id": "warning-gauche-droite",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne commence pas par la gauche",
+          "text": "Dans ce calcul, $\\dfrac{7}{4} - \\dfrac{3}{4} = 1$ est tentant, mais la multiplication est prioritaire. Souligne à chaque étape le calcul que tu effectues."
+        },
+        {
+          "id": "tip-ordre-grandeur",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Contrôle avec un ordre de grandeur",
+          "text": "Pour −19,8 × 5,1, calcule de tête −20 × 5 = −100. Si la calculatrice affiche −10,098, tu as mal placé une virgule."
+        },
+        {
+          "id": "ex-priorite-relatifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 5 − 3 × (−4).",
+          "competencies": [
+            "c4.num.relatifs.enchainements",
+            "c4.num.relatifs.multiplication-division"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 17,
+          "tolerance": 0,
+          "explanation": "La multiplication d'abord : 3 × (−4) = −12. Puis 5 − (−12) = 5 + 12 = 17."
+        },
+        {
+          "id": "ex-parentheses-relatifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−2 − 6) ÷ (−4) + 3.",
+          "competencies": [
+            "c4.num.relatifs.enchainements",
+            "c4.num.relatifs.multiplication-division"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "Parenthèses : −2 − 6 = −8. Division : (−8) ÷ (−4) = 2. Addition : 2 + 3 = 5."
+        },
+        {
+          "id": "ex-enchainer-fractions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien vaut $\\dfrac{1}{2} + \\dfrac{1}{2} \\times \\dfrac{1}{3}$ ?",
+          "competencies": [
+            "c4.num.relatifs.enchainements",
+            "c4.num.fractions.multiplication-division"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1-3",
+              "text": "$\\dfrac{1}{3}$",
+              "correct": false
+            },
+            {
+              "id": "choix-2-3",
+              "text": "$\\dfrac{2}{3}$",
+              "correct": true
+            },
+            {
+              "id": "choix-1-4",
+              "text": "$\\dfrac{1}{4}$",
+              "correct": false
+            }
+          ],
+          "explanation": "Le produit d'abord : $\\dfrac{1}{2} \\times \\dfrac{1}{3} = \\dfrac{1}{6}$. Puis $\\dfrac{3}{6} + \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}$. On trouve $\\dfrac{1}{3}$ si on additionne en premier."
+        },
+        {
+          "id": "ex-ordre-grandeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sans calculatrice, quel est le résultat de −41,2 × (−0,49) ?",
+          "competencies": ["c4.num.calcul.mental"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-201",
+              "text": "201,88",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-20",
+              "text": "−20,188",
+              "correct": false
+            },
+            {
+              "id": "choix-20",
+              "text": "20,188",
+              "correct": true
+            }
+          ],
+          "explanation": "Ordre de grandeur : −40 × (−0,5) = 20. Les deux nombres sont négatifs, donc le produit est positif. 201,88 est dix fois trop grand."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-mental-malin",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule de tête (−4) × 17 × (−25).",
+          "competencies": ["c4.num.calcul.mental", "c4.num.relatifs.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 1700,
+          "tolerance": 0,
+          "explanation": "On change l'ordre des facteurs : (−4) × (−25) = 100, puis 100 × 17 = 1 700."
+        },
+        {
+          "id": "ex-temperature-moyenne",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "À midi, pendant quatre jours, on a relevé −5 °C, −2 °C, 3 °C et −6 °C. Calcule la moyenne de ces températures.",
+          "competencies": [
+            "c4.num.relatifs.enchainements",
+            "c4.num.relatifs.multiplication-division"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -2.5,
+          "tolerance": 0,
+          "unit": "°C",
+          "explanation": "La somme vaut −5 − 2 + 3 − 6 = −10. La moyenne est (−10) ÷ 4 = −2,5 °C."
+        },
+        {
+          "id": "ex-bouteilles",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un producteur a 60 L de jus de pomme. Il remplit des bouteilles de $\\dfrac{3}{4}$ de litre. Combien de bouteilles remplit-il ?",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 80,
+          "tolerance": 0,
+          "explanation": "$60 \\div \\dfrac{3}{4} = 60 \\times \\dfrac{4}{3} = 80$ bouteilles."
+        },
+        {
+          "id": "ex-collegiens",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un collège de 600 élèves, les $\\dfrac{2}{5}$ pratiquent un sport en club. Parmi eux, $\\dfrac{3}{8}$ jouent au football. Combien d'élèves jouent au football en club ?",
+          "competencies": ["c4.num.fractions.multiplication-division"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 90,
+          "tolerance": 0,
+          "explanation": "$\\dfrac{2}{5} \\times \\dfrac{3}{8} = \\dfrac{6}{40} = \\dfrac{3}{20}$ des élèves. $\\dfrac{3}{20} \\times 600 = 90$ élèves."
+        },
+        {
+          "id": "ex-programme-calcul",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Voici un programme de calcul : choisir un nombre ; le multiplier par −3 ; ajouter 6 ; diviser le résultat par −2. Quel nombre obtient-on si on choisit −4 ?",
+          "competencies": [
+            "c4.num.relatifs.enchainements",
+            "c4.num.relatifs.multiplication-division"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -9,
+          "tolerance": 0,
+          "explanation": "(−4) × (−3) = 12, puis 12 + 6 = 18, puis 18 ÷ (−2) = −9."
+        },
+        {
+          "id": "ex-heritage",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Nora dépense $\\dfrac{1}{3}$ de ses économies pour un casque, puis $\\dfrac{3}{4}$ de ce qui lui reste pour un vélo. Il lui reste alors 40 €. Combien avait-elle d'économies au départ ?",
+          "competencies": [
+            "c4.num.fractions.multiplication-division",
+            "c4.num.relatifs.enchainements"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 5,
+          "answer": 240,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "Après le casque, il reste $\\dfrac{2}{3}$ des économies. Après le vélo, il reste $\\dfrac{1}{4}$ de ces $\\dfrac{2}{3}$ : $\\dfrac{1}{4} \\times \\dfrac{2}{3} = \\dfrac{1}{6}$. Un sixième vaut 40 €, donc elle avait 6 × 40 = 240 €. Vérification : 240 − 80 = 160, puis 160 − 120 = 40."
+        },
+        {
+          "id": "ex-rediger-calcul",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "statement": "Calcule en détaillant les étapes, et donne le résultat sous la forme d'une fraction simplifiée : $A = \\dfrac{2}{3} - \\dfrac{5}{3} \\div \\dfrac{10}{7}$.",
+          "solution": "$A = \\dfrac{2}{3} - \\dfrac{5}{3} \\times \\dfrac{7}{10}$ (la division est prioritaire, on multiplie par l'inverse). $A = \\dfrac{2}{3} - \\dfrac{7}{6}$ (on simplifie par 5). $A = \\dfrac{4}{6} - \\dfrac{7}{6} = -\\dfrac{3}{6} = -\\dfrac{1}{2}$."
+        }
+      ]
+    }
+  ]
+}
