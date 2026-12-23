@@ -1,6 +1,7 @@
 # Brio content authoring guide
 
 Version 1 — extracted from the authoring of `nombres-decimaux-comparer-ranger` (issue #29).
+Method, from the choice of competencies to the blind check: `.claude/skills/ecrire-chapitre/SKILL.md`.
 Update this file when a new chapter reveals a better rule or breaks an existing one.
 
 ---
@@ -41,7 +42,9 @@ si un code est ainsi partagé pour en garder une trace lisible.
 - **`multiple-choice`** quand les mauvaises réponses peuvent incarner des conceptions erronées
   documentées. Chaque distracteur doit répondre à : *pourquoi un élève choisirait-il cette
   option ?* Si tu ne peux pas répondre en une phrase, c'est un remplissage — remplace-le.
-  Le champ `explanation` doit démonter le piège spécifique de chaque option fausse.
+  Le champ `explanation` doit démonter le piège spécifique de chaque option fausse. Il ne
+  s'affiche qu'après une bonne réponse : le piège doit donc aussi être traité dans le cours.
+  **Varier la position de la bonne réponse** : les choix s'affichent dans l'ordre du fichier.
 
 - **`numeric`** quand la réponse se produit : la borne inférieure d'un encadrement, un arrondi,
   une longueur calculée. La borne supérieure ou la conclusion triviale ne méritent pas un
@@ -113,15 +116,15 @@ sans attestation devra alors passer la checklist ci-dessous.
 1. **Les codes de compétences ciblés** — uniquement ceux que les exercices évalueront. Copier
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
-2. **Les types d'exercices disponibles** — aujourd'hui : `multiple-choice`, `numeric`, et
-   `short-answer`. Rappeler au modèle que `free-text` et `ordering` existent dans le schéma
-   mais ne renderont pas.
+2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
+   `numeric`, `short-answer` et `fill-blank` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
+   quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
 
 3. **Les contraintes de rendu actives** :
-   - Pas d'images ni de figures.
-   - Les blocs `formula` sont rendus par KaTeX. Toute formule mathématique passe par un
-     bloc `formula` — ne jamais écrire de LaTeX inline dans la prose ou les callouts
-     (l'inline math n'est pas supportée ; voir règle "Formules" ci-dessous).
+   - Pas d'images : les figures sont déclaratives (voir « Figures » ci-dessous).
+   - Une formule sur sa propre ligne est un bloc `formula` ; dans un texte, elle s'écrit entre
+     `$...$` (voir « Formules » ci-dessous).
    - La notation simple sans LaTeX s'écrit directement en prose : `3,15 < 3,9`, `a < x < b`.
 
 4. **Le niveau et la progression supposée** — ce que l'élève est censé savoir avant d'abrir le
@@ -730,6 +733,8 @@ Vérifications à faire à la main, dans le navigateur et via l'API :
 - [ ] `npx ajv-cli@5 validate --spec=draft2020 -s docs/schema/course-content.schema.json -d "<chemin-du-fichier>.json"` passe.
 - [ ] `node scripts/check-competencies.mjs` passe.
 - [ ] `pnpm check:content` passe (délimiteurs richText équilibrés).
+- [ ] `node scripts/content-coverage.mjs --chapitre <slug>` ne signale rien (types corrigés, seuil
+  de 80 %, 3 exercices par compétence, position des bonnes réponses).
 
 ### Ingestion
 

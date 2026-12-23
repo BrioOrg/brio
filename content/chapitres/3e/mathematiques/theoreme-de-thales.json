@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "id": "theoreme-de-thales",
+  "title": "Le théorème de Thalès et sa réciproque",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 77,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une configuration de Thalès (triangles emboités ou papillon) ;",
+            "calculer une longueur avec le théorème de Thalès ;",
+            "prouver que deux droites sont parallèles, ou qu'elles ne le sont pas."
+          ]
+        },
+        {
+          "id": "auto-quatrieme-proportionnelle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel nombre $x$ vérifie $\\dfrac{x}{12} = \\dfrac{3}{4}$ ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "On multiplie les deux membres par 12 : $x = \\dfrac{3 \\times 12}{4} = \\dfrac{36}{4} = 9$."
+        },
+        {
+          "id": "auto-fractions-egales",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle fraction est égale à $\\dfrac{4}{10}$ ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-7-13",
+              "text": "$\\dfrac{7}{13}$",
+              "correct": false
+            },
+            {
+              "id": "choix-6-15",
+              "text": "$\\dfrac{6}{15}$",
+              "correct": true
+            },
+            {
+              "id": "choix-8-14",
+              "text": "$\\dfrac{8}{14}$",
+              "correct": false
+            }
+          ],
+          "explanation": "Les produits en croix sont égaux : $4 \\times 15 = 60$ et $10 \\times 6 = 60$. Ajouter 3, ou 4, au numérateur et au dénominateur ne donne pas une fraction égale."
+        }
+      ]
+    },
+    {
+      "id": "theoreme",
+      "title": "Deux droites parallèles, des longueurs proportionnelles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "intro-emboites",
+          "type": "prose",
+          "text": "Dans le triangle ABC, traçons une parallèle à (BC). Elle coupe [AB] en M et [AC] en N. Le petit triangle AMN est une **réduction** du grand triangle ABC : ses trois côtés ont été multipliés par le même nombre."
+        },
+        {
+          "id": "fig-emboites",
+          "type": "figure",
+          "alt": "Triangle ABC, A en haut, B en bas à gauche, C en bas à droite. M est sur [AB] et N est sur [AC]. Le segment [MN] est horizontal, parallèle à [BC] et plus court.",
+          "caption": "Les triangles emboités : (MN) est parallèle à (BC). Chaque paire de côtés a sa couleur dans l'égalité.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 3,
+                "y": 6,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "B",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "C",
+                "x": 9,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "M",
+                "x": 1,
+                "y": 2,
+                "label": {
+                  "placement": "left"
+                }
+              },
+              {
+                "name": "N",
+                "x": 7,
+                "y": 2,
+                "label": {
+                  "placement": "right"
+                }
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "tone": 1
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "tone": 2
+              },
+              {
+                "from": "M",
+                "to": "N",
+                "tone": 3
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "tone": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "formule-thales",
+          "type": "formula",
+          "display": "block",
+          "latex": "\\frac{\\tone{1}{AM}}{\\tone{1}{AB}} = \\frac{\\tone{2}{AN}}{\\tone{2}{AC}} = \\frac{\\tone{3}{MN}}{\\tone{3}{BC}}"
+        },
+        {
+          "id": "def-theoreme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Théorème de Thalès",
+          "text": "Les droites (MB) et (NC) sont sécantes en A. **Si** les droites (MN) et (BC) sont **parallèles**, **alors** les longueurs des triangles AMN et ABC sont proportionnelles : $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}$."
+        },
+        {
+          "id": "tip-ecrire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Écrire l'égalité sans se tromper",
+          "text": "Pars du point où les droites se coupent, ici A. Mets toutes les longueurs d'un même triangle en haut, celles de l'autre triangle en bas : AMN au numérateur, ABC au dénominateur."
+        },
+        {
+          "id": "ex-hypothese",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle KLM, P est un point de [KL] et Q est un point de [KM]. Que faut-il savoir de plus pour appliquer le théorème de Thalès ?",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rectangle",
+              "text": "Le triangle KLM est rectangle",
+              "correct": false
+            },
+            {
+              "id": "choix-milieu",
+              "text": "P est le milieu de [KL]",
+              "correct": false
+            },
+            {
+              "id": "choix-paralleles",
+              "text": "Les droites (PQ) et (LM) sont parallèles",
+              "correct": true
+            }
+          ],
+          "explanation": "Le théorème demande deux droites sécantes, ici (KL) et (KM), et deux droites **parallèles**. L'angle droit sert pour Pythagore, pas pour Thalès. Savoir que P est un milieu ne dit rien de la position de Q."
+        },
+        {
+          "id": "ex-egalite-triangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle RST, E est sur [RS], F est sur [RT] et (EF) est parallèle à (ST). Quelle égalité donne le théorème de Thalès ?",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-reste",
+              "text": "$\\dfrac{RE}{ES} = \\dfrac{RF}{FT} = \\dfrac{EF}{ST}$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$\\dfrac{RE}{RS} = \\dfrac{RF}{RT} = \\dfrac{EF}{ST}$",
+              "correct": true
+            },
+            {
+              "id": "choix-inverse",
+              "text": "$\\dfrac{RS}{RE} = \\dfrac{RF}{RT} = \\dfrac{EF}{ST}$",
+              "correct": false
+            }
+          ],
+          "explanation": "Le petit triangle REF est en haut, le grand triangle RST est en bas. ES et FT ne sont pas des côtés de ces triangles, donc on ne les utilise pas. Dans la dernière égalité, le premier quotient est à l'envers : grand sur petit, alors que les autres sont petit sur grand."
+        },
+        {
+          "id": "intro-papillon",
+          "type": "prose",
+          "text": "Les deux triangles peuvent aussi se trouver **de part et d'autre** du point A. On parle de configuration « papillon ». Le théorème et l'égalité sont les mêmes."
+        },
+        {
+          "id": "fig-papillon",
+          "type": "figure",
+          "alt": "Les droites (MB) et (NC) se coupent en A. B et C sont en bas, M et N sont en haut, de l'autre côté de A. Les segments [MN] et [BC] sont horizontaux et parallèles.",
+          "caption": "Le papillon : A est entre B et M, et entre C et N.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "B",
+                "x": -6,
+                "y": -6,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "C",
+                "x": 3,
+                "y": -6,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "M",
+                "x": 4,
+                "y": 4,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "N",
+                "x": -2,
+                "y": 4,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "segments": [
+              {
+                "from": "B",
+                "to": "M",
+                "tone": 1
+              },
+              {
+                "from": "C",
+                "to": "N",
+                "tone": 2
+              },
+              {
+                "from": "M",
+                "to": "N",
+                "tone": 3
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "tone": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "exemple-papillon",
+          "type": "callout",
+          "variant": "example",
+          "title": "Lire le papillon",
+          "text": "M est sur la droite (AB) et N est sur la droite (AC) : AM va avec AB, et AN va avec AC. Comme (MN) et (BC) sont parallèles, on a encore $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}$."
+        },
+        {
+          "id": "ex-egalite-papillon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les droites (EG) et (FH) se coupent en O, qui est entre E et G et entre F et H. Les droites (EF) et (GH) sont parallèles. Quelle égalité donne le théorème de Thalès ?",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$\\dfrac{OE}{OG} = \\dfrac{OF}{OH} = \\dfrac{EF}{GH}$",
+              "correct": true
+            },
+            {
+              "id": "choix-croise",
+              "text": "$\\dfrac{OE}{OH} = \\dfrac{OF}{OG} = \\dfrac{EF}{GH}$",
+              "correct": false
+            },
+            {
+              "id": "choix-entier",
+              "text": "$\\dfrac{OE}{EG} = \\dfrac{OF}{FH} = \\dfrac{EF}{GH}$",
+              "correct": false
+            }
+          ],
+          "explanation": "On compare les triangles OEF et OGH. E et G sont sur la même droite passant par O, donc OE va avec OG ; de même, OF va avec OH. La deuxième égalité mélange les deux droites. La troisième utilise EG et FH, qui ne sont pas des côtés du triangle OGH."
+        },
+        {
+          "id": "ex-rediger-hypotheses",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la phrase qui vérifie les conditions du théorème pour le papillon précédent.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "template": "Les droites (EG) et (FH) sont {} en O et les droites (EF) et (GH) sont {}.",
+          "bank": ["parallèles", "perpendiculaires", "sécantes", "égales"],
+          "expected": ["sécantes", "parallèles"],
+          "explanation": "(EG) et (FH) se coupent en O : elles sont sécantes. (EF) et (GH) sont parallèles d'après l'énoncé. Cette phrase doit figurer dans ta copie avant l'égalité."
+        }
+      ]
+    },
+    {
+      "id": "calculer",
+      "title": "Calculer une longueur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "methode-calculer",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Vérifier les conditions : deux droites sécantes et deux droites parallèles."
+            },
+            {
+              "text": "Écrire l'égalité des trois quotients."
+            },
+            {
+              "text": "Remplacer par les longueurs connues."
+            },
+            {
+              "text": "Garder les deux quotients utiles et calculer la longueur cherchée."
+            }
+          ]
+        },
+        {
+          "id": "exemple-an",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 6 cm, AB = 9 cm et AC = 12 cm. On cherche AN."
+        },
+        {
+          "id": "calcul-an",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Calculer $AN$",
+          "lines": [
+            {
+              "latex": "\\dfrac{AM}{AB} = \\dfrac{AN}{AC}",
+              "note": "théorème de Thalès"
+            },
+            {
+              "latex": "\\dfrac{6}{9} = \\dfrac{AN}{12}",
+              "note": "on remplace"
+            },
+            {
+              "latex": "AN = \\dfrac{6 \\times 12}{9}",
+              "note": "on multiplie par 12"
+            },
+            {
+              "latex": "AN = 8",
+              "note": "on calcule"
+            }
+          ],
+          "conclusion": "La longueur AN est égale à $8$ cm. C'est moins que AC = 12 cm : le résultat est cohérent."
+        },
+        {
+          "id": "warning-reste",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le piège du morceau restant",
+          "text": "Si l'énoncé donne AM et MB, calcule d'abord **AB = AM + MB**. Le quotient $\\dfrac{AM}{MB}$ n'est pas égal à $\\dfrac{MN}{BC}$, car [MB] n'est pas un côté du triangle ABC."
+        },
+        {
+          "id": "ex-calculer-an",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 4 cm, AB = 10 cm et AC = 15 cm. Calcule AN.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "$\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$, donc $\\dfrac{4}{10} = \\dfrac{AN}{15}$ et $AN = \\dfrac{4 \\times 15}{10} = 6$ cm."
+        },
+        {
+          "id": "ex-calculer-mn",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 3 cm, AB = 5 cm et BC = 8 cm. Calcule MN.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4.8,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "$\\dfrac{AM}{AB} = \\dfrac{MN}{BC}$, donc $\\dfrac{3}{5} = \\dfrac{MN}{8}$ et $MN = \\dfrac{3 \\times 8}{5} = 4{,}8$ cm."
+        },
+        {
+          "id": "ex-calculer-ab",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AN = 5 cm, AC = 8 cm et AM = 7,5 cm. Calcule AB.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "$\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$, donc $\\dfrac{7{,}5}{AB} = \\dfrac{5}{8}$ et $AB = \\dfrac{7{,}5 \\times 8}{5} = 12$ cm. AB est bien plus grand que AM."
+        },
+        {
+          "id": "ex-morceau-restant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AM = 6 cm, MB = 3 cm et BC = 12 cm. Calcule MN.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 8,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "On calcule d'abord $AB = 6 + 3 = 9$ cm. Puis $\\dfrac{6}{9} = \\dfrac{MN}{12}$, donc $MN = \\dfrac{6 \\times 12}{9} = 8$ cm. Avec $\\dfrac{6}{3}$, on trouverait 24 cm : MN serait plus grand que BC, c'est impossible."
+        },
+        {
+          "id": "ex-papillon-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Les droites (EG) et (FH) se coupent en O, qui est entre E et G et entre F et H. Les droites (EF) et (GH) sont parallèles. On donne OE = 3 cm, OG = 4,5 cm et GH = 6 cm. Calcule EF.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "$\\dfrac{OE}{OG} = \\dfrac{EF}{GH}$, donc $\\dfrac{3}{4{,}5} = \\dfrac{EF}{6}$ et $EF = \\dfrac{3 \\times 6}{4{,}5} = 4$ cm."
+        }
+      ]
+    },
+    {
+      "id": "reciproque",
+      "title": "Prouver que deux droites sont parallèles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "def-reciproque",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Réciproque du théorème de Thalès",
+          "text": "Les points A, M, B sont alignés et les points A, N, C sont alignés **dans le même ordre**. **Si** $\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$, **alors** les droites (MN) et (BC) sont parallèles."
+        },
+        {
+          "id": "methode-reciproque",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Vérifier que les points sont alignés dans le même ordre."
+            },
+            {
+              "text": "Calculer **séparément** les deux quotients, avec des valeurs exactes."
+            },
+            {
+              "text": "Comparer. S'ils sont égaux, la réciproque prouve que les droites sont parallèles. S'ils sont différents, les droites ne sont pas parallèles."
+            }
+          ]
+        },
+        {
+          "id": "note-contraposee",
+          "type": "callout",
+          "variant": "note",
+          "title": "Et si les quotients sont différents ?",
+          "text": "Si les droites étaient parallèles, le théorème de Thalès donnerait des quotients égaux. Ils sont différents, donc les droites ne sont pas parallèles. C'est le théorème lui-même qui le prouve, pas la réciproque."
+        },
+        {
+          "id": "warning-arrondi",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne compare pas des valeurs arrondies",
+          "text": "$\\dfrac{5}{8} = 0{,}625$ et $\\dfrac{7}{11} \\approx 0{,}636$. Arrondis au dixième, ces quotients semblent égaux, mais ils ne le sont pas. Compare des fractions ou les produits en croix."
+        },
+        {
+          "id": "ex-reciproque-oui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "M est sur [AB] et N est sur [AC]. On donne AM = 4 cm, AB = 6 cm, AN = 6 cm et AC = 9 cm. Les droites (MN) et (BC) sont-elles parallèles ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car $\\dfrac{4}{6} = \\dfrac{6}{9}$",
+              "correct": true
+            },
+            {
+              "id": "choix-non-an-ab",
+              "text": "Non, car AM et AN sont différents",
+              "correct": false
+            },
+            {
+              "id": "choix-manque",
+              "text": "On ne peut pas savoir sans BC",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\dfrac{4}{6} = \\dfrac{2}{3}$ et $\\dfrac{6}{9} = \\dfrac{2}{3}$. Les points sont alignés dans le même ordre, donc (MN) et (BC) sont parallèles. AM et AN n'ont pas besoin d'être égaux, et la réciproque n'utilise pas BC."
+        },
+        {
+          "id": "ex-reciproque-non",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "M est sur [AB] et N est sur [AC]. On donne AM = 5 cm, AB = 8 cm, AN = 7 cm et AC = 11 cm. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-arrondi",
+              "text": "(MN) et (BC) sont parallèles, car les deux quotients valent environ 0,6",
+              "correct": false
+            },
+            {
+              "id": "choix-manque",
+              "text": "On ne peut rien affirmer sans connaitre MN",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "(MN) et (BC) ne sont pas parallèles, car $\\dfrac{5}{8} \\neq \\dfrac{7}{11}$",
+              "correct": true
+            }
+          ],
+          "explanation": "Produits en croix : $5 \\times 11 = 55$ et $8 \\times 7 = 56$. Les quotients sont différents, donc les droites ne sont pas parallèles. Deux valeurs arrondies égales ne prouvent rien, et MN n'est pas nécessaire."
+        },
+        {
+          "id": "ex-reciproque-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "M est le milieu de [AB]. N est sur la droite (AC), mais **de l'autre côté** de A par rapport à C, et AN est la moitié de AC. On a donc $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{1}{2}$. Que peut-on conclure ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-paralleles",
+              "text": "(MN) et (BC) sont parallèles : les quotients sont égaux",
+              "correct": false
+            },
+            {
+              "id": "choix-ordre",
+              "text": "La réciproque ne s'applique pas : les points ne sont pas dans le même ordre",
+              "correct": true
+            },
+            {
+              "id": "choix-impossible",
+              "text": "C'est impossible : N ne peut pas être de l'autre côté de A",
+              "correct": false
+            }
+          ],
+          "explanation": "L'ordre est A, M, B sur une droite, mais N, A, C sur l'autre. Il manque donc une condition de la réciproque. L'égalité des quotients ne suffit pas : fais un dessin, tu verras que (MN) et (BC) se coupent."
+        },
+        {
+          "id": "ex-reciproque-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "M est sur [AB] et N est sur [AC]. On donne AM = 4,5 cm, AB = 6 cm et AC = 10 cm. Quelle doit être la longueur AN pour que (MN) soit parallèle à (BC) ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Il faut $\\dfrac{AN}{10} = \\dfrac{4{,}5}{6} = 0{,}75$, donc $AN = 0{,}75 \\times 10 = 7{,}5$ cm."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 26,
+      "blocks": [
+        {
+          "id": "fig-arbre",
+          "type": "figure",
+          "alt": "Un point O au sol à gauche. Un bâton vertical [PQ] de 1,5 m est planté à 2 m de O. Un arbre vertical [RS] est planté à 14 m de O. Les sommets Q et S sont alignés avec O.",
+          "caption": "Les ombres du bâton et de l'arbre se terminent au même point O.",
+          "spec": {
+            "points": [
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "P",
+                "x": 2,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                }
+              },
+              {
+                "name": "Q",
+                "x": 2,
+                "y": 1.5,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "R",
+                "x": 14,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "S",
+                "x": 14,
+                "y": 10.5,
+                "label": {
+                  "placement": "above-right"
+                }
+              }
+            ],
+            "segments": [
+              {
+                "from": "O",
+                "to": "R"
+              },
+              {
+                "from": "O",
+                "to": "S",
+                "style": "dashed"
+              },
+              {
+                "from": "P",
+                "to": "Q"
+              },
+              {
+                "from": "R",
+                "to": "S"
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "P",
+                "from": "R",
+                "to": "Q",
+                "right": true
+              },
+              {
+                "vertex": "R",
+                "from": "O",
+                "to": "S",
+                "right": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-hauteur-arbre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un bâton [PQ] de 1,5 m et un arbre [RS] sont verticaux. Leurs ombres se terminent au même point O. L'ombre du bâton mesure OP = 2 m et celle de l'arbre OR = 14 m. Calcule la hauteur de l'arbre.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 10.5,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Le bâton et l'arbre sont verticaux, donc (PQ) et (RS) sont parallèles. $\\dfrac{OP}{OR} = \\dfrac{PQ}{RS}$, donc $\\dfrac{2}{14} = \\dfrac{1{,}5}{RS}$ et $RS = \\dfrac{1{,}5 \\times 14}{2} = 10{,}5$ m."
+        },
+        {
+          "id": "ex-largeur-riviere",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour mesurer la largeur AB d'une rivière sans la traverser, on place au sol des points O, C et D. Les droites (AD) et (BC) se coupent en O, qui est entre A et D et entre B et C, et (AB) est parallèle à (CD). On mesure OB = 12 m, OC = 18 m et CD = 27 m. Calcule AB.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 18,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "A et D sont sur une droite passant par O, B et C sur l'autre : $\\dfrac{OA}{OD} = \\dfrac{OB}{OC} = \\dfrac{AB}{CD}$. Donc $\\dfrac{12}{18} = \\dfrac{AB}{27}$ et $AB = \\dfrac{12 \\times 27}{18} = 18$ m."
+        },
+        {
+          "id": "ex-etageres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux étagères [AC] et [BD] sont fixées sur deux montants qui se rejoignent en S. A est sur [SB] et C est sur [SD]. On mesure SA = 36 cm, SB = 60 cm, SC = 45 cm et SD = 75 cm. Les étagères sont-elles parallèles ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-ecarts",
+              "text": "Non, car 60 − 36 et 75 − 45 sont différents",
+              "correct": false
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car 36 ÷ 60 = 45 ÷ 75",
+              "correct": true
+            },
+            {
+              "id": "choix-longueurs",
+              "text": "Non, car SA et SC sont différents",
+              "correct": false
+            }
+          ],
+          "explanation": "36 ÷ 60 = 0,6 et 45 ÷ 75 = 0,6. Les points S, A, B et S, C, D sont alignés dans le même ordre : (AC) et (BD) sont parallèles. On compare des quotients, pas des différences ni des longueurs isolées."
+        },
+        {
+          "id": "ex-reciproque-morceaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "M est sur [AB] et N est sur [AC]. On donne AM = 6 cm, MB = 4 cm, AN = 9 cm et NC = 6 cm. Les droites (MN) et (BC) sont-elles parallèles ?",
+          "competencies": ["c4.geo.thales.reciproque"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, car MB et NC sont différents",
+              "correct": false
+            },
+            {
+              "id": "choix-manque",
+              "text": "On ne peut pas savoir : AB et AC ne sont pas donnés",
+              "correct": false
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car $\\dfrac{6}{10} = \\dfrac{9}{15}$",
+              "correct": true
+            }
+          ],
+          "explanation": "AB = 6 + 4 = 10 cm et AC = 9 + 6 = 15 cm : on peut les calculer. $\\dfrac{6}{10} = 0{,}6$ et $\\dfrac{9}{15} = 0{,}6$. Les points sont alignés dans le même ordre, donc les droites sont parallèles."
+        },
+        {
+          "id": "ex-perimetre-amn",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point M est sur [AB], le point N est sur [AC] et (MN) est parallèle à (BC). On donne AB = 10 cm, AC = 15 cm, BC = 20 cm et AM = 4 cm. Calcule le périmètre du triangle AMN.",
+          "competencies": ["c4.geo.thales.calculer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 5,
+          "answer": 18,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le coefficient de réduction est $\\dfrac{4}{10} = 0{,}4$. Donc AN = 0,4 × 15 = 6 cm et MN = 0,4 × 20 = 8 cm. Le périmètre est 4 + 6 + 8 = 18 cm."
+        },
+        {
+          "id": "ex-rediger-preuve",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "M est sur [AB] et N est sur [AC]. On donne AM = 2,4 cm, AB = 4 cm, AN = 3 cm, AC = 5 cm et BC = 6 cm. 1) Démontre que (MN) et (BC) sont parallèles. 2) Calcule MN.",
+          "solution": "1) Les points A, M, B et les points A, N, C sont alignés dans le même ordre. D'une part, $\\dfrac{AM}{AB} = \\dfrac{2{,}4}{4} = 0{,}6$. D'autre part, $\\dfrac{AN}{AC} = \\dfrac{3}{5} = 0{,}6$. Les quotients sont égaux, donc, d'après la réciproque du théorème de Thalès, (MN) et (BC) sont parallèles. 2) (MB) et (NC) sont sécantes en A et (MN) est parallèle à (BC). D'après le théorème de Thalès, $\\dfrac{AM}{AB} = \\dfrac{MN}{BC}$, donc $MN = 0{,}6 \\times 6 = 3{,}6$ cm."
+        }
+      ]
+    }
+  ]
+}
