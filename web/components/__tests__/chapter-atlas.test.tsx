@@ -10,8 +10,8 @@ const mock = vi.mocked(getParcours)
 
 const CHAPTERS = [
   { slug: 'ch-a', titre: 'Nombres relatifs', dureeEstimeeMinutes: 30, ordre: 0 },
-  { slug: 'ch-b', titre: 'Fractions', dureeEstimeeMinutes: 40, ordre: 1 },
-  { slug: 'ch-c', titre: 'Pythagore', dureeEstimeeMinutes: 55, ordre: 2 },
+  { slug: 'ch-b', titre: 'Fractions', dureeEstimeeMinutes: 42, ordre: 1 },
+  { slug: 'ch-c', titre: 'Pythagore', dureeEstimeeMinutes: 73, ordre: 2 },
 ]
 
 function renderAtlas() {
@@ -43,6 +43,7 @@ describe('ChapterAtlas', () => {
     expect(screen.queryByText('Verrouillé')).toBeNull()
     expect(screen.queryByText('Terminé')).toBeNull()
     expect(screen.getByText('40 min')).toBeVisible()
+    expect(screen.getByText('1 h 15 min')).toBeVisible()
     expect(screen.queryByRole('progressbar')).toBeNull()
   })
 

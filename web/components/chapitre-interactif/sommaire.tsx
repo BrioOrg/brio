@@ -1,5 +1,6 @@
 'use client'
 
+import { formatLectureDuration } from '@/lib/lecture-duration'
 import Link from 'next/link'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { Icon } from '@/components/ui/icon'
@@ -58,7 +59,7 @@ export function ChapterCover({
             )}
             {minutes != null && (
               <span>
-                {parts.length > 0 && '· '}Lecture ≈ {minutes} min
+                {parts.length > 0 && '· '}Lecture ≈ {formatLectureDuration(minutes)}
               </span>
             )}
           </p>
@@ -79,7 +80,9 @@ export function ChapterCover({
                   <span className="bip-stamp">{i + 1}</span>
                   <strong className="flex-1">{part.title}</strong>
                   {part.minutes != null && (
-                    <span className="text-sm text-ink-muted">{part.minutes} min</span>
+                    <span className="text-sm text-ink-muted">
+                      {formatLectureDuration(part.minutes)}
+                    </span>
                   )}
                   <Icon name="caret-right" size={16} />
                 </button>
