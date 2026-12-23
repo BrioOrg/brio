@@ -7,6 +7,7 @@ import { cookies } from 'next/headers'
 import { getCatalogue, getCoursVisibles } from '@/lib/api'
 import { exerciseReturnHref } from '@/lib/exercise-navigation'
 
+import { SceneExercise } from '@/components/exercices-rediges/scene-exercise'
 import { WrittenExerciseReader } from '@/components/exercices-rediges/written-exercise-reader'
 import { SiteHeader } from '@/components/site-header'
 import {
@@ -80,6 +81,27 @@ export default async function WrittenExercisePage({
   } catch {
     // Reading and submitting the exercise must survive an unavailable navigation catalogue.
   }
+  const homeworkNote = homework && (
+    <>
+      <BandeauDevoirVue enseignant={homework.enseignant} echeanceAt={homework.echeanceAt} />
+      {homework.consigne && <p className="whitespace-pre-wrap break-words">{homework.consigne}</p>}
+    </>
+  )
+  const returnLabel = homework ? 'Retour à mes devoirs' : 'Retour aux exercices'
+  if (!exercise.coursId) {
+    return (
+      <SceneExercise
+        key={`${exercise.id}:${exercise.version}`}
+        initialExercise={exercise}
+        returnHref={returnHref}
+        returnLabel={returnLabel}
+        lessonHref={lessonHref}
+        lessonTitle={lessonTitle}
+      >
+        {homeworkNote}
+      </SceneExercise>
+    )
+  }
   return (
     <>
       <SiteHeader
@@ -93,18 +115,11 @@ export default async function WrittenExercisePage({
           href={returnHref}
           className="inline-flex min-h-11 items-center rounded-sm font-prose text-sm font-semibold text-accent-ink underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         >
-          {homework ? 'Retour à mes devoirs' : 'Retour aux exercices'}
+          {returnLabel}
         </Link>
-        <p className="text-sm font-extrabold text-ink-muted">
-          {exercise.coursId ? 'Exercice de ton professeur' : 'Exercice Brio'}
-        </p>
+        <p className="text-sm font-extrabold text-ink-muted">Exercice de ton professeur</p>
         <h1 className="bip-display text-ink">{exercise.titre}</h1>
-        {homework && (
-          <BandeauDevoirVue enseignant={homework.enseignant} echeanceAt={homework.echeanceAt} />
-        )}
-        {homework?.consigne && (
-          <p className="whitespace-pre-wrap break-words">{homework.consigne}</p>
-        )}
+        {homeworkNote}
         {lessonTitle && (
           <nav
             aria-label="Cours associés"

@@ -104,11 +104,11 @@
   text-underline-offset: 0.2em;
 }
 .bip-primary:hover,
-.bip-mint:hover .bip-action {
+.bip-mint:not(main):hover .bip-action {
   background: var(--color-surface-page);
   color: var(--color-ink);
 }
-.bip-mint:hover .bip-action {
+.bip-mint:not(main):hover .bip-action {
   background: var(--bip-sun);
 }
 :is(.bip, .bip-shell) :is(a, button):focus-visible {

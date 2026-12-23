@@ -50,6 +50,37 @@ class ExercicesRedigesServiceTest {
     }
 
     @Test
+    void shouldGiveTheSolutionStepsOnlyWithTheStudentCopyOfTheSameVersion() throws Exception {
+        var id = UUID.fromString("c04b7811-a470-464e-876d-b1b44d78d002");
+        var student = UUID.randomUUID();
+        var chapters = mock(ChapitreContentApi.class);
+        var repository = mock(ExercicesRedigesRepository.class);
+        when(chapters.estPublie("5e", "mathematiques", "developper-reduire")).thenReturn(true);
+        when(repository.copie(id, student)).thenReturn(Optional.empty());
+        var service = new ExercicesRedigesService(mock(CoursAccesApi.class), chapters,
+                new CatalogueExercicesRediges(new ObjectMapper()), repository, Clock.systemUTC(),
+                mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));
+
+        var before = service.lire(id, student);
+        assertThat(before.scene()).isEqualTo("jardin");
+        assertThat(before.etapesCorrige()).isNull();
+        assertThat(before.corrige()).isNull();
+
+        when(repository.copie(id, student)).thenReturn(Optional.of(copie(before.version(), student)));
+        assertThat(service.lire(id, student).etapesCorrige()).hasSize(3);
+
+        when(repository.copie(id, student)).thenReturn(Optional.of(copie(before.version() + 1, student)));
+        var otherVersion = service.lire(id, student);
+        assertThat(otherVersion.etapesCorrige()).isNull();
+        assertThat(otherVersion.corrige()).isEqualTo("Corrigé conservé");
+    }
+
+    private static ExercicesRedigesRepository.Copie copie(int version, UUID student) {
+        return new ExercicesRedigesRepository.Copie(version, student, "Titre", "Énoncé", "Corrigé conservé", null,
+                "4x+6", true, Instant.now(), false, null, null);
+    }
+
+    @Test
     void shouldRejectMissingOrBlankCatalogueScope() {
         var service = new ExercicesRedigesService(mock(CoursAccesApi.class), mock(ChapitreContentApi.class),
                 mock(CatalogueExercicesRediges.class), mock(ExercicesRedigesRepository.class), Clock.systemUTC(),

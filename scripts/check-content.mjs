@@ -1081,6 +1081,9 @@ function isChapterFile(file) {
 
 const writtenExerciseCatalogue = join(repoRoot, 'content/exercices-rediges/catalogue.json')
 
+// The drawings of web/components/exercices-rediges/scenes.tsx, by name.
+const writtenExerciseScenes = new Set(['jardin'])
+
 function checkWrittenExerciseCatalogue(exercises, file) {
   if (!Array.isArray(exercises)) {
     fail(file, '', 'expected an array of written exercises')
@@ -1089,7 +1092,7 @@ function checkWrittenExerciseCatalogue(exercises, file) {
   const ids = new Set()
   for (const [index, exercise] of exercises.entries()) {
     const path = `[${index}]`
-    const { id, niveau, matiere, slug, enonce, corrige } = exercise ?? {}
+    const { id, niveau, matiere, slug, enonce, corrige, scene, etapes } = exercise ?? {}
     if (typeof id !== 'string' || ids.has(id)) fail(file, path, 'missing or repeated exercise id')
     ids.add(id)
     if (![niveau, matiere, slug].every((segment) => typeof segment === 'string' && /^[a-z0-9-]+$/.test(segment))) {
@@ -1104,6 +1107,15 @@ function checkWrittenExerciseCatalogue(exercises, file) {
       }
     }
     walkStrings({ enonce, corrige }, file, path)
+    if (scene !== undefined && !(typeof scene === 'string' && writtenExerciseScenes.has(scene))) {
+      fail(file, path, `unknown scene: ${scene}`)
+    }
+    if (etapes !== undefined) {
+      const text = (value) => typeof value === 'string' && value.trim() !== ''
+      if (!Array.isArray(etapes) || !etapes.length || !etapes.every((e) => text(e?.texte) && text(e?.formule))) {
+        fail(file, path, 'expected `etapes` to be a non-empty list of { texte, formule }')
+      }
+    }
   }
 }
 

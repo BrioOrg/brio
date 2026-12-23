@@ -14,6 +14,12 @@ la leçon publiée (`niveau`, `matiere`, `slug`), un identifiant stable, une ver
 un énoncé, une réponse polynomiale attendue et un corrigé expliqué. Augmenter la version si
 l’énoncé ou la correction change. Le corrigé commun est accessible dans l’app après remise.
 
+Deux champs facultatifs mettent l’exercice en scène. `scene` nomme un dessin de
+`web/components/exercices-rediges/scenes.tsx` : il montre ce que dit l’énoncé, jamais un résultat.
+Sans dessin, un personnage prend sa place. `etapes` découpe le corrigé en lignes `{ texte, formule }`
+(la formule en LaTeX, sans `$`) et s’affiche à la place du paragraphe `corrige`, qui reste
+obligatoire.
+
 Le correcteur compare exactement les polynômes en `x` dans son domaine pris en charge.
 Choisir un énoncé adapté au niveau de la leçon et préciser quand la réponse doit être saisie
 sans unité. Les types de réponse rapide ci-dessous restent utilisés pour les blocs du cours.

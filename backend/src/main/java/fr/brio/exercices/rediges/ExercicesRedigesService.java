@@ -375,8 +375,11 @@ class ExercicesRedigesService {
                 e.cleCorrection(), e.echeanceEffective(), e.publie(), e.publie() && e.closA(now), e.bibliotheque());
     }
 
-    private static ExerciceRedigeEleve vueEleve(ExerciceRedige e, Copie copie, Instant now) {
+    private ExerciceRedigeEleve vueEleve(ExerciceRedige e, Copie copie, Instant now) {
+        var presentation = catalogue.presentation(e.id());
         if (copie != null) {
+            // A copy keeps the solution of its own version. The steps only exist for the current one.
+            var etapes = copie.version() == e.version() ? presentation.etapes() : null;
             var feedback = copie.retourIa();
             if (feedback != null && feedback.etat() == EtatRetourIa.en_attente
                     && RetourIaExercices.attenteExpiree(copie, now)) {
@@ -386,12 +389,14 @@ class ExercicesRedigesService {
                     copie.photo(), copie.retour(), feedback);
             return new ExerciceRedigeEleve(e.id(), copie.version(), copie.titre(), copie.enonce(), e.coursId(),
                     e.niveau(), e.matiere(), e.slug(), e.echeanceEffective(), e.closA(now), copie.corrige(),
-                    e.modeCorrection(), e.photoAutorisee(), copie.copieModele(), soumission);
+                    e.modeCorrection(), e.photoAutorisee(), copie.copieModele(), soumission,
+                    presentation.scene(), etapes);
         }
         boolean cloture = e.closA(now);
         return new ExerciceRedigeEleve(e.id(), e.version(), e.titre(), e.enonce(), e.coursId(), e.niveau(),
                 e.matiere(), e.slug(), e.echeanceEffective(), cloture, cloture ? e.corrige() : null,
-                e.modeCorrection(), e.photoAutorisee(), cloture ? e.copieModele() : null, null);
+                e.modeCorrection(), e.photoAutorisee(), cloture ? e.copieModele() : null, null,
+                presentation.scene(), cloture ? presentation.etapes() : null);
     }
 
     private static PolynomialFormula formule(String raw) {

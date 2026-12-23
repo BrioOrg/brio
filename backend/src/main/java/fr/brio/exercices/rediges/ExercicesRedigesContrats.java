@@ -33,6 +33,9 @@ final class ExercicesRedigesContrats {
             @Size(max = MAX_REPONSE_TEXTE) String copieModele,
             @Valid CleCorrection cleCorrection) {}
 
+    /** One step of a solution: what is done, then the expression it gives. */
+    record EtapeCorrige(String texte, String formule) {}
+
     enum TypeCle { traduction, liste }
 
     record CritereCorrection(
@@ -91,7 +94,9 @@ final class ExercicesRedigesContrats {
             ModeCorrection modeCorrection,
             boolean photoAutorisee,
             String copieModele,
-            CopieExerciceRedige soumission) {}
+            CopieExerciceRedige soumission,
+            String scene,
+            List<EtapeCorrige> etapesCorrige) {}
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     record ExerciceRedigeProf(

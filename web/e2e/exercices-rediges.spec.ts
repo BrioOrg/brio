@@ -29,6 +29,8 @@ test('opens the catalogue exercise and keeps the submitted copy and solution on 
 
   await expect(page).toHaveURL(/\/exercices-rediges\//, { timeout: 20_000 })
   await expect(page.getByRole('heading', { level: 1, name: CATALOGUE_TITLE })).toBeVisible()
+  await expect(page.getByRole('img', { name: /Un jardin rectangulaire/ })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: 'Navigation principale' })).toHaveCount(0)
   await expect(page.getByRole('heading', { name: RESULT, exact: true })).toHaveCount(0)
   const answer = page.getByRole('textbox', { name: 'Ta réponse' })
   await answer.focus()
@@ -37,10 +39,11 @@ test('opens the catalogue exercise and keeps the submitted copy and solution on 
   await page.getByRole('button', { name: 'Remettre ma réponse' }).click()
 
   await expect(page.getByRole('heading', { name: RESULT, exact: true })).toBeVisible()
-  await expect(page.getByText(/Le périmètre est le double/)).toBeVisible()
+  await expect(page.getByText('Bien vu !')).toBeVisible()
+  await expect(page.getByText('On réduit dans la parenthèse')).toBeVisible()
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Ta réponse', exact: true })).toBeVisible()
-  await expect(page.getByText(/Le périmètre est le double/)).toBeVisible()
+  await expect(page.getByText('On réduit dans la parenthèse')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Remettre ma réponse' })).toHaveCount(0)
 })
 

@@ -1702,6 +1702,8 @@ function writtenStudentView(exercise, submission) {
     corrige: submission || cloture ? corrige : undefined,
     copieModele: submission || cloture ? exercise.copieModele : undefined,
     soumission: submission && writtenCopyView(submission),
+    scene: exercise.scene,
+    etapesCorrige: submission || cloture ? exercise.etapes : undefined,
   }
 }
 

@@ -19,7 +19,9 @@ export function StudentShell({
     <ShellContext.Provider value={true}>
       <div className="bip-shell min-h-screen">
         <AppTopBar sections={sections} actions={<HeaderActions compact />} />
-        <div className="min-w-0 pb-20 sm:pb-8">{children}</div>
+        <div className="min-w-0 pb-20 sm:pb-8 [body:has([data-plein-ecran])_&]:pb-0">
+          {children}
+        </div>
         <BottomNav sections={sections} upcoming={upcoming} />
       </div>
     </ShellContext.Provider>

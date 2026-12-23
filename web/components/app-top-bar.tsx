@@ -23,7 +23,7 @@ type AppTopBarProps = {
 /**
  * The bar every signed-in space shares: the wordmark, the section tabs (≥ sm only; below that
  * BottomNav carries the same sections) and the account actions. Hidden while a chapter is in
- * interactive mode, which takes the whole screen (#245).
+ * interactive mode, which takes the whole screen (#245), and on a page marked `data-plein-ecran`.
  */
 export function AppTopBar({
   sections,
@@ -34,7 +34,7 @@ export function AppTopBar({
   actions,
 }: AppTopBarProps) {
   return (
-    <header className="border-b border-line bg-surface-page [body:has([data-chapitre-mode=interactif])_&]:hidden">
+    <header className="border-b border-line bg-surface-page [body:has([data-chapitre-mode=interactif])_&]:hidden [body:has([data-plein-ecran])_&]:hidden">
       <div className="bip-width flex flex-wrap items-center gap-x-3 gap-y-2 py-3 [--bip-width:76rem]">
         <BipLogo href={homeHref} label={homeLabel} />
         {espace && <span className="bip-espace font-display text-xs font-black">{espace}</span>}

@@ -8,6 +8,12 @@
     "titre": "Le périmètre du jardin",
     "enonce": "Un jardin rectangulaire a une largeur de $x$ mètres et une longueur de $x + 3$ mètres. Écris une expression de son périmètre en fonction de $x$. Donne l’expression en mètres, sans écrire l’unité dans le champ de réponse.",
     "reponseAttendue": "4x+6",
-    "corrige": "Le périmètre est le double de la somme de la longueur et de la largeur. On obtient $2(x + x + 3) = 2(2x + 3) = 4x + 6$ mètres. Les expressions $2(2x + 3)$ et $4x + 6$ donnent le même résultat."
+    "corrige": "Le périmètre est le double de la somme de la longueur et de la largeur. On obtient $2(x + x + 3) = 2(2x + 3) = 4x + 6$ mètres. Les expressions $2(2x + 3)$ et $4x + 6$ donnent le même résultat.",
+    "scene": "jardin",
+    "etapes": [
+      { "texte": "Le double de la somme de la longueur et de la largeur", "formule": "2(x + x + 3)" },
+      { "texte": "On réduit dans la parenthèse", "formule": "= 2(2x + 3)" },
+      { "texte": "On développe", "formule": "= 4x + 6" }
+    ]
   }
 ]

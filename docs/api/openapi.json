@@ -5304,6 +5304,26 @@
           },
           "soumission" : {
             "$ref" : "#/components/schemas/CopieExerciceRedige"
+          },
+          "scene" : {
+            "type" : "string"
+          },
+          "etapesCorrige" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/EtapeCorrige"
+            }
+          }
+        }
+      },
+      "EtapeCorrige" : {
+        "type" : "object",
+        "properties" : {
+          "texte" : {
+            "type" : "string"
+          },
+          "formule" : {
+            "type" : "string"
           }
         }
       },
