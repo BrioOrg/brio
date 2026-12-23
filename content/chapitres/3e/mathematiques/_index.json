@@ -1,1 +1,7 @@
-["calcul-relatifs-fractions", "theoreme-de-pythagore", "theoreme-de-thales"]
+[
+  "calcul-relatifs-fractions",
+  "theoreme-de-pythagore",
+  "nombres-premiers-decomposition",
+  "theoreme-de-thales",
+  "double-distributivite"
+]
