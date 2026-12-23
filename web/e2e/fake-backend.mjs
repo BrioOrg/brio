@@ -179,7 +179,7 @@ export const E2E_SESSION_ADMIN = 'JSESSIONID=e2e-admin'
 export const E2E_SESSION_A_REVOIR = 'JSESSIONID=e2e-a-revoir'
 
 /**
- * A student whose competence to review is `c4.geo.pythagore.reciproque`, which only an `exercises`
+ * A student whose competence to review is `c4.ogd.proportionnalite.graphique`, which only an `exercises`
  * section carries: no lesson to link, so the Accueil hides « À revoir » (#371).
  */
 export const E2E_SESSION_A_REVOIR_ORPHELIN = 'JSESSIONID=e2e-a-revoir-orphelin'
@@ -260,7 +260,8 @@ function adminBrio(req) {
 /** The competence a #371 session has to review, null for any other session. */
 function competenceARevoir(req) {
   if (cookies(req).includes(E2E_SESSION_A_REVOIR)) return 'c4.num.operations.diviser-decimal'
-  if (cookies(req).includes(E2E_SESSION_A_REVOIR_ORPHELIN)) return 'c4.geo.pythagore.reciproque'
+  if (cookies(req).includes(E2E_SESSION_A_REVOIR_ORPHELIN))
+    return 'c4.ogd.proportionnalite.graphique'
   return null
 }
 

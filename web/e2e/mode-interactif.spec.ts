@@ -3,13 +3,15 @@ import { expect, test, type Page } from '@playwright/test'
 // The interactive mode of a chapter (#245, ADR 0032). Slides of the Pythagoras chapter:
 //  1 debut · 2 intro-prose · 3 enonce-prose · 4 ex-reconnaitre-hypotenuse · 5 methode-prose
 //  6 ex-longueur-cotes · 7 ex-calcul-hypotenuse · 8 ex-etapes-demonstration
-//  9 ex-justifier-rectangle · 10 fin
+//  9 to 26: the rest of the lesson and its exercises · 27 ex-justifier-rectangle · 28 fin
 const CHAPITRE = '/3e/mathematiques/theoreme-de-pythagore'
 
 /** The slide shown, from the strip's current marker: what the student sees, not the URL. */
 async function expectDiapo(page: Page, position: number, id: string) {
   await expect(page).toHaveURL(`${CHAPITRE}?diapo=${id}`)
-  await expect(page.locator('[aria-live="polite"]')).toHaveText(`Diapo ${position} sur 10`)
+  await expect(page.locator('[aria-live="polite"][aria-atomic="true"]')).toHaveText(
+    `Diapo ${position} sur 28`
+  )
   await expect(page.locator(`[data-diapo="${id}"]`).first()).toBeVisible()
 }
 
@@ -40,16 +42,17 @@ test('the keyboard goes through the whole chapter and back', async ({ page }) =>
   await page.keyboard.press(' ')
   await expectDiapo(page, 3, 'enonce-prose')
 
-  for (let i = 0; i < 7; i++) await page.keyboard.press('ArrowRight')
-  await expectDiapo(page, 10, 'fin')
+  // 25 slides, plus one press for each step revealed by the calculation and the method.
+  for (let i = 0; i < 40; i++) await page.keyboard.press('ArrowRight')
+  await expectDiapo(page, 28, 'fin')
   await expect(page.getByRole('heading', { name: 'Fin du chapitre' })).toBeFocused()
 
   // Nothing after the end.
   await page.keyboard.press('ArrowRight')
-  await expectDiapo(page, 10, 'fin')
+  await expectDiapo(page, 28, 'fin')
 
   await page.keyboard.press('ArrowLeft')
-  await expectDiapo(page, 9, 'ex-justifier-rectangle')
+  await expectDiapo(page, 27, 'ex-justifier-rectangle')
 })
 
 test('a direct link opens its slide, even when it names a block inside a slide', async ({
@@ -165,11 +168,11 @@ test('the slides open from a drawer below the desktop breakpoint', async ({ page
 
   await page.getByRole('button', { name: 'Toutes les diapos' }).click()
   const tiroir = page.getByRole('dialog', { name: 'Diapos' })
-  await expect(tiroir.getByRole('link', { name: /Diapo 1 sur 10/ })).toHaveAttribute(
+  await expect(tiroir.getByRole('link', { name: /Diapo 1 sur 28/ })).toHaveAttribute(
     'aria-current',
     'step'
   )
-  await tiroir.getByRole('link', { name: /Diapo 7 sur 10/ }).click()
+  await tiroir.getByRole('link', { name: /Diapo 7 sur 28/ }).click()
 
   await expect(tiroir).toBeHidden()
   await expectDiapo(page, 7, 'ex-calcul-hypotenuse')

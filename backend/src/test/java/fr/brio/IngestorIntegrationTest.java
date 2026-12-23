@@ -71,11 +71,8 @@ class IngestorIntegrationTest {
         assertThat(uuidsBefore).as("First run must produce exercise UUIDs").isNotEmpty();
 
         // Mutate the title so the content_hash changes (simulates the image→figure conversion).
-        JsonNode original;
-        try (var is = getClass().getResourceAsStream(
-                "/contenu/chapitres/3e/mathematiques/theoreme-de-pythagore.json")) {
-            original = objectMapper.readTree(is);
-        }
+        JsonNode original = objectMapper.readTree(
+                CONTENT_DIR.resolve("chapitres/3e/mathematiques/theoreme-de-pythagore.json").toFile());
         ObjectNode modified = original.deepCopy();
         modified.put("title", "Titre modifié pour le test");
 

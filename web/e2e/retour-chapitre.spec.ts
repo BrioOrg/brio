@@ -4,7 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 // whatever the mode and the number of slides seen. Slides of the Pythagoras chapter:
 //  1 debut · 2 intro-prose · 3 enonce-prose · 4 ex-reconnaitre-hypotenuse (QCM, C is right)
 //  5 methode-prose · 6 ex-longueur-cotes · 7 ex-calcul-hypotenuse · 8 ex-etapes-demonstration
-//  9 ex-justifier-rectangle · 10 fin
+//  9 to 26: the rest of the lesson · 27 ex-justifier-rectangle · 28 fin
 //
 // The way in is Next's client navigation (`window.next.router.push`, which next 15.5 exposes on every
 // page "for debugging purposes"), as a click on a link would do, through pages that render without
@@ -53,7 +53,9 @@ async function chapitrePret(page: Page) {
 
 async function expectDiapo(page: Page, position: number, id: string) {
   await expect(page).toHaveURL(`${CHAPITRE}?diapo=${id}`)
-  await expect(page.locator('[aria-live="polite"]')).toHaveText(`Diapo ${position} sur 10`)
+  await expect(page.locator('[aria-live="polite"][aria-atomic="true"]')).toHaveText(
+    `Diapo ${position} sur 28`
+  )
   await expect(page.locator(`[data-diapo="${id}"]`).first()).toBeVisible()
 }
 
@@ -74,7 +76,7 @@ const longueur = (page: Page) => page.evaluate(() => window.history.length)
 
 /** Opens slide `position` from the side strip on desktop, from the drawer on a phone. */
 async function choisirDiapo(page: Page, isMobile: boolean, position: number) {
-  const nom = new RegExp(`^Diapo ${position} sur 10`)
+  const nom = new RegExp(`^Diapo ${position} sur 28`)
   if (isMobile) {
     await page.getByRole('button', { name: 'Toutes les diapos' }).click()
     const tiroir = page.getByRole('dialog', { name: 'Diapos' })
@@ -219,8 +221,8 @@ test('neither « Revoir » nor the end summary adds a history entry', async ({ p
   // The end summary lists the exercises left with no answer: one of them opens in place too.
   // Walked to the end, so the exercises on the way are seen and left with no answer: the QCM was
   // tried, so the first one listed is ex-longueur-cotes.
-  for (let i = 0; i < 20; i++) await page.keyboard.press('ArrowRight')
-  await expectDiapo(page, 10, 'fin')
+  for (let i = 0; i < 40; i++) await page.keyboard.press('ArrowRight')
+  await expectDiapo(page, 28, 'fin')
   const revenir = page.locator('[data-bilan="sans-reponse"]').getByRole('link').first()
   await revenir.click()
   await expectDiapo(page, 6, 'ex-longueur-cotes')
