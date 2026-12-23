@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 66,
-  "status": "draft",
+  "estimatedDurationMinutes": 68,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -189,13 +189,13 @@
                 "vertex": "B",
                 "from": "C",
                 "to": "A",
-                "tone": 1
+                "tone": 2
               },
               {
                 "vertex": "E",
                 "from": "D",
                 "to": "F",
-                "tone": 1
+                "tone": 2
               }
             ]
           }
@@ -205,7 +205,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Deux angles suffisent",
-          "text": "La somme des angles d'un triangle vaut 180°. Si deux angles d'un triangle sont égaux à deux angles d'un autre, les troisièmes angles sont égaux aussi. Il suffit donc de comparer **deux** angles."
+          "text": "La somme des angles d'un triangle vaut 180°. Si deux angles d'un triangle sont égaux à deux angles d'un autre, les troisièmes angles sont égaux aussi. Il suffit donc de comparer **deux** angles. Un seul angle égal, même droit, ne suffit pas."
         },
         {
           "id": "warning-ordre-lettres",
@@ -304,7 +304,7 @@
       "id": "proportionnalite",
       "title": "Des côtés proportionnels",
       "kind": "lesson",
-      "estimatedDurationMinutes": 15,
+      "estimatedDurationMinutes": 16,
       "blocks": [
         {
           "id": "def-proportion",
@@ -382,7 +382,14 @@
           "type": "callout",
           "variant": "warning",
           "title": "On multiplie, on n'ajoute pas",
-          "text": "De 5 à 7,5 on ajoute 2,5 cm. Mais KL n'est pas égal à 8 + 2,5 = 10,5 cm. Ajouter la même longueur à tous les côtés change la forme du triangle."
+          "text": "De 5 à 7,5 on ajoute 2,5 cm. Mais KL n'est pas égal à 8 + 2,5 = 10,5 cm. Ajouter la même longueur à tous les côtés change la forme du triangle, sauf s'il est équilatéral."
+        },
+        {
+          "id": "warning-trois-cotes",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Vérifie les trois côtés",
+          "text": "Range les longueurs de chaque triangle dans l'ordre croissant, puis calcule les trois quotients. Pour 4, 5, 7 et 8, 10, 14 : 8 ÷ 4 = 2 ; 10 ÷ 5 = 2 ; 14 ÷ 7 = 2, donc les triangles sont semblables. Si tu ne connais que deux côtés de chaque triangle, tu ne peux pas conclure sans information sur les angles."
         },
         {
           "id": "ex-calculer-longueur",
@@ -423,7 +430,7 @@
               "correct": true
             }
           ],
-          "explanation": "6 × 1,5 = 9, 8 × 1,5 = 12 et 11 × 1,5 = 16,5 : les longueurs sont proportionnelles. Dans le premier choix, on a ajouté 3 cm partout. Dans le deuxième, seules deux longueurs conviennent."
+          "explanation": "6 × 1,5 = 9 ; 8 × 1,5 = 12 et 11 × 1,5 = 16,5 : les longueurs sont proportionnelles. Dans le premier choix, on a ajouté 3 cm partout. Dans le deuxième, seules deux longueurs conviennent."
         },
         {
           "id": "ex-rapport",
@@ -443,7 +450,7 @@
       "id": "demontrer",
       "title": "Démontrer que des triangles sont semblables",
       "kind": "lesson",
-      "estimatedDurationMinutes": 10,
+      "estimatedDurationMinutes": 11,
       "blocks": [
         {
           "id": "intro-demontrer",
@@ -537,7 +544,7 @@
           "id": "ex-hauteur-longueur",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Dans la figure précédente, AB = 7,5 cm et BC = 12,5 cm. Les triangles ABC et HBA sont semblables : [BC] est homologue à [BA] et [AB] est homologue à [HB]. Calcule HB.",
+          "prompt": "Le triangle ABC est rectangle en A et H est le pied de la hauteur issue de A. On donne AB = 7,5 cm et BC = 12,5 cm. Les triangles ABC et HBA sont semblables : [BC] est homologue à [BA] et [AB] est homologue à [HB]. Calcule HB.",
           "competencies": ["c4.geo.triangles.semblables"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
@@ -545,6 +552,75 @@
           "tolerance": 0,
           "unit": "cm",
           "explanation": "$\\dfrac{HB}{AB} = \\dfrac{BA}{BC}$, donc $\\dfrac{HB}{7{,}5} = \\dfrac{7{,}5}{12{,}5}$ et $HB = \\dfrac{7{,}5 \\times 7{,}5}{12{,}5} = 4{,}5$ cm."
+        },
+        {
+          "id": "fig-paralleles",
+          "type": "figure",
+          "alt": "Les droites (AD) et (BC) se coupent en O. Les segments [AB], en bas, et [CD], en haut, sont horizontaux.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "O",
+                "x": 2,
+                "y": 2,
+                "label": {
+                  "placement": "left"
+                }
+              },
+              {
+                "name": "D",
+                "x": 5,
+                "y": 5,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": -1,
+                "y": 5,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "D"
+              },
+              {
+                "from": "B",
+                "to": "C"
+              },
+              {
+                "from": "A",
+                "to": "B",
+                "tone": 1
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "tone": 1
+              }
+            ]
+          }
         },
         {
           "id": "ex-justifier-paralleles",
@@ -619,7 +695,7 @@
           "answer": 15,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Le premier périmètre est 5 + 7 + 9 = 21 cm. Le rapport est 63 ÷ 21 = 3. Le plus petit côté mesure 3 × 5 = 15 cm."
+          "explanation": "Tous les côtés sont multipliés par le même nombre, donc le périmètre aussi. Le premier périmètre est 5 + 7 + 9 = 21 cm. Le rapport est 63 ÷ 21 = 3. Le plus petit côté mesure 3 × 5 = 15 cm."
         },
         {
           "id": "ex-deux-cotes-ne-suffisent-pas",
@@ -647,7 +723,7 @@
               "correct": false
             }
           ],
-          "explanation": "Deux côtés proportionnels ne fixent pas la forme : l'angle entre eux peut être différent. Si BC et EF sont aussi dans le rapport 2, ils sont semblables. Sinon, ils ne le sont pas."
+          "explanation": "Deux côtés proportionnels ne fixent pas la forme : l'angle entre eux peut être différent. On ne peut donc pas affirmer qu'ils sont semblables. Mais ce n'est pas impossible : si EF est aussi le double de BC, les trois longueurs sont proportionnelles et les triangles sont semblables."
         },
         {
           "id": "ex-voile",
@@ -683,8 +759,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 7,
-          "statement": "Dans le triangle ABC, l'angle en A mesure 50° et l'angle en B mesure 60°. Dans le triangle DEF, l'angle en D mesure 70° et l'angle en E mesure 50°. On donne AB = 8 cm, AC = 7,4 cm et ED = 12 cm. 1) Démontre que les triangles sont semblables. 2) Calcule EF.",
-          "solution": "1) L'angle en C mesure 180 − 50 − 60 = 70°. L'angle en F mesure 180 − 70 − 50 = 60°. Les angles sont deux à deux égaux : les triangles sont semblables. A correspond à E, B à F et C à D. 2) [AC] est homologue à [ED] et [AB] à [EF]. Donc EF = (8 × 12) ÷ 7,4 ≈ 13 cm."
+          "statement": "Dans le triangle ABC, l'angle en A mesure 50° et l'angle en B mesure 60°. Dans le triangle DEF, l'angle en D mesure 70° et l'angle en E mesure 50°. On donne AB = 8 cm, AC ≈ 7,4 cm et ED = 12 cm. 1) Démontre que les triangles sont semblables. 2) Calcule EF, arrondi au centimètre.",
+          "solution": "1) L'angle en C mesure 180 − 50 − 60 = 70°. L'angle en F mesure 180 − 70 − 50 = 60°. Les angles sont deux à deux égaux : les triangles sont semblables. A correspond à E, B à F et C à D. 2) [AC] est homologue à [ED] et [AB] à [EF]. Donc EF ≈ (8 × 12) ÷ 7,4 ≈ 13 cm."
         }
       ]
     }

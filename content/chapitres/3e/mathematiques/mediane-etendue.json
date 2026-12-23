@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 73,
-  "status": "draft",
+  "estimatedDurationMinutes": 75,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -162,7 +162,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Médiane",
-          "text": "On **range** les valeurs dans l'ordre croissant. La **médiane** partage la série en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, et au moins la moitié lui sont supérieures ou égales."
+          "text": "On **range** les valeurs dans l'ordre croissant. La **médiane** est la valeur centrale de la série : au moins la moitié des valeurs lui sont inférieures ou égales, et au moins la moitié lui sont supérieures ou égales."
         },
         {
           "id": "methode-mediane",
@@ -173,10 +173,13 @@
               "text": "Ranger toutes les valeurs dans l'ordre croissant, en répétant celles qui se répètent."
             },
             {
-              "text": "Si l'effectif est impair, la médiane est la valeur du milieu. Pour 7 valeurs, c'est la 4e."
+              "text": "Si l'effectif est impair, la médiane est la valeur du milieu. Pour 9 valeurs, c'est la 5e."
             },
             {
-              "text": "Si l'effectif est pair, il y a deux valeurs centrales : on prend leur moyenne. Pour 6 valeurs, on utilise la 3e et la 4e."
+              "text": "Si l'effectif est pair, il y a deux valeurs centrales : on prend leur moyenne. Pour 8 valeurs, on utilise la 4e et la 5e."
+            },
+            {
+              "text": "Avec un tableau d'effectifs, additionner les effectifs jusqu'à atteindre la position cherchée. Pour les 20 matchs de Lina : 3, puis 9, puis 14. La 10e et la 11e valeur sont 2, donc la médiane est 2 buts."
             }
           ]
         },
@@ -261,11 +264,11 @@
             },
             {
               "id": "choix-moyenne",
-              "text": "Si tous avaient mis le même temps, ce serait 52 minutes",
+              "text": "En divisant le total des temps par le nombre de coureurs, on trouve forcément 52 minutes",
               "correct": false
             }
           ],
-          "explanation": "La médiane partage la série en deux. Elle ne dit pas combien de coureurs ont mis exactement ce temps. La dernière phrase décrit la moyenne."
+          "explanation": "Au moins la moitié des temps sont inférieurs ou égaux à la médiane. Elle ne dit pas combien de coureurs ont mis exactement ce temps. La dernière phrase décrit la moyenne, qui peut être différente de la médiane."
         },
         {
           "id": "ex-etendue-inconnue",
@@ -285,7 +288,7 @@
       "id": "representer",
       "title": "Organiser, représenter, critiquer",
       "kind": "lesson",
-      "estimatedDurationMinutes": 17,
+      "estimatedDurationMinutes": 19,
       "blocks": [
         {
           "id": "intro-representer",
@@ -303,7 +306,7 @@
               "data": [
                 {
                   "label": "0 livre",
-                  "value": 2
+                  "value": 7
                 },
                 {
                   "label": "1 livre",
@@ -311,20 +314,20 @@
                 },
                 {
                   "label": "2 livres",
-                  "value": 6
-                },
-                {
-                  "label": "3 livres",
                   "value": 4
                 },
                 {
+                  "label": "3 livres",
+                  "value": 2
+                },
+                {
                   "label": "4 livres",
-                  "value": 3
+                  "value": 2
                 }
               ]
             }
           ],
-          "alt": "Diagramme en barres. 0 livre : 2 élèves, 1 livre : 5, 2 livres : 6, 3 livres : 4, 4 livres : 3.",
+          "alt": "Diagramme en barres. 0 livre : 7 élèves, 1 livre : 5, 2 livres : 4, 3 livres : 2, 4 livres : 2.",
           "xLabel": "Nombre de livres",
           "yLabel": "Nombre d'élèves",
           "yStep": 1
@@ -337,21 +340,58 @@
           "competencies": ["c4.ogd.statistiques.lire"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 41,
+          "answer": 27,
           "tolerance": 0,
-          "explanation": "1 × 5 + 2 × 6 + 3 × 4 + 4 × 3 = 5 + 12 + 12 + 12 = 41 livres. Additionner les hauteurs des barres donne le nombre d'élèves, pas de livres."
+          "explanation": "1 × 5 + 2 × 4 + 3 × 2 + 4 × 2 = 5 + 8 + 6 + 8 = 27 livres. Additionner les hauteurs des barres donne le nombre d'élèves, pas de livres."
+        },
+        {
+          "id": "chart-livres-mediane",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Livres lus par 20 élèves",
+          "series": [
+            {
+              "label": "Effectif",
+              "data": [
+                {
+                  "label": "0 livre",
+                  "value": 7
+                },
+                {
+                  "label": "1 livre",
+                  "value": 5
+                },
+                {
+                  "label": "2 livres",
+                  "value": 4
+                },
+                {
+                  "label": "3 livres",
+                  "value": 2
+                },
+                {
+                  "label": "4 livres",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. 0 livre : 7 élèves, 1 livre : 5, 2 livres : 4, 3 livres : 2, 4 livres : 2.",
+          "xLabel": "Nombre de livres",
+          "yLabel": "Nombre d'élèves",
+          "yStep": 1
         },
         {
           "id": "ex-mediane-diagramme",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Toujours d'après le diagramme des livres lus, quelle est la médiane de la série ?",
+          "prompt": "D'après ce diagramme, quelle est la médiane du nombre de livres lus ?",
           "competencies": ["c4.ogd.statistiques.mediane", "c4.ogd.statistiques.lire"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 2,
+          "answer": 1,
           "tolerance": 0,
-          "explanation": "Avec 20 valeurs, on cherche la 10e et la 11e. Il y a 2 élèves à 0 et 5 à 1, soit 7 élèves. Les 6 suivants, du 8e au 13e, ont lu 2 livres. La médiane est 2."
+          "explanation": "Avec 20 valeurs, on cherche la 10e et la 11e. 7 élèves n'ont lu aucun livre. Les 5 suivants, du 8e au 12e, ont lu 1 livre. La médiane est 1. Ce n'est ni le milieu des étiquettes, ni la barre la plus haute."
         },
         {
           "id": "warning-axe",
@@ -372,7 +412,7 @@
           "choices": [
             {
               "id": "choix-faux",
-              "text": "Les pourcentages dépassent 90, donc ils sont faux",
+              "text": "L'axe devrait s'arrêter à 93 %, pas commencer à 90 %",
               "correct": false
             },
             {
@@ -386,7 +426,14 @@
               "correct": true
             }
           ],
-          "explanation": "Au-dessus de 90, les barres mesurent 1 et 3 : le dessin suggère un rapport de 3. Les valeurs réelles, 91 et 93, sont très proches."
+          "explanation": "Au-dessus de 90, les barres mesurent 1 et 3 : le dessin suggère un rapport de 3. Les valeurs réelles, 91 et 93, sont très proches. C'est le début de l'axe qui trompe, pas sa fin."
+        },
+        {
+          "id": "tip-choisir",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Choisir un diagramme",
+          "text": "Des barres comparent des effectifs. Une courbe montre une évolution dans le temps. Un diagramme circulaire montre les parts d'un tout : le disque entier (360°) représente l'effectif total, et l'angle d'un secteur est proportionnel à son effectif. Pour 5 élèves sur 20, l'angle est 5 × 360 ÷ 20 = 90°."
         },
         {
           "id": "ex-choisir-diagramme",
@@ -409,7 +456,7 @@
               "correct": false
             },
             {
-              "id": "choix-nuage",
+              "id": "choix-droite",
               "text": "Une droite graduée",
               "correct": false
             }
@@ -438,20 +485,10 @@
       "estimatedDurationMinutes": 22,
       "blocks": [
         {
-          "id": "table-coureurs",
-          "type": "table",
-          "headers": ["Nageur", "Moyenne", "Médiane", "Étendue"],
-          "rows": [
-            ["Inès", "62 s", "61 s", "4 s"],
-            ["Hugo", "62 s", "62 s", "15 s"]
-          ],
-          "caption": "Temps de deux nageurs sur 100 m, pour 10 courses chacun."
-        },
-        {
           "id": "ex-comparer-series",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "D'après ce tableau, quel nageur est le plus régulier ?",
+          "prompt": "Inès et Hugo ont nagé 10 fois un 100 m, avec la même moyenne : 62 s. L'étendue des temps d'Inès est 4 s, celle des temps de Hugo est 15 s. Quel nageur est le plus régulier ?",
           "competencies": ["c4.ogd.statistiques.etendue", "c4.ogd.statistiques.lire"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -479,19 +516,19 @@
           "id": "ex-tableau-manquant",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "On a interrogé 50 personnes sur leur nombre d'enfants : 12 n'en ont aucun, 14 en ont un, 15 en ont deux et les autres en ont trois. Combien de personnes ont trois enfants ?",
+          "prompt": "On a interrogé 50 personnes sur leur nombre d'enfants : 13 n'en ont aucun, 16 en ont un, 14 en ont deux et les autres en ont trois. Combien de personnes ont trois enfants ?",
           "competencies": ["c4.ogd.statistiques.recueillir"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
-          "answer": 9,
+          "answer": 7,
           "tolerance": 0,
-          "explanation": "50 − (12 + 14 + 15) = 50 − 41 = 9."
+          "explanation": "50 − (13 + 16 + 14) = 50 − 43 = 7."
         },
         {
           "id": "ex-moyenne-enfants",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Avec les données de l'exercice précédent, calcule le nombre moyen d'enfants par personne.",
+          "prompt": "On a interrogé 50 personnes : 12 n'ont aucun enfant, 14 en ont un, 15 en ont deux et 9 en ont trois. Calcule le nombre moyen d'enfants par personne.",
           "competencies": ["c4.ogd.statistiques.moyenne"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -525,10 +562,10 @@
               "correct": false
             }
           ],
-          "explanation": "La somme augmente de 270, donc la moyenne augmente de 270 ÷ 9 = 30. L'ordre des valeurs ne change pas et la 5e reste la même : la médiane vaut toujours 19."
+          "explanation": "La somme augmente de 270, donc la moyenne augmente de 270 ÷ 9 = 30. L'ordre des valeurs ne change pas et la 5e reste la même : la médiane vaut toujours 19. La médiane dépend de la position des valeurs, pas de la taille de la plus grande."
         },
         {
-          "id": "ex-etendue-diagramme",
+          "id": "ex-etendue-pluie",
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Une station météo relève chaque mois la hauteur de pluie, en mm : 48 ; 39 ; 52 ; 61 ; 70 ; 35. Un septième mois rend l'étendue égale à 50 mm. Il est plus pluvieux que tous les autres. Quelle hauteur a-t-on relevée ce mois-là ?",

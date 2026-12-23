@@ -25,14 +25,14 @@ prérequis de la dernière colonne.
 | 3 | `nombres-premiers-decomposition` | Nombres premiers et fractions irréductibles | `num.arithmetique.decomposition`, `num.fractions.irreductible` | 1 | ✅ |
 | 4 | `theoreme-de-thales` | Le théorème de Thalès et sa réciproque | `geo.thales.calculer`, `geo.thales.reciproque` | 1 | ✅ |
 | 5 | `double-distributivite` | Calcul littéral : réduire et développer | `num.litteral.produire`, `num.litteral.substituer`, `num.litteral.reduire`, `num.litteral.developper` | 1 | ✅ |
-| 6 | `mediane-etendue` | Statistiques : moyenne, médiane, étendue | `ogd.statistiques.recueillir`, `ogd.statistiques.lire`, `ogd.statistiques.moyenne`, `ogd.statistiques.mediane`, `ogd.statistiques.etendue` | | 📝 |
-| 7 | `puissances-notation-scientifique` | Puissances et notation scientifique | `num.puissances.exposants`, `num.puissances.dix`, `num.puissances.ecriture-scientifique`, `num.calcul.instrumente` | 1 | 📝 |
-| 8 | `triangles-semblables` | Les triangles semblables | `geo.triangles.semblables` | 4 | 📝 |
-| 9 | `equations-premier-degre` | Équations du premier degré et problèmes | `num.equations.premier-degre`, `num.equations.mettre-en-equation` | 5 | 📝 |
-| 10 | `notion-de-fonction` | La notion de fonction | `ogd.fonctions.notion`, `ogd.fonctions.representations` | 5 | 📝 |
-| 11 | `trigonometrie` | Cosinus, sinus, tangente | `geo.trigonometrie.rapports`, `geo.trigonometrie.calculer-longueur`, `geo.trigonometrie.calculer-angle` | 2, 8 | 🔲 |
-| 12 | `factoriser-demontrer` | Factoriser et démontrer | `num.litteral.factoriser`, `num.litteral.demontrer` | 5 | 🔲 |
-| 13 | `evolutions-ratios` | Pourcentages d'évolution et ratios | `ogd.proportionnalite.quatrieme`, `ogd.proportionnalite.pourcentages`, `ogd.proportionnalite.ratio` | 1 | 🔲 |
+| 6 | `mediane-etendue` | Statistiques : moyenne, médiane, étendue | `ogd.statistiques.recueillir`, `ogd.statistiques.lire`, `ogd.statistiques.moyenne`, `ogd.statistiques.mediane`, `ogd.statistiques.etendue` | | ✅ |
+| 7 | `puissances-notation-scientifique` | Puissances et notation scientifique | `num.puissances.exposants`, `num.puissances.dix`, `num.puissances.ecriture-scientifique`, `num.calcul.instrumente` | 1 | ✅ |
+| 8 | `triangles-semblables` | Les triangles semblables | `geo.triangles.semblables` | 4 | ✅ |
+| 9 | `equations-premier-degre` | Équations du premier degré et problèmes | `num.equations.premier-degre`, `num.equations.mettre-en-equation` | 5 | ✅ |
+| 10 | `notion-de-fonction` | La notion de fonction | `ogd.fonctions.notion`, `ogd.fonctions.representations` | 5 | ✅ |
+| 11 | `trigonometrie` | Cosinus, sinus, tangente | `geo.trigonometrie.rapports`, `geo.trigonometrie.calculer-longueur`, `geo.trigonometrie.calculer-angle` | 2, 8 | 📝 |
+| 12 | `factoriser-demontrer` | Factoriser et démontrer | `num.litteral.factoriser`, `num.litteral.demontrer` | 5 | 📝 |
+| 13 | `evolutions-ratios` | Pourcentages d'évolution et ratios | `ogd.proportionnalite.quatrieme`, `ogd.proportionnalite.pourcentages`, `ogd.proportionnalite.ratio` | 1 | 📝 |
 | 14 | `homothetie-agrandissement` | Homothétie, agrandissement, réduction | `geo.transformations.homothetie`, `gm.agrandissement.effets` | 4, 7 | 🔲 |
 | 15 | `fonctions-lineaires-affines` | Fonctions linéaires et affines | `ogd.fonctions.lineaires-affines`, `ogd.fonctions.modeliser`, `ogd.proportionnalite.reconnaitre`, `ogd.proportionnalite.graphique` | 9, 10, 13 | 🔲 |
 | 16 | `probabilites-deux-epreuves` | Probabilités : une et deux épreuves | `ogd.probabilites.proprietes`, `ogd.probabilites.calculer`, `ogd.probabilites.frequences` | 3 | 🔲 |

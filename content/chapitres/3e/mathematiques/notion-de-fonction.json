@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 60,
-  "status": "draft",
+  "estimatedDurationMinutes": 63,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -73,7 +73,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Image et antécédent",
-          "text": "Si $f(5) = 22$, alors 22 est **l'image** de 5 par $f$, et 5 est **un antécédent** de 22 par $f$. Un nombre a une seule image, mais il peut avoir plusieurs antécédents, un seul ou aucun."
+          "text": "Si $f(5) = 22$, alors 22 est **l'image** de 5 par $f$, et 5 est **un antécédent** de 22 par $f$. Un nombre de cet ensemble a une seule image, mais il peut avoir plusieurs antécédents, un seul ou aucun."
         },
         {
           "id": "warning-notation",
@@ -179,7 +179,7 @@
       "id": "formule-tableau",
       "title": "Avec une formule ou un tableau",
       "kind": "lesson",
-      "estimatedDurationMinutes": 13,
+      "estimatedDurationMinutes": 14,
       "blocks": [
         {
           "id": "exemple-image",
@@ -187,6 +187,13 @@
           "variant": "example",
           "title": "Calculer une image",
           "text": "Pour $f(x) = x^2 - 3$, l'image de $-4$ est $f(-4) = (-4)^2 - 3 = 16 - 3 = 13$. On remplace $x$ par $-4$, avec des parenthèses."
+        },
+        {
+          "id": "warning-moins-carre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "−x² n'est pas (−x)²",
+          "text": "Dans −x², on calcule d'abord le carré, puis on prend l'opposé. Pour x = −5 : −(−5)² = −25, et non 25."
         },
         {
           "id": "intro-antecedent",
@@ -197,7 +204,7 @@
           "id": "calcul-antecedent",
           "type": "calcul",
           "mode": "equation",
-          "title": "Chercher l'antécédent de $11$ par $g(x) = -2x + 5$",
+          "title": "Chercher l'antécédent de $11$ par la fonction $g$, avec $g(x) = -2x + 5$",
           "lines": [
             {
               "latex": "-2x + 5 = 11"
@@ -255,19 +262,19 @@
           "id": "ex-tableau-image",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "D'après ce tableau, quelle est l'image de 0 par la fonction k ?",
+          "prompt": "Une fonction k vérifie k(−3) = 5 ; k(−1) = 2 ; k(0) = −1 ; k(2) = 5 et k(4) = 0. Quelle est l'image de 0 par k ?",
           "competencies": ["c4.ogd.fonctions.representations", "c4.ogd.fonctions.notion"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 1,
           "answer": -1,
           "tolerance": 0,
-          "explanation": "On cherche 0 sur la **première** ligne : son image est −1. Le 0 de la seconde ligne est l'image de 4."
+          "explanation": "k(0) = −1, donc l'image de 0 est −1. Dans un tableau, on cherche 0 sur la **première** ligne. L'autre 0 est l'image de 4."
         },
         {
           "id": "ex-tableau-antecedents",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "D'après le tableau de la fonction k, quels sont les antécédents de 5 que l'on peut lire ?",
+          "prompt": "Dans le tableau de valeurs d'une fonction k, la première ligne est : −3 ; −1 ; 0 ; 2 ; 4 et la seconde : 5 ; 2 ; −1 ; 5 ; 0. Quels antécédents de 5 peut-on lire ?",
           "competencies": ["c4.ogd.fonctions.representations", "c4.ogd.fonctions.notion"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -297,7 +304,7 @@
       "id": "courbe",
       "title": "Avec une courbe",
       "kind": "lesson",
-      "estimatedDurationMinutes": 11,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "def-courbe",
@@ -360,6 +367,9 @@
             },
             {
               "text": "**Des antécédents** : partir de la valeur sur l'axe vertical, tracer une horizontale, repérer **tous** les points de la courbe, puis lire leurs abscisses."
+            },
+            {
+              "text": "**Un maximum** : repérer le point le plus haut. Son ordonnée est la valeur maximale, son abscisse dit où elle est atteinte."
             }
           ]
         },
@@ -417,6 +427,39 @@
           "explanation": "À partir de 1 sur l'axe horizontal, on monte jusqu'à la courbe : on lit 15 m sur l'axe vertical."
         },
         {
+          "id": "fig-ballon-instants",
+          "type": "figure",
+          "alt": "Courbe de la hauteur d'un ballon en fonction du temps, de 0 à 4 secondes. La courbe part de 0, monte jusqu'à un point le plus haut à 2 secondes, puis redescend à 0 à 4 secondes. L'axe vertical est gradué de 5 en 5 mètres.",
+          "caption": "Hauteur d'un ballon, en mètres, en fonction du temps, en secondes.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 0.5,
+                "labelEvery": 1,
+                "title": "Temps (s)"
+              },
+              "y": {
+                "from": 0,
+                "to": 25,
+                "step": 5,
+                "labelEvery": 5,
+                "title": "Hauteur (m)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "20x − 5x²",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
           "id": "ex-lire-antecedents",
           "type": "exercise",
           "exerciseType": "multiple-choice",
@@ -442,7 +485,40 @@
               "correct": true
             }
           ],
-          "explanation": "L'horizontale à 15 m coupe la courbe en deux points, d'abscisses 1 et 3 : à la montée, puis à la descente."
+          "explanation": "L'horizontale à 15 m coupe la courbe en deux points, d'abscisses 1 et 3 : à la montée, puis à la descente. 20 est la hauteur maximale, en mètres, pas un instant : l'axe du temps s'arrête à 4 s."
+        },
+        {
+          "id": "fig-ballon-maximum",
+          "type": "figure",
+          "alt": "Courbe de la hauteur d'un ballon en fonction du temps, de 0 à 4 secondes. La courbe part de 0, monte jusqu'à un point le plus haut à 2 secondes, puis redescend à 0 à 4 secondes. L'axe vertical est gradué de 5 en 5 mètres.",
+          "caption": "Hauteur d'un ballon, en mètres, en fonction du temps, en secondes.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 0.5,
+                "labelEvery": 1,
+                "title": "Temps (s)"
+              },
+              "y": {
+                "from": 0,
+                "to": 25,
+                "step": 5,
+                "labelEvery": 5,
+                "title": "Hauteur (m)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "20x − 5x²",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
         },
         {
           "id": "ex-lire-maximum",
@@ -494,15 +570,10 @@
           "explanation": "f(3) = 9 − 6 = 3, donc (3 ; 3) est sur la courbe et (3 ; 9) n'y est pas. f(−1) = 1 + 2 = 3, donc (−1 ; −1) n'y est pas."
         },
         {
-          "id": "intro-enclos",
-          "type": "prose",
-          "text": "Avec 20 m de grillage, on entoure un enclos rectangulaire. On note x sa largeur, en mètres, et A(x) son aire, en m²."
-        },
-        {
           "id": "ex-enclos-formule",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Quelle est l'expression de A(x) ?",
+          "prompt": "Avec 20 m de grillage, on entoure un enclos rectangulaire de largeur x, en mètres. Quelle est l'expression de son aire A(x), en m² ?",
           "competencies": ["c4.ogd.fonctions.representations"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 3,
@@ -530,14 +601,14 @@
           "id": "ex-enclos-image",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Avec la fonction A de l'exercice précédent, calcule A(3).",
-          "competencies": ["c4.ogd.fonctions.notion", "c4.ogd.fonctions.representations"],
+          "prompt": "L'aire d'un enclos de largeur x mètres, en m², est A(x) = x(12 − x). Calcule A(4).",
+          "competencies": ["c4.ogd.fonctions.notion"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
-          "answer": 21,
+          "answer": 32,
           "tolerance": 0,
           "unit": "m²",
-          "explanation": "A(3) = 3 × (10 − 3) = 3 × 7 = 21. Un enclos de 3 m de large a une aire de 21 m²."
+          "explanation": "A(4) = 4 × (12 − 4) = 4 × 8 = 32. Un enclos de 4 m de large a une aire de 32 m²."
         },
         {
           "id": "ex-completer-tableau",
@@ -556,7 +627,7 @@
           "id": "ex-antecedent-commun",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "On donne f(x) = 4x + 1 et g(x) = x + 13. Quel nombre a la même image par f et par g ?",
+          "prompt": "On considère les fonctions f : x ⟼ 4x + 1 et g : x ⟼ x + 13. Quel nombre a la même image par f et par g ?",
           "competencies": ["c4.ogd.fonctions.notion"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 3,
@@ -590,7 +661,7 @@
               "correct": false
             }
           ],
-          "explanation": "Un carré est toujours positif ou nul, donc x² + 1 est toujours supérieur ou égal à 1. Il ne vaut jamais 0. L'image de 0 est 1, mais ce n'est pas la question."
+          "explanation": "Un carré est toujours positif ou nul, donc x² + 1 est toujours supérieur ou égal à 1. Il ne vaut jamais 0. L'image de 0 est 1, mais ce n'est pas la question. f(1) = 2 et f(−1) = 2 : ni 1 ni −1 n'est un antécédent de 0."
         },
         {
           "id": "ex-rediger-fonction",

@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 71,
-  "status": "draft",
+  "estimatedDurationMinutes": 74,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -70,7 +70,7 @@
       "id": "resoudre",
       "title": "Résoudre une équation",
       "kind": "lesson",
-      "estimatedDurationMinutes": 14,
+      "estimatedDurationMinutes": 15,
       "blocks": [
         {
           "id": "def-regles",
@@ -134,13 +134,13 @@
           "id": "ex-deux-membres",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Résous l'équation 7x + 2 = 3x + 22.",
+          "prompt": "Résous l'équation 7x + 2 = 3x + 30.",
           "competencies": ["c4.num.equations.premier-degre"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 3,
-          "answer": 5,
+          "answer": 7,
           "tolerance": 0,
-          "explanation": "On soustrait 3x : 4x + 2 = 22. On soustrait 2 : 4x = 20, donc x = 5. Vérification : 37 = 37."
+          "explanation": "On soustrait 3x : 4x + 2 = 30. On soustrait 2 : 4x = 28, donc x = 7. Vérification : 7 × 7 + 2 = 51 et 3 × 7 + 30 = 51."
         },
         {
           "id": "ex-solution-negative",
@@ -153,6 +153,13 @@
           "answer": -4,
           "tolerance": 0,
           "explanation": "On soustrait 5x : −3x + 9 = 21. Puis −3x = 12 et x = 12 ÷ (−3) = −4. Vérification : 2 × (−4) + 9 = 1 et 5 × (−4) + 21 = 1."
+        },
+        {
+          "id": "warning-melanger",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne mélange pas les nombres et les x",
+          "text": "Dans 5 + 3x = 11, on ne peut pas écrire 8x = 11 : 5 est un nombre, 3x est un terme en x. On soustrait 5 : 3x = 6, donc x = 2."
         },
         {
           "id": "ex-trouver-erreur",
@@ -180,7 +187,7 @@
               "correct": false
             }
           ],
-          "explanation": "8 est un nombre et −2x est un terme en x : on ne peut pas les réduire. On soustrait 8 : −2x = 6, donc x = −3."
+          "explanation": "8 est un nombre et −2x est un terme en x : on ne peut pas les réduire. On soustrait 8 : −2x = 6, donc x = −3. Ajouter 2 ne supprime pas −2x, car 2 multiplie x. Diviser par 8 n'isole pas x non plus."
         }
       ]
     },
@@ -188,7 +195,7 @@
       "id": "parentheses-fractions",
       "title": "Parenthèses et fractions",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "methode-generale",
@@ -238,7 +245,7 @@
               "op": "\\div 2"
             }
           ],
-          "conclusion": "La solution est $5{,}5$."
+          "conclusion": "La solution est $5{,}5$. Vérification : 3 × 3,5 = 10,5 et 5,5 + 5 = 10,5."
         },
         {
           "id": "calcul-fraction",
@@ -294,6 +301,13 @@
           "explanation": "On ajoute 1 : x ÷ 4 = 6. On multiplie par 4 : x = 24. Vérification : 24 ÷ 4 − 1 = 5."
         },
         {
+          "id": "exemple-aucune",
+          "type": "callout",
+          "variant": "example",
+          "title": "Aucune solution",
+          "text": "Parfois les x disparaissent. L'équation x + 1 = x + 4 donne 1 = 4, ce qui est toujours faux : elle n'a pas de solution."
+        },
+        {
           "id": "ex-sans-solution",
           "type": "exercise",
           "exerciseType": "multiple-choice",
@@ -319,7 +333,7 @@
               "correct": false
             }
           ],
-          "explanation": "En soustrayant 2x, on obtient 3 = 7, ce qui est toujours faux. Aucun nombre ne convient. Zéro n'est pas solution : il donnerait 3 = 7."
+          "explanation": "En soustrayant 2x, on obtient 3 = 7, ce qui est toujours faux. Aucun nombre ne convient. Zéro n'est pas solution : il donnerait 3 = 7. 4 est l'écart entre 7 et 3, pas une solution : pour x = 4, on trouve 11 et 15."
         }
       ]
     },
@@ -327,7 +341,7 @@
       "id": "mettre-en-equation",
       "title": "Mettre un problème en équation",
       "kind": "lesson",
-      "estimatedDurationMinutes": 13,
+      "estimatedDurationMinutes": 14,
       "blocks": [
         {
           "id": "methode-probleme",
@@ -385,6 +399,13 @@
           "text": "Une équation peut donner x = 3,5 alors que x est un nombre d'élèves, ou une longueur négative. Relis la question avant de conclure : on demande peut-être 2x et non x."
         },
         {
+          "id": "warning-double",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le double de quoi ?",
+          "text": "Le double de x + 5 s'écrit 2(x + 5), et non 2x + 5 : on double toute la somme. Et si le temps passe, tous les âges augmentent."
+        },
+        {
           "id": "ex-traduire-ages",
           "type": "exercise",
           "exerciseType": "multiple-choice",
@@ -416,7 +437,7 @@
           "id": "ex-ages-resoudre",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Résous le problème précédent : dans combien d'années le père aura-t-il le double de l'âge de Karim ?",
+          "prompt": "Karim a 12 ans et son père a 40 ans. Dans combien d'années le père aura-t-il le double de l'âge de Karim ?",
           "competencies": ["c4.num.equations.mettre-en-equation", "c4.num.equations.premier-degre"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,

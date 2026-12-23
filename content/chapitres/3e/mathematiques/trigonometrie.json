@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "id": "trigonometrie",
+  "title": "Cosinus, sinus, tangente",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 74,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre côté adjacent, côté opposé et hypoténuse ;",
+            "écrire le cosinus, le sinus et la tangente d'un angle aigu ;",
+            "calculer une longueur ou un angle dans un triangle rectangle."
+          ]
+        },
+        {
+          "id": "auto-hypotenuse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle KLM est rectangle en L. Quelle est son hypoténuse ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-kl",
+              "text": "[KL]",
+              "correct": false
+            },
+            {
+              "id": "choix-km",
+              "text": "[KM]",
+              "correct": true
+            },
+            {
+              "id": "choix-lm",
+              "text": "[LM]",
+              "correct": false
+            }
+          ],
+          "explanation": "L'hypoténuse est le côté opposé à l'angle droit. L'angle droit est en L, donc c'est [KM]."
+        },
+        {
+          "id": "auto-produit-croix",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Trouve le nombre x tel que x/12 = 0,25.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 3,
+          "tolerance": 0,
+          "explanation": "On multiplie par 12 : x = 12 × 0,25 = 3."
+        }
+      ]
+    },
+    {
+      "id": "vocabulaire",
+      "title": "Le vocabulaire et les trois rapports",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-rampe",
+          "type": "prose",
+          "text": "Tous les triangles rectangles qui ont un angle aigu de 30° sont semblables : ils ont la même forme. Le quotient de deux de leurs côtés est donc toujours le même, quelle que soit la taille du triangle. Ces quotients portent un nom."
+        },
+        {
+          "id": "def-cotes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Côté opposé, côté adjacent",
+          "text": "Dans un triangle rectangle, on choisit un angle **aigu**. Le côté **opposé** est en face de cet angle. Le côté **adjacent** est le côté de cet angle qui n'est pas l'hypoténuse."
+        },
+        {
+          "id": "fig-vocabulaire",
+          "type": "figure",
+          "alt": "Triangle ABC rectangle en B, avec A à gauche, B à droite et C au-dessus de B. L'angle aigu en A est codé. [AB] est le côté adjacent, [BC] le côté opposé et [AC] l'hypoténuse.",
+          "caption": "Pour l'angle en A : [AB] est adjacent, [BC] est opposé, [AC] est l'hypoténuse.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 8,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 8,
+                "y": 6,
+                "label": {
+                  "placement": "above-right"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "tone": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "tone": 2
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "tone": 3
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "B",
+                "from": "A",
+                "to": "C",
+                "right": true
+              },
+              {
+                "vertex": "A",
+                "from": "B",
+                "to": "C"
+              }
+            ],
+            "labels": [
+              {
+                "text": "adjacent",
+                "x": 4,
+                "y": -0.7,
+                "tone": 1
+              },
+              {
+                "text": "opposé",
+                "x": 9.4,
+                "y": 3,
+                "tone": 2
+              },
+              {
+                "text": "hypoténuse",
+                "x": 2.6,
+                "y": 3.6,
+                "tone": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "def-rapports",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Cosinus, sinus, tangente",
+          "text": "Pour un angle aigu d'un triangle rectangle : $\\cos = \\dfrac{\\tone{1}{\\text{adjacent}}}{\\tone{3}{\\text{hypoténuse}}}$, $\\sin = \\dfrac{\\tone{2}{\\text{opposé}}}{\\tone{3}{\\text{hypoténuse}}}$ et $\\tan = \\dfrac{\\tone{2}{\\text{opposé}}}{\\tone{1}{\\text{adjacent}}}$."
+        },
+        {
+          "id": "tip-cah-soh-toa",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un moyen de s'en souvenir",
+          "text": "**CAH SOH TOA** : Cosinus = Adjacent sur Hypoténuse ; Sinus = Opposé sur Hypoténuse ; Tangente = Opposé sur Adjacent."
+        },
+        {
+          "id": "warning-change-angle",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les noms dépendent de l'angle",
+          "text": "Si on choisit l'autre angle aigu, le côté opposé et le côté adjacent **échangent** leurs rôles. Seule l'hypoténuse ne change pas. Comme elle est le plus long côté, le cosinus et le sinus d'un angle aigu sont toujours compris entre 0 et 1."
+        },
+        {
+          "id": "ex-cote-oppose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle RST est rectangle en R. Quel est le côté opposé à l'angle en T ?",
+          "competencies": ["c4.geo.trigonometrie.rapports"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rs",
+              "text": "[RS]",
+              "correct": true
+            },
+            {
+              "id": "choix-rt",
+              "text": "[RT]",
+              "correct": false
+            },
+            {
+              "id": "choix-st",
+              "text": "[ST]",
+              "correct": false
+            }
+          ],
+          "explanation": "Le côté en face de T joint les deux autres sommets : c'est [RS]. [RT] est adjacent à l'angle en T, et [ST] est l'hypoténuse."
+        },
+        {
+          "id": "ex-ecrire-cosinus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle DEF est rectangle en E. À quoi est égal le cosinus de l'angle en F ?",
+          "competencies": ["c4.geo.trigonometrie.rapports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-de-df",
+              "text": "$\\dfrac{DE}{DF}$",
+              "correct": false
+            },
+            {
+              "id": "choix-de-ef",
+              "text": "$\\dfrac{DE}{EF}$",
+              "correct": false
+            },
+            {
+              "id": "choix-ef-df",
+              "text": "$\\dfrac{EF}{DF}$",
+              "correct": true
+            }
+          ],
+          "explanation": "L'hypoténuse est [DF] et le côté adjacent à l'angle en F est [EF]. Le premier quotient est le sinus de cet angle, le deuxième est sa tangente."
+        },
+        {
+          "id": "ex-tangente-valeur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle ABC est rectangle en A, avec AB = 5 cm, AC = 12 cm et BC = 13 cm. Calcule la tangente de l'angle en B.",
+          "competencies": ["c4.geo.trigonometrie.rapports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2.4,
+          "tolerance": 0,
+          "explanation": "Pour l'angle en B, le côté opposé est [AC] et le côté adjacent est [AB]. La tangente est 12 ÷ 5 = 2,4. Une tangente peut dépasser 1."
+        }
+      ]
+    },
+    {
+      "id": "calculer-longueur",
+      "title": "Calculer une longueur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "methode-longueur",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Vérifier que le triangle est rectangle."
+            },
+            {
+              "text": "Repérer l'angle, le côté connu et le côté cherché, puis nommer ces côtés (adjacent, opposé, hypoténuse)."
+            },
+            {
+              "text": "Choisir le rapport qui relie ces deux côtés."
+            },
+            {
+              "text": "Écrire l'égalité, remplacer, puis calculer. La calculatrice doit être en **degrés**."
+            }
+          ]
+        },
+        {
+          "id": "exemple-longueur",
+          "type": "callout",
+          "variant": "example",
+          "title": "Côté cherché au numérateur",
+          "text": "Le triangle ABC est rectangle en B. L'angle en A mesure 35° et AC = 9 cm. On cherche BC. [BC] est opposé à l'angle en A et [AC] est l'hypoténuse : on utilise le sinus."
+        },
+        {
+          "id": "calcul-bc",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $BC$",
+          "lines": [
+            {
+              "latex": "BC = AC \\times \\sin(35°)"
+            },
+            {
+              "latex": "= 9 \\times \\sin(35°)",
+              "note": "car sin(35°) = BC ÷ AC"
+            },
+            {
+              "latex": "\\approx 5{,}2",
+              "note": "on arrondit au dixième"
+            }
+          ],
+          "conclusion": "BC mesure environ 5,2 cm. C'est cohérent : BC est plus court que l'hypoténuse."
+        },
+        {
+          "id": "exemple-denominateur",
+          "type": "callout",
+          "variant": "example",
+          "title": "Côté cherché au dénominateur",
+          "text": "Le triangle KLM est rectangle en L. L'angle en K mesure 50° et KL = 6 cm. On cherche l'hypoténuse KM. [KL] est adjacent à l'angle en K : on utilise le cosinus."
+        },
+        {
+          "id": "calcul-km",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $KM$",
+          "lines": [
+            {
+              "latex": "KM = \\dfrac{KL}{\\cos(50°)}"
+            },
+            {
+              "latex": "= \\dfrac{6}{\\cos(50°)}",
+              "note": "car cos(50°) = KL ÷ KM"
+            },
+            {
+              "latex": "\\approx 9{,}3",
+              "note": "on arrondit au dixième"
+            }
+          ],
+          "conclusion": "KM mesure environ 9,3 cm. C'est bien plus long que KL."
+        },
+        {
+          "id": "warning-controle",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux contrôles rapides",
+          "text": "L'hypoténuse doit rester le plus long côté : si ce n'est pas le cas, tu as multiplié au lieu de diviser, ou l'inverse. Vérifie aussi la calculatrice : cos(60°) doit afficher 0,5. Sinon, elle n'est pas en degrés."
+        },
+        {
+          "id": "ex-choisir-rapport",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle XYZ est rectangle en Y. On connait l'angle en X et la longueur XY, et on cherche YZ. Quel rapport choisir ?",
+          "competencies": [
+            "c4.geo.trigonometrie.calculer-longueur",
+            "c4.geo.trigonometrie.rapports"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cos",
+              "text": "Le cosinus",
+              "correct": false
+            },
+            {
+              "id": "choix-tan",
+              "text": "La tangente",
+              "correct": true
+            },
+            {
+              "id": "choix-sin",
+              "text": "Le sinus",
+              "correct": false
+            }
+          ],
+          "explanation": "[XY] est adjacent à l'angle en X et [YZ] lui est opposé. Le rapport qui relie ces deux côtés est la tangente. Le cosinus et le sinus font intervenir l'hypoténuse, qui n'est ni connue ni cherchée."
+        },
+        {
+          "id": "ex-longueur-cosinus",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle ABC est rectangle en A. L'angle en B mesure 40° et BC = 15 cm. Calcule AB, arrondi au dixième.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 11.5,
+          "tolerance": 0.05,
+          "unit": "cm",
+          "explanation": "[AB] est adjacent à l'angle en B et [BC] est l'hypoténuse. AB = 15 × cos(40°) ≈ 11,5 cm."
+        },
+        {
+          "id": "ex-longueur-tangente",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle PQR est rectangle en P. L'angle en Q mesure 28° et PQ = 20 m. Calcule PR, arrondi au dixième.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 10.6,
+          "tolerance": 0.05,
+          "unit": "m",
+          "explanation": "[PR] est opposé à l'angle en Q et [PQ] lui est adjacent. PR = 20 × tan(28°) ≈ 10,6 m."
+        },
+        {
+          "id": "ex-hypotenuse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle EFG est rectangle en E. L'angle en F mesure 65° et EG = 7 cm. Calcule FG, arrondi au dixième.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 7.7,
+          "tolerance": 0.05,
+          "unit": "cm",
+          "explanation": "[EG] est opposé à l'angle en F et [FG] est l'hypoténuse. FG = 7 ÷ sin(65°) ≈ 7,7 cm. En multipliant, on trouverait 6,3 cm : l'hypoténuse serait plus courte qu'un autre côté."
+        }
+      ]
+    },
+    {
+      "id": "calculer-angle",
+      "title": "Calculer un angle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-angle",
+          "type": "prose",
+          "text": "Quand on connait deux côtés, on calcule d'abord un rapport, puis on cherche quel angle a ce cosinus, ce sinus ou cette tangente. La calculatrice le donne avec les touches **arccos**, **arcsin** et **arctan** (ou cos⁻¹, sin⁻¹ et tan⁻¹)."
+        },
+        {
+          "id": "exemple-angle",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Le triangle ABC est rectangle en B, avec AB = 7 cm et AC = 10 cm. On cherche l'angle en A. [AB] est adjacent et [AC] est l'hypoténuse : on utilise le cosinus."
+        },
+        {
+          "id": "calcul-angle-a",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer l'angle en $A$",
+          "lines": [
+            {
+              "latex": "\\cos(\\widehat{A}) = \\dfrac{AB}{AC}"
+            },
+            {
+              "latex": "= \\dfrac{7}{10}",
+              "note": "on remplace"
+            },
+            {
+              "latex": "= 0{,}7",
+              "note": "ce n'est pas encore l'angle"
+            }
+          ],
+          "conclusion": "La touche arccos donne environ 45,6. L'angle en A mesure environ 46°."
+        },
+        {
+          "id": "warning-cos-moins-un",
+          "type": "callout",
+          "variant": "warning",
+          "title": "cos⁻¹ n'est pas un inverse",
+          "text": "La touche cos⁻¹ ne calcule pas 1 ÷ cos. Elle répond à la question : « Quel angle a ce cosinus ? » Et 0,7 n'est pas un angle : c'est un quotient, sans unité."
+        },
+        {
+          "id": "ex-angle-sinus",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle ABC est rectangle en C, avec BC = 8 cm et AB = 20 cm. Calcule l'angle en A, arrondi au degré.",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 24,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "[BC] est opposé à l'angle en A et [AB] est l'hypoténuse. sin(A) = 8 ÷ 20 = 0,4. La touche arcsin donne environ 24°."
+        },
+        {
+          "id": "ex-angle-tangente",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle MNP est rectangle en N, avec MN = 9 cm et NP = 14 cm. Calcule l'angle en M, arrondi au degré.",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 57,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "[NP] est opposé à l'angle en M et [MN] lui est adjacent. tan(M) = 14 ÷ 9. La touche arctan donne environ 57°. On trouve 33° si on inverse les deux côtés."
+        },
+        {
+          "id": "ex-autre-angle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un triangle rectangle, un angle aigu mesure 34°. Combien mesure l'autre angle aigu ?",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 56,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La somme des trois angles est 180°, et l'angle droit en prend 90 : 90 − 34 = 56°. Pas besoin de trigonométrie ici."
+        },
+        {
+          "id": "ex-rapport-impossible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève trouve que le sinus d'un angle aigu vaut 1,3. Que peut-on en conclure ?",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle", "c4.geo.trigonometrie.rapports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-grand",
+              "text": "L'angle mesure plus de 90°",
+              "correct": false
+            },
+            {
+              "id": "choix-possible",
+              "text": "L'angle est proche de 90°",
+              "correct": false
+            },
+            {
+              "id": "choix-erreur",
+              "text": "Il a fait une erreur, sans doute en inversant les deux côtés",
+              "correct": true
+            }
+          ],
+          "explanation": "Le sinus est le quotient du côté opposé par l'hypoténuse, qui est plus longue : il est inférieur à 1. Un résultat supérieur à 1 signale une erreur. Un angle proche de 90° a un sinus proche de 1, mais jamais plus grand."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 28,
+      "blocks": [
+        {
+          "id": "ex-echelle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une échelle de 6 m est appuyée contre un mur vertical. Elle fait un angle de 75° avec le sol horizontal. À quelle hauteur touche-t-elle le mur ? Arrondis au dixième.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5.8,
+          "tolerance": 0.05,
+          "unit": "m",
+          "explanation": "Le mur est opposé à l'angle de 75° et l'échelle est l'hypoténuse. Hauteur = 6 × sin(75°) ≈ 5,8 m."
+        },
+        {
+          "id": "ex-rampe",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une rampe d'accès s'élève de 0,3 m sur une longueur horizontale de 6 m. Quel angle fait-elle avec l'horizontale ? Arrondis au degré.",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 3,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La hauteur est opposée à l'angle et la longueur horizontale lui est adjacente. tan = 0,3 ÷ 6 = 0,05. L'angle mesure environ 3°."
+        },
+        {
+          "id": "ex-cerf-volant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cerf-volant est au bout d'un fil tendu de 40 m, qui fait un angle de 52° avec le sol. Le fil est tenu à 1,5 m du sol. À quelle hauteur est le cerf-volant ? Arrondis au mètre.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 33,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Hauteur au-dessus de la main : 40 × sin(52°) ≈ 31,5 m. On ajoute la hauteur de la main : 31,5 + 1,5 = 33 m environ."
+        },
+        {
+          "id": "ex-largeur-riviere",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D'un point A, sur une rive, on voit un arbre B juste en face, sur l'autre rive. On marche 30 m le long de la rive, perpendiculairement à (AB), jusqu'à un point C. L'angle en C du triangle ABC mesure 38°. Quelle est la largeur AB de la rivière ? Arrondis au mètre.",
+          "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 23,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Le triangle est rectangle en A. [AB] est opposé à l'angle en C et [AC] lui est adjacent. AB = 30 × tan(38°) ≈ 23 m."
+        },
+        {
+          "id": "ex-toit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un toit a la forme d'un triangle isocèle. Sa base mesure 10 m et sa hauteur 3 m. Quel angle fait chaque pan avec l'horizontale ? Arrondis au degré.",
+          "competencies": ["c4.geo.trigonometrie.calculer-angle"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 31,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La hauteur coupe la base en son milieu : on obtient un triangle rectangle de côtés 5 m et 3 m. tan = 3 ÷ 5 = 0,6 : l'angle mesure environ 31°. Avec 10 m au lieu de 5 m, on trouverait 17°."
+        },
+        {
+          "id": "ex-pythagore-ou-trigo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un triangle rectangle a une hypoténuse de 11 cm et un côté de 4 cm. On cherche le troisième côté. Quelle méthode est la plus directe ?",
+          "competencies": ["c4.geo.trigonometrie.rapports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-pythagore",
+              "text": "Le théorème de Pythagore",
+              "correct": true
+            },
+            {
+              "id": "choix-cos",
+              "text": "Le cosinus",
+              "correct": false
+            },
+            {
+              "id": "choix-tan",
+              "text": "La tangente",
+              "correct": false
+            }
+          ],
+          "explanation": "Aucun angle aigu n'est connu et on n'en cherche pas : avec trois côtés, Pythagore suffit. La trigonométrie obligerait à calculer d'abord un angle."
+        },
+        {
+          "id": "ex-rediger-phare",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Un bateau B voit le sommet S d'un phare sous un angle de 12° avec l'horizontale. Le phare [PS] mesure 45 m et son pied P est au niveau de la mer. 1) Calcule la distance BP, arrondie au mètre. 2) Le bateau avance de 100 m vers le phare. Sous quel angle, arrondi au degré, voit-il alors le sommet ?",
+          "solution": "1) Le triangle BPS est rectangle en P. tan(12°) = PS ÷ BP, donc BP = 45 ÷ tan(12°) ≈ 212 m. 2) Le bateau est à environ 212 − 100 = 112 m du phare. La tangente de l'angle vaut 45 ÷ 112 : l'angle mesure environ 22°."
+        }
+      ]
+    }
+  ]
+}

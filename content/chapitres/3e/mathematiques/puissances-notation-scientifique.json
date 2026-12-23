@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 69,
-  "status": "draft",
+  "estimatedDurationMinutes": 70,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -54,7 +54,7 @@
       "id": "exposants",
       "title": "Les puissances d'un nombre",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "intro-pliage",
@@ -80,7 +80,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Exposant négatif",
-          "text": "Si $a$ n'est pas nul, $a^{-n}$ est l'**inverse** de $a^n$ : $a^{-n} = \\dfrac{1}{a^n}$. Par exemple, $5^{-2} = \\dfrac{1}{5^2} = \\dfrac{1}{25} = 0{,}04$."
+          "text": "Si $a$ n'est pas nul et si $n$ est un entier positif, $a^{-n}$ est l'**inverse** de $a^n$ : $a^{-n} = \\dfrac{1}{a^n}$. Par exemple, $5^{-2} = \\dfrac{1}{5^2} = \\dfrac{1}{25} = 0{,}04$."
         },
         {
           "id": "warning-negatif",
@@ -88,6 +88,13 @@
           "variant": "warning",
           "title": "Exposant négatif ne veut pas dire nombre négatif",
           "text": "$2^{-3} = \\dfrac{1}{8}$ est positif. C'est l'exposant qui est négatif, pas le résultat. Attention aussi : $(-3)^2 = 9$, mais $-3^2 = -9$ car seul 3 est au carré."
+        },
+        {
+          "id": "tip-priorite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Priorités et signes",
+          "text": "Dans un calcul, on effectue les puissances avant les multiplications et les additions. Une puissance d'un nombre négatif est positive si l'exposant est pair, négative s'il est impair."
         },
         {
           "id": "ex-puissance-trois",
@@ -188,7 +195,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Calculer avec les puissances de 10",
-          "text": "Pour multiplier, on **ajoute** les exposants : $10^m \\times 10^n = 10^{m + n}$. Pour diviser, on les **soustrait** : $\\dfrac{10^m}{10^n} = 10^{m - n}$. Pour une puissance de puissance, on les **multiplie** : $(10^m)^n = 10^{m \\times n}$."
+          "text": "Pour $m$ et $n$ entiers relatifs. Pour multiplier, on **ajoute** les exposants : $10^m \\times 10^n = 10^{m + n}$. Pour diviser, on les **soustrait** : $\\dfrac{10^m}{10^n} = 10^{m - n}$. Pour une puissance de puissance, on les **multiplie** : $(10^m)^n = 10^{m \\times n}$. Par exemple, $10^2 \\times 10^3 = (10 \\times 10) \\times (10 \\times 10 \\times 10) = 10^5$, et $(10^3)^2 = 10^3 \\times 10^3 = 10^6$."
         },
         {
           "id": "calcul-dix",
@@ -264,29 +271,29 @@
           "id": "ex-somme-dix",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Combien vaut 10³ + 10² ?",
+          "prompt": "Combien vaut 10⁴ + 10² ?",
           "competencies": ["c4.num.puissances.dix"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
           "multiple": false,
           "choices": [
             {
-              "id": "choix-1100",
-              "text": "1 100",
+              "id": "choix-10100",
+              "text": "10 100",
               "correct": true
-            },
-            {
-              "id": "choix-5",
-              "text": "10⁵",
-              "correct": false
             },
             {
               "id": "choix-6",
               "text": "10⁶",
               "correct": false
+            },
+            {
+              "id": "choix-8",
+              "text": "10⁸",
+              "correct": false
             }
           ],
-          "explanation": "10³ + 10² = 1 000 + 100 = 1 100. C'est une somme : on ne peut ni ajouter ni multiplier les exposants."
+          "explanation": "10⁴ + 10² = 10 000 + 100 = 10 100. C'est une somme : on ne peut ni ajouter les exposants (10⁶), ni les multiplier (10⁸)."
         },
         {
           "id": "ex-ecriture-decimale",
@@ -320,7 +327,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Deux exemples",
-          "text": "La distance de la Terre au Soleil est d'environ 150 000 000 km, soit 1,5 × 10⁸ km. Un globule rouge mesure environ 0,000 007 m, soit 7 × 10⁻⁶ m."
+          "text": "La distance de Jupiter au Soleil est d'environ 780 000 000 km, soit 7,8 × 10⁸ km. Un globule rouge mesure environ 0,000 007 m, soit 7 × 10⁻⁶ m."
         },
         {
           "id": "methode-comparer",
@@ -328,13 +335,13 @@
           "title": "Comparer deux nombres en notation scientifique",
           "steps": [
             {
-              "text": "Compare d'abord les exposants : le plus grand exposant donne le plus grand nombre."
+              "text": "Vérifie que les deux écritures sont bien scientifiques. Sinon, transforme-les."
+            },
+            {
+              "text": "Compare les exposants : le plus grand exposant donne le plus grand nombre."
             },
             {
               "text": "Si les exposants sont égaux, compare les nombres décimaux placés devant."
-            },
-            {
-              "text": "Vérifie avant que les deux écritures sont bien scientifiques."
             }
           ]
         },
@@ -343,7 +350,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Avec la calculatrice",
-          "text": "La touche ×10ˣ (ou EXP, ou EE) sert à entrer une puissance de 10. Un affichage comme 4.2E-5 se lit 4,2 × 10⁻⁵. Garde un ordre de grandeur en tête pour contrôler l'affichage."
+          "text": "La touche ×10ˣ (ou EXP, ou EE) sert à entrer une puissance de 10. Un affichage comme 4.2E-5 se lit 4,2 × 10⁻⁵. Garde un ordre de grandeur en tête pour contrôler l'affichage. Pour l'ordre de grandeur d'un nombre, prends la puissance de 10 la plus proche : 2,4 × 10⁶ est de l'ordre de 10⁶."
         },
         {
           "id": "ex-reconnaitre-scientifique",
@@ -494,7 +501,7 @@
               "correct": true
             }
           ],
-          "explanation": "3 ÷ 6 = 0,5 et 10² ÷ 10⁻⁵ = 10⁷. On obtient 0,5 × 10⁷ = 5 × 10⁶. La première écriture est égale, mais 0,5 est inférieur à 1. La deuxième additionne les exposants avec une erreur de signe."
+          "explanation": "3 ÷ 6 = 0,5 et 10² ÷ 10⁻⁵ = 10⁷. On obtient 0,5 × 10⁷ = 5 × 10⁶. La première écriture est égale, mais 0,5 est inférieur à 1. La deuxième vient d'une addition des exposants, 2 + (−5) = −3, alors que pour un quotient on les soustrait : 2 − (−5) = 7."
         },
         {
           "id": "ex-lumiere",
@@ -538,7 +545,7 @@
           "id": "ex-ordre-grandeur-calculatrice",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Pour calculer 2,1 × 10⁶ × 4,9 × 10³, Zoé lit 1.029E10 sur sa calculatrice, Tom lit 1.029E9 et Lou lit 1.029E18. Qui a le bon résultat ?",
+          "prompt": "Pour calculer 2,1 × 10⁶ × 4,9 × 10³, Zoé lit 1.029E10 sur sa calculatrice, Tom lit 1.029E9 et Lou lit 1.029E19. Qui a le bon résultat ?",
           "competencies": ["c4.num.calcul.instrumente"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -560,10 +567,10 @@
               "correct": false
             }
           ],
-          "explanation": "Ordre de grandeur : 2 × 5 = 10 et 10⁶ × 10³ = 10⁹, donc environ 10 × 10⁹ = 10¹⁰. Tom a oublié la retenue. Lou a multiplié les exposants."
+          "explanation": "Ordre de grandeur : 2 × 5 = 10 et 10⁶ × 10³ = 10⁹, donc environ 10 × 10⁹ = 10¹⁰. Tom a remplacé 10,29 par 1,029 sans ajouter 1 à l'exposant. Lou a multiplié les exposants : 6 × 3 = 18 au lieu de 6 + 3 = 9."
         },
         {
-          "id": "ex-trillion",
+          "id": "ex-cellules",
           "type": "exercise",
           "exerciseType": "multiple-choice",
           "prompt": "Le corps humain contient environ 3 × 10¹³ cellules, et la Terre compte environ 8 × 10⁹ habitants. Quel est l'ordre de grandeur du nombre total de cellules humaines sur Terre ?",
@@ -588,7 +595,7 @@
               "correct": false
             }
           ],
-          "explanation": "3 × 8 = 24 et 10¹³ × 10⁹ = 10²². Donc 24 × 10²² = 2,4 × 10²³, de l'ordre de 10²³. On ajoute les exposants, on ne les multiplie pas."
+          "explanation": "3 × 8 = 24 et 10¹³ × 10⁹ = 10²². Donc 24 × 10²² = 2,4 × 10²³, de l'ordre de 10²³. On ajoute les exposants, on ne les multiplie pas. On trouve 10²² si on oublie le facteur 24."
         },
         {
           "id": "ex-rediger-atome",
