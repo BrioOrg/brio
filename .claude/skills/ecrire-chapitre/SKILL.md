@@ -128,5 +128,6 @@ Avant le premier chapitre d'un niveau, deux décisions humaines, chacune dans sa
 2. **Le découpage.** Un README sur le modèle de celui de 3e : chaque code actif du niveau dans
    exactement un chapitre, ordre et prérequis. Les slugs sont uniques sur **tout** le catalogue.
 
-**Le cas de la 4e** : le programme de 2020 y est remplacé à la rentrée 2027. Ne pas écrire de
-chapitre de 4e sur des codes `cycle4-2020` sans l'accord de l'utilisateur.
+**Le cas de la 4e** : le programme de 2026 n'y entre en vigueur qu'à la rentrée 2027, mais le
+référentiel et les chapitres de 4e y sont déjà (#358). Un chapitre de 4e utilise des codes
+`cycle4-2026` ; les codes `cycle4-2020` ne servent plus qu'en 3e.
