@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 71,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -76,7 +76,7 @@
         {
           "id": "intro-translation",
           "type": "prose",
-          "text": "Un ascenseur, un tiroir qu'on ouvre : tous les points glissent dans la même direction, dans le même sens et sur la même distance. L'objet ne tourne pas et ne se déforme pas. C'est une translation."
+          "text": "Un ascenseur, une valise sur un tapis roulant : tous les points glissent dans la même direction, dans le même sens et sur la même distance. L'objet ne tourne pas et ne se déforme pas. C'est une translation."
         },
         {
           "id": "def-translation",
@@ -88,7 +88,7 @@
         {
           "id": "fig-translation",
           "type": "figure",
-          "alt": "Un quadrillage. Une flèche va de A à B : 5 carreaux vers la droite et 2 vers le haut. Le triangle CDE et son image C'D'E' sont décalés du même déplacement.",
+          "alt": "Un quadrillage. Une flèche va de A à B : 5 carreaux vers la droite et 2 vers le haut. Le triangle CDE et son image C′D′E′ sont décalés du même déplacement.",
           "caption": "La translation qui transforme A en B transforme CDE en C′D′E′ : 5 carreaux vers la droite, 2 vers le haut.",
           "spec": {
             "axes": {
@@ -144,40 +144,20 @@
                 "label": {
                   "placement": "above-left"
                 }
-              },
-              {
-                "name": "C′",
-                "x": 6,
-                "y": 3,
-                "label": {
-                  "placement": "below-left"
-                }
-              },
-              {
-                "name": "D′",
-                "x": 8,
-                "y": 3,
-                "label": {
-                  "placement": "below-right"
-                }
-              },
-              {
-                "name": "E′",
-                "x": 6,
-                "y": 6,
-                "label": {
-                  "placement": "above-left"
-                }
               }
             ],
             "polygons": [
               {
                 "vertices": ["C", "D", "E"],
                 "tone": 1
-              },
+              }
+            ],
+            "transformations": [
               {
-                "vertices": ["C′", "D′", "E′"],
-                "tone": 2
+                "kind": "translation",
+                "from": "A",
+                "to": "B",
+                "source": ["C", "D", "E"]
               }
             ],
             "vectors": [
@@ -240,7 +220,7 @@
               "correct": true
             }
           ],
-          "explanation": "On part de R vers son image S, puis on va à L, l'image de K, et on revient par K : RSLK. Dans RSKL, les côtés [RS] et [KL] seraient parcourus dans le même sens, et le quadrilatère serait croisé."
+          "explanation": "On part de R vers son image S, puis on va à L, l'image de K, et on revient par K : RSLK. Dans RSKL, les côtés [RS] et [KL] seraient parcourus dans le même sens, et le quadrilatère serait croisé. Dans RKSL, [RS] et [KL] seraient les diagonales, alors que ce sont des côtés."
         },
         {
           "id": "ex-coordonnees-translation",
@@ -275,12 +255,12 @@
               "correct": false
             },
             {
-              "id": "choix-miroir",
-              "text": "Le reflet d'une main dans un miroir",
+              "id": "choix-pliage",
+              "text": "Une feuille qu'on plie en deux",
               "correct": false
             }
           ],
-          "explanation": "Le tiroir glisse en ligne droite, sans tourner. La porte tourne autour de ses gonds : c'est une rotation. Le reflet est retourné : c'est une symétrie axiale."
+          "explanation": "Le tiroir glisse en ligne droite, sans tourner. La porte tourne autour de ses gonds : c'est une rotation. Quand on plie une feuille, la moitié rabattue se retourne : elle ne glisse pas."
         }
       ]
     },
@@ -312,7 +292,7 @@
         {
           "id": "fig-rotation",
           "type": "figure",
-          "alt": "Un triangle OAB et son image OA'B' par la rotation de centre O, d'angle 90 degrés, dans le sens antihoraire. Un angle droit est codé entre [OA] et [OA'].",
+          "alt": "Un triangle OAB et son image OA′B′ par la rotation de centre O, d'angle 90 degrés, dans le sens antihoraire. Des arcs montrent le quart de tour.",
           "caption": "Rotation de centre O, d'angle 90°, dans le sens antihoraire : OA′ = OA et OB′ = OB.",
           "spec": {
             "points": [
@@ -339,48 +319,23 @@
                 "label": {
                   "placement": "above-right"
                 }
-              },
-              {
-                "name": "A′",
-                "x": 0,
-                "y": 4,
-                "label": {
-                  "placement": "right"
-                }
-              },
-              {
-                "name": "B′",
-                "x": -2,
-                "y": 4,
-                "label": {
-                  "placement": "above-left"
-                }
               }
             ],
             "polygons": [
               {
                 "vertices": ["O", "A", "B"],
                 "tone": 1
-              },
-              {
-                "vertices": ["O", "A′", "B′"],
-                "tone": 2
               }
             ],
-            "angleMarks": [
+            "transformations": [
               {
-                "vertex": "O",
-                "from": "A",
-                "to": "A′",
-                "right": true
-              }
-            ],
-            "arcs": [
-              {
+                "kind": "rotation",
                 "center": "O",
-                "from": "B",
-                "to": "B′",
-                "style": "dashed"
+                "angle": 90,
+                "source": ["O", "A", "B"],
+                "show": {
+                  "construction": true
+                }
               }
             ]
           }
@@ -652,13 +607,13 @@
         {
           "id": "fig-quadrillage",
           "type": "figure",
-          "alt": "Un quadrillage avec les figures F, G et H. F est un drapeau dont le mât est vertical et le fanion à droite. G est le même drapeau, décalé. H est le drapeau retourné, fanion à gauche.",
-          "caption": "Trois drapeaux : F, G et H.",
+          "alt": "Un quadrillage avec les figures F et G. F est un drapeau dont le mât est vertical et le fanion à droite. G est le même drapeau, décalé.",
+          "caption": "Deux drapeaux : F et G.",
           "spec": {
             "axes": {
               "x": {
                 "from": 0,
-                "to": 14,
+                "to": 10,
                 "step": 1
               },
               "y": {
@@ -699,57 +654,29 @@
               },
               {
                 "name": "g1",
-                "x": 6,
-                "y": 3,
+                "x": 7,
+                "y": 2,
                 "dot": false,
                 "showName": false
               },
               {
                 "name": "g2",
-                "x": 6,
-                "y": 5,
+                "x": 7,
+                "y": 4,
                 "dot": false,
                 "showName": false
               },
               {
                 "name": "g3",
-                "x": 6,
-                "y": 7,
+                "x": 7,
+                "y": 6,
                 "dot": false,
                 "showName": false
               },
               {
                 "name": "g4",
-                "x": 8,
-                "y": 6,
-                "dot": false,
-                "showName": false
-              },
-              {
-                "name": "h1",
-                "x": 12,
-                "y": 3,
-                "dot": false,
-                "showName": false
-              },
-              {
-                "name": "h2",
-                "x": 12,
+                "x": 9,
                 "y": 5,
-                "dot": false,
-                "showName": false
-              },
-              {
-                "name": "h3",
-                "x": 12,
-                "y": 7,
-                "dot": false,
-                "showName": false
-              },
-              {
-                "name": "h4",
-                "x": 10,
-                "y": 6,
                 "dot": false,
                 "showName": false
               }
@@ -762,10 +689,6 @@
               {
                 "from": "g1",
                 "to": "g3"
-              },
-              {
-                "from": "h1",
-                "to": "h3"
               }
             ],
             "polygons": [
@@ -778,11 +701,6 @@
                 "vertices": ["g2", "g3", "g4"],
                 "tone": 2,
                 "fill": "soft"
-              },
-              {
-                "vertices": ["h2", "h3", "h4"],
-                "tone": 3,
-                "fill": "soft"
               }
             ],
             "labels": [
@@ -793,13 +711,8 @@
               },
               {
                 "text": "G",
-                "x": 5.5,
-                "y": 4
-              },
-              {
-                "text": "H",
-                "x": 12.5,
-                "y": 4
+                "x": 6.5,
+                "y": 3
               }
             ]
           }
@@ -821,7 +734,7 @@
             },
             {
               "id": "choix-trans",
-              "text": "Une translation : 5 carreaux à droite, 2 vers le haut",
+              "text": "Une translation : 6 carreaux à droite, 1 vers le haut",
               "correct": true
             },
             {
@@ -830,7 +743,7 @@
               "correct": false
             }
           ],
-          "explanation": "Le drapeau n'a ni tourné ni été retourné : il a seulement glissé. Le pied du mât passe de (1 ; 1) à (6 ; 3), soit 5 carreaux à droite et 2 vers le haut."
+          "explanation": "Le drapeau n'a ni tourné ni été retourné : il a seulement glissé. Le pied du mât passe de (1 ; 1) à (7 ; 2), soit 6 carreaux à droite et 1 vers le haut."
         },
         {
           "id": "ex-ordonnee-rotation",
@@ -861,10 +774,7 @@
           "type": "exercise",
           "exerciseType": "multiple-choice",
           "prompt": "Autour d'un point, on veut placer des pentagones réguliers sans trou ni superposition. Un angle d'un pentagone régulier mesure 108°. Est-ce possible ?",
-          "competencies": [
-            "c4.geo.transformations.rotation",
-            "c4.geo.transformations.conservation"
-          ],
+          "competencies": [],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,
           "multiple": false,
@@ -895,8 +805,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 10,
-          "statement": "ABC est un triangle rectangle en A, avec AB = 3 cm et AC = 4 cm. 1) Construis l'image A'B'C' de ABC par la translation qui transforme B en C. 2) Construis l'image de ABC par la rotation de centre A, d'angle 90°, dans le sens horaire. 3) Quelle est la longueur B'C' ? Justifie.",
-          "solution": "1) B' est confondu avec C. On trace la parallèle à (BC) passant par A et on reporte BC : BCA'A est un parallélogramme. De même, C' est sur (BC) avec CC' = BC. 2) L'image de A est A. L'image de B est à 3 cm de A et celle de C est à 4 cm de A, après un quart de tour dans le sens des aiguilles d'une montre. 3) Une translation conserve les longueurs, donc B'C' = BC. D'après le théorème de Pythagore, BC² = 3² + 4² = 25, donc B'C' = 5 cm."
+          "statement": "ABC est un triangle rectangle en A, avec AB = 3 cm et AC = 4 cm. 1) Construis l'image A′B′C′ de ABC par la translation qui transforme B en C. 2) Construis l'image de ABC par la rotation de centre A, d'angle 90°, dans le sens horaire. 3) Quelle est la longueur B′C′ ? Justifie.",
+          "solution": "1) B′ est confondu avec C. On trace la parallèle à (BC) passant par A et on reporte BC : BCA′A est un parallélogramme. De même, C′ est sur la demi-droite [BC), au-delà de C, avec CC′ = BC. 2) L'image de A est A. L'image de B est à 3 cm de A et celle de C est à 4 cm de A, après un quart de tour dans le sens des aiguilles d'une montre. 3) Une translation conserve les longueurs, donc B′C′ = BC. D'après le théorème de Pythagore, BC² = 3² + 4² = 25, donc B′C′ = 5 cm."
         }
       ]
     }

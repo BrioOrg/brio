@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 77,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -182,7 +182,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "On ne fait pas la moyenne des vitesses",
-          "text": "Pour aller à 20 km, à 10 km/h, il faut 2 h. Pour revenir à 40 km/h, il faut 0,5 h. En tout : 40 km en 2,5 h, soit 16 km/h de moyenne, et non 25. On divise toujours la distance **totale** par la durée **totale**."
+          "text": "On parcourt 20 km à 10 km/h : il faut 2 h. On revient à 40 km/h : il faut 0,5 h. En tout : 40 km en 2,5 h, soit 16 km/h de moyenne, et non 25. On divise toujours la distance **totale** par la durée **totale**."
         },
         {
           "id": "ex-vitesse-moyenne",
@@ -293,7 +293,7 @@
           "answer": 15,
           "tolerance": 0,
           "unit": "L/min",
-          "explanation": "48 s = 48 ÷ 60 = 0,8 min. 12 ÷ 0,8 = 15 L/min."
+          "explanation": "48 s = 48 ÷ 60 min = 0,8 min. 12 ÷ 0,8 = 15 L/min."
         },
         {
           "id": "ex-masse-volumique",
@@ -574,12 +574,12 @@
               "correct": false
             },
             {
-              "id": "choix-oui42",
-              "text": "Oui, elle roule à moins de 50 km/h",
+              "id": "choix-oui4",
+              "text": "Oui, elle roule à environ 4 km/h",
               "correct": false
             }
           ],
-          "explanation": "60 ÷ 4 = 15 m/s et 15 × 3,6 = 54 km/h. 15 est la vitesse en m/s, pas en km/h."
+          "explanation": "60 ÷ 4 = 15 m/s et 15 × 3,6 = 54 km/h. 15 est la vitesse en m/s, pas en km/h. On trouve environ 4 si on divise par 3,6 au lieu de multiplier."
         },
         {
           "id": "ex-rediger-arrosage",

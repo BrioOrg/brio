@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 62,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -79,7 +79,7 @@
         {
           "id": "fig-homothetie-positive",
           "type": "figure",
-          "alt": "Le triangle ABC et son image A'B'C' par l'homothétie de centre O et de rapport 2. Les points O, A et A' sont alignés, ainsi que O, B et B', et O, C et C'. Chaque point image est deux fois plus loin de O.",
+          "alt": "Le triangle ABC et son image A′B′C′ par l'homothétie de centre O et de rapport 2. Les points O, A et A′ sont alignés, ainsi que O, B et B′, et O, C et C′. Chaque point image est deux fois plus loin de O.",
           "caption": "Homothétie de centre O et de rapport 2 : OA′ = 2 × OA.",
           "spec": {
             "points": [
@@ -114,57 +114,23 @@
                 "label": {
                   "placement": "above-left"
                 }
-              },
-              {
-                "name": "A′",
-                "x": 6,
-                "y": 1,
-                "label": {
-                  "placement": "below-right"
-                }
-              },
-              {
-                "name": "B′",
-                "x": 8,
-                "y": 5,
-                "label": {
-                  "placement": "above-right"
-                }
-              },
-              {
-                "name": "C′",
-                "x": 4,
-                "y": 6,
-                "label": {
-                  "placement": "above-left"
-                }
               }
             ],
             "polygons": [
               {
                 "vertices": ["A", "B", "C"],
                 "tone": 1
-              },
-              {
-                "vertices": ["A′", "B′", "C′"],
-                "tone": 2
               }
             ],
-            "segments": [
+            "transformations": [
               {
-                "from": "O",
-                "to": "A′",
-                "style": "dashed"
-              },
-              {
-                "from": "O",
-                "to": "B′",
-                "style": "dashed"
-              },
-              {
-                "from": "O",
-                "to": "C′",
-                "style": "dashed"
+                "kind": "homothetie",
+                "center": "O",
+                "ratio": 2,
+                "source": ["A", "B", "C"],
+                "show": {
+                  "construction": true
+                }
               }
             ]
           }
@@ -172,12 +138,12 @@
         {
           "id": "entre-figures",
           "type": "prose",
-          "text": "Avec un rapport négatif, l'image est de l'autre côté du centre et elle est retournée d'un demi-tour. Ci-dessous, le rapport est −1,5."
+          "text": "Avec un rapport négatif, l'image est de l'autre côté du centre et elle a tourné d'un demi-tour. Ci-dessous, le rapport est −1,5."
         },
         {
           "id": "fig-homothetie-negative",
           "type": "figure",
-          "alt": "Le triangle DEF et son image D'E'F' par l'homothétie de centre O et de rapport −1,5. O est entre chaque point et son image. L'image est plus grande et tournée d'un demi-tour.",
+          "alt": "Le triangle DEF et son image D′E′F′ par l'homothétie de centre O et de rapport −1,5. O est entre chaque point et son image. L'image est plus grande et tournée d'un demi-tour.",
           "caption": "Homothétie de centre O et de rapport −1,5 : O est entre D et D′.",
           "spec": {
             "points": [
@@ -212,57 +178,23 @@
                 "label": {
                   "placement": "above"
                 }
-              },
-              {
-                "name": "D′",
-                "x": -3,
-                "y": -1.5,
-                "label": {
-                  "placement": "above-left"
-                }
-              },
-              {
-                "name": "E′",
-                "x": -6,
-                "y": -1.5,
-                "label": {
-                  "placement": "above-left"
-                }
-              },
-              {
-                "name": "F′",
-                "x": -3,
-                "y": -4.5,
-                "label": {
-                  "placement": "below"
-                }
               }
             ],
             "polygons": [
               {
                 "vertices": ["D", "E", "F"],
                 "tone": 1
-              },
-              {
-                "vertices": ["D′", "E′", "F′"],
-                "tone": 2
               }
             ],
-            "segments": [
+            "transformations": [
               {
-                "from": "D",
-                "to": "D′",
-                "style": "dashed"
-              },
-              {
-                "from": "E",
-                "to": "E′",
-                "style": "dashed"
-              },
-              {
-                "from": "F",
-                "to": "F′",
-                "style": "dashed"
+                "kind": "homothetie",
+                "center": "O",
+                "ratio": -1.5,
+                "source": ["D", "E", "F"],
+                "show": {
+                  "construction": true
+                }
               }
             ]
           }
@@ -380,7 +312,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Les effets",
-          "text": "Les **angles** ne changent pas, et une droite a pour image une droite parallèle. Les **longueurs** sont multipliées par $k$, les **aires** par $k^2$ et les **volumes** par $k^3$."
+          "text": "Dans un agrandissement ou une réduction de rapport $k$, les **angles** ne changent pas, les **longueurs** sont multipliées par $k$, les **aires** par $k^2$ et les **volumes** par $k^3$. De plus, une **homothétie** transforme une droite en une droite parallèle."
         },
         {
           "id": "intro-carres",
@@ -544,14 +476,14 @@
           "type": "callout",
           "variant": "example",
           "title": "Exemple",
-          "text": "On multiplie les longueurs d'une boite par 1,5. Son étiquette de 40 cm² a maintenant une aire de 40 × 1,5² = 40 × 2,25 = 90 cm². Son volume de 80 cm³ devient 80 × 1,5³ = 80 × 3,375 = 270 cm³."
+          "text": "On multiplie les longueurs d'une boite par 2,5. Son étiquette de 40 cm² a maintenant une aire de 40 × 2,5² = 40 × 6,25 = 250 cm². Son volume de 80 cm³ devient 80 × 2,5³ = 80 × 15,625 = 1 250 cm³."
         },
         {
           "id": "warning-double-aire",
           "type": "callout",
           "variant": "warning",
           "title": "Deux fois plus long ne veut pas dire deux fois plus grand",
-          "text": "Si on double les longueurs, l'aire est multipliée par 4 et le volume par 8. Attention aussi aux échelles : pour revenir d'une aire au rapport, on cherche le nombre positif dont le **carré** est le rapport des aires."
+          "text": "Si on double les longueurs, l'aire est multipliée par 4 et le volume par 8. Pour retrouver le rapport à partir des aires, on cherche le nombre positif dont le **carré** est le quotient des aires."
         },
         {
           "id": "ex-aire-agrandie",
@@ -596,29 +528,29 @@
           "id": "ex-rapport-depuis-aires",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Un terrain a une aire de 200 m². Un terrain de même forme a une aire de 1 800 m². Par combien les longueurs ont-elles été multipliées ?",
+          "prompt": "Un terrain a une aire de 200 m². Un terrain de même forme a une aire de 5 000 m². Par combien les longueurs ont-elles été multipliées ?",
           "competencies": ["c4.gm.agrandissement.effets"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "multiple": false,
           "choices": [
             {
-              "id": "choix-9",
-              "text": "9",
+              "id": "choix-25",
+              "text": "25",
               "correct": false
             },
             {
-              "id": "choix-45",
-              "text": "4,5",
+              "id": "choix-125",
+              "text": "12,5",
               "correct": false
             },
             {
-              "id": "choix-3",
-              "text": "3",
+              "id": "choix-5",
+              "text": "5",
               "correct": true
             }
           ],
-          "explanation": "1 800 ÷ 200 = 9 : l'aire est multipliée par 9. Le rapport est le nombre positif dont le carré est 9, c'est-à-dire 3. On trouve 4,5 si on divise 9 par 2."
+          "explanation": "5 000 ÷ 200 = 25 : l'aire est multipliée par 25. Le rapport est le nombre positif dont le carré est 25, c'est-à-dire 5. On trouve 12,5 si on divise 25 par 2."
         }
       ]
     },
@@ -654,20 +586,20 @@
               "correct": false
             }
           ],
-          "explanation": "Une homothétie transforme une droite en une droite parallèle. Les longueurs sont multipliées par le rapport : en général, elles changent."
+          "explanation": "Une homothétie transforme une droite en une droite parallèle. Les longueurs sont multipliées par le rapport : en général, elles changent. Des droites parallèles ne sont jamais perpendiculaires."
         },
         {
           "id": "ex-cote-image",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Le triangle A'B'C' est l'image de ABC par une homothétie de rapport −3. On donne AB = 2,4 cm. Calcule A'B'.",
+          "prompt": "Le triangle A′B′C′ est l'image de ABC par une homothétie de rapport −3. On donne AB = 2,4 cm. Calcule A′B′.",
           "competencies": ["c4.geo.transformations.homothetie", "c4.gm.agrandissement.effets"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
           "answer": 7.2,
           "tolerance": 0,
           "unit": "cm",
-          "explanation": "Pour les longueurs, on multiplie par 3 : A'B' = 3 × 2,4 = 7,2 cm. Le signe − indique que l'image est de l'autre côté du centre ; une longueur n'est jamais négative."
+          "explanation": "Pour les longueurs, on multiplie par 3 : A′B′ = 3 × 2,4 = 7,2 cm. Le signe − indique que l'image est de l'autre côté du centre ; une longueur n'est jamais négative."
         },
         {
           "id": "ex-maquette",
@@ -728,8 +660,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 9,
-          "statement": "Trace un triangle ABC avec AB = 4 cm, AC = 3 cm et BC = 5 cm. Construis son image AB'C' par l'homothétie de centre A et de rapport 1,5. 1) Quelles sont les longueurs AB', AC' et B'C' ? 2) Compare les aires des deux triangles, sachant que ABC est rectangle en A.",
-          "solution": "1) AB' = 1,5 × 4 = 6 cm, AC' = 1,5 × 3 = 4,5 cm et B'C' = 1,5 × 5 = 7,5 cm. B' est sur la demi-droite [AB) et C' sur [AC). 2) L'aire de ABC est 4 × 3 ÷ 2 = 6 cm². Celle de AB'C' est 6 × 4,5 ÷ 2 = 13,5 cm². On vérifie : 6 × 1,5² = 6 × 2,25 = 13,5."
+          "statement": "Trace un triangle ABC avec AB = 4 cm, AC = 3 cm et BC = 5 cm. Construis son image AB′C′ par l'homothétie de centre A et de rapport 1,5. 1) Quelles sont les longueurs AB′, AC′ et B′C′ ? 2) Compare les aires des deux triangles, sachant que ABC est rectangle en A.",
+          "solution": "1) AB′ = 1,5 × 4 = 6 cm, AC′ = 1,5 × 3 = 4,5 cm et B′C′ = 1,5 × 5 = 7,5 cm. B′ est sur la demi-droite [AB) et C′ sur [AC). 2) L'aire de ABC est 4 × 3 ÷ 2 = 6 cm². Celle de AB′C′ est 6 × 4,5 ÷ 2 = 13,5 cm². On vérifie : 6 × 1,5² = 6 × 2,25 = 13,5."
         }
       ]
     }

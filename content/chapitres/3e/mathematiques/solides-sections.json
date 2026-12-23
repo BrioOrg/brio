@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 69,
-  "status": "draft",
+  "estimatedDurationMinutes": 70,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -56,7 +56,7 @@
       "id": "representer",
       "title": "Représenter un solide",
       "kind": "lesson",
-      "estimatedDurationMinutes": 12,
+      "estimatedDurationMinutes": 13,
       "blocks": [
         {
           "id": "intro-representer",
@@ -71,6 +71,23 @@
           "text": "Les faces **avant** et **arrière** sont dessinées en vraie forme. Les arêtes parallèles restent parallèles. Les arêtes cachées sont en pointillés. Les arêtes fuyantes sont raccourcies : les autres faces sont donc déformées."
         },
         {
+          "id": "fig-cube",
+          "type": "figure",
+          "alt": "Un cube ABCDEFGH en perspective cavalière. La face avant et la face arrière sont des carrés. Les arêtes fuyantes sont plus courtes et les arêtes cachées sont en pointillés.",
+          "caption": "Un cube en perspective cavalière.",
+          "spec": {
+            "solids": [
+              {
+                "kind": "cube",
+                "x": 0,
+                "y": 0,
+                "edge": 4,
+                "names": ["A", "B", "C", "D", "E", "F", "G", "H"]
+              }
+            ]
+          }
+        },
+        {
           "id": "def-pyramide-cone",
           "type": "callout",
           "variant": "definition",
@@ -82,7 +99,7 @@
           "type": "solid",
           "kind": "pyramide",
           "alt": "Une pyramide de sommet S et de base carrée ABCD, de côté 4 et de hauteur 5. On peut la faire tourner.",
-          "caption": "Fais tourner la pyramide SABCD : 5 faces, 8 arêtes, 5 sommets.",
+          "caption": "Fais tourner la pyramide SABCD : 5 faces, 8 arêtes, 5 sommets. Ce dessin n'est pas en perspective cavalière.",
           "base": [
             {
               "x": 0,
@@ -109,7 +126,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Le patron d'une pyramide",
-          "text": "Le patron d'une pyramide à base carrée est formé d'un carré et de quatre triangles isocèles, un sur chaque côté du carré, si le sommet est au-dessus du centre de la base. Le patron d'un cône est formé d'un disque et d'un secteur de disque."
+          "text": "Le patron d'une pyramide à base carrée est formé d'un carré et de quatre triangles isocèles, un sur chaque côté du carré, si le sommet est au-dessus du centre de la base."
         },
         {
           "id": "warning-perspective",
@@ -235,7 +252,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Quelle hauteur ?",
-          "text": "La hauteur est perpendiculaire à la base. Ce n'est ni l'arête latérale d'une pyramide, ni la **génératrice** d'un cône, c'est-à-dire le segment qui joint le sommet à un point du cercle de base. Si on ne connait que la génératrice, on calcule la hauteur avec le théorème de Pythagore."
+          "text": "La hauteur est perpendiculaire à la base. En général, ce n'est pas une arête latérale de la pyramide (sauf si cette arête est perpendiculaire à la base). Ce n'est jamais la **génératrice** d'un cône, c'est-à-dire le segment qui joint le sommet à un point du cercle de base. Si on ne connait que la génératrice, on calcule la hauteur avec le théorème de Pythagore."
         },
         {
           "id": "warning-diametre",
@@ -328,7 +345,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Section d'un cylindre",
-          "text": "Par un plan **parallèle à la base** : un disque de même rayon que la base. Par un plan **parallèle à l'axe** : un rectangle, dont un côté est la hauteur du cylindre."
+          "text": "Par un plan **parallèle à la base** : un disque de même rayon que la base. Par un plan **parallèle à l'axe** qui traverse le cylindre : un rectangle, dont un côté est la hauteur du cylindre."
         },
         {
           "id": "solide-section-pyramide",
@@ -384,7 +401,7 @@
           "id": "ex-section-cylindre",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "On coupe un cylindre par un plan parallèle à son axe. Quelle est la nature de la section ?",
+          "prompt": "Un plan parallèle à l'axe d'un cylindre traverse ce cylindre. Quelle est la nature de la section ?",
           "competencies": ["c4.geo.espace.sections"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
@@ -406,7 +423,7 @@
               "correct": true
             }
           ],
-          "explanation": "Un plan parallèle à l'axe coupe le cylindre suivant un rectangle. On obtient un disque avec un plan parallèle à la base. Aucune section d'un cylindre n'est un triangle."
+          "explanation": "Un plan parallèle à l'axe, qui traverse le cylindre, le coupe suivant un rectangle. On obtient un disque avec un plan parallèle à la base. Aucune section d'un cylindre n'est un triangle."
         },
         {
           "id": "ex-section-cone",
@@ -464,7 +481,7 @@
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 6.3,
-          "tolerance": 0.05,
+          "tolerance": 0,
           "unit": "m³",
           "explanation": "Le rayon est 2 m. V = π × 2² × 1,5 ÷ 3 = 2π ≈ 6,3 m³."
         },

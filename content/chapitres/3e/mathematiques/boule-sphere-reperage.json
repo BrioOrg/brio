@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 63,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -74,7 +74,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Section d'une sphère par un plan",
-          "text": "La section d'une sphère par un plan est un **cercle**. Si le plan passe par le centre, c'est un **grand cercle**, de même rayon que la sphère. Si le plan ne touche la sphère qu'en un point, on dit qu'il est tangent."
+          "text": "Quand un plan coupe une sphère en plus d'un point, la section est un **cercle** (pour la boule, un **disque**). Si le plan passe par le centre, c'est un **grand cercle**, de même rayon que la sphère. Si le plan ne touche la sphère qu'en un point, on dit qu'il est **tangent**. Si sa distance au centre dépasse le rayon, il ne coupe pas la sphère."
         },
         {
           "id": "solide-boule",
@@ -130,8 +130,8 @@
           "id": "warning-boule",
           "type": "callout",
           "variant": "warning",
-          "title": "Trois pièges",
-          "text": "Utilise le **rayon**, pas le diamètre. Calcule le **cube** du rayon : 3³ = 27, pas 3 × 3 = 9. Et pour une demi-boule, divise le résultat par 2."
+          "title": "Quatre pièges",
+          "text": "Utilise le **rayon**, pas le diamètre. Calcule le **cube** du rayon : 3³ = 27, pas 3 × 3 = 9. Et pour une demi-boule, divise le résultat par 2. N'arrondis qu'à la **fin** du calcul."
         },
         {
           "id": "ex-volume-boule",
@@ -170,14 +170,14 @@
           "answer": 718,
           "tolerance": 0,
           "unit": "cm³",
-          "explanation": "Volume de la boule : 4/3 × π × 7³ ≈ 1 437 cm³. On prend la moitié : environ 718 cm³. Il faut arrondir seulement à la fin."
+          "explanation": "Boule : 4/3 × π × 7³ = 1372π/3. Demi-boule : 686π/3 ≈ 718 cm³. Si on arrondit la boule à 1 437 avant de diviser par 2, on trouve 719 : on arrondit seulement à la fin."
         },
         {
           "id": "ex-appartenir-sphere",
           "type": "exercise",
           "exerciseType": "multiple-choice",
           "prompt": "Une sphère a pour centre O et pour rayon 8 cm. Le point M est à 5 cm de O. Où est M ?",
-          "competencies": ["c4.gm.volumes.boule"],
+          "competencies": [],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
           "multiple": false,
@@ -313,7 +313,7 @@
               "correct": true
             }
           ],
-          "explanation": "Un parallèle regroupe les points de même latitude. Les points de même longitude forment un méridien. La distance à Greenwich dépend de la longitude, qui peut changer."
+          "explanation": "Un parallèle regroupe les points de même latitude. Les points de même longitude forment un méridien. La distance à Greenwich dépend aussi de la longitude, qui peut changer."
         },
         {
           "id": "ex-ecart-latitude",
@@ -373,7 +373,7 @@
           "id": "ex-coordonnees-pave",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Une salle a la forme d'un pavé droit de 8 m de large, 5 m de profondeur et 3 m de haut. L'origine est un coin au sol. Une lampe est fixée au **centre du plafond**. Quelles sont ses coordonnées (abscisse ; ordonnée ; altitude) ?",
+          "prompt": "Une salle a la forme d'un pavé droit de 8 m de large, 5 m de profondeur et 3 m de haut. L'origine est un coin au sol. L'abscisse se lit dans le sens de la largeur, l'ordonnée dans celui de la profondeur. Une lampe est fixée au **centre du plafond**. Quelles sont ses coordonnées (abscisse ; ordonnée ; altitude) ?",
           "competencies": ["c4.geo.reperage.espace"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -410,7 +410,7 @@
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Une boite cylindrique contient exactement 3 balles de rayon 3,5 cm, empilées. Elles touchent les bords, le fond et le couvercle. Quelle est la hauteur de la boite ?",
-          "competencies": ["c4.gm.volumes.boule"],
+          "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
           "answer": 21,

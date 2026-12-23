@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 79,
-  "status": "draft",
+  "estimatedDurationMinutes": 80,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -104,19 +104,19 @@
           "id": "code-echange",
           "type": "code",
           "language": "scratch",
-          "code": "quand le drapeau vert est cliqué\nmettre a à 7\nmettre b à 2\nmettre a à (a + b)\nmettre b à (a - b)\ndire (b)"
+          "code": "quand le drapeau vert est cliqué\nmettre a à 7\nmettre b à 2\nmettre a à (a + b)\nmettre b à (a * b)\ndire (b)"
         },
         {
           "id": "ex-suivre-variables",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Que dit le programme ci-dessus, qui commence par « mettre a à 7 » ?",
+          "prompt": "Un programme exécute dans l'ordre : mettre a à 7 ; mettre b à 2 ; mettre a à a + b ; mettre b à a × b ; dire b. Que dit-il ?",
           "competencies": ["c4.algo.programmes.variables"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
-          "answer": 7,
+          "answer": 18,
           "tolerance": 0,
-          "explanation": "a vaut 7 et b vaut 2. Puis a vaut 9. Puis b vaut 9 − 2 = 7. Le programme dit la valeur de b : 7. Il faut utiliser la nouvelle valeur de a.",
+          "explanation": "a vaut 7 et b vaut 2. Puis a vaut 9. Puis b vaut 9 × 2 = 18. On trouve 14 si on garde l'ancienne valeur de a.",
           "program": {
             "ref": "code-echange"
           }
@@ -132,7 +132,7 @@
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Un programme demande un nombre x, puis dit le résultat de ((x + 3) × x) − 5. L'utilisateur tape 4. Que dit le programme ?",
-          "competencies": ["c4.algo.programmes.variables", "c4.algo.programmes.ecrire"],
+          "competencies": ["c4.algo.programmes.variables"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,
           "answer": 23,
@@ -223,7 +223,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Teste le cas limite",
-          "text": "Avec « âge < 12 », une personne de 12 ans paie 8 euros, car 12 n'est pas **strictement** inférieur à 12. Quand tu écris une condition, essaie toujours la valeur limite."
+          "text": "Avec « âge < 12 », une personne de 12 ans paie 8 euros, car 12 n'est pas **strictement** inférieur à 12. Quand tu écris une condition, essaie toujours la valeur limite. Scratch n'a pas de bloc ≥ : pour « supérieur ou égal à 12 », on écrit « non (âge < 12) »."
         },
         {
           "id": "code-doubler",
@@ -314,7 +314,7 @@
           "headers": ["Évènement (chapeau du script)", "Quand le script démarre"],
           "rows": [
             ["quand le drapeau vert est cliqué", "au lancement du programme"],
-            ["quand la touche espace est pressée", "à chaque appui sur la touche"],
+            ["quand la touche flèche droite est pressée", "à chaque appui sur la touche"],
             ["quand ce sprite est cliqué", "à chaque clic sur le personnage"],
             ["quand je reçois un message", "quand un autre script envoie ce message"]
           ]
@@ -397,7 +397,7 @@
       "id": "decomposer",
       "title": "Découper un problème",
       "kind": "lesson",
-      "estimatedDurationMinutes": 16,
+      "estimatedDurationMinutes": 17,
       "blocks": [
         {
           "id": "intro-decomposer",
@@ -442,6 +442,13 @@
           "variant": "tip",
           "title": "Des boucles imbriquées",
           "text": "Le côté est tracé 5 × 4 = 20 fois : pour des boucles imbriquées, on **multiplie** les nombres de tours. Entre deux carrés, il reste 60 − 40 = 20 pas d'espace."
+        },
+        {
+          "id": "warning-angle",
+          "type": "callout",
+          "variant": "warning",
+          "title": "De quel angle tourne le lutin ?",
+          "text": "Le lutin tourne de l'angle **extérieur**. Pour un triangle équilatéral, il tourne de 360 ÷ 3 = 120° à chaque coin, et non de 60°. Quand il retrouve son orientation de départ, il a fait un tour complet."
         },
         {
           "id": "ex-polygone",
@@ -509,9 +516,9 @@
           "estimatedDurationMinutes": 3,
           "template": "1) {} ; 2) répéter 10 fois : {} ; 3) {}.",
           "bank": [
+            "afficher le score",
             "mettre le score à 0",
-            "poser une question et compter le point",
-            "afficher le score"
+            "poser une question et compter le point"
           ],
           "expected": [
             "mettre le score à 0",
@@ -614,7 +621,7 @@
           "difficulty": "standard",
           "estimatedDurationMinutes": 12,
           "statement": "On veut programmer le jeu « Devine mon nombre ». L'ordinateur choisit un nombre secret entre 1 et 100. Le joueur propose des nombres et le programme répond « trop grand », « trop petit » ou « gagné ». À la fin, il affiche le nombre d'essais. 1) Quelles variables faut-il ? 2) Découpe le problème en étapes. 3) Écris le programme, avec des blocs ou en français.",
-          "solution": "1) Il faut les variables secret et essais ; la proposition du joueur est dans réponse. 2) Initialiser : choisir secret et mettre essais à 0. Répéter jusqu'à ce que le joueur ait trouvé : demander un nombre, ajouter 1 à essais, comparer. À la fin, afficher essais. 3) Par exemple : mettre essais à 0 ; mettre secret à un nombre aléatoire entre 1 et 100 ; répéter jusqu'à ce que réponse = secret : demander un nombre et attendre, ajouter 1 à essais, si réponse > secret alors dire « trop grand », si réponse < secret alors dire « trop petit » ; fin ; dire « gagné », puis dire essais."
+          "solution": "1) Il faut les variables secret, essais et proposition. 2) Initialiser : choisir secret, mettre essais et proposition à 0. Répéter jusqu'à ce que le joueur ait trouvé : demander un nombre, ajouter 1 à essais, comparer. À la fin, afficher essais. 3) Par exemple : mettre essais à 0 ; mettre proposition à 0 ; mettre secret à un nombre aléatoire entre 1 et 100 ; répéter jusqu'à ce que proposition = secret : demander un nombre et attendre, mettre proposition à réponse, ajouter 1 à essais, si proposition > secret alors dire « trop grand », si proposition < secret alors dire « trop petit » ; fin ; dire « gagné », puis dire essais."
         }
       ]
     }
