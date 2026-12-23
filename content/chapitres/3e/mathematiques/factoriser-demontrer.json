@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 64,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -50,7 +50,7 @@
               "correct": false
             }
           ],
-          "explanation": "4 multiplie les deux termes : 4 × x − 4 × 3 = 4x − 12."
+          "explanation": "4 multiplie les deux termes : 4 × x − 4 × 3 = 4x − 12. On trouve 4x − 3 si on oublie de multiplier 3, et 4x − 7 si on ajoute 4 et 3 au lieu de les multiplier."
         },
         {
           "id": "auto-facteur-commun",
@@ -117,7 +117,7 @@
               "correct": false
             }
           ],
-          "explanation": "Dans (3x + 1)(x − 2), la dernière opération est la multiplication des deux parenthèses. Dans 3(x + 1) − 2, on termine par une soustraction."
+          "explanation": "Dans (3x + 1)(x − 2), la dernière opération est la multiplication des deux parenthèses. Dans 3(x + 1) − 2, on termine par une soustraction. 3x + (x − 2) se termine par une addition."
         }
       ]
     },
@@ -269,9 +269,9 @@
           "competencies": ["c4.num.litteral.factoriser"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
-          "template": "10x² + 15x = {} × ({} + {})",
-          "bank": ["5x", "2x", "3", "5", "3x"],
-          "expected": ["5x", "2x", "3"],
+          "template": "10x² + 15x = {} × (2x + {})",
+          "bank": ["5x", "5", "3", "15", "3x"],
+          "expected": ["5x", "3"],
           "explanation": "10x² = 5x × 2x et 15x = 5x × 3. Donc 10x² + 15x = 5x(2x + 3)."
         },
         {
@@ -351,7 +351,11 @@
             ["Un nombre pair", "2n"],
             ["Un nombre impair", "2n + 1"],
             ["Un multiple de 5", "5n"],
-            ["Deux entiers consécutifs", "n et n + 1"]
+            ["Deux entiers consécutifs", "n et n + 1"],
+            [
+              "Deux nombres pairs quelconques",
+              "2n et 2m (deux lettres, car ils peuvent être différents)"
+            ]
           ]
         },
         {
@@ -394,7 +398,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Un seul contre-exemple suffit",
-          "text": "Pour prouver qu'une affirmation est **fausse**, un seul contre-exemple suffit. « Le carré d'un nombre est toujours plus grand que ce nombre » est faux : 0,5² = 0,25. Mais un exemple qui marche ne prouve jamais qu'elle est vraie."
+          "text": "Pour prouver qu'une affirmation est **fausse**, un seul contre-exemple suffit. « Le carré d'un nombre est toujours plus grand que ce nombre » est faux : 0,5² = 0,25. Le contre-exemple doit remplir la condition de départ, mais pas la conclusion : pour « tout multiple de 3 est impair », 6 convient. Un exemple qui marche, lui, ne prouve jamais que l'affirmation est vraie."
         },
         {
           "id": "ex-ecrire-multiple",
@@ -528,14 +532,30 @@
         {
           "id": "ex-tour-de-magie",
           "type": "exercise",
-          "exerciseType": "numeric",
-          "prompt": "Un magicien annonce : « Choisis un nombre, ajoute 6, multiplie par 2, soustrais 4, divise par 2, soustrais ton nombre de départ. » Quel résultat obtient-on toujours ?",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un magicien annonce : « Choisis un nombre, ajoute 6, multiplie par 2, soustrais 4, divise par 2, soustrais ton nombre de départ. Tu trouves 4 ! » Quelle expression obtient-on juste avant la dernière étape, si x est le nombre choisi ?",
           "competencies": ["c4.num.litteral.demontrer"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 4,
-          "answer": 4,
-          "tolerance": 0,
-          "explanation": "Avec x : (x + 6) × 2 = 2x + 12, puis 2x + 8, puis x + 4, puis 4. Le résultat ne dépend pas de x."
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-x4",
+              "text": "x + 4",
+              "correct": true
+            },
+            {
+              "id": "choix-4",
+              "text": "4",
+              "correct": false
+            },
+            {
+              "id": "choix-x8",
+              "text": "x + 8",
+              "correct": false
+            }
+          ],
+          "explanation": "(x + 6) × 2 = 2x + 12, puis 2x + 8, puis (2x + 8) ÷ 2 = x + 4. En soustrayant x, il reste toujours 4 : le tour marche avec tous les nombres. On trouve x + 8 si on ne divise pas 8 par 2."
         },
         {
           "id": "ex-somme-impairs",
@@ -582,7 +602,7 @@
             },
             {
               "id": "choix-faux",
-              "text": "L'affirmation est fausse : pour n = 11, on obtient un multiple de 11",
+              "text": "L'affirmation est fausse : pour n = 11, on obtient 143 = 11 × 13",
               "correct": true
             },
             {

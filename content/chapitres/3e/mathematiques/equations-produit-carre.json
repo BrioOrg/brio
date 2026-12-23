@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "id": "equations-produit-carre",
+  "title": "Équations produit nul et x² = a",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 66,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "utiliser la racine carrée d'un nombre positif ;",
+            "résoudre une équation du type x² = a ;",
+            "utiliser la propriété du produit nul."
+          ]
+        },
+        {
+          "id": "auto-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule (−9)².",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 81,
+          "tolerance": 0,
+          "explanation": "(−9) × (−9) = 81. Le carré d'un nombre négatif est positif."
+        },
+        {
+          "id": "auto-equation",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 3x + 12 = 0.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -4,
+          "tolerance": 0,
+          "explanation": "3x = −12, donc x = −4."
+        }
+      ]
+    },
+    {
+      "id": "racine",
+      "title": "La racine carrée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "intro-carre",
+          "type": "prose",
+          "text": "Un carré a une aire de 49 cm² : son côté mesure 7 cm, car 7² = 49. Pour une aire de 10 cm², le côté est un peu plus long que 3 cm, car 3² = 9. Aucun nombre décimal n'a pour carré exactement 10 : on a besoin d'une nouvelle notation."
+        },
+        {
+          "id": "def-racine",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Racine carrée",
+          "text": "Soit $a$ un nombre positif ou nul. La **racine carrée** de $a$, notée $\\sqrt{a}$, est le nombre **positif ou nul** dont le carré est $a$ : $\\left(\\sqrt{a}\\right)^2 = a$. Un nombre strictement négatif n'a pas de racine carrée."
+        },
+        {
+          "id": "table-carres",
+          "type": "table",
+          "headers": ["Nombre", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+          "rows": [
+            ["Carré", "1", "4", "9", "16", "25", "36", "49", "64", "81", "100", "121", "144"]
+          ],
+          "caption": "Les carrés à connaitre par cœur. Ils donnent aussi des racines carrées : √81 = 9."
+        },
+        {
+          "id": "methode-encadrer",
+          "type": "steps",
+          "title": "Encadrer une racine carrée, par exemple $\\sqrt{30}$",
+          "steps": [
+            {
+              "text": "Trouver deux carrés consécutifs qui encadrent 30 : 25 < 30 < 36."
+            },
+            {
+              "text": "En déduire l'encadrement entre deux entiers : 5 < √30 < 6."
+            },
+            {
+              "text": "Pour plus de précision, utiliser la calculatrice : √30 ≈ 5,48."
+            }
+          ]
+        },
+        {
+          "id": "warning-moitie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La racine carrée n'est pas la moitié",
+          "text": "√36 = 6, et non 18. De plus, la racine carrée d'une somme n'est pas la somme des racines : √(9 + 16) = √25 = 5, alors que √9 + √16 = 3 + 4 = 7."
+        },
+        {
+          "id": "ex-racine-exacte",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule √121.",
+          "competencies": ["c4.num.racines.carree"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 11,
+          "tolerance": 0,
+          "explanation": "11² = 121 et 11 est positif, donc √121 = 11."
+        },
+        {
+          "id": "ex-encadrer-racine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Entre quels entiers consécutifs se trouve √70 ?",
+          "competencies": ["c4.num.racines.carree"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-89",
+              "text": "Entre 8 et 9",
+              "correct": true
+            },
+            {
+              "id": "choix-3435",
+              "text": "Entre 34 et 36",
+              "correct": false
+            },
+            {
+              "id": "choix-78",
+              "text": "Entre 7 et 8",
+              "correct": false
+            }
+          ],
+          "explanation": "8² = 64 et 9² = 81, donc 64 < 70 < 81 et 8 < √70 < 9. 7 et 8 ne conviennent pas, car 8² est plus petit que 70. On trouve 35 si on prend la moitié de 70."
+        },
+        {
+          "id": "ex-racine-somme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule √(36 + 64).",
+          "competencies": ["c4.num.racines.carree"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "On calcule d'abord sous la racine : 36 + 64 = 100, puis √100 = 10. En ajoutant les racines, on trouverait 6 + 8 = 14."
+        }
+      ]
+    },
+    {
+      "id": "x-carre",
+      "title": "Les équations x² = a",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "intro-x-carre",
+          "type": "prose",
+          "text": "Quels nombres ont pour carré 49 ? 7, bien sûr. Mais aussi −7, car (−7) × (−7) = 49. Une équation du type x² = a peut donc avoir deux solutions."
+        },
+        {
+          "id": "def-x-carre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Résoudre x² = a",
+          "text": "Si $a > 0$, l'équation $x^2 = a$ a **deux** solutions : $\\sqrt{a}$ et $-\\sqrt{a}$. Si $a = 0$, elle a une seule solution : 0. Si $a < 0$, elle n'a **aucune** solution, car un carré n'est jamais négatif."
+        },
+        {
+          "id": "fig-parabole",
+          "type": "figure",
+          "alt": "Courbe de la fonction carré entre −3 et 3. Des pointillés à la hauteur 4 rencontrent la courbe en deux points, d'abscisses −2 et 2.",
+          "caption": "Les solutions de x² = 4 sont les antécédents de 4 : −2 et 2.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": -3,
+                "to": 3,
+                "step": 1,
+                "title": "x"
+              },
+              "y": {
+                "from": -1,
+                "to": 9,
+                "step": 1,
+                "title": "x²"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "f",
+                "expr": "x²",
+                "domain": [-3, 3],
+                "tone": 1
+              }
+            ],
+            "readings": [
+              {
+                "function": "f",
+                "y": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "calcul-x-carre",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $3x^2 - 5 = 70$",
+          "lines": [
+            {
+              "latex": "3x^2 - 5 = 70"
+            },
+            {
+              "latex": "3x^2 = 75",
+              "note": "on ajoute 5",
+              "op": "+5"
+            },
+            {
+              "latex": "x^2 = 25",
+              "note": "on divise par 3",
+              "op": "\\div 3"
+            }
+          ],
+          "conclusion": "L'équation a deux solutions : $5$ et $-5$."
+        },
+        {
+          "id": "tip-geometrie",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Et dans un problème de longueur ?",
+          "text": "Une longueur est positive. Dans un problème de géométrie, comme avec le théorème de Pythagore, on ne garde que la solution positive. Il faut l'écrire : « BC est une longueur, donc BC = √25 = 5. »"
+        },
+        {
+          "id": "ex-solutions-x-carre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les solutions de l'équation x² = 64 ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-8",
+              "text": "8 seulement",
+              "correct": false
+            },
+            {
+              "id": "choix-32",
+              "text": "32 et −32",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "8 et −8",
+              "correct": true
+            }
+          ],
+          "explanation": "8² = 64 et (−8)² = 64 : il y a deux solutions. 32 est la moitié de 64, pas sa racine carrée."
+        },
+        {
+          "id": "ex-sans-solution-carre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien l'équation x² = −9 a-t-elle de solutions ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-zero",
+              "text": "Aucune",
+              "correct": true
+            },
+            {
+              "id": "choix-une",
+              "text": "Une seule : −3",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "Deux : 3 et −3",
+              "correct": false
+            }
+          ],
+          "explanation": "Un carré est toujours positif ou nul. (−3)² = 9 et non −9 : −3 n'est pas solution."
+        },
+        {
+          "id": "ex-solution-positive",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est la solution **positive** de l'équation 2x² + 8 = 106 ?",
+          "competencies": ["c4.num.equations.carre", "c4.num.racines.carree"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "2x² = 98, donc x² = 49. Les solutions sont 7 et −7 ; la solution positive est 7."
+        },
+        {
+          "id": "ex-solution-negative",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est la solution **négative** de l'équation x² = 0,36 ?",
+          "competencies": ["c4.num.equations.carre", "c4.num.racines.carree"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -0.6,
+          "tolerance": 0,
+          "explanation": "0,6 × 0,6 = 0,36. Les solutions sont 0,6 et −0,6 ; la solution négative est −0,6."
+        }
+      ]
+    },
+    {
+      "id": "produit-nul",
+      "title": "Les équations produit nul",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-produit-nul",
+          "type": "prose",
+          "text": "Si on multiplie deux nombres et qu'on trouve 0, c'est que l'un des deux est nul. Cette remarque simple permet de résoudre des équations que l'on ne saurait pas traiter autrement."
+        },
+        {
+          "id": "def-produit-nul",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Propriété du produit nul",
+          "text": "Un produit est nul si, et seulement si, **au moins un** de ses facteurs est nul : $A \\times B = 0$ équivaut à $A = 0$ ou $B = 0$."
+        },
+        {
+          "id": "methode-produit-nul",
+          "type": "steps",
+          "title": "Résoudre (2x − 6)(x + 5) = 0",
+          "steps": [
+            {
+              "text": "Vérifier que c'est un **produit** égal à **zéro**."
+            },
+            {
+              "text": "Écrire : 2x − 6 = 0 **ou** x + 5 = 0."
+            },
+            {
+              "text": "Résoudre chaque équation : x = 3 ou x = −5."
+            },
+            {
+              "text": "Conclure : les solutions sont 3 et −5."
+            }
+          ]
+        },
+        {
+          "id": "calcul-factoriser",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $x^2 = 7x$",
+          "lines": [
+            {
+              "latex": "x^2 = 7x"
+            },
+            {
+              "latex": "x^2 - 7x = 0",
+              "note": "on soustrait 7x pour obtenir zéro",
+              "op": "-7x"
+            },
+            {
+              "latex": "x(x - 7) = 0",
+              "note": "on factorise"
+            }
+          ],
+          "conclusion": "Donc $x = 0$ ou $x - 7 = 0$. Les solutions sont $0$ et $7$."
+        },
+        {
+          "id": "warning-diviser-x",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne divise pas par x",
+          "text": "Si on divise les deux membres de x² = 7x par x, on trouve x = 7 et on **perd** la solution 0. On n'a pas le droit de diviser par un nombre qui peut être nul."
+        },
+        {
+          "id": "warning-pas-zero",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le second membre doit être 0",
+          "text": "Pour (x − 1)(x − 2) = 6, la propriété ne s'applique pas : deux nombres dont le produit est 6 ne valent pas forcément 6. Développer, puis tout ramener dans un seul membre."
+        },
+        {
+          "id": "ex-produit-nul",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les solutions de l'équation (x − 4)(x + 9) = 0 ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-signes",
+              "text": "−4 et 9",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "4 et −9",
+              "correct": true
+            },
+            {
+              "id": "choix-une",
+              "text": "4 seulement",
+              "correct": false
+            }
+          ],
+          "explanation": "x − 4 = 0 donne x = 4 et x + 9 = 0 donne x = −9. Il faut résoudre les deux équations et faire attention aux signes."
+        },
+        {
+          "id": "ex-produit-nul-coefficient",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est la solution **positive** de l'équation (2x − 5)(x + 1) = 0 ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 2.5,
+          "tolerance": 0,
+          "explanation": "2x − 5 = 0 donne x = 2,5. x + 1 = 0 donne x = −1. La solution positive est 2,5."
+        },
+        {
+          "id": "ex-factoriser-resoudre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les solutions de l'équation x² + 3x = 0 ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins3",
+              "text": "−3 seulement",
+              "correct": false
+            },
+            {
+              "id": "choix-trois",
+              "text": "0 et 3",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "0 et −3",
+              "correct": true
+            }
+          ],
+          "explanation": "x(x + 3) = 0, donc x = 0 ou x = −3. En divisant par x, on perdrait la solution 0. Et x + 3 = 0 donne −3, pas 3."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 26,
+      "blocks": [
+        {
+          "id": "ex-cote-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un terrain carré a une aire de 900 m². Quelle est la longueur de son côté ?",
+          "competencies": ["c4.num.equations.carre", "c4.num.racines.carree"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 30,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "x² = 900 donne x = 30 ou x = −30. Une longueur est positive : le côté mesure 30 m."
+        },
+        {
+          "id": "ex-triple-aire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un rectangle est trois fois plus long que large. Son aire est 108 cm². Calcule sa largeur.",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "On note x la largeur : x × 3x = 108, donc 3x² = 108 et x² = 36. La largeur mesure 6 cm."
+        },
+        {
+          "id": "ex-chute-libre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La distance parcourue en chute libre, en mètres, est environ d = 5t², avec t en secondes. Combien de temps met une pierre pour tomber de 80 m ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "unit": "s",
+          "explanation": "5t² = 80, donc t² = 16. Une durée est positive : t = 4 s."
+        },
+        {
+          "id": "ex-developper-ou-non",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour résoudre (3x − 1)(x + 2) = 0, quelle est la meilleure première étape ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dev",
+              "text": "Développer le produit",
+              "correct": false
+            },
+            {
+              "id": "choix-nul",
+              "text": "Écrire 3x − 1 = 0 ou x + 2 = 0",
+              "correct": true
+            },
+            {
+              "id": "choix-div",
+              "text": "Diviser les deux membres par x",
+              "correct": false
+            }
+          ],
+          "explanation": "Le produit est déjà égal à zéro : on applique la propriété. Développer donne 3x² + 5x − 2 = 0, que l'on ne sait pas résoudre directement. Diviser par x ne simplifie rien."
+        },
+        {
+          "id": "ex-nombre-egal-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un nombre **non nul** est égal au quart de son carré. Quel est ce nombre ?",
+          "competencies": ["c4.num.equations.carre"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "x = x²/4, donc x² = 4x, puis x² − 4x = 0 et x(x − 4) = 0. Les solutions sont 0 et 4. Le nombre non nul est 4."
+        },
+        {
+          "id": "ex-disque-rayon",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un disque a une aire de 50 cm². Son rayon r vérifie π × r² = 50. Calcule r, arrondi au dixième.",
+          "competencies": ["c4.num.equations.carre", "c4.num.racines.carree"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 4.0,
+          "tolerance": 0.05,
+          "unit": "cm",
+          "explanation": "r² = 50 ÷ π ≈ 15,9. Un rayon est positif : r = √(50 ÷ π) ≈ 4,0 cm."
+        },
+        {
+          "id": "ex-rediger-factoriser",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "On considère l'expression E = (x + 3)(2x − 1) − (x + 3)(x + 4). 1) Factorise E. 2) Résous l'équation E = 0. 3) Vérifie une des solutions dans l'expression de départ.",
+          "solution": "1) E = (x + 3)[(2x − 1) − (x + 4)] = (x + 3)(2x − 1 − x − 4) = (x + 3)(x − 5). 2) (x + 3)(x − 5) = 0, donc x = −3 ou x = 5. Les solutions sont −3 et 5. 3) Pour x = 5 : 8 × 9 − 8 × 9 = 0. La solution convient."
+        }
+      ]
+    }
+  ]
+}

@@ -30,13 +30,13 @@ prérequis de la dernière colonne.
 | 8 | `triangles-semblables` | Les triangles semblables | `geo.triangles.semblables` | 4 | ✅ |
 | 9 | `equations-premier-degre` | Équations du premier degré et problèmes | `num.equations.premier-degre`, `num.equations.mettre-en-equation` | 5 | ✅ |
 | 10 | `notion-de-fonction` | La notion de fonction | `ogd.fonctions.notion`, `ogd.fonctions.representations` | 5 | ✅ |
-| 11 | `trigonometrie` | Cosinus, sinus, tangente | `geo.trigonometrie.rapports`, `geo.trigonometrie.calculer-longueur`, `geo.trigonometrie.calculer-angle` | 2, 8 | 📝 |
-| 12 | `factoriser-demontrer` | Factoriser et démontrer | `num.litteral.factoriser`, `num.litteral.demontrer` | 5 | 📝 |
-| 13 | `evolutions-ratios` | Pourcentages d'évolution et ratios | `ogd.proportionnalite.quatrieme`, `ogd.proportionnalite.pourcentages`, `ogd.proportionnalite.ratio` | 1 | 📝 |
-| 14 | `homothetie-agrandissement` | Homothétie, agrandissement, réduction | `geo.transformations.homothetie`, `gm.agrandissement.effets` | 4, 7 | 🔲 |
-| 15 | `fonctions-lineaires-affines` | Fonctions linéaires et affines | `ogd.fonctions.lineaires-affines`, `ogd.fonctions.modeliser`, `ogd.proportionnalite.reconnaitre`, `ogd.proportionnalite.graphique` | 9, 10, 13 | 🔲 |
-| 16 | `probabilites-deux-epreuves` | Probabilités : une et deux épreuves | `ogd.probabilites.proprietes`, `ogd.probabilites.calculer`, `ogd.probabilites.frequences` | 3 | 🔲 |
-| 17 | `equations-produit-carre` | Équations produit nul et x² = a | `num.equations.carre`, `num.racines.carree` | 9, 12 | 🔲 |
+| 11 | `trigonometrie` | Cosinus, sinus, tangente | `geo.trigonometrie.rapports`, `geo.trigonometrie.calculer-longueur`, `geo.trigonometrie.calculer-angle` | 2, 8 | ✅ |
+| 12 | `factoriser-demontrer` | Factoriser et démontrer | `num.litteral.factoriser`, `num.litteral.demontrer` | 5 | ✅ |
+| 13 | `evolutions-ratios` | Pourcentages d'évolution et ratios | `ogd.proportionnalite.quatrieme`, `ogd.proportionnalite.pourcentages`, `ogd.proportionnalite.ratio` | 1 | ✅ |
+| 14 | `homothetie-agrandissement` | Homothétie, agrandissement, réduction | `geo.transformations.homothetie`, `gm.agrandissement.effets` | 4, 7 | 📝 |
+| 15 | `fonctions-lineaires-affines` | Fonctions linéaires et affines | `ogd.fonctions.lineaires-affines`, `ogd.fonctions.modeliser`, `ogd.proportionnalite.reconnaitre`, `ogd.proportionnalite.graphique` | 9, 10, 13 | 📝 |
+| 16 | `probabilites-deux-epreuves` | Probabilités : une et deux épreuves | `ogd.probabilites.proprietes`, `ogd.probabilites.calculer`, `ogd.probabilites.frequences` | 3 | 📝 |
+| 17 | `equations-produit-carre` | Équations produit nul et x² = a | `num.equations.carre`, `num.racines.carree` | 9, 12 | 📝 |
 | 18 | `translation-rotation` | Translations, rotations et frises | `geo.transformations.translation`, `geo.transformations.rotation`, `geo.transformations.conservation` | | 🔲 |
 | 19 | `solides-sections` | Solides : volumes et sections | `geo.espace.representer`, `geo.espace.sections`, `gm.volumes.pyramide-cone` | 2, 14 | 🔲 |
 | 20 | `boule-sphere-reperage` | La boule, la sphère et le globe | `gm.volumes.boule`, `geo.reperage.espace` | 19 | 🔲 |

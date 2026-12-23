@@ -6,7 +6,7 @@
   "level": "3e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 74,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -286,6 +286,9 @@
             },
             {
               "text": "Écrire l'égalité, remplacer, puis calculer. La calculatrice doit être en **degrés**."
+            },
+            {
+              "text": "Si on connait déjà deux côtés et qu'on cherche le troisième, sans angle, utiliser plutôt le théorème de Pythagore."
             }
           ]
         },
@@ -294,7 +297,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Côté cherché au numérateur",
-          "text": "Le triangle ABC est rectangle en B. L'angle en A mesure 35° et AC = 9 cm. On cherche BC. [BC] est opposé à l'angle en A et [AC] est l'hypoténuse : on utilise le sinus."
+          "text": "Le triangle ABC est rectangle en B. L'angle en A mesure 35° et AC = 9 cm. On cherche BC. [BC] est opposé à l'angle en A et [AC] est l'hypoténuse : on utilise le sinus. sin(35°) = BC ÷ AC, donc BC = AC × sin(35°)."
         },
         {
           "id": "calcul-bc",
@@ -307,7 +310,7 @@
             },
             {
               "latex": "= 9 \\times \\sin(35°)",
-              "note": "car sin(35°) = BC ÷ AC"
+              "note": "on remplace AC par 9"
             },
             {
               "latex": "\\approx 5{,}2",
@@ -321,7 +324,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Côté cherché au dénominateur",
-          "text": "Le triangle KLM est rectangle en L. L'angle en K mesure 50° et KL = 6 cm. On cherche l'hypoténuse KM. [KL] est adjacent à l'angle en K : on utilise le cosinus."
+          "text": "Le triangle KLM est rectangle en L. L'angle en K mesure 50° et KL = 6 cm. On cherche l'hypoténuse KM. [KL] est adjacent à l'angle en K : on utilise le cosinus. cos(50°) = KL ÷ KM, donc KM = KL ÷ cos(50°)."
         },
         {
           "id": "calcul-km",
@@ -334,7 +337,7 @@
             },
             {
               "latex": "= \\dfrac{6}{\\cos(50°)}",
-              "note": "car cos(50°) = KL ÷ KM"
+              "note": "on remplace KL par 6"
             },
             {
               "latex": "\\approx 9{,}3",
@@ -478,7 +481,7 @@
           "answer": 24,
           "tolerance": 0,
           "unit": "°",
-          "explanation": "[BC] est opposé à l'angle en A et [AB] est l'hypoténuse. sin(A) = 8 ÷ 20 = 0,4. La touche arcsin donne environ 24°."
+          "explanation": "[BC] est opposé à l'angle en A et [AB] est l'hypoténuse. Le sinus de l'angle en A vaut 8 ÷ 20 = 0,4. La touche arcsin donne environ 24°."
         },
         {
           "id": "ex-angle-tangente",
@@ -491,7 +494,7 @@
           "answer": 57,
           "tolerance": 0,
           "unit": "°",
-          "explanation": "[NP] est opposé à l'angle en M et [MN] lui est adjacent. tan(M) = 14 ÷ 9. La touche arctan donne environ 57°. On trouve 33° si on inverse les deux côtés."
+          "explanation": "[NP] est opposé à l'angle en M et [MN] lui est adjacent. La tangente de l'angle en M vaut 14 ÷ 9. La touche arctan donne environ 57°. On trouve 33° si on inverse les deux côtés."
         },
         {
           "id": "ex-autre-angle",
@@ -572,7 +575,7 @@
           "id": "ex-cerf-volant",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Un cerf-volant est au bout d'un fil tendu de 40 m, qui fait un angle de 52° avec le sol. Le fil est tenu à 1,5 m du sol. À quelle hauteur est le cerf-volant ? Arrondis au mètre.",
+          "prompt": "Un cerf-volant est au bout d'un fil tendu de 40 m, qui fait un angle de 52° avec l'horizontale. Le fil est tenu à 1,5 m du sol. À quelle hauteur est le cerf-volant ? Arrondis au mètre.",
           "competencies": ["c4.geo.trigonometrie.calculer-longueur"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 4,

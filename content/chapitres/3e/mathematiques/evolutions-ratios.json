@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 72,
-  "status": "draft",
+  "estimatedDurationMinutes": 73,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -84,7 +84,7 @@
               "latex": "\\dfrac{10 \\times 450}{6}"
             },
             {
-              "latex": "= \\dfrac{4500}{6}",
+              "latex": "= \\dfrac{4\\,500}{6}",
               "note": "on multiplie en croix"
             },
             {
@@ -99,7 +99,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Est-ce vraiment proportionnel ?",
-          "text": "L'âge et la taille ne sont pas proportionnels : à 20 ans, on ne mesure pas le double de sa taille à 10 ans. Vérifie que la situation est proportionnelle **avant** de faire un produit en croix."
+          "text": "L'âge et la taille ne sont pas proportionnels : à 20 ans, on ne mesure pas le double de sa taille à 10 ans. Un prix qui comprend une partie fixe, comme un abonnement, n'est pas proportionnel à la quantité. Vérifie que la situation est proportionnelle **avant** de faire un produit en croix."
         },
         {
           "id": "ex-quatrieme-simple",
@@ -313,7 +313,7 @@
       "id": "ratios",
       "title": "Partager selon un ratio",
       "kind": "lesson",
-      "estimatedDurationMinutes": 13,
+      "estimatedDurationMinutes": 14,
       "blocks": [
         {
           "id": "def-ratio",
@@ -338,6 +338,9 @@
             },
             {
               "text": "Vérifier que la somme redonne la quantité totale."
+            },
+            {
+              "text": "Si on connait déjà la quantité d'un des nombres du ratio, la diviser par ce nombre pour trouver une part."
             }
           ]
         },
@@ -354,6 +357,13 @@
           "variant": "warning",
           "title": "Ratio 2 : 3 ne veut pas dire deux tiers du total",
           "text": "Dans le ratio 2 : 3, Lou reçoit 2 parts sur **5**, soit 2/5 du total. Elle a les 2/3 de ce que Max reçoit, pas les 2/3 de toutes les billes."
+        },
+        {
+          "id": "tip-ratios-egaux",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des ratios égaux",
+          "text": "Un ratio ne change pas si on **multiplie** ses nombres par un même nombre : 2 : 3 et 8 : 12 sont le même ratio. Si on **ajoute** le même nombre, il change. L'ordre compte aussi : 2 : 3 n'est pas 3 : 2."
         },
         {
           "id": "ex-partage-deux",
