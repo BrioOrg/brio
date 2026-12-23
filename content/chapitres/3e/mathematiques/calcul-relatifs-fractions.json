@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 73,
-  "status": "draft",
+  "estimatedDurationMinutes": 76,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -34,7 +34,7 @@
           "estimatedDurationMinutes": 1,
           "answer": -3,
           "tolerance": 0,
-          "explanation": "Les signes sont contraires : on soustrait les distances à zéro, 7 − 4 = 3, et on garde le signe de −7. Le résultat est −3."
+          "explanation": "Les signes sont contraires : on soustrait les distances à zéro, 7 − 4 = 3, et on garde le signe de −7, qui est le plus éloigné de zéro. Le résultat est −3."
         },
         {
           "id": "auto-somme-fractions",
@@ -82,20 +82,22 @@
           "type": "table",
           "headers": ["Produit", "Résultat"],
           "rows": [
+            ["4 × (−3)", "−12"],
+            ["3 × (−3)", "−9"],
             ["2 × (−3)", "−6"],
             ["1 × (−3)", "−3"],
             ["0 × (−3)", "0"],
             ["(−1) × (−3)", "3"],
             ["(−2) × (−3)", "6"]
           ],
-          "caption": "Le résultat augmente de 3 à chaque ligne : après 0 vient 3."
+          "caption": "Le résultat augmente de 3 à chaque ligne : après 0 vient 3. Cette régularité illustre la règle des signes, que l'on admet."
         },
         {
           "id": "def-regle-signes",
           "type": "callout",
           "variant": "definition",
           "title": "Règle des signes",
-          "text": "Le produit de deux nombres relatifs **de même signe** est **positif**. Le produit de deux nombres relatifs **de signes contraires** est **négatif**. On multiplie ensuite les distances à zéro. La règle est la même pour un quotient."
+          "text": "Le produit de deux nombres relatifs **de même signe** est **positif**. Le produit de deux nombres relatifs **de signes contraires** est **négatif**. On multiplie ensuite les distances à zéro. Pour un quotient, avec un diviseur non nul, la règle des signes est la même et on **divise** les distances à zéro."
         },
         {
           "id": "exemple-signes",
@@ -166,7 +168,7 @@
         {
           "id": "intro-plusieurs-facteurs",
           "type": "prose",
-          "text": "Avec plusieurs facteurs, on compte les facteurs négatifs. Deux facteurs négatifs donnent un produit positif, donc ils se compensent. S'il y a un nombre **pair** de facteurs négatifs, le produit est positif ; s'il y en a un nombre **impair**, il est négatif."
+          "text": "Avec plusieurs facteurs non nuls, on compte les facteurs négatifs. Deux facteurs négatifs donnent un produit positif, donc ils se compensent. S'il y a un nombre **pair** de facteurs négatifs, le produit est positif ; s'il y en a un nombre **impair**, il est négatif."
         },
         {
           "id": "ex-trois-facteurs",
@@ -206,7 +208,7 @@
               "correct": false
             }
           ],
-          "explanation": "Quatre est un nombre pair : les facteurs négatifs se compensent deux à deux et le produit est positif. Comparer le nombre de facteurs négatifs et positifs ne sert à rien."
+          "explanation": "Quatre est un nombre pair : les facteurs négatifs se compensent deux à deux et le produit est positif. Le signe dépend seulement du nombre de facteurs négatifs : ni les valeurs, ni le nombre de facteurs positifs ne comptent."
         }
       ]
     },
@@ -214,7 +216,7 @@
       "id": "multiplier-fractions",
       "title": "Multiplier des fractions",
       "kind": "lesson",
-      "estimatedDurationMinutes": 10,
+      "estimatedDurationMinutes": 12,
       "blocks": [
         {
           "id": "intro-fraction-fraction",
@@ -225,7 +227,7 @@
           "id": "fig-potager",
           "type": "figure",
           "alt": "Un carré représente le terrain. Il est partagé en 4 colonnes et 5 lignes, soit 20 cases égales. Les 3 colonnes de gauche forment le jardin. Dans ces colonnes, les 2 lignes du bas sont colorées : 6 cases, le potager.",
-          "caption": "Le terrain est coupé en 4 × 5 = 20 cases. Le potager en occupe 2 × 3 = 6.",
+          "caption": "Le terrain est coupé en 4 × 5 = 20 cases. Le jardin : les 3 colonnes de gauche. Le potager : 2 × 3 = 6 cases du jardin.",
           "spec": {
             "points": [
               {
@@ -378,6 +380,11 @@
             ],
             "polygons": [
               {
+                "vertices": ["p00", "q30", "h30", "p05"],
+                "tone": 2,
+                "fill": "soft"
+              },
+              {
                 "vertices": ["p00", "q30", "q32", "q02"],
                 "tone": 1,
                 "fill": "soft"
@@ -419,6 +426,11 @@
           }
         },
         {
+          "id": "conclusion-potager",
+          "type": "prose",
+          "text": "Le potager occupe 6 cases sur 20 : $\\dfrac{2}{5} \\times \\dfrac{3}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}$ du terrain."
+        },
+        {
           "id": "def-produit-fractions",
           "type": "callout",
           "variant": "definition",
@@ -458,6 +470,13 @@
           "variant": "tip",
           "title": "Simplifie avant de multiplier",
           "text": "Les nombres restent petits et le résultat est déjà simplifié. Sinon, il faudrait simplifier 350 sur 315."
+        },
+        {
+          "id": "warning-additionner",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Multiplier n'est pas additionner",
+          "text": "On ne multiplie pas « en croix », et on n'additionne pas les numérateurs et les dénominateurs : $\\dfrac{1}{2} \\times \\dfrac{1}{3} = \\dfrac{1}{6}$ et non $\\dfrac{2}{5}$. Une fraction négative s'écrit $-\\dfrac{1}{2} = \\dfrac{-1}{2} = \\dfrac{1}{-2}$, et la règle des signes s'applique aussi aux fractions."
         },
         {
           "id": "ex-produit-fractions",
@@ -529,7 +548,7 @@
               "correct": true
             }
           ],
-          "explanation": "Les signes sont contraires : le produit est négatif. $\\dfrac{5 \\times 3}{6 \\times 10} = \\dfrac{15}{60} = \\dfrac{1}{4}$, donc le résultat est $-\\dfrac{1}{4}$."
+          "explanation": "Les signes sont contraires : le produit est négatif. $\\dfrac{5 \\times 3}{6 \\times 10} = \\dfrac{15}{60} = \\dfrac{1}{4}$, donc le résultat est $-\\dfrac{1}{4}$. On trouve $-\\dfrac{8}{16}$ si on additionne au lieu de multiplier."
         }
       ]
     },
@@ -537,7 +556,7 @@
       "id": "diviser-fractions",
       "title": "Diviser par une fraction",
       "kind": "lesson",
-      "estimatedDurationMinutes": 10,
+      "estimatedDurationMinutes": 11,
       "blocks": [
         {
           "id": "def-inverse",
@@ -563,7 +582,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Diviser par un nombre",
-          "text": "Diviser par un nombre non nul revient à **multiplier par son inverse** : $\\dfrac{a}{b} \\div \\dfrac{c}{d} = \\dfrac{a}{b} \\times \\dfrac{d}{c}$."
+          "text": "Diviser par un nombre non nul revient à **multiplier par son inverse** : $\\dfrac{a}{b} \\div \\dfrac{c}{d} = \\dfrac{a}{b} \\times \\dfrac{d}{c}$, avec $b$, $c$ et $d$ non nuls."
         },
         {
           "id": "calcul-diviser",
@@ -587,6 +606,13 @@
               "note": "on simplifie par 5 et par 3"
             }
           ]
+        },
+        {
+          "id": "warning-seconde",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quelle fraction inverser ?",
+          "text": "On inverse toujours la **seconde**, celle par laquelle on divise. La première ne change pas."
         },
         {
           "id": "ex-inverse",
@@ -711,7 +737,7 @@
           "id": "warning-gauche-droite",
           "type": "callout",
           "variant": "warning",
-          "title": "Ne commence pas par la gauche",
+          "title": "Ne commence pas toujours par la gauche",
           "text": "Dans ce calcul, $\\dfrac{7}{4} - \\dfrac{3}{4} = 1$ est tentant, mais la multiplication est prioritaire. Souligne à chaque étape le calcul que tu effectues."
         },
         {
@@ -719,7 +745,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Contrôle avec un ordre de grandeur",
-          "text": "Pour −19,8 × 5,1, calcule de tête −20 × 5 = −100. Si la calculatrice affiche −10,098, tu as mal placé une virgule."
+          "text": "Pour contrôler −19,8 × 5,1 : de tête, −20 × 5 = −100. Une calculatrice qui affiche −10,098 signale une virgule mal placée."
         },
         {
           "id": "ex-priorite-relatifs",
@@ -780,7 +806,7 @@
               "correct": false
             }
           ],
-          "explanation": "Le produit d'abord : $\\dfrac{1}{2} \\times \\dfrac{1}{3} = \\dfrac{1}{6}$. Puis $\\dfrac{3}{6} + \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}$. On trouve $\\dfrac{1}{3}$ si on additionne en premier."
+          "explanation": "Le produit d'abord : $\\dfrac{1}{2} \\times \\dfrac{1}{3} = \\dfrac{1}{6}$. Puis $\\dfrac{3}{6} + \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}$. On trouve $\\dfrac{1}{3}$ si on additionne en premier, et $\\dfrac{1}{4}$ si on additionne les dénominateurs."
         },
         {
           "id": "ex-ordre-grandeur",
@@ -828,7 +854,7 @@
           "estimatedDurationMinutes": 2,
           "answer": 1700,
           "tolerance": 0,
-          "explanation": "On change l'ordre des facteurs : (−4) × (−25) = 100, puis 100 × 17 = 1 700."
+          "explanation": "On change l'ordre des facteurs : (−4) × (−25) = 100, puis 100 × 17 = 1 700."
         },
         {
           "id": "ex-temperature-moyenne",
@@ -886,14 +912,11 @@
           "explanation": "(−4) × (−3) = 12, puis 12 + 6 = 18, puis 18 ÷ (−2) = −9."
         },
         {
-          "id": "ex-heritage",
+          "id": "ex-economies",
           "type": "exercise",
           "exerciseType": "numeric",
           "prompt": "Nora dépense $\\dfrac{1}{3}$ de ses économies pour un casque, puis $\\dfrac{3}{4}$ de ce qui lui reste pour un vélo. Il lui reste alors 40 €. Combien avait-elle d'économies au départ ?",
-          "competencies": [
-            "c4.num.fractions.multiplication-division",
-            "c4.num.relatifs.enchainements"
-          ],
+          "competencies": ["c4.num.fractions.multiplication-division"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 5,
           "answer": 240,

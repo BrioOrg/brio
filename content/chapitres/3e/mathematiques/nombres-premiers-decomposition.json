@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 62,
-  "status": "draft",
+  "estimatedDurationMinutes": 64,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -110,7 +110,7 @@
               "text": "On s'arrête dès que le carré du nombre premier dépasse 97. Ici, 11² = 121 dépasse 97 : il suffit de tester 2, 3, 5 et 7."
             },
             {
-              "text": "Aucun ne divise 97, donc 97 est premier. Si 97 avait un diviseur plus grand, il en aurait aussi un plus petit que 10."
+              "text": "Aucun ne divise 97, donc 97 est premier. Si 97 était le produit de deux entiers plus grands que 1, l'un des deux serait plus petit que 10, et 97 serait divisible par 2, 3, 5 ou 7."
             }
           ]
         },
@@ -261,26 +261,26 @@
           "id": "ex-completer-decomposition",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Complète la décomposition de 90 en facteurs premiers.",
+          "prompt": "Complète la décomposition de 198 en facteurs premiers, rangés du plus petit au plus grand.",
           "competencies": ["c4.num.arithmetique.decomposition"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
-          "template": "90 = 2 × {} × {}",
-          "bank": ["3²", "9", "5", "15", "10"],
-          "expected": ["3²", "5"],
-          "explanation": "90 = 2 × 45 = 2 × 9 × 5 = 2 × 3² × 5. On n'utilise ni 9, ni 10, ni 15, qui ne sont pas premiers."
+          "template": "198 = 2 × {} × {}",
+          "bank": ["3²", "9", "11", "33", "99"],
+          "expected": ["3²", "11"],
+          "explanation": "198 = 2 × 99 = 2 × 9 × 11 = 2 × 3² × 11. On n'utilise ni 9, ni 33, ni 99, qui ne sont pas premiers."
         },
         {
           "id": "ex-plus-grand-facteur",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Quel est le plus grand nombre premier dans la décomposition de 1 050 ?",
+          "prompt": "Quel est le plus grand nombre premier dans la décomposition de 1 050 ?",
           "competencies": ["c4.num.arithmetique.decomposition"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
           "answer": 7,
           "tolerance": 0,
-          "explanation": "1 050 = 2 × 525 = 2 × 3 × 175 = 2 × 3 × 5 × 35 = 2 × 3 × 5² × 7. Le plus grand facteur premier est 7."
+          "explanation": "1 050 = 2 × 525 = 2 × 3 × 175 = 2 × 3 × 5 × 35 = 2 × 3 × 5² × 7. Le plus grand facteur premier est 7."
         }
       ]
     },
@@ -326,7 +326,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Le plus grand diviseur commun",
-          "text": "Le produit des facteurs premiers communs, ici 2 × 3 × 7 = 42, est le plus grand nombre qui divise à la fois 84 et 126. Il sert aussi à résoudre des problèmes de partage."
+          "text": "Le produit des facteurs premiers communs, ici 2 × 3 × 7 = 42, est le plus grand nombre qui divise à la fois 84 et 126. Il sert aussi à résoudre des problèmes de partage. Un facteur commun se compte autant de fois qu'il apparait dans **les deux** décompositions : pour 24 = 2³ × 3 et 36 = 2² × 3², on prend 2² × 3 = 12."
         },
         {
           "id": "ex-irreductible-reconnaitre",
@@ -384,6 +384,37 @@
       ]
     },
     {
+      "id": "multiple-commun",
+      "title": "Des phénomènes qui se répètent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "def-multiple-commun",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Plus petit multiple commun",
+          "text": "Pour savoir quand deux phénomènes réguliers se reproduisent ensemble, on cherche le plus petit nombre non nul qui est un multiple des deux durées."
+        },
+        {
+          "id": "methode-bus",
+          "type": "steps",
+          "title": "Exemple : deux bus partent ensemble, puis l'un toutes les 12 min et l'autre toutes les 20 min",
+          "steps": [
+            {
+              "text": "On décompose les deux durées : 12 = 2² × 3 et 20 = 2² × 5."
+            },
+            {
+              "text": "On prend chaque facteur premier avec son plus grand exposant : 2² × 3 × 5 = 60."
+            },
+            {
+              "text": "On vérifie : 60 = 5 × 12 = 3 × 20. Les bus repartent ensemble au bout de 60 min."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "exercices",
       "title": "Problèmes",
       "kind": "exercises",
@@ -393,13 +424,13 @@
           "id": "ex-bouquets",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Une fleuriste a 84 roses et 126 tulipes. Elle veut utiliser toutes les fleurs et composer des bouquets tous identiques. Quel est le plus grand nombre de bouquets possible ?",
+          "prompt": "Une fleuriste a 90 roses et 126 tulipes. Elle veut utiliser toutes les fleurs et composer des bouquets tous identiques. Quel est le plus grand nombre de bouquets possible ?",
           "competencies": ["c4.num.arithmetique.decomposition"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 4,
-          "answer": 42,
+          "answer": 18,
           "tolerance": 0,
-          "explanation": "Le nombre de bouquets divise 84 et 126. 84 = 2² × 3 × 7 et 126 = 2 × 3² × 7 : le plus grand diviseur commun est 2 × 3 × 7 = 42. Chaque bouquet contient 2 roses et 3 tulipes."
+          "explanation": "Le nombre de bouquets divise 90 et 126. 90 = 2 × 3² × 5 et 126 = 2 × 3² × 7 : le plus grand diviseur commun est 2 × 3² = 18. Chaque bouquet contient 5 roses et 7 tulipes."
         },
         {
           "id": "ex-carrelage",
@@ -503,8 +534,8 @@
           "competencies": [],
           "difficulty": "standard",
           "estimatedDurationMinutes": 7,
-          "statement": "Un chocolatier a 180 chocolats noirs et 150 chocolats au lait. Il veut remplir des sachets tous identiques, sans rien laisser. 1) Décompose 180 et 150 en facteurs premiers. 2) Quel est le plus grand nombre de sachets possible ? 3) Que contient alors chaque sachet ?",
-          "solution": "1) 180 = 2² × 3² × 5 et 150 = 2 × 3 × 5². 2) Le nombre de sachets doit diviser 180 et 150. Le plus grand diviseur commun est 2 × 3 × 5 = 30, donc 30 sachets au maximum. 3) 180 ÷ 30 = 6 et 150 ÷ 30 = 5 : chaque sachet contient 6 chocolats noirs et 5 chocolats au lait."
+          "statement": "Un chocolatier a 210 chocolats noirs et 150 chocolats au lait. Il veut remplir des sachets tous identiques, sans rien laisser. 1) Décompose 210 et 150 en facteurs premiers. 2) Quel est le plus grand nombre de sachets possible ? 3) Que contient alors chaque sachet ?",
+          "solution": "1) 210 = 2 × 3 × 5 × 7 et 150 = 2 × 3 × 5². 2) Le nombre de sachets doit diviser 210 et 150. Le plus grand diviseur commun est 2 × 3 × 5 = 30, donc 30 sachets au maximum. 3) 210 ÷ 30 = 7 et 150 ÷ 30 = 5 : chaque sachet contient 7 chocolats noirs et 5 chocolats au lait."
         }
       ]
     }

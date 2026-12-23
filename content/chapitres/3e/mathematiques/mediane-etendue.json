@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "id": "mediane-etendue",
+  "title": "Statistiques : moyenne, médiane, étendue",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 73,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "calculer une moyenne, simple ou pondérée ;",
+            "déterminer et interpréter une médiane et une étendue ;",
+            "comparer des séries et lire un diagramme avec un œil critique."
+          ]
+        },
+        {
+          "id": "auto-moyenne",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule la moyenne de 8, 11 et 14.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 11,
+          "tolerance": 0,
+          "explanation": "(8 + 11 + 14) ÷ 3 = 33 ÷ 3 = 11."
+        },
+        {
+          "id": "auto-frequence",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans une classe de 25 élèves, 9 viennent à vélo. Quel pourcentage de la classe cela représente-t-il ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 36,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "9 ÷ 25 = 0,36 = 36 %."
+        }
+      ]
+    },
+    {
+      "id": "moyenne",
+      "title": "La moyenne, simple et pondérée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "intro-moyenne",
+          "type": "prose",
+          "text": "La moyenne répond à la question : « Si toutes les valeurs étaient égales, avec le même total, combien vaudraient-elles ? »"
+        },
+        {
+          "id": "def-moyenne",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Moyenne",
+          "text": "La **moyenne** d'une série est la somme des valeurs divisée par l'effectif total. Quand une valeur se répète, on la multiplie par son effectif : c'est une moyenne **pondérée**."
+        },
+        {
+          "id": "intro-buts",
+          "type": "prose",
+          "text": "Une équipe de handball a noté le nombre de buts marqués par Lina dans chacun des 20 matchs de la saison."
+        },
+        {
+          "id": "table-buts",
+          "type": "table",
+          "headers": ["Nombre de buts", "0", "1", "2", "3", "4"],
+          "rows": [["Nombre de matchs", "3", "6", "5", "4", "2"]]
+        },
+        {
+          "id": "calcul-buts",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Nombre moyen de buts par match",
+          "lines": [
+            {
+              "latex": "\\dfrac{0 \\times 3 + 1 \\times 6 + 2 \\times 5 + 3 \\times 4 + 4 \\times 2}{3 + 6 + 5 + 4 + 2}"
+            },
+            {
+              "latex": "= \\dfrac{36}{20}",
+              "note": "36 buts en 20 matchs"
+            },
+            {
+              "latex": "= 1{,}8",
+              "note": "on divise"
+            }
+          ],
+          "conclusion": "Lina marque en moyenne 1,8 but par match. Une moyenne peut être une valeur qui n'apparait jamais dans la série."
+        },
+        {
+          "id": "warning-diviser",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Par quoi diviser ?",
+          "text": "On divise par l'**effectif total** (20 matchs), pas par le nombre de colonnes du tableau (5). Et on n'oublie pas les matchs à 0 but : ils comptent dans l'effectif."
+        },
+        {
+          "id": "ex-moyenne-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un randonneur a marché 12 km, 9 km, 15 km et 10 km en quatre jours. Quelle distance a-t-il parcourue en moyenne chaque jour ?",
+          "competencies": ["c4.ogd.statistiques.moyenne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 11.5,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "(12 + 9 + 15 + 10) ÷ 4 = 46 ÷ 4 = 11,5 km."
+        },
+        {
+          "id": "ex-moyenne-ponderee",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un immeuble, 4 appartements ont 1 habitant, 6 en ont 2, 7 en ont 3 et 3 en ont 5. Quel est le nombre moyen d'habitants par appartement ?",
+          "competencies": ["c4.ogd.statistiques.moyenne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2.6,
+          "tolerance": 0,
+          "explanation": "Il y a 4 × 1 + 6 × 2 + 7 × 3 + 3 × 5 = 52 habitants pour 4 + 6 + 7 + 3 = 20 appartements. 52 ÷ 20 = 2,6."
+        },
+        {
+          "id": "ex-note-manquante",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Après 4 contrôles, Yanis a 13 de moyenne. Quelle note doit-il obtenir au cinquième contrôle, de même coefficient, pour avoir 14 de moyenne ?",
+          "competencies": ["c4.ogd.statistiques.moyenne"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 18,
+          "tolerance": 0,
+          "explanation": "Le total des 4 notes est 4 × 13 = 52. Pour 14 de moyenne sur 5 notes, il faut un total de 5 × 14 = 70. Il manque 70 − 52 = 18."
+        }
+      ]
+    },
+    {
+      "id": "mediane",
+      "title": "La médiane et l'étendue",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "intro-salaires",
+          "type": "prose",
+          "text": "Dans une petite entreprise, les salaires mensuels sont 1 500 €, 1 600 €, 1 600 €, 1 700 € et 8 600 €. La moyenne est de 3 000 €, mais quatre salariés sur cinq gagnent bien moins. Il faut un autre indicateur."
+        },
+        {
+          "id": "def-mediane",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Médiane",
+          "text": "On **range** les valeurs dans l'ordre croissant. La **médiane** partage la série en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, et au moins la moitié lui sont supérieures ou égales."
+        },
+        {
+          "id": "methode-mediane",
+          "type": "steps",
+          "title": "Trouver la médiane",
+          "steps": [
+            {
+              "text": "Ranger toutes les valeurs dans l'ordre croissant, en répétant celles qui se répètent."
+            },
+            {
+              "text": "Si l'effectif est impair, la médiane est la valeur du milieu. Pour 7 valeurs, c'est la 4e."
+            },
+            {
+              "text": "Si l'effectif est pair, il y a deux valeurs centrales : on prend leur moyenne. Pour 6 valeurs, on utilise la 3e et la 4e."
+            }
+          ]
+        },
+        {
+          "id": "exemple-salaires",
+          "type": "callout",
+          "variant": "example",
+          "title": "Les salaires",
+          "text": "Les cinq salaires sont rangés : la médiane est le 3e, soit 1 600 €. Au moins la moitié des salariés gagnent 1 600 € ou moins. Le très gros salaire tire la moyenne vers le haut, mais ne change pas la médiane."
+        },
+        {
+          "id": "def-etendue",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Étendue",
+          "text": "L'**étendue** est la différence entre la plus grande et la plus petite valeur. Elle mesure la **dispersion** : plus elle est grande, plus les valeurs extrêmes sont écartées."
+        },
+        {
+          "id": "warning-ranger",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Range avant de chercher le milieu",
+          "text": "Pour la série 9 ; 2 ; 5 ; 7 ; 4, la valeur écrite au milieu est 5. C'est un hasard si elle convient. Pour 9 ; 5 ; 2 ; 7 ; 4, on lirait 2, alors que la médiane est toujours 5."
+        },
+        {
+          "id": "ex-mediane-impair",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Voici les temps d'attente, en minutes, de 7 clients : 8 ; 15 ; 4 ; 12 ; 8 ; 9 ; 7. Quel est le temps médian ?",
+          "competencies": ["c4.ogd.statistiques.mediane"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 8,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "On range : 4 ; 7 ; 8 ; 8 ; 9 ; 12 ; 15. La valeur du milieu est la 4e : 8 minutes."
+        },
+        {
+          "id": "ex-mediane-pair",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Voici le nombre de visiteurs d'une exposition sur 6 jours : 31 ; 35 ; 28 ; 42 ; 30 ; 38. Détermine la médiane.",
+          "competencies": ["c4.ogd.statistiques.mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 33,
+          "tolerance": 0,
+          "explanation": "On range : 28 ; 30 ; 31 ; 35 ; 38 ; 42. Les deux valeurs centrales sont 31 et 35 : (31 + 35) ÷ 2 = 33."
+        },
+        {
+          "id": "ex-etendue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Relevés de température dans la semaine, en °C : −3 ; 2 ; 5 ; −1 ; 4 ; 0 ; 1. Quelle est l'étendue de cette série ?",
+          "competencies": ["c4.ogd.statistiques.etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 8,
+          "tolerance": 0,
+          "unit": "°C",
+          "explanation": "5 − (−3) = 5 + 3 = 8 °C. Soustraire un nombre négatif revient à ajouter son opposé."
+        },
+        {
+          "id": "ex-interpreter-mediane",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le temps médian d'une course est 52 minutes. Que peut-on affirmer ?",
+          "competencies": ["c4.ogd.statistiques.mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-exact",
+              "text": "La moitié des coureurs ont mis exactement 52 minutes",
+              "correct": false
+            },
+            {
+              "id": "choix-moitie",
+              "text": "Au moins la moitié des coureurs ont mis 52 minutes ou moins",
+              "correct": true
+            },
+            {
+              "id": "choix-moyenne",
+              "text": "Si tous avaient mis le même temps, ce serait 52 minutes",
+              "correct": false
+            }
+          ],
+          "explanation": "La médiane partage la série en deux. Elle ne dit pas combien de coureurs ont mis exactement ce temps. La dernière phrase décrit la moyenne."
+        },
+        {
+          "id": "ex-etendue-inconnue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une série a pour étendue 17 et sa plus petite valeur est 26. Quelle est sa plus grande valeur ?",
+          "competencies": ["c4.ogd.statistiques.etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 43,
+          "tolerance": 0,
+          "explanation": "Plus grande valeur − 26 = 17, donc la plus grande valeur est 26 + 17 = 43."
+        }
+      ]
+    },
+    {
+      "id": "representer",
+      "title": "Organiser, représenter, critiquer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "intro-representer",
+          "type": "prose",
+          "text": "On a demandé à 20 élèves combien de livres ils ont lus pendant les vacances. Pour organiser les réponses, on compte l'effectif de chaque valeur, puis on choisit un diagramme."
+        },
+        {
+          "id": "chart-livres",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Livres lus par 20 élèves",
+          "series": [
+            {
+              "label": "Effectif",
+              "data": [
+                {
+                  "label": "0 livre",
+                  "value": 2
+                },
+                {
+                  "label": "1 livre",
+                  "value": 5
+                },
+                {
+                  "label": "2 livres",
+                  "value": 6
+                },
+                {
+                  "label": "3 livres",
+                  "value": 4
+                },
+                {
+                  "label": "4 livres",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. 0 livre : 2 élèves, 1 livre : 5, 2 livres : 6, 3 livres : 4, 4 livres : 3.",
+          "xLabel": "Nombre de livres",
+          "yLabel": "Nombre d'élèves",
+          "yStep": 1
+        },
+        {
+          "id": "ex-lire-total",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D'après ce diagramme, combien de livres ces 20 élèves ont-ils lus en tout ?",
+          "competencies": ["c4.ogd.statistiques.lire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 41,
+          "tolerance": 0,
+          "explanation": "1 × 5 + 2 × 6 + 3 × 4 + 4 × 3 = 5 + 12 + 12 + 12 = 41 livres. Additionner les hauteurs des barres donne le nombre d'élèves, pas de livres."
+        },
+        {
+          "id": "ex-mediane-diagramme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Toujours d'après le diagramme des livres lus, quelle est la médiane de la série ?",
+          "competencies": ["c4.ogd.statistiques.mediane", "c4.ogd.statistiques.lire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2,
+          "tolerance": 0,
+          "explanation": "Avec 20 valeurs, on cherche la 10e et la 11e. Il y a 2 élèves à 0 et 5 à 1, soit 7 élèves. Les 6 suivants, du 8e au 13e, ont lu 2 livres. La médiane est 2."
+        },
+        {
+          "id": "warning-axe",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un diagramme peut tromper",
+          "text": "Un axe vertical qui ne commence pas à 0 fait paraitre énorme une petite différence. Regarde toujours les graduations, l'unité, l'effectif total et la source avant de conclure."
+        },
+        {
+          "id": "ex-axe-coupe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une publicité compare deux lessives. Les barres représentent 91 % et 93 % de clients satisfaits, mais l'axe vertical commence à 90 %. Quelle critique est justifiée ?",
+          "competencies": ["c4.ogd.statistiques.lire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-faux",
+              "text": "Les pourcentages dépassent 90, donc ils sont faux",
+              "correct": false
+            },
+            {
+              "id": "choix-rien",
+              "text": "Aucune : la seconde lessive satisfait trois fois plus de clients",
+              "correct": false
+            },
+            {
+              "id": "choix-axe",
+              "text": "La seconde barre est trois fois plus haute, alors que l'écart n'est que de 2 points",
+              "correct": true
+            }
+          ],
+          "explanation": "Au-dessus de 90, les barres mesurent 1 et 3 : le dessin suggère un rapport de 3. Les valeurs réelles, 91 et 93, sont très proches."
+        },
+        {
+          "id": "ex-choisir-diagramme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On veut montrer la part de chaque moyen de transport dans l'ensemble des élèves d'un collège. Quel diagramme est le mieux adapté ?",
+          "competencies": ["c4.ogd.statistiques.recueillir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-circulaire",
+              "text": "Un diagramme circulaire",
+              "correct": true
+            },
+            {
+              "id": "choix-courbe",
+              "text": "Une courbe",
+              "correct": false
+            },
+            {
+              "id": "choix-nuage",
+              "text": "Une droite graduée",
+              "correct": false
+            }
+          ],
+          "explanation": "Le disque représente tous les élèves, et chaque secteur une part. Une courbe sert à suivre une évolution dans le temps. Une droite graduée place des nombres, pas des parts."
+        },
+        {
+          "id": "ex-angle-secteur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Parmi 40 élèves, 14 viennent en bus. Quel est l'angle du secteur « bus » dans le diagramme circulaire ?",
+          "competencies": ["c4.ogd.statistiques.recueillir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 126,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Les 40 élèves occupent 360°, donc un élève occupe 360 ÷ 40 = 9°. 14 × 9 = 126°."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "table-coureurs",
+          "type": "table",
+          "headers": ["Nageur", "Moyenne", "Médiane", "Étendue"],
+          "rows": [
+            ["Inès", "62 s", "61 s", "4 s"],
+            ["Hugo", "62 s", "62 s", "15 s"]
+          ],
+          "caption": "Temps de deux nageurs sur 100 m, pour 10 courses chacun."
+        },
+        {
+          "id": "ex-comparer-series",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D'après ce tableau, quel nageur est le plus régulier ?",
+          "competencies": ["c4.ogd.statistiques.etendue", "c4.ogd.statistiques.lire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-hugo",
+              "text": "Hugo, car son étendue est plus grande",
+              "correct": false
+            },
+            {
+              "id": "choix-pareil",
+              "text": "Aucun, car ils ont la même moyenne",
+              "correct": false
+            },
+            {
+              "id": "choix-ines",
+              "text": "Inès, car son étendue est plus petite",
+              "correct": true
+            }
+          ],
+          "explanation": "La régularité se lit sur la dispersion : les temps d'Inès varient de 4 s, ceux de Hugo de 15 s. Deux séries de même moyenne peuvent être très différentes."
+        },
+        {
+          "id": "ex-tableau-manquant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On a interrogé 50 personnes sur leur nombre d'enfants : 12 n'en ont aucun, 14 en ont un, 15 en ont deux et les autres en ont trois. Combien de personnes ont trois enfants ?",
+          "competencies": ["c4.ogd.statistiques.recueillir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "50 − (12 + 14 + 15) = 50 − 41 = 9."
+        },
+        {
+          "id": "ex-moyenne-enfants",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Avec les données de l'exercice précédent, calcule le nombre moyen d'enfants par personne.",
+          "competencies": ["c4.ogd.statistiques.moyenne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 1.42,
+          "tolerance": 0,
+          "explanation": "14 × 1 + 15 × 2 + 9 × 3 = 71 enfants. 71 ÷ 50 = 1,42."
+        },
+        {
+          "id": "ex-valeur-extreme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une série de 9 valeurs a pour moyenne 20 et pour médiane 19. On remplace sa plus grande valeur, 30, par 300. Que se passe-t-il ?",
+          "competencies": ["c4.ogd.statistiques.mediane", "c4.ogd.statistiques.moyenne"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mediane",
+              "text": "La moyenne augmente, la médiane ne change pas",
+              "correct": true
+            },
+            {
+              "id": "choix-deux",
+              "text": "La moyenne et la médiane augmentent",
+              "correct": false
+            },
+            {
+              "id": "choix-rien",
+              "text": "Ni l'une ni l'autre ne changent",
+              "correct": false
+            }
+          ],
+          "explanation": "La somme augmente de 270, donc la moyenne augmente de 270 ÷ 9 = 30. L'ordre des valeurs ne change pas et la 5e reste la même : la médiane vaut toujours 19."
+        },
+        {
+          "id": "ex-etendue-diagramme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une station météo relève chaque mois la hauteur de pluie, en mm : 48 ; 39 ; 52 ; 61 ; 70 ; 35. Un septième mois rend l'étendue égale à 50 mm. Il est plus pluvieux que tous les autres. Quelle hauteur a-t-on relevée ce mois-là ?",
+          "competencies": ["c4.ogd.statistiques.etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 85,
+          "tolerance": 0,
+          "unit": "mm",
+          "explanation": "Ce mois est le nouveau maximum et le minimum reste 35. Donc maximum = 35 + 50 = 85 mm."
+        },
+        {
+          "id": "ex-rediger-comparaison",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Voici les notes sur 20 de deux groupes. Groupe A : 8 ; 10 ; 11 ; 12 ; 14. Groupe B : 3 ; 8 ; 13 ; 15 ; 16. 1) Calcule la moyenne, la médiane et l'étendue de chaque groupe. 2) Compare les deux groupes en deux phrases.",
+          "solution": "1) Groupe A : moyenne 55 ÷ 5 = 11, médiane 11, étendue 14 − 8 = 6. Groupe B : moyenne 55 ÷ 5 = 11, médiane 13, étendue 16 − 3 = 13. 2) Les deux groupes ont la même moyenne. Le groupe B a une médiane plus élevée, mais ses notes sont beaucoup plus dispersées."
+        }
+      ]
+    }
+  ]
+}

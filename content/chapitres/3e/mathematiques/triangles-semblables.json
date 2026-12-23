@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "id": "triangles-semblables",
+  "title": "Les triangles semblables",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 66,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre deux triangles semblables avec leurs angles ou leurs côtés ;",
+            "associer les côtés et les sommets qui se correspondent ;",
+            "calculer une longueur dans des triangles semblables."
+          ]
+        },
+        {
+          "id": "auto-angle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un triangle, deux angles mesurent 47° et 68°. Combien mesure le troisième ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "180 − (47 + 68) = 180 − 115 = 65°."
+        },
+        {
+          "id": "auto-coefficient",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On multiplie 8 par un nombre et on trouve 12. Quel est ce nombre ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 1.5,
+          "tolerance": 0,
+          "explanation": "12 ÷ 8 = 1,5. Ajouter 4 donne aussi 12, mais ici on multiplie."
+        }
+      ]
+    },
+    {
+      "id": "definition",
+      "title": "Même forme, tailles différentes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "intro-photo",
+          "type": "prose",
+          "text": "Quand tu agrandis une photo, les longueurs changent mais les angles restent les mêmes. Deux triangles liés de cette façon ont la même forme : ils sont semblables. L'un peut aussi être tourné ou retourné."
+        },
+        {
+          "id": "def-semblables",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Triangles semblables",
+          "text": "Deux triangles sont **semblables** s'ils ont leurs angles deux à deux de même mesure."
+        },
+        {
+          "id": "def-homologues",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Éléments homologues",
+          "text": "Les sommets des angles égaux se correspondent : ils sont **homologues**. Deux côtés homologues sont **opposés à des angles égaux**."
+        },
+        {
+          "id": "fig-semblables",
+          "type": "figure",
+          "alt": "Deux triangles de même forme. Le petit, ABC, est rectangle en A, avec B à droite de A et C au-dessus de A. Le grand, DEF, est rectangle en D, et il est tourné : E est au-dessus de D et F est à gauche de D. Les angles en B et en E sont codés de la même façon.",
+          "caption": "ABC et DEF sont semblables : A correspond à D, B à E et C à F.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 0,
+                "y": 3,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "D",
+                "x": 14.5,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "E",
+                "x": 14.5,
+                "y": 6,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "F",
+                "x": 10,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              },
+              {
+                "vertices": ["D", "E", "F"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "tone": 1
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "tone": 1
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "tone": 2
+              },
+              {
+                "from": "D",
+                "to": "F",
+                "tone": 2
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "tone": 3
+              },
+              {
+                "from": "E",
+                "to": "F",
+                "tone": 3
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "A",
+                "from": "B",
+                "to": "C",
+                "right": true
+              },
+              {
+                "vertex": "D",
+                "from": "E",
+                "to": "F",
+                "right": true
+              },
+              {
+                "vertex": "B",
+                "from": "C",
+                "to": "A",
+                "tone": 1
+              },
+              {
+                "vertex": "E",
+                "from": "D",
+                "to": "F",
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "tip-deux-angles",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Deux angles suffisent",
+          "text": "La somme des angles d'un triangle vaut 180°. Si deux angles d'un triangle sont égaux à deux angles d'un autre, les troisièmes angles sont égaux aussi. Il suffit donc de comparer **deux** angles."
+        },
+        {
+          "id": "warning-ordre-lettres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La position sur le dessin trompe",
+          "text": "Ne te fie pas à « en bas » ou « à gauche » : un triangle peut être tourné ou retourné. Cherche les angles égaux, puis les côtés opposés à ces angles."
+        },
+        {
+          "id": "ex-deux-angles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle MNP a deux angles de 35° et 80°. Lequel de ces triangles lui est semblable ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-80-55",
+              "text": "Un triangle dont deux angles mesurent 80° et 55°",
+              "correct": false
+            },
+            {
+              "id": "choix-65-35",
+              "text": "Un triangle dont deux angles mesurent 65° et 35°",
+              "correct": true
+            },
+            {
+              "id": "choix-70-40",
+              "text": "Un triangle dont deux angles mesurent 70° et 40°",
+              "correct": false
+            }
+          ],
+          "explanation": "Le troisième angle de MNP mesure 180 − 35 − 80 = 65°. Le triangle d'angles 65° et 35° a pour troisième angle 80° : il est semblable. Les angles 80° et 55° donnent 45°, et les angles 70° et 40° donnent 70°."
+        },
+        {
+          "id": "ex-cote-homologue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les triangles RST et UVW sont semblables. Les angles en R et en V sont égaux, ainsi que les angles en S et en W. Quel côté de UVW est homologue à [ST] ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-vw",
+              "text": "[VW]",
+              "correct": false
+            },
+            {
+              "id": "choix-uv",
+              "text": "[UV]",
+              "correct": false
+            },
+            {
+              "id": "choix-uw",
+              "text": "[UW]",
+              "correct": true
+            }
+          ],
+          "explanation": "[ST] est opposé à l'angle en R. L'angle égal est en V, et le côté opposé à V est [UW]. L'ordre des lettres dans RST et UVW ne donne pas la correspondance."
+        },
+        {
+          "id": "ex-equilateraux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle affirmation est vraie ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-equi",
+              "text": "Deux triangles équilatéraux sont toujours semblables",
+              "correct": true
+            },
+            {
+              "id": "choix-rect",
+              "text": "Deux triangles rectangles sont toujours semblables",
+              "correct": false
+            },
+            {
+              "id": "choix-iso",
+              "text": "Deux triangles isocèles sont toujours semblables",
+              "correct": false
+            }
+          ],
+          "explanation": "Un triangle équilatéral a toujours trois angles de 60°. Deux triangles rectangles n'ont en commun que l'angle droit, et les angles d'un triangle isocèle peuvent varier."
+        }
+      ]
+    },
+    {
+      "id": "proportionnalite",
+      "title": "Des côtés proportionnels",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "def-proportion",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Propriété et réciproque",
+          "text": "Si deux triangles sont semblables, alors les longueurs de leurs côtés homologues sont **proportionnelles**. Réciproquement, si les longueurs des côtés de deux triangles sont proportionnelles, alors ces triangles sont semblables. On admet ces deux propriétés."
+        },
+        {
+          "id": "intro-rapport",
+          "type": "prose",
+          "text": "Le coefficient qui fait passer des longueurs du premier triangle à celles du second est le **rapport**. S'il est supérieur à 1, le second est un agrandissement du premier. S'il est compris entre 0 et 1, c'est une réduction."
+        },
+        {
+          "id": "methode-longueur",
+          "type": "steps",
+          "title": "Calculer une longueur",
+          "steps": [
+            {
+              "text": "Justifier que les triangles sont semblables, avec deux paires d'angles égaux."
+            },
+            {
+              "text": "Faire un tableau : une ligne par triangle, une colonne par paire de côtés homologues."
+            },
+            {
+              "text": "Calculer le rapport avec une colonne complète."
+            },
+            {
+              "text": "Multiplier ou diviser par ce rapport."
+            }
+          ]
+        },
+        {
+          "id": "exemple-tableau",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Les triangles GHI et JKL sont semblables, avec G, H, I homologues de J, K, L. On donne GH = 5 cm, HI = 8 cm et JK = 7,5 cm. On cherche KL."
+        },
+        {
+          "id": "table-exemple",
+          "type": "table",
+          "headers": ["Longueurs", "[GH] et [JK]", "[HI] et [KL]"],
+          "rows": [
+            ["Triangle GHI", "5 cm", "8 cm"],
+            ["Triangle JKL", "7,5 cm", "?"]
+          ]
+        },
+        {
+          "id": "calcul-kl",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Calculer $KL$",
+          "lines": [
+            {
+              "latex": "KL = HI \\times \\dfrac{JK}{GH}"
+            },
+            {
+              "latex": "= 8 \\times \\dfrac{7{,}5}{5}",
+              "note": "on remplace"
+            },
+            {
+              "latex": "= 8 \\times 1{,}5",
+              "note": "le rapport est 1,5"
+            },
+            {
+              "latex": "= 12",
+              "note": "on calcule"
+            }
+          ],
+          "conclusion": "KL = 12 cm. JKL est un agrandissement de GHI, donc KL est plus grand que HI."
+        },
+        {
+          "id": "warning-ajouter",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On multiplie, on n'ajoute pas",
+          "text": "De 5 à 7,5 on ajoute 2,5 cm. Mais KL n'est pas égal à 8 + 2,5 = 10,5 cm. Ajouter la même longueur à tous les côtés change la forme du triangle."
+        },
+        {
+          "id": "ex-calculer-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "ABC et DEF sont semblables, avec A, B, C homologues de D, E, F. On donne AB = 6 cm, BC = 9 cm et DE = 4 cm. Calcule EF.",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le rapport de ABC à DEF est $\\dfrac{4}{6} = \\dfrac{2}{3}$. EF $= 9 \\times \\dfrac{2}{3} = 6$ cm. En soustrayant 2 cm, on trouverait 7 cm, ce qui est faux."
+        },
+        {
+          "id": "ex-cotes-proportionnels",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un triangle a pour côtés 6 cm, 8 cm et 11 cm. Lequel de ces triangles lui est semblable ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus3",
+              "text": "Le triangle de côtés 9 cm, 11 cm et 14 cm",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "Le triangle de côtés 9 cm, 12 cm et 16 cm",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "Le triangle de côtés 9 cm, 12 cm et 16,5 cm",
+              "correct": true
+            }
+          ],
+          "explanation": "6 × 1,5 = 9, 8 × 1,5 = 12 et 11 × 1,5 = 16,5 : les longueurs sont proportionnelles. Dans le premier choix, on a ajouté 3 cm partout. Dans le deuxième, seules deux longueurs conviennent."
+        },
+        {
+          "id": "ex-rapport",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux triangles semblables ont pour côtés homologues 15 cm et 6 cm. Par quel nombre multiplie-t-on les longueurs du **grand** triangle pour obtenir celles du petit ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.4,
+          "tolerance": 0,
+          "explanation": "6 ÷ 15 = 0,4. C'est une réduction : le rapport est inférieur à 1. Le nombre 2,5 fait passer du petit au grand."
+        }
+      ]
+    },
+    {
+      "id": "demontrer",
+      "title": "Démontrer que des triangles sont semblables",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "intro-demontrer",
+          "type": "prose",
+          "text": "Pour trouver des angles égaux, cherche un angle commun aux deux triangles, des angles opposés par le sommet, des angles alternes-internes ou correspondants formés par des parallèles, ou un angle droit dans chaque triangle."
+        },
+        {
+          "id": "fig-hauteur",
+          "type": "figure",
+          "alt": "Triangle ABC rectangle en A. Le côté [BC] est horizontal, A est au-dessus. H est le pied de la hauteur issue de A, sur [BC].",
+          "caption": "La hauteur [AH] partage le triangle rectangle en deux petits triangles.",
+          "spec": {
+            "points": [
+              {
+                "name": "B",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "C",
+                "x": 12.5,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "A",
+                "x": 4.5,
+                "y": 6,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "H",
+                "x": 4.5,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "H"
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "A",
+                "from": "B",
+                "to": "C",
+                "right": true
+              },
+              {
+                "vertex": "H",
+                "from": "C",
+                "to": "A",
+                "right": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "demonstration-hauteur",
+          "type": "steps",
+          "title": "Démontrer que ABC et HBA sont semblables",
+          "steps": [
+            {
+              "text": "Les angles en A dans ABC et en H dans HBA sont droits : ils sont égaux."
+            },
+            {
+              "text": "L'angle en B est commun aux deux triangles."
+            },
+            {
+              "text": "Deux paires d'angles sont égales, donc les triangles ABC et HBA sont semblables. A correspond à H, B à B et C à A."
+            }
+          ]
+        },
+        {
+          "id": "ex-hauteur-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans la figure précédente, AB = 7,5 cm et BC = 12,5 cm. Les triangles ABC et HBA sont semblables : [BC] est homologue à [BA] et [AB] est homologue à [HB]. Calcule HB.",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 4.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "$\\dfrac{HB}{AB} = \\dfrac{BA}{BC}$, donc $\\dfrac{HB}{7{,}5} = \\dfrac{7{,}5}{12{,}5}$ et $HB = \\dfrac{7{,}5 \\times 7{,}5}{12{,}5} = 4{,}5$ cm."
+        },
+        {
+          "id": "ex-justifier-paralleles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les droites (AD) et (BC) se coupent en O, qui est entre A et D et entre B et C. Les droites (AB) et (CD) sont parallèles. Pourquoi les triangles OAB et ODC sont-ils semblables ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-angles",
+              "text": "Les angles en O sont opposés par le sommet, et les angles en A et en D sont alternes-internes",
+              "correct": true
+            },
+            {
+              "id": "choix-cotes",
+              "text": "Les côtés [AB] et [CD] ont la même longueur",
+              "correct": false
+            },
+            {
+              "id": "choix-droit",
+              "text": "Les angles en O sont droits",
+              "correct": false
+            }
+          ],
+          "explanation": "Les angles en O sont égaux car ils sont opposés par le sommet. Les parallèles (AB) et (CD), coupées par (AD), forment des angles alternes-internes égaux en A et en D. Rien ne dit que AB = CD, ni que les droites sont perpendiculaires."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-ombre-tour",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "À la même heure, une élève de 1,60 m a une ombre de 2,40 m et une tour a une ombre de 48 m. Les triangles formés par les hauteurs et les ombres sont semblables. Calcule la hauteur de la tour.",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 32,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "48 ÷ 2,4 = 20 : l'ombre de la tour est 20 fois plus longue. La tour mesure 20 × 1,60 = 32 m."
+        },
+        {
+          "id": "ex-miroir",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour mesurer un arbre, Aya pose un miroir au sol, à 1,2 m d'elle et à 6 m de l'arbre. Elle voit alors le sommet dans le miroir. Ses yeux sont à 1,5 m du sol. Le rayon lumineux fait le même angle avec le sol des deux côtés du miroir. Calcule la hauteur de l'arbre.",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 7.5,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Les deux triangles sont rectangles et ont un angle égal au niveau du miroir : ils sont semblables. 6 ÷ 1,2 = 5, donc l'arbre mesure 5 × 1,5 = 7,5 m."
+        },
+        {
+          "id": "ex-perimetre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle a pour côtés 5 cm, 7 cm et 9 cm. Un triangle semblable a pour périmètre 63 cm. Quelle est la longueur de son plus petit côté ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le premier périmètre est 5 + 7 + 9 = 21 cm. Le rapport est 63 ÷ 21 = 3. Le plus petit côté mesure 3 × 5 = 15 cm."
+        },
+        {
+          "id": "ex-deux-cotes-ne-suffisent-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle ABC a pour côtés AB = 4 cm et AC = 6 cm. Le triangle DEF a pour côtés DE = 8 cm et DF = 12 cm. Peut-on affirmer qu'ils sont semblables ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car deux côtés sont deux fois plus grands",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, il manque une information, par exemple sur l'angle en A et l'angle en D",
+              "correct": true
+            },
+            {
+              "id": "choix-jamais",
+              "text": "Non, ils ne peuvent pas être semblables",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux côtés proportionnels ne fixent pas la forme : l'angle entre eux peut être différent. Si BC et EF sont aussi dans le rapport 2, ils sont semblables. Sinon, ils ne le sont pas."
+        },
+        {
+          "id": "ex-voile",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une petite voile est un triangle de côtés 3 m, 4 m et 6 m. On fabrique une voile de même forme dont le plus grand côté mesure 9 m. Combien mesure son plus petit côté ?",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 4.5,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Le rapport est 9 ÷ 6 = 1,5. Le plus petit côté mesure 3 × 1,5 = 4,5 m."
+        },
+        {
+          "id": "ex-completer-homologues",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Les triangles KLM et PQR sont semblables. Les angles en K et en Q sont égaux, ainsi que les angles en L et en P. Complète.",
+          "competencies": ["c4.geo.triangles.semblables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "[LM] est homologue à {} et [KL] est homologue à {}.",
+          "bank": ["[PQ]", "[QR]", "[PR]"],
+          "expected": ["[PR]", "[PQ]"],
+          "explanation": "K correspond à Q, L à P, donc M à R. [LM] devient [PR] et [KL] devient [QP], c'est-à-dire [PQ]."
+        },
+        {
+          "id": "ex-rediger-semblables",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "Dans le triangle ABC, l'angle en A mesure 50° et l'angle en B mesure 60°. Dans le triangle DEF, l'angle en D mesure 70° et l'angle en E mesure 50°. On donne AB = 8 cm, AC = 7,4 cm et ED = 12 cm. 1) Démontre que les triangles sont semblables. 2) Calcule EF.",
+          "solution": "1) L'angle en C mesure 180 − 50 − 60 = 70°. L'angle en F mesure 180 − 70 − 50 = 60°. Les angles sont deux à deux égaux : les triangles sont semblables. A correspond à E, B à F et C à D. 2) [AC] est homologue à [ED] et [AB] à [EF]. Donc EF = (8 × 12) ÷ 7,4 ≈ 13 cm."
+        }
+      ]
+    }
+  ]
+}

@@ -5,8 +5,8 @@
   "subject": "mathematiques",
   "level": "3e",
   "difficulty": "standard",
-  "estimatedDurationMinutes": 69,
-  "status": "draft",
+  "estimatedDurationMinutes": 70,
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -50,7 +50,7 @@
               "correct": false
             }
           ],
-          "explanation": "On ajoute trois fois le même nombre : 3 × x = 3x. L'écriture x³ désigne le produit x × x × x."
+          "explanation": "On ajoute trois fois le même nombre : 3 × x = 3x. L'écriture x³ désigne le produit x × x × x. x + 3 ajoute 3 à x : avec x = 1, on aurait 4 au lieu de 3."
         },
         {
           "id": "auto-distributivite",
@@ -88,7 +88,7 @@
           "type": "callout",
           "variant": "example",
           "title": "Traduire le programme",
-          "text": "Avec x comme nombre de départ, on obtient x + 4, puis (x + 4) × x, puis (x + 4) × x − 5. On écrit $x(x + 4) - 5$. Les parenthèses sont indispensables : c'est toute la somme que l'on multiplie."
+          "text": "Avec x comme nombre de départ, on obtient x + 4, puis (x + 4) × x, puis (x + 4) × x − 5. On écrit $x(x + 4) - 5$. Les parenthèses sont indispensables : c'est toute la somme que l'on multiplie. Et si un programme dit « élever au carré », on multiplie le nombre par lui-même, pas par 2."
         },
         {
           "id": "warning-substituer-negatif",
@@ -216,7 +216,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "On ne mélange pas x² et x",
-          "text": "3x² + 4x ne se réduit pas : ce ne sont pas des termes de même nature. En revanche, un produit se simplifie toujours : 3x × 4x = 12x²."
+          "text": "3x² + 4x ne se réduit pas : ce ne sont pas des termes de même nature. En revanche, on peut multiplier des termes en x entre eux : 3x × 4x = 12x²."
         },
         {
           "id": "def-parentheses-moins",
@@ -279,7 +279,7 @@
               "correct": true
             }
           ],
-          "explanation": "Le signe − change le signe des **deux** termes : 6x − 2x + 5 = 4x + 5. On trouve 4x − 5 si on oublie le second."
+          "explanation": "Le signe − change le signe des **deux** termes : 6x − 2x + 5 = 4x + 5. On trouve 4x − 5 si on oublie le second. On trouve 8x − 5 si on ajoute 2x au lieu de le soustraire."
         },
         {
           "id": "ex-produit-monomes",
@@ -307,7 +307,7 @@
               "correct": false
             }
           ],
-          "explanation": "5 × (−3) = −15 et x × x = x². On obtient 2x si on additionne au lieu de multiplier."
+          "explanation": "5 × (−3) = −15 et x × x = x². On obtient 2x si on additionne au lieu de multiplier. −15x oublie que x × x = x²."
         }
       ]
     },
@@ -315,7 +315,7 @@
       "id": "developper",
       "title": "Développer",
       "kind": "lesson",
-      "estimatedDurationMinutes": 18,
+      "estimatedDurationMinutes": 19,
       "blocks": [
         {
           "id": "def-developper",
@@ -462,6 +462,13 @@
           "latex": "(a + b)(c + d) = \\tone{1}{ac} + \\tone{3}{ad} + \\tone{2}{bc} + bd"
         },
         {
+          "id": "tip-soustractions",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Avec des soustractions",
+          "text": "La formule est vraie pour tous les nombres, positifs ou négatifs. Une soustraction est l'ajout de l'opposé : x − 5 = x + (−5). Chaque terme garde donc son signe. Par exemple, (x − 2)(x − 6) = x² − 6x − 2x + 12 = x² − 8x + 12, car (−2) × (−6) = +12."
+        },
+        {
           "id": "calcul-double",
           "type": "calcul",
           "mode": "egalites",
@@ -496,7 +503,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Quatre produits, pas deux",
-          "text": "(x + 2)(x + 3) n'est pas égal à x² + 6. Teste avec x = 1 : 3 × 4 = 12, alors que 1 + 6 = 7. Il manque les produits « croisés » 3x et 2x."
+          "text": "(x + 2)(x + 3) n'est pas égal à x² + 6. Teste avec x = 1 : 3 × 4 = 12, alors que 1 + 6 = 7. Il manque les produits « croisés » 3x et 2x. Même piège avec un carré : (x + 3)² = (x + 3)(x + 3) = x² + 6x + 9, et non x² + 9."
         },
         {
           "id": "ex-developper-simple",
@@ -552,7 +559,7 @@
               "correct": true
             }
           ],
-          "explanation": "x × x + x × 6 + 4 × x + 4 × 6 = x² + 6x + 4x + 24 = x² + 10x + 24. Il faut quatre produits."
+          "explanation": "x × x + x × 6 + 4 × x + 4 × 6 = x² + 6x + 4x + 24 = x² + 10x + 24. Il faut quatre produits. x² + 24 oublie 6x et 4x ; x² + 10 additionne 4 et 6 au lieu de développer."
         },
         {
           "id": "ex-developper-signes",
@@ -641,7 +648,7 @@
               "correct": false
             }
           ],
-          "explanation": "(x + 5)² = (x + 5)(x + 5) = x² + 5x + 5x + 25 = x² + 10x + 25. Le carré d'une somme n'est pas la somme des carrés : avec x = 1, 6² = 36 et non 26."
+          "explanation": "(x + 5)² = (x + 5)(x + 5) = x² + 5x + 5x + 25 = x² + 10x + 25. Le carré d'une somme n'est pas la somme des carrés : avec x = 1, 6² = 36 et non 26. x² + 5x + 25 ne compte qu'une fois le produit 5x."
         },
         {
           "id": "ex-developper-soustraire",
@@ -669,7 +676,7 @@
               "correct": true
             }
           ],
-          "explanation": "(x + 2)(x − 1) = x² − x + 2x − 2 = x² + x − 2. On garde les parenthèses avant de soustraire : x² − (x² + x − 2) = x² − x² − x + 2 = −x + 2."
+          "explanation": "(x + 2)(x − 1) = x² − x + 2x − 2 = x² + x − 2. On garde les parenthèses avant de soustraire : x² − (x² + x − 2) = x² − x² − x + 2 = −x + 2. Sans parenthèses, on ne change que le premier signe et on trouve x − 2. On trouve −x − 2 si on oublie de changer le signe de −2."
         },
         {
           "id": "ex-aire-jardin",
@@ -697,13 +704,13 @@
               "correct": false
             }
           ],
-          "explanation": "Les côtés mesurent x + 6 et x + 2. (x + 6)(x + 2) = x² + 2x + 6x + 12 = x² + 8x + 12."
+          "explanation": "Les côtés mesurent x + 6 et x + 2. (x + 6)(x + 2) = x² + 2x + 6x + 12 = x² + 8x + 12. x² + 12 oublie 2x et 6x ; x² + 8x + 8 additionne 6 et 2 au lieu de les multiplier."
         },
         {
           "id": "ex-calculer-aire",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "Dans l'exercice précédent, le jardin carré avait un côté de 10 m. Calcule l'aire du nouveau jardin.",
+          "prompt": "Un jardin carré de 10 m de côté est agrandi : on ajoute 6 m à sa longueur et 2 m à sa largeur. Calcule l'aire du nouveau jardin.",
           "competencies": ["c4.num.litteral.substituer"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
@@ -716,7 +723,7 @@
           "id": "ex-prix-places",
           "type": "exercise",
           "exerciseType": "multiple-choice",
-          "prompt": "Un cinéma vend n places à 9 € et 20 places de moins à 6 €. Quelle expression donne la recette en euros ?",
+          "prompt": "Un cinéma vend n places à 9 € (n est supérieur à 20) et 20 places de moins à 6 €. Quelle expression donne la recette en euros ?",
           "competencies": ["c4.num.litteral.produire", "c4.num.litteral.reduire"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 3,
@@ -738,7 +745,7 @@
               "correct": false
             }
           ],
-          "explanation": "9n + 6(n − 20) = 9n + 6n − 120 = 15n − 120. Le 6 multiplie aussi 20."
+          "explanation": "9n + 6(n − 20) = 9n + 6n − 120 = 15n − 120. Le 6 multiplie aussi 20. 15n + 120 vient d'une erreur de signe : 6 × (−20) = −120."
         },
         {
           "id": "ex-valeur-reduite",
