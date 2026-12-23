@@ -21,6 +21,9 @@ import org.springframework.web.context.WebApplicationContext;
 
 import java.util.UUID;
 
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.anonymous;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
 import static org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.springSecurity;
@@ -237,6 +240,40 @@ class SoumissionIntegrationTest {
         assertThat(soumissionRepository.findById(soumissionId))
                 .isPresent()
                 .hasValueSatisfying(s -> assertThat(s.getStudentRef()).isEqualTo("testuser"));
+    }
+
+    // ---------- results ----------
+
+    @Test
+    @WithMockUser(username = "eleve-resultats", roles = "ELEVE")
+    void shouldListOnlyTheReadersOwnResultsAndKeepASolvedExerciseSolved() throws Exception {
+        UUID solved = exerciceId("ex-reconnaitre-hypotenuse");
+        UUID attempted = exerciceId("ex-calcul-hypotenuse");
+        UUID untouched = exerciceId("ex-longueur-cotes");
+        // Solved, then answered wrong again: it stays solved.
+        answer(solved, "{\"choiceIds\": [\"choice-rt\"]}");
+        answer(solved, "{\"choiceIds\": [\"choice-rs\"]}");
+        answer(attempted, "{\"value\": 1}");
+        String ids = solved + "," + attempted + "," + untouched;
+
+        mockMvc.perform(get("/api/exercices/resultats").param("ids", ids))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(2))
+                .andExpect(jsonPath("$[?(@.exerciceId == '" + solved + "')].reussi").value(true))
+                .andExpect(jsonPath("$[?(@.exerciceId == '" + attempted + "')].reussi").value(false));
+        mockMvc.perform(get("/api/exercices/resultats").param("ids", ids)
+                        .with(user("un-autre-eleve").roles("ELEVE")))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(0));
+        mockMvc.perform(get("/api/exercices/resultats").param("ids", ids).with(anonymous()))
+                .andExpect(status().isUnauthorized());
+    }
+
+    private void answer(UUID id, String answer) throws Exception {
+        mockMvc.perform(post("/api/exercices/{id}/soumissions", id)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"answer\": " + answer + "}"))
+                .andExpect(status().isOk());
     }
 
     // ---------- helper ----------

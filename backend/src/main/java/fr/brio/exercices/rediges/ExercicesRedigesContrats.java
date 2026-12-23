@@ -19,7 +19,7 @@ final class ExercicesRedigesContrats {
 
     record ExerciceRedigeResume(UUID id, String titre) {}
 
-    record ExerciceCatalogueResume(UUID id, String titre, String niveau, String matiere, String slug) {}
+    record ExerciceCatalogueResume(UUID id, String titre, String niveau, String matiere, String slug, boolean remis) {}
 
     record EcritureExerciceRedige(
             @NotNull UUID coursId,

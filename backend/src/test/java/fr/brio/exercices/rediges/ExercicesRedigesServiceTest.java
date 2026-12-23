@@ -22,28 +22,34 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.junit.jupiter.api.Test;
 
 class ExercicesRedigesServiceTest {
+    private static final UUID STUDENT = UUID.randomUUID();
+
     @Test
     void shouldListOnlyPublishedCatalogueExercisesInTheSelectedSubjectAndLevel() throws Exception {
         var catalogue = new CatalogueExercicesRediges(new ObjectMapper());
         var chapters = mock(ChapitreContentApi.class);
+        var repository = mock(ExercicesRedigesRepository.class);
         var service = new ExercicesRedigesService(mock(CoursAccesApi.class), chapters, catalogue,
-                mock(ExercicesRedigesRepository.class), Clock.systemUTC(), mock(RetourExerciceApi.class),
+                repository, Clock.systemUTC(), mock(RetourExerciceApi.class),
                 mock(ApplicationEventPublisher.class));
 
-        assertThat(service.listerCatalogue("5e", "mathematiques")).isEmpty();
+        assertThat(service.listerCatalogue(STUDENT, "5e", "mathematiques")).isEmpty();
         when(chapters.estPublie("5e", "mathematiques", "developper-reduire")).thenReturn(true);
 
-        var exercises = service.listerCatalogue("5e", "mathematiques");
+        var exercises = service.listerCatalogue(STUDENT, "5e", "mathematiques");
         assertThat(exercises).hasSize(1);
         assertThat(exercises.getFirst().titre()).isEqualTo("Le périmètre du jardin");
         assertThat(exercises.getFirst().niveau()).isEqualTo("5e");
         assertThat(exercises.getFirst().matiere()).isEqualTo("mathematiques");
         assertThat(exercises.getFirst().slug()).isEqualTo("developper-reduire");
-        assertThat(service.listerCatalogue("5e", "francais")).isEmpty();
-        assertThat(service.listerCatalogue("3e", "mathematiques")).isEmpty();
+        assertThat(service.listerCatalogue(STUDENT, "5e", "francais")).isEmpty();
+        assertThat(service.listerCatalogue(STUDENT, "3e", "mathematiques")).isEmpty();
 
         var serialized = new ObjectMapper().valueToTree(exercises.getFirst());
-        assertThat(serialized.size()).isEqualTo(5);
+        assertThat(serialized.size()).isEqualTo(6);
+        assertThat(exercises.getFirst().remis()).isFalse();
+        when(repository.remis(eq(STUDENT), any())).thenReturn(java.util.Set.of(exercises.getFirst().id()));
+        assertThat(service.listerCatalogue(STUDENT, "5e", "mathematiques").getFirst().remis()).isTrue();
         assertThat(serialized.has("enonce")).isFalse();
         assertThat(serialized.has("corrige")).isFalse();
         assertThat(serialized.has("reponseAttendue")).isFalse();
@@ -87,10 +93,10 @@ class ExercicesRedigesServiceTest {
                 mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));
 
         for (String invalid : new String[] { null, "", "  ", "x".repeat(129) }) {
-            assertThatThrownBy(() -> service.listerCatalogue("5e", invalid))
+            assertThatThrownBy(() -> service.listerCatalogue(STUDENT, "5e", invalid))
                     .isInstanceOf(ExerciceRedigeException.class)
                     .hasMessage("Choisis un niveau et une matière.");
-            assertThatThrownBy(() -> service.listerCatalogue(invalid, "mathematiques"))
+            assertThatThrownBy(() -> service.listerCatalogue(STUDENT, invalid, "mathematiques"))
                     .isInstanceOf(ExerciceRedigeException.class);
         }
     }
@@ -101,12 +107,12 @@ class ExercicesRedigesServiceTest {
                 new CatalogueExercicesRediges(new ObjectMapper()), mock(ExercicesRedigesRepository.class),
                 Clock.systemUTC(), mock(RetourExerciceApi.class), mock(ApplicationEventPublisher.class));
 
-        assertThat(service.listerCatalogue("5e", "x".repeat(128))).isEmpty();
-        assertThat(service.listerCatalogue("x".repeat(128), "mathematiques")).isEmpty();
-        assertThatThrownBy(() -> service.listerCatalogue("5e", "x".repeat(129)))
+        assertThat(service.listerCatalogue(STUDENT, "5e", "x".repeat(128))).isEmpty();
+        assertThat(service.listerCatalogue(STUDENT, "x".repeat(128), "mathematiques")).isEmpty();
+        assertThatThrownBy(() -> service.listerCatalogue(STUDENT, "5e", "x".repeat(129)))
                 .isInstanceOf(ExerciceRedigeException.class)
                 .hasMessage("Choisis un niveau et une matière.");
-        assertThatThrownBy(() -> service.listerCatalogue("x".repeat(129), "mathematiques"))
+        assertThatThrownBy(() -> service.listerCatalogue(STUDENT, "x".repeat(129), "mathematiques"))
                 .isInstanceOf(ExerciceRedigeException.class)
                 .hasMessage("Choisis un niveau et une matière.");
     }

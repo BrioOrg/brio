@@ -52,8 +52,7 @@ class ExercicesRedigesController {
             @RequestParam String niveau,
             @RequestParam String matiere,
             @AuthenticationPrincipal UserDetails principal) {
-        eleve(principal);
-        return prive(service.listerCatalogue(niveau, matiere));
+        return prive(service.listerCatalogue(eleve(principal), niveau, matiere));
     }
 
     @GetMapping("/{id}")

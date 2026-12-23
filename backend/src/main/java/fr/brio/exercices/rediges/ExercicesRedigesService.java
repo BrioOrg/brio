@@ -52,13 +52,17 @@ class ExercicesRedigesService {
     }
 
     @Transactional(readOnly = true)
-    public List<ExerciceCatalogueResume> listerCatalogue(String niveau, String matiere) {
+    public List<ExerciceCatalogueResume> listerCatalogue(UUID eleveId, String niveau, String matiere) {
         if (!identifiantValide(niveau) || !identifiantValide(matiere)) {
             throw new ExerciceRedigeException(HttpStatus.BAD_REQUEST, "MATIERE_INVALIDE", "Choisis un niveau et une matière.");
         }
-        return catalogue.pourMatiere(niveau, matiere).stream()
+        var exercices = catalogue.pourMatiere(niveau, matiere).stream()
                 .filter(e -> chapitres.estPublie(e.niveau(), e.matiere(), e.slug()))
-                .map(e -> new ExerciceCatalogueResume(e.id(), e.titre(), e.niveau(), e.matiere(), e.slug()))
+                .toList();
+        var remis = repository.remis(eleveId, exercices.stream().map(ExerciceRedige::id).toList());
+        return exercices.stream()
+                .map(e -> new ExerciceCatalogueResume(
+                        e.id(), e.titre(), e.niveau(), e.matiere(), e.slug(), remis.contains(e.id())))
                 .toList();
     }
 

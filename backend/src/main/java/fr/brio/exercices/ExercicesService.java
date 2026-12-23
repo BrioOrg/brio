@@ -12,7 +12,9 @@ import fr.brio.exercices.domain.Soumission;
 import fr.brio.exercices.infrastructure.EvaluatorDispatcher;
 import fr.brio.exercices.infrastructure.SoumissionRepository;
 import java.time.Instant;
+import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import java.util.UUID;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.security.core.Authentication;
@@ -118,6 +120,22 @@ public class ExercicesService {
             case INTROUVABLE -> throw new ExerciceNotFoundException(definition.id());
             case HORS_PORTEE -> throw new CoursHorsPorteeException(definition.id());
         }
+    }
+
+    /**
+     * The signed-in student's own results on the given exercises, to resume a series. An exercise
+     * they never answered is left out, whether it exists or not: nothing is learnt about it.
+     */
+    @Transactional(readOnly = true)
+    public List<ResultatExercice> resultats(Set<UUID> exerciceIds) {
+        String studentRef = resolveStudentRef();
+        if (exerciceIds.isEmpty()) {
+            return List.of();
+        }
+        Set<UUID> reussis = Set.copyOf(soumissionRepository.findReussis(studentRef, exerciceIds));
+        return soumissionRepository.findTentes(studentRef, exerciceIds).stream()
+                .map(id -> new ResultatExercice(id, reussis.contains(id)))
+                .toList();
     }
 
     private String resolveStudentRef() {
