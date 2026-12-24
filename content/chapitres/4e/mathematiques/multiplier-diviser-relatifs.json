@@ -6,7 +6,7 @@
   "level": "4e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 60,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -441,7 +441,7 @@
           "id": "ex-moyenne-temperatures",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "À midi, on relève les températures −3 °C, 2 °C, −6 °C et −1 °C. Quelle est la moyenne de ces températures ?",
+          "prompt": "Quatre jours de suite, à midi, on relève les températures −3 °C, 2 °C, −6 °C et −1 °C. Quelle est la moyenne de ces températures ?",
           "competencies": [
             "c4.num.relatifs.enchainer-operations",
             "c4.num.relatifs.diviser-nombres"

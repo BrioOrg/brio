@@ -6,7 +6,7 @@
   "level": "4e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 63,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -330,7 +330,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "(P ; F) et (F ; P) sont deux issues",
-          "text": "Avec deux pièces, « un pile et un face » se réalise de deux façons. Sa probabilité est 2/4 = 1/2, et non 1/3. De même, « obtenir deux fois le même côté » regroupe **deux** issues, (P ; P) et (F ; F) : on les compte toutes."
+          "text": "Avec deux pièces, « un pile et un face » se réalise de deux façons. Sa probabilité est 2/4 = 1/2, et non 1/3. De même, avec deux dés, « obtenir un 1 et un 2 » regroupe **deux** issues, (1 ; 2) et (2 ; 1) : on les compte toutes."
         },
         {
           "id": "ex-compter-issues",
@@ -513,7 +513,7 @@
           "id": "ex-frequence",
           "type": "exercise",
           "exerciseType": "numeric",
-          "prompt": "On lance 80 fois un dé. La face 5 sort 12 fois. Quelle est la fréquence observée de la face 5 ? Donne la réponse sous forme décimale.",
+          "prompt": "On lance 80 fois un dé équilibré à 6 faces. La face 5 sort 12 fois. Quelle est la fréquence observée de la face 5 ? Donne la réponse sous forme décimale.",
           "competencies": ["c4.ogd.probabilites.comparer-distributions"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 2,

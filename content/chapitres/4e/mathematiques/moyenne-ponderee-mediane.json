@@ -6,7 +6,7 @@
   "level": "4e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 75,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -212,7 +212,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Étendue",
-          "text": "L'**étendue** est la différence entre la plus grande et la plus petite **valeur**. Plus elle est petite, plus les valeurs sont resserrées. Dans le diagramme des buts, les valeurs vont de 0 à 3 buts : l'étendue est 3 buts, quelle que soit la hauteur des barres. Dans un diagramme circulaire, les valeurs sont les noms des secteurs, pas leur taille."
+          "text": "L'**étendue** est la différence entre la plus grande et la plus petite **valeur**. Plus elle est petite, plus les valeurs sont resserrées. Dans le diagramme des buts, les valeurs vont de 0 à 3 buts : l'étendue est 3 buts, quelle que soit la hauteur des barres. Dans un diagramme circulaire, les valeurs se lisent dans les étiquettes des secteurs, pas dans leur taille."
         },
         {
           "id": "warning-valeurs",
@@ -327,7 +327,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Au tableur",
-          "text": "Si les valeurs sont dans les cellules A1 à A20 : =MOYENNE(A1:A20) ; =MEDIANE(A1:A20) ; =MAX(A1:A20)-MIN(A1:A20). Le tableur n'a pas besoin que les valeurs soient rangées. Le signe = est indispensable. Pour compter les cellules, attention : de A5 à A12, il y en a 12 − 5 + 1 = 8, car on compte aussi la première."
+          "text": "Si les valeurs sont dans les cellules A1 à A20 : =MOYENNE(A1:A20) ; =MEDIANE(A1:A20) ; =MAX(A1:A20)-MIN(A1:A20) ; =SOMME(A1:A20) pour la somme des valeurs. Le tableur n'a pas besoin que les valeurs soient rangées. Le signe = est indispensable. Pour compter les cellules, attention : de A5 à A12, il y en a 12 − 5 + 1 = 8, car on compte aussi la première."
         },
         {
           "id": "warning-comparer",

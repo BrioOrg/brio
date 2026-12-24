@@ -6,7 +6,7 @@
   "level": "4e",
   "difficulty": "standard",
   "estimatedDurationMinutes": 67,
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "automatismes",
@@ -503,7 +503,7 @@
           "id": "ex-fraction-de-fraction",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Un jardin est planté de légumes sur les $\\frac{3}{5}$ de sa surface. Les $\\frac{2}{7}$ de ces légumes sont des tomates. Quelle fraction du jardin les tomates occupent-elles ?",
+          "prompt": "Un jardin est planté de légumes sur les $\\frac{3}{5}$ de sa surface. Les $\\frac{2}{7}$ de cette surface sont plantés de tomates. Quelle fraction du jardin les tomates occupent-elles ?",
           "competencies": ["c4.num.fractions.prendre-fraction"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,
