@@ -9,6 +9,7 @@ import fr.brio.exercices.rediges.ExercicesRedigesContrats.RetourIa;
 import java.time.OffsetDateTime;
 import java.time.Instant;
 import java.time.ZoneOffset;
+import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -138,6 +139,17 @@ class ExercicesRedigesRepository {
                 WHERE s.exercice_id = :exercice AND s.eleve_id = :eleve ORDER BY s.version DESC LIMIT 1
                 """).param("exercice", exerciceId).param("eleve", eleveId).query(copie)
                 .optional();
+    }
+
+    /** Among the given exercises, those the student handed in, whatever the version. */
+    Set<UUID> remis(UUID eleveId, Collection<UUID> exerciceIds) {
+        if (exerciceIds.isEmpty()) {
+            return Set.of();
+        }
+        return jdbc.sql("""
+                SELECT DISTINCT exercice_id FROM exercices.rediges_soumissions
+                WHERE eleve_id = :eleve AND exercice_id IN (:exercices)
+                """).param("eleve", eleveId).param("exercices", exerciceIds).query(UUID.class).set();
     }
 
     List<Copie> copiesPourRevue(UUID exerciceId, int version, Set<UUID> eleves) {

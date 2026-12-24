@@ -1,58 +1,25 @@
-import { render, screen } from '@testing-library/react'
 import { beforeEach, expect, it, vi } from 'vitest'
 
-const mocks = vi.hoisted(() => ({ catalogue: vi.fn(), level: vi.fn(), list: vi.fn() }))
-vi.mock('next/headers', () => ({ cookies: async () => ({ toString: () => 'JSESSIONID=test' }) }))
-vi.mock('@/lib/api', () => ({ getCatalogue: mocks.catalogue, getNiveauDeLEleve: mocks.level }))
-vi.mock('@/lib/exercise-library', async (importOriginal) => ({
-  ...(await importOriginal<typeof import('@/lib/exercise-library')>()),
-  listCatalogueExercises: mocks.list,
-}))
+const redirect = vi.hoisted(() => vi.fn())
+vi.mock('next/navigation', () => ({ redirect }))
 
 import Page from '../page'
 
-beforeEach(() => {
-  mocks.catalogue.mockResolvedValue([
-    {
-      niveauCode: '5e',
-      niveauLibelle: 'Cinquième',
-      matieres: [
-        { matiereCode: 'mathematiques', matiereLibelle: 'Mathématiques', chapitres: [] },
-        { matiereCode: 'francais', matiereLibelle: 'Français', chapitres: [] },
-      ],
-    },
-  ])
-  mocks.level.mockResolvedValue('5e')
-  mocks.list.mockReset().mockResolvedValue([])
-})
+type Query = Awaited<Parameters<typeof Page>[0]['searchParams']>
 
-it('does not request exercises before an explicit subject choice', async () => {
-  render(await Page({ searchParams: Promise.resolve({}) }))
-  expect(screen.getByRole('heading', { name: 'Choisis une matière' })).toBeVisible()
-  expect(screen.getByRole('link', { name: 'Mathématiques' })).toHaveAttribute(
-    'href',
-    '/explorer/exercices?matiere=mathematiques&niveau=5e'
-  )
-  expect(mocks.list).not.toHaveBeenCalled()
-})
+beforeEach(() => redirect.mockReset())
 
-it('rejects unknown subjects instead of falling back to maths', async () => {
-  render(await Page({ searchParams: Promise.resolve({ matiere: 'inconnue' }) }))
-  expect(screen.getByRole('heading', { name: 'Choisis une matière' })).toBeVisible()
-  expect(mocks.list).not.toHaveBeenCalled()
-})
-
-it('requests only the selected subject and keeps the selected level in the URL', async () => {
-  render(await Page({ searchParams: Promise.resolve({ matiere: 'francais', niveau: '5e' }) }))
-  expect(mocks.list).toHaveBeenCalledTimes(1)
-  expect(mocks.list).toHaveBeenCalledWith('5e', 'francais', 'JSESSIONID=test')
-  expect(screen.getByRole('heading', { name: 'Français' })).toBeVisible()
-  expect(screen.getByRole('link', { name: 'Changer de matière' })).toHaveAttribute(
-    'href',
-    '/explorer/exercices'
-  )
-  expect(screen.getByRole('link', { name: 'Voir les cours de cette matière' })).toHaveAttribute(
-    'href',
-    '/5e/francais'
-  )
+it.each<[string, Query, string]>([
+  ['no subject', {}, '/entrainement'],
+  ['a subject without its level', { matiere: 'francais' }, '/entrainement'],
+  ['an ambiguous subject', { matiere: ['a', 'b'], niveau: '5e' }, '/entrainement'],
+  ['a subject and its level', { matiere: 'francais', niveau: '5e' }, '/entrainement/5e/francais'],
+  [
+    'a value that tries to leave the section',
+    { matiere: '/evil.example', niveau: '5e' },
+    '/entrainement/5e/%2Fevil.example',
+  ],
+])('sends %s to S’entraîner', async (_case, query, expected) => {
+  await Page({ searchParams: Promise.resolve(query) })
+  expect(redirect.mock.calls).toEqual([[expected]])
 })

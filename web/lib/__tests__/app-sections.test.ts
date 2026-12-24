@@ -12,8 +12,10 @@ describe('activeSectionKey', () => {
     ['/', 'accueil'],
     ['/explorer', 'explorer'],
     // critère 5 (#395) : les annales ont leur section, toute sous-route comprise.
-    ['/annales', 'annales'],
-    ['/annales/x', 'annales'],
+    ['/annales', 'entrainement'],
+    ['/annales/x', 'entrainement'],
+    ['/entrainement/5e/mathematiques', 'entrainement'],
+    ['/exercices-rediges/x', 'entrainement'],
     ['/3e', 'explorer'],
     ['/3e/mathematiques', 'explorer'],
     ['/3e/mathematiques/theoreme-de-pythagore', 'explorer'],
@@ -77,32 +79,35 @@ describe('navigationEleve', () => {
       'accueil',
       'ma-classe',
       'explorer',
-      'annales',
+      'entrainement',
       'communaute',
       'profil',
     ])
     expect(upcoming).toEqual([])
   })
 
-  // critères 2 et 4 (#395) : Annales juste après Explorer, aucune section existante déplacée.
-  it('puts Annales right after Explorer while the setting is off', () => {
+  // critères 2 et 4 (#395) : S'entraîner (ADR 0057) juste après Explorer, aucune section existante déplacée.
+  it('puts S’entraîner right after Explorer while the setting is off', () => {
     const { sections, upcoming } = navigationEleve(false)
     expect(sections.map((s) => s.key)).toEqual([
       'accueil',
       'ma-classe',
       'explorer',
-      'annales',
+      'entrainement',
       'profil',
     ])
     expect(upcoming.map((t) => t.key)).toEqual(['communaute'])
   })
 
-  // critère 1 et 2 (#395) : l'entrée mène à /annales, sans compteur ni pastille (critère 8).
-  it.each([true, false])('links Annales to /annales (setting on: %s)', (active) => {
-    const annales = navigationEleve(active).sections.find((s) => s.key === 'annales')
-    expect(annales).toMatchObject({ label: 'Annales', href: '/annales' })
-    expect(activeSectionKey(navigationEleve(active).sections, '/annales')).toBe('annales')
-  })
+  // critère 1 et 2 (#395) : l'entrée mène à sa page, sans compteur ni pastille (critère 8).
+  it.each([true, false])(
+    'links S’entraîner to its page and claims the annales (setting on: %s)',
+    (active) => {
+      const section = navigationEleve(active).sections.find((s) => s.key === 'entrainement')
+      expect(section).toMatchObject({ label: 'S’entraîner', href: '/entrainement' })
+      expect(activeSectionKey(navigationEleve(active).sections, '/annales')).toBe('entrainement')
+    }
+  )
 
   // critère 6 (#395) : le sujet ouvert reste dans Explorer, que la Communauté soit active ou non.
   it.each([true, false])(

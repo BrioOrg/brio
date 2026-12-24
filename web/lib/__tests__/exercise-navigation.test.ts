@@ -16,32 +16,33 @@ const teacher: WrittenExercise = { ...brio, coursId: 'course-1' }
 
 describe('exercise return navigation', () => {
   it('preserves a source-specific subject and level selection', () => {
-    const href = '/explorer/exercices?matiere=mathematiques&niveau=5e'
-    expect(exerciseReturnHref(brio, href)).toBe(href)
+    const tab = '/5e/mathematiques/developper-reduire?onglet=exercices'
+    expect(exerciseReturnHref(brio, tab)).toBe(tab)
     const classHref = '/ma-classe/exercices?classe=classe-5eB&matiere=mathematiques'
     expect(exerciseReturnHref(teacher, classHref)).toBe(classHref)
   })
-  it('returns to the associated course exercise tab by default', () => {
+  it('returns to the chapter in S’entraîner, or to the teacher course, by default', () => {
     expect(exerciseReturnHref(brio, undefined)).toBe(
-      '/5e/mathematiques/developper-reduire?onglet=exercices'
+      '/entrainement/5e/mathematiques/developper-reduire'
     )
     expect(exerciseReturnHref(teacher, undefined)).toBe('/cours/course-1?onglet=exercices')
   })
   it.each([
-    '//example.com/explorer/exercices',
+    '//example.com/entrainement/5e/mathematiques/developper-reduire',
     'https://example.com',
     '/\\example.com',
     '/prof',
     '/cours/another-course?onglet=exercices',
     '/ma-classe/exercices?matiere=mathematiques',
-    '/explorer/exercices?matiere=maths&matiere=francais',
-    '/explorer/exercices?redirect=https://example.com',
-    '/explorer/exercices#bad',
-    '/explorer/exercices?matiere=%0Amaths',
-    ['/explorer/exercices', '/prof'],
+    '/entrainement/5e/mathematiques/autre-chapitre',
+    '/entrainement/5e/mathematiques/developper-reduire?redirect=https://example.com',
+    '/entrainement/5e/mathematiques/developper-reduire#bad',
+    '/5e/mathematiques/developper-reduire?onglet=exercices&onglet=cours',
+    '/5e/mathematiques/developper-reduire?onglet=%0Aexercices',
+    ['/entrainement/5e/mathematiques/developper-reduire', '/prof'],
   ])('rejects unsafe, cross-source or ambiguous context %s', (candidate) => {
     expect(exerciseReturnHref(brio, candidate)).toBe(
-      '/5e/mathematiques/developper-reduire?onglet=exercices'
+      '/entrainement/5e/mathematiques/developper-reduire'
     )
   })
 })

@@ -52,13 +52,17 @@ class ExercicesRedigesService {
     }
 
     @Transactional(readOnly = true)
-    public List<ExerciceCatalogueResume> listerCatalogue(String niveau, String matiere) {
+    public List<ExerciceCatalogueResume> listerCatalogue(UUID eleveId, String niveau, String matiere) {
         if (!identifiantValide(niveau) || !identifiantValide(matiere)) {
             throw new ExerciceRedigeException(HttpStatus.BAD_REQUEST, "MATIERE_INVALIDE", "Choisis un niveau et une matière.");
         }
-        return catalogue.pourMatiere(niveau, matiere).stream()
+        var exercices = catalogue.pourMatiere(niveau, matiere).stream()
                 .filter(e -> chapitres.estPublie(e.niveau(), e.matiere(), e.slug()))
-                .map(e -> new ExerciceCatalogueResume(e.id(), e.titre(), e.niveau(), e.matiere(), e.slug()))
+                .toList();
+        var remis = repository.remis(eleveId, exercices.stream().map(ExerciceRedige::id).toList());
+        return exercices.stream()
+                .map(e -> new ExerciceCatalogueResume(
+                        e.id(), e.titre(), e.niveau(), e.matiere(), e.slug(), remis.contains(e.id())))
                 .toList();
     }
 
@@ -375,8 +379,11 @@ class ExercicesRedigesService {
                 e.cleCorrection(), e.echeanceEffective(), e.publie(), e.publie() && e.closA(now), e.bibliotheque());
     }
 
-    private static ExerciceRedigeEleve vueEleve(ExerciceRedige e, Copie copie, Instant now) {
+    private ExerciceRedigeEleve vueEleve(ExerciceRedige e, Copie copie, Instant now) {
+        var presentation = catalogue.presentation(e.id());
         if (copie != null) {
+            // A copy keeps the solution of its own version. The steps only exist for the current one.
+            var etapes = copie.version() == e.version() ? presentation.etapes() : null;
             var feedback = copie.retourIa();
             if (feedback != null && feedback.etat() == EtatRetourIa.en_attente
                     && RetourIaExercices.attenteExpiree(copie, now)) {
@@ -386,12 +393,14 @@ class ExercicesRedigesService {
                     copie.photo(), copie.retour(), feedback);
             return new ExerciceRedigeEleve(e.id(), copie.version(), copie.titre(), copie.enonce(), e.coursId(),
                     e.niveau(), e.matiere(), e.slug(), e.echeanceEffective(), e.closA(now), copie.corrige(),
-                    e.modeCorrection(), e.photoAutorisee(), copie.copieModele(), soumission);
+                    e.modeCorrection(), e.photoAutorisee(), copie.copieModele(), soumission,
+                    presentation.scene(), etapes);
         }
         boolean cloture = e.closA(now);
         return new ExerciceRedigeEleve(e.id(), e.version(), e.titre(), e.enonce(), e.coursId(), e.niveau(),
                 e.matiere(), e.slug(), e.echeanceEffective(), cloture, cloture ? e.corrige() : null,
-                e.modeCorrection(), e.photoAutorisee(), cloture ? e.copieModele() : null, null);
+                e.modeCorrection(), e.photoAutorisee(), cloture ? e.copieModele() : null, null,
+                presentation.scene(), cloture ? presentation.etapes() : null);
     }
 
     private static PolynomialFormula formule(String raw) {

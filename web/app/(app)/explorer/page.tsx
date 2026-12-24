@@ -88,7 +88,7 @@ export default async function ExplorerPage() {
       </section>
 
       <section aria-label="S’entraîner" className="grid gap-3 border-b border-line pb-4">
-        <Resource href="/explorer/exercices" icon="pencil-line" title="Exercices Brio">
+        <Resource href="/entrainement" icon="barbell" title="Exercices">
           Choisis une matière pour t’entraîner
         </Resource>
         <Resource href="/annales" icon="article" title="Annales">

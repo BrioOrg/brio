@@ -196,5 +196,7 @@ class ProgressionCompletionTest {
 
         // (1 section + 2 exercices) / (2 + 8) = 30 %
         assertThat(parcours.get(0).pourcentage()).isEqualTo(30);
+        assertThat(parcours.get(0).exercicesReussis()).isEqualTo(2);
+        assertThat(parcours.get(0).exercicesTotal()).isEqualTo(8);
     }
 }

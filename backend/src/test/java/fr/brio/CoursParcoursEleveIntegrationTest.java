@@ -296,6 +296,7 @@ class CoursParcoursEleveIntegrationTest {
                 .andExpect(jsonPath("$[0].titre").value("Le périmètre du jardin"))
                 .andExpect(jsonPath("$[0].matiere").value("mathematiques"))
                 .andExpect(jsonPath("$[0].slug").value("developper-reduire"))
+                .andExpect(jsonPath("$[0].remis").value(false))
                 .andExpect(jsonPath("$[0].corrige").doesNotExist())
                 .andExpect(jsonPath("$[0].reponseAttendue").doesNotExist());
         mockMvc.perform(get("/api/exercices-rediges/catalogue")
@@ -328,10 +329,16 @@ class CoursParcoursEleveIntegrationTest {
         String id = list.get(0).path("id").asText();
         mockMvc.perform(get("/api/exercices-rediges/{id}", id).with(student))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.echeance").doesNotExist())
+                .andExpect(jsonPath("$.scene").value("jardin"))
+                .andExpect(jsonPath("$.etapesCorrige").doesNotExist())
                 .andExpect(jsonPath("$.corrige").doesNotExist());
         remettreRedige(id, "2(2x+3)").andExpect(status().isOk())
                 .andExpect(jsonPath("$.soumission.correct").value(true))
+                .andExpect(jsonPath("$.etapesCorrige.length()").value(3))
                 .andExpect(jsonPath("$.corrige").exists());
+        mockMvc.perform(get("/api/exercices-rediges/catalogue")
+                        .param("niveau", "5e").param("matiere", "mathematiques").with(student))
+                .andExpect(status().isOk()).andExpect(jsonPath("$[0].remis").value(true));
     }
 
     @Test

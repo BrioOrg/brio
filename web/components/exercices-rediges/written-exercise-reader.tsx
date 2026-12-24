@@ -6,15 +6,13 @@ import { RichTextRenderer } from '@/components/blocs/rich-text'
 import { ChampFormule } from '@/components/maths/champ-formule'
 import { Button } from '@/components/ui/button'
 import { Panel } from '@/components/ui/panel'
+import { useWrittenSubmission } from './use-written-submission'
 import { WrittenExerciseComparison } from './written-exercise-comparison'
 import {
   formatExerciseDeadline,
   getWrittenExercise,
-  submitWrittenExercise,
   CRITERION_ANSWER_LIMIT,
   WRITTEN_PHOTO_MAX_BYTES,
-  WrittenExerciseApiError,
-  writtenExerciseErrorMessage,
   type WrittenExercise,
 } from '@/lib/exercices-rediges'
 
@@ -30,13 +28,11 @@ export function WrittenExerciseReader({
   initialExercise: WrittenExercise
   preview?: boolean
 }) {
-  const [exercise, setExercise] = useState(initialExercise)
+  const { exercise, setExercise, busy, error, setError, submit } =
+    useWrittenSubmission(initialExercise)
   const [answer, setAnswer] = useState('')
   const [photo, setPhoto] = useState<File>()
-  const [busy, setBusy] = useState(false)
-  const [error, setError] = useState('')
   const [photoError, setPhotoError] = useState('')
-  const pending = useRef(false)
   const fileInput = useRef<HTMLInputElement>(null)
   const helpId = useId()
   const errorId = useId()
@@ -73,7 +69,7 @@ export function WrittenExerciseReader({
       controller.abort()
       clearTimeout(timer)
     }
-  }, [exercise.id, exercise.soumission?.retourIa?.etat])
+  }, [exercise.id, exercise.soumission?.retourIa?.etat, setExercise])
 
   function changePhoto(event: React.ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0]
@@ -101,39 +97,10 @@ export function WrittenExerciseReader({
     fileInput.current?.focus()
   }
 
-  async function submit(event: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (preview || pending.current || exercise.soumission || exercise.cloture || !readyToSubmit) {
-      return
-    }
-    pending.current = true
-    setBusy(true)
-    setError('')
-    try {
-      setExercise(
-        await submitWrittenExercise(
-          exercise.id,
-          exercise.version,
-          answer,
-          acceptsPhoto ? photo : undefined
-        )
-      )
-      setPhoto(undefined)
-    } catch (cause) {
-      if (cause instanceof WrittenExerciseApiError && cause.status === 409) {
-        try {
-          const current = await getWrittenExercise(exercise.id)
-          setExercise(current)
-          if (current.cloture || current.soumission) return
-        } catch {
-          // Keep the current answer available if a second request also fails.
-        }
-      }
-      setError(writtenExerciseErrorMessage(cause, 'Impossible de remettre ta réponse. Réessaie.'))
-    } finally {
-      pending.current = false
-      setBusy(false)
-    }
+    if (preview || !readyToSubmit) return
+    await submit(answer, acceptsPhoto ? photo : undefined)
   }
 
   return (
@@ -162,7 +129,7 @@ export function WrittenExerciseReader({
 
       {!exercise.soumission && !exercise.cloture && (
         <Panel className="border-2 border-ink">
-          <form className="space-y-3" onSubmit={submit}>
+          <form className="space-y-3" onSubmit={handleSubmit}>
             <span className="inline-flex rounded-pill bg-sun px-3 py-1 text-sm font-extrabold text-on-tint">
               02 · À toi de jouer
             </span>

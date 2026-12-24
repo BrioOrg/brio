@@ -53,7 +53,7 @@ export function BottomNav({
   return (
     <nav
       aria-label={label}
-      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink bg-surface-page pb-[env(safe-area-inset-bottom)] sm:hidden [body:has([data-chapitre-mode=interactif])_&]:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink bg-surface-page pb-[env(safe-area-inset-bottom)] sm:hidden [body:has([data-chapitre-mode=interactif])_&]:hidden [body:has([data-plein-ecran])_&]:hidden"
     >
       <ul className="flex items-center justify-around px-2 py-2">
         {sections.map((section) => {

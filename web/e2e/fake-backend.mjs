@@ -242,6 +242,8 @@ function sessionReinit(req) {
 function connecte(req) {
   return (
     cookies(req).includes(E2E_SESSION) ||
+    // A fresh student per test, for specs that record exercise results.
+    cookies(req).some((cookie) => cookie.startsWith('JSESSIONID=e2e-serie-')) ||
     cookies(req).includes(E2E_SESSION_HORS_CATALOGUE) ||
     sansClasse(req) ||
     enseignant(req) ||
@@ -1312,7 +1314,7 @@ async function leconDe(code, niveauDemande) {
 }
 
 /** A track in its catalogue order (`_index.json`), for a student with nothing recorded. */
-async function parcours(niveau, matiere) {
+async function parcours(req, niveau, matiere) {
   if (![niveau, matiere].every((s) => SEGMENT.test(s))) return []
   let ordre = []
   try {
@@ -1320,12 +1322,30 @@ async function parcours(niveau, matiere) {
   } catch {
     return []
   }
-  return ordre.map((chapitreId, i) => ({
-    chapitreId,
-    ordre: i + 1,
-    etat: i === 0 ? 'en_cours' : 'verrouille',
-    pourcentage: 0,
-  }))
+  const parId = new Map((await chapitres()).map((c) => [c.id, c]))
+  const resultats = resultatsDe(req)
+  return ordre.map((chapitreId, i) => {
+    const exercices = (parId.get(chapitreId)?.sections ?? [])
+      .flatMap((s) => s.blocks ?? [])
+      .filter((b) => b.type === 'exercise')
+    return {
+      chapitreId,
+      ordre: i + 1,
+      etat: i === 0 ? 'en_cours' : 'verrouille',
+      pourcentage: 0,
+      exercicesReussis: exercices.filter((b) => resultats.get(exerciceIdFor(chapitreId, b.id)))
+        .length,
+      exercicesTotal: exercices.length,
+    }
+  })
+}
+
+/** Each session's own answers: exerciceId -> solved at least once. */
+const resultatsParSession = new Map()
+function resultatsDe(req) {
+  const session = cookies(req).find((cookie) => cookie.startsWith('JSESSIONID=')) ?? ''
+  if (!resultatsParSession.has(session)) resultatsParSession.set(session, new Map())
+  return resultatsParSession.get(session)
 }
 
 /** The exercise block an `exerciceId` names, with its evaluation fields (not stripped). */
@@ -1702,6 +1722,8 @@ function writtenStudentView(exercise, submission) {
     corrige: submission || cloture ? corrige : undefined,
     copieModele: submission || cloture ? exercise.copieModele : undefined,
     soumission: submission && writtenCopyView(submission),
+    scene: exercise.scene,
+    etapesCorrige: submission || cloture ? exercise.etapes : undefined,
   }
 }
 
@@ -1835,6 +1857,7 @@ async function writtenExercises(req, res, pathname, searchParams) {
     return send(res, 200, writtenTeacherView(draft))
   }
 
+  const session = cookies(req).find((cookie) => cookie.startsWith('JSESSIONID='))
   const teacherExercises = [...writtenDrafts.values()].filter(({ publie }) => publie)
   if (req.method === 'GET' && pathname === '/api/exercices-rediges/catalogue') {
     const niveau = searchParams.get('niveau')
@@ -1847,7 +1870,14 @@ async function writtenExercises(req, res, pathname, searchParams) {
       200,
       writtenCatalogue
         .filter((exercise) => exercise.niveau === niveau && exercise.matiere === matiere)
-        .map(({ id, titre, niveau, matiere, slug }) => ({ id, titre, niveau, matiere, slug }))
+        .map(({ id, titre, niveau, matiere, slug, version }) => ({
+          id,
+          titre,
+          niveau,
+          matiere,
+          slug,
+          remis: writtenSubmissions.has(`${session}/${id}/${version}`),
+        }))
     )
   }
   if (req.method === 'GET' && pathname === '/api/exercices-rediges') {
@@ -1875,7 +1905,6 @@ async function writtenExercises(req, res, pathname, searchParams) {
   if (assigned && (!eleve3eC(req) || assigned.classeId !== PROF_CLASSE_3EC.id))
     return send(res, 403)
   if (exercise.coursId && sansClasse(req)) return send(res, 403)
-  const session = cookies(req).find((cookie) => cookie.startsWith('JSESSIONID='))
   const key = `${session}/${id}/${exercise.version}`
   if (req.method === 'GET' && action === 'photo') {
     return writtenPhoto(res, writtenSubmissions.get(key))
@@ -2154,6 +2183,16 @@ const server = createServer(async (req, res) => {
         return send(res, 404)
       }
     }
+    if (pathname === '/api/exercices/resultats') {
+      if (!connecte(req)) return send(res, 401)
+      const resultats = resultatsDe(req)
+      const ids = (searchParams.get('ids') ?? '').split(',').filter((id) => resultats.has(id))
+      return send(
+        res,
+        200,
+        ids.map((exerciceId) => ({ exerciceId, reussi: resultats.get(exerciceId) }))
+      )
+    }
     if (pathname === '/api/moi' || pathname.startsWith('/api/progression/')) {
       if (!connecte(req)) return send(res, 401)
       // A student who has not earned anything yet, as ProgressionService returns them.
@@ -2162,7 +2201,7 @@ const server = createServer(async (req, res) => {
       }
       if (pathname === '/api/progression/moi') return send(res, 200, { xpTotal: 0, niveau: 0 })
       const track = pathname.match(/^\/api\/progression\/parcours\/([^/]+)\/([^/]+)$/)
-      if (track) return send(res, 200, await parcours(track[1], track[2]))
+      if (track) return send(res, 200, await parcours(req, track[1], track[2]))
       if (pathname === '/api/progression/serie') {
         return send(res, 200, {
           joursConsecutifs: 0,
@@ -2337,6 +2376,8 @@ const server = createServer(async (req, res) => {
       if (!resultat) return send(res, 400)
       if (assigned) assigned.done.add(eleve3eC(req).compteId)
       soumissions += 1
+      const resultats = resultatsDe(req)
+      resultats.set(soumission[1], resultats.get(soumission[1]) || resultat.correct)
       // T0 (#253), as SoumissionResponse.from: nothing that gives the answer away when wrong.
       return send(res, 200, {
         soumissionId: `00000000-0000-4000-8000-${String(soumissions).padStart(12, '0')}`,

@@ -41,7 +41,10 @@ type Props = {
   keyboard?: 'full' | 'polynomial'
 }
 
-const polynomialKeys = TOUCHES.filter(({ symbole }) => ['×', 'x²', 'xⁿ', 'a/b'].includes(symbole))
+const polynomialKeys: Touche[] = [
+  ...TOUCHES.filter(({ symbole }) => ['×', 'x²', 'xⁿ', 'a/b'].includes(symbole)),
+  { symbole: '( )', label: 'Parenthèses', insertion: { avant: '(', apres: ')' } },
+]
 
 export function ClavierMaths({
   onInserer,

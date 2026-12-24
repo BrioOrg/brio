@@ -54,6 +54,9 @@ export const ParcoursChapitreSchema = z.object({
   ordre: z.number(),
   etat: z.string(),
   pourcentage: z.number(),
+  /** Solved exercises of the chapter, out of all it holds, those on paper included. */
+  exercicesReussis: z.number().optional(),
+  exercicesTotal: z.number().optional(),
 })
 
 export type ParcoursChapitre = z.infer<typeof ParcoursChapitreSchema>

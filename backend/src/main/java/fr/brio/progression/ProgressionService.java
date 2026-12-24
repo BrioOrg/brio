@@ -290,7 +290,8 @@ public class ProgressionService {
             }
 
             resultat.add(new ParcoursChapitre(c.getChapitreId(), c.getOrdre(), etat,
-                    pourcentage(c, sl, er, termine)));
+                    pourcentage(c, sl, er, termine),
+                    (int) Math.min(er, c.getTotalExercices()), c.getTotalExercices()));
             predecesseurTermine = termine;
         }
         return resultat;

@@ -56,6 +56,10 @@ const exerciseSchema = summarySchema.extend({
   copieModele: z.string().nullish(),
   modeCorrection: modeCorrection.optional(),
   photoAutorisee: z.boolean().optional(),
+  /** Name of the drawing that stages a Brio exercise (ADR 0057). */
+  scene: z.string().nullish(),
+  /** The solution cut into steps: only with `corrige`, never before it. */
+  etapesCorrige: z.array(z.object({ texte: z.string(), formule: z.string() })).nullish(),
   soumission: copySchema
     .extend({ correct: z.boolean().nullish(), retourIa: criterionFeedbackSchema.nullish() })
     .nullish(),

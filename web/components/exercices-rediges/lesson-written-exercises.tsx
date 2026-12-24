@@ -67,6 +67,8 @@ function ExerciseLinks({ lesson }: { lesson: WrittenExerciseLesson }) {
   }
   if (!exercises) return <p role="status">Chargement des exercices…</p>
   if (exercises.length === 0) {
+    // A catalogue chapter still has its own exercises, one link above.
+    if (!coursId) return null
     return <p className="text-ink-muted">Aucun exercice n’est encore disponible pour ce cours.</p>
   }
 

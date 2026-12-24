@@ -1615,6 +1615,57 @@
         }
       }
     },
+    "/api/exercices/resultats" : {
+      "get" : {
+        "tags" : [ "Exercices" ],
+        "summary" : "Résultats de l'élève sur des exercices",
+        "description" : "Un exercice sans réponse de l'élève est absent. Ne contient ni réponse ni correction.",
+        "operationId" : "resultats",
+        "parameters" : [ {
+          "name" : "ids",
+          "in" : "query",
+          "required" : true,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string",
+              "format" : "uuid"
+            },
+            "maxItems" : 100,
+            "minItems" : 0,
+            "uniqueItems" : true
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Exercices déjà tentés, réussis ou non",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/ResultatExercice"
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "Non authentifié",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/ResultatExercice"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/exercices/{id}/soumissions" : {
       "post" : {
         "tags" : [ "Exercices" ],
@@ -5304,6 +5355,26 @@
           },
           "soumission" : {
             "$ref" : "#/components/schemas/CopieExerciceRedige"
+          },
+          "scene" : {
+            "type" : "string"
+          },
+          "etapesCorrige" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/EtapeCorrige"
+            }
+          }
+        }
+      },
+      "EtapeCorrige" : {
+        "type" : "object",
+        "properties" : {
+          "texte" : {
+            "type" : "string"
+          },
+          "formule" : {
+            "type" : "string"
           }
         }
       },
@@ -6028,6 +6099,14 @@
           "pourcentage" : {
             "type" : "integer",
             "format" : "int32"
+          },
+          "exercicesReussis" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "exercicesTotal" : {
+            "type" : "integer",
+            "format" : "int32"
           }
         }
       },
@@ -6436,6 +6515,21 @@
           },
           "slug" : {
             "type" : "string"
+          },
+          "remis" : {
+            "type" : "boolean"
+          }
+        }
+      },
+      "ResultatExercice" : {
+        "type" : "object",
+        "properties" : {
+          "exerciceId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "reussi" : {
+            "type" : "boolean"
           }
         }
       },

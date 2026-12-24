@@ -71,5 +71,8 @@ test('a session that expires while reading: a message, then the login page', asy
   await page.locator('[data-fin-section="exercices"]').scrollIntoViewIfNeeded()
 
   await expect(page.getByRole('alert').filter({ hasText: 'Ta session a expiré' })).toBeVisible()
-  await expect(page).toHaveURL(`/connexion?from=${encodeURIComponent(CHAPITRE)}`)
+  // The message stays 3 s (DELAI_REDIRECTION_MS), then next dev may recompile the login page.
+  await expect(page).toHaveURL(`/connexion?from=${encodeURIComponent(CHAPITRE)}`, {
+    timeout: 20_000,
+  })
 })

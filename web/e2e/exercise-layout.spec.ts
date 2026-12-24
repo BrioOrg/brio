@@ -7,9 +7,7 @@ for (const width of [360, 768, 1280]) {
       test('keeps subject selection, cards, reader and course tab within the viewport', async ({
         page,
       }, testInfo) => {
-        await page.goto('/explorer/exercices')
-        await expect(page.getByRole('heading', { name: 'Choisis une matière' })).toBeVisible()
-        await page.getByRole('link', { name: 'Mathématiques', exact: true }).click()
+        await page.goto('/entrainement/5e/mathematiques/developper-reduire')
         const exercise = page.getByRole('link', { name: /Le périmètre du jardin/ })
         await expect(exercise).toBeVisible()
         await expect
@@ -22,6 +20,8 @@ for (const width of [360, 768, 1280]) {
           fullPage: true,
         })
         await exercise.click()
+        // next dev compiles the route on its first visit.
+        await expect(page).toHaveURL(/\/exercices-rediges\//, { timeout: 20_000 })
         await expect(page.getByRole('heading', { name: 'Ta réponse', exact: true })).toBeVisible()
         await expect
           .poll(() =>
