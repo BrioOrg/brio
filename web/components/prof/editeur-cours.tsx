@@ -32,6 +32,8 @@ import {
   ecrireTampon,
   effacerTampon,
   lireTampon,
+  blocsDeMatiere,
+  competenceDeMatiere,
   nouveauBloc,
   nouvelleSection,
   problemeReference,
@@ -113,6 +115,8 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
   const [publierOuvert, setPublierOuvert] = useState(false)
   // Niveau du cours (ex. « 6e ») : filtre le picker de compétences aux compétences de ce niveau.
   const [niveauCode, setNiveauCode] = useState<string>('')
+  // Matière du cours : ordonne le menu d'ajout et filtre les compétences.
+  const [matiereCode, setMatiereCode] = useState<string>('')
   const [competences, setCompetences] = useState<Competence[]>([])
   // Validation avant publication : rien n'est signalé avant le premier clic sur « Publier ».
   const [validationDemandee, setValidationDemandee] = useState(false)
@@ -143,6 +147,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
         setVersionPubliee(detail.versionPubliee ?? null)
         setClasseIds(detail.classeIds ?? [])
         setNiveauCode(detail.niveauCode ?? '')
+        setMatiereCode(detail.matiereCode ?? '')
         vientDeCharger.current = true
         setCharge(true)
       })
@@ -175,10 +180,16 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
     }
   }, [])
 
-  // Compétences proposées au picker : celles du niveau du cours (ou toutes si le niveau est inconnu).
+  // Compétences proposées au picker : celles du niveau et de la matière du cours
+  // (ou toutes si l'un des deux est inconnu).
   const competencesDuNiveau = useMemo(
-    () => (niveauCode ? competences.filter((c) => c.niveaux?.includes(niveauCode)) : competences),
-    [competences, niveauCode]
+    () =>
+      competences.filter(
+        (c) =>
+          (!niveauCode || c.niveaux?.includes(niveauCode)) &&
+          competenceDeMatiere(c.code, matiereCode)
+      ),
+    [competences, niveauCode, matiereCode]
   )
 
   const enregistrer = useCallback(
@@ -607,11 +618,18 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
                     <p className="mb-3 font-prose text-ink-muted">
                       Cette partie est encore vide. Ajoute ton premier bloc :
                     </p>
-                    <AjoutBloc prominent onInserer={(t, e, p) => insererBloc(t, e, 0, p)} />
+                    <AjoutBloc
+                      prominent
+                      matiere={matiereCode}
+                      onInserer={(t, e, p) => insererBloc(t, e, 0, p)}
+                    />
                   </div>
                 ) : (
                   <div className="mt-4 flex flex-col">
-                    <AjoutBloc onInserer={(t, e, p) => insererBloc(t, e, 0, p)} />
+                    <AjoutBloc
+                      matiere={matiereCode}
+                      onInserer={(t, e, p) => insererBloc(t, e, 0, p)}
+                    />
                     {sectionActive.blocks.map((bloc, i) => (
                       <Fragment key={bloc.id}>
                         <BlocLigne
@@ -646,7 +664,10 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
                             />
                           )}
                         </BlocLigne>
-                        <AjoutBloc onInserer={(t, e, p) => insererBloc(t, e, i + 1, p)} />
+                        <AjoutBloc
+                          matiere={matiereCode}
+                          onInserer={(t, e, p) => insererBloc(t, e, i + 1, p)}
+                        />
                       </Fragment>
                     ))}
                   </div>
@@ -720,9 +741,11 @@ function EtatEnregistre({ etat }: { etat: EtatEnregistrement }) {
 function AjoutBloc({
   onInserer,
   prominent,
+  matiere,
 }: {
   onInserer: (type: BlocType, exerciseType?: ExerciceType, preset?: ExercicePreset) => void
   prominent?: boolean
+  matiere: string
 }) {
   const [ouvert, setOuvert] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
@@ -749,7 +772,7 @@ function AjoutBloc({
     }
   }, [ouvert])
 
-  const contenu = BLOCS.filter((b) => b.type !== 'exercise')
+  const { contenu, autres } = blocsDeMatiere(matiere)
   const exercices = BLOCS.filter((b) => b.type === 'exercise')
 
   function choisir(type: BlocType, exerciseType?: ExerciceType, preset?: ExercicePreset) {
@@ -761,6 +784,22 @@ function AjoutBloc({
     'flex items-center gap-2 rounded-md px-2 py-1.5 text-left font-prose text-[13px] text-ink hover:bg-accent-soft'
   const iconClass =
     'grid h-6 w-6 shrink-0 place-items-center rounded border border-line bg-surface-page font-display text-xs text-accent'
+
+  const itemContenu = (b: (typeof contenu)[number]) => (
+    <button
+      key={b.type}
+      type="button"
+      role="menuitem"
+      title={b.description}
+      onClick={() => choisir(b.type, b.exerciseType)}
+      className={itemClass}
+    >
+      <span aria-hidden="true" className={iconClass}>
+        {b.icone}
+      </span>
+      {b.label}
+    </button>
+  )
 
   return (
     <div ref={ref} className="relative">
@@ -808,23 +847,7 @@ function AjoutBloc({
           <p className="px-2 pb-1 pt-1 font-display text-[10px] font-extrabold uppercase tracking-widest text-ink-muted">
             Contenu
           </p>
-          <div className="grid grid-cols-2 gap-0.5">
-            {contenu.map((b) => (
-              <button
-                key={b.type}
-                type="button"
-                role="menuitem"
-                title={b.description}
-                onClick={() => choisir(b.type, b.exerciseType)}
-                className={itemClass}
-              >
-                <span aria-hidden="true" className={iconClass}>
-                  {b.icone}
-                </span>
-                {b.label}
-              </button>
-            ))}
-          </div>
+          <div className="grid grid-cols-2 gap-0.5">{contenu.map(itemContenu)}</div>
           <p className="px-2 pb-1 pt-2 font-display text-[10px] font-extrabold uppercase tracking-widest text-ink-muted">
             Exercices
           </p>
@@ -845,6 +868,15 @@ function AjoutBloc({
               </button>
             ))}
           </div>
+
+          {autres.length > 0 && (
+            <>
+              <p className="px-2 pb-1 pt-2 font-display text-[10px] font-extrabold uppercase tracking-widest text-ink-muted">
+                Autres blocs
+              </p>
+              <div className="grid grid-cols-2 gap-0.5">{autres.map(itemContenu)}</div>
+            </>
+          )}
 
           {/* Accroche du futur assistant IA (CDC §8.9) : visible mais inactif. */}
           <div

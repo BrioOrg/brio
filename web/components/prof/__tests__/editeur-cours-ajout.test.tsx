@@ -78,6 +78,20 @@ describe('EditeurCours — ajout de bloc par « + »', () => {
     expect(screen.getByLabelText('Catégorie 1')).toBeInTheDocument()
   })
 
+  it('range les outils de maths sous « Autres blocs » dans un cours de français (#521)', async () => {
+    const detail = await getCoursBrouillon()
+    getCoursBrouillon.mockResolvedValue({ ...detail, matiereCode: 'francais' })
+    render(<EditeurCours coursId="c1" />)
+    await screen.findByLabelText('Titre du cours')
+
+    await userEvent.click(screen.getByLabelText('Ajouter un bloc ici'))
+    const noms = screen.getAllByRole('menuitem').map((m) => m.textContent)
+    const rang = (nom: string) => noms.findIndex((n) => n?.endsWith(nom))
+    expect(screen.getByText('Autres blocs')).toBeInTheDocument()
+    expect(rang('Texte')).toBeLessThan(rang('QCM'))
+    expect(rang('Calculatrice')).toBeGreaterThan(rang('QCM'))
+  })
+
   it('ferme le menu avec la touche Échap', async () => {
     render(<EditeurCours coursId="c1" />)
     await screen.findByLabelText('Titre du cours')

@@ -224,6 +224,37 @@ export const BLOCS: {
   },
 ]
 
+/** Les outils de mathématiques : dans un cours de français, ils passent sous « Autres blocs ». */
+const BLOCS_MATHS = new Set<BlocType>([
+  'formula',
+  'calcul',
+  'calculatrice',
+  'simulateur-probabilites',
+  'figure',
+  'chart',
+  'tree',
+  'solid',
+  'code',
+])
+
+/** Le menu de contenu d'une matière. Rien n'est retiré : seul le français a un second groupe. */
+export function blocsDeMatiere(matiere?: string) {
+  const contenu = BLOCS.filter((b) => b.type !== 'exercise')
+  if (matiere !== 'francais') return { contenu, autres: [] }
+  return {
+    contenu: contenu.filter((b) => !BLOCS_MATHS.has(b.type)),
+    autres: contenu.filter((b) => BLOCS_MATHS.has(b.type)),
+  }
+}
+
+const DOMAINES_FRANCAIS = new Set(['lec', 'cul', 'ecr', 'voc', 'gra'])
+
+/** Le code appartient-il au référentiel de la matière ? Matière inconnue ou sans référentiel : oui. */
+export function competenceDeMatiere(code: string | undefined, matiere?: string): boolean {
+  if (matiere !== 'francais' && matiere !== 'mathematiques') return true
+  return DOMAINES_FRANCAIS.has(code?.split('.')[1] ?? '') === (matiere === 'francais')
+}
+
 export const BLOC_LABELS: Record<BlocType, string> = {
   heading: 'Titre',
   objectives: 'Objectifs',
