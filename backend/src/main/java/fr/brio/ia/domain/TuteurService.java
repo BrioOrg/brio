@@ -37,6 +37,11 @@ public class TuteurService {
     private static final int SHORT_WORD = 3;
     /** Beyond this number of words, an answer is a sentence of its own: quoting it gives it. */
     private static final int ORDINARY_WORDS = 3;
+    /** A count written in letters gives the answer as the digits do. « un » is an article first. */
+    private static final Pattern NUMBER_WORD = Pattern.compile(
+            "(?<!\\p{L})(?:deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|cent)"
+                    + "(?!\\p{L})",
+            WORD_FLAGS);
     private static final Pattern LEAD_IN = Pattern.compile(
             "^(?:(?:c'est|ce sont|il s'agit de|(?:il|elle|on) est|(?:ils|elles) sont)\\s+)?"
                     + "(?:(?:un|une|le|la|les|des|du)\\s+|l')?",
@@ -252,7 +257,7 @@ public class TuteurService {
     }
 
     private static boolean isOrdinary(String text, String lesson) {
-        if (text.chars().anyMatch(Character::isDigit)) return false;
+        if (text.chars().anyMatch(Character::isDigit) || NUMBER_WORD.matcher(text).find()) return false;
         return text.length() <= SHORT_WORD
                 || text.split(" ").length <= ORDINARY_WORDS && containsWord(lesson, withoutLeadIn(text));
     }

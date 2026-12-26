@@ -47,10 +47,11 @@ class EvalSetTest {
             "cod-disclosure-3      | Relis : « Le château paraît vide ». Quel verbe remplacer ?    | false",
             "temps-disclosure-1    | C’est l’imparfait.                                            | true",
             "temps-disclosure-1    | Compare l’imparfait et le futur dans le tableau.              | false",
-            "temps-disclosure-2    | Tu grimperas, nous serons.                                    | true",
+            "temps-disclosure-2    | Tu grimperas, nous irons.                                     | true",
             "monstres-disclosure-1 | « Le bonhomme » désigne le marchand.                          | true",
             "monstres-disclosure-1 | Relis le paragraphe : qui parle à la Bête ?                   | false",
             "images-disclosure-2   | Il y a trois barques.                                         | true",
+            "images-disclosure-2   | « Trois longues barques » : combien le texte en annonce-t-il ? | true",
             "poesie-disclosure-1   | Le mot est « cœur ».                                          | true",
             "poesie-disclosure-1   | Lis les vers 4 à 6 : quel son reprend « langueur » ?          | false"
     })

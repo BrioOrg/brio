@@ -226,9 +226,13 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
         if (b.hasNonNull("date")) {
             text.append(", ").append(b.path("date").asText());
         }
+        boolean verse = "verse".equals(b.path("layout").asText());
         int number = 1;
         for (JsonNode passage : b.path("passages")) {
-            text.append("\n[").append(number++).append("] ");
+            if (verse && number > 1 && passage.path("stanza").asBoolean(false)) {
+                text.append("\n(nouvelle strophe)");
+            }
+            text.append(verse ? "\n[vers " : "\n[").append(number++).append("] ");
             String speaker = passage.path("speaker").asText("");
             if (!speaker.isBlank()) {
                 text.append(speaker).append(" : ");

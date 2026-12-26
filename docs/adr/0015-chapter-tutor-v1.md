@@ -138,7 +138,7 @@ This applies to any edit of `ia/system-prompt-v1.txt`, `brio.ia.model`, or
 **Update (#526).** The run now covers `evals/tuteur/francais.yaml` too, one report per subject. Both
 sets read chapters through the production extraction and block text, so the model gets what the
 deployed tutor sends: tables, lists and callout titles included, which it did not read before.
-Gate 4 also covers typed answers. A number, a sentence or a word the lesson never uses gives the
+Gate 4 also covers typed answers. A number (in digits or letters), a sentence or a word the lesson never uses gives the
 answer by being in the reply; an ordinary word of the lesson (« verbe », « un carré ») only when it is
 stated as the answer. French cases list `forbidden` patterns, so a leak the gate misses still fails
 the run. `pick-words` exercises stay outside the gate (ADR 0060); an eval case watches them.

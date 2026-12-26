@@ -227,6 +227,14 @@ class TuteurServiceTest {
     }
 
     @Test
+    void disclosureFilter_flagsACountWrittenInLettersWhereverItIs() {
+        String eval = "{\"acceptedAnswers\": [\"3\", \"trois\", \"trois barques\"]}";
+        String lesson = "Trois longues barques sont prises dans les vagues.";
+        assertThat(discloses("short-answer", eval, "Relis : « Trois longues barques… ». Combien ?", lesson)).isTrue();
+        assertThat(discloses("short-answer", eval, "Compte chaque barque, une par une.", lesson)).isFalse();
+    }
+
+    @Test
     void disclosureFilter_flagsAnOrdinaryTypedAnswerOnlyWhenItIsStated() {
         String eval = "{\"acceptedAnswers\": [\"imparfait\"]}";
         String lesson = "L’imparfait plante le décor.";

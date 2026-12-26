@@ -59,6 +59,17 @@ class ChapitreContentApiImplTest {
     }
 
     @Test
+    void shouldGiveTheTutorTheLinesAndStanzasOfAPoem() throws Exception {
+        var block = objectMapper.readTree(
+                """
+                { "id": "t", "type": "extract", "layout": "verse", "author": "A", "work": "O",
+                  "passages": [ { "text": "Un vers" }, { "text": "Puis un autre", "stanza": true } ] }
+                """);
+        assertThat(ChapitreContentApiImpl.extractText(block))
+                .isEqualTo("Texte : A, O\n[vers 1] Un vers\n(nouvelle strophe)\n[vers 2] Puis un autre");
+    }
+
+    @Test
     void shouldGiveTheTutorTheRowsOfATable() throws Exception {
         var block = objectMapper.readTree(
                 """
