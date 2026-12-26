@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "id": "temps-composes",
+  "title": "Les temps composés et le participe passé",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 39,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "former le passé composé et le plus-que-parfait ;",
+            "accorder le participe passé employé avec *être* ;",
+            "accorder le participe passé avec un pronom COD placé avant *avoir*."
+          ]
+        },
+        {
+          "id": "rappel-auxiliaires",
+          "type": "prose",
+          "text": "Tu vas beaucoup te servir de *être* et *avoir*. Au présent : « je **suis** », « j’**ai** ». À l’imparfait : « j’**étais** », « j’**avais** »."
+        },
+        {
+          "id": "ex-rappel-aux",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’imparfait.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous (avoir) {} froid et le train (être) {} en retard.",
+          "expected": [["avions"], ["était"]],
+          "explanation": "« nous av**ions** », « le train ét**ait** »."
+        },
+        {
+          "id": "ex-rappel-cod",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Adam salue ses cousines. » Quel pronom remplace le COD ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "leur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "elles",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "les",
+              "correct": true
+            }
+          ],
+          "explanation": "« Adam **les** salue » : « ses cousines » est COD, au féminin pluriel."
+        }
+      ]
+    },
+    {
+      "id": "former",
+      "title": "Former un temps composé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Dans son carnet, Adam raconte son voyage : « Le train **a quitté** la gare. La neige **avait bloqué** la voie toute la nuit. » Chaque verbe s’écrit en deux mots."
+        },
+        {
+          "id": "def-temps-compose",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un temps composé",
+          "text": "Un temps composé est formé d’un **auxiliaire**, *être* ou *avoir*, et d’un **participe passé** : « il **a** quitté », « elle **est** partie »."
+        },
+        {
+          "id": "table-temps",
+          "type": "table",
+          "headers": ["Temps", "Auxiliaire", "Exemples"],
+          "rows": [
+            ["Passé composé", "au présent", "j’**ai** mangé, je **suis** venu"],
+            ["Plus-que-parfait", "à l’imparfait", "j’**avais** mangé, j’**étais** venu"]
+          ]
+        },
+        {
+          "id": "tip-plus-que-parfait",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le passé d’avant",
+          "text": "Le **plus-que-parfait** raconte ce qui s’est passé **avant** une autre action du passé : « Quand Lou est arrivée, le train **était parti**. » Le train est parti d’abord."
+        },
+        {
+          "id": "table-participes",
+          "type": "table",
+          "headers": ["Fin du participe", "Exemples"],
+          "rows": [
+            ["**-é**", "chanté, allé, été"],
+            ["**-i**", "fini, parti, dormi"],
+            ["**-u**", "vu, venu, voulu, pu, dû, eu"],
+            ["**-s**", "pris, mis"],
+            ["**-t**", "fait, dit, ouvert"]
+          ]
+        },
+        {
+          "id": "tip-lettre-muette",
+          "type": "callout",
+          "variant": "tip",
+          "title": "La lettre muette à la fin",
+          "text": "Mets le participe au féminin pour entendre la fin : « une photo pri**se** » → *pris* ; « une lettre écri**te** » → *écrit* ; « une histoire fini**e** » → *fini*."
+        },
+        {
+          "id": "ex-reconnaitre-pqp",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel verbe est au plus-que-parfait ?",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous avions choisi",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "nous choisissions",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "nous avons choisi",
+              "correct": false
+            }
+          ],
+          "explanation": "L’auxiliaire « avions » est à l’imparfait. « avons choisi » est au passé composé, « choisissions » à l’imparfait."
+        },
+        {
+          "id": "ex-trouver-compose",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui forment le verbe au temps composé.",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le contrôleur a vite vérifié nos billets.",
+          "expected": [2, 4],
+          "explanation": "L’auxiliaire « a » et le participe passé « vérifié ». Le petit mot « vite » s’est glissé entre les deux."
+        },
+        {
+          "id": "ex-former-pc",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au passé composé (deux mots).",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Hier, nous (voir) {} un renard et Adam (prendre) {} une photo.",
+          "expected": [["avons vu"], ["a pris"]],
+          "explanation": "Auxiliaire *avoir* au présent, puis le participe : « avons **vu** », « a **pris** » (on dit « une photo pri**se** »)."
+        },
+        {
+          "id": "ex-former-pqp",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au plus-que-parfait (deux mots).",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Avant le départ, tu (finir) {} ton livre et les voisins (faire) {} du thé.",
+          "expected": [["avais fini"], ["avaient fait"]],
+          "explanation": "Auxiliaire *avoir* à l’imparfait, puis le participe : « avais **fini** », « avaient **fait** »."
+        }
+      ]
+    },
+    {
+      "id": "avec-etre",
+      "title": "Avec « être » : l’accord avec le sujet",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "intro-etre",
+          "type": "prose",
+          "text": "Quelques verbes forment leurs temps composés avec *être* : *aller, venir, partir, arriver, entrer, monter, descendre, tomber, rester, naître, mourir…* Observe la fin des participes : « Lou est parti**e**. Ses frères sont parti**s**. »"
+        },
+        {
+          "id": "regle-etre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’accord avec *être*",
+          "text": "Avec l’auxiliaire *être*, le participe passé s’accorde en **genre** et en **nombre** avec le **sujet**, comme un adjectif."
+        },
+        {
+          "id": "table-etre",
+          "type": "table",
+          "headers": ["Genre", "Singulier", "Pluriel"],
+          "rows": [
+            ["Masculin", "Adam est arrivé", "ils sont arrivé**s**"],
+            ["Féminin", "Lou est arrivé**e**", "elles sont arrivé**es**"]
+          ]
+        },
+        {
+          "id": "ex-etre-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.gra.accords.accorder-participe-etre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les valises sont tombés du filet.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les valises sont tombée du filet.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les valises sont tombées du filet.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Les valises » est au féminin pluriel : tomb**ées**."
+        },
+        {
+          "id": "ex-etre-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé et accorde-le.",
+          "competencies": ["c3.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La neige est (tomber) {} toute la nuit. Les skieurs sont (rester) {} au village.",
+          "expected": [["tombée"], ["restés"]],
+          "explanation": "« La neige » : féminin singulier, tomb**ée**. « Les skieurs » : masculin pluriel, rest**és**."
+        },
+        {
+          "id": "ex-etre-3",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le voyageur » par « Les voyageuses ». Change seulement ce qui s’accorde.",
+          "competencies": ["c3.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le voyageur est descendu sur le quai.",
+          "expected": ["Les voyageuses sont descendues sur le quai."],
+          "explanation": "« Les voyageuses **sont** descend**ues** » : l’auxiliaire et le participe s’accordent avec le sujet, au féminin pluriel."
+        }
+      ]
+    },
+    {
+      "id": "avec-avoir",
+      "title": "Avec « avoir » : attention au pronom COD",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "regle-avoir",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Avec *avoir*, jamais avec le sujet",
+          "text": "« Lou a mang**é** », « Elles ont mang**é** » : avec *avoir*, le participe passé ne s’accorde **jamais avec le sujet**."
+        },
+        {
+          "id": "intro-avoir",
+          "type": "prose",
+          "text": "Mais compare : « Lou a mangé **les cerises** » et « Lou **les** a mangé**es** ». Qu’est-ce qui a changé de place ?"
+        },
+        {
+          "id": "regle-cod-avant",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Quand un pronom COD est placé avant",
+          "text": "Si le COD est un pronom comme *le, la, l’, les*, placé **avant** l’auxiliaire *avoir*, le participe passé s’accorde avec **ce pronom**. Il faut donc trouver son antécédent."
+        },
+        {
+          "id": "table-avoir",
+          "type": "table",
+          "headers": ["Le COD est après", "Le COD est avant"],
+          "rows": [
+            ["Adam a rangé **la lampe**.", "Adam **l’**a rangé**e**."],
+            ["Adam a rangé **les sacs**.", "Adam **les** a rangé**s**."],
+            ["Adam a rangé **les cartes**.", "Adam **les** a rangé**es**."]
+          ]
+        },
+        {
+          "id": "ex-avoir-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.gra.accords.accorder-participe-avoir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les passagères ont applaudies.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les passagères ont applaudi.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les passagères ont applaudis.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec *avoir*, pas d’accord avec le sujet. Et il n’y a pas de COD placé avant."
+        },
+        {
+          "id": "ex-avoir-cod",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé et accorde-le si c’est nécessaire.",
+          "competencies": ["c3.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Lou cherchait ses clés. Adam les a (trouver) {} sous le siège.",
+          "expected": [["trouvées"]],
+          "explanation": "Adam a trouvé quoi ? **les**, c’est-à-dire « ses clés », au féminin pluriel. Le pronom est avant *avoir* : trouv**ées**."
+        },
+        {
+          "id": "ex-pourquoi-accord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Cette chanson, Lou l’a apprise dans le train. » Pourquoi écrit-on « appris**e** » ?",
+          "competencies": ["c3.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que « l’ » remplace « Cette chanson » et se trouve avant « a ».",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce que le sujet « Lou » est au féminin.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que l’auxiliaire est *être*.",
+              "correct": false
+            }
+          ],
+          "explanation": "« l’ » est COD, au féminin singulier, et placé avant l’auxiliaire *avoir*. Avec *avoir*, le sujet ne compte pas."
+        },
+        {
+          "id": "ex-avoir-deux",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris chaque participe passé et accorde-le si c’est nécessaire.",
+          "competencies": ["c3.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Adam a (acheter) {} deux tartes. Ses cousines les ont (dévorer) {}.",
+          "expected": [["acheté"], ["dévorées"]],
+          "explanation": "« deux tartes » est placé après : pas d’accord. « les » est placé avant et remplace « deux tartes » : dévor**ées**."
+        }
+      ]
+    },
+    {
+      "id": "exercices-composes",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "methode",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions",
+          "text": "Quel est l’auxiliaire ? Avec *être*, accorde avec le sujet. Avec *avoir*, cherche un pronom COD placé avant : s’il y en a un, accorde avec lui. Sinon, n’accorde pas."
+        },
+        {
+          "id": "ex-pc-vers-pqp",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase au plus-que-parfait.",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le chauffeur a oublié sa casquette.",
+          "expected": ["Le chauffeur avait oublié sa casquette."],
+          "explanation": "L’auxiliaire passe du présent à l’imparfait : « **avait** oublié »."
+        },
+        {
+          "id": "ex-ordre-actions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle action a eu lieu en premier ?",
+          "competencies": ["c3.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Lou a mis les bottes que Mamie avait séchées. » D’abord, {}. Ensuite, {}.",
+          "bank": ["Lou a mis les bottes", "Mamie a séché les bottes"],
+          "expected": ["Mamie a séché les bottes", "Lou a mis les bottes"],
+          "explanation": "Le plus-que-parfait « avait séchées » raconte l’action la plus ancienne."
+        },
+        {
+          "id": "ex-etre-4",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé et accorde-le.",
+          "competencies": ["c3.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Adam et Lou sont (partir) {} tôt. Leur tante est (venir) {} les chercher.",
+          "expected": [["partis"], ["venue"]],
+          "explanation": "« Adam et Lou » : masculin pluriel, part**is**. « Leur tante » : féminin singulier, ven**ue**."
+        },
+        {
+          "id": "ex-etre-ou-avoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le participe s’accorde-t-il avec le **sujet** ?",
+          "competencies": ["c3.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les filles ont grimpé la côte.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les filles sont montées au refuge.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La côte, les filles l’ont grimpée.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’auxiliaire est *être* : « montées » s’accorde avec « Les filles ». Dans la troisième phrase, « grimpée » s’accorde avec le COD « l’ »."
+        },
+        {
+          "id": "ex-avoir-pronom",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « les bougies » par un pronom et fais l’accord.",
+          "competencies": ["c3.gra.accords.accorder-participe-avoir"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Adam a allumé les bougies.",
+          "expected": ["Adam les a allumées."],
+          "explanation": "« les » remplace « les bougies », au féminin pluriel, et passe devant l’auxiliaire *avoir* : allum**ées**."
+        },
+        {
+          "id": "ex-tout-melange",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les participes passés et accorde-les si c’est nécessaire.",
+          "competencies": [
+            "c3.gra.accords.accorder-participe-etre",
+            "c3.gra.accords.accorder-participe-avoir"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "template": "Les étoiles sont (apparaître) {}. Lou les a longtemps (regarder) {}, puis elle a (fermer) {} la fenêtre.",
+          "expected": [["apparues"], ["regardées"], ["fermé"]],
+          "explanation": "*être* : accord avec « Les étoiles ». *avoir* avec « les » placé avant : accord avec « les étoiles ». *avoir* avec le COD « la fenêtre » placé après : pas d’accord."
+        }
+      ]
+    }
+  ]
+}
