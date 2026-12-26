@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 
 import { ModerationError, signalerContenu, type CibleType } from '@brio/api-client'
 
@@ -35,7 +35,8 @@ export function BoutonSignaler({ cible, id, estAuteur }: Props) {
   const boutonRef = useRef<HTMLButtonElement>(null)
   const merciRef = useRef<HTMLParagraphElement>(null)
 
-  useEffect(() => {
+  // Layout effect: the focus moves in the same step as the display, never a moment later.
+  useLayoutEffect(() => {
     if (!aAgi.current) return
     if (etat === 'ferme') boutonRef.current?.focus()
     if (etat === 'signale') merciRef.current?.focus()
