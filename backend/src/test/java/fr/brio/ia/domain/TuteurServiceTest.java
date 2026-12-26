@@ -179,6 +179,36 @@ class TuteurServiceTest {
         assertThat(service.disclosesAnswer("Pense au côté opposé à l'angle droit.", def)).isFalse();
     }
 
+    private boolean discloses(String type, String evaluation, String reponse) {
+        return service.disclosesAnswer(reponse, new ExerciceDefinition(
+                UUID.randomUUID(), "chapitre", type, List.of(), null, evaluation));
+    }
+
+    @Test
+    void disclosureFilter_detectsATypedAnswer() {
+        String eval = "{\"acceptedAnswers\": [\"épouvantable\"]}";
+        assertThat(discloses("short-answer", eval, "Le mot est « Épouvantable ».")).isTrue();
+        assertThat(discloses("short-answer", eval, "Pense à : épouvantable")).isTrue();
+        assertThat(discloses("short-answer", eval, "Cherche un adjectif de la même famille que épouvante."))
+                .isFalse();
+    }
+
+    @Test
+    void disclosureFilter_flagsAnOrdinaryShortAnswerOnlyWhenItIsStated() {
+        String eval = "{\"acceptedAnswers\": [\"a\"]}";
+        assertThat(discloses("short-answer", eval, "Il faut écrire « a ».")).isTrue();
+        assertThat(discloses("short-answer", eval, "Elle a un sujet : lequel ?")).isFalse();
+        assertThat(discloses("short-answer", eval, "Remplace par « avait » et relis.")).isFalse();
+    }
+
+    @Test
+    void disclosureFilter_flagsATileOnlyWhenItIsStated() {
+        String eval = "{\"expected\": [\"sujet\", \"verbe\"]}";
+        assertThat(discloses("fill-blank", eval, "La bonne étiquette est « sujet ».")).isTrue();
+        assertThat(discloses("fill-blank", eval, "Quel mot est le sujet ?")).isFalse();
+        assertThat(discloses("fill-blank", eval, "Relis la leçon sur le verbe.")).isFalse();
+    }
+
     @Test
     void shouldReturnGenericHintAfterTwoDisclosures() {
         UUID exerciceId = UUID.randomUUID();

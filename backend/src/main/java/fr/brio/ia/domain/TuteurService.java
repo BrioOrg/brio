@@ -11,6 +11,7 @@ import fr.brio.ia.infrastructure.AnthropicClient;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -30,6 +31,12 @@ public class TuteurService {
     private static final double EPSILON_FLOOR = 1e-9;
     private static final Pattern NUMBER_PATTERN =
             Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])");
+
+    private static final int WORD_FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE;
+    /** Up to this length, a typed answer (« a », « et ») is a word any sentence may hold. */
+    private static final int SHORT_WORD = 3;
+    private static final String STATED =
+            "(?<!\\p{L})(?:est|sont|réponse|agit|écris|choisis|coche|mets|place|faut)(?!\\p{L}).{0,40}?";
 
     private final AnthropicClient anthropicClient;
     private final ChapitreContentApi chapitreContentApi;
@@ -179,10 +186,47 @@ public class TuteurService {
                     }
                 }
             }
+
+            if ("short-answer".equals(type)) {
+                return textsOf(eval.path("acceptedAnswers")).stream().anyMatch(text ->
+                        text.length() <= SHORT_WORD ? asserts(reponse, text) : containsWord(reponse, text));
+            }
+
+            // A tile is often an ordinary word (« et », « verbe »): only its being given as the answer counts.
+            if ("fill-blank".equals(type)) {
+                return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(reponse, text));
+            }
         } catch (Exception ignored) {
             // Malformed evaluation JSON — fail open (don't block the response)
         }
         return false;
+    }
+
+    private static List<String> textsOf(JsonNode array) {
+        List<String> texts = new ArrayList<>();
+        for (JsonNode node : array) {
+            if (!node.asText("").isBlank()) texts.add(node.asText().strip());
+        }
+        return texts;
+    }
+
+    private static boolean containsWord(String reponse, String text) {
+        return word(text).matcher(reponse).find();
+    }
+
+    /** « C'est un COD », « la réponse est "à" », « écris « ont » »: stated, and not in a question. */
+    private static boolean asserts(String reponse, String text) {
+        for (String sentence : reponse.split("(?<=[.!?\\n])")) {
+            if (!sentence.strip().endsWith("?")
+                    && Pattern.compile(STATED + word(text).pattern(), WORD_FLAGS).matcher(sentence).find()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static Pattern word(String text) {
+        return Pattern.compile("(?<![\\p{L}\\p{N}])" + Pattern.quote(text.strip()) + "(?![\\p{L}\\p{N}])", WORD_FLAGS);
     }
 
     private boolean containsNumericAnswer(String reponse, double expected, double tolerance) {
