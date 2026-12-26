@@ -270,8 +270,8 @@ const catalogue: ChapterFile[] = readdirSync(chapitresDir, { recursive: true, en
   })
 
 describe('buildDeck on the catalogue', () => {
-  it('should find the 102 chapters', () => {
-    expect(catalogue).toHaveLength(102)
+  it('should find the 103 chapters', () => {
+    expect(catalogue).toHaveLength(103)
   })
 
   describe.each(catalogue)('$path', ({ chapitre }) => {
@@ -331,11 +331,11 @@ describe('buildDeck on the catalogue', () => {
       movedOntoExercise: decks.flat().filter((d) => d.kind === 'exercice' && d.blockIds.length > 1)
         .length,
     }).toEqual({
-      slides: 2670,
+      slides: 2697,
       fewest: 16,
       median: 27,
       most: 38,
-      blocksPerSlide: { 0: 107, 1: 2119, 2: 306, 3: 113, 4: 17, 5: 6, 6: 2 },
+      blocksPerSlide: { 0: 108, 1: 2141, 2: 310, 3: 113, 4: 17, 5: 6, 6: 2 },
       movedOntoExercise: 53,
     })
   })
