@@ -158,6 +158,8 @@ draft, and awaits a teacher's review. Lot 1.5 is partial: the leak filter covers
 picked words and the French evaluation set remain, the latter needing an API key to run.
 Phase 2 is built: analysed sentence (2.1, 2.2, ADR 0061), typed blanks and rewriting (2.3, 2.4, ADR 0062).
 Its pilot chapter (2.5) is a draft awaiting the same review.
+Phase 3 is built: writing task (3.1, ADR 0063), French templates (3.2), library and homework (3.3, 3.5).
+Its pilot chapter (3.4), _Raconter une aventure_, is a draft too.
 
 ### Phase 0 — Foundations
 
@@ -253,12 +255,12 @@ Taken on 2026-12-26:
 - **Character**: an inkwell with a quill.
 - **Texts**: no restriction to the public domain for now. Every text still records its author, work and
   edition, so that rights can be reviewed before Brio opens to real students.
+- **Writing without a teacher**: self-check, no grade, as recommended (ADR 0063).
 
 Still open:
 
 | Question                                                 | Recommendation                                 | Needed before            |
 | -------------------------------------------------------- | ---------------------------------------------- | ------------------------ |
-| Writing without a teacher                                | Self-check, no grade                           | 3.1                      |
 | When students see French                                 | When 6e is complete, not after the first pilot | 1.6 is published         |
 | Rights on protected texts, catalogue and teacher courses | Take legal advice                              | Opening to real students |
 

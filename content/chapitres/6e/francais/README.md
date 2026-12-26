@@ -42,6 +42,6 @@ les faire travailler ni les corriger (ADR 0058).
 
 | Slug prévu | Titre | Compétences | Statut |
 |---|---|---|---|
-| `raconter` | Raconter une aventure | `c3.ecr.produire.raconter`<br>`c3.ecr.reviser.utiliser-brouillon` | 🔲 |
+| `raconter` | Raconter une aventure | `c3.ecr.produire.raconter`<br>`c3.ecr.reviser.utiliser-brouillon` | 📝 |
 | `donner-son-avis` | Donner son avis | `c3.ecr.produire.donner-avis`<br>`c3.ecr.reviser.assurer-coherence` | 🔲 |
 | `resumer-et-reviser` | Résumer et réviser son texte | `c3.ecr.produire.resumer`<br>`c3.ecr.reviser.appliquer-normes` | 🔲 |

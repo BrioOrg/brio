@@ -62,3 +62,24 @@ test('a student writes a pronoun, then transforms a sentence word by word', asyn
   await phrases.getByLabel('Ta phrase').press('Enter')
   await expect(phrases.getByText('Bien vu !')).toBeVisible()
 })
+
+test('a student writes a text, rereads it with the list and compares it with an example', async ({
+  page,
+}) => {
+  await page.goto('/6e/francais/raconter')
+  const tache = page.locator('#ex-raconter')
+  const zone = tache.getByLabel('Ton texte')
+  await zone.fill('Lou marchait seule. Soudain, un mur glissa.')
+  await expect(tache.getByText('7 mots')).toBeVisible()
+  await expect
+    .poll(() => page.evaluate(() => Object.values(sessionStorage).join()))
+    .toContain('un mur glissa')
+  await page.reload()
+  await expect(zone).toHaveValue('Lou marchait seule. Soudain, un mur glissa.')
+
+  await expect(tache.getByText('Sami chercha partout.')).toHaveCount(0)
+  await tache.getByRole('button', { name: 'J’ai fini, je me relis' }).click()
+  await tache.getByRole('checkbox', { name: /Un événement vient tout changer/ }).check()
+  await tache.getByRole('button', { name: 'Voir un exemple' }).click()
+  await expect(tache.getByText('Sami chercha partout.')).toBeVisible()
+})
