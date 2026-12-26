@@ -261,7 +261,7 @@ const illustrations = new Map<string, [string, BipCharacter]>([
   ['proportionnalite-pourcentages/ex-taxi', ['La course en taxi', 'taxi']],
   ['proportionnalite-pourcentages/ex-solde', ['Le pull en solde', 'percent']],
   ['theoreme-de-pythagore/ex-reconnaitre-hypotenuse', ['Repérer l’hypoténuse', 'book']],
-  ['theoreme-de-pythagore/ex-longueur-cotes', ['Les côtés de l’angle droit', 'tomato']],
+  ['theoreme-de-pythagore/ex-longueur-cotes', ['Le vocabulaire du triangle', 'tomato']],
   ['theoreme-de-pythagore/ex-etapes-demonstration', ['Les étapes du calcul', 'calc']],
 ])
 

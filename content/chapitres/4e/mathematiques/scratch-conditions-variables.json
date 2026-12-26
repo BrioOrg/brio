@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "scratch-conditions-variables",
+  "title": "Scratch : variables et conditions",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 62,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "utiliser une variable",
+            "écrire une condition et une instruction « si … alors … sinon »",
+            "écrire et modifier un programme simple"
+          ]
+        },
+        {
+          "id": "auto-inegalite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour quel nombre x l'inégalité x < 5 est-elle vraie ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cinq",
+              "text": "x = 5",
+              "correct": false
+            },
+            {
+              "id": "choix-six",
+              "text": "x = 6",
+              "correct": false
+            },
+            {
+              "id": "choix-moins",
+              "text": "x = −8",
+              "correct": true
+            }
+          ],
+          "explanation": "−8 est plus petit que 5. 5 n'est pas **strictement** plus petit que 5."
+        },
+        {
+          "id": "auto-repeter",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un lutin répète 8 fois « avancer de 25 pas ». De combien de pas avance-t-il en tout ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 200,
+          "tolerance": 0,
+          "unit": "pas",
+          "explanation": "8 × 25 = 200 pas."
+        }
+      ]
+    },
+    {
+      "id": "variables",
+      "title": "Manipuler une variable",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-boite",
+          "type": "prose",
+          "text": "Une **variable** est comme une boite étiquetée. L'étiquette est son nom, par exemple score. La boite contient **une seule** valeur à la fois, et le programme peut la changer."
+        },
+        {
+          "id": "table-instructions",
+          "type": "table",
+          "headers": ["Instruction", "Effet"],
+          "rows": [
+            ["mettre score à 0", "vide la boite et y range 0"],
+            ["ajouter 5 à score", "la nouvelle valeur est l'ancienne plus 5"],
+            ["dire score", "affiche la valeur, sans la changer"],
+            ["mettre x à réponse", "range ce que l'utilisateur vient de taper"]
+          ]
+        },
+        {
+          "id": "code-score",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre score à 10\najouter 4 à score\nmettre score à (score * 2)\ndire (score)"
+        },
+        {
+          "id": "exemple-suivre",
+          "type": "callout",
+          "variant": "example",
+          "title": "Suivre une variable pas à pas",
+          "text": "score vaut 10, puis 10 + 4 = 14, puis 14 × 2 = 28. Le programme dit 28. Pour ne pas se tromper, on écrit la valeur après **chaque** instruction."
+        },
+        {
+          "id": "warning-mettre-ajouter",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Mettre » ou « ajouter » ?",
+          "text": "« Mettre score à 5 » **remplace** l'ancienne valeur, qui est perdue. « Ajouter 5 à score » en tient compte. Et au début d'un programme, pense à **initialiser** la variable : sinon, elle garde sa valeur de la dernière fois."
+        },
+        {
+          "id": "code-double-variable",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre a à 6\nmettre b à (a + 3)\nmettre a à 1\ndire (b)"
+        },
+        {
+          "id": "ex-deux-variables",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme exécute dans l'ordre : mettre a à 6 ; mettre b à a + 3 ; mettre a à 1 ; dire b. Que dit-il ?",
+          "competencies": ["c4.algo.programmes.manipuler-variable"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "b reçoit 6 + 3 = 9. Changer a ensuite ne change pas b : la valeur a déjà été calculée. On trouverait 4 si b se mettait à jour tout seul, mais ce n'est pas le cas.",
+          "program": {
+            "ref": "code-double-variable"
+          }
+        },
+        {
+          "id": "ex-initialiser",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un jeu ajoute 1 à la variable points à chaque bonne réponse. À la deuxième partie, le compteur ne repart pas de zéro. Que faut-il ajouter ?",
+          "competencies": [
+            "c4.algo.programmes.manipuler-variable",
+            "c4.algo.programmes.modifier-programme"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-fin",
+              "text": "« ajouter 0 à points » au début du programme",
+              "correct": false
+            },
+            {
+              "id": "choix-debut",
+              "text": "« mettre points à 0 » au début du programme",
+              "correct": true
+            },
+            {
+              "id": "choix-chaque",
+              "text": "« mettre points à 0 » après chaque bonne réponse",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut initialiser une fois, au début. Ajouter 0 ne change rien. Remettre à 0 après chaque bonne réponse effacerait les points."
+        },
+        {
+          "id": "ex-choisir-instruction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La variable vies vaut 3. Le joueur en perd une. Quelle instruction convient ?",
+          "competencies": ["c4.algo.programmes.manipuler-variable"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mettre",
+              "text": "mettre vies à −1",
+              "correct": false
+            },
+            {
+              "id": "choix-dire",
+              "text": "dire (vies − 1)",
+              "correct": false
+            },
+            {
+              "id": "choix-ajouter",
+              "text": "ajouter −1 à vies",
+              "correct": true
+            }
+          ],
+          "explanation": "Ajouter −1 fait passer vies de 3 à 2. « Mettre vies à −1 » remplace 3 par −1. « Dire » affiche 2, mais la variable vaut toujours 3."
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Conditions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "def-condition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Condition",
+          "text": "Une **condition** est une phrase qui est soit **vraie**, soit **fausse**, comme « âge < 18 » ou « réponse = 12 ». Le programme la teste au moment où il arrive dessus."
+        },
+        {
+          "id": "code-parc",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\ndemander « Ta taille en cm ? » et attendre\nmettre taille à (réponse)\nsi (taille < 120) alors\n    dire « Attraction interdite »\nsinon\n    dire « Bienvenue ! »\nfin"
+        },
+        {
+          "id": "def-si",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Si … alors … sinon …",
+          "text": "Si la condition est vraie, le programme exécute le premier bloc. Sinon, il exécute le second. **Jamais les deux.** « Si … alors » sans « sinon » ne fait rien quand la condition est fausse."
+        },
+        {
+          "id": "warning-limite",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Teste la valeur limite",
+          "text": "Avec « taille < 120 », une personne de 120 cm **exactement** peut entrer, car 120 < 120 est faux. Pour savoir si une condition convient, essaie toujours la valeur limite."
+        },
+        {
+          "id": "tip-combiner",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Combiner deux conditions",
+          "text": "« et » : les deux doivent être vraies. « ou » : au moins une suffit. « non » : inverse la condition. Une note entre 0 et 20 vérifie : non (note < 0) **et** non (note > 20)."
+        },
+        {
+          "id": "ex-valeur-limite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme teste : si (points > 50) alors dire « Gagné », sinon dire « Perdu ». Que dit-il quand points vaut 50 ?",
+          "competencies": ["c4.algo.programmes.ecrire-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perdu",
+              "text": "« Perdu »",
+              "correct": true
+            },
+            {
+              "id": "choix-gagne",
+              "text": "« Gagné »",
+              "correct": false
+            },
+            {
+              "id": "choix-rien",
+              "text": "Rien du tout",
+              "correct": false
+            }
+          ],
+          "explanation": "50 > 50 est faux : le programme exécute le « sinon ». Pour gagner avec 50, il faudrait tester points > 49. Avec un « sinon », le programme dit toujours quelque chose."
+        },
+        {
+          "id": "ex-choisir-condition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un musée est gratuit pour les moins de 12 ans **et** pour les plus de 65 ans. Quelle condition teste la gratuité ?",
+          "competencies": ["c4.algo.programmes.ecrire-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-et",
+              "text": "(âge < 12) et (âge > 65)",
+              "correct": false
+            },
+            {
+              "id": "choix-ou",
+              "text": "(âge < 12) ou (âge > 65)",
+              "correct": true
+            },
+            {
+              "id": "choix-non",
+              "text": "(âge > 12) ou (âge < 65)",
+              "correct": false
+            }
+          ],
+          "explanation": "Il suffit d'être dans l'un des deux cas : c'est « ou ». Personne n'a à la fois moins de 12 ans et plus de 65 ans. La troisième condition est vraie pour tout le monde : chaque âge est plus grand que 12 ou plus petit que 65."
+        },
+        {
+          "id": "code-livraison",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\ndemander « Montant ? » et attendre\nmettre total à (réponse)\nsi (total < 40) alors\n    ajouter 6 à total\nfin\ndire (total)"
+        },
+        {
+          "id": "ex-livraison",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme met total à la réponse de l'utilisateur. Si total < 40, il ajoute 6 à total. Puis il dit total. L'utilisateur tape 37. Que dit le programme ?",
+          "competencies": [
+            "c4.algo.programmes.ecrire-condition",
+            "c4.algo.programmes.manipuler-variable"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 43,
+          "tolerance": 0,
+          "explanation": "37 < 40 est vrai : on ajoute 6, donc total vaut 43. Le test ne recommence pas : que 43 soit plus grand que 40 ne change rien.",
+          "program": {
+            "ref": "code-livraison",
+            "inputs": ["37"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecrire",
+      "title": "Écrire et modifier un programme",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "methode-ecrire",
+          "type": "steps",
+          "title": "Écrire un programme",
+          "steps": [
+            {
+              "text": "Dire ce que le programme reçoit (les **entrées**) et ce qu'il doit donner (la **sortie**)."
+            },
+            {
+              "text": "Choisir les variables."
+            },
+            {
+              "text": "Écrire les étapes dans l'ordre."
+            },
+            {
+              "text": "Tester avec des valeurs dont on connait la réponse, y compris les valeurs limites."
+            }
+          ]
+        },
+        {
+          "id": "code-moyenne",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\ndemander « Première note ? » et attendre\nmettre a à (réponse)\ndemander « Deuxième note ? » et attendre\nmettre b à (réponse)\ndire ((a + b) / 2)"
+        },
+        {
+          "id": "exemple-moyenne",
+          "type": "callout",
+          "variant": "example",
+          "title": "La moyenne de deux notes",
+          "text": "Le programme range la première réponse dans a **avant** de poser la seconde question, car « réponse » ne garde que la dernière. Test : avec 10 et 16, il doit dire 13."
+        },
+        {
+          "id": "warning-modifier",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Modifier sans casser",
+          "text": "Quand tu modifies un programme, change une seule chose à la fois et teste. Pour passer de 2 à 3 notes, il faut une troisième question, une troisième variable **et** diviser par 3."
+        },
+        {
+          "id": "rappel-polygone",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Rappel : tracer un polygone",
+          "text": "« Répéter 4 fois » exécute 4 fois le bloc. En faisant le tour d'une figure, le lutin tourne de 360° en tout. Pour un carré : 360 ÷ 4 = 90° à chaque sommet. On cherche l'angle dont le lutin **tourne**, pas l'angle de la figure."
+        },
+        {
+          "id": "ex-modifier-moyenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme demande deux notes a et b et dit (a + b) / 2. On veut que la note b compte double. Quelle formule écrire ?",
+          "competencies": ["c4.algo.programmes.modifier-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "(a + b × 2) / 2",
+              "correct": false
+            },
+            {
+              "id": "choix-quatre",
+              "text": "(a + b) × 2 / 4",
+              "correct": false
+            },
+            {
+              "id": "choix-trois",
+              "text": "(a + b × 2) / 3",
+              "correct": true
+            }
+          ],
+          "explanation": "b compte pour deux notes : la somme est a + 2b, et on divise par 1 + 2 = 3 coefficients. (a + b) × 2 / 4 donne la moyenne de départ."
+        },
+        {
+          "id": "ex-completer-programme",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Un programme demande la longueur et la largeur d'un rectangle, puis dit son périmètre. Complète-le.",
+          "competencies": ["c4.algo.programmes.construire-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "demander la longueur ; mettre L à {} ; demander la largeur ; mettre l à {} ; dire {}",
+          "bank": ["réponse", "réponse", "(L + l) × 2", "L × l", "L + l"],
+          "expected": ["réponse", "réponse", "(L + l) × 2"],
+          "explanation": "Chaque réponse est rangée avant la question suivante. Le périmètre est 2 × (L + l). L × l donnerait l'aire, et L + l seulement le demi-périmètre."
+        },
+        {
+          "id": "ex-remise-programme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un magasin offre 10 € de remise à partir de 60 € d'achats. Quel programme convient ?",
+          "competencies": [
+            "c4.algo.programmes.construire-programme",
+            "c4.algo.programmes.ecrire-condition"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "si non (prix < 60) alors ajouter −10 à prix",
+              "correct": true
+            },
+            {
+              "id": "choix-strict",
+              "text": "si (prix > 60) alors ajouter −10 à prix",
+              "correct": false
+            },
+            {
+              "id": "choix-mettre",
+              "text": "si non (prix < 60) alors mettre prix à −10",
+              "correct": false
+            }
+          ],
+          "explanation": "« À partir de 60 € » inclut 60 : la condition est non (prix < 60). Avec prix > 60, un achat de 60 € exactement n'aurait pas de remise. « Mettre prix à −10 » efface le prix."
+        },
+        {
+          "id": "ex-ordre-programme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme doit dire le double d'un nombre tapé, augmenté de 7. Dans quel ordre écrire les instructions ?",
+          "competencies": ["c4.algo.programmes.construire-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-avant",
+              "text": "dire x ; demander un nombre ; mettre x à réponse × 2 + 7",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "demander un nombre ; mettre x à réponse × 2 + 7 ; dire x",
+              "correct": true
+            },
+            {
+              "id": "choix-apres",
+              "text": "mettre x à réponse × 2 + 7 ; demander un nombre ; dire x",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut connaitre la réponse avant de calculer, et calculer avant d'afficher. Dans les autres ordres, x est calculé ou affiché avant que l'utilisateur ait tapé son nombre."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 21,
+      "blocks": [
+        {
+          "id": "code-tirelire",
+          "type": "code",
+          "language": "scratch",
+          "code": "quand le drapeau vert est cliqué\nmettre argent à 15\nrépéter 6 fois\n    ajouter 4 à argent\nfin\ndire (argent)"
+        },
+        {
+          "id": "ex-tirelire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme met argent à 15, répète 6 fois « ajouter 4 à argent », puis dit argent. Que dit-il ?",
+          "competencies": ["c4.algo.programmes.manipuler-variable"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 39,
+          "tolerance": 0,
+          "explanation": "On ajoute 6 fois 4, soit 24 : 15 + 24 = 39. « Ajouter » tient compte de la valeur précédente à chaque tour.",
+          "program": {
+            "ref": "code-tirelire"
+          }
+        },
+        {
+          "id": "ex-modifier-tirelire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme met argent à 15, répète 6 fois « ajouter 4 à argent », puis dit argent. On veut qu'il dise 55. Quelle modification convient ?",
+          "competencies": ["c4.algo.programmes.modifier-programme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mettre",
+              "text": "Mettre argent à 55 au début, au lieu de 15",
+              "correct": false
+            },
+            {
+              "id": "choix-double",
+              "text": "Répéter 12 fois au lieu de 6",
+              "correct": false
+            },
+            {
+              "id": "choix-dix",
+              "text": "Répéter 10 fois au lieu de 6",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut ajouter 55 − 15 = 40, soit 10 fois 4. En répétant 12 fois, on trouve 15 + 48 = 63. En mettant argent à 55 au début, on trouve 55 + 24 = 79 : les 6 ajouts ont lieu quand même."
+        },
+        {
+          "id": "ex-modifier-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un programme trace un carré : il répète 4 fois « avancer de 50, tourner de 90 degrés ». On veut tracer un triangle équilatéral, en répétant 3 fois. De combien de degrés faut-il tourner ?",
+          "competencies": [
+            "c4.algo.programmes.modifier-programme",
+            "c4.algo.programmes.construire-programme"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 120,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Le lutin fait un tour complet, 360°, en 3 fois : 360 ÷ 3 = 120°. 60° est l'angle du triangle, pas celui dont le lutin tourne."
+        },
+        {
+          "id": "ex-condition-note",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un programme doit dire « Erreur » si la note tapée n'est pas comprise entre 0 et 20. Quelle condition convient ?",
+          "competencies": ["c4.algo.programmes.ecrire-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-et",
+              "text": "(note < 0) et (note > 20)",
+              "correct": false
+            },
+            {
+              "id": "choix-dans",
+              "text": "(note > 0) ou (note < 20)",
+              "correct": false
+            },
+            {
+              "id": "choix-ou",
+              "text": "(note < 0) ou (note > 20)",
+              "correct": true
+            }
+          ],
+          "explanation": "La note est fausse si elle est trop petite **ou** trop grande. Aucun nombre n'est à la fois plus petit que 0 et plus grand que 20. La condition (note > 0) ou (note < 20) est vraie pour tous les nombres."
+        },
+        {
+          "id": "ex-rediger-programme",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 10,
+          "statement": "Un club de sport fait payer 8 € la séance. À partir de 10 séances, il offre 15 € de remise sur le total. 1) Combien paie-t-on pour 9 séances ? Pour 10 séances ? 2) Écris un programme qui demande le nombre de séances et dit le prix à payer, avec des blocs ou en français. 3) Le club veut offrir la remise dès 8 séances. Que faut-il modifier ?",
+          "solution": "1) 9 × 8 = 72 €. 10 × 8 − 15 = 65 €. 2) Demander « Combien de séances ? » et attendre ; mettre n à réponse ; mettre prix à n × 8 ; si non (n < 10) alors ajouter −15 à prix ; fin ; dire prix. 3) Seulement la condition : non (n < 8). On teste ensuite avec 7 et 8, les valeurs de part et d'autre de la limite."
+        }
+      ]
+    }
+  ]
+}

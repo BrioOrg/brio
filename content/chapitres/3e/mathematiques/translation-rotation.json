@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "id": "translation-rotation",
+  "title": "Translations, rotations et frises",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 71,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre et construire l'image d'une figure par une translation ;",
+            "reconnaitre et construire l'image d'une figure par une rotation ;",
+            "utiliser ce que les transformations conservent pour raisonner."
+          ]
+        },
+        {
+          "id": "auto-symetrie-centrale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par une symétrie centrale de centre O, l'image de A est B. Que peut-on dire de O ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-ab",
+              "text": "Il est sur la médiatrice de [AB], mais pas sur (AB)",
+              "correct": false
+            },
+            {
+              "id": "choix-milieu",
+              "text": "C'est le milieu de [AB]",
+              "correct": true
+            },
+            {
+              "id": "choix-rien",
+              "text": "On ne peut rien dire",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans une symétrie centrale, le centre est le milieu du segment qui joint un point à son image."
+        },
+        {
+          "id": "auto-tour",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On partage un tour complet en 5 angles égaux. Combien mesure chaque angle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 72,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "360 ÷ 5 = 72°."
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "La translation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-translation",
+          "type": "prose",
+          "text": "Un ascenseur, une valise sur un tapis roulant : tous les points glissent dans la même direction, dans le même sens et sur la même distance. L'objet ne tourne pas et ne se déforme pas. C'est une translation."
+        },
+        {
+          "id": "def-translation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Translation",
+          "text": "La **translation** qui transforme A en B fait glisser chaque point : dans la **direction** de la droite (AB), dans le **sens** de A vers B, d'une **longueur** égale à AB. Si M a pour image M′ et si M n'est pas sur (AB), alors ABM′M est un **parallélogramme**."
+        },
+        {
+          "id": "fig-translation",
+          "type": "figure",
+          "alt": "Un quadrillage. Une flèche va de A à B : 5 carreaux vers la droite et 2 vers le haut. Le triangle CDE et son image C′D′E′ sont décalés du même déplacement.",
+          "caption": "La translation qui transforme A en B transforme CDE en C′D′E′ : 5 carreaux vers la droite, 2 vers le haut.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1
+              },
+              "y": {
+                "from": 0,
+                "to": 8,
+                "step": 1
+              },
+              "grid": true
+            },
+            "points": [
+              {
+                "name": "A",
+                "x": 1,
+                "y": 6,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "B",
+                "x": 6,
+                "y": 8,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 1,
+                "y": 1,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "D",
+                "x": 3,
+                "y": 1,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "E",
+                "x": 1,
+                "y": 4,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["C", "D", "E"],
+                "tone": 1
+              }
+            ],
+            "transformations": [
+              {
+                "kind": "translation",
+                "from": "A",
+                "to": "B",
+                "source": ["C", "D", "E"]
+              }
+            ],
+            "vectors": [
+              {
+                "from": "A",
+                "to": "B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-translation",
+          "type": "steps",
+          "title": "Construire l'image de M par la translation qui transforme A en B",
+          "steps": [
+            {
+              "text": "Sur un quadrillage : compter le déplacement de A à B, puis le reproduire à partir de M."
+            },
+            {
+              "text": "Sans quadrillage : tracer la parallèle à (AB) qui passe par M, puis reporter la longueur AB dans le sens de A vers B."
+            },
+            {
+              "text": "Contrôler : ABM′M est un parallélogramme, avec les lettres dans cet ordre."
+            }
+          ]
+        },
+        {
+          "id": "warning-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L'ordre des lettres compte",
+          "text": "La translation qui transforme A en B n'est pas celle qui transforme B en A : elles ont la même direction et la même longueur, mais des sens contraires. Et dans le parallélogramme ABM′M, on tourne : A, B, M′, M."
+        },
+        {
+          "id": "ex-parallelogramme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par la translation qui transforme R en S, le point K a pour image L. K n'est pas sur (RS). Quel quadrilatère est un parallélogramme ?",
+          "competencies": [
+            "c4.geo.transformations.translation",
+            "c4.geo.transformations.conservation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rskl",
+              "text": "RSKL",
+              "correct": false
+            },
+            {
+              "id": "choix-rksl",
+              "text": "RKSL",
+              "correct": false
+            },
+            {
+              "id": "choix-rslk",
+              "text": "RSLK",
+              "correct": true
+            }
+          ],
+          "explanation": "On part de R vers son image S, puis on va à L, l'image de K, et on revient par K : RSLK. Dans RSKL, les côtés [RS] et [KL] seraient parcourus dans le même sens, et le quadrilatère serait croisé. Dans RKSL, [RS] et [KL] seraient les diagonales, alors que ce sont des côtés."
+        },
+        {
+          "id": "ex-coordonnees-translation",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un repère, une translation transforme A(2 ; 1) en B(7 ; 4). Quelle est l'abscisse de l'image du point M(−3 ; 5) ?",
+          "competencies": ["c4.geo.transformations.translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2,
+          "tolerance": 0,
+          "explanation": "De A à B, l'abscisse augmente de 7 − 2 = 5. L'abscisse de l'image est −3 + 5 = 2. Son ordonnée est 5 + 3 = 8."
+        },
+        {
+          "id": "ex-reconnaitre-translation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle situation le mouvement est-il une translation ?",
+          "competencies": ["c4.geo.transformations.translation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-tiroir",
+              "text": "Un tiroir qu'on ouvre",
+              "correct": true
+            },
+            {
+              "id": "choix-porte",
+              "text": "Une porte qu'on ouvre",
+              "correct": false
+            },
+            {
+              "id": "choix-pliage",
+              "text": "Une feuille qu'on plie en deux",
+              "correct": false
+            }
+          ],
+          "explanation": "Le tiroir glisse en ligne droite, sans tourner. La porte tourne autour de ses gonds : c'est une rotation. Quand on plie une feuille, la moitié rabattue se retourne : elle ne glisse pas."
+        }
+      ]
+    },
+    {
+      "id": "rotation",
+      "title": "La rotation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "intro-rotation",
+          "type": "prose",
+          "text": "Une aiguille de montre, une grande roue, un ventilateur : tout tourne autour d'un point fixe. Pour décrire ce mouvement, il faut trois informations."
+        },
+        {
+          "id": "def-rotation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Rotation",
+          "text": "Une **rotation** est définie par un **centre** O, un **angle** et un **sens**. L'image de M est le point M′ tel que $OM' = OM$ et tel que l'angle $\\widehat{MOM'}$ ait la mesure donnée, dans le sens donné. Le centre O est sa propre image."
+        },
+        {
+          "id": "def-sens",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les deux sens",
+          "text": "Le sens **horaire** est celui des aiguilles d'une montre. Le sens **antihoraire** est le sens contraire."
+        },
+        {
+          "id": "fig-rotation",
+          "type": "figure",
+          "alt": "Un triangle OAB et son image OA′B′ par la rotation de centre O, d'angle 90 degrés, dans le sens antihoraire. Des arcs montrent le quart de tour.",
+          "caption": "Rotation de centre O, d'angle 90°, dans le sens antihoraire : OA′ = OA et OB′ = OB.",
+          "spec": {
+            "points": [
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "A",
+                "x": 4,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 2,
+                "label": {
+                  "placement": "above-right"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["O", "A", "B"],
+                "tone": 1
+              }
+            ],
+            "transformations": [
+              {
+                "kind": "rotation",
+                "center": "O",
+                "angle": 90,
+                "source": ["O", "A", "B"],
+                "show": {
+                  "construction": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-rotation",
+          "type": "steps",
+          "title": "Construire l'image de M par une rotation de centre O",
+          "steps": [
+            {
+              "text": "Tracer la demi-droite [OM)."
+            },
+            {
+              "text": "Avec le rapporteur, tracer la demi-droite d'origine O qui fait l'angle demandé avec [OM), dans le bon sens."
+            },
+            {
+              "text": "Avec le compas, reporter la longueur OM sur cette demi-droite : on obtient M′."
+            }
+          ]
+        },
+        {
+          "id": "tip-demi-tour",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le demi-tour",
+          "text": "Une rotation d'angle 180° est un demi-tour : c'est la **symétrie centrale** de même centre. Pour cet angle, les deux sens donnent le même résultat."
+        },
+        {
+          "id": "warning-angle-longueur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L'angle seul ne suffit pas",
+          "text": "M′ doit être à la **même distance** de O que M. Et une rotation de 90° dans le sens horaire donne la même image qu'une rotation de 270° dans le sens antihoraire : 90 + 270 = 360."
+        },
+        {
+          "id": "ex-aiguille",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "De quel angle tourne la grande aiguille d'une montre en 20 minutes ?",
+          "competencies": ["c4.geo.transformations.rotation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 120,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La grande aiguille fait un tour, soit 360°, en 60 minutes. En 20 minutes, elle fait un tiers de tour : 360 ÷ 3 = 120°."
+        },
+        {
+          "id": "ex-hexagone",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "ABCDEF est un hexagone régulier de centre O. Quel est le plus petit angle, en degrés, d'une rotation de centre O qui transforme A en C ?",
+          "competencies": ["c4.geo.transformations.rotation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 120,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Les six triangles de sommet O sont identiques : l'angle AOB mesure 360 ÷ 6 = 60°. De A à C, il y a deux de ces angles : 2 × 60 = 120°."
+        },
+        {
+          "id": "ex-sens-equivalent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle rotation donne la même image que la rotation de centre O, d'angle 60°, dans le sens horaire ?",
+          "competencies": ["c4.geo.transformations.rotation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-60",
+              "text": "Centre O, 60°, sens antihoraire",
+              "correct": false
+            },
+            {
+              "id": "choix-300",
+              "text": "Centre O, 300°, sens antihoraire",
+              "correct": true
+            },
+            {
+              "id": "choix-120",
+              "text": "Centre O, 120°, sens antihoraire",
+              "correct": false
+            }
+          ],
+          "explanation": "Un tour complet fait 360°. Tourner de 60° dans un sens revient à tourner de 360 − 60 = 300° dans l'autre. Avec 60° dans l'autre sens, l'image serait ailleurs."
+        },
+        {
+          "id": "ex-nature-triangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une rotation de centre O et d'angle 60° transforme M en N. Combien mesure l'angle en M du triangle OMN ?",
+          "competencies": [
+            "c4.geo.transformations.rotation",
+            "c4.geo.transformations.conservation"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 60,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "OM = ON : le triangle est isocèle en O. Ses angles à la base mesurent (180 − 60) ÷ 2 = 60°. Le triangle OMN est donc équilatéral."
+        }
+      ]
+    },
+    {
+      "id": "conserver",
+      "title": "Ce qui est conservé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "def-conservation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Propriétés de conservation",
+          "text": "Les symétries, les translations et les rotations **conservent** les longueurs, les angles, les aires, l'alignement et le parallélisme. Une figure et son image sont **superposables**."
+        },
+        {
+          "id": "table-transformations",
+          "type": "table",
+          "headers": ["Transformation", "Longueurs", "Angles", "Aires"],
+          "rows": [
+            ["Symétries, translation, rotation", "conservées", "conservés", "conservées"],
+            ["Homothétie de rapport 2", "multipliées par 2", "conservés", "multipliées par 4"]
+          ]
+        },
+        {
+          "id": "exemple-raisonner",
+          "type": "callout",
+          "variant": "example",
+          "title": "Raisonner avec une transformation",
+          "text": "Une rotation transforme A en D, B en E et C en F. On sait que AB = 5 cm et que l'angle ABC mesure 40°. Sans rien mesurer : DE = 5 cm et l'angle DEF mesure 40°, car une rotation conserve les longueurs et les angles."
+        },
+        {
+          "id": "tip-droite-parallele",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Droites et translation",
+          "text": "Une translation transforme une droite en une droite **parallèle**. En général, une rotation ne le fait pas : une rotation de 90° transforme une droite en une droite perpendiculaire."
+        },
+        {
+          "id": "ex-aire-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle rectangle a des côtés de l'angle droit de 6 cm et 9 cm. Quelle est l'aire de son image par une rotation d'angle 75° ?",
+          "competencies": ["c4.geo.transformations.conservation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 27,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "La rotation conserve les aires : 6 × 9 ÷ 2 = 27 cm². L'angle de la rotation n'intervient pas."
+        },
+        {
+          "id": "ex-segments-image",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une translation transforme A en C et B en D. Que peut-on affirmer sans rien mesurer ?",
+          "competencies": [
+            "c4.geo.transformations.conservation",
+            "c4.geo.transformations.translation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-egal",
+              "text": "AB = CD",
+              "correct": true
+            },
+            {
+              "id": "choix-bc",
+              "text": "AD = BC",
+              "correct": false
+            },
+            {
+              "id": "choix-perp",
+              "text": "(AB) et (CD) sont perpendiculaires",
+              "correct": false
+            }
+          ],
+          "explanation": "[CD] est l'image de [AB], donc AB = CD, et (AB) est parallèle à (CD) si elles ne sont pas confondues. AD et BC sont les diagonales du parallélogramme : elles n'ont pas forcément la même longueur."
+        },
+        {
+          "id": "ex-ne-conserve-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une transformation a changé un carré de côté 4 cm en un carré de côté 6 cm. Laquelle est-ce ?",
+          "competencies": ["c4.geo.transformations.conservation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rot",
+              "text": "Une rotation",
+              "correct": false
+            },
+            {
+              "id": "choix-trans",
+              "text": "Une translation",
+              "correct": false
+            },
+            {
+              "id": "choix-hom",
+              "text": "Une homothétie",
+              "correct": true
+            }
+          ],
+          "explanation": "La rotation et la translation conservent les longueurs : le côté mesurerait toujours 4 cm. Une homothétie de rapport 1,5 donne un côté de 6 cm."
+        }
+      ]
+    },
+    {
+      "id": "frises",
+      "title": "Frises, rosaces et pavages",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-frise",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Frise, rosace, pavage",
+          "text": "Une **frise** répète un motif dans une seule direction, par translation. Une **rosace** répète un motif en tournant autour d'un centre. Un **pavage** recouvre le plan sans trou ni superposition, avec des translations dans deux directions."
+        },
+        {
+          "id": "intro-mosaiques",
+          "type": "prose",
+          "text": "Les artisans des palais de l'Alhambra, à Grenade, et le dessinateur Escher ont construit des pavages très riches. Pour les analyser, on cherche le **motif de base** : le plus petit morceau qui permet de tout retrouver."
+        },
+        {
+          "id": "ex-rosace",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une rosace est formée de 8 pétales identiques, régulièrement répartis autour de son centre. De quel angle faut-il tourner pour passer d'un pétale au suivant ?",
+          "competencies": ["c4.geo.transformations.rotation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 45,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Les 8 pétales se partagent un tour complet : 360 ÷ 8 = 45°."
+        },
+        {
+          "id": "ex-frise",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans une frise, chaque motif est l'image du précédent par une translation de 12 cm. Quelle distance sépare le coin gauche du 1er motif du coin gauche du 15e ?",
+          "competencies": ["c4.geo.transformations.translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 168,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Du 1er au 15e, il y a 14 translations : 14 × 12 = 168 cm. On compte les intervalles, pas les motifs."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 21,
+      "blocks": [
+        {
+          "id": "fig-quadrillage",
+          "type": "figure",
+          "alt": "Un quadrillage avec les figures F et G. F est un drapeau dont le mât est vertical et le fanion à droite. G est le même drapeau, décalé.",
+          "caption": "Deux drapeaux : F et G.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1
+              },
+              "y": {
+                "from": 0,
+                "to": 8,
+                "step": 1
+              },
+              "grid": true
+            },
+            "points": [
+              {
+                "name": "f1",
+                "x": 1,
+                "y": 1,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "f2",
+                "x": 1,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "f3",
+                "x": 1,
+                "y": 5,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "f4",
+                "x": 3,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g1",
+                "x": 7,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g2",
+                "x": 7,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g3",
+                "x": 7,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g4",
+                "x": 9,
+                "y": 5,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "segments": [
+              {
+                "from": "f1",
+                "to": "f3"
+              },
+              {
+                "from": "g1",
+                "to": "g3"
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["f2", "f3", "f4"],
+                "tone": 1,
+                "fill": "soft"
+              },
+              {
+                "vertices": ["g2", "g3", "g4"],
+                "tone": 2,
+                "fill": "soft"
+              }
+            ],
+            "labels": [
+              {
+                "text": "F",
+                "x": 0.5,
+                "y": 1.4
+              },
+              {
+                "text": "G",
+                "x": 6.5,
+                "y": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-transformation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur ce quadrillage, quelle transformation fait passer du drapeau F au drapeau G ?",
+          "competencies": ["c4.geo.transformations.translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-rot",
+              "text": "Une rotation d'un quart de tour",
+              "correct": false
+            },
+            {
+              "id": "choix-trans",
+              "text": "Une translation : 6 carreaux à droite, 1 vers le haut",
+              "correct": true
+            },
+            {
+              "id": "choix-sym",
+              "text": "Une symétrie axiale",
+              "correct": false
+            }
+          ],
+          "explanation": "Le drapeau n'a ni tourné ni été retourné : il a seulement glissé. Le pied du mât passe de (1 ; 1) à (7 ; 2), soit 6 carreaux à droite et 1 vers le haut."
+        },
+        {
+          "id": "ex-ordonnee-rotation",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un repère d'origine O, on applique au point A(3 ; 0) la rotation de centre O, d'angle 90°, dans le sens antihoraire. Quelle est l'ordonnée de l'image de A ?",
+          "competencies": ["c4.geo.transformations.rotation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 3,
+          "tolerance": 0,
+          "explanation": "A est sur l'axe des abscisses, à droite de O et à 3 unités. Un quart de tour antihoraire l'amène sur l'axe des ordonnées, au-dessus de O, à la même distance : l'image est (0 ; 3)."
+        },
+        {
+          "id": "ex-deux-translations",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une première translation déplace une figure de 4 carreaux à droite et 1 vers le haut. Une seconde la déplace de 6 carreaux à droite et 3 vers le bas. De combien de carreaux vers la **droite** la figure s'est-elle déplacée en tout ?",
+          "competencies": ["c4.geo.transformations.translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "4 + 6 = 10 carreaux à droite. Verticalement, 1 vers le haut puis 3 vers le bas font 2 vers le bas. Deux translations à la suite reviennent à une seule translation."
+        },
+        {
+          "id": "ex-pentagone-pavage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Autour d'un point, on veut placer des pentagones réguliers sans trou ni superposition. Un angle d'un pentagone régulier mesure 108°. Est-ce possible ?",
+          "competencies": [],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, car 360 n'est pas un multiple de 108",
+              "correct": true
+            },
+            {
+              "id": "choix-oui3",
+              "text": "Oui, avec 3 pentagones",
+              "correct": false
+            },
+            {
+              "id": "choix-oui5",
+              "text": "Oui, avec 5 pentagones",
+              "correct": false
+            }
+          ],
+          "explanation": "3 × 108 = 324° : il reste un trou de 36°. Avec 4 pentagones, on dépasse 360°. Le pentagone régulier ne pave donc pas le plan, contrairement à l'hexagone régulier : 3 × 120 = 360."
+        },
+        {
+          "id": "ex-rediger-frise",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 10,
+          "statement": "ABC est un triangle rectangle en A, avec AB = 3 cm et AC = 4 cm. 1) Construis l'image A′B′C′ de ABC par la translation qui transforme B en C. 2) Construis l'image de ABC par la rotation de centre A, d'angle 90°, dans le sens horaire. 3) Quelle est la longueur B′C′ ? Justifie.",
+          "solution": "1) B′ est confondu avec C. On trace la parallèle à (BC) passant par A et on reporte BC : BCA′A est un parallélogramme. De même, C′ est sur la demi-droite [BC), au-delà de C, avec CC′ = BC. 2) L'image de A est A. L'image de B est à 3 cm de A et celle de C est à 4 cm de A, après un quart de tour dans le sens des aiguilles d'une montre. 3) Une translation conserve les longueurs, donc B′C′ = BC. D'après le théorème de Pythagore, BC² = 3² + 4² = 25, donc B′C′ = 5 cm."
+        }
+      ]
+    }
+  ]
+}

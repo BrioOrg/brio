@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "id": "grandeurs-composees",
+  "title": "Vitesse, débit, masse volumique",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 77,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "calculer une vitesse, une distance ou une durée ;",
+            "utiliser d'autres grandeurs composées : débit, masse volumique, énergie ;",
+            "convertir des unités et calculer l'aire d'une figure composée."
+          ]
+        },
+        {
+          "id": "auto-minutes",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Convertis 1 h 45 min en minutes.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 105,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "60 + 45 = 105 min."
+        },
+        {
+          "id": "auto-metres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Convertis 3,2 km en mètres.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 3200,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "1 km = 1 000 m, donc 3,2 km = 3 200 m."
+        }
+      ]
+    },
+    {
+      "id": "convertir",
+      "title": "Convertir des unités",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "intro-convertir",
+          "type": "prose",
+          "text": "Un carré de 1 m de côté est aussi un carré de 100 cm de côté. On peut y ranger 100 × 100 = 10 000 petits carrés de 1 cm de côté : 1 m² = 10 000 cm², et non 100 cm²."
+        },
+        {
+          "id": "table-conversions",
+          "type": "table",
+          "headers": ["Grandeur", "Égalités à connaitre"],
+          "rows": [
+            ["Longueur", "1 m = 10 dm = 100 cm"],
+            ["Aire", "1 m² = 100 dm² = 10 000 cm²"],
+            ["Volume", "1 m³ = 1 000 dm³ = 1 000 000 cm³"],
+            ["Contenance", "1 L = 1 dm³ = 1 000 cm³ ; 1 mL = 1 cm³"]
+          ]
+        },
+        {
+          "id": "methode-duree",
+          "type": "steps",
+          "title": "Convertir une durée",
+          "steps": [
+            {
+              "text": "Des minutes vers les heures : diviser par 60. 24 min = 24 ÷ 60 h = 0,4 h."
+            },
+            {
+              "text": "D'une durée décimale vers les minutes : multiplier la partie décimale par 60. Pour 2,3 h : 0,3 × 60 = 18, donc 2 h 18 min."
+            },
+            {
+              "text": "D'une durée en heures vers les secondes : multiplier par 3 600."
+            }
+          ]
+        },
+        {
+          "id": "warning-duree",
+          "type": "callout",
+          "variant": "warning",
+          "title": "1,5 h n'est pas 1 h 50 min",
+          "text": "Les heures ne se partagent pas en 100 minutes, mais en 60. 1,5 h = 1 h 30 min et 1 h 15 min = 1,25 h."
+        },
+        {
+          "id": "ex-convertir-aire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Convertis 2,5 m² en cm².",
+          "competencies": ["c4.gm.unites.convertir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 25000,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "1 m² = 10 000 cm², donc 2,5 m² = 25 000 cm². On trouve 250 si on utilise la conversion des longueurs."
+        },
+        {
+          "id": "ex-convertir-volume",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un aquarium a un volume de 48 000 cm³. Combien de litres d'eau peut-il contenir ?",
+          "competencies": ["c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 48,
+          "tolerance": 0,
+          "unit": "L",
+          "explanation": "1 L = 1 000 cm³, donc 48 000 ÷ 1 000 = 48 L."
+        },
+        {
+          "id": "ex-convertir-duree",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 2 h 12 min sous forme décimale, en heures.",
+          "competencies": ["c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 2.2,
+          "tolerance": 0,
+          "unit": "h",
+          "explanation": "12 min = 12 ÷ 60 h = 0,2 h. Donc 2 h 12 min = 2,2 h. Ce n'est pas 2,12 h."
+        }
+      ]
+    },
+    {
+      "id": "vitesse",
+      "title": "La vitesse moyenne",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "def-vitesse",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Vitesse moyenne",
+          "text": "La **vitesse moyenne** est le quotient de la distance parcourue par la durée : $v = \\dfrac{d}{t}$. On en déduit $d = v \\times t$ et $t = \\dfrac{d}{v}$. L'unité rappelle le calcul : des km par h, ce sont des km **divisés** par des h."
+        },
+        {
+          "id": "calcul-kmh",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Convertir 90 km/h en m/s",
+          "lines": [
+            {
+              "latex": "\\dfrac{90 \\text{ km}}{1 \\text{ h}}"
+            },
+            {
+              "latex": "= \\dfrac{90\\,000 \\text{ m}}{3\\,600 \\text{ s}}",
+              "note": "on convertit la distance et la durée"
+            },
+            {
+              "latex": "= 25 \\text{ m/s}",
+              "note": "on divise"
+            }
+          ]
+        },
+        {
+          "id": "tip-3-6",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le raccourci",
+          "text": "Pour passer des km/h aux m/s, on divise par 3,6. Pour passer des m/s aux km/h, on multiplie par 3,6. Contrôle : en 1 s, on parcourt un nombre de mètres plus petit que le nombre de km en 1 h."
+        },
+        {
+          "id": "warning-moyenne-vitesses",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On ne fait pas la moyenne des vitesses",
+          "text": "On parcourt 20 km à 10 km/h : il faut 2 h. On revient à 40 km/h : il faut 0,5 h. En tout : 40 km en 2,5 h, soit 16 km/h de moyenne, et non 25. On divise toujours la distance **totale** par la durée **totale**."
+        },
+        {
+          "id": "ex-vitesse-moyenne",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un train parcourt 330 km en 2 h 45 min. Quelle est sa vitesse moyenne, en km/h ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse", "c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 120,
+          "tolerance": 0,
+          "unit": "km/h",
+          "explanation": "2 h 45 min = 2,75 h. 330 ÷ 2,75 = 120 km/h. Utiliser 2,45 h serait faux."
+        },
+        {
+          "id": "ex-distance",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cycliste roule à la vitesse moyenne de 18 km/h pendant 40 minutes. Quelle distance parcourt-elle ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "40 min = 2/3 h. 18 × 2/3 = 12 km. Multiplier 18 par 40 donnerait 720 km : les unités ne vont pas ensemble."
+        },
+        {
+          "id": "ex-duree",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un randonneur marche à 4 km/h. Combien de minutes met-il pour parcourir 3 km ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse", "c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 45,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "t = 3 ÷ 4 = 0,75 h, soit 0,75 × 60 = 45 min."
+        },
+        {
+          "id": "ex-metres-seconde",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un sprinteur court 100 m en 10 s. Quelle est sa vitesse moyenne en km/h ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse", "c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 36,
+          "tolerance": 0,
+          "unit": "km/h",
+          "explanation": "100 ÷ 10 = 10 m/s. On multiplie par 3,6 : 10 × 3,6 = 36 km/h."
+        }
+      ]
+    },
+    {
+      "id": "autres-grandeurs",
+      "title": "D'autres grandeurs composées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "table-grandeurs",
+          "type": "table",
+          "headers": ["Grandeur", "Calcul", "Unité possible"],
+          "rows": [
+            ["Débit", "volume ÷ durée", "L/min, m³/h"],
+            ["Masse volumique", "masse ÷ volume", "g/cm³, kg/m³"],
+            ["Énergie", "puissance × durée", "kWh"]
+          ]
+        },
+        {
+          "id": "def-quotient-produit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Grandeurs quotients, grandeurs produits",
+          "text": "Une **grandeur quotient** s'obtient en divisant deux grandeurs : vitesse, débit, masse volumique, prix au kilogramme. Une **grandeur produit** s'obtient en les multipliant : une aire, un volume, une énergie."
+        },
+        {
+          "id": "exemple-energie",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une énergie",
+          "text": "Un four d'une puissance de 2 000 W fonctionne pendant 1 h 30 min. On convertit : 2 kW et 1,5 h. L'énergie consommée est 2 × 1,5 = 3 kWh."
+        },
+        {
+          "id": "exemple-masse-volumique",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une masse volumique",
+          "text": "Un morceau de fer de 20 cm³ a une masse de 157 g. Sa masse volumique est 157 ÷ 20 = 7,85 g/cm³. Celle de l'eau est 1 g/cm³ : à volume égal, le fer est presque 8 fois plus lourd."
+        },
+        {
+          "id": "warning-unites",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les unités d'abord",
+          "text": "Avant de calculer, convertis les données dans les unités du résultat. Pour des g/cm³, il faut des grammes et des cm³. Pour des kWh, il faut des kilowatts et des heures."
+        },
+        {
+          "id": "ex-debit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un robinet remplit un seau de 12 L en 48 secondes. Quel est son débit en litres par minute ?",
+          "competencies": ["c4.gm.grandeurs-composees.produits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "L/min",
+          "explanation": "48 s = 48 ÷ 60 min = 0,8 min. 12 ÷ 0,8 = 15 L/min."
+        },
+        {
+          "id": "ex-masse-volumique",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L'aluminium a une masse volumique de 2,7 g/cm³. Quelle est la masse, en grammes, d'un cube d'aluminium de 10 cm d'arête ?",
+          "competencies": ["c4.gm.grandeurs-composees.produits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2700,
+          "tolerance": 0,
+          "unit": "g",
+          "explanation": "Le volume est 10³ = 1 000 cm³. La masse est 2,7 × 1 000 = 2 700 g."
+        },
+        {
+          "id": "ex-energie",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un radiateur de 1 500 W fonctionne 4 h par jour. Quelle énergie consomme-t-il en 30 jours, en kWh ?",
+          "competencies": ["c4.gm.grandeurs-composees.produits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 180,
+          "tolerance": 0,
+          "unit": "kWh",
+          "explanation": "1 500 W = 1,5 kW. Durée : 4 × 30 = 120 h. Énergie : 1,5 × 120 = 180 kWh."
+        },
+        {
+          "id": "ex-flotter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un objet flotte sur l'eau si sa masse volumique est inférieure à 1 g/cm³. Un objet a une masse de 450 g et un volume de 600 cm³. Que se passe-t-il ?",
+          "competencies": ["c4.gm.grandeurs-composees.produits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-coule",
+              "text": "Il coule, car 600 ÷ 450 est supérieur à 1",
+              "correct": false
+            },
+            {
+              "id": "choix-flotte",
+              "text": "Il flotte, car 450 ÷ 600 est inférieur à 1",
+              "correct": true
+            },
+            {
+              "id": "choix-lourd",
+              "text": "Il coule, car il est lourd",
+              "correct": false
+            }
+          ],
+          "explanation": "La masse volumique est masse ÷ volume : 450 ÷ 600 = 0,75 g/cm³. Le quotient 600 ÷ 450 est inversé. La masse seule ne suffit pas : un tronc d'arbre très lourd flotte."
+        }
+      ]
+    },
+    {
+      "id": "figures-composees",
+      "title": "Aire et périmètre d'une figure composée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "methode-decouper",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Découper ou compléter",
+          "text": "Pour l'**aire** d'une figure composée, on la découpe en figures connues et on ajoute leurs aires, ou bien on la complète et on soustrait. Pour le **périmètre**, on suit seulement le contour extérieur."
+        },
+        {
+          "id": "fig-jardin",
+          "type": "figure",
+          "alt": "Une figure formée d'un rectangle de 8 m sur 6 m et d'un demi-disque de diamètre 6 m, collé sur le côté droit du rectangle. Le côté commun est en pointillés.",
+          "caption": "Un jardin : un rectangle de 8 m sur 6 m et un demi-disque de 6 m de diamètre.",
+          "spec": {
+            "points": [
+              {
+                "name": "a",
+                "x": 0,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b",
+                "x": 8,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "c",
+                "x": 8,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d",
+                "x": 0,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "m",
+                "x": 8,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "polylines": [
+              {
+                "points": ["c", "d", "a", "b"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "b",
+                "to": "c",
+                "style": "dashed"
+              }
+            ],
+            "arcs": [
+              {
+                "center": "m",
+                "from": "b",
+                "to": "c"
+              }
+            ],
+            "labels": [
+              {
+                "text": "8 m",
+                "x": 4,
+                "y": -0.7
+              },
+              {
+                "text": "6 m",
+                "x": -0.9,
+                "y": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "calcul-jardin",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Aire du jardin, en m²",
+          "lines": [
+            {
+              "latex": "8 \\times 6 + \\dfrac{\\pi \\times 3^2}{2}"
+            },
+            {
+              "latex": "= 48 + 4{,}5\\pi",
+              "note": "le rayon du demi-disque est 3 m"
+            },
+            {
+              "latex": "\\approx 62{,}1",
+              "note": "on arrondit au dixième"
+            }
+          ],
+          "conclusion": "L'aire du jardin est environ 62,1 m²."
+        },
+        {
+          "id": "warning-contour",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le côté commun ne compte pas",
+          "text": "Le périmètre du jardin est 8 + 6 + 8 + (π × 6) ÷ 2, soit environ 31,4 m. Le segment en pointillés est à l'intérieur : il ne fait pas partie du contour."
+        },
+        {
+          "id": "ex-aire-composee",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une plaque carrée de 10 cm de côté est percée d'un trou circulaire de 4 cm de diamètre. Quelle est l'aire restante, arrondie à l'unité ?",
+          "competencies": ["c4.gm.aires-perimetres.composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 87,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "Aire du carré : 100 cm². Aire du trou : π × 2² = 4π ≈ 12,6 cm². Il reste environ 87 cm²."
+        },
+        {
+          "id": "ex-perimetre-composee",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un cadre est formé d'un carré de 20 cm de côté surmonté d'un demi-disque de 20 cm de diamètre. Quel est le périmètre de son contour, arrondi à l'unité ?",
+          "competencies": ["c4.gm.aires-perimetres.composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 91,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Trois côtés du carré : 60 cm. Un demi-cercle : π × 20 ÷ 2 = 10π ≈ 31,4 cm. En tout, environ 91 cm. Le côté du haut n'est pas sur le contour."
+        },
+        {
+          "id": "ex-aire-l",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pièce a la forme d'un L. C'est un rectangle de 7 m sur 5 m, auquel il manque, dans un coin, un rectangle de 3 m sur 2 m. Quelle est son aire ?",
+          "competencies": ["c4.gm.aires-perimetres.composees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 29,
+          "tolerance": 0,
+          "unit": "m²",
+          "explanation": "7 × 5 − 3 × 2 = 35 − 6 = 29 m²."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 20,
+      "blocks": [
+        {
+          "id": "ex-son-orage",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le son parcourt environ 340 m par seconde. On entend le tonnerre 5 s après avoir vu l'éclair. À quelle distance, en kilomètres, l'éclair est-il tombé ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse", "c4.gm.unites.convertir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 1.7,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "340 × 5 = 1 700 m = 1,7 km. La lumière arrive presque instantanément."
+        },
+        {
+          "id": "ex-aller-retour",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cycliste monte un col de 12 km à 8 km/h, puis redescend par la même route à 24 km/h. Quelle est sa vitesse moyenne sur l'ensemble du trajet ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "km/h",
+          "explanation": "Montée : 12 ÷ 8 = 1,5 h. Descente : 12 ÷ 24 = 0,5 h. En tout, 24 km en 2 h, soit 12 km/h. La moyenne des deux vitesses, 16 km/h, est fausse : on passe plus de temps à monter."
+        },
+        {
+          "id": "ex-piscine",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une piscine a la forme d'un pavé droit de 10 m sur 4 m, remplie sur 1,5 m de profondeur. Le débit de la pompe est de 12 m³/h. Combien d'heures faut-il pour la vider ?",
+          "competencies": ["c4.gm.grandeurs-composees.produits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5,
+          "tolerance": 0,
+          "unit": "h",
+          "explanation": "Volume : 10 × 4 × 1,5 = 60 m³. Durée : 60 ÷ 12 = 5 h."
+        },
+        {
+          "id": "ex-limitation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une voiture parcourt 60 m en 4 s dans une rue limitée à 50 km/h. Respecte-t-elle la limitation ?",
+          "competencies": ["c4.gm.grandeurs-composees.vitesse", "c4.gm.unites.convertir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, elle roule à 54 km/h",
+              "correct": true
+            },
+            {
+              "id": "choix-oui15",
+              "text": "Oui, elle roule à 15 km/h",
+              "correct": false
+            },
+            {
+              "id": "choix-oui4",
+              "text": "Oui, elle roule à environ 4 km/h",
+              "correct": false
+            }
+          ],
+          "explanation": "60 ÷ 4 = 15 m/s et 15 × 3,6 = 54 km/h. 15 est la vitesse en m/s, pas en km/h. On trouve environ 4 si on divise par 3,6 au lieu de multiplier."
+        },
+        {
+          "id": "ex-rediger-arrosage",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Une pelouse est formée d'un rectangle de 20 m sur 14 m et d'un demi-disque de 14 m de diamètre, collé sur un côté de 14 m. Il faut 5 L d'eau par m². 1) Calcule l'aire de la pelouse, arrondie au m². 2) Combien de litres d'eau faut-il ? 3) Le tuyau a un débit de 25 L/min. Combien de temps dure l'arrosage, arrondi à la minute ?",
+          "solution": "1) 20 × 14 + (π × 7²) ÷ 2 = 280 + 24,5π ≈ 357 m². 2) 357 × 5 = 1 785 L. 3) 1 785 ÷ 25 = 71,4 min, soit environ 71 minutes, ou 1 h 11 min."
+        }
+      ]
+    }
+  ]
+}

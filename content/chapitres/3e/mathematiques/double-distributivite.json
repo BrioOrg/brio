@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "id": "double-distributivite",
+  "title": "Calcul littéral : réduire et développer",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 70,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "traduire une situation par une expression littérale et calculer sa valeur ;",
+            "réduire une expression ;",
+            "développer avec la distributivité simple, puis double."
+          ]
+        },
+        {
+          "id": "auto-3x",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle expression est égale à x + x + x ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-x3",
+              "text": "x³",
+              "correct": false
+            },
+            {
+              "id": "choix-3x",
+              "text": "3x",
+              "correct": true
+            },
+            {
+              "id": "choix-x-plus-3",
+              "text": "x + 3",
+              "correct": false
+            }
+          ],
+          "explanation": "On ajoute trois fois le même nombre : 3 × x = 3x. L'écriture x³ désigne le produit x × x × x. x + 3 ajoute 3 à x : avec x = 1, on aurait 4 au lieu de 3."
+        },
+        {
+          "id": "auto-distributivite",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule de tête 7 × 98 en remarquant que 98 = 100 − 2.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 686,
+          "tolerance": 0,
+          "explanation": "7 × (100 − 2) = 700 − 14 = 686. On multiplie les deux termes par 7."
+        }
+      ]
+    },
+    {
+      "id": "produire",
+      "title": "Produire une expression et la calculer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-programme",
+          "type": "prose",
+          "text": "Un programme de calcul donne toujours une réponse, mais pour un seul nombre à la fois. En remplaçant le nombre de départ par une lettre, on décrit **tous** les cas en une seule expression."
+        },
+        {
+          "id": "code-programme",
+          "type": "code",
+          "language": "text",
+          "code": "Choisir un nombre\nLui ajouter 4\nMultiplier le résultat par le nombre de départ\nSoustraire 5"
+        },
+        {
+          "id": "exemple-programme",
+          "type": "callout",
+          "variant": "example",
+          "title": "Traduire le programme",
+          "text": "Avec x comme nombre de départ, on obtient x + 4, puis (x + 4) × x, puis (x + 4) × x − 5. On écrit $x(x + 4) - 5$. Les parenthèses sont indispensables : c'est toute la somme que l'on multiplie. Et si un programme dit « élever au carré », on multiplie le nombre par lui-même, pas par 2."
+        },
+        {
+          "id": "warning-substituer-negatif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Remplacer par un nombre négatif",
+          "text": "Mets des parenthèses autour du nombre. Pour x = −3, x² devient (−3)² = 9, et 2x devient 2 × (−3) = −6. Sans parenthèses, −3² vaut −9 : le carré est prioritaire sur le signe."
+        },
+        {
+          "id": "ex-traduire-programme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Choisir un nombre x ; le multiplier par 3 ; soustraire 2 ; élever le résultat au carré. Quelle expression obtient-on ?",
+          "competencies": ["c4.num.litteral.produire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-carre",
+              "text": "$(3x - 2)^2$",
+              "correct": true
+            },
+            {
+              "id": "choix-partiel",
+              "text": "$3x - 2^2$",
+              "correct": false
+            },
+            {
+              "id": "choix-double",
+              "text": "$2(3x - 2)$",
+              "correct": false
+            }
+          ],
+          "explanation": "On élève au carré **tout** le résultat 3x − 2, donc on met des parenthèses. Dans $3x - 2^2$, seul 2 est au carré. Élever au carré n'est pas multiplier par 2."
+        },
+        {
+          "id": "ex-substituer-negatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule la valeur de x² − 5x + 1 pour x = −2.",
+          "competencies": ["c4.num.litteral.substituer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 15,
+          "tolerance": 0,
+          "explanation": "(−2)² − 5 × (−2) + 1 = 4 + 10 + 1 = 15."
+        },
+        {
+          "id": "ex-substituer-produit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule la valeur de (2x + 3)(x − 4) pour x = 5.",
+          "competencies": ["c4.num.litteral.substituer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 13,
+          "tolerance": 0,
+          "explanation": "(2 × 5 + 3) × (5 − 4) = 13 × 1 = 13. Entre deux parenthèses côte à côte, il y a une multiplication."
+        },
+        {
+          "id": "ex-perimetre-expression",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un rectangle a pour largeur x et pour longueur x + 7. Quelle expression donne son périmètre ?",
+          "competencies": ["c4.num.litteral.produire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-aire",
+              "text": "$x(x + 7)$",
+              "correct": false
+            },
+            {
+              "id": "choix-demi",
+              "text": "$2x + 7$",
+              "correct": false
+            },
+            {
+              "id": "choix-perimetre",
+              "text": "$2x + 2(x + 7)$",
+              "correct": true
+            }
+          ],
+          "explanation": "Le périmètre additionne deux largeurs et deux longueurs. $x(x + 7)$ est l'aire. $2x + 7$ n'est que la somme d'une largeur et d'une longueur."
+        }
+      ]
+    },
+    {
+      "id": "reduire",
+      "title": "Réduire une expression",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "def-reduire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Réduire",
+          "text": "**Réduire** une expression, c'est regrouper les termes de même nature : les termes en x² ensemble, les termes en x ensemble, les nombres ensemble."
+        },
+        {
+          "id": "calcul-reduire",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Réduire $5x^2 - 3x + 4 - 2x^2 + 7x - 9$",
+          "lines": [
+            {
+              "latex": "5x^2 - 3x + 4 - 2x^2 + 7x - 9"
+            },
+            {
+              "latex": "= 5x^2 - 2x^2 - 3x + 7x + 4 - 9",
+              "note": "on regroupe, chaque terme avec son signe"
+            },
+            {
+              "latex": "= 3x^2 + 4x - 5",
+              "note": "on calcule"
+            }
+          ]
+        },
+        {
+          "id": "warning-melanger",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On ne mélange pas x² et x",
+          "text": "3x² + 4x ne se réduit pas : ce ne sont pas des termes de même nature. En revanche, on peut multiplier des termes en x entre eux : 3x × 4x = 12x²."
+        },
+        {
+          "id": "def-parentheses-moins",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Supprimer des parenthèses",
+          "text": "Après un signe **+**, on supprime les parenthèses sans rien changer. Après un signe **−**, on change le signe de **chaque** terme : $-(a - b) = -a + b$. Soustraire une expression, c'est ajouter son opposé."
+        },
+        {
+          "id": "ex-reduire-termes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme réduite de 4x² + 3x − x² + 2x ?",
+          "competencies": ["c4.num.litteral.reduire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-8x",
+              "text": "$8x^2$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$3x^2 + 5x$",
+              "correct": true
+            },
+            {
+              "id": "choix-quatre",
+              "text": "$4 + 5x$",
+              "correct": false
+            }
+          ],
+          "explanation": "4x² − x² = 3x² et 3x + 2x = 5x. On ne peut pas additionner des x² et des x. 4x² − x² ne vaut pas 4 : x² est « un » x², il en reste trois."
+        },
+        {
+          "id": "ex-parentheses-moins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme réduite de 6x − (2x − 5) ?",
+          "competencies": ["c4.num.litteral.reduire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins",
+              "text": "$4x - 5$",
+              "correct": false
+            },
+            {
+              "id": "choix-plus8",
+              "text": "$8x - 5$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$4x + 5$",
+              "correct": true
+            }
+          ],
+          "explanation": "Le signe − change le signe des **deux** termes : 6x − 2x + 5 = 4x + 5. On trouve 4x − 5 si on oublie le second. On trouve 8x − 5 si on ajoute 2x au lieu de le soustraire."
+        },
+        {
+          "id": "ex-produit-monomes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme réduite de $5x \\times (-3x)$ ?",
+          "competencies": ["c4.num.litteral.reduire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins15",
+              "text": "$-15x^2$",
+              "correct": true
+            },
+            {
+              "id": "choix-moins15x",
+              "text": "$-15x$",
+              "correct": false
+            },
+            {
+              "id": "choix-2x",
+              "text": "$2x$",
+              "correct": false
+            }
+          ],
+          "explanation": "5 × (−3) = −15 et x × x = x². On obtient 2x si on additionne au lieu de multiplier. −15x oublie que x × x = x²."
+        }
+      ]
+    },
+    {
+      "id": "developper",
+      "title": "Développer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "def-developper",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Distributivité simple",
+          "text": "**Développer**, c'est transformer un produit en somme : $k(a + b) = ka + kb$ et $k(a - b) = ka - kb$. Chaque terme de la parenthèse est multiplié par $k$."
+        },
+        {
+          "id": "intro-double",
+          "type": "prose",
+          "text": "Quand les deux facteurs sont des sommes, on découpe un rectangle de côtés a + b et c + d en quatre morceaux. L'aire totale est la somme des quatre aires."
+        },
+        {
+          "id": "fig-double",
+          "type": "figure",
+          "alt": "Un grand rectangle de largeur a + b et de hauteur c + d, coupé en quatre rectangles d'aires ac, bc, ad et bd.",
+          "caption": "L'aire (a + b)(c + d) est la somme des quatre aires.",
+          "spec": {
+            "points": [
+              {
+                "name": "o",
+                "x": 0,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "e",
+                "x": 9,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "ne",
+                "x": 9,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "n",
+                "x": 0,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "bv",
+                "x": 5,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "hv",
+                "x": 5,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "gh",
+                "x": 0,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "dh",
+                "x": 9,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["o", "e", "ne", "n"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "bv",
+                "to": "hv"
+              },
+              {
+                "from": "gh",
+                "to": "dh"
+              }
+            ],
+            "labels": [
+              {
+                "text": "ac",
+                "x": 2.5,
+                "y": 4,
+                "tone": 1
+              },
+              {
+                "text": "bc",
+                "x": 7,
+                "y": 4,
+                "tone": 2
+              },
+              {
+                "text": "ad",
+                "x": 2.5,
+                "y": 1,
+                "tone": 3
+              },
+              {
+                "text": "bd",
+                "x": 7,
+                "y": 1
+              },
+              {
+                "text": "a",
+                "x": 2.5,
+                "y": 6.5
+              },
+              {
+                "text": "b",
+                "x": 7,
+                "y": 6.5
+              },
+              {
+                "text": "c",
+                "x": -0.6,
+                "y": 4
+              },
+              {
+                "text": "d",
+                "x": -0.6,
+                "y": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "formule-double",
+          "type": "formula",
+          "display": "block",
+          "latex": "(a + b)(c + d) = \\tone{1}{ac} + \\tone{3}{ad} + \\tone{2}{bc} + bd"
+        },
+        {
+          "id": "tip-soustractions",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Avec des soustractions",
+          "text": "La formule est vraie pour tous les nombres, positifs ou négatifs. Une soustraction est l'ajout de l'opposé : x − 5 = x + (−5). Chaque terme garde donc son signe. Par exemple, (x − 2)(x − 6) = x² − 6x − 2x + 12 = x² − 8x + 12, car (−2) × (−6) = +12."
+        },
+        {
+          "id": "calcul-double",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Développer et réduire $(2x + 3)(x - 5)$",
+          "lines": [
+            {
+              "latex": "(2x + 3)(x - 5)"
+            },
+            {
+              "latex": "= 2x \\times x + 2x \\times (-5) + 3 \\times x + 3 \\times (-5)",
+              "note": "quatre produits"
+            },
+            {
+              "latex": "= 2x^2 - 10x + 3x - 15",
+              "note": "on calcule chaque produit"
+            },
+            {
+              "latex": "= 2x^2 - 7x - 15",
+              "note": "on réduit"
+            }
+          ]
+        },
+        {
+          "id": "tip-verifier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Vérifier avec un nombre",
+          "text": "Remplace x par 1 dans l'expression de départ et dans le résultat : (2 + 3)(1 − 5) = −20 et 2 − 7 − 15 = −20. Des valeurs différentes prouvent une erreur. Des valeurs égales ne prouvent pas tout, mais rassurent."
+        },
+        {
+          "id": "warning-deux-produits",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quatre produits, pas deux",
+          "text": "(x + 2)(x + 3) n'est pas égal à x² + 6. Teste avec x = 1 : 3 × 4 = 12, alors que 1 + 6 = 7. Il manque les produits « croisés » 3x et 2x. Même piège avec un carré : (x + 3)² = (x + 3)(x + 3) = x² + 6x + 9, et non x² + 9."
+        },
+        {
+          "id": "ex-developper-simple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme développée de $-3(2x - 4)$ ?",
+          "competencies": ["c4.num.litteral.developper"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-signe",
+              "text": "$-6x - 12$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$-6x + 12$",
+              "correct": true
+            },
+            {
+              "id": "choix-oubli",
+              "text": "$-6x - 4$",
+              "correct": false
+            }
+          ],
+          "explanation": "(−3) × 2x = −6x et (−3) × (−4) = +12. On trouve −6x − 12 avec une erreur de signe, et −6x − 4 si on oublie de multiplier le second terme."
+        },
+        {
+          "id": "ex-developper-double",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme développée et réduite de $(x + 4)(x + 6)$ ?",
+          "competencies": ["c4.num.litteral.developper"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "$x^2 + 24$",
+              "correct": false
+            },
+            {
+              "id": "choix-dix",
+              "text": "$x^2 + 10$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$x^2 + 10x + 24$",
+              "correct": true
+            }
+          ],
+          "explanation": "x × x + x × 6 + 4 × x + 4 × 6 = x² + 6x + 4x + 24 = x² + 10x + 24. Il faut quatre produits. x² + 24 oublie 6x et 4x ; x² + 10 additionne 4 et 6 au lieu de développer."
+        },
+        {
+          "id": "ex-developper-signes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Développe et réduis (3x − 2)(x + 5).",
+          "competencies": ["c4.num.litteral.developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "(3x − 2)(x + 5) = 3x² + {} − {}",
+          "bank": ["17x", "13x", "10", "3", "7"],
+          "expected": ["13x", "10"],
+          "explanation": "3x × x + 3x × 5 − 2 × x − 2 × 5 = 3x² + 15x − 2x − 10 = 3x² + 13x − 10."
+        },
+        {
+          "id": "ex-developper-deux-moins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme développée et réduite de $(x - 3)(2x - 1)$ ?",
+          "competencies": ["c4.num.litteral.developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$2x^2 - 7x + 3$",
+              "correct": true
+            },
+            {
+              "id": "choix-moins3",
+              "text": "$2x^2 - 7x - 3$",
+              "correct": false
+            },
+            {
+              "id": "choix-moins5",
+              "text": "$2x^2 - 5x + 3$",
+              "correct": false
+            }
+          ],
+          "explanation": "2x² − x − 6x + 3 = 2x² − 7x + 3. (−3) × (−1) est positif. Et −x − 6x = −7x, pas −5x."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices et problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 28,
+      "blocks": [
+        {
+          "id": "ex-coefficient-x",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On développe et on réduit (4x + 1)(2x − 3). Quel est le coefficient de x, c'est-à-dire le nombre qui multiplie x ?",
+          "competencies": ["c4.num.litteral.developper", "c4.num.litteral.reduire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -10,
+          "tolerance": 0,
+          "explanation": "8x² − 12x + 2x − 3 = 8x² − 10x − 3. Le coefficient de x est −10."
+        },
+        {
+          "id": "ex-carre-somme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme développée de $(x + 5)^2$ ?",
+          "competencies": ["c4.num.litteral.developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-25",
+              "text": "$x^2 + 25$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$x^2 + 10x + 25$",
+              "correct": true
+            },
+            {
+              "id": "choix-5x",
+              "text": "$x^2 + 5x + 25$",
+              "correct": false
+            }
+          ],
+          "explanation": "(x + 5)² = (x + 5)(x + 5) = x² + 5x + 5x + 25 = x² + 10x + 25. Le carré d'une somme n'est pas la somme des carrés : avec x = 1, 6² = 36 et non 26. x² + 5x + 25 ne compte qu'une fois le produit 5x."
+        },
+        {
+          "id": "ex-developper-soustraire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme réduite de $x^2 - (x + 2)(x - 1)$ ?",
+          "competencies": ["c4.num.litteral.developper", "c4.num.litteral.reduire"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus",
+              "text": "$x - 2$",
+              "correct": false
+            },
+            {
+              "id": "choix-moinsmoins",
+              "text": "$-x - 2$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$-x + 2$",
+              "correct": true
+            }
+          ],
+          "explanation": "(x + 2)(x − 1) = x² − x + 2x − 2 = x² + x − 2. On garde les parenthèses avant de soustraire : x² − (x² + x − 2) = x² − x² − x + 2 = −x + 2. Sans parenthèses, on ne change que le premier signe et on trouve x − 2. On trouve −x − 2 si on oublie de changer le signe de −2."
+        },
+        {
+          "id": "ex-aire-jardin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un jardin carré de côté x mètres est agrandi : on ajoute 6 m à sa longueur et 2 m à sa largeur. Quelle est l'aire du nouveau jardin, en m² ?",
+          "competencies": ["c4.num.litteral.produire", "c4.num.litteral.developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$x^2 + 8x + 12$",
+              "correct": true
+            },
+            {
+              "id": "choix-12",
+              "text": "$x^2 + 12$",
+              "correct": false
+            },
+            {
+              "id": "choix-8",
+              "text": "$x^2 + 8x + 8$",
+              "correct": false
+            }
+          ],
+          "explanation": "Les côtés mesurent x + 6 et x + 2. (x + 6)(x + 2) = x² + 2x + 6x + 12 = x² + 8x + 12. x² + 12 oublie 2x et 6x ; x² + 8x + 8 additionne 6 et 2 au lieu de les multiplier."
+        },
+        {
+          "id": "ex-calculer-aire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un jardin carré de 10 m de côté est agrandi : on ajoute 6 m à sa longueur et 2 m à sa largeur. Calcule l'aire du nouveau jardin.",
+          "competencies": ["c4.num.litteral.substituer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 192,
+          "tolerance": 0,
+          "unit": "m²",
+          "explanation": "Pour x = 10 : 10² + 8 × 10 + 12 = 192 m². On vérifie avec les côtés : 16 × 12 = 192."
+        },
+        {
+          "id": "ex-prix-places",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un cinéma vend n places à 9 € (n est supérieur à 20) et 20 places de moins à 6 €. Quelle expression donne la recette en euros ?",
+          "competencies": ["c4.num.litteral.produire", "c4.num.litteral.reduire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins20",
+              "text": "$15n - 20$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$15n - 120$",
+              "correct": true
+            },
+            {
+              "id": "choix-plus",
+              "text": "$15n + 120$",
+              "correct": false
+            }
+          ],
+          "explanation": "9n + 6(n − 20) = 9n + 6n − 120 = 15n − 120. Le 6 multiplie aussi 20. 15n + 120 vient d'une erreur de signe : 6 × (−20) = −120."
+        },
+        {
+          "id": "ex-valeur-reduite",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Réduis d'abord l'expression 3(x + 4) − 2(x − 1), puis calcule sa valeur pour x = 86.",
+          "competencies": ["c4.num.litteral.reduire", "c4.num.litteral.substituer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 100,
+          "tolerance": 0,
+          "explanation": "3x + 12 − 2x + 2 = x + 14. Pour x = 86, on trouve 100. Réduire d'abord évite les gros calculs."
+        },
+        {
+          "id": "ex-rediger-programme",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "Voici un programme : choisir un nombre ; lui ajouter 3 ; multiplier le résultat par le nombre de départ diminué de 3 ; ajouter 9. 1) Quel résultat obtient-on avec 5 ? avec −4 ? 2) Quelle conjecture fais-tu ? 3) Démontre-la en développant une expression.",
+          "solution": "1) Avec 5 : 8 × 2 + 9 = 25. Avec −4 : (−1) × (−7) + 9 = 16. 2) Le programme semble donner le carré du nombre de départ. 3) Avec x : (x + 3)(x − 3) + 9 = x² − 3x + 3x − 9 + 9 = x². C'est vrai pour tout nombre x."
+        }
+      ]
+    }
+  ]
+}

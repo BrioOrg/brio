@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "puissances-exposant-positif",
+  "title": "Les puissances d'exposant positif",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 53,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "écrire et calculer une puissance d'exposant positif",
+            "multiplier des puissances",
+            "résoudre des problèmes avec des puissances"
+          ]
+        },
+        {
+          "id": "auto-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 7².",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 49,
+          "tolerance": 0,
+          "explanation": "7² = 7 × 7 = 49."
+        },
+        {
+          "id": "auto-cube",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 2³.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "2³ = 2 × 2 × 2 = 8. Ce n'est pas 2 × 3."
+        }
+      ]
+    },
+    {
+      "id": "definition",
+      "title": "Définir une puissance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "intro-pliage",
+          "type": "prose",
+          "text": "Plie une feuille en deux : tu obtiens 2 épaisseurs. Plie encore : 4, puis 8, puis 16… À chaque pli, on multiplie par 2. Après 5 plis : 2 × 2 × 2 × 2 × 2 = 32 épaisseurs. On écrit $2^5$."
+        },
+        {
+          "id": "def-puissance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Puissance",
+          "text": "Si n est un entier supérieur ou égal à 2, $a^n$ est le **produit** de n facteurs égaux à a. On lit « a puissance n » ou « a exposant n ». Par convention, $a^1 = a$, et $a^0 = 1$ si a n'est pas nul."
+        },
+        {
+          "id": "table-puissances",
+          "type": "table",
+          "headers": ["Puissance", "Produit", "Résultat"],
+          "rows": [
+            ["$5^3$", "5 × 5 × 5", "125"],
+            ["$10^4$", "10 × 10 × 10 × 10", "10 000"],
+            ["$(-3)^2$", "(−3) × (−3)", "9"]
+          ]
+        },
+        {
+          "id": "warning-exposant",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L'exposant n'est pas un facteur",
+          "text": "$5^3$ n'est pas 5 × 3 = 15. L'exposant dit **combien de fois** le facteur 5 est écrit : 5 × 5 × 5 = 125."
+        },
+        {
+          "id": "warning-parentheses",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Où va le signe − ?",
+          "text": "$(-3)^2 = (-3) \\times (-3) = 9$, mais $-3^2 = -(3 \\times 3) = -9$. Sans parenthèses, la puissance ne porte que sur le 3."
+        },
+        {
+          "id": "rappel-priorite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Priorité",
+          "text": "Une puissance se calcule **avant** les multiplications et les additions : $2 \\times 3^2 = 2 \\times 9 = 18$."
+        },
+        {
+          "id": "ex-calculer-puissance",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $2^6$.",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 64,
+          "tolerance": 0,
+          "explanation": "2 × 2 × 2 × 2 × 2 × 2 = 64. 2 × 6 = 12 serait une erreur : l'exposant compte les facteurs."
+        },
+        {
+          "id": "ex-ecrire-puissance",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On écrit 7 × 7 × 7 × 7 × 7 × 7 × 7 × 7 × 7 sous la forme d'une puissance de 7. Quel est l'exposant ?",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "Le facteur 7 est écrit 9 fois : c'est $7^9$."
+        },
+        {
+          "id": "ex-puissance-negatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $(-2)^3$.",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": -8,
+          "tolerance": 0,
+          "explanation": "(−2) × (−2) × (−2) = 4 × (−2) = −8. Il y a un nombre impair de facteurs négatifs."
+        },
+        {
+          "id": "ex-signe-puissance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle égalité est vraie ?",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins",
+              "text": "$-4^2 = 16$",
+              "correct": false
+            },
+            {
+              "id": "choix-vrai",
+              "text": "$(-4)^2 = 16$",
+              "correct": true
+            },
+            {
+              "id": "choix-huit",
+              "text": "$(-4)^2 = -8$",
+              "correct": false
+            }
+          ],
+          "explanation": "(−4) × (−4) = 16. Sans parenthèses, −4² = −(4 × 4) = −16. Et −8 vient de (−4) × 2, qui n'est pas une puissance."
+        },
+        {
+          "id": "ex-puissance-fraction",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $\\left(\\frac{1}{2}\\right)^3$. Donne la réponse sous forme décimale.",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.125,
+          "tolerance": 0,
+          "explanation": "1/2 × 1/2 × 1/2 = 1/8 = 0,125."
+        }
+      ]
+    },
+    {
+      "id": "multiplier",
+      "title": "Multiplier des puissances",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "calcul-meme-nombre",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Multiplier $3^2$ par $3^4$",
+          "lines": [
+            {
+              "latex": "3^2 \\times 3^4"
+            },
+            {
+              "latex": "(3 \\times 3) \\times (3 \\times 3 \\times 3 \\times 3)",
+              "note": "2 facteurs, puis 4"
+            },
+            {
+              "latex": "3^6",
+              "note": "6 facteurs en tout"
+            }
+          ]
+        },
+        {
+          "id": "prop-meme-nombre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Puissances d'un même nombre",
+          "text": "Pour multiplier des puissances d'un **même nombre**, on **additionne** les exposants : $a^n \\times a^p = a^{n+p}$. Ici, a est un nombre non nul, n et p sont des entiers naturels."
+        },
+        {
+          "id": "calcul-meme-exposant",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Multiplier $2^3$ par $5^3$",
+          "lines": [
+            {
+              "latex": "2^3 \\times 5^3"
+            },
+            {
+              "latex": "(2 \\times 5) \\times (2 \\times 5) \\times (2 \\times 5)",
+              "note": "on groupe par deux"
+            },
+            {
+              "latex": "10^3",
+              "note": "3 facteurs égaux à 10"
+            }
+          ]
+        },
+        {
+          "id": "prop-meme-exposant",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Puissances de même exposant",
+          "text": "Pour multiplier des puissances de **même exposant**, on multiplie les nombres et on garde l'exposant : $a^n \\times b^n = (a \\times b)^n$. Ici, a et b sont des nombres non nuls et n est un entier naturel."
+        },
+        {
+          "id": "warning-regles",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Erreurs fréquentes",
+          "text": "On **n'additionne pas** les exposants dans une somme : $2^3 + 2^2 = 8 + 4 = 12$, et non $2^5 = 32$. Et dans $3^2 \\times 3^4$, le nombre 3 ne change pas : ce n'est pas $9^6$. On ne multiplie pas non plus les exposants : ce n'est pas $3^8$. Quand l'exposant est le même, on multiplie les nombres et on garde l'exposant : $2^3 \\times 5^3$ n'est ni $7^3$, ni $10^6$."
+        },
+        {
+          "id": "ex-additionner-exposants",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "$5^4 \\times 5^7 = 5^n$. Quelle est la valeur de n ?",
+          "competencies": ["c4.num.puissances.multiplier-puissances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 11,
+          "tolerance": 0,
+          "explanation": "Il y a 4 facteurs, puis 7 : en tout 4 + 7 = 11. En multipliant les exposants, on trouverait 28 : c'est faux."
+        },
+        {
+          "id": "ex-meme-exposant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "$4^5 \\times 25^5$ est égal à :",
+          "competencies": ["c4.num.puissances.multiplier-puissances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dix",
+              "text": "$100^{10}$",
+              "correct": false
+            },
+            {
+              "id": "choix-cent",
+              "text": "$100^5$",
+              "correct": true
+            },
+            {
+              "id": "choix-somme",
+              "text": "$29^5$",
+              "correct": false
+            }
+          ],
+          "explanation": "L'exposant est le même : on multiplie les nombres et on garde l'exposant, donc (4 × 25)⁵ = 100⁵. On n'additionne ni les exposants, ni les nombres."
+        },
+        {
+          "id": "ex-exposant-manquant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "$6^n \\times 6 = 6^8$. Quelle est la valeur de n ?",
+          "competencies": ["c4.num.puissances.multiplier-puissances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "6 est égal à 6¹. Donc n + 1 = 8 et n = 7."
+        },
+        {
+          "id": "ex-calcul-astucieux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule astucieusement $5^3 \\times 20^3$.",
+          "competencies": ["c4.num.puissances.multiplier-puissances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 1000000,
+          "tolerance": 0,
+          "explanation": "L'exposant est le même : (5 × 20)³ = 100³ = 1 000 000."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices et problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-priorite-puissance",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $5 + 2 \\times 4^2$.",
+          "competencies": ["c4.num.puissances.definir-exposant-positif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 37,
+          "tolerance": 0,
+          "explanation": "La puissance d'abord : 4² = 16. Puis 2 × 16 = 32 et 5 + 32 = 37. En calculant (2 × 4)², on trouverait 69."
+        },
+        {
+          "id": "ex-bacteries",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une bactérie se divise en deux toutes les 20 minutes. Au départ, il y en a une seule. Combien y en a-t-il au bout de 2 heures ?",
+          "competencies": ["c4.num.puissances.resoudre-problemes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 64,
+          "tolerance": 0,
+          "explanation": "2 heures font 120 minutes, soit 6 fois 20 minutes. Il y a donc 2⁶ = 64 bactéries. 2 × 6 = 12 serait faux : le nombre **double** à chaque fois."
+        },
+        {
+          "id": "ex-message",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Lundi, Inès envoie une recette à 3 personnes. Chaque jour suivant, chaque personne qui vient de la recevoir l'envoie à 3 nouvelles personnes. Combien de personnes la reçoivent **le jeudi** ?",
+          "competencies": ["c4.num.puissances.resoudre-problemes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 81,
+          "tolerance": 0,
+          "explanation": "Lundi : 3. Mardi : 3² = 9. Mercredi : 3³ = 27. Jeudi : 3⁴ = 81 personnes."
+        },
+        {
+          "id": "ex-code",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un code est formé de 4 chiffres, chacun compris entre 0 et 9. Un même chiffre peut être utilisé plusieurs fois. Combien de codes différents existe-t-il ?",
+          "competencies": ["c4.num.puissances.resoudre-problemes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 10000,
+          "tolerance": 0,
+          "explanation": "Il y a 10 choix pour chacun des 4 chiffres : 10 × 10 × 10 × 10 = 10⁴ = 10 000 codes."
+        },
+        {
+          "id": "ex-volume-triple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L'arête d'un cube est multipliée par 3. Par combien son volume est-il multiplié ?",
+          "competencies": ["c4.num.puissances.resoudre-problemes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-trois",
+              "text": "Par $3^3 = 27$",
+              "correct": true
+            },
+            {
+              "id": "choix-neuf",
+              "text": "Par $3^2 = 9$",
+              "correct": false
+            },
+            {
+              "id": "choix-simple",
+              "text": "Par 3",
+              "correct": false
+            }
+          ],
+          "explanation": "Le volume est le produit de trois arêtes. Chacune est multipliée par 3 : le volume est multiplié par 3 × 3 × 3 = 27. L'aire d'une face est multipliée par 9."
+        },
+        {
+          "id": "ex-memoire-puissance",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La mémoire d'une clé contient $2^5$ dossiers de $2^3$ photos chacun. Combien de photos contient-elle ?",
+          "competencies": [
+            "c4.num.puissances.multiplier-puissances",
+            "c4.num.puissances.resoudre-problemes"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 256,
+          "tolerance": 0,
+          "explanation": "$2^5 \\times 2^3 = 2^8 = 256$ photos. On additionne les exposants. En les multipliant, on trouverait $2^{15}$, soit 32 768."
+        },
+        {
+          "id": "ex-aire-carres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un grand carré de $4^2$ cm de côté est agrandi : son côté est multiplié par $4$. Le nouveau côté mesure $4^n$ cm. Quelle est la valeur de n ?",
+          "competencies": [
+            "c4.num.puissances.multiplier-puissances",
+            "c4.num.puissances.definir-exposant-positif"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 3,
+          "tolerance": 0,
+          "explanation": "$4^2 \\times 4 = 4^2 \\times 4^1 = 4^3$. Un facteur 4 seul a pour exposant 1, pas 0."
+        },
+        {
+          "id": "ex-rediger-echiquier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "On pose 1 grain de riz sur la première case d'un échiquier, 2 sur la deuxième, 4 sur la troisième, et ainsi de suite en doublant. 1) Combien de grains y a-t-il sur la 8e case ? 2) Écris le nombre de grains de la 20e case sous forme d'une puissance. 3) Combien de fois plus de grains y a-t-il sur la 20e case que sur la 10e ?",
+          "solution": "1) La 1re case porte 1 grain, la 2e en porte 2, la 3e en porte 2². La 8e en porte donc 2⁷ = 128. 2) Sur la 20e case, il y a 2¹⁹ grains. 3) La 10e case porte 2⁹ grains. Comme 2⁹ × 2¹⁰ = 2¹⁹, il y en a 2¹⁰ = 1 024 fois plus."
+        }
+      ]
+    }
+  ]
+}

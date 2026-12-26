@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "id": "evolutions-ratios",
+  "title": "Pourcentages d'évolution et ratios",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 73,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "calculer une quatrième proportionnelle ;",
+            "traiter une hausse ou une baisse avec un coefficient multiplicateur ;",
+            "partager une quantité selon un ratio."
+          ]
+        },
+        {
+          "id": "auto-dix-pourcent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 10 % de 340.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 34,
+          "tolerance": 0,
+          "explanation": "10 % revient à diviser par 10 : 340 ÷ 10 = 34."
+        },
+        {
+          "id": "auto-quart",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 25 % de 60.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 15,
+          "tolerance": 0,
+          "explanation": "25 % est un quart : 60 ÷ 4 = 15."
+        }
+      ]
+    },
+    {
+      "id": "quatrieme",
+      "title": "La quatrième proportionnelle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "intro-recette",
+          "type": "prose",
+          "text": "Une recette pour 6 personnes demande 450 g de farine. Pour 10 personnes, la quantité est proportionnelle : connaissant trois nombres, on cherche le quatrième."
+        },
+        {
+          "id": "table-farine",
+          "type": "table",
+          "headers": ["Nombre de personnes", "6", "10"],
+          "rows": [["Farine (g)", "450", "?"]]
+        },
+        {
+          "id": "def-produit-croix",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Égalité des produits en croix",
+          "text": "Dans un tableau de proportionnalité, avec $a$, $b$, $c$ et $d$ non nuls, $\\dfrac{a}{b} = \\dfrac{c}{d}$ équivaut à $a \\times d = b \\times c$. Donc $d = \\dfrac{b \\times c}{a}$."
+        },
+        {
+          "id": "calcul-farine",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Farine pour 10 personnes",
+          "lines": [
+            {
+              "latex": "\\dfrac{10 \\times 450}{6}"
+            },
+            {
+              "latex": "= \\dfrac{4\\,500}{6}",
+              "note": "on multiplie en croix"
+            },
+            {
+              "latex": "= 750",
+              "note": "on divise par le troisième nombre"
+            }
+          ],
+          "conclusion": "Il faut 750 g de farine. Autre méthode : 450 ÷ 6 = 75 g par personne, puis 75 × 10 = 750 g."
+        },
+        {
+          "id": "warning-proportionnel",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Est-ce vraiment proportionnel ?",
+          "text": "L'âge et la taille ne sont pas proportionnels : à 20 ans, on ne mesure pas le double de sa taille à 10 ans. Un prix qui comprend une partie fixe, comme un abonnement, n'est pas proportionnel à la quantité. Vérifie que la situation est proportionnelle **avant** de faire un produit en croix."
+        },
+        {
+          "id": "ex-quatrieme-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "5 kg de pommes coutent 13 €. Combien coutent 8 kg de ces pommes ?",
+          "competencies": ["c4.ogd.proportionnalite.quatrieme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 20.8,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "Le prix est proportionnel à la masse : 8 × 13 ÷ 5 = 20,80 €."
+        },
+        {
+          "id": "ex-quatrieme-carte",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur une carte, 4 cm représentent 10 km. Deux villes sont distantes de 35 km. Quelle distance les sépare sur la carte ?",
+          "competencies": ["c4.ogd.proportionnalite.quatrieme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 14,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Les distances sont proportionnelles : 35 × 4 ÷ 10 = 14 cm."
+        },
+        {
+          "id": "ex-quatrieme-pompe",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pompe remplit 270 litres en 18 minutes, avec un débit constant. Combien de minutes lui faut-il pour remplir 1 200 litres ?",
+          "competencies": ["c4.ogd.proportionnalite.quatrieme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 80,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "Le temps est proportionnel au volume : 1 200 × 18 ÷ 270 = 80 minutes. On contrôle : 270 ÷ 18 = 15 litres par minute et 1 200 ÷ 15 = 80."
+        },
+        {
+          "id": "ex-pas-proportionnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle situation peut-on calculer une quatrième proportionnelle ?",
+          "competencies": ["c4.ogd.proportionnalite.quatrieme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-taxi",
+              "text": "Un taxi demande 3 € de prise en charge, puis 2 € par kilomètre : prix et distance",
+              "correct": false
+            },
+            {
+              "id": "choix-essence",
+              "text": "L'essence coute 1,80 € le litre : prix et volume acheté",
+              "correct": true
+            },
+            {
+              "id": "choix-carre",
+              "text": "Un carré : aire et longueur du côté",
+              "correct": false
+            }
+          ],
+          "explanation": "Si on achète deux fois plus d'essence, on paie deux fois plus. Pour le taxi, la prise en charge fixe empêche la proportionnalité. Pour un carré, doubler le côté multiplie l'aire par 4."
+        }
+      ]
+    },
+    {
+      "id": "evolutions",
+      "title": "Augmenter ou diminuer d'un pourcentage",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "intro-evolution",
+          "type": "prose",
+          "text": "Un article à 60 € augmente de 15 %. On garde 100 % du prix et on ajoute 15 % : le nouveau prix représente 115 % de l'ancien. Une seule multiplication suffit."
+        },
+        {
+          "id": "def-coefficient",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Coefficient multiplicateur",
+          "text": "**Augmenter** une valeur de $t$ %, c'est la multiplier par $1 + \\dfrac{t}{100}$. La **diminuer** de $t$ %, c'est la multiplier par $1 - \\dfrac{t}{100}$."
+        },
+        {
+          "id": "table-coefficients",
+          "type": "table",
+          "headers": ["Évolution", "+ 15 %", "+ 4 %", "− 20 %", "− 7 %"],
+          "rows": [["On multiplie par", "1,15", "1,04", "0,80", "0,93"]]
+        },
+        {
+          "id": "calcul-hausse",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "60 € augmentés de 15 %",
+          "lines": [
+            {
+              "latex": "60 \\times 1{,}15"
+            },
+            {
+              "latex": "= 69",
+              "note": "le nouveau prix"
+            }
+          ],
+          "conclusion": "L'article coute 69 €."
+        },
+        {
+          "id": "methode-taux",
+          "type": "steps",
+          "title": "Trouver un pourcentage d'évolution",
+          "steps": [
+            {
+              "text": "Diviser la valeur finale par la valeur **de départ** : on obtient le coefficient multiplicateur."
+            },
+            {
+              "text": "Le comparer à 1 : plus grand que 1, c'est une hausse ; plus petit que 1, c'est une baisse."
+            },
+            {
+              "text": "Écrire l'écart avec 1 en pourcentage. Par exemple, 0,88 = 1 − 0,12 : c'est une baisse de 12 %."
+            }
+          ]
+        },
+        {
+          "id": "exemple-valeur-depart",
+          "type": "callout",
+          "variant": "example",
+          "title": "Retrouver la valeur de départ",
+          "text": "Après une hausse de 5 %, un loyer vaut 630 €. On a multiplié par 1,05. Pour revenir en arrière, on **divise** : 630 ÷ 1,05 = 600 €."
+        },
+        {
+          "id": "warning-aller-retour",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les pourcentages ne s'ajoutent pas",
+          "text": "Une hausse de 10 % puis une baisse de 10 % ne s'annulent pas : 1,10 × 0,90 = 0,99. On a perdu 1 %. Les deux pourcentages ne portent pas sur la même valeur. Quand il y a plusieurs évolutions, on **multiplie** les coefficients."
+        },
+        {
+          "id": "ex-coefficient-baisse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Diminuer un prix de 35 % revient à le multiplier par :",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-035",
+              "text": "0,35",
+              "correct": false
+            },
+            {
+              "id": "choix-135",
+              "text": "1,35",
+              "correct": false
+            },
+            {
+              "id": "choix-065",
+              "text": "0,65",
+              "correct": true
+            }
+          ],
+          "explanation": "Il reste 100 % − 35 % = 65 % du prix, donc on multiplie par 0,65. Multiplier par 0,35 donne le montant de la remise, et par 1,35 une hausse."
+        },
+        {
+          "id": "ex-calculer-hausse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un abonnement coute 48 € par an. Il augmente de 12,5 %. Quel est le nouveau prix ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 54,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "48 × 1,125 = 54 €. La hausse est de 6 €."
+        },
+        {
+          "id": "ex-trouver-taux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un village passe de 1 250 à 1 400 habitants. Quel est le pourcentage d'augmentation ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "1 400 ÷ 1 250 = 1,12 = 1 + 0,12. C'est une hausse de 12 %. On divise par la valeur de départ, pas par la valeur finale."
+        },
+        {
+          "id": "ex-prix-avant-solde",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Après une remise de 30 %, un manteau coute 84 €. Quel était son prix avant la remise ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 120,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "On a multiplié le prix de départ par 0,70. On divise : 84 ÷ 0,70 = 120 €. Ajouter 30 % à 84 € donnerait 109,20 €, ce qui est faux : les 30 % portent sur l'ancien prix."
+        }
+      ]
+    },
+    {
+      "id": "ratios",
+      "title": "Partager selon un ratio",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "def-ratio",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ratio",
+          "text": "Deux nombres $a$ et $b$ sont dans le **ratio** $2 : 3$ si $\\dfrac{a}{2} = \\dfrac{b}{3}$. Trois nombres $a$, $b$ et $c$ sont dans le ratio $2 : 3 : 7$ si $\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{7}$."
+        },
+        {
+          "id": "methode-partage",
+          "type": "steps",
+          "title": "Partager une quantité selon un ratio",
+          "steps": [
+            {
+              "text": "Additionner les nombres du ratio : on obtient le nombre total de parts."
+            },
+            {
+              "text": "Diviser la quantité par ce nombre : on obtient la valeur d'**une** part."
+            },
+            {
+              "text": "Multiplier par chaque nombre du ratio."
+            },
+            {
+              "text": "Vérifier que la somme redonne la quantité totale."
+            },
+            {
+              "text": "Si on connait déjà la quantité d'un des nombres du ratio, la diviser par ce nombre pour trouver une part."
+            }
+          ]
+        },
+        {
+          "id": "exemple-ratio",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "On partage 70 billes entre Lou et Max dans le ratio 2 : 3. Il y a 2 + 3 = 5 parts, donc une part vaut 70 ÷ 5 = 14 billes. Lou reçoit 2 × 14 = 28 billes et Max 3 × 14 = 42 billes. Vérification : 28 + 42 = 70."
+        },
+        {
+          "id": "warning-ratio-fraction",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ratio 2 : 3 ne veut pas dire deux tiers du total",
+          "text": "Dans le ratio 2 : 3, Lou reçoit 2 parts sur **5**, soit 2/5 du total. Elle a les 2/3 de ce que Max reçoit, pas les 2/3 de toutes les billes."
+        },
+        {
+          "id": "tip-ratios-egaux",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des ratios égaux",
+          "text": "Un ratio ne change pas si on **multiplie** ses nombres par un même nombre : 2 : 3 et 8 : 12 sont le même ratio. Si on **ajoute** le même nombre, il change. L'ordre compte aussi : 2 : 3 n'est pas 3 : 2."
+        },
+        {
+          "id": "ex-partage-deux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On mélange du sirop et de l'eau dans le ratio 1 : 7 pour obtenir 2 000 mL de boisson. Combien de millilitres de sirop faut-il ?",
+          "competencies": ["c4.ogd.proportionnalite.ratio"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "answer": 250,
+          "tolerance": 0,
+          "unit": "mL",
+          "explanation": "Il y a 1 + 7 = 8 parts. 2 000 ÷ 8 = 250 mL pour une part : c'est le sirop. On divise par 8, pas par 7."
+        },
+        {
+          "id": "ex-partage-trois",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Trois associés se partagent 5 400 € dans le ratio 2 : 3 : 4. Combien reçoit celui qui a la plus grande part ?",
+          "competencies": ["c4.ogd.proportionnalite.ratio"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2400,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "Il y a 2 + 3 + 4 = 9 parts. Une part vaut 5 400 ÷ 9 = 600 €. La plus grande part est 4 × 600 = 2 400 €."
+        },
+        {
+          "id": "ex-ratio-une-part-connue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans une classe, les filles et les garçons sont dans le ratio 4 : 3. Il y a 16 filles. Combien y a-t-il d'élèves en tout ?",
+          "competencies": ["c4.ogd.proportionnalite.ratio"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 28,
+          "tolerance": 0,
+          "explanation": "16 filles pour 4 parts : une part vaut 4 élèves. Il y a 3 × 4 = 12 garçons, donc 28 élèves en tout."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-deux-hausses",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un prix augmente de 20 %, puis de 10 %. Quelle est l'augmentation globale ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-30",
+              "text": "30 %",
+              "correct": false
+            },
+            {
+              "id": "choix-32",
+              "text": "32 %",
+              "correct": true
+            },
+            {
+              "id": "choix-200",
+              "text": "200 %",
+              "correct": false
+            }
+          ],
+          "explanation": "1,20 × 1,10 = 1,32 : c'est une hausse de 32 %. La seconde hausse porte sur un prix déjà augmenté, donc les pourcentages ne s'ajoutent pas et ne se multiplient pas."
+        },
+        {
+          "id": "ex-double-remise",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un vélo à 250 € est soldé à − 20 %, puis bénéficie d'une remise supplémentaire de 10 %. Quel est le prix final ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 180,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "250 × 0,80 = 200 €, puis 200 × 0,90 = 180 €. Une remise unique de 30 % donnerait 175 €."
+        },
+        {
+          "id": "ex-ecran",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un écran a une largeur et une hauteur dans le ratio 16 : 9. Il mesure 80 cm de large. Quelle est sa hauteur ?",
+          "competencies": ["c4.ogd.proportionnalite.ratio", "c4.ogd.proportionnalite.quatrieme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 45,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Une part vaut 80 ÷ 16 = 5 cm. La hauteur est 9 × 5 = 45 cm."
+        },
+        {
+          "id": "ex-taux-baisse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un lac contenait 640 millions de litres. Il n'en contient plus que 544 millions. Quel est le pourcentage de baisse ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "544 ÷ 640 = 0,85 = 1 − 0,15. C'est une baisse de 15 %."
+        },
+        {
+          "id": "ex-ratio-egal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mélange a le même gout qu'un mélange de sirop et d'eau dans le ratio 2 : 5 ?",
+          "competencies": ["c4.ogd.proportionnalite.ratio"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-triple",
+              "text": "6 cL de sirop et 15 cL d'eau",
+              "correct": true
+            },
+            {
+              "id": "choix-ajout",
+              "text": "4 cL de sirop et 7 cL d'eau",
+              "correct": false
+            },
+            {
+              "id": "choix-inverse",
+              "text": "5 cL de sirop et 2 cL d'eau",
+              "correct": false
+            }
+          ],
+          "explanation": "6 ÷ 2 = 3 et 15 ÷ 5 = 3 : le ratio est le même. Ajouter 2 cL aux deux quantités change le gout, et inverser les quantités aussi."
+        },
+        {
+          "id": "ex-tva",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un ordinateur coute 756 € avec une taxe de 20 % comprise. Quel est son prix sans la taxe ?",
+          "competencies": ["c4.ogd.proportionnalite.pourcentages"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 630,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "Le prix avec la taxe est le prix sans la taxe multiplié par 1,20. 756 ÷ 1,20 = 630 €. Enlever 20 % de 756 € donnerait 604,80 €, ce qui est faux."
+        },
+        {
+          "id": "ex-rediger-beton",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Pour fabriquer du béton, on mélange du ciment, du sable et du gravier dans le ratio 2 : 5 : 7 (en masse). 1) Quelle masse de chaque produit faut-il pour obtenir 420 kg de mélange sec ? 2) Le sac de 30 kg de ciment coute 8 €. Son prix augmente de 15 %. Combien coutera le ciment nécessaire ?",
+          "solution": "1) Il y a 2 + 5 + 7 = 14 parts et 420 ÷ 14 = 30 kg par part. Il faut 60 kg de ciment, 150 kg de sable et 210 kg de gravier. Vérification : 60 + 150 + 210 = 420. 2) Il faut 2 sacs. Un sac coutera 8 × 1,15 = 9,20 €, donc les deux couteront 18,40 €."
+        }
+      ]
+    }
+  ]
+}

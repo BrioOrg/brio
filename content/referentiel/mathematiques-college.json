@@ -838,14 +838,17 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.num.relatifs.additionner-soustraire"
+      ]
     },
     {
       "code": "c4.num.relatifs.multiplication-division",
       "intitule": "Multiplier et diviser des nombres relatifs en appliquant la règle des signes",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -857,7 +860,6 @@
       "intitule": "Calculer une expression avec enchaînement d'opérations en respectant les priorités opératoires",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -869,7 +871,6 @@
       "intitule": "Pratiquer le calcul mental et estimer un ordre de grandeur sur les nombres rationnels",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -881,7 +882,6 @@
       "intitule": "Utiliser la calculatrice ou un tableur pour effectuer, vérifier ou automatiser un calcul",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -897,7 +897,11 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.num.fractions.simplifier-ecriture"
+      ]
     },
     {
       "code": "c4.num.fractions.comparer",
@@ -908,7 +912,11 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.num.fractions.comparer-fractions"
+      ]
     },
     {
       "code": "c4.num.fractions.addition-soustraction",
@@ -919,14 +927,17 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.num.fractions.additionner-soustraire"
+      ]
     },
     {
       "code": "c4.num.fractions.multiplication-division",
       "intitule": "Multiplier et diviser des nombres en écriture fractionnaire",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -949,7 +960,6 @@
       "intitule": "Utiliser les puissances d'exposant entier, positif ou négatif, d'un nombre",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -961,7 +971,6 @@
       "intitule": "Utiliser les puissances de 10 d'exposant entier",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -973,7 +982,6 @@
       "intitule": "Utiliser la notation scientifique pour écrire, comparer et calculer avec de très grands ou très petits nombres",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -985,7 +993,6 @@
       "intitule": "Utiliser la racine carrée d'un nombre positif, notamment pour calculer une longueur",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1001,7 +1008,9 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": []
     },
     {
       "code": "c4.num.arithmetique.decomposition",
@@ -1019,7 +1028,6 @@
       "intitule": "Produire une expression littérale pour traduire une situation ou un programme de calcul",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1031,7 +1039,6 @@
       "intitule": "Substituer une valeur numérique à une lettre pour calculer la valeur d'une expression",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1043,7 +1050,6 @@
       "intitule": "Réduire une expression littérale",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1055,7 +1061,6 @@
       "intitule": "Développer une expression à l'aide de la distributivité, simple puis double",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1093,14 +1098,17 @@
       ],
       "domaine": "nombres-et-calculs",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Nombres et calculs ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.num.litteral.tester-egalite"
+      ]
     },
     {
       "code": "c4.num.equations.premier-degre",
       "intitule": "Résoudre algébriquement une équation du premier degré",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1123,7 +1131,6 @@
       "intitule": "Mettre un problème en équation et le résoudre",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "nombres-et-calculs",
@@ -1135,7 +1142,6 @@
       "intitule": "Reconnaître une situation de proportionnalité ou de non-proportionnalité (tableau, graphique, énoncé)",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1151,14 +1157,17 @@
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Organisation et gestion de données, fonctions ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.ogd.proportionnalite.utiliser-coefficient"
+      ]
     },
     {
       "code": "c4.ogd.proportionnalite.quatrieme",
       "intitule": "Calculer une quatrième proportionnelle",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1170,7 +1179,6 @@
       "intitule": "Utiliser un pourcentage : appliquer un taux, déterminer un taux, traiter une augmentation ou une diminution simple",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1186,14 +1194,17 @@
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Organisation et gestion de données, fonctions ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.ogd.proportionnalite.utiliser-coefficient"
+      ]
     },
     {
       "code": "c4.ogd.proportionnalite.ratio",
       "intitule": "Utiliser la notion de ratio pour partager une quantité",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1205,7 +1216,6 @@
       "intitule": "Caractériser graphiquement la proportionnalité par une droite passant par l'origine",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1217,7 +1227,6 @@
       "intitule": "Recueillir, organiser et représenter des données sous forme de tableaux et de diagrammes",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1229,7 +1238,6 @@
       "intitule": "Lire, interpréter et commenter des représentations de données en exerçant son esprit critique",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1245,14 +1253,17 @@
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Organisation et gestion de données, fonctions ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.ogd.statistiques.calculer-effectifs-frequences"
+      ]
     },
     {
       "code": "c4.ogd.statistiques.moyenne",
       "intitule": "Calculer et interpréter une moyenne, y compris pondérée",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1264,7 +1275,6 @@
       "intitule": "Déterminer et interpréter la médiane d'une série de données",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1276,7 +1286,6 @@
       "intitule": "Déterminer et interpréter l'étendue d'une série de données",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1292,14 +1301,18 @@
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Organisation et gestion de données, fonctions ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.ogd.probabilites.utiliser-vocabulaire",
+        "c4.ogd.probabilites.decrire-evenements"
+      ]
     },
     {
       "code": "c4.ogd.probabilites.proprietes",
       "intitule": "Utiliser les propriétés élémentaires des probabilités : valeurs entre 0 et 1, somme, événement contraire",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1311,7 +1324,6 @@
       "intitule": "Calculer des probabilités dans des situations simples d'équiprobabilité",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1323,7 +1335,6 @@
       "intitule": "Faire le lien entre fréquence observée et probabilité",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
@@ -1383,14 +1394,19 @@
       ],
       "domaine": "grandeurs-et-mesures",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Grandeurs et mesures ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.gm.aires.calculer-disque",
+        "c4.gm.aires.calculer-triangle",
+        "c4.gm.aires.calculer-parallelogramme"
+      ]
     },
     {
       "code": "c4.gm.aires-perimetres.composees",
       "intitule": "Calculer le périmètre ou l'aire d'une figure composée par décomposition en figures usuelles",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "grandeurs-et-mesures",
@@ -1406,14 +1422,18 @@
       ],
       "domaine": "grandeurs-et-mesures",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Grandeurs et mesures ; attendus de fin d'année de 5e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.gm.volumes.calculer-pave-prisme",
+        "c4.gm.volumes.calculer-cylindre"
+      ]
     },
     {
       "code": "c4.gm.volumes.pyramide-cone",
       "intitule": "Calculer le volume d'une pyramide ou d'un cône",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "grandeurs-et-mesures",
@@ -1436,7 +1456,6 @@
       "intitule": "Convertir des unités de longueur, d'aire, de volume et de contenance",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "grandeurs-et-mesures",
@@ -1448,7 +1467,6 @@
       "intitule": "Calculer et utiliser une vitesse moyenne et d'autres grandeurs quotients",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "grandeurs-et-mesures",
@@ -1501,7 +1519,12 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.geo.angles.reconnaitre-alternes-correspondants",
+        "c4.geo.angles.caracteriser-parallelisme"
+      ]
     },
     {
       "code": "c4.geo.triangles.inegalite",
@@ -1540,14 +1563,15 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": []
     },
     {
       "code": "c4.geo.triangles.semblables",
       "intitule": "Reconnaître des triangles semblables et utiliser la proportionnalité des longueurs",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1563,7 +1587,12 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.geo.triangles.utiliser-mediatrices",
+        "c4.geo.triangles.tracer-hauteurs"
+      ]
     },
     {
       "code": "c4.geo.parallelogramme.proprietes",
@@ -1590,7 +1619,11 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.geo.parallelogrammes.caracteriser-particuliers"
+      ]
     },
     {
       "code": "c4.geo.transformations.symetrie-centrale",
@@ -1613,7 +1646,6 @@
       "intitule": "Comprendre l'effet d'une translation et construire l'image d'une figure",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1625,7 +1657,6 @@
       "intitule": "Comprendre l'effet d'une rotation et construire l'image d'une figure dans des cas simples",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1648,7 +1679,6 @@
       "intitule": "Utiliser les propriétés de conservation des transformations du plan pour raisonner sur une figure",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1664,14 +1694,17 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.geo.pythagore.calculer-longueur"
+      ]
     },
     {
       "code": "c4.geo.pythagore.calculer",
       "intitule": "Calculer une longueur dans un triangle rectangle à l'aide du théorème de Pythagore",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1683,7 +1716,6 @@
       "intitule": "Utiliser la réciproque du théorème de Pythagore pour prouver qu'un triangle est rectangle ou ne l'est pas",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1754,14 +1786,17 @@
       ],
       "domaine": "espace-et-geometrie",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Espace et géométrie ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": [
+        "c4.geo.reperage.lire-placer-coordonnees"
+      ]
     },
     {
       "code": "c4.geo.reperage.espace",
       "intitule": "Se repérer sur un pavé droit ou sur une sphère (parallèles, méridiens, latitude, longitude)",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1773,7 +1808,6 @@
       "intitule": "Représenter des solides et des situations spatiales : perspective cavalière, patrons, vues",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "espace-et-geometrie",
@@ -1796,7 +1830,6 @@
       "intitule": "Écrire et mettre au point un programme dans un environnement de programmation par blocs",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "algorithmique-et-programmation",
@@ -1808,7 +1841,6 @@
       "intitule": "Écrire un programme dont le déroulement dépend d'événements",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "algorithmique-et-programmation",
@@ -1820,7 +1852,6 @@
       "intitule": "Utiliser des variables dans un programme",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "algorithmique-et-programmation",
@@ -1832,7 +1863,6 @@
       "intitule": "Utiliser des boucles et des instructions conditionnelles dans un programme",
       "cycle": 4,
       "niveaux": [
-        "4e",
         "3e"
       ],
       "domaine": "algorithmique-et-programmation",
@@ -1859,7 +1889,9 @@
       ],
       "domaine": "algorithmique-et-programmation",
       "referenceOfficielle": "BOEN n°31 du 30/07/2020, programme du cycle 4, Algorithmique et programmation ; attendus de fin d'année de 5e et 4e (2019)",
-      "programme": "cycle4-2020"
+      "programme": "cycle4-2020",
+      "deprecatedSince": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026",
+      "remplacePar": []
     },
     {
       "code": "c3.num.decimaux.connaitre-valeur-chiffres",
@@ -2746,11 +2778,12 @@
       "intitule": "Produire une formule (double, triple, carré, successeur, prédécesseur, aire, périmètre) pour traduire une situation",
       "cycle": 4,
       "niveaux": [
-        "5e"
+        "5e",
+        "4e"
       ],
       "domaine": "nombres-et-calculs",
       "programme": "cycle4-2026",
-      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique"
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique ; Quatrième, Calcul littéral et algébrique"
     },
     {
       "code": "c4.num.litteral.substituer-valeur",
@@ -2790,11 +2823,12 @@
       "intitule": "Utiliser k(a + b) = ka + kb et k(a − b) = ka − kb pour développer ou factoriser une expression littérale",
       "cycle": 4,
       "niveaux": [
-        "5e"
+        "5e",
+        "4e"
       ],
       "domaine": "nombres-et-calculs",
       "programme": "cycle4-2026",
-      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique"
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique ; Quatrième, Calcul littéral et algébrique"
     },
     {
       "code": "c4.num.litteral.reduire-expression",
@@ -2812,11 +2846,12 @@
       "intitule": "Démontrer une propriété générale par le calcul littéral, ou prouver qu'une affirmation est fausse par un contre-exemple",
       "cycle": 4,
       "niveaux": [
-        "5e"
+        "5e",
+        "4e"
       ],
       "domaine": "nombres-et-calculs",
       "programme": "cycle4-2026",
-      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique"
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Cinquième, Calcul littéral et algébrique ; Quatrième, Calcul littéral et algébrique"
     },
     {
       "code": "c4.num.equations.modeliser-probleme",
@@ -3197,11 +3232,12 @@
       "intitule": "Utiliser, calculer et appliquer des proportions et des pourcentages",
       "cycle": 4,
       "niveaux": [
-        "5e"
+        "5e",
+        "4e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "programme": "cycle4-2026",
-      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Cinquième, Proportionnalité"
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Cinquième, Proportionnalité ; Quatrième, Proportionnalité"
     },
     {
       "code": "c4.ogd.proportionnalite.representer-graphique",
@@ -3241,11 +3277,12 @@
       "intitule": "Produire une formule simple qui représente la dépendance entre deux grandeurs",
       "cycle": 4,
       "niveaux": [
-        "5e"
+        "5e",
+        "4e"
       ],
       "domaine": "organisation-et-gestion-de-donnees-fonctions",
       "programme": "cycle4-2026",
-      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Cinquième, Fonctions"
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Cinquième, Fonctions ; Quatrième, Fonctions"
     },
     {
       "code": "c4.algo.programmes.sequencer-instructions",
@@ -3290,6 +3327,589 @@
       "domaine": "algorithmique-et-programmation",
       "programme": "cycle4-2026",
       "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, La pensée informatique, Cinquième"
+    },
+    {
+      "code": "c4.num.relatifs.multiplier-nombres",
+      "intitule": "Multiplier des nombres relatifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Opérations sur les nombres relatifs"
+    },
+    {
+      "code": "c4.num.relatifs.diviser-nombres",
+      "intitule": "Diviser deux nombres relatifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Opérations sur les nombres relatifs"
+    },
+    {
+      "code": "c4.num.relatifs.enchainer-operations",
+      "intitule": "Calculer un enchainement d'opérations avec des nombres relatifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Opérations sur les nombres relatifs"
+    },
+    {
+      "code": "c4.num.relatifs.nommer-enchainement",
+      "intitule": "Passer d'un enchainement d'opérations à un programme de calcul, et inversement, avec le vocabulaire (somme, différence, produit, quotient)",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Opérations sur les nombres relatifs"
+    },
+    {
+      "code": "c4.num.fractions.simplifier-ecriture",
+      "intitule": "Simplifier une fraction",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.definir-rationnel",
+      "intitule": "Définir un nombre rationnel comme quotient de deux entiers relatifs et exprimer son opposé",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.multiplier-rationnels",
+      "intitule": "Calculer le produit de nombres rationnels",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.prendre-fraction",
+      "intitule": "Calculer et représenter la fraction d'une fraction, d'un nombre ou d'une quantité",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.determiner-inverse",
+      "intitule": "Définir l'inverse d'un nombre, connaitre sa notation et déterminer l'inverse d'une fraction",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.diviser-rationnels",
+      "intitule": "Diviser des fractions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.enchainer-operations",
+      "intitule": "Calculer une expression comportant plusieurs opérations avec des fractions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.fractions.resoudre-quatre-operations",
+      "intitule": "Résoudre des problèmes mobilisant l'addition, la soustraction, la multiplication, la division et l'inverse de fractions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Nombres rationnels"
+    },
+    {
+      "code": "c4.num.puissances.definir-exposant-positif",
+      "intitule": "Définir et calculer les puissances d'exposant positif d'un nombre",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Puissances"
+    },
+    {
+      "code": "c4.num.puissances.multiplier-puissances",
+      "intitule": "Multiplier des puissances d'un même nombre, ou des puissances de même exposant",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Puissances"
+    },
+    {
+      "code": "c4.num.puissances.resoudre-problemes",
+      "intitule": "Résoudre des problèmes faisant intervenir des puissances",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Puissances"
+    },
+    {
+      "code": "c4.num.racines.definir-racine",
+      "intitule": "Connaitre et utiliser la définition de la racine carrée d'un nombre positif",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Racine carrée"
+    },
+    {
+      "code": "c4.num.racines.encadrer-racine",
+      "intitule": "Encadrer la racine carrée d'un entier par deux entiers consécutifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Racine carrée"
+    },
+    {
+      "code": "c4.num.equations.resoudre-premier-degre",
+      "intitule": "Résoudre une équation du premier degré du type ax + b = c",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Calcul littéral et algébrique"
+    },
+    {
+      "code": "c4.num.equations.modeliser-premier-degre",
+      "intitule": "Mettre un problème en équation et le résoudre à l'aide d'une équation du type ax + b = cx + d",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Calcul littéral et algébrique"
+    },
+    {
+      "code": "c4.num.equations.approcher-solution",
+      "intitule": "Conjecturer la solution, exacte ou approchée, d'une équation à l'aide d'un algorithme ou d'un tableur",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "nombres-et-calculs",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Nombres et calculs, Quatrième, Calcul littéral et algébrique"
+    },
+    {
+      "code": "c4.geo.espace.reconnaitre-pyramide-cone",
+      "intitule": "Reconnaitre une pyramide et un cône de révolution",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Représentation de l’espace"
+    },
+    {
+      "code": "c4.geo.espace.relier-representations",
+      "intitule": "Construire et mettre en relation différentes représentations des solides, dont la pyramide et le cône de révolution",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Représentation de l’espace"
+    },
+    {
+      "code": "c4.gm.volumes.calculer-pyramide-cone",
+      "intitule": "Calculer le volume d'une pyramide et d'un cône de révolution",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grandeurs-et-mesures",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Représentation de l’espace"
+    },
+    {
+      "code": "c4.geo.transformations.construire-translation",
+      "intitule": "Comprendre l'effet d'une translation et construire une image, en lien avec le parallélogramme",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Parallélogrammes et translations"
+    },
+    {
+      "code": "c4.geo.transformations.utiliser-proprietes-translation",
+      "intitule": "Connaitre et utiliser les propriétés de conservation des translations, notamment pour les angles",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Parallélogrammes et translations"
+    },
+    {
+      "code": "c4.geo.triangles.utiliser-droite-milieux",
+      "intitule": "Connaitre et utiliser les trois théorèmes relatifs à la droite des milieux dans un triangle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.geo.triangles.utiliser-cercle-circonscrit",
+      "intitule": "Caractériser un triangle rectangle par son inscription dans un demi-cercle et déterminer le centre de son cercle circonscrit",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.geo.triangles.construire-rectangle",
+      "intitule": "Construire un rectangle sans équerre",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.geo.pythagore.calculer-longueur",
+      "intitule": "Utiliser le théorème de Pythagore pour calculer une longueur dans un triangle rectangle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.geo.pythagore.tester-rectangle",
+      "intitule": "Utiliser la réciproque ou la contraposée du théorème de Pythagore pour dire si un triangle est rectangle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.geo.pythagore.distinguer-reciproque",
+      "intitule": "Distinguer une propriété, sa réciproque et sa contraposée",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "espace-et-geometrie",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Espace et géométrie, Quatrième, Triangles"
+    },
+    {
+      "code": "c4.ogd.statistiques.calculer-moyenne-ponderee",
+      "intitule": "Calculer une moyenne pondérée à partir de données brutes, d'un tableau ou d'un diagramme en barres",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.statistiques.determiner-mediane",
+      "intitule": "Déterminer et interpréter une médiane d'une série de petit effectif",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.statistiques.calculer-etendue",
+      "intitule": "Calculer et interpréter l'étendue d'une série",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.statistiques.interpreter-indicateurs",
+      "intitule": "Résoudre des problèmes avec plusieurs indicateurs, dont l'effet d'une valeur extrême sur la moyenne et la médiane",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.statistiques.comparer-series",
+      "intitule": "Comparer des séries statistiques à l'aide de leurs indicateurs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.statistiques.utiliser-tableur",
+      "intitule": "Utiliser un tableur pour calculer une moyenne, une médiane et une étendue",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Statistiques"
+    },
+    {
+      "code": "c4.ogd.probabilites.decrire-evenements",
+      "intitule": "Décrire des évènements avec le vocabulaire des ensembles : complémentaire, réunion, intersection, ensemble vide",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Probabilités"
+    },
+    {
+      "code": "c4.ogd.probabilites.calculer-evenement-contraire",
+      "intitule": "Calculer la probabilité d'un évènement et de l'évènement contraire",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Probabilités"
+    },
+    {
+      "code": "c4.ogd.probabilites.etudier-deux-epreuves",
+      "intitule": "Étudier des exemples simples d'expériences aléatoires à deux épreuves",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Probabilités"
+    },
+    {
+      "code": "c4.ogd.probabilites.comparer-distributions",
+      "intitule": "Comparer les fréquences observées aux probabilités et observer la fluctuation des fréquences",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Organisation et gestion de données et probabilités, Quatrième, Probabilités"
+    },
+    {
+      "code": "c4.ogd.proportionnalite.utiliser-grandeurs-quotients",
+      "intitule": "Utiliser des grandeurs quotients, avec ou sans unités",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Proportionnalité"
+    },
+    {
+      "code": "c4.ogd.proportionnalite.comparer-rapports",
+      "intitule": "Comparer deux nombres ou deux grandeurs à l'aide de leur rapport ou d'un ratio",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Proportionnalité"
+    },
+    {
+      "code": "c4.ogd.proportionnalite.determiner-quatrieme",
+      "intitule": "Exprimer une proportionnalité par des égalités de rapports et déterminer une quatrième proportionnelle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Proportionnalité"
+    },
+    {
+      "code": "c4.ogd.proportionnalite.utiliser-multiplicateur",
+      "intitule": "Définir et utiliser le coefficient multiplicateur d'une augmentation ou d'une diminution en pourcentage",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Proportionnalité"
+    },
+    {
+      "code": "c4.ogd.proportionnalite.partager-quantite",
+      "intitule": "Résoudre des problèmes de partage proportionnel",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Proportionnalité"
+    },
+    {
+      "code": "c4.ogd.fonctions.appliquer-programme",
+      "intitule": "Appliquer un programme de calcul à plusieurs étapes à un nombre, puis à une variable",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Fonctions"
+    },
+    {
+      "code": "c4.ogd.fonctions.remonter-programme",
+      "intitule": "Retrouver le nombre de départ d'un programme de calcul simple",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Fonctions"
+    },
+    {
+      "code": "c4.ogd.fonctions.representer-dependance",
+      "intitule": "Représenter par un graphique une grandeur en fonction d'une autre et interpréter cette dépendance",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "organisation-et-gestion-de-donnees-fonctions",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, Proportionnalité, fonctions, Quatrième, Fonctions"
+    },
+    {
+      "code": "c4.algo.programmes.ecrire-condition",
+      "intitule": "Représenter une condition simple et écrire une instruction conditionnelle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "algorithmique-et-programmation",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, La pensée informatique, Quatrième"
+    },
+    {
+      "code": "c4.algo.programmes.manipuler-variable",
+      "intitule": "Manipuler une variable informatique",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "algorithmique-et-programmation",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, La pensée informatique, Quatrième"
+    },
+    {
+      "code": "c4.algo.programmes.construire-programme",
+      "intitule": "Écrire un programme simple pour réaliser un objectif ou résoudre un problème",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "algorithmique-et-programmation",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, La pensée informatique, Quatrième"
+    },
+    {
+      "code": "c4.algo.programmes.modifier-programme",
+      "intitule": "Modifier un programme donné pour changer son comportement",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "algorithmique-et-programmation",
+      "programme": "cycle4-2026",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de mathématiques du cycle 4, La pensée informatique, Quatrième"
     }
   ]
 }

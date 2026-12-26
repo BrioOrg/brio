@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "id": "notion-de-fonction",
+  "title": "La notion de fonction",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 63,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre ce qu'est une fonction, une image et un antécédent ;",
+            "utiliser les notations f(x) et x ⟼ f(x) ;",
+            "passer d'une formule à un tableau ou à une courbe."
+          ]
+        },
+        {
+          "id": "auto-substituer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule x² + 1 pour x = −4.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 17,
+          "tolerance": 0,
+          "explanation": "(−4)² + 1 = 16 + 1 = 17."
+        },
+        {
+          "id": "auto-resoudre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 2x − 3 = 9.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 6,
+          "tolerance": 0,
+          "explanation": "2x = 12, donc x = 6."
+        }
+      ]
+    },
+    {
+      "id": "definition",
+      "title": "Une machine à associer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-machine",
+          "type": "prose",
+          "text": "Imagine une machine : on y entre un nombre, elle applique toujours la même règle et rend **un seul** nombre. La machine « élever au carré, puis soustraire 3 » transforme 5 en 22, et −2 en 1."
+        },
+        {
+          "id": "def-fonction",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fonction",
+          "text": "Une **fonction** $f$ associe à chaque nombre $x$ (d'un certain ensemble) **un seul** nombre, noté $f(x)$. On lit « f de x ». On écrit aussi $f : x \\longmapsto x^2 - 3$, ou $f(x) = x^2 - 3$."
+        },
+        {
+          "id": "def-image-antecedent",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Image et antécédent",
+          "text": "Si $f(5) = 22$, alors 22 est **l'image** de 5 par $f$, et 5 est **un antécédent** de 22 par $f$. Un nombre de cet ensemble a une seule image, mais il peut avoir plusieurs antécédents, un seul ou aucun."
+        },
+        {
+          "id": "warning-notation",
+          "type": "callout",
+          "variant": "warning",
+          "title": "f(5) n'est pas un produit",
+          "text": "$f(5)$ ne veut pas dire « $f$ fois 5 ». $f$ est le nom de la machine, 5 le nombre qu'on y entre, $f(5)$ le nombre qui en sort."
+        },
+        {
+          "id": "tip-phrase",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pour ne pas confondre",
+          "text": "Dans $f(\\text{antécédent}) = \\text{image}$, l'antécédent est **dans** la parenthèse et l'image est le **résultat**."
+        },
+        {
+          "id": "ex-lire-notation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On sait que g(3) = 8. Quelle phrase est vraie ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-image3",
+              "text": "3 est l'image de 8 par g",
+              "correct": false
+            },
+            {
+              "id": "choix-image8",
+              "text": "8 est l'image de 3 par g",
+              "correct": true
+            },
+            {
+              "id": "choix-ant8",
+              "text": "8 est un antécédent de 3 par g",
+              "correct": false
+            }
+          ],
+          "explanation": "3 est dans la parenthèse : c'est l'antécédent. 8 est le résultat : c'est l'image de 3."
+        },
+        {
+          "id": "ex-traduire-notation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« −2 a pour image 7 par la fonction h. » Quelle égalité traduit cette phrase ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "h(−2) = 7",
+              "correct": true
+            },
+            {
+              "id": "choix-inverse",
+              "text": "h(7) = −2",
+              "correct": false
+            },
+            {
+              "id": "choix-produit",
+              "text": "−2h = 7",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nombre de départ, −2, s'écrit dans la parenthèse. h(7) = −2 dit que −2 est l'image de 7. h n'est pas un nombre que l'on multiplie."
+        },
+        {
+          "id": "ex-est-une-fonction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel cas a-t-on une fonction ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-prenom",
+              "text": "À un prénom, on associe l'âge de chaque élève du collège qui le porte",
+              "correct": false
+            },
+            {
+              "id": "choix-note",
+              "text": "À une note, on associe chaque élève qui l'a obtenue",
+              "correct": false
+            },
+            {
+              "id": "choix-carre",
+              "text": "Au côté d'un carré, on associe son aire",
+              "correct": true
+            }
+          ],
+          "explanation": "Un carré de côté donné a une seule aire. Plusieurs élèves peuvent porter le même prénom, ou avoir la même note : on n'obtient pas un seul résultat."
+        }
+      ]
+    },
+    {
+      "id": "formule-tableau",
+      "title": "Avec une formule ou un tableau",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "exemple-image",
+          "type": "callout",
+          "variant": "example",
+          "title": "Calculer une image",
+          "text": "Pour $f(x) = x^2 - 3$, l'image de $-4$ est $f(-4) = (-4)^2 - 3 = 16 - 3 = 13$. On remplace $x$ par $-4$, avec des parenthèses."
+        },
+        {
+          "id": "warning-moins-carre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "−x² n'est pas (−x)²",
+          "text": "Dans −x², on calcule d'abord le carré, puis on prend l'opposé. Pour x = −5 : −(−5)² = −25, et non 25."
+        },
+        {
+          "id": "intro-antecedent",
+          "type": "prose",
+          "text": "Chercher un antécédent, c'est faire le chemin inverse : on connait le résultat et on cherche le nombre de départ. Avec une formule, on résout une équation."
+        },
+        {
+          "id": "calcul-antecedent",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Chercher l'antécédent de $11$ par la fonction $g$, avec $g(x) = -2x + 5$",
+          "lines": [
+            {
+              "latex": "-2x + 5 = 11"
+            },
+            {
+              "latex": "-2x = 6",
+              "note": "on soustrait 5",
+              "op": "-5"
+            },
+            {
+              "latex": "x = -3",
+              "note": "on divise par −2",
+              "op": "\\div (-2)"
+            }
+          ],
+          "conclusion": "$-3$ est l'antécédent de $11$. Vérification : g(−3) = 6 + 5 = 11."
+        },
+        {
+          "id": "ex-calculer-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On donne f(x) = 3x² − 4x. Calcule f(−2).",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 20,
+          "tolerance": 0,
+          "explanation": "f(−2) = 3 × (−2)² − 4 × (−2) = 3 × 4 + 8 = 20. Le carré ne porte que sur −2, pas sur 3."
+        },
+        {
+          "id": "ex-calculer-antecedent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On donne g(x) = 5x − 8. Quel est l'antécédent de 12 par g ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "On résout 5x − 8 = 12 : 5x = 20, donc x = 4. L'image de 12 serait 52, ce n'est pas la question."
+        },
+        {
+          "id": "intro-tableau",
+          "type": "prose",
+          "text": "Un **tableau de valeurs** regroupe des nombres et leurs images. Les antécédents sont sur la première ligne, les images sur la seconde."
+        },
+        {
+          "id": "table-k",
+          "type": "table",
+          "headers": ["x", "−3", "−1", "0", "2", "4"],
+          "rows": [["k(x)", "5", "2", "−1", "5", "0"]],
+          "caption": "Tableau de valeurs d'une fonction k."
+        },
+        {
+          "id": "ex-tableau-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une fonction k vérifie k(−3) = 5 ; k(−1) = 2 ; k(0) = −1 ; k(2) = 5 et k(4) = 0. Quelle est l'image de 0 par k ?",
+          "competencies": ["c4.ogd.fonctions.representations", "c4.ogd.fonctions.notion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -1,
+          "tolerance": 0,
+          "explanation": "k(0) = −1, donc l'image de 0 est −1. Dans un tableau, on cherche 0 sur la **première** ligne. L'autre 0 est l'image de 4."
+        },
+        {
+          "id": "ex-tableau-antecedents",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le tableau de valeurs d'une fonction k, la première ligne est : −3 ; −1 ; 0 ; 2 ; 4 et la seconde : 5 ; 2 ; −1 ; 5 ; 0. Quels antécédents de 5 peut-on lire ?",
+          "competencies": ["c4.ogd.fonctions.representations", "c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "2 seulement",
+              "correct": false
+            },
+            {
+              "id": "choix-tous",
+              "text": "−3 et 2",
+              "correct": true
+            },
+            {
+              "id": "choix-aucun",
+              "text": "Aucun, car 5 n'est pas sur la première ligne",
+              "correct": false
+            }
+          ],
+          "explanation": "On cherche 5 sur la **seconde** ligne : il apparait sous −3 et sous 2. Les antécédents sont donc −3 et 2."
+        }
+      ]
+    },
+    {
+      "id": "courbe",
+      "title": "Avec une courbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "def-courbe",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Représentation graphique",
+          "text": "La **courbe représentative** de $f$ est l'ensemble des points de coordonnées $(x ; f(x))$. On lit $x$ sur l'axe des abscisses (horizontal) et $f(x)$ sur l'axe des ordonnées (vertical)."
+        },
+        {
+          "id": "fig-lectures",
+          "type": "figure",
+          "alt": "Courbe de la fonction f, x au carré moins 3, entre −3 et 3. Des pointillés montrent que l'image de 1 est −2, et que 1 et −1 ont la même image.",
+          "caption": "L'image de 1 est −2. Les antécédents de −2 sont −1 et 1.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": -3,
+                "to": 3,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "x"
+              },
+              "y": {
+                "from": -4,
+                "to": 6,
+                "step": 1,
+                "labelEvery": 2,
+                "title": "f(x)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "f",
+                "expr": "x² − 3",
+                "domain": [-3, 3],
+                "label": true,
+                "tone": 1
+              }
+            ],
+            "readings": [
+              {
+                "function": "f",
+                "x": 1
+              },
+              {
+                "function": "f",
+                "y": -2
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-lire",
+          "type": "steps",
+          "title": "Lire sur une courbe",
+          "steps": [
+            {
+              "text": "**Une image** : partir de x sur l'axe horizontal, aller verticalement jusqu'à la courbe, puis lire la valeur sur l'axe vertical."
+            },
+            {
+              "text": "**Des antécédents** : partir de la valeur sur l'axe vertical, tracer une horizontale, repérer **tous** les points de la courbe, puis lire leurs abscisses."
+            },
+            {
+              "text": "**Un maximum** : repérer le point le plus haut. Son ordonnée est la valeur maximale, son abscisse dit où elle est atteinte."
+            }
+          ]
+        },
+        {
+          "id": "warning-lecture",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une lecture est approchée",
+          "text": "Un graphique donne des valeurs approchées. Seul le calcul avec la formule donne une valeur exacte. Et ne t'arrête pas au premier antécédent trouvé."
+        },
+        {
+          "id": "fig-ballon",
+          "type": "figure",
+          "alt": "Courbe de la hauteur d'un ballon en fonction du temps, de 0 à 4 secondes. La courbe part de 0, monte jusqu'à un point le plus haut à 2 secondes, puis redescend à 0 à 4 secondes. L'axe vertical est gradué de 5 en 5 mètres.",
+          "caption": "Hauteur d'un ballon, en mètres, en fonction du temps, en secondes.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 0.5,
+                "labelEvery": 1,
+                "title": "Temps (s)"
+              },
+              "y": {
+                "from": 0,
+                "to": 25,
+                "step": 5,
+                "labelEvery": 5,
+                "title": "Hauteur (m)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "20x − 5x²",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D'après la courbe du ballon, quelle est sa hauteur, en mètres, au bout de 1 seconde ?",
+          "competencies": ["c4.ogd.fonctions.representations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "À partir de 1 sur l'axe horizontal, on monte jusqu'à la courbe : on lit 15 m sur l'axe vertical."
+        },
+        {
+          "id": "fig-ballon-instants",
+          "type": "figure",
+          "alt": "Courbe de la hauteur d'un ballon en fonction du temps, de 0 à 4 secondes. La courbe part de 0, monte jusqu'à un point le plus haut à 2 secondes, puis redescend à 0 à 4 secondes. L'axe vertical est gradué de 5 en 5 mètres.",
+          "caption": "Hauteur d'un ballon, en mètres, en fonction du temps, en secondes.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 0.5,
+                "labelEvery": 1,
+                "title": "Temps (s)"
+              },
+              "y": {
+                "from": 0,
+                "to": 25,
+                "step": 5,
+                "labelEvery": 5,
+                "title": "Hauteur (m)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "20x − 5x²",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-antecedents",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D'après la courbe du ballon, à quels instants est-il à 15 m de hauteur ?",
+          "competencies": ["c4.ogd.fonctions.representations", "c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "À 1 s seulement",
+              "correct": false
+            },
+            {
+              "id": "choix-20",
+              "text": "À 20 s",
+              "correct": false
+            },
+            {
+              "id": "choix-13",
+              "text": "À 1 s et à 3 s",
+              "correct": true
+            }
+          ],
+          "explanation": "L'horizontale à 15 m coupe la courbe en deux points, d'abscisses 1 et 3 : à la montée, puis à la descente. 20 est la hauteur maximale, en mètres, pas un instant : l'axe du temps s'arrête à 4 s."
+        },
+        {
+          "id": "fig-ballon-maximum",
+          "type": "figure",
+          "alt": "Courbe de la hauteur d'un ballon en fonction du temps, de 0 à 4 secondes. La courbe part de 0, monte jusqu'à un point le plus haut à 2 secondes, puis redescend à 0 à 4 secondes. L'axe vertical est gradué de 5 en 5 mètres.",
+          "caption": "Hauteur d'un ballon, en mètres, en fonction du temps, en secondes.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 0.5,
+                "labelEvery": 1,
+                "title": "Temps (s)"
+              },
+              "y": {
+                "from": 0,
+                "to": 25,
+                "step": 5,
+                "labelEvery": 5,
+                "title": "Hauteur (m)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "h",
+                "expr": "20x − 5x²",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-maximum",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D'après la courbe du ballon, quelle est la hauteur maximale atteinte ?",
+          "competencies": ["c4.ogd.fonctions.representations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Le point le plus haut de la courbe a pour ordonnée 20. Son abscisse, 2, est l'instant où cette hauteur est atteinte."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "ex-point-courbe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On donne f(x) = x² − 2x. Quel point appartient à la courbe de f ?",
+          "competencies": ["c4.ogd.fonctions.representations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-3-9",
+              "text": "Le point (3 ; 9)",
+              "correct": false
+            },
+            {
+              "id": "choix-3-3",
+              "text": "Le point (3 ; 3)",
+              "correct": true
+            },
+            {
+              "id": "choix-3-1",
+              "text": "Le point (−1 ; −1)",
+              "correct": false
+            }
+          ],
+          "explanation": "f(3) = 9 − 6 = 3, donc (3 ; 3) est sur la courbe et (3 ; 9) n'y est pas. f(−1) = 1 + 2 = 3, donc (−1 ; −1) n'y est pas."
+        },
+        {
+          "id": "ex-enclos-formule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Avec 20 m de grillage, on entoure un enclos rectangulaire de largeur x, en mètres. Quelle est l'expression de son aire A(x), en m² ?",
+          "competencies": ["c4.ogd.fonctions.representations"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "A(x) = x(10 − x)",
+              "correct": true
+            },
+            {
+              "id": "choix-20",
+              "text": "A(x) = x(20 − x)",
+              "correct": false
+            },
+            {
+              "id": "choix-per",
+              "text": "A(x) = 2x + 2(10 − x)",
+              "correct": false
+            }
+          ],
+          "explanation": "Largeur et longueur font ensemble la moitié du périmètre, soit 10 m. La longueur est donc 10 − x et l'aire x(10 − x). La dernière expression est le périmètre."
+        },
+        {
+          "id": "ex-enclos-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L'aire d'un enclos de largeur x mètres, en m², est A(x) = x(12 − x). Calcule A(4).",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 32,
+          "tolerance": 0,
+          "unit": "m²",
+          "explanation": "A(4) = 4 × (12 − 4) = 4 × 8 = 32. Un enclos de 4 m de large a une aire de 32 m²."
+        },
+        {
+          "id": "ex-completer-tableau",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le tableau de valeurs de la fonction f(x) = −x² + 4.",
+          "competencies": ["c4.ogd.fonctions.representations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "f(−3) = {} ; f(0) = {} ; f(2) = {}",
+          "bank": ["−5", "13", "4", "0", "8"],
+          "expected": ["−5", "4", "0"],
+          "explanation": "f(−3) = −(−3)² + 4 = −9 + 4 = −5. f(0) = 4. f(2) = −4 + 4 = 0. On trouve 13 si on oublie que le signe − est devant le carré."
+        },
+        {
+          "id": "ex-antecedent-commun",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On considère les fonctions f : x ⟼ 4x + 1 et g : x ⟼ x + 13. Quel nombre a la même image par f et par g ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "On résout 4x + 1 = x + 13 : 3x = 12, donc x = 4. Vérification : f(4) = 17 et g(4) = 17."
+        },
+        {
+          "id": "ex-pas-antecedent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On donne f(x) = x² + 1. Combien 0 a-t-il d'antécédents par f ?",
+          "competencies": ["c4.ogd.fonctions.notion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-aucun",
+              "text": "Aucun",
+              "correct": true
+            },
+            {
+              "id": "choix-un",
+              "text": "Un seul : 1",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "Deux : −1 et 1",
+              "correct": false
+            }
+          ],
+          "explanation": "Un carré est toujours positif ou nul, donc x² + 1 est toujours supérieur ou égal à 1. Il ne vaut jamais 0. L'image de 0 est 1, mais ce n'est pas la question. f(1) = 2 et f(−1) = 2 : ni 1 ni −1 n'est un antécédent de 0."
+        },
+        {
+          "id": "ex-rediger-fonction",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "statement": "On considère la fonction f définie par f(x) = 2x² − 5. 1) Calcule l'image de 3, puis celle de −3. 2) Le nombre 13 a-t-il un seul antécédent ? Justifie. 3) Le point (2 ; 3) appartient-il à la courbe de f ?",
+          "solution": "1) f(3) = 2 × 9 − 5 = 13 et f(−3) = 2 × 9 − 5 = 13. 2) Non : 3 et −3 sont deux antécédents de 13. 3) f(2) = 2 × 4 − 5 = 3, donc le point (2 ; 3) appartient à la courbe."
+        }
+      ]
+    }
+  ]
+}

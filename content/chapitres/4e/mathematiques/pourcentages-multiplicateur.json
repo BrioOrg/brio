@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "pourcentages-multiplicateur",
+  "title": "Pourcentages et coefficient multiplicateur",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 56,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "appliquer et calculer un pourcentage",
+            "utiliser le coefficient multiplicateur d'une hausse ou d'une baisse",
+            "retrouver un prix de départ"
+          ]
+        },
+        {
+          "id": "auto-dix-pourcent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 10 % de 45 €.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 4.5,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "10 % d'un nombre, c'est ce nombre divisé par 10."
+        },
+        {
+          "id": "auto-ecriture",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 7 % sous forme décimale.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.07,
+          "tolerance": 0,
+          "explanation": "7 % = 7/100 = 0,07. 0,7 serait 70 %."
+        }
+      ]
+    },
+    {
+      "id": "pourcentages",
+      "title": "Calculer avec des pourcentages",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-pourcent",
+          "type": "prose",
+          "text": "« 35 % des élèves » veut dire 35 élèves pour 100 élèves. Prendre 35 % d'une quantité, c'est la multiplier par 35/100, c'est-à-dire par 0,35."
+        },
+        {
+          "id": "prop-appliquer",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Prendre p % d'une quantité",
+          "text": "On multiplie la quantité par p/100. 35 % de 60 = 0,35 × 60 = 21."
+        },
+        {
+          "id": "prop-calculer",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trouver un pourcentage",
+          "text": "On divise la **partie** par le **tout**, puis on multiplie par 100. 12 élèves sur 40 : 12 ÷ 40 = 0,3 = 30 %."
+        },
+        {
+          "id": "exemple-retrouver-tout",
+          "type": "callout",
+          "variant": "example",
+          "title": "Retrouver le tout",
+          "text": "30 % d'une somme valent 12 €. Donc 0,3 × somme = 12, et somme = 12 ÷ 0,3 = 40 €."
+        },
+        {
+          "id": "tip-mental",
+          "type": "callout",
+          "variant": "tip",
+          "title": "De tête",
+          "text": "50 % : la moitié. 25 % : le quart. 10 % : on divise par 10. 5 % : la moitié de 10 %. 15 % de 80 = 8 + 4 = 12."
+        },
+        {
+          "id": "warning-quel-tout",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un pourcentage de quoi ?",
+          "text": "Un pourcentage se rapporte toujours à un **tout**. On ne peut additionner deux pourcentages que s'ils portent sur le **même** tout."
+        },
+        {
+          "id": "ex-appliquer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un collège compte 650 élèves. 12 % viennent à vélo. Combien d'élèves cela fait-il ?",
+          "competencies": ["c4.ogd.proportionnalite.appliquer-pourcentages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 78,
+          "tolerance": 0,
+          "unit": "élèves",
+          "explanation": "0,12 × 650 = 78 élèves."
+        },
+        {
+          "id": "ex-calculer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur 80 tirs, une joueuse en réussit 52. Quel est son pourcentage de réussite ?",
+          "competencies": ["c4.ogd.proportionnalite.appliquer-pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "52 ÷ 80 = 0,65 = 65 %. On divise la partie par le tout, pas l'inverse."
+        },
+        {
+          "id": "ex-retrouver-tout",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Les 40 % d'un trajet représentent 18 km. Quelle est la longueur du trajet ?",
+          "competencies": ["c4.ogd.proportionnalite.appliquer-pourcentages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 45,
+          "tolerance": 0,
+          "unit": "km",
+          "explanation": "0,40 × trajet = 18, donc trajet = 18 ÷ 0,40 = 45 km. Prendre 40 % de 18 serait une erreur : 18 km est la partie."
+        }
+      ]
+    },
+    {
+      "id": "multiplicateur",
+      "title": "Le coefficient multiplicateur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-hausse",
+          "type": "prose",
+          "text": "Un abonnement à 50 € augmente de 6 %. La hausse est 0,06 × 50 = 3 €, donc le nouveau prix est 53 €. On peut aller plus vite : le nouveau prix représente 100 % + 6 % = 106 % de l'ancien, et 1,06 × 50 = 53."
+        },
+        {
+          "id": "def-multiplicateur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Coefficient multiplicateur",
+          "text": "C'est le nombre par lequel on multiplie la valeur de départ pour obtenir la valeur d'arrivée. Augmenter de p % : multiplier par **1 + p/100**. Diminuer de p % : multiplier par **1 − p/100**."
+        },
+        {
+          "id": "table-coefficients",
+          "type": "table",
+          "headers": ["Évolution", "Coefficient"],
+          "rows": [
+            ["augmenter de 25 %", "1,25"],
+            ["augmenter de 3 %", "1,03"],
+            ["diminuer de 25 %", "0,75"],
+            ["diminuer de 3 %", "0,97"]
+          ]
+        },
+        {
+          "id": "tip-lire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Lire un coefficient",
+          "text": "Plus grand que 1 : c'est une hausse. Entre 0 et 1 : c'est une baisse. 1,4 correspond à +40 %. 0,9 correspond à −10 %, car il reste 90 %."
+        },
+        {
+          "id": "warning-coefficient",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux confusions",
+          "text": "Augmenter de 3 %, c'est multiplier par 1,03 et non par 1,3. Et diminuer de 25 %, c'est multiplier par **0,75** : multiplier par 0,25 donnerait seulement le montant de la réduction."
+        },
+        {
+          "id": "ex-coefficient-hausse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Par quel nombre multiplie-t-on un prix qui augmente de 8 % ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 1.08,
+          "tolerance": 0,
+          "explanation": "1 + 8/100 = 1,08. Multiplier par 1,8 serait une hausse de 80 %."
+        },
+        {
+          "id": "ex-coefficient-baisse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Par quel nombre multiplie-t-on un prix soldé à −35 % ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.65,
+          "tolerance": 0,
+          "explanation": "1 − 0,35 = 0,65 : il reste 65 % du prix. 0,35 donnerait le montant de la remise."
+        },
+        {
+          "id": "ex-lire-coefficient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une population est multipliée par 0,96. Que s'est-il passé ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-baisse96",
+              "text": "Elle a baissé de 96 %",
+              "correct": false
+            },
+            {
+              "id": "choix-hausse",
+              "text": "Elle a augmenté de 96 %",
+              "correct": false
+            },
+            {
+              "id": "choix-baisse",
+              "text": "Elle a baissé de 4 %",
+              "correct": true
+            }
+          ],
+          "explanation": "0,96 est inférieur à 1 : c'est une baisse. Il reste 96 % de la population, elle a donc baissé de 100 − 96 = 4 %."
+        },
+        {
+          "id": "ex-prix-solde",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une veste à 84 € est soldée à −25 %. Quel est son nouveau prix ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 63,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "0,75 × 84 = 63 €. La remise est de 21 €, ce n'est pas le nouveau prix."
+        }
+      ]
+    },
+    {
+      "id": "evolutions",
+      "title": "Retrouver, comparer, enchainer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "calcul-prix-depart",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Après +20 %, un prix est 90 €. Quel était le prix $x$ ?",
+          "lines": [
+            {
+              "latex": "1{,}2 \\times x = 90",
+              "note": "coefficient 1,2"
+            },
+            {
+              "latex": "x = \\dfrac{90}{1{,}2}",
+              "note": "on divise par 1,2"
+            },
+            {
+              "latex": "x = 75"
+            }
+          ],
+          "conclusion": "Le prix de départ était 75 €."
+        },
+        {
+          "id": "warning-retour",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le chemin du retour",
+          "text": "Pour revenir en arrière, on **divise** par le coefficient. Enlever 20 % à 90 € donnerait 72 €, pas 75 € : les 20 % ne portent pas sur le même prix."
+        },
+        {
+          "id": "exemple-taux",
+          "type": "callout",
+          "variant": "example",
+          "title": "Trouver le pourcentage d'évolution",
+          "text": "Un prix passe de 40 € à 46 €. Coefficient : arrivée ÷ **départ** = 46 ÷ 40 = 1,15. C'est une hausse de 15 %."
+        },
+        {
+          "id": "exemple-deux-evolutions",
+          "type": "callout",
+          "variant": "example",
+          "title": "Deux évolutions à la suite",
+          "text": "Un prix de 100 € augmente de 10 %, puis baisse de 10 %. 100 × 1,1 = 110, puis 110 × 0,9 = 99. On n'est pas revenu à 100 €."
+        },
+        {
+          "id": "ex-prix-initial",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Après une remise de 30 %, un jeu coute 28 €. Quel était son prix avant la remise ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 40,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "0,7 × prix = 28, donc prix = 28 ÷ 0,7 = 40 €. Ajouter 30 % à 28 € donnerait 36,40 € : les 30 % portaient sur l'ancien prix."
+        },
+        {
+          "id": "ex-taux-evolution",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un loyer passe de 500 € à 515 €. De quel pourcentage a-t-il augmenté ?",
+          "competencies": [
+            "c4.ogd.proportionnalite.utiliser-multiplicateur",
+            "c4.ogd.proportionnalite.appliquer-pourcentages"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 3,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "515 ÷ 500 = 1,03 : c'est une hausse de 3 %. On peut aussi calculer 15 ÷ 500 = 0,03. On divise par la valeur de **départ**."
+        },
+        {
+          "id": "ex-deux-remises",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un article est soldé à −20 %, puis on retire encore 50 % du prix soldé. Quelle est la remise totale ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-soixante",
+              "text": "60 %",
+              "correct": true
+            },
+            {
+              "id": "choix-soixantedix",
+              "text": "70 %",
+              "correct": false
+            },
+            {
+              "id": "choix-trente",
+              "text": "30 %",
+              "correct": false
+            }
+          ],
+          "explanation": "0,8 × 0,5 = 0,4 : il reste 40 % du prix, donc la remise est de 60 %. On n'additionne pas 20 % et 50 %, car le second pourcentage porte sur le prix déjà soldé."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "ex-tva",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le prix d'un vélo hors taxes est 350 €. La TVA est de 20 %. Quel est le prix toutes taxes comprises ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 420,
+          "tolerance": 0,
+          "unit": "€",
+          "explanation": "1,2 × 350 = 420 €. La taxe seule est 70 €."
+        },
+        {
+          "id": "ex-population",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La population d'une ville de 40 000 habitants augmente de 5 % en un an, puis de 10 % l'année suivante. Combien la ville compte-t-elle alors d'habitants ?",
+          "competencies": ["c4.ogd.proportionnalite.utiliser-multiplicateur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 46200,
+          "tolerance": 0,
+          "unit": "habitants",
+          "explanation": "40 000 × 1,05 = 42 000, puis 42 000 × 1,1 = 46 200. Une hausse unique de 15 % donnerait 46 000 : le second pourcentage porte sur 42 000."
+        },
+        {
+          "id": "ex-melange-classes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 4e A, 50 % des 20 élèves font du sport. En 4e B, 60 % des 30 élèves en font. Quel pourcentage de l'ensemble des élèves fait du sport ?",
+          "competencies": ["c4.ogd.proportionnalite.appliquer-pourcentages"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moy",
+              "text": "55 %",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "56 %",
+              "correct": true
+            },
+            {
+              "id": "choix-som",
+              "text": "110 %",
+              "correct": false
+            }
+          ],
+          "explanation": "10 élèves en 4e A et 18 en 4e B : 28 élèves sur 50, soit 56 %. On ne fait pas la moyenne de 50 % et 60 %, car les classes n'ont pas le même effectif."
+        },
+        {
+          "id": "ex-rediger-pourcentages",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Un magasin augmente le prix d'un casque de 25 %, puis affiche « −25 % ». Le casque coutait 80 € au départ. 1) Calcule le prix après la hausse, puis après la remise. 2) Le client paie-t-il moins, autant ou plus qu'au départ ? 3) Calcule le coefficient multiplicateur global. Quel pourcentage d'évolution cela représente-t-il ? 4) Le pourcentage d'évolution trouvé dépend-il du prix de départ ?",
+          "solution": "1) 80 × 1,25 = 100 €, puis 100 × 0,75 = 75 €. 2) Il paie 5 € de moins. 3) 1,25 × 0,75 = 0,9375 : c'est une baisse de 6,25 %. 4) Non : quel que soit le prix x, le prix final est 0,9375 × x. Le pourcentage est toujours le même."
+        }
+      ]
+    }
+  ]
+}

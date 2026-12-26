@@ -10,6 +10,24 @@ methode-prose              lecon     methode-prose + exemple-callout + exemple-f
 ex-longueur-cotes          exercice  ex-longueur-cotes
 ex-calcul-hypotenuse       exercice  ex-calcul-hypotenuse
 ex-etapes-demonstration    exercice  ex-etapes-demonstration
+intro-cote                 lecon     intro-cote + fig-cote
+calcul-cote                lecon     calcul-cote + tip-valeur-approchee + warning-soustraire
+ex-cote-angle-droit        exercice  ex-cote-angle-droit
+ex-hypotenuse-approchee    exercice  ex-hypotenuse-approchee
+ex-choisir-egalite         exercice  ex-choisir-egalite
+intro-reciproque           lecon     intro-reciproque + def-reciproque
+def-contraposee            lecon     def-contraposee
+methode-reciproque         lecon     methode-reciproque
+exemple-reciproque         lecon     exemple-reciproque + warning-rediger
+ex-verifier-rectangle      exercice  ex-verifier-rectangle
+ex-non-rectangle           exercice  ex-non-rectangle
+ex-sommet-angle-droit      exercice  ex-sommet-angle-droit
+ex-echelle-mur             exercice  ex-echelle-mur
+ex-diagonale-ecran         exercice  ex-diagonale-ecran
+ex-macon                   exercice  ex-macon
+ex-isocele-hauteur         exercice  ex-isocele-hauteur
+fig-deux-etapes            exercice  fig-deux-etapes + ex-deux-etapes
+ex-etagere                 exercice  ex-etagere
 ex-justifier-rectangle     exercice  ex-justifier-rectangle
 fin                        fin
 "

@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "id": "homothetie-agrandissement",
+  "title": "Homothétie, agrandissement, réduction",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 62,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre et construire l'image d'une figure par une homothétie ;",
+            "relier le rapport à un agrandissement ou à une réduction ;",
+            "calculer l'effet d'un agrandissement sur les longueurs, les aires et les volumes."
+          ]
+        },
+        {
+          "id": "auto-aire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un rectangle mesure 3 cm sur 5 cm. Calcule son aire.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "3 × 5 = 15 cm²."
+        },
+        {
+          "id": "auto-puissances",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 0,5³.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.125,
+          "tolerance": 0,
+          "explanation": "0,5 × 0,5 × 0,5 = 0,25 × 0,5 = 0,125."
+        }
+      ]
+    },
+    {
+      "id": "homothetie",
+      "title": "L'homothétie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "intro-zoom",
+          "type": "prose",
+          "text": "Une lampe éclaire une figure découpée dans du carton. Sur un mur parallèle au carton, l'ombre a la même forme, en plus grand. Tout est écarté d'un même point : la lampe. C'est l'idée de l'homothétie."
+        },
+        {
+          "id": "def-homothetie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Homothétie de rapport positif",
+          "text": "L'image du point $M$ par l'**homothétie** de centre $O$ et de rapport $k$, avec $k > 0$, est le point $M'$ de la **demi-droite** $[OM)$ tel que $OM' = k \\times OM$."
+        },
+        {
+          "id": "def-homothetie-negative",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Homothétie de rapport négatif",
+          "text": "Si $k < 0$, le point $M'$ est sur la droite $(OM)$, **de l'autre côté** de $O$, et $OM' = -k \\times OM$. Par exemple, pour $k = -2$, on a $OM' = 2 \\times OM$."
+        },
+        {
+          "id": "fig-homothetie-positive",
+          "type": "figure",
+          "alt": "Le triangle ABC et son image A′B′C′ par l'homothétie de centre O et de rapport 2. Les points O, A et A′ sont alignés, ainsi que O, B et B′, et O, C et C′. Chaque point image est deux fois plus loin de O.",
+          "caption": "Homothétie de centre O et de rapport 2 : OA′ = 2 × OA.",
+          "spec": {
+            "points": [
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "A",
+                "x": 3,
+                "y": 0.5,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 2.5,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 2,
+                "y": 3,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"],
+                "tone": 1
+              }
+            ],
+            "transformations": [
+              {
+                "kind": "homothetie",
+                "center": "O",
+                "ratio": 2,
+                "source": ["A", "B", "C"],
+                "show": {
+                  "construction": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "entre-figures",
+          "type": "prose",
+          "text": "Avec un rapport négatif, l'image est de l'autre côté du centre et elle a tourné d'un demi-tour. Ci-dessous, le rapport est −1,5."
+        },
+        {
+          "id": "fig-homothetie-negative",
+          "type": "figure",
+          "alt": "Le triangle DEF et son image D′E′F′ par l'homothétie de centre O et de rapport −1,5. O est entre chaque point et son image. L'image est plus grande et tournée d'un demi-tour.",
+          "caption": "Homothétie de centre O et de rapport −1,5 : O est entre D et D′.",
+          "spec": {
+            "points": [
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "D",
+                "x": 2,
+                "y": 1,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "E",
+                "x": 4,
+                "y": 1,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "F",
+                "x": 2,
+                "y": 3,
+                "label": {
+                  "placement": "above"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["D", "E", "F"],
+                "tone": 1
+              }
+            ],
+            "transformations": [
+              {
+                "kind": "homothetie",
+                "center": "O",
+                "ratio": -1.5,
+                "source": ["D", "E", "F"],
+                "show": {
+                  "construction": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-image",
+          "type": "steps",
+          "title": "Construire l'image d'un point M",
+          "steps": [
+            {
+              "text": "Tracer la demi-droite [OM), ou la droite (OM) si le rapport est négatif."
+            },
+            {
+              "text": "Mesurer OM, puis calculer OM′ : le rapport, sans son signe, multiplié par OM."
+            },
+            {
+              "text": "Placer M′ à cette distance de **O**, du même côté que M si le rapport est positif, de l'autre côté s'il est négatif."
+            },
+            {
+              "text": "Pour un polygone, construire l'image de chaque sommet, puis relier."
+            }
+          ]
+        },
+        {
+          "id": "warning-distance-centre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les distances partent du centre",
+          "text": "OM′ se mesure depuis O, pas depuis M. Pour un rapport 3 et OM = 2 cm, on a OM′ = 6 cm, mais MM′ = 4 cm."
+        },
+        {
+          "id": "ex-distance-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point B est l'image de A par l'homothétie de centre O et de rapport 2,5. On donne OA = 4 cm. Calcule OB.",
+          "competencies": ["c4.geo.transformations.homothetie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 10,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "OB = 2,5 × OA = 2,5 × 4 = 10 cm."
+        },
+        {
+          "id": "ex-distance-point-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point N est l'image de M par l'homothétie de centre O et de rapport 3. On donne OM = 5 cm. Calcule MN.",
+          "competencies": ["c4.geo.transformations.homothetie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 10,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "ON = 3 × 5 = 15 cm. M est entre O et N, donc MN = 15 − 5 = 10 cm. Le rapport s'applique aux distances mesurées depuis O."
+        },
+        {
+          "id": "ex-distance-negatif",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le point N est l'image de M par l'homothétie de centre O et de rapport −2. On donne OM = 3 cm. Calcule MN.",
+          "competencies": ["c4.geo.transformations.homothetie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 9,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "ON = 2 × 3 = 6 cm. Le rapport est négatif, donc O est entre M et N : MN = 3 + 6 = 9 cm. Avec un rapport positif, on aurait trouvé 3 cm."
+        },
+        {
+          "id": "ex-trouver-rapport",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les points O, P et Q sont alignés dans cet ordre, avec OP = 6 cm et PQ = 9 cm. Quel est le rapport de l'homothétie de centre O qui transforme P en Q ?",
+          "competencies": ["c4.geo.transformations.homothetie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-15",
+              "text": "1,5",
+              "correct": false
+            },
+            {
+              "id": "choix-25",
+              "text": "2,5",
+              "correct": true
+            },
+            {
+              "id": "choix-m25",
+              "text": "−2,5",
+              "correct": false
+            }
+          ],
+          "explanation": "OQ = 6 + 9 = 15 cm et 15 ÷ 6 = 2,5. On trouve 1,5 si on utilise PQ au lieu de OQ. Le rapport est positif car P et Q sont du même côté de O."
+        }
+      ]
+    },
+    {
+      "id": "effets",
+      "title": "Effet sur les longueurs, les angles, les aires et les volumes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "def-agrandissement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Agrandissement ou réduction",
+          "text": "Agrandir ou réduire une figure, c'est multiplier toutes ses longueurs par un même nombre $k > 0$. Si $k > 1$, c'est un **agrandissement** ; si $k < 1$, une **réduction**. Une homothétie de rapport $k$ positif fait cela ; pour un rapport négatif, on utilise $-k$."
+        },
+        {
+          "id": "def-effets",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les effets",
+          "text": "Dans un agrandissement ou une réduction de rapport $k$, les **angles** ne changent pas, les **longueurs** sont multipliées par $k$, les **aires** par $k^2$ et les **volumes** par $k^3$. De plus, une **homothétie** transforme une droite en une droite parallèle."
+        },
+        {
+          "id": "intro-carres",
+          "type": "prose",
+          "text": "Pourquoi le carré ? Agrandis un carré de côté 1 avec le rapport 3 : le nouveau côté mesure 3, et on peut y ranger 3 × 3 = 9 petits carrés. Pour un cube, il en faut 3 × 3 × 3 = 27."
+        },
+        {
+          "id": "fig-neuf-carres",
+          "type": "figure",
+          "alt": "Un petit carré de côté 1 à gauche. À droite, un carré de côté 3 partagé en 9 petits carrés identiques.",
+          "caption": "Longueurs × 3, aire × 9.",
+          "spec": {
+            "points": [
+              {
+                "name": "a",
+                "x": 0,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b",
+                "x": 1,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "c",
+                "x": 1,
+                "y": 1,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d",
+                "x": 0,
+                "y": 1,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g00",
+                "x": 3,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g01",
+                "x": 3,
+                "y": 1,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g02",
+                "x": 3,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g03",
+                "x": 3,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g10",
+                "x": 4,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g13",
+                "x": 4,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g20",
+                "x": 5,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g23",
+                "x": 5,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g30",
+                "x": 6,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g31",
+                "x": 6,
+                "y": 1,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g32",
+                "x": 6,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g33",
+                "x": 6,
+                "y": 3,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["a", "b", "c", "d"],
+                "tone": 1,
+                "fill": "soft"
+              },
+              {
+                "vertices": ["g00", "g30", "g33", "g03"],
+                "tone": 2,
+                "fill": "soft"
+              }
+            ],
+            "segments": [
+              {
+                "from": "g10",
+                "to": "g13"
+              },
+              {
+                "from": "g20",
+                "to": "g23"
+              },
+              {
+                "from": "g01",
+                "to": "g31"
+              },
+              {
+                "from": "g02",
+                "to": "g32"
+              }
+            ]
+          }
+        },
+        {
+          "id": "exemple-effets",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "On multiplie les longueurs d'une boite par 2,5. Son étiquette de 40 cm² a maintenant une aire de 40 × 2,5² = 40 × 6,25 = 250 cm². Son volume de 80 cm³ devient 80 × 2,5³ = 80 × 15,625 = 1 250 cm³."
+        },
+        {
+          "id": "warning-double-aire",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux fois plus long ne veut pas dire deux fois plus grand",
+          "text": "Si on double les longueurs, l'aire est multipliée par 4 et le volume par 8. Pour retrouver le rapport à partir des aires, on cherche le nombre positif dont le **carré** est le quotient des aires."
+        },
+        {
+          "id": "ex-aire-agrandie",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un logo a une aire de 12 cm². On l'agrandit : toutes ses longueurs sont multipliées par 4. Quelle est la nouvelle aire ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 192,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "L'aire est multipliée par 4² = 16 : 12 × 16 = 192 cm²."
+        },
+        {
+          "id": "ex-volume-reduit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un flacon contient 500 mL. On en fabrique un modèle réduit en multipliant toutes les longueurs par 0,2. Combien de millilitres contient le modèle réduit ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "unit": "mL",
+          "explanation": "Le volume est multiplié par 0,2³ = 0,008 : 500 × 0,008 = 4 mL."
+        },
+        {
+          "id": "ex-angle-agrandi",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un angle d'un triangle mesure 35°. On agrandit ce triangle dans le rapport 2. Combien mesure l'angle correspondant ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 35,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Un agrandissement ne change pas les angles : ils restent de 35°. Seules les longueurs, les aires et les volumes changent."
+        },
+        {
+          "id": "ex-rapport-depuis-aires",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un terrain a une aire de 200 m². Un terrain de même forme a une aire de 5 000 m². Par combien les longueurs ont-elles été multipliées ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-25",
+              "text": "25",
+              "correct": false
+            },
+            {
+              "id": "choix-125",
+              "text": "12,5",
+              "correct": false
+            },
+            {
+              "id": "choix-5",
+              "text": "5",
+              "correct": true
+            }
+          ],
+          "explanation": "5 000 ÷ 200 = 25 : l'aire est multipliée par 25. Le rapport est le nombre positif dont le carré est 25, c'est-à-dire 5. On trouve 12,5 si on divise 25 par 2."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 26,
+      "blocks": [
+        {
+          "id": "ex-reconnaitre-homothetie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L'image d'un segment [AB] par une homothétie de centre O est le segment [CD]. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.transformations.homothetie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-par",
+              "text": "(AB) et (CD) sont parallèles",
+              "correct": true
+            },
+            {
+              "id": "choix-egal",
+              "text": "AB = CD",
+              "correct": false
+            },
+            {
+              "id": "choix-perp",
+              "text": "(AB) et (CD) sont perpendiculaires",
+              "correct": false
+            }
+          ],
+          "explanation": "Une homothétie transforme une droite en une droite parallèle. Les longueurs sont multipliées par le rapport : en général, elles changent. Des droites parallèles ne sont jamais perpendiculaires."
+        },
+        {
+          "id": "ex-cote-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle A′B′C′ est l'image de ABC par une homothétie de rapport −3. On donne AB = 2,4 cm. Calcule A′B′.",
+          "competencies": ["c4.geo.transformations.homothetie", "c4.gm.agrandissement.effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 7.2,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Pour les longueurs, on multiplie par 3 : A′B′ = 3 × 2,4 = 7,2 cm. Le signe − indique que l'image est de l'autre côté du centre ; une longueur n'est jamais négative."
+        },
+        {
+          "id": "ex-maquette",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur une maquette au 1/50, une terrasse a une aire de 80 cm². Quelle est l'aire réelle de la terrasse, en m² ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "m²",
+          "explanation": "Les longueurs sont multipliées par 50, donc l'aire par 50² = 2 500. 80 × 2 500 = 200 000 cm². Or 1 m² = 10 000 cm², donc l'aire est 20 m²."
+        },
+        {
+          "id": "ex-pizza",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une pizzeria vend une pizza de 24 cm de diamètre et une autre de 36 cm. Par combien l'aire est-elle multipliée quand on passe de la petite à la grande ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2.25,
+          "tolerance": 0,
+          "explanation": "Le rapport des longueurs est 36 ÷ 24 = 1,5. L'aire est multipliée par 1,5² = 2,25 : la grande pizza est plus de deux fois plus grande."
+        },
+        {
+          "id": "ex-statue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une statue en bronze a une masse de 540 kg. On en fabrique une copie pleine, dans le même bronze, trois fois plus petite dans toutes les dimensions. Quelle est la masse de la copie ?",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "kg",
+          "explanation": "Le volume est divisé par 3³ = 27. La masse est proportionnelle au volume : 540 ÷ 27 = 20 kg."
+        },
+        {
+          "id": "ex-completer-effets",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "On agrandit un solide dans le rapport 5. Complète.",
+          "competencies": ["c4.gm.agrandissement.effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "Les longueurs sont multipliées par {}, les aires par {} et les volumes par {}.",
+          "bank": ["5", "10", "15", "25", "125"],
+          "expected": ["5", "25", "125"],
+          "explanation": "5, puis 5² = 25, puis 5³ = 125. On ne multiplie pas 5 par 2 ou par 3."
+        },
+        {
+          "id": "ex-rediger-construction",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "Trace un triangle ABC avec AB = 4 cm, AC = 3 cm et BC = 5 cm. Construis son image AB′C′ par l'homothétie de centre A et de rapport 1,5. 1) Quelles sont les longueurs AB′, AC′ et B′C′ ? 2) Compare les aires des deux triangles, sachant que ABC est rectangle en A.",
+          "solution": "1) AB′ = 1,5 × 4 = 6 cm, AC′ = 1,5 × 3 = 4,5 cm et B′C′ = 1,5 × 5 = 7,5 cm. B′ est sur la demi-droite [AB) et C′ sur [AC). 2) L'aire de ABC est 4 × 3 ÷ 2 = 6 cm². Celle de AB′C′ est 6 × 4,5 ÷ 2 = 13,5 cm². On vérifie : 6 × 1,5² = 6 × 2,25 = 13,5."
+        }
+      ]
+    }
+  ]
+}

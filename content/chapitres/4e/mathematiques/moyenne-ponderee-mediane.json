@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "id": "moyenne-ponderee-mediane",
+  "title": "Moyenne pondérée, médiane, étendue",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 75,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "calculer une moyenne pondérée, une médiane et une étendue",
+            "comprendre l'effet d'une valeur extrême",
+            "comparer des séries, à la main ou au tableur"
+          ]
+        },
+        {
+          "id": "auto-moyenne-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est la moyenne de 7, 9 et 14 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "7 + 9 + 14 = 30, et 30 ÷ 3 = 10."
+        },
+        {
+          "id": "auto-effectif-total",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un sondage, 5 élèves choisissent le judo, 8 le foot et 7 la danse. Quel est l'effectif total ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "élèves",
+          "explanation": "5 + 8 + 7 = 20 élèves."
+        }
+      ]
+    },
+    {
+      "id": "moyenne",
+      "title": "La moyenne pondérée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "intro-fratrie",
+          "type": "prose",
+          "text": "Dans une classe de 20 élèves, 6 n'ont ni frère ni sœur, 8 en ont un ou une, 5 en ont deux et 1 en a quatre. Écrire 20 nombres serait long : on multiplie chaque valeur par le nombre de fois où elle apparait."
+        },
+        {
+          "id": "def-moyenne-ponderee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Moyenne pondérée",
+          "text": "On multiplie chaque valeur par son **effectif**, on ajoute les produits, puis on divise par l'**effectif total**. Des notes peuvent avoir un **coefficient** : il joue le rôle de l'effectif. 14 (coefficient 2) et 8 (coefficient 1) : (14 × 2 + 8 × 1) ÷ (2 + 1) = 12."
+        },
+        {
+          "id": "table-fratrie",
+          "type": "table",
+          "headers": ["Frères et sœurs", "0", "1", "2", "4"],
+          "rows": [["Élèves", "6", "8", "5", "1"]]
+        },
+        {
+          "id": "calcul-fratrie",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Nombre moyen de frères et sœurs",
+          "lines": [
+            {
+              "latex": "\\dfrac{0 \\times 6 + 1 \\times 8 + 2 \\times 5 + 4 \\times 1}{6 + 8 + 5 + 1}"
+            },
+            {
+              "latex": "\\dfrac{22}{20}",
+              "note": "22 frères et sœurs pour 20 élèves"
+            },
+            {
+              "latex": "1{,}1"
+            }
+          ]
+        },
+        {
+          "id": "warning-effectif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Divise par l'effectif total",
+          "text": "On divise par 20 élèves, pas par les 4 colonnes du tableau. Et les 6 élèves sans frère ni sœur comptent dans l'effectif, même si leur produit est 0."
+        },
+        {
+          "id": "ex-moyenne-tableau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur 10 tirs, un archer obtient 3 fois 10 points, 5 fois 8 points et 2 fois 5 points. Quel est son nombre moyen de points par tir ?",
+          "competencies": ["c4.ogd.statistiques.calculer-moyenne-ponderee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "answer": 8,
+          "tolerance": 0,
+          "explanation": "3 × 10 + 5 × 8 + 2 × 5 = 80 points pour 10 tirs : 80 ÷ 10 = 8. La moyenne de 10, 8 et 5 ne tiendrait pas compte des effectifs."
+        },
+        {
+          "id": "chart-buts",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Buts marqués par match",
+          "series": [
+            {
+              "label": "Effectif",
+              "data": [
+                {
+                  "label": "0 but",
+                  "value": 2
+                },
+                {
+                  "label": "1 but",
+                  "value": 5
+                },
+                {
+                  "label": "2 buts",
+                  "value": 4
+                },
+                {
+                  "label": "3 buts",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres du nombre de matchs. 0 but : 2 matchs, 1 but : 5, 2 buts : 4, 3 buts : 1.",
+          "xLabel": "Nombre de buts",
+          "yLabel": "Nombre de matchs",
+          "yStep": 1
+        },
+        {
+          "id": "ex-moyenne-diagramme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le diagramme donne le nombre de buts d'une équipe pendant 12 matchs. Combien de buts marque-t-elle en moyenne par match ? Arrondis au dixième.",
+          "competencies": ["c4.ogd.statistiques.calculer-moyenne-ponderee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 1.3,
+          "tolerance": 0,
+          "explanation": "0 × 2 + 1 × 5 + 2 × 4 + 3 × 1 = 16 buts en 12 matchs. 16 ÷ 12 ≈ 1,3."
+        },
+        {
+          "id": "ex-coefficients",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Au trimestre, Lola a 15 au contrôle (coefficient 3) et 11 au devoir maison (coefficient 1). Quelle est sa moyenne ?",
+          "competencies": ["c4.ogd.statistiques.calculer-moyenne-ponderee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 14,
+          "tolerance": 0,
+          "explanation": "(15 × 3 + 11 × 1) ÷ (3 + 1) = 56 ÷ 4 = 14. Le contrôle compte trois fois plus : la moyenne est plus proche de 15 que de 11."
+        }
+      ]
+    },
+    {
+      "id": "mediane",
+      "title": "Médiane et étendue",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "def-mediane",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Médiane",
+          "text": "La **médiane** partage une série **rangée** en deux moitiés : au moins la moitié des valeurs lui sont inférieures ou égales, et au moins la moitié lui sont supérieures ou égales."
+        },
+        {
+          "id": "methode-mediane",
+          "type": "steps",
+          "title": "Trouver la médiane",
+          "steps": [
+            {
+              "text": "Ranger les valeurs dans l'ordre croissant."
+            },
+            {
+              "text": "Effectif **impair** : prendre la valeur du milieu."
+            },
+            {
+              "text": "Effectif **pair** : prendre la moyenne des deux valeurs du milieu."
+            }
+          ]
+        },
+        {
+          "id": "exemple-mediane",
+          "type": "callout",
+          "variant": "example",
+          "title": "Deux exemples",
+          "text": "3 ; 5 ; 6 ; 10 ; 14 : cinq valeurs, la médiane est la 3e, soit 6. 3 ; 5 ; 6 ; 10 : quatre valeurs, la médiane est (5 + 6) ÷ 2 = 5,5."
+        },
+        {
+          "id": "def-etendue",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Étendue",
+          "text": "L'**étendue** est la différence entre la plus grande et la plus petite **valeur**. Plus elle est petite, plus les valeurs sont resserrées. Dans le diagramme des buts, les valeurs vont de 0 à 3 buts : l'étendue est 3 buts, quelle que soit la hauteur des barres. Dans un diagramme circulaire, les valeurs se lisent dans les étiquettes des secteurs, pas dans leur taille."
+        },
+        {
+          "id": "warning-valeurs",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Valeurs, pas effectifs",
+          "text": "Il faut **ranger** avant de chercher le milieu. Et pour l'étendue, on soustrait des **valeurs** : dans un tableau ou un diagramme, on ne soustrait pas les effectifs. Avec des températures de −3 °C à 5 °C, l'étendue est 5 − (−3) = 8 °C."
+        },
+        {
+          "id": "ex-mediane-impaire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Voici les pointures de 7 amis : 41 ; 38 ; 40 ; 36 ; 43 ; 38 ; 39. Quelle est la pointure médiane ?",
+          "competencies": ["c4.ogd.statistiques.determiner-mediane"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 39,
+          "tolerance": 0,
+          "explanation": "On range : 36 ; 38 ; 38 ; 39 ; 40 ; 41 ; 43. La 4e valeur est 39. On garde les deux 38."
+        },
+        {
+          "id": "ex-mediane-paire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Voici les durées, en minutes, de 6 trajets : 12 ; 25 ; 8 ; 17 ; 30 ; 14. Quelle est la durée médiane ?",
+          "competencies": ["c4.ogd.statistiques.determiner-mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 15.5,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "On range : 8 ; 12 ; 14 ; 17 ; 25 ; 30. Les valeurs centrales sont 14 et 17 : (14 + 17) ÷ 2 = 15,5 min."
+        },
+        {
+          "id": "ex-interpreter-mediane",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La taille médiane d'une équipe de 15 joueurs est 1,82 m. Que peut-on affirmer ?",
+          "competencies": ["c4.ogd.statistiques.determiner-mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-tous",
+              "text": "La taille la plus fréquente est 1,82 m",
+              "correct": false
+            },
+            {
+              "id": "choix-moy",
+              "text": "La moyenne des tailles est 1,82 m",
+              "correct": false
+            },
+            {
+              "id": "choix-moitie",
+              "text": "Au moins 8 joueurs mesurent 1,82 m ou plus",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec 15 valeurs rangées, la médiane est la 8e : elle et les 7 suivantes sont supérieures ou égales à 1,82 m. La médiane ne donne ni la moyenne, ni la valeur la plus fréquente."
+        },
+        {
+          "id": "ex-etendue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Les températures d'une semaine sont : −2 ; 3 ; 5 ; 1 ; −4 ; 0 ; 6 (en °C). Quelle est l'étendue ?",
+          "competencies": ["c4.ogd.statistiques.calculer-etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 10,
+          "tolerance": 0,
+          "unit": "°C",
+          "explanation": "La plus grande valeur est 6, la plus petite −4. 6 − (−4) = 10 °C. En calculant 6 − 4, on oublierait le signe."
+        },
+        {
+          "id": "ex-etendue-tableau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un tableau indique : 5 élèves ont 0 livre dans leur sac, 9 en ont 2, 7 en ont 3 et 4 en ont 6. Quelle est l'étendue du nombre de livres ?",
+          "competencies": ["c4.ogd.statistiques.calculer-etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "livres",
+          "explanation": "Les valeurs vont de 0 à 6 livres : 6 − 0 = 6. En soustrayant les effectifs, 9 − 4 = 5, on se tromperait de ligne."
+        }
+      ]
+    },
+    {
+      "id": "interpreter",
+      "title": "Interpréter et comparer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "exemple-extreme",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une valeur extrême",
+          "text": "Cinq amis reçoivent 8 €, 10 €, 10 €, 12 € et 15 € d'argent de poche. Moyenne : 11 €. Médiane : 10 €. Un sixième reçoit 71 €. La moyenne passe à 126 ÷ 6 = 21 €, alors que la médiane passe seulement à 11 €."
+        },
+        {
+          "id": "prop-extreme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ce qu'il faut retenir",
+          "text": "Une valeur extrême change beaucoup la **moyenne** et l'**étendue**. **En général**, elle change peu la **médiane**."
+        },
+        {
+          "id": "tip-tableur",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Au tableur",
+          "text": "Si les valeurs sont dans les cellules A1 à A20 : =MOYENNE(A1:A20) ; =MEDIANE(A1:A20) ; =MAX(A1:A20)-MIN(A1:A20) ; =SOMME(A1:A20) pour la somme des valeurs. Le tableur n'a pas besoin que les valeurs soient rangées. Le signe = est indispensable. Pour compter les cellules, attention : de A5 à A12, il y en a 12 − 5 + 1 = 8, car on compte aussi la première."
+        },
+        {
+          "id": "warning-comparer",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un seul nombre ne suffit pas",
+          "text": "Deux séries de même moyenne peuvent être très différentes. Pour comparer, on regarde un indicateur de **position** (moyenne ou médiane) **et** la dispersion (étendue)."
+        },
+        {
+          "id": "ex-valeur-extreme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À une série de 9 prix compris entre 10 € et 20 €, on ajoute un prix de 300 €. Quel indicateur change le moins ?",
+          "competencies": ["c4.ogd.statistiques.interpreter-indicateurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-med",
+              "text": "La médiane",
+              "correct": true
+            },
+            {
+              "id": "choix-moy",
+              "text": "La moyenne",
+              "correct": false
+            },
+            {
+              "id": "choix-et",
+              "text": "L'étendue",
+              "correct": false
+            }
+          ],
+          "explanation": "300 € devient la plus grande valeur, donc l'étendue explose, et le total aussi, donc la moyenne. La médiane reste entre 10 € et 20 €."
+        },
+        {
+          "id": "ex-comparer-coureurs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur 10 courses, Ali et Zoé ont la même moyenne : 52 s. L'étendue est de 2 s pour Ali et de 9 s pour Zoé. Que peut-on dire ?",
+          "competencies": ["c4.ogd.statistiques.comparer-series"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-zoe",
+              "text": "Zoé est plus rapide en moyenne",
+              "correct": false
+            },
+            {
+              "id": "choix-ali",
+              "text": "Ali est plus régulier que Zoé",
+              "correct": true
+            },
+            {
+              "id": "choix-rien",
+              "text": "Leurs résultats sont identiques",
+              "correct": false
+            }
+          ],
+          "explanation": "Les moyennes sont égales : aucun n'est plus rapide en moyenne. Les temps d'Ali sont plus resserrés, car son étendue est plus petite."
+        },
+        {
+          "id": "ex-formule-tableur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les notes sont dans les cellules B2 à B31. Quelle formule donne leur médiane ?",
+          "competencies": ["c4.ogd.statistiques.utiliser-tableur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sans",
+              "text": "MEDIANE(B2:B31)",
+              "correct": false
+            },
+            {
+              "id": "choix-moy",
+              "text": "=(B2+B31)/2",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "=MEDIANE(B2:B31)",
+              "correct": true
+            }
+          ],
+          "explanation": "Une formule commence par =. (B2+B31)/2 est la moyenne de deux cellules seulement."
+        },
+        {
+          "id": "ex-etendue-tableur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle formule calcule l'étendue des valeurs des cellules A1 à A50 ?",
+          "competencies": [
+            "c4.ogd.statistiques.utiliser-tableur",
+            "c4.ogd.statistiques.calculer-etendue"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "=MAX(A1:A50)-MIN(A1:A50)",
+              "correct": true
+            },
+            {
+              "id": "choix-cell",
+              "text": "=A50-A1",
+              "correct": false
+            },
+            {
+              "id": "choix-somme",
+              "text": "=SOMME(A1:A50)/50",
+              "correct": false
+            }
+          ],
+          "explanation": "L'étendue est la plus grande valeur moins la plus petite. =A50-A1 ne convient que si les valeurs sont rangées. La troisième formule calcule la moyenne."
+        },
+        {
+          "id": "ex-nb-cellules",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un tableur calcule =SOMME(C3:C27) pour des valeurs qui remplissent toutes ces cellules. Par combien faut-il diviser cette somme pour obtenir la moyenne ?",
+          "competencies": ["c4.ogd.statistiques.utiliser-tableur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 25,
+          "tolerance": 0,
+          "explanation": "De la ligne 3 à la ligne 27, il y a 27 − 3 + 1 = 25 cellules. En calculant 27 − 3, on oublie la première."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 30,
+      "blocks": [
+        {
+          "id": "ex-note-manquante",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quatre joueurs ont marqué en moyenne 12 points. Avec un cinquième, la moyenne est 11 points. Combien de points le cinquième a-t-il marqués ?",
+          "competencies": [
+            "c4.ogd.statistiques.interpreter-indicateurs",
+            "c4.ogd.statistiques.calculer-moyenne-ponderee"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "Total pour 4 joueurs : 4 × 12 = 48. Total pour 5 : 5 × 11 = 55. Le cinquième a marqué 55 − 48 = 7 points."
+        },
+        {
+          "id": "ex-salaires",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une entreprise de 11 salariés, la moyenne des salaires est 2 600 € et la médiane 1 900 €. Que peut-on en déduire ?",
+          "competencies": ["c4.ogd.statistiques.interpreter-indicateurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moitie",
+              "text": "La moitié des salariés gagnent plus de 2 600 €",
+              "correct": false
+            },
+            {
+              "id": "choix-gros",
+              "text": "Quelques salaires élevés tirent la moyenne vers le haut",
+              "correct": true
+            },
+            {
+              "id": "choix-err",
+              "text": "Il y a une erreur : moyenne et médiane sont toujours proches",
+              "correct": false
+            }
+          ],
+          "explanation": "Au moins la moitié des salariés gagnent 1 900 € ou moins. Si la moyenne est bien plus grande, c'est que quelques salaires sont très élevés. Les deux indicateurs peuvent être très différents."
+        },
+        {
+          "id": "ex-deux-classes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "4e A : médiane 12, étendue 15. 4e B : médiane 12, étendue 6. Quelle phrase est vraie ?",
+          "competencies": ["c4.ogd.statistiques.comparer-series"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-niveau",
+              "text": "La 4e A a de meilleurs résultats",
+              "correct": false
+            },
+            {
+              "id": "choix-moy",
+              "text": "Les deux classes ont la même moyenne",
+              "correct": false
+            },
+            {
+              "id": "choix-het",
+              "text": "Les notes de la 4e B sont plus resserrées",
+              "correct": true
+            }
+          ],
+          "explanation": "Les médianes sont égales : aucune classe n'a de meilleure médiane. L'étendue de la 4e B est plus petite. On ne connait pas les moyennes."
+        },
+        {
+          "id": "ex-choisir-pile",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On a testé des piles de deux marques. Marque X : durée moyenne 40 h, étendue 4 h. Marque Y : durée moyenne 41 h, étendue 30 h. On veut une lampe qui tienne au moins 35 h. Quelle marque est la plus sûre ?",
+          "competencies": ["c4.ogd.statistiques.comparer-series"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "X : aucune pile testée n'a duré moins de 36 h",
+              "correct": true
+            },
+            {
+              "id": "choix-y",
+              "text": "Y : sa moyenne est plus grande",
+              "correct": false
+            },
+            {
+              "id": "choix-egal",
+              "text": "Peu importe : les moyennes sont presque égales",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour X, la moyenne est 40 h et l'écart entre les valeurs extrêmes est 4 h : aucune valeur n'est plus de 4 h en dessous de la moyenne, donc toutes dépassent ou valent 36 h. Pour Y, certaines piles ont pu durer beaucoup moins."
+        },
+        {
+          "id": "ex-mediane-tableau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "15 familles répondent à une question : 4 n'ont pas d'animal, 5 en ont un, 3 en ont deux et 3 en ont trois. Quel est le nombre médian d'animaux ?",
+          "competencies": ["c4.ogd.statistiques.determiner-mediane"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 1,
+          "tolerance": 0,
+          "explanation": "Il y a 15 valeurs rangées : la médiane est la 8e. Les 4 premières valent 0 et les 5 suivantes valent 1 : la 8e vaut 1."
+        },
+        {
+          "id": "ex-etendue-inconnue",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L'étendue des tailles d'une équipe est 27 cm. Le plus petit joueur mesure 158 cm. Combien mesure le plus grand ?",
+          "competencies": ["c4.ogd.statistiques.calculer-etendue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 185,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Plus grande valeur − 158 = 27, donc la plus grande valeur est 158 + 27 = 185 cm."
+        },
+        {
+          "id": "ex-moyenne-ponderee-tableur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un tableur, les valeurs sont en B1:B5 et leurs effectifs en C1:C5. La cellule D6 contient la somme des produits valeur × effectif. Quelle formule donne la moyenne ?",
+          "competencies": [
+            "c4.ogd.statistiques.utiliser-tableur",
+            "c4.ogd.statistiques.calculer-moyenne-ponderee"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-cinq",
+              "text": "=D6/5",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "=D6/SOMME(C1:C5)",
+              "correct": true
+            },
+            {
+              "id": "choix-moy",
+              "text": "=MOYENNE(B1:B5)",
+              "correct": false
+            }
+          ],
+          "explanation": "On divise par l'effectif total, la somme des effectifs. 5 est le nombre de valeurs différentes, et MOYENNE(B1:B5) ne tient pas compte des effectifs."
+        },
+        {
+          "id": "ex-rediger-stat",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 10,
+          "statement": "Voici les temps, en secondes, de deux nageurs sur 6 longueurs. Nino : 31 ; 33 ; 30 ; 32 ; 34 ; 32. Maé : 28 ; 38 ; 29 ; 30 ; 37 ; 30. 1) Calcule la moyenne, la médiane et l'étendue de chaque série. 2) Qui est le plus régulier ? 3) Le relais demande le nageur qui a la meilleure chance de faire moins de 31 s sur une longueur. Qui choisir ?",
+          "solution": "1) Nino : 192 ÷ 6 = 32 s de moyenne. Rangés : 30 ; 31 ; 32 ; 32 ; 33 ; 34, la médiane est 32 s et l'étendue 4 s. Maé : 192 ÷ 6 = 32 s de moyenne. Rangés : 28 ; 29 ; 30 ; 30 ; 37 ; 38, la médiane est 30 s et l'étendue 10 s. 2) Nino, dont l'étendue est la plus petite. 3) Maé a nagé 4 longueurs sur 6 en moins de 31 s, et Nino une seule : on choisit Maé."
+        }
+      ]
+    }
+  ]
+}

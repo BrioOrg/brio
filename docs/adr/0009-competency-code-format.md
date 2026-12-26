@@ -104,8 +104,11 @@ invariant: on any date, each niveau belongs to exactly one programme.
 
 Applied in 2026 for 5e: 71 `cycle4-2026` entries, 36 `cycle4-2020` entries
 narrowed to 4e/3e, and the 6 entries taught only in 5e deprecated
-(`c4.geo.triangles.inegalite` with `remplacePar: []` until the 4e codes exist).
-To repeat for 4e in 2027 and 3e in 2028. New codes must not reuse an existing
+(`c4.geo.triangles.inegalite` with `remplacePar: []`).
+Applied for 4e ahead of September 2027 (issue #358), so that its chapters are
+written once: 53 new entries, 5 entries extended from 5e to 4e, the remaining
+`cycle4-2020` entries narrowed to 3e, and the 19 taught only in 4e deprecated.
+To repeat for 3e in 2028. New codes must not reuse an existing
 string even for an unchanged capability; verb-first `capacite` segments
 (`additionner-soustraire` vs. 2020 `addition-soustraction`) keep them distinct.
 

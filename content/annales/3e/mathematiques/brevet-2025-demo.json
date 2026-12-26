@@ -17,7 +17,7 @@
           "type": "exercise",
           "exerciseType": "multiple-choice",
           "prompt": "Dans un triangle ABC rectangle en A, quel côté est l'hypoténuse ?",
-          "competencies": ["c4.geo.pythagore.reconnaitre-hypotenuse"],
+          "competencies": ["c4.geo.pythagore.calculer"],
           "difficulty": "introduction",
           "multiple": false,
           "choices": [

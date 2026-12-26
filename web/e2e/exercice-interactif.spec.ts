@@ -79,7 +79,7 @@ test('skipping an exercise is allowed, and the strip says so', async ({ page, is
 
   await page.getByRole('button', { name: /Passer/ }).click()
   await expect(page).toHaveURL(`${CHAPITRE}?diapo=methode-prose`)
-  await expect(page.getByRole('link', { name: /^Diapo 4 sur 10 .* Sans réponse$/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Diapo 4 sur 28 .* Sans réponse$/ })).toBeVisible()
 })
 
 // The rewards of #248. The fake backend never awards XP, so a right answer here is one that earns
@@ -93,7 +93,10 @@ test.describe('rewards (MOTION.md)', () => {
       const fin = performance.now() + 1200
       while (performance.now() < fin) {
         const feuille = document.querySelector('[data-feuille-resultat]')
-        vus.particules = Math.max(vus.particules, document.querySelectorAll('[data-eclats] > *').length)
+        vus.particules = Math.max(
+          vus.particules,
+          document.querySelectorAll('[data-eclats] > *').length
+        )
         vus.animations = Math.max(
           vus.animations,
           (feuille?.getAnimations({ subtree: true }) ?? []).filter(

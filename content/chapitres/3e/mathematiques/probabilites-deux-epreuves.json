@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "id": "probabilites-deux-epreuves",
+  "title": "Probabilités : une et deux épreuves",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 71,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "utiliser le vocabulaire et les propriétés des probabilités ;",
+            "calculer une probabilité à une ou deux épreuves ;",
+            "relier fréquence observée et probabilité."
+          ]
+        },
+        {
+          "id": "auto-fraction-decimal",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 3/8 sous forme décimale.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.375,
+          "tolerance": 0,
+          "explanation": "3 ÷ 8 = 0,375."
+        },
+        {
+          "id": "auto-de",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance un dé équilibré à 6 faces. Combien d'issues donnent un nombre supérieur ou égal à 3 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "3, 4, 5 et 6 : quatre issues. « Supérieur ou égal » compte aussi 3."
+        }
+      ]
+    },
+    {
+      "id": "proprietes",
+      "title": "Vocabulaire et propriétés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "def-vocabulaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Expérience, issue, évènement",
+          "text": "Une **expérience aléatoire** a plusieurs résultats possibles, les **issues**, et on ne peut pas prévoir lequel se produira. Un **évènement** est une condition qui est réalisée, ou non, selon l'issue obtenue."
+        },
+        {
+          "id": "def-probabilite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Probabilité",
+          "text": "La **probabilité** d'un évènement est un nombre compris entre 0 et 1 qui mesure ses chances de se produire. Un évènement **impossible** a une probabilité de 0, un évènement **certain** une probabilité de 1. La somme des probabilités de **toutes** les issues est égale à 1."
+        },
+        {
+          "id": "def-equiprobabilite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Équiprobabilité",
+          "text": "Quand toutes les issues ont la même probabilité, on dit qu'il y a **équiprobabilité**. La probabilité d'un évènement est alors le nombre d'issues favorables divisé par le nombre total d'issues."
+        },
+        {
+          "id": "def-contraire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Évènement contraire et évènements incompatibles",
+          "text": "L'évènement **contraire** de A se réalise quand A ne se réalise pas. Sa probabilité est 1 − p(A). Deux évènements sont **incompatibles** s'ils ne peuvent pas se produire en même temps : la probabilité que l'un **ou** l'autre se réalise est alors la somme de leurs probabilités."
+        },
+        {
+          "id": "exemple-urne",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Un sac contient 4 boules rouges, 5 bleues et 1 verte, indiscernables au toucher. On tire une boule au hasard. La probabilité d'obtenir une rouge est 4/10 = 0,4. La probabilité de **ne pas** obtenir une rouge est 1 − 0,4 = 0,6."
+        },
+        {
+          "id": "warning-equiprobable",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux issues ne sont pas toujours équiprobables",
+          "text": "Avec ce sac, il y a trois couleurs, mais la probabilité d'obtenir la verte n'est pas 1/3 : c'est 1/10. On compte les **boules**, pas les couleurs."
+        },
+        {
+          "id": "ex-une-epreuve",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un sac contient 7 jetons noirs, 5 blancs et 8 gris, indiscernables au toucher. On tire un jeton au hasard. Quelle est la probabilité d'obtenir un jeton blanc ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.25,
+          "tolerance": 0,
+          "explanation": "Il y a 7 + 5 + 8 = 20 jetons, dont 5 blancs : 5 ÷ 20 = 0,25. On ne divise pas par le nombre de couleurs."
+        },
+        {
+          "id": "ex-contraire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La probabilité qu'il pleuve demain est 0,35. Quelle est la probabilité qu'il ne pleuve pas ?",
+          "competencies": ["c4.ogd.probabilites.proprietes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.65,
+          "tolerance": 0,
+          "explanation": "« Il ne pleut pas » est l'évènement contraire : 1 − 0,35 = 0,65."
+        },
+        {
+          "id": "ex-somme-issues",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une roue truquée peut s'arrêter sur A, B ou C. La probabilité de A est 0,5 et celle de B est 0,2. Quelle est la probabilité de C ?",
+          "competencies": ["c4.ogd.probabilites.proprietes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.3,
+          "tolerance": 0,
+          "explanation": "La somme des probabilités de toutes les issues est 1. 1 − (0,5 + 0,2) = 0,3."
+        },
+        {
+          "id": "ex-valeur-impossible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces nombres ne peut pas être une probabilité ?",
+          "competencies": ["c4.ogd.probabilites.proprietes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-0",
+              "text": "0",
+              "correct": false
+            },
+            {
+              "id": "choix-54",
+              "text": "$\\dfrac{5}{4}$",
+              "correct": true
+            },
+            {
+              "id": "choix-45",
+              "text": "45 %",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\dfrac{5}{4} = 1{,}25$ est supérieur à 1. 0 est la probabilité d'un évènement impossible, et 45 % = 0,45 est bien compris entre 0 et 1."
+        }
+      ]
+    },
+    {
+      "id": "deux-epreuves",
+      "title": "Expériences à deux épreuves",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 27,
+      "blocks": [
+        {
+          "id": "intro-deux-epreuves",
+          "type": "prose",
+          "text": "On lance une pièce équilibrée deux fois de suite. Pour ne rien oublier, on dessine un **arbre** ou un **tableau à double entrée**. Chaque chemin de l'arbre est une issue."
+        },
+        {
+          "id": "arbre-pieces",
+          "type": "tree",
+          "outcomes": true,
+          "root": {
+            "children": [
+              {
+                "label": "P",
+                "children": [
+                  {
+                    "label": "P"
+                  },
+                  {
+                    "label": "F"
+                  }
+                ]
+              },
+              {
+                "label": "F",
+                "children": [
+                  {
+                    "label": "P"
+                  },
+                  {
+                    "label": "F"
+                  }
+                ]
+              }
+            ]
+          },
+          "alt": "Arbre de deux lancers d'une pièce. Premier lancer : P ou F. Second lancer : P ou F. Les quatre issues sont (P ; P), (P ; F), (F ; P) et (F ; F).",
+          "caption": "P : pile, F : face. Quatre issues équiprobables."
+        },
+        {
+          "id": "exemple-pieces",
+          "type": "callout",
+          "variant": "example",
+          "title": "Lire l'arbre",
+          "text": "Une seule issue sur 4 donne deux fois pile : la probabilité est 1/4. Deux issues donnent un pile et un face, (P ; F) et (F ; P) : la probabilité est 2/4 = 1/2."
+        },
+        {
+          "id": "intro-somme-des",
+          "type": "prose",
+          "text": "Avec deux dés, un tableau est plus pratique. On lance deux dés équilibrés à 6 faces et on calcule la **somme**. Il y a 6 × 6 = 36 issues équiprobables."
+        },
+        {
+          "id": "table-somme",
+          "type": "table",
+          "headers": ["+", "1", "2", "3", "4", "5", "6"],
+          "rows": [
+            ["**1**", "2", "3", "4", "5", "6", "7"],
+            ["**2**", "3", "4", "5", "6", "7", "8"],
+            ["**3**", "4", "5", "6", "7", "8", "9"],
+            ["**4**", "5", "6", "7", "8", "9", "10"],
+            ["**5**", "6", "7", "8", "9", "10", "11"],
+            ["**6**", "7", "8", "9", "10", "11", "12"]
+          ],
+          "caption": "En ligne, le premier dé ; en colonne, le second."
+        },
+        {
+          "id": "exemple-somme",
+          "type": "callout",
+          "variant": "example",
+          "title": "Lire le tableau",
+          "text": "La somme 4 apparait 3 fois : sa probabilité est 3/36 = 1/12. La somme 12 n'apparait qu'une fois : sa probabilité est 1/36. Les sommes ne sont pas équiprobables, alors que les 36 cases le sont."
+        },
+        {
+          "id": "intro-arbre-pondere",
+          "type": "prose",
+          "text": "Quand les issues ne sont pas équiprobables, on écrit la probabilité sur chaque branche de l'arbre. Un sac contient 3 boules rouges et 2 boules bleues. On tire une boule, on la **remet**, puis on en tire une autre."
+        },
+        {
+          "id": "arbre-pondere",
+          "type": "tree",
+          "outcomes": true,
+          "root": {
+            "children": [
+              {
+                "label": "R",
+                "probability": "3/5",
+                "children": [
+                  {
+                    "label": "R",
+                    "probability": "3/5"
+                  },
+                  {
+                    "label": "B",
+                    "probability": "2/5"
+                  }
+                ]
+              },
+              {
+                "label": "B",
+                "probability": "2/5",
+                "children": [
+                  {
+                    "label": "R",
+                    "probability": "3/5"
+                  },
+                  {
+                    "label": "B",
+                    "probability": "2/5"
+                  }
+                ]
+              }
+            ]
+          },
+          "alt": "Arbre pondéré de deux tirages avec remise. Premier tirage : R avec la probabilité 3/5, B avec la probabilité 2/5. Second tirage : mêmes probabilités.",
+          "caption": "Tirage avec remise : les probabilités sont les mêmes au second tirage."
+        },
+        {
+          "id": "def-produit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Règle du produit",
+          "text": "La probabilité d'une issue est le **produit** des probabilités écrites sur son chemin. Si plusieurs chemins réalisent l'évènement, on **ajoute** leurs probabilités."
+        },
+        {
+          "id": "calcul-meme-couleur",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Probabilité de tirer deux boules de la même couleur",
+          "lines": [
+            {
+              "latex": "\\dfrac{3}{5} \\times \\dfrac{3}{5} + \\dfrac{2}{5} \\times \\dfrac{2}{5}"
+            },
+            {
+              "latex": "= \\dfrac{9}{25} + \\dfrac{4}{25}",
+              "note": "rouge puis rouge, ou bleue puis bleue"
+            },
+            {
+              "latex": "= \\dfrac{13}{25}",
+              "note": "soit 0,52"
+            }
+          ]
+        },
+        {
+          "id": "warning-remise",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Avec ou sans remise ?",
+          "text": "**Sans remise**, il reste une boule de moins au second tirage et les probabilités changent. Après une première boule rouge, il resterait 2 rouges et 2 bleues : la probabilité de tirer encore une rouge serait 2/4 et non 3/5."
+        },
+        {
+          "id": "tip-au-moins",
+          "type": "callout",
+          "variant": "tip",
+          "title": "« Au moins un »",
+          "text": "Pour calculer la probabilité d'obtenir « au moins un », pense à l'évènement contraire : « aucun »."
+        },
+        {
+          "id": "ex-deux-des-somme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance deux dés équilibrés à 6 faces et on ajoute les résultats. Combien d'issues, sur les 36, donnent une somme égale à 9 ?",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "(3 ; 6), (4 ; 5), (5 ; 4) et (6 ; 3) : 4 issues. (4 ; 5) et (5 ; 4) sont deux issues différentes."
+        },
+        {
+          "id": "ex-piece-et-de",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance une pièce équilibrée et un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir « face » et un 6 ?",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-12",
+              "text": "$\\dfrac{1}{12}$",
+              "correct": true
+            },
+            {
+              "id": "choix-8",
+              "text": "$\\dfrac{1}{8}$",
+              "correct": false
+            },
+            {
+              "id": "choix-23",
+              "text": "$\\dfrac{2}{3}$",
+              "correct": false
+            }
+          ],
+          "explanation": "Il y a 2 × 6 = 12 issues équiprobables, et une seule convient. On multiplie : $\\dfrac{1}{2} \\times \\dfrac{1}{6} = \\dfrac{1}{12}$. Avec $\\dfrac{1}{8}$, on a ajouté le nombre d'issues. Avec $\\dfrac{2}{3}$, on a ajouté les probabilités."
+        },
+        {
+          "id": "ex-produit-branches",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un joueur de basket réussit chaque lancer franc avec la probabilité 0,7. Les lancers ne s'influencent pas. Il tire deux fois. Quelle est la probabilité qu'il réussisse les deux lancers ?",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.49,
+          "tolerance": 0,
+          "explanation": "On multiplie les probabilités le long du chemin : 0,7 × 0,7 = 0,49."
+        },
+        {
+          "id": "ex-au-moins-un",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un joueur de basket réussit chaque lancer franc avec la probabilité 0,8. Les lancers ne s'influencent pas. Il tire deux fois. Quelle est la probabilité qu'il réussisse **au moins un** lancer ?",
+          "competencies": ["c4.ogd.probabilites.proprietes", "c4.ogd.probabilites.calculer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 0.96,
+          "tolerance": 0,
+          "explanation": "Le contraire est « il rate les deux », de probabilité 0,2 × 0,2 = 0,04. Donc 1 − 0,04 = 0,96. Passer par le contraire évite d'ajouter trois chemins."
+        },
+        {
+          "id": "ex-sans-remise",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un sac contient 4 bonbons à la fraise et 2 au citron. On en prend un au hasard, on le mange, puis on en prend un second. Quelle est la probabilité de manger deux bonbons à la fraise ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 0.4,
+          "tolerance": 0,
+          "explanation": "La première probabilité est 4/6. Il reste ensuite 5 bonbons, dont 3 à la fraise : 3/5. Donc 4/6 × 3/5 = 12/30 = 0,4. Avec 4/6 deux fois, on supposerait que le premier bonbon est remis."
+        }
+      ]
+    },
+    {
+      "id": "frequences",
+      "title": "Des fréquences aux probabilités",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-frequences",
+          "type": "prose",
+          "text": "Une punaise peut tomber sur la tête ou sur la pointe. Aucune symétrie ne permet de prévoir la probabilité. On peut alors répéter l'expérience un grand nombre de fois et observer la **fréquence**."
+        },
+        {
+          "id": "def-frequence",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fréquence observée",
+          "text": "La **fréquence** d'une issue est le nombre de fois où elle se produit, divisé par le nombre total d'essais. Quand on répète l'expérience un **très grand** nombre de fois, la fréquence se rapproche en général de la probabilité."
+        },
+        {
+          "id": "table-pile",
+          "type": "table",
+          "headers": ["Nombre de lancers", "10", "100", "1 000", "10 000"],
+          "rows": [
+            ["Nombre de « pile »", "7", "46", "511", "4 987"],
+            ["Fréquence de « pile »", "0,7", "0,46", "0,511", "0,498 7"]
+          ],
+          "caption": "Exemple de résultats pour une pièce équilibrée."
+        },
+        {
+          "id": "warning-memoire",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La pièce n'a pas de mémoire",
+          "text": "Après cinq « pile » de suite, la probabilité d'obtenir « face » au lancer suivant est toujours 1/2. Le hasard ne « rattrape » pas les lancers passés. Et une fréquence de 0,7 sur 10 lancers ne prouve pas que la pièce est truquée."
+        },
+        {
+          "id": "ex-calculer-frequence",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On a lancé une punaise 250 fois. Elle est tombée 160 fois sur la tête. Quelle est la fréquence de « tête » ?",
+          "competencies": ["c4.ogd.probabilites.frequences"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.64,
+          "tolerance": 0,
+          "explanation": "160 ÷ 250 = 0,64."
+        },
+        {
+          "id": "ex-de-memoire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un dé équilibré à 6 faces vient de donner trois fois de suite un 6. Au prochain lancer, la probabilité d'obtenir un 6 est :",
+          "competencies": ["c4.ogd.probabilites.frequences", "c4.ogd.probabilites.proprietes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins",
+              "text": "inférieure à 1/6, car le 6 est déjà beaucoup sorti",
+              "correct": false
+            },
+            {
+              "id": "choix-plus",
+              "text": "supérieure à 1/6, car la série continue",
+              "correct": false
+            },
+            {
+              "id": "choix-egal",
+              "text": "égale à 1/6",
+              "correct": true
+            }
+          ],
+          "explanation": "Le dé n'a pas de mémoire : chaque lancer est indépendant des précédents. La fréquence du 6 se rapproche de 1/6 sur un très grand nombre de lancers, sans que le dé compense ni continue une série."
+        },
+        {
+          "id": "ex-de-truque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance un dé 6 000 fois et on obtient 1 520 fois le 6. Que peut-on penser ?",
+          "competencies": ["c4.ogd.probabilites.frequences"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-normal",
+              "text": "C'est normal : on attend environ 1 500 fois le 6",
+              "correct": false
+            },
+            {
+              "id": "choix-truque",
+              "text": "Le dé est sans doute déséquilibré : on attend environ 1 000 fois le 6",
+              "correct": true
+            },
+            {
+              "id": "choix-rien",
+              "text": "On ne peut rien dire, car le hasard explique tout",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour un dé équilibré, on attend environ 6 000 ÷ 6 = 1 000 fois le 6. Un écart de plus de 500 sur 6 000 lancers est très improbable. Sur 12 lancers, on n'aurait rien pu dire."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "ex-attendre-nombre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une roue équilibrée a 8 secteurs identiques, dont 3 sont gagnants. On la fait tourner 400 fois. Environ combien de fois peut-on s'attendre à gagner ?",
+          "competencies": ["c4.ogd.probabilites.frequences"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 150,
+          "tolerance": 0,
+          "explanation": "La probabilité de gagner est 3/8. Sur 400 essais, on attend environ 3/8 × 400 = 150 victoires. Le nombre observé peut être un peu différent."
+        },
+        {
+          "id": "ex-produit-pair",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance deux dés équilibrés à 6 faces et on multiplie les résultats. Quelle est la probabilité d'obtenir un produit **impair** ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 0.25,
+          "tolerance": 0,
+          "explanation": "Le produit est impair si les deux nombres sont impairs : 1, 3 ou 5 sur chaque dé. Il y a 3 × 3 = 9 issues sur 36, soit 9/36 = 0,25."
+        },
+        {
+          "id": "ex-comparer-urnes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L'urne A contient 3 boules gagnantes sur 10. L'urne B contient 5 boules gagnantes sur 20. Dans quelle urne a-t-on le plus de chances de gagner ?",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-a",
+              "text": "L'urne A",
+              "correct": true
+            },
+            {
+              "id": "choix-b",
+              "text": "L'urne B, car elle a plus de boules gagnantes",
+              "correct": false
+            },
+            {
+              "id": "choix-egal",
+              "text": "Aucune différence",
+              "correct": false
+            }
+          ],
+          "explanation": "3/10 = 0,3 et 5/20 = 0,25. Ce qui compte est la proportion de boules gagnantes, pas leur nombre."
+        },
+        {
+          "id": "ex-menu",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cantine propose 5 plats et 4 desserts. On choisit au hasard un plat, puis un dessert. Le gratin et la compote sont au menu. Quelle est la probabilité d'obtenir les deux ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.05,
+          "tolerance": 0,
+          "explanation": "Il y a 5 × 4 = 20 menus équiprobables, et un seul convient : 1/20 = 0,05. En ajoutant 5 + 4, on ne compterait pas tous les menus."
+        },
+        {
+          "id": "ex-rediger-roue",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Une roue équilibrée a 4 secteurs identiques numérotés 1, 2, 3 et 4. On la fait tourner deux fois et on ajoute les résultats. 1) Fais un tableau à double entrée des sommes possibles. 2) Quelle somme est la plus probable ? Quelle est sa probabilité ? 3) Calcule la probabilité d'obtenir une somme supérieure ou égale à 6.",
+          "solution": "1) Le tableau a 4 × 4 = 16 cases équiprobables. Ses lignes sont : 2, 3, 4, 5 ; puis 3, 4, 5, 6 ; puis 4, 5, 6, 7 ; puis 5, 6, 7, 8. Les sommes vont de 2 à 8. 2) La somme 5 apparait 4 fois, plus que toutes les autres. Sa probabilité est 4/16 = 1/4. 3) La somme 6 apparait 3 fois, la somme 7 apparait 2 fois et la somme 8 une fois : 6 cases sur 16, soit 6/16 = 3/8."
+        }
+      ]
+    }
+  ]
+}

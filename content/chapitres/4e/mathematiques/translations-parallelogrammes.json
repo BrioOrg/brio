@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "id": "translations-parallelogrammes",
+  "title": "Translations et parallélogrammes",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 50,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "construire l'image d'une figure par une translation",
+            "relier translation et parallélogramme",
+            "utiliser ce que la translation conserve"
+          ]
+        },
+        {
+          "id": "auto-parallelogramme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un parallélogramme, que peut-on dire des côtés opposés ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "Ils sont parallèles et de même longueur",
+              "correct": true
+            },
+            {
+              "id": "choix-perp",
+              "text": "Ils sont perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-mil",
+              "text": "Ils se coupent en leur milieu",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont les **diagonales** qui se coupent en leur milieu, pas les côtés."
+        },
+        {
+          "id": "auto-symetrie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle transformation fait faire un demi-tour à une figure ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-axe",
+              "text": "La symétrie axiale",
+              "correct": false
+            },
+            {
+              "id": "choix-centre",
+              "text": "La symétrie centrale",
+              "correct": true
+            },
+            {
+              "id": "choix-agr",
+              "text": "Un agrandissement",
+              "correct": false
+            }
+          ],
+          "explanation": "La symétrie centrale fait tourner la figure d'un demi-tour autour de son centre. La symétrie axiale la retourne."
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Faire glisser une figure",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "intro-glisser",
+          "type": "prose",
+          "text": "Une pièce avance tout droit sur un tapis roulant d'usine. Tous ses points se déplacent dans la même direction, dans le même sens et de la même longueur. La pièce n'a ni tourné, ni changé de taille : c'est une translation."
+        },
+        {
+          "id": "def-translation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Translation",
+          "text": "La **translation qui transforme A en B** déplace chaque point dans la direction de la droite (AB), dans le sens de A vers B, d'une longueur égale à AB. Le point obtenu est l'**image** du point de départ."
+        },
+        {
+          "id": "fig-translation",
+          "type": "figure",
+          "alt": "Un repère quadrillé. Une flèche va de A à B : 4 carreaux vers la droite et 1 vers le haut. Le triangle MNP et son image sont décalés du même déplacement.",
+          "caption": "La translation qui transforme A en B : 4 carreaux à droite, 1 vers le haut.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1
+              },
+              "y": {
+                "from": 0,
+                "to": 8,
+                "step": 1
+              },
+              "grid": true
+            },
+            "points": [
+              {
+                "name": "A",
+                "x": 1,
+                "y": 6,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "B",
+                "x": 5,
+                "y": 7,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "M",
+                "x": 2,
+                "y": 1,
+                "label": {
+                  "placement": "left"
+                }
+              },
+              {
+                "name": "N",
+                "x": 4,
+                "y": 1,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "P",
+                "x": 3,
+                "y": 3,
+                "label": {
+                  "placement": "above"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["M", "N", "P"],
+                "tone": 1
+              }
+            ],
+            "transformations": [
+              {
+                "kind": "translation",
+                "from": "A",
+                "to": "B",
+                "source": ["M", "N", "P"]
+              }
+            ],
+            "vectors": [
+              {
+                "from": "A",
+                "to": "B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "prop-parallelogramme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le parallélogramme",
+          "text": "Si la translation qui transforme A en B transforme M en M′, et si M n'est pas sur la droite (AB), alors **ABM′M** est un **parallélogramme**. Inversement, si ABM′M est un parallélogramme, alors la translation qui transforme A en B transforme M en M′."
+        },
+        {
+          "id": "methode-image",
+          "type": "steps",
+          "title": "Construire l'image de M sans quadrillage",
+          "steps": [
+            {
+              "text": "Tracer la parallèle à (AB) passant par M."
+            },
+            {
+              "text": "Reporter la longueur AB au compas à partir de M, dans le sens de A vers B."
+            },
+            {
+              "text": "Vérifier : ABM′M est un parallélogramme."
+            }
+          ]
+        },
+        {
+          "id": "tip-quadrillage",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Sur un quadrillage",
+          "text": "Compte le déplacement de A à B : combien de carreaux à droite ou à gauche, combien vers le haut ou vers le bas. Fais le même déplacement à partir de M."
+        },
+        {
+          "id": "warning-ordre-sommets",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L'ordre des sommets",
+          "text": "On écrit ABM′M, et non ABMM′ : on tourne autour du quadrilatère. De B, on va à M′, l'image de M, puis on revient à M. Et la translation de A vers B n'est pas celle de B vers A : le **sens** est opposé."
+        },
+        {
+          "id": "ex-reconnaitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mouvement est une translation ?",
+          "competencies": ["c4.geo.transformations.construire-translation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-roue",
+              "text": "Une roue de vélo qui tourne sur place",
+              "correct": false
+            },
+            {
+              "id": "choix-asc",
+              "text": "Un ascenseur qui monte",
+              "correct": true
+            },
+            {
+              "id": "choix-page",
+              "text": "Une page de livre qu'on tourne",
+              "correct": false
+            }
+          ],
+          "explanation": "L'ascenseur glisse tout droit sans tourner. La roue et la page tournent autour d'un axe."
+        },
+        {
+          "id": "ex-parallelogramme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La translation qui transforme E en F transforme R en S. R n'est pas sur (EF). Quel quadrilatère est un parallélogramme ?",
+          "competencies": ["c4.geo.transformations.construire-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-efsr",
+              "text": "EFSR",
+              "correct": true
+            },
+            {
+              "id": "choix-efrs",
+              "text": "EFRS",
+              "correct": false
+            },
+            {
+              "id": "choix-esfr",
+              "text": "ESFR",
+              "correct": false
+            }
+          ],
+          "explanation": "On va de E à F, puis à S, l'image de R, puis à R. Dans EFRS, on croiserait la figure. Dans ESFR, [EF] serait une diagonale, alors que c'est un côté."
+        },
+        {
+          "id": "ex-quadrillage",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur un quadrillage, une translation déplace A(2 ; 5) en B(8 ; 3). Quelle est l'ordonnée de l'image du point M(1 ; 4) ?",
+          "competencies": ["c4.geo.transformations.construire-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 2,
+          "tolerance": 0,
+          "explanation": "De A à B, l'ordonnée passe de 5 à 3 : elle diminue de 2. L'ordonnée de l'image est 4 − 2 = 2. Son abscisse est 1 + 6 = 7."
+        },
+        {
+          "id": "ex-sens-inverse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une translation transforme K en L. Quelle translation ramène chaque point à sa position de départ ?",
+          "competencies": ["c4.geo.transformations.construire-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-meme",
+              "text": "La même translation, appliquée une seconde fois",
+              "correct": false
+            },
+            {
+              "id": "choix-kk",
+              "text": "Aucune : une translation ne s'annule pas",
+              "correct": false
+            },
+            {
+              "id": "choix-lk",
+              "text": "Celle qui transforme L en K",
+              "correct": true
+            }
+          ],
+          "explanation": "Même direction, même longueur, sens opposé : on revient au départ. Appliquer deux fois la même translation déplace deux fois plus loin."
+        }
+      ]
+    },
+    {
+      "id": "proprietes",
+      "title": "Ce que la translation conserve",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "prop-conservation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Propriétés de conservation",
+          "text": "Une translation **conserve** les longueurs, les mesures d'angles, les aires, l'alignement et les milieux. La figure et son image sont superposables."
+        },
+        {
+          "id": "prop-droite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Image d'une droite",
+          "text": "L'image d'une droite par une translation est une droite **parallèle** à celle-ci. Si le déplacement se fait le long de la droite, elle est sa propre image."
+        },
+        {
+          "id": "fig-angles",
+          "type": "figure",
+          "alt": "Deux droites parallèles coupées par une sécante. La translation qui transforme A en B le long de la sécante transforme l'angle en A en l'angle correspondant en B.",
+          "caption": "La translation qui transforme A en B transforme la droite (d) en une droite parallèle, et l'angle en A en l'angle en B.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 2,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": 4,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 8,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                }
+              },
+              {
+                "name": "D",
+                "x": 10,
+                "y": 4,
+                "label": {
+                  "placement": "below"
+                }
+              },
+              {
+                "name": "E",
+                "x": -1,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "F",
+                "x": 0,
+                "y": 4,
+                "label": {
+                  "placement": "below"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "G",
+                "x": 5.5,
+                "y": 7,
+                "label": {
+                  "placement": "above"
+                },
+                "showName": false,
+                "dot": false
+              },
+              {
+                "name": "H",
+                "x": 1,
+                "y": -2,
+                "label": {
+                  "placement": "below"
+                },
+                "showName": false,
+                "dot": false
+              }
+            ],
+            "lines": [
+              {
+                "through": ["A", "C"],
+                "label": "(d)"
+              },
+              {
+                "through": ["B", "D"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "H",
+                "to": "G"
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "A",
+                "from": "C",
+                "to": "B"
+              },
+              {
+                "vertex": "B",
+                "from": "D",
+                "to": "G"
+              }
+            ]
+          }
+        },
+        {
+          "id": "prop-angles-correspondants",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le lien avec les angles",
+          "text": "Une translation conserve les angles et transforme une droite en une droite parallèle. C'est pour cela que deux droites **parallèles** coupées par une sécante forment des angles **correspondants égaux**."
+        },
+        {
+          "id": "warning-superposable",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Superposable, mais pas retournée",
+          "text": "Par une translation, la figure n'est ni tournée ni retournée. Si la figure est retournée comme dans un miroir, c'est une symétrie axiale. Si elle a fait un demi-tour, c'est une symétrie centrale."
+        },
+        {
+          "id": "ex-longueur-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle EFG a pour image E′F′G′ par une translation. EF = 5,4 cm, FG = 7 cm et EG = 3 cm. Quel est le périmètre de E′F′G′ ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 15.4,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "La translation conserve les longueurs, donc le périmètre : 5,4 + 7 + 3 = 15,4 cm."
+        },
+        {
+          "id": "ex-angle-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le triangle RST est rectangle en R et son angle en S mesure 28°. R′S′T′ est son image par une translation. Combien mesure l'angle en T′ ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 62,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "Dans RST, l'angle en T mesure 180 − 90 − 28 = 62°. La translation conserve les angles : l'angle en T′ mesure aussi 62°."
+        },
+        {
+          "id": "ex-image-droite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une droite (d) a pour image (d′) par une translation. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perp",
+              "text": "(d) et (d′) sont perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-sec",
+              "text": "(d) et (d′) se coupent en un point",
+              "correct": false
+            },
+            {
+              "id": "choix-par",
+              "text": "(d) et (d′) sont parallèles",
+              "correct": true
+            }
+          ],
+          "explanation": "L'image d'une droite par une translation est une droite parallèle. Elles peuvent même être confondues, si le déplacement se fait le long de (d)."
+        },
+        {
+          "id": "ex-quelle-transformation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une figure et son image ont la même taille, mais l'image est retournée comme dans un miroir. Quelle transformation a-t-on utilisée ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-trans",
+              "text": "Une translation",
+              "correct": false
+            },
+            {
+              "id": "choix-axiale",
+              "text": "Une symétrie axiale",
+              "correct": true
+            },
+            {
+              "id": "choix-demi",
+              "text": "Un demi-tour",
+              "correct": false
+            }
+          ],
+          "explanation": "Une translation fait glisser et un demi-tour fait tourner : aucun des deux ne retourne la figure. Seule la symétrie axiale la retourne."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "ex-frise",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans une frise, chaque motif est l'image du précédent par une translation de 3,5 cm vers la droite. De combien de centimètres faut-il faire glisser le premier motif pour obtenir le 9e ?",
+          "competencies": ["c4.geo.transformations.construire-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 28,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Du 1er au 9e motif, il y a 8 déplacements, et non 9 : 8 × 3,5 = 28 cm."
+        },
+        {
+          "id": "ex-perimetre-parallelogramme",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La translation qui transforme A en B transforme M en N. M n'est pas sur (AB). AB = 6 cm et BN = 4,5 cm. Quel est le périmètre du quadrilatère ABNM ?",
+          "competencies": [
+            "c4.geo.transformations.construire-translation",
+            "c4.geo.transformations.utiliser-proprietes-translation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 21,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "ABNM est un parallélogramme : ses côtés opposés sont égaux. 2 × (6 + 4,5) = 21 cm."
+        },
+        {
+          "id": "ex-aire-balayee",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un rectangle de 3 cm sur 5 cm a pour image un autre rectangle par une translation. Les deux figures ne se touchent pas. Quelle est l'aire totale des deux ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 30,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "La translation conserve les aires : 3 × 5 = 15 cm² pour chacun, donc 30 cm² en tout."
+        },
+        {
+          "id": "ex-angle-correspondant",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux droites parallèles (d) et (d′) sont coupées par une sécante en A et en B. La translation qui transforme A en B transforme (d) en (d′). Un angle en A mesure 65°. Combien mesure l'angle correspondant en B ?",
+          "competencies": ["c4.geo.transformations.utiliser-proprietes-translation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "La translation conserve les angles : l'angle correspondant en B est l'image de l'angle en A, il mesure 65°. 180 − 65 = 115° est la mesure de l'angle voisin."
+        },
+        {
+          "id": "ex-rediger-translation",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "ABCD est un parallélogramme. E est le milieu de [AB]. 1) Quelle est l'image de A par la translation qui transforme D en C ? Justifie. 2) Construis F, l'image de E par cette translation. 3) Démontre que BF = AE. 4) Où se trouve B par rapport à [EF] ?",
+          "solution": "1) ABCD est un parallélogramme : [AB] et [DC] sont parallèles, de même longueur et de même sens. L'image de A est donc B. 2) F est sur la droite (AB), à la distance DC de E, dans le sens de A vers B. 3) La translation transforme A en B et E en F. Elle conserve les longueurs, donc BF = AE. 4) E est le milieu de [AB], donc EB = AE. D'où EB = BF, et E, B, F sont alignés dans cet ordre : B est le milieu de [EF]."
+        }
+      ]
+    }
+  ]
+}

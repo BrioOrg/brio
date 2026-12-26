@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "id": "nombres-premiers-decomposition",
+  "title": "Nombres premiers et fractions irréductibles",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 64,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre un nombre premier et décomposer un entier en produit de facteurs premiers ;",
+            "rendre une fraction irréductible ;",
+            "résoudre des problèmes de partage et de phénomènes qui se répètent."
+          ]
+        },
+        {
+          "id": "auto-divisible-3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces nombres est divisible par 3 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-133",
+              "text": "133",
+              "correct": false
+            },
+            {
+              "id": "choix-234",
+              "text": "234",
+              "correct": true
+            },
+            {
+              "id": "choix-323",
+              "text": "323",
+              "correct": false
+            }
+          ],
+          "explanation": "La somme des chiffres de 234 est 2 + 3 + 4 = 9, un multiple de 3. Pour 133, la somme est 7 ; pour 323, elle est 8. Le chiffre des unités ne suffit pas."
+        },
+        {
+          "id": "auto-diviseurs-12",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Combien 12 a-t-il de diviseurs positifs ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 6,
+          "tolerance": 0,
+          "explanation": "Les diviseurs de 12 sont 1, 2, 3, 4, 6 et 12. N'oublie ni 1 ni 12."
+        }
+      ]
+    },
+    {
+      "id": "premiers",
+      "title": "Les nombres premiers",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "intro-rectangles",
+          "type": "prose",
+          "text": "Avec 12 carreaux, on forme plusieurs rectangles pleins : 1 × 12, 2 × 6 ou 3 × 4. Avec 13 carreaux, on n'en forme qu'un : 1 × 13. Le nombre 13 ne se partage pas : c'est un nombre premier."
+        },
+        {
+          "id": "def-premier",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Nombre premier",
+          "text": "Un nombre entier est **premier** s'il a exactement **deux** diviseurs positifs : 1 et lui-même."
+        },
+        {
+          "id": "exemple-liste",
+          "type": "callout",
+          "variant": "example",
+          "title": "Les nombres premiers inférieurs à 30",
+          "text": "2, 3, 5, 7, 11, 13, 17, 19, 23 et 29."
+        },
+        {
+          "id": "warning-un",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux pièges",
+          "text": "**1 n'est pas premier** : il n'a qu'un seul diviseur. **2 est premier**, et c'est le seul nombre premier pair. Impair ne veut pas dire premier : 9 = 3 × 3 et 21 = 3 × 7."
+        },
+        {
+          "id": "methode-tester",
+          "type": "steps",
+          "title": "Savoir si un nombre est premier, par exemple 97",
+          "steps": [
+            {
+              "text": "On essaie de le diviser par les nombres premiers, dans l'ordre : 2, 3, 5, 7, 11…"
+            },
+            {
+              "text": "On s'arrête dès que le carré du nombre premier dépasse 97. Ici, 11² = 121 dépasse 97 : il suffit de tester 2, 3, 5 et 7."
+            },
+            {
+              "text": "Aucun ne divise 97, donc 97 est premier. Si 97 était le produit de deux entiers plus grands que 1, l'un des deux serait plus petit que 10, et 97 serait divisible par 2, 3, 5 ou 7."
+            }
+          ]
+        },
+        {
+          "id": "ex-reconnaitre-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces nombres est premier ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-51",
+              "text": "51",
+              "correct": false
+            },
+            {
+              "id": "choix-57",
+              "text": "57",
+              "correct": false
+            },
+            {
+              "id": "choix-59",
+              "text": "59",
+              "correct": true
+            }
+          ],
+          "explanation": "51 = 3 × 17 et 57 = 3 × 19 : la somme de leurs chiffres est un multiple de 3. 59 n'est divisible ni par 2, ni par 3, ni par 5, ni par 7, et 11² = 121 dépasse 59 : il est premier."
+        },
+        {
+          "id": "ex-91",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le nombre 91 est-il premier ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, car 91 = 7 × 13",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-criteres",
+              "text": "Oui, car il n'est divisible ni par 2, ni par 3, ni par 5",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-impair",
+              "text": "Oui, car il est impair",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut aussi tester 7, car 7² = 49 est inférieur à 91. On trouve 91 = 7 × 13. S'arrêter à 5, ou regarder seulement si le nombre est impair, ne suffit pas."
+        }
+      ]
+    },
+    {
+      "id": "decomposer",
+      "title": "Décomposer en facteurs premiers",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "def-decomposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Décomposition en facteurs premiers",
+          "text": "Tout nombre entier supérieur ou égal à 2 est premier ou s'écrit comme un produit de nombres premiers. Cette écriture est **unique**, à l'ordre des facteurs près. On admet cette propriété."
+        },
+        {
+          "id": "methode-decomposer",
+          "type": "steps",
+          "title": "Décomposer 360",
+          "steps": [
+            {
+              "text": "Divise par le plus petit nombre premier possible : 360 = 2 × 180."
+            },
+            {
+              "text": "Continue avec le quotient : 180 = 2 × 90, puis 90 = 2 × 45."
+            },
+            {
+              "text": "45 n'est plus divisible par 2. On passe à 3 : 45 = 3 × 15, puis 15 = 3 × 5."
+            },
+            {
+              "text": "5 est premier : on s'arrête. On regroupe avec des puissances."
+            }
+          ]
+        },
+        {
+          "id": "formule-360",
+          "type": "formula",
+          "display": "block",
+          "latex": "360 = 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 2^3 \\times 3^2 \\times 5"
+        },
+        {
+          "id": "warning-pas-fini",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Va jusqu'au bout",
+          "text": "360 = 4 × 9 × 10 est un produit, mais 4, 9 et 10 ne sont pas premiers. Vérifie chaque facteur, puis recalcule le produit pour contrôler."
+        },
+        {
+          "id": "ex-decomposition-84",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la décomposition de 84 en produit de facteurs premiers ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-4-21",
+              "text": "4 × 21",
+              "correct": false
+            },
+            {
+              "id": "choix-2-2-3-7",
+              "text": "2² × 3 × 7",
+              "correct": true
+            },
+            {
+              "id": "choix-2-6-7",
+              "text": "2 × 6 × 7",
+              "correct": false
+            }
+          ],
+          "explanation": "84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7. Les trois produits valent 84, mais 4, 21 et 6 ne sont pas premiers."
+        },
+        {
+          "id": "ex-recomposer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel nombre a pour décomposition 2³ × 5² ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 200,
+          "tolerance": 0,
+          "explanation": "2³ = 8 et 5² = 25. Donc 8 × 25 = 200. L'exposant n'est pas un facteur : 2³ ne vaut pas 6."
+        },
+        {
+          "id": "ex-completer-decomposition",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la décomposition de 198 en facteurs premiers, rangés du plus petit au plus grand.",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "198 = 2 × {} × {}",
+          "bank": ["3²", "9", "11", "33", "99"],
+          "expected": ["3²", "11"],
+          "explanation": "198 = 2 × 99 = 2 × 9 × 11 = 2 × 3² × 11. On n'utilise ni 9, ni 33, ni 99, qui ne sont pas premiers."
+        },
+        {
+          "id": "ex-plus-grand-facteur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel est le plus grand nombre premier dans la décomposition de 1 050 ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "1 050 = 2 × 525 = 2 × 3 × 175 = 2 × 3 × 5 × 35 = 2 × 3 × 5² × 7. Le plus grand facteur premier est 7."
+        }
+      ]
+    },
+    {
+      "id": "irreductible",
+      "title": "Rendre une fraction irréductible",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "def-irreductible",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fraction irréductible",
+          "text": "Une fraction est **irréductible** quand son numérateur et son dénominateur n'ont pas d'autre diviseur positif commun que 1. On ne peut plus la simplifier."
+        },
+        {
+          "id": "calcul-84-126",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Rendre $\\dfrac{84}{126}$ irréductible",
+          "lines": [
+            {
+              "latex": "\\dfrac{84}{126}"
+            },
+            {
+              "latex": "= \\dfrac{2^2 \\times 3 \\times 7}{2 \\times 3^2 \\times 7}",
+              "note": "on décompose les deux nombres"
+            },
+            {
+              "latex": "= \\dfrac{2 \\times (2 \\times 3 \\times 7)}{3 \\times (2 \\times 3 \\times 7)}",
+              "note": "on isole les facteurs communs"
+            },
+            {
+              "latex": "= \\dfrac{2}{3}",
+              "note": "on simplifie"
+            }
+          ],
+          "conclusion": "Après simplification, le numérateur et le dénominateur n'ont plus de facteur premier commun : la fraction est irréductible."
+        },
+        {
+          "id": "tip-diviseur-commun",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le plus grand diviseur commun",
+          "text": "Le produit des facteurs premiers communs, ici 2 × 3 × 7 = 42, est le plus grand nombre qui divise à la fois 84 et 126. Il sert aussi à résoudre des problèmes de partage. Un facteur commun se compte autant de fois qu'il apparait dans **les deux** décompositions : pour 24 = 2³ × 3 et 36 = 2² × 3², on prend 2² × 3 = 12."
+        },
+        {
+          "id": "ex-irreductible-reconnaitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle fraction est irréductible ?",
+          "competencies": ["c4.num.fractions.irreductible"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-21-35",
+              "text": "$\\dfrac{21}{35}$",
+              "correct": false
+            },
+            {
+              "id": "choix-17-51",
+              "text": "$\\dfrac{17}{51}$",
+              "correct": false
+            },
+            {
+              "id": "choix-16-35",
+              "text": "$\\dfrac{16}{35}$",
+              "correct": true
+            }
+          ],
+          "explanation": "16 = 2⁴ et 35 = 5 × 7 n'ont aucun facteur premier commun. $\\dfrac{21}{35} = \\dfrac{3}{5}$ (on simplifie par 7) et $\\dfrac{17}{51} = \\dfrac{1}{3}$ : un numérateur premier ne garantit rien."
+        },
+        {
+          "id": "ex-irreductible-60-84",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Écris la fraction 60/84 sous forme irréductible.",
+          "competencies": ["c4.num.fractions.irreductible"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "60/84 = {}/{}",
+          "bank": ["5", "30", "7", "42", "15"],
+          "expected": ["5", "7"],
+          "explanation": "60 = 2² × 3 × 5 et 84 = 2² × 3 × 7. On simplifie par 2² × 3 = 12. On obtient 5/7. La fraction 30/42 est égale, mais elle se simplifie encore."
+        },
+        {
+          "id": "ex-numerateur-irreductible",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On rend la fraction 126/180 irréductible. Quel est son numérateur ?",
+          "competencies": ["c4.num.fractions.irreductible", "c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "126 = 2 × 3² × 7 et 180 = 2² × 3² × 5. On simplifie par 2 × 3² = 18. La fraction devient 7/10."
+        }
+      ]
+    },
+    {
+      "id": "multiple-commun",
+      "title": "Des phénomènes qui se répètent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "def-multiple-commun",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Plus petit multiple commun",
+          "text": "Pour savoir quand deux phénomènes réguliers se reproduisent ensemble, on cherche le plus petit nombre non nul qui est un multiple des deux durées."
+        },
+        {
+          "id": "methode-bus",
+          "type": "steps",
+          "title": "Exemple : deux bus partent ensemble, puis l'un toutes les 12 min et l'autre toutes les 20 min",
+          "steps": [
+            {
+              "text": "On décompose les deux durées : 12 = 2² × 3 et 20 = 2² × 5."
+            },
+            {
+              "text": "On prend chaque facteur premier avec son plus grand exposant : 2² × 3 × 5 = 60."
+            },
+            {
+              "text": "On vérifie : 60 = 5 × 12 = 3 × 20. Les bus repartent ensemble au bout de 60 min."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 29,
+      "blocks": [
+        {
+          "id": "ex-bouquets",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une fleuriste a 90 roses et 126 tulipes. Elle veut utiliser toutes les fleurs et composer des bouquets tous identiques. Quel est le plus grand nombre de bouquets possible ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 18,
+          "tolerance": 0,
+          "explanation": "Le nombre de bouquets divise 90 et 126. 90 = 2 × 3² × 5 et 126 = 2 × 3² × 7 : le plus grand diviseur commun est 2 × 3² = 18. Chaque bouquet contient 5 roses et 7 tulipes."
+        },
+        {
+          "id": "ex-carrelage",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un mur rectangulaire mesure 240 cm sur 180 cm. On le couvre de carreaux carrés tous identiques, sans découpe. Quelle est la plus grande longueur possible du côté d'un carreau, en cm ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 60,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le côté doit diviser 240 et 180. 240 = 2⁴ × 3 × 5 et 180 = 2² × 3² × 5 : le plus grand diviseur commun est 2² × 3 × 5 = 60."
+        },
+        {
+          "id": "ex-phares",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux phares s'allument en même temps. L'un s'allume ensuite toutes les 18 secondes, l'autre toutes les 24 secondes. Au bout de combien de secondes s'allumeront-ils de nouveau en même temps pour la première fois ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 72,
+          "tolerance": 0,
+          "unit": "s",
+          "explanation": "On cherche le plus petit multiple commun non nul. 18 = 2 × 3² et 24 = 2³ × 3 : un multiple commun doit contenir 2³ et 3², donc le plus petit est 8 × 9 = 72. Vérification : 72 = 4 × 18 = 3 × 24."
+        },
+        {
+          "id": "ex-budget-club",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un club a dépensé 210 € sur un budget de 336 €. Quelle fraction irréductible du budget a-t-il dépensée ?",
+          "competencies": ["c4.num.fractions.irreductible"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-105-168",
+              "text": "$\\dfrac{105}{168}$",
+              "correct": false
+            },
+            {
+              "id": "choix-5-8",
+              "text": "$\\dfrac{5}{8}$",
+              "correct": true
+            },
+            {
+              "id": "choix-8-5",
+              "text": "$\\dfrac{8}{5}$",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\dfrac{210}{336} = \\dfrac{2 \\times 3 \\times 5 \\times 7}{2^4 \\times 3 \\times 7} = \\dfrac{5}{8}$. $\\dfrac{105}{168}$ est égale mais se simplifie encore. $\\dfrac{8}{5}$ est plus grande que 1 : le club aurait dépassé son budget."
+        },
+        {
+          "id": "ex-denominateur-commun",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On calcule $\\dfrac{5}{12} + \\dfrac{7}{30}$ et on donne le résultat sous forme irréductible. Quel est son dénominateur ?",
+          "competencies": ["c4.num.fractions.irreductible"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 20,
+          "tolerance": 0,
+          "explanation": "12 = 2² × 3 et 30 = 2 × 3 × 5 : on choisit 60 comme dénominateur commun. $\\dfrac{25}{60} + \\dfrac{14}{60} = \\dfrac{39}{60} = \\dfrac{13}{20}$. On a simplifié par 3."
+        },
+        {
+          "id": "ex-carre-parfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sans calculatrice, comment voir que 2⁴ × 3² × 5² est le carré d'un nombre entier ?",
+          "competencies": ["c4.num.arithmetique.decomposition"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-pairs",
+              "text": "Tous les exposants sont pairs",
+              "correct": true
+            },
+            {
+              "id": "choix-premiers",
+              "text": "Tous les facteurs sont premiers",
+              "correct": false
+            },
+            {
+              "id": "choix-pair",
+              "text": "Le nombre est pair",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec des exposants pairs, on partage les facteurs en deux groupes identiques : (2² × 3 × 5) × (2² × 3 × 5) = 60². Par exemple, 2 × 3 a des facteurs premiers et est pair, mais 6 n'est pas un carré."
+        },
+        {
+          "id": "ex-rediger-sachets",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "Un chocolatier a 210 chocolats noirs et 150 chocolats au lait. Il veut remplir des sachets tous identiques, sans rien laisser. 1) Décompose 210 et 150 en facteurs premiers. 2) Quel est le plus grand nombre de sachets possible ? 3) Que contient alors chaque sachet ?",
+          "solution": "1) 210 = 2 × 3 × 5 × 7 et 150 = 2 × 3 × 5². 2) Le nombre de sachets doit diviser 210 et 150. Le plus grand diviseur commun est 2 × 3 × 5 = 30, donc 30 sachets au maximum. 3) 210 ÷ 30 = 7 et 150 ÷ 30 = 5 : chaque sachet contient 7 chocolats noirs et 5 chocolats au lait."
+        }
+      ]
+    }
+  ]
+}

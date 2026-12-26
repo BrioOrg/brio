@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "id": "factoriser-demontrer",
+  "title": "Factoriser et démontrer",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 64,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une somme et un produit ;",
+            "factoriser une expression qui a un facteur commun ;",
+            "utiliser une lettre pour démontrer qu'un résultat est toujours vrai."
+          ]
+        },
+        {
+          "id": "auto-developper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme développée de 4(x − 3) ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-3",
+              "text": "4x − 3",
+              "correct": false
+            },
+            {
+              "id": "choix-12",
+              "text": "4x − 12",
+              "correct": true
+            },
+            {
+              "id": "choix-7",
+              "text": "4x − 7",
+              "correct": false
+            }
+          ],
+          "explanation": "4 multiplie les deux termes : 4 × x − 4 × 3 = 4x − 12. On trouve 4x − 3 si on oublie de multiplier 3, et 4x − 7 si on ajoute 4 et 3 au lieu de les multiplier."
+        },
+        {
+          "id": "auto-facteur-commun",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule astucieusement 17 × 6 + 17 × 4.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 170,
+          "tolerance": 0,
+          "explanation": "17 est un facteur commun : 17 × (6 + 4) = 17 × 10 = 170."
+        }
+      ]
+    },
+    {
+      "id": "somme-produit",
+      "title": "Somme ou produit ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "intro-somme-produit",
+          "type": "prose",
+          "text": "Développer transforme un produit en somme. **Factoriser**, c'est faire le chemin inverse. Il faut donc savoir reconnaitre une somme et un produit."
+        },
+        {
+          "id": "def-somme-produit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La dernière opération",
+          "text": "Une expression est une **somme** (ou une différence) si la dernière opération à effectuer est une addition ou une soustraction. C'est un **produit** si la dernière opération est une multiplication."
+        },
+        {
+          "id": "exemple-somme-produit",
+          "type": "callout",
+          "variant": "example",
+          "title": "Trois exemples",
+          "text": "5x + 10 est une somme : on multiplie, puis on ajoute. 5(x + 2) est un produit. (x + 1)(x + 2) − 3 est une différence, même si elle contient un produit."
+        },
+        {
+          "id": "ex-reconnaitre-produit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces expressions est un produit ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-somme1",
+              "text": "$3x + (x - 2)$",
+              "correct": false
+            },
+            {
+              "id": "choix-produit",
+              "text": "$(3x + 1)(x - 2)$",
+              "correct": true
+            },
+            {
+              "id": "choix-somme2",
+              "text": "$3(x + 1) - 2$",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans (3x + 1)(x − 2), la dernière opération est la multiplication des deux parenthèses. Dans 3(x + 1) − 2, on termine par une soustraction. 3x + (x − 2) se termine par une addition."
+        }
+      ]
+    },
+    {
+      "id": "factoriser",
+      "title": "Factoriser avec un facteur commun",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "def-factoriser",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Factoriser",
+          "text": "**Factoriser**, c'est écrire une somme sous la forme d'un produit. Si $k$ est un facteur commun aux deux termes : $\\tone{1}{k}a + \\tone{1}{k}b = \\tone{1}{k}(a + b)$ et $\\tone{1}{k}a - \\tone{1}{k}b = \\tone{1}{k}(a - b)$."
+        },
+        {
+          "id": "methode-factoriser",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Écrire chaque terme comme un produit, pour faire apparaitre un facteur commun."
+            },
+            {
+              "text": "Écrire ce facteur commun devant une parenthèse."
+            },
+            {
+              "text": "Dans la parenthèse, écrire ce qui reste de chaque terme."
+            },
+            {
+              "text": "Vérifier en développant."
+            }
+          ]
+        },
+        {
+          "id": "calcul-simple",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Factoriser $6x^2 + 9x$",
+          "lines": [
+            {
+              "latex": "6x^2 + 9x"
+            },
+            {
+              "latex": "= \\tone{1}{3x} \\times 2x + \\tone{1}{3x} \\times 3",
+              "note": "3x est commun aux deux termes"
+            },
+            {
+              "latex": "= \\tone{1}{3x}(2x + 3)",
+              "note": "on met 3x en facteur"
+            }
+          ]
+        },
+        {
+          "id": "calcul-parenthese",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Factoriser $(x + 4)(2x - 1) + (x + 4)(x + 6)$",
+          "lines": [
+            {
+              "latex": "(x + 4)(2x - 1) + (x + 4)(x + 6)"
+            },
+            {
+              "latex": "= \\tone{1}{(x + 4)}\\left[(2x - 1) + (x + 6)\\right]",
+              "note": "le facteur commun est une parenthèse"
+            },
+            {
+              "latex": "= (x + 4)(3x + 5)",
+              "note": "on réduit dans les crochets"
+            }
+          ]
+        },
+        {
+          "id": "warning-un",
+          "type": "callout",
+          "variant": "warning",
+          "title": "N'oublie pas le 1",
+          "text": "Dans 5x² + x, le terme x est égal à x × 1. Donc 5x² + x = x(5x + 1), et pas x × 5x. Il doit rester autant de termes dans la parenthèse qu'il y en avait au départ."
+        },
+        {
+          "id": "warning-moins",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un signe − devant une parenthèse",
+          "text": "(x + 2)(x + 5) − (x + 2)(x − 3) = (x + 2)[(x + 5) − (x − 3)] = (x + 2)(x + 5 − x + 3) = 8(x + 2). Garde les parenthèses dans les crochets : le signe − change les deux signes."
+        },
+        {
+          "id": "ex-factoriser-nombre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme factorisée de $12x - 20$ ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$4(3x - 5)$",
+              "correct": true
+            },
+            {
+              "id": "choix-oubli",
+              "text": "$4(3x - 20)$",
+              "correct": false
+            },
+            {
+              "id": "choix-faux",
+              "text": "$-8x$",
+              "correct": false
+            }
+          ],
+          "explanation": "12x = 4 × 3x et 20 = 4 × 5, donc 12x − 20 = 4(3x − 5). Il faut diviser les deux termes par 4. On ne peut pas soustraire 20 de 12x, qui n'est pas de même nature."
+        },
+        {
+          "id": "ex-factoriser-x",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme factorisée de $7x^2 - x$ ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sept",
+              "text": "$7x$",
+              "correct": false
+            },
+            {
+              "id": "choix-zero",
+              "text": "$x(7x - 0)$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$x(7x - 1)$",
+              "correct": true
+            }
+          ],
+          "explanation": "x = x × 1, donc 7x² − x = x × 7x − x × 1 = x(7x − 1). Avec 0 dans la parenthèse, on retrouverait 7x² en développant."
+        },
+        {
+          "id": "ex-factoriser-monome",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Factorise le plus possible 10x² + 15x.",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "10x² + 15x = {} × (2x + {})",
+          "bank": ["5x", "5", "3", "15", "3x"],
+          "expected": ["5x", "3"],
+          "explanation": "10x² = 5x × 2x et 15x = 5x × 3. Donc 10x² + 15x = 5x(2x + 3)."
+        },
+        {
+          "id": "ex-factoriser-parenthese",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme factorisée de $(x - 3)(x + 7) + 2(x - 3)$ ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "$2(x - 3)(x + 7)$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$(x - 3)(x + 9)$",
+              "correct": true
+            },
+            {
+              "id": "choix-carre",
+              "text": "$(x - 3)^2(x + 9)$",
+              "correct": false
+            }
+          ],
+          "explanation": "Le facteur commun est (x − 3) : (x − 3)[(x + 7) + 2] = (x − 3)(x + 9). On ajoute 2, on ne multiplie pas par 2, et le facteur commun ne s'écrit qu'une fois."
+        },
+        {
+          "id": "ex-factoriser-moins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme factorisée de $(2x + 1)(x + 4) - (2x + 1)(x - 5)$ ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moins1",
+              "text": "$-(2x + 1)$",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "$(2x + 1)(2x - 1)$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$9(2x + 1)$",
+              "correct": true
+            }
+          ],
+          "explanation": "(2x + 1)[(x + 4) − (x − 5)] = (2x + 1)(x + 4 − x + 5) = 9(2x + 1). On trouve −1 si on ne change pas le signe de −5, et 2x − 1 si on ajoute au lieu de soustraire."
+        }
+      ]
+    },
+    {
+      "id": "demontrer",
+      "title": "Démontrer avec une lettre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-conjecture",
+          "type": "prose",
+          "text": "Prends deux nombres entiers consécutifs et ajoute-les : 3 + 4 = 7, 10 + 11 = 21, 26 + 27 = 53. On trouve toujours un nombre impair, semble-t-il. C'est une **conjecture**. Trois exemples, ou même mille, ne suffisent pas à la démontrer."
+        },
+        {
+          "id": "table-ecritures",
+          "type": "table",
+          "headers": ["Phrase", "Écriture, avec n entier"],
+          "rows": [
+            ["Un nombre pair", "2n"],
+            ["Un nombre impair", "2n + 1"],
+            ["Un multiple de 5", "5n"],
+            ["Deux entiers consécutifs", "n et n + 1"],
+            [
+              "Deux nombres pairs quelconques",
+              "2n et 2m (deux lettres, car ils peuvent être différents)"
+            ]
+          ]
+        },
+        {
+          "id": "calcul-consecutifs",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "La somme de deux entiers consécutifs est impaire",
+          "lines": [
+            {
+              "latex": "n + (n + 1)"
+            },
+            {
+              "latex": "= 2n + 1",
+              "note": "on réduit"
+            }
+          ],
+          "conclusion": "2n est pair, donc 2n + 1 est impair, quel que soit l'entier n. La conjecture est démontrée."
+        },
+        {
+          "id": "methode-demontrer",
+          "type": "steps",
+          "title": "Démontrer une propriété sur les entiers",
+          "steps": [
+            {
+              "text": "Désigner le nombre de départ par une lettre et écrire l'expression qui correspond."
+            },
+            {
+              "text": "Développer et réduire."
+            },
+            {
+              "text": "Transformer pour montrer ce qu'on veut : pour un multiple de 5, factoriser par 5."
+            },
+            {
+              "text": "Conclure par une phrase."
+            }
+          ]
+        },
+        {
+          "id": "warning-contre-exemple",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un seul contre-exemple suffit",
+          "text": "Pour prouver qu'une affirmation est **fausse**, un seul contre-exemple suffit. « Le carré d'un nombre est toujours plus grand que ce nombre » est faux : 0,5² = 0,25. Le contre-exemple doit remplir la condition de départ, mais pas la conclusion : pour « tout multiple de 3 est impair », 6 convient. Un exemple qui marche, lui, ne prouve jamais que l'affirmation est vraie."
+        },
+        {
+          "id": "ex-ecrire-multiple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "n désigne un entier. Quelle expression désigne toujours un multiple de 3 ?",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus",
+              "text": "$n + 3$",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "$3n + 6$",
+              "correct": true
+            },
+            {
+              "id": "choix-un",
+              "text": "$3n + 1$",
+              "correct": false
+            }
+          ],
+          "explanation": "3n + 6 = 3(n + 2) : c'est 3 multiplié par un entier. Pour n = 1, n + 3 vaut 4 et 3n + 1 vaut 4, qui n'est pas un multiple de 3."
+        },
+        {
+          "id": "ex-contre-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si un nombre est un multiple de 4, alors c'est un multiple de 8. » Quel nombre est un contre-exemple ?",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-16",
+              "text": "16",
+              "correct": false
+            },
+            {
+              "id": "choix-10",
+              "text": "10",
+              "correct": false
+            },
+            {
+              "id": "choix-12",
+              "text": "12",
+              "correct": true
+            }
+          ],
+          "explanation": "12 est un multiple de 4 mais pas de 8 : l'affirmation est fausse. 16 est un multiple des deux. 10 n'est pas un multiple de 4, donc l'affirmation ne le concerne pas."
+        },
+        {
+          "id": "ex-completer-preuve",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la démonstration : la somme de trois entiers consécutifs est un multiple de 3.",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "n + (n + 1) + (n + 2) = {} = 3 × ({})",
+          "bank": ["3n + 3", "3n + 2", "n + 1", "n + 3", "n³ + 3"],
+          "expected": ["3n + 3", "n + 1"],
+          "explanation": "n + n + n = 3n et 1 + 2 = 3, donc la somme est 3n + 3 = 3(n + 1). C'est 3 multiplié par l'entier n + 1."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices et problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 26,
+      "blocks": [
+        {
+          "id": "ex-calcul-factorise",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Factorise d'abord, puis calcule : 23 × 87 + 23 × 13.",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 2300,
+          "tolerance": 0,
+          "explanation": "23 est un facteur commun : 23 × (87 + 13) = 23 × 100 = 2 300."
+        },
+        {
+          "id": "ex-valeur-facteur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On factorise 8x − 28 sous la forme 4(2x − a). Que vaut a ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "28 = 4 × 7, donc 8x − 28 = 4 × 2x − 4 × 7 = 4(2x − 7)."
+        },
+        {
+          "id": "ex-factoriser-carre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la forme factorisée de $(x + 5)^2 - 3(x + 5)$ ?",
+          "competencies": ["c4.num.litteral.factoriser"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$(x + 5)(x + 2)$",
+              "correct": true
+            },
+            {
+              "id": "choix-moins",
+              "text": "$-3(x + 5)^3$",
+              "correct": false
+            },
+            {
+              "id": "choix-trois",
+              "text": "$(x + 5)(x - 3)$",
+              "correct": false
+            }
+          ],
+          "explanation": "(x + 5)² = (x + 5)(x + 5). On factorise : (x + 5)[(x + 5) − 3] = (x + 5)(x + 2). On trouve x − 3 si on oublie qu'il reste un facteur (x + 5). Le deuxième choix multiplie au lieu de soustraire."
+        },
+        {
+          "id": "ex-tour-de-magie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un magicien annonce : « Choisis un nombre, ajoute 6, multiplie par 2, soustrais 4, divise par 2, soustrais ton nombre de départ. Tu trouves 4 ! » Quelle expression obtient-on juste avant la dernière étape, si x est le nombre choisi ?",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-x4",
+              "text": "x + 4",
+              "correct": true
+            },
+            {
+              "id": "choix-4",
+              "text": "4",
+              "correct": false
+            },
+            {
+              "id": "choix-x8",
+              "text": "x + 8",
+              "correct": false
+            }
+          ],
+          "explanation": "(x + 6) × 2 = 2x + 12, puis 2x + 8, puis (2x + 8) ÷ 2 = x + 4. En soustrayant x, il reste toujours 4 : le tour marche avec tous les nombres. On trouve x + 8 si on ne divise pas 8 par 2."
+        },
+        {
+          "id": "ex-somme-impairs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle démonstration prouve que la somme de deux nombres impairs est toujours paire ?",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-exemples",
+              "text": "3 + 5 = 8, 7 + 11 = 18 et 21 + 9 = 30, donc c'est toujours vrai",
+              "correct": false
+            },
+            {
+              "id": "choix-meme",
+              "text": "(2n + 1) + (2n + 1) = 4n + 2, qui est pair",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "(2n + 1) + (2m + 1) = 2(n + m + 1), avec n et m entiers",
+              "correct": true
+            }
+          ],
+          "explanation": "Des exemples ne suffisent pas. Avec la même lettre n, on ne traite que la somme d'un nombre impair avec lui-même. Il faut deux lettres pour deux nombres qui peuvent être différents."
+        },
+        {
+          "id": "ex-affirmation-fausse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pour tout entier n positif, n² + n + 11 est un nombre premier. » Avec n = 1, 2, 3 et 4, on trouve 13, 17, 23 et 31. Que peut-on dire ?",
+          "competencies": ["c4.num.litteral.demontrer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-vrai",
+              "text": "L'affirmation est vraie : quatre exemples le prouvent",
+              "correct": false
+            },
+            {
+              "id": "choix-faux",
+              "text": "L'affirmation est fausse : pour n = 11, on obtient 143 = 11 × 13",
+              "correct": true
+            },
+            {
+              "id": "choix-savoir",
+              "text": "On ne peut jamais savoir si elle est vraie ou fausse",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour n = 11 : 11² + 11 + 11 = 11 × (11 + 1 + 1) = 11 × 13 = 143. Ce nombre n'est pas premier : un seul contre-exemple suffit."
+        },
+        {
+          "id": "ex-rediger-carres",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "On calcule la différence des carrés de deux entiers consécutifs : 4² − 3², 8² − 7², 11² − 10². 1) Calcule ces trois différences. 2) Compare chaque résultat à la somme des deux entiers. Quelle conjecture fais-tu ? 3) Démontre-la en développant (n + 1)².",
+          "solution": "1) 16 − 9 = 7, 64 − 49 = 15 et 121 − 100 = 21. 2) 7 = 4 + 3, 15 = 8 + 7 et 21 = 11 + 10 : la différence des carrés semble égale à la somme des deux entiers. 3) (n + 1)² = (n + 1)(n + 1) = n² + 2n + 1. Donc (n + 1)² − n² = 2n + 1, et la somme (n + 1) + n est aussi égale à 2n + 1. La conjecture est démontrée."
+        }
+      ]
+    }
+  ]
+}

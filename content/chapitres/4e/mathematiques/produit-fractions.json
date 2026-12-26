@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "id": "produit-fractions",
+  "title": "Nombres rationnels et produit de fractions",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 67,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "simplifier une fraction",
+            "dire ce qu'est un nombre rationnel et donner son opposé",
+            "multiplier des fractions et prendre une fraction d'une fraction"
+          ]
+        },
+        {
+          "id": "auto-fraction-entier",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule les trois quarts de 20.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 15,
+          "tolerance": 0,
+          "explanation": "20 ÷ 4 = 5, puis 3 × 5 = 15."
+        },
+        {
+          "id": "auto-pgcd",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel est le plus grand nombre entier qui divise à la fois 12 et 18 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 6,
+          "tolerance": 0,
+          "explanation": "12 = 6 × 2 et 18 = 6 × 3. 2 et 3 n'ont plus de diviseur commun autre que 1."
+        }
+      ]
+    },
+    {
+      "id": "rationnels",
+      "title": "Les nombres rationnels",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "def-rationnel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Nombre rationnel",
+          "text": "Un **nombre rationnel** est le quotient de deux nombres entiers relatifs, le second n'étant pas nul. $\\frac{3}{7}$ ; −$\\frac{5}{2}$ ; 4 (car 4 = $\\frac{4}{1}$) et 0,3 (car 0,3 = $\\frac{3}{10}$) sont des nombres rationnels."
+        },
+        {
+          "id": "texte-signe",
+          "type": "prose",
+          "text": "Le signe peut s'écrire à trois endroits : $\\frac{-5}{2}$ = $\\frac{5}{-2}$ = −$\\frac{5}{2}$. On préfère le placer **devant** la fraction."
+        },
+        {
+          "id": "prop-oppose",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Opposé",
+          "text": "L'opposé de $\\frac{a}{b}$ est −$\\frac{a}{b}$ : leur somme est 0. L'opposé de $\\frac{5}{2}$ est −$\\frac{5}{2}$. L'opposé de −$\\frac{3}{4}$ est $\\frac{3}{4}$."
+        },
+        {
+          "id": "warning-oppose",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L'opposé change seulement le signe",
+          "text": "On n'échange pas le numérateur et le dénominateur : $\\frac{2}{5}$ n'est pas l'opposé de $\\frac{5}{2}$."
+        },
+        {
+          "id": "prop-simplifier",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Simplifier",
+          "text": "Une fraction ne change pas de valeur quand on divise (ou multiplie) son numérateur **et** son dénominateur par un même nombre non nul. Simplifier, c'est l'écrire avec un numérateur et un dénominateur entiers plus petits."
+        },
+        {
+          "id": "exemple-simplifier",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "$\\frac{18}{30}$ : 18 et 30 sont divisibles par 6. 18 ÷ 6 = 3 et 30 ÷ 6 = 5, donc $\\frac{18}{30}$ = $\\frac{3}{5}$."
+        },
+        {
+          "id": "warning-simplifier",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On ne simplifie que des facteurs",
+          "text": "On ne retire pas un même nombre en haut et en bas : $\\frac{4 + 3}{4 + 5}$ = $\\frac{7}{9}$, ce n'est pas $\\frac{3}{5}$. On **divise** le numérateur et le dénominateur, on ne soustrait pas."
+        },
+        {
+          "id": "ex-simplifier",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Simplifie la fraction $\\frac{28}{42}$ le plus possible.",
+          "competencies": ["c4.num.fractions.simplifier-ecriture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "template": "28/42 = {}/{}",
+          "bank": ["2", "3", "4", "6", "14"],
+          "expected": ["2", "3"],
+          "explanation": "28 et 42 sont divisibles par 14 : 28 ÷ 14 = 2 et 42 ÷ 14 = 3. La fraction $\\frac{4}{6}$ lui est égale, mais on peut encore la simplifier."
+        },
+        {
+          "id": "ex-fraction-egale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle fraction est égale à $\\frac{15}{20}$ ?",
+          "competencies": ["c4.num.fractions.simplifier-ecriture"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dix",
+              "text": "$\\frac{10}{15}$",
+              "correct": false
+            },
+            {
+              "id": "choix-neuf",
+              "text": "$\\frac{9}{12}$",
+              "correct": true
+            },
+            {
+              "id": "choix-cinq",
+              "text": "$\\frac{5}{10}$",
+              "correct": false
+            }
+          ],
+          "explanation": "$\\frac{15}{20}$ = $\\frac{3}{4}$ en divisant par 5, et $\\frac{9}{12}$ = $\\frac{3}{4}$ en divisant par 3. $\\frac{10}{15}$ s'obtient en **soustrayant** 5 en haut et en bas : cela change la valeur."
+        },
+        {
+          "id": "ex-reconnaitre-rationnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle affirmation est vraie ?",
+          "competencies": ["c4.num.fractions.definir-rationnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-entier",
+              "text": "−8 n'est pas rationnel, car c'est un entier",
+              "correct": false
+            },
+            {
+              "id": "choix-dec",
+              "text": "0,7 n'est pas rationnel, car il a une virgule",
+              "correct": false
+            },
+            {
+              "id": "choix-tous",
+              "text": "−8 et 0,7 sont tous les deux rationnels",
+              "correct": true
+            }
+          ],
+          "explanation": "−8 = $\\frac{-8}{1}$ et 0,7 = $\\frac{7}{10}$ : chacun est le quotient de deux entiers. L'écriture d'un nombre ne suffit pas à dire qu'il n'est pas rationnel."
+        },
+        {
+          "id": "ex-oppose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l'opposé de −$\\frac{2}{9}$ ?",
+          "competencies": ["c4.num.fractions.definir-rationnel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-pos",
+              "text": "$\\frac{2}{9}$",
+              "correct": true
+            },
+            {
+              "id": "choix-inv",
+              "text": "−$\\frac{9}{2}$",
+              "correct": false
+            },
+            {
+              "id": "choix-inv2",
+              "text": "$\\frac{9}{2}$",
+              "correct": false
+            }
+          ],
+          "explanation": "La somme d'un nombre et de son opposé est 0 : −$\\frac{2}{9}$ + $\\frac{2}{9}$ = 0. Échanger le numérateur et le dénominateur ne donne pas l'opposé."
+        },
+        {
+          "id": "ex-quotient-decimal-signe",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quel nombre décimal est égal au nombre rationnel $\\frac{7}{-4}$ ?",
+          "competencies": ["c4.num.fractions.definir-rationnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": -1.75,
+          "tolerance": 0,
+          "explanation": "7 ÷ 4 = 1,75 et les signes sont contraires : $\\frac{7}{-4}$ = −1,75."
+        }
+      ]
+    },
+    {
+      "id": "multiplier",
+      "title": "Multiplier des fractions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "intro-aire",
+          "type": "prose",
+          "text": "Un carré a un côté de 1 unité. On colorie un rectangle de $\\frac{2}{3}$ sur $\\frac{4}{5}$. Le carré est partagé en 3 × 5 = 15 cases égales et le rectangle en contient 2 × 4 = 8. Son aire est $\\frac{8}{15}$."
+        },
+        {
+          "id": "prop-produit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Produit de deux fractions",
+          "text": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. On n'a **pas besoin** d'un dénominateur commun."
+        },
+        {
+          "id": "formule-produit",
+          "type": "formula",
+          "display": "block",
+          "latex": "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d} \\qquad (b \\neq 0,\\ d \\neq 0)"
+        },
+        {
+          "id": "exemple-produit",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Simplifier avant de multiplier",
+          "lines": [
+            {
+              "latex": "\\frac{14}{15} \\times \\frac{5}{21}"
+            },
+            {
+              "latex": "\\frac{2 \\times 7 \\times 5}{3 \\times 5 \\times 3 \\times 7}",
+              "note": "on décompose"
+            },
+            {
+              "latex": "\\frac{2}{9}",
+              "note": "on simplifie par 5 et par 7"
+            }
+          ]
+        },
+        {
+          "id": "tip-entier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Avec un nombre entier",
+          "text": "Un entier s'écrit avec le dénominateur 1 : 3 × $\\frac{2}{7}$ = $\\frac{3}{1}$ × $\\frac{2}{7}$ = $\\frac{6}{7}$. On ne multiplie donc que le numérateur."
+        },
+        {
+          "id": "warning-produit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Multiplier n'agrandit pas toujours",
+          "text": "Multiplier un nombre strictement positif par une fraction comprise entre 0 et 1 donne un résultat **plus petit** : $\\frac{1}{2}$ × 10 = 5. Et on multiplie les numérateurs, on ne les additionne pas : $\\frac{1}{2}$ × $\\frac{1}{3}$ = $\\frac{1}{6}$, et non $\\frac{2}{5}$."
+        },
+        {
+          "id": "ex-produit-simple",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Calcule. Donne une fraction simplifiée le plus possible.",
+          "competencies": ["c4.num.fractions.multiplier-rationnels"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "template": "3/4 × 5/7 = {}/{}",
+          "bank": ["8", "11", "15", "28", "21"],
+          "expected": ["15", "28"],
+          "explanation": "3 × 5 = 15 et 4 × 7 = 28. 15 et 28 n'ont pas de diviseur commun autre que 1. On n'additionne pas les nombres : $\\frac{8}{11}$ serait faux."
+        },
+        {
+          "id": "ex-produit-simplifier",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Calcule. Donne une fraction simplifiée le plus possible.",
+          "competencies": [
+            "c4.num.fractions.multiplier-rationnels",
+            "c4.num.fractions.simplifier-ecriture"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "8/9 × 3/10 = {}/{}",
+          "bank": ["4", "15", "24", "90", "11"],
+          "expected": ["4", "15"],
+          "explanation": "8 × 3 = 24 et 9 × 10 = 90. $\\frac{24}{90}$ se simplifie par 6 : $\\frac{4}{15}$."
+        },
+        {
+          "id": "ex-produit-signes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Calcule. Écris le signe devant la fraction.",
+          "competencies": ["c4.num.fractions.multiplier-rationnels"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "(−2/5) × 7/3 = {} {}/{}",
+          "bank": ["+", "−", "14", "15", "9", "8"],
+          "expected": ["−", "14", "15"],
+          "explanation": "Un seul facteur est négatif : le produit est négatif. 2 × 7 = 14 et 5 × 3 = 15, donc −$\\frac{14}{15}$."
+        },
+        {
+          "id": "ex-entier-fraction",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 12 × $\\frac{5}{8}$. Donne la réponse sous forme décimale.",
+          "competencies": ["c4.num.fractions.multiplier-rationnels"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 7.5,
+          "tolerance": 0,
+          "explanation": "12 × 5 = 60, puis 60 ÷ 8 = 7,5. On ne multiplie pas aussi le dénominateur par 12."
+        }
+      ]
+    },
+    {
+      "id": "fraction-de",
+      "title": "La fraction d'une fraction",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "prop-fraction-de",
+          "type": "callout",
+          "variant": "definition",
+          "title": "« De » se traduit par une multiplication",
+          "text": "Prendre une fraction **d'**un nombre, c'est **multiplier** par cette fraction. Les $\\frac{2}{3}$ de $\\frac{4}{5}$ valent $\\frac{2}{3}$ × $\\frac{4}{5}$."
+        },
+        {
+          "id": "intro-representer",
+          "type": "prose",
+          "text": "Pour représenter les $\\frac{2}{3}$ des $\\frac{3}{4}$, partage un rectangle en 4 colonnes et gardes-en 3. Puis partage-le en 3 lignes et gardes-en 2. Il reste 6 cases sur 12."
+        },
+        {
+          "id": "fig-aire",
+          "type": "figure",
+          "alt": "Un rectangle partagé en 4 colonnes et 3 lignes, soit 12 cases. Un rectangle de 3 colonnes sur 2 lignes est mis en valeur : 6 cases.",
+          "caption": "Les 2/3 des 3/4 : 6 cases sur 12, soit la moitié.",
+          "spec": {
+            "points": [
+              {
+                "name": "a",
+                "x": 0,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "b",
+                "x": 8,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "c",
+                "x": 8,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "d",
+                "x": 0,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "e",
+                "x": 2,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "f",
+                "x": 2,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "g",
+                "x": 4,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "h",
+                "x": 4,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "i",
+                "x": 6,
+                "y": 0,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "j",
+                "x": 6,
+                "y": 6,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "k",
+                "x": 0,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "l",
+                "x": 8,
+                "y": 2,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "m",
+                "x": 0,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "n",
+                "x": 8,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              },
+              {
+                "name": "o",
+                "x": 6,
+                "y": 4,
+                "dot": false,
+                "showName": false
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["a", "b", "c", "d"]
+              },
+              {
+                "vertices": ["a", "i", "o", "m"],
+                "tone": 1,
+                "fill": "soft"
+              }
+            ],
+            "segments": [
+              {
+                "from": "e",
+                "to": "f"
+              },
+              {
+                "from": "g",
+                "to": "h"
+              },
+              {
+                "from": "i",
+                "to": "j"
+              },
+              {
+                "from": "k",
+                "to": "l"
+              },
+              {
+                "from": "m",
+                "to": "n"
+              }
+            ]
+          }
+        },
+        {
+          "id": "warning-reste",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La fraction de quoi ?",
+          "text": "« Le tiers **du reste** » n'est pas « le tiers du total ». Calcule d'abord le reste, puis prends sa fraction."
+        },
+        {
+          "id": "ex-fraction-de-fraction",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Un jardin est planté de légumes sur les $\\frac{3}{5}$ de sa surface. Les $\\frac{2}{7}$ de cette surface sont plantés de tomates. Quelle fraction du jardin les tomates occupent-elles ?",
+          "competencies": ["c4.num.fractions.prendre-fraction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "{}/{} du jardin",
+          "bank": ["6", "35", "5", "12", "31"],
+          "expected": ["6", "35"],
+          "explanation": "On cherche les $\\frac{2}{7}$ de $\\frac{3}{5}$ : $\\frac{2}{7}$ × $\\frac{3}{5}$ = $\\frac{6}{35}$."
+        },
+        {
+          "id": "ex-fraction-quantite",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un collège compte 480 élèves. Les $\\frac{5}{8}$ déjeunent à la cantine. Combien d'élèves cela fait-il ?",
+          "competencies": ["c4.num.fractions.prendre-fraction"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 300,
+          "tolerance": 0,
+          "unit": "élèves",
+          "explanation": "$\\frac{5}{8}$ × 480 = 480 ÷ 8 × 5 = 60 × 5 = 300 élèves."
+        },
+        {
+          "id": "ex-reste",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Léna dépense les $\\frac{2}{5}$ de son argent en livres, puis la moitié **du reste** en cadeaux. Quelle fraction de son argent dépense-t-elle en cadeaux ?",
+          "competencies": ["c4.num.fractions.prendre-fraction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "{}/{} de son argent",
+          "bank": ["1", "2", "3", "5", "10"],
+          "expected": ["3", "10"],
+          "explanation": "Il reste 1 − $\\frac{2}{5}$ = $\\frac{3}{5}$. La moitié du reste est $\\frac{1}{2}$ × $\\frac{3}{5}$ = $\\frac{3}{10}$. Attention : ce n'est pas la moitié de $\\frac{2}{5}$."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices et problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "ex-reservoir",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un réservoir de 60 L est rempli aux $\\frac{3}{4}$. On utilise les $\\frac{2}{9}$ de cette eau. Combien de litres utilise-t-on ?",
+          "competencies": [
+            "c4.num.fractions.prendre-fraction",
+            "c4.num.fractions.multiplier-rationnels"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 10,
+          "tolerance": 0,
+          "unit": "L",
+          "explanation": "Le réservoir contient $\\frac{3}{4}$ × 60 = 45 L. On utilise $\\frac{2}{9}$ × 45 = 10 L."
+        },
+        {
+          "id": "ex-plus-petit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On multiplie un nombre **strictement positif** par $\\frac{5}{6}$. Que peut-on dire du résultat ?",
+          "competencies": ["c4.num.fractions.multiplier-rationnels"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus",
+              "text": "Il est plus grand que le nombre de départ, car on multiplie",
+              "correct": false
+            },
+            {
+              "id": "choix-moins",
+              "text": "Il est plus petit que le nombre de départ",
+              "correct": true
+            },
+            {
+              "id": "choix-depend",
+              "text": "On ne peut pas savoir sans connaitre le nombre",
+              "correct": false
+            }
+          ],
+          "explanation": "On prend 5 parts sur 6 du nombre : c'est moins que le nombre entier. Multiplier n'agrandit que si le facteur est plus grand que 1."
+        },
+        {
+          "id": "ex-carre-fraction",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Un carré a un côté de $\\frac{5}{6}$ m. Quelle est son aire ?",
+          "competencies": ["c4.num.fractions.multiplier-rationnels"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "{}/{} m²",
+          "bank": ["25", "36", "10", "12", "20"],
+          "expected": ["25", "36"],
+          "explanation": "L'aire est $\\frac{5}{6}$ × $\\frac{5}{6}$ = $\\frac{25}{36}$ m². On élève au carré le numérateur **et** le dénominateur."
+        },
+        {
+          "id": "ex-trois-fractions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Calcule $\\frac{2}{3}$ × $\\frac{3}{4}$ × $\\frac{4}{5}$ en simplifiant avant de multiplier. Donne une fraction simplifiée le plus possible.",
+          "competencies": [
+            "c4.num.fractions.multiplier-rationnels",
+            "c4.num.fractions.simplifier-ecriture"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "template": "{}/{}",
+          "bank": ["2", "5", "24", "60", "9"],
+          "expected": ["2", "5"],
+          "explanation": "Le 3 et le 4 se simplifient : il reste $\\frac{2}{5}$. On peut aussi simplifier $\\frac{24}{60}$ par 12."
+        },
+        {
+          "id": "ex-representer-produit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On partage un rectangle en 5 colonnes et 2 lignes. On colorie une seule ligne, sur 3 colonnes. Quel calcul est représenté ?",
+          "competencies": ["c4.num.fractions.prendre-fraction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-som",
+              "text": "$\\frac{1}{2}$ + $\\frac{3}{5}$",
+              "correct": false
+            },
+            {
+              "id": "choix-tiers",
+              "text": "$\\frac{1}{3}$ × $\\frac{2}{5}$",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "$\\frac{1}{2}$ × $\\frac{3}{5}$",
+              "correct": true
+            }
+          ],
+          "explanation": "On colorie 3 cases sur 10 : c'est la moitié des $\\frac{3}{5}$ du rectangle, $\\frac{1}{2}$ × $\\frac{3}{5}$ = $\\frac{3}{10}$. La somme $\\frac{1}{2}$ + $\\frac{3}{5}$ dépasse le rectangle entier, et $\\frac{1}{3}$ × $\\frac{2}{5}$ = $\\frac{2}{15}$."
+        },
+        {
+          "id": "ex-entier-rationnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel nombre est un entier écrit sous la forme d'un quotient ?",
+          "competencies": [
+            "c4.num.fractions.definir-rationnel",
+            "c4.num.fractions.simplifier-ecriture"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-trois",
+              "text": "−$\\frac{18}{6}$",
+              "correct": true
+            },
+            {
+              "id": "choix-neuf",
+              "text": "$\\frac{9}{6}$",
+              "correct": false
+            },
+            {
+              "id": "choix-six",
+              "text": "$\\frac{6}{18}$",
+              "correct": false
+            }
+          ],
+          "explanation": "−$\\frac{18}{6}$ = −3, qui est un entier. $\\frac{9}{6}$ = $\\frac{3}{2}$ = 1,5 et $\\frac{6}{18}$ = $\\frac{1}{3}$ ne sont pas entiers. Les trois sont des nombres rationnels."
+        },
+        {
+          "id": "ex-rationnels-egaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces nombres rationnels est égal à −$\\frac{3}{4}$ ?",
+          "competencies": ["c4.num.fractions.definir-rationnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-deux",
+              "text": "$\\frac{-3}{-4}$",
+              "correct": false
+            },
+            {
+              "id": "choix-inv",
+              "text": "−$\\frac{4}{3}$",
+              "correct": false
+            },
+            {
+              "id": "choix-un",
+              "text": "$\\frac{6}{-8}$",
+              "correct": true
+            }
+          ],
+          "explanation": "$\\frac{6}{-8}$ = −$\\frac{6}{8}$ = −$\\frac{3}{4}$. $\\frac{-3}{-4}$ est le quotient de deux nombres de même signe : il est positif."
+        },
+        {
+          "id": "ex-rediger-produit",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "statement": "Dans un club, les $\\frac{3}{4}$ des membres ont moins de 18 ans. Parmi eux, les $\\frac{2}{5}$ font de la natation. 1) Quelle fraction des membres représentent les nageurs de moins de 18 ans ? 2) Le club a 120 membres. Combien de membres de moins de 18 ans ne nagent pas ?",
+          "solution": "1) $\\frac{2}{5}$ × $\\frac{3}{4}$ = $\\frac{6}{20}$ = $\\frac{3}{10}$ des membres. 2) Il y a $\\frac{3}{4}$ × 120 = 90 membres de moins de 18 ans. Parmi eux, $\\frac{3}{10}$ × 120 = 36 nagent. Donc 90 − 36 = 54 ne nagent pas. On peut vérifier : $\\frac{3}{5}$ × 90 = 54."
+        }
+      ]
+    }
+  ]
+}

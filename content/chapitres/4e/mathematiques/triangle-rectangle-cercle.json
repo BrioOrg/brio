@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "id": "triangle-rectangle-cercle",
+  "title": "Triangle rectangle et cercle",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 58,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le centre du cercle circonscrit d'un triangle rectangle",
+            "prouver qu'un triangle est rectangle avec un cercle",
+            "construire un rectangle sans équerre"
+          ]
+        },
+        {
+          "id": "auto-angles",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle a un angle de 90° et un angle de 25°. Combien mesure le troisième ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 65,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "180 − 90 − 25 = 65°."
+        },
+        {
+          "id": "auto-diagonales",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle propriété ont les diagonales d'un rectangle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-long",
+              "text": "Elles ont la même longueur et le même milieu",
+              "correct": true
+            },
+            {
+              "id": "choix-perp",
+              "text": "Elles sont toujours perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-par",
+              "text": "Elles sont parallèles",
+              "correct": false
+            }
+          ],
+          "explanation": "Elles ne sont perpendiculaires que si le rectangle est un carré."
+        }
+      ]
+    },
+    {
+      "id": "cercle",
+      "title": "Le cercle circonscrit d'un triangle rectangle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-rectangle",
+          "type": "prose",
+          "text": "Les diagonales d'un rectangle ont la même longueur et se coupent en leur milieu. Ce milieu est donc à égale distance des quatre sommets. Coupe le rectangle en deux suivant une diagonale : tu obtiens un triangle rectangle, et ce point est le milieu de son hypoténuse."
+        },
+        {
+          "id": "rappel-circonscrit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Cercle circonscrit",
+          "text": "Le **cercle circonscrit** à un triangle est le cercle qui passe par ses trois sommets. Son centre est à égale distance des trois sommets."
+        },
+        {
+          "id": "fig-cercle",
+          "type": "figure",
+          "alt": "Un triangle ABC rectangle en C, inscrit dans un cercle de centre O. O est le milieu de l'hypoténuse [AB].",
+          "caption": "ABC est rectangle en C. O est le milieu de [AB].",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": -5,
+                "y": 0,
+                "label": {
+                  "placement": "left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 5,
+                "y": 0,
+                "label": {
+                  "placement": "right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 3,
+                "y": 4,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              }
+            ],
+            "circles": [
+              {
+                "center": "O",
+                "through": "A"
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "C",
+                "from": "A",
+                "to": "B",
+                "right": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "prop-centre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le centre est au milieu de l'hypoténuse",
+          "text": "**Si** un triangle est rectangle, **alors** le centre de son cercle circonscrit est le **milieu de l'hypoténuse**. L'hypoténuse est un diamètre du cercle."
+        },
+        {
+          "id": "prop-mediane",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Conséquence sur les longueurs",
+          "text": "Dans un triangle rectangle, la distance du sommet de l'angle droit au milieu de l'hypoténuse est la **moitié de l'hypoténuse** : ici, OC = OA = OB = AB ÷ 2."
+        },
+        {
+          "id": "warning-quel-milieu",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quel milieu ?",
+          "text": "Seul le milieu de l'**hypoténuse** convient, pas celui d'un côté de l'angle droit. Et cette propriété ne vaut **que** pour les triangles rectangles."
+        },
+        {
+          "id": "ex-centre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle EFG est rectangle en F. Où se trouve le centre de son cercle circonscrit ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-f",
+              "text": "Au point F",
+              "correct": false
+            },
+            {
+              "id": "choix-eg",
+              "text": "Au milieu de [EG]",
+              "correct": true
+            },
+            {
+              "id": "choix-ef",
+              "text": "Au milieu de [EF]",
+              "correct": false
+            }
+          ],
+          "explanation": "L'angle droit est en F, donc l'hypoténuse est [EG]. Le centre est son milieu. F est **sur** le cercle, et [EF] est un côté de l'angle droit."
+        },
+        {
+          "id": "ex-rayon",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle rectangle a une hypoténuse de 17 cm. Quel est le rayon de son cercle circonscrit ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 8.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "L'hypoténuse est un diamètre. Le rayon est 17 ÷ 2 = 8,5 cm."
+        },
+        {
+          "id": "ex-mediane-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "KLM est rectangle en K et I est le milieu de [LM]. KI = 6,5 cm. Combien mesure [LM] ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 13,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "KI est la moitié de l'hypoténuse [LM], donc LM = 2 × 6,5 = 13 cm."
+        }
+      ]
+    },
+    {
+      "id": "demi-cercle",
+      "title": "Reconnaitre un triangle rectangle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-demi-cercle",
+          "type": "prose",
+          "text": "Et dans l'autre sens ? Trace un demi-cercle de diamètre [AB]. Place un point C dessus et relie-le à A et à B. L'angle en C semble droit, où que soit C."
+        },
+        {
+          "id": "prop-demi-cercle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Inscrit dans un demi-cercle",
+          "text": "**Si** un point C est sur un cercle de diamètre [AB] (et distinct de A et de B), **alors** le triangle ABC est **rectangle en C**."
+        },
+        {
+          "id": "preuve-demi-cercle",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pourquoi ?",
+          "text": "Soit O le centre. Les triangles OAC et OBC sont isocèles en O, car OA = OB = OC. L'angle en C est donc la somme des angles en A et en B. Comme les trois angles font 180°, l'angle en C mesure 180 ÷ 2 = 90°."
+        },
+        {
+          "id": "exemple-rediger",
+          "type": "callout",
+          "variant": "example",
+          "title": "Rédiger",
+          "text": "**On sait que** R est sur le cercle de diamètre [ST] et qu'il est distinct de S et de T. **Or**, si un point autre que A et B est sur un cercle de diamètre [AB], le triangle formé avec A et B est rectangle en ce point. **Donc** RST est rectangle en R."
+        },
+        {
+          "id": "warning-diametre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un diamètre, sinon rien",
+          "text": "Un triangle dont les trois sommets sont sur un cercle n'est pas forcément rectangle : tous les triangles ont un cercle circonscrit ! Il faut qu'un **côté** soit un **diamètre**. Si le centre du cercle est à l'intérieur du triangle, le triangle n'est pas rectangle."
+        },
+        {
+          "id": "ex-sommet-droit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "P est un point du cercle de diamètre [MN], distinct de M et de N. Que peut-on affirmer ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-m",
+              "text": "MNP est rectangle en M",
+              "correct": false
+            },
+            {
+              "id": "choix-iso",
+              "text": "MNP est isocèle en P",
+              "correct": false
+            },
+            {
+              "id": "choix-p",
+              "text": "MNP est rectangle en P",
+              "correct": true
+            }
+          ],
+          "explanation": "[MN] est un diamètre, donc c'est l'hypoténuse et l'angle droit est au point opposé, P. Le triangle n'est isocèle en P que pour une position particulière de P."
+        },
+        {
+          "id": "ex-sans-diametre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les points A, B et C sont sur un même cercle. Peut-on affirmer que ABC est rectangle ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non, il faut qu'un côté soit un diamètre",
+              "correct": true
+            },
+            {
+              "id": "choix-oui",
+              "text": "Oui, car ses trois sommets sont sur un cercle",
+              "correct": false
+            },
+            {
+              "id": "choix-oui2",
+              "text": "Oui, si le centre du cercle est à l'intérieur du triangle",
+              "correct": false
+            }
+          ],
+          "explanation": "Tout triangle est inscrit dans un cercle. Le triangle n'est rectangle que si le centre du cercle est **sur** un de ses côtés, pas à l'intérieur du triangle."
+        },
+        {
+          "id": "ex-angle-demi-cercle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "C est un point du cercle de diamètre [AB]. L'angle en A du triangle ABC mesure 34°. Combien mesure l'angle en B ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 56,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "ABC est rectangle en C. Les angles en A et en B font ensemble 180 − 90 = 90°. L'angle en B mesure 90 − 34 = 56°."
+        }
+      ]
+    },
+    {
+      "id": "rectangle",
+      "title": "Construire un rectangle sans équerre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "rappel-rectangle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Avec les diagonales",
+          "text": "Un quadrilatère dont les diagonales ont le **même milieu** est un parallélogramme. Si, en plus, elles ont la **même longueur**, c'est un **rectangle**."
+        },
+        {
+          "id": "methode-rectangle",
+          "type": "steps",
+          "title": "Avec une règle et un compas",
+          "steps": [
+            {
+              "text": "Tracer un cercle de centre O."
+            },
+            {
+              "text": "Tracer deux diamètres **différents** [AC] et [BD]."
+            },
+            {
+              "text": "Relier les quatre extrémités : ABCD est un rectangle."
+            }
+          ]
+        },
+        {
+          "id": "fig-rectangle",
+          "type": "figure",
+          "alt": "Un cercle de centre O avec deux diamètres [AC] et [BD]. Le quadrilatère ABCD est tracé.",
+          "caption": "Deux diamètres d'un même cercle sont les diagonales d'un rectangle.",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": -4,
+                "y": -3,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "B",
+                "x": 4,
+                "y": -3,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "C",
+                "x": 4,
+                "y": 3,
+                "label": {
+                  "placement": "above-right"
+                }
+              },
+              {
+                "name": "D",
+                "x": -4,
+                "y": 3,
+                "label": {
+                  "placement": "above-left"
+                }
+              },
+              {
+                "name": "O",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C", "D"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "C",
+                "style": "dashed"
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "style": "dashed"
+              }
+            ],
+            "circles": [
+              {
+                "center": "O",
+                "through": "A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "warning-deux-diametres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Rectangle, pas toujours carré",
+          "text": "Deux diamètres différents donnent toujours un rectangle. Pour obtenir un **carré**, il faut en plus que les deux diamètres soient perpendiculaires."
+        },
+        {
+          "id": "ex-pourquoi-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On relie les extrémités de deux diamètres d'un même cercle. Pourquoi obtient-on un rectangle ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perp",
+              "text": "Parce que les diagonales sont perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-diag",
+              "text": "Parce que les diagonales ont le même milieu et la même longueur",
+              "correct": true
+            },
+            {
+              "id": "choix-cote",
+              "text": "Parce que les quatre côtés ont la même longueur",
+              "correct": false
+            }
+          ],
+          "explanation": "Le centre est le milieu des deux diamètres, et deux diamètres ont la même longueur. Des diagonales perpendiculaires de même milieu donnent un losange, comme quatre côtés égaux."
+        },
+        {
+          "id": "ex-angle-rectangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Deux diamètres [AC] et [BD] d'un même cercle forment le rectangle ABCD. AC = 10 cm et AB = 8 cm. Calcule BC.",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "ABC est rectangle en B, car B est sur le cercle de diamètre [AC]. D'après le théorème de Pythagore, BC² = 10² − 8² = 36, donc BC = 6 cm."
+        },
+        {
+          "id": "ex-corde-jardin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un jardinier a deux cordes de 7 m. Il veut tracer un rectangle au sol. Que doit-il faire ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-milieu",
+              "text": "Tendre les cordes, les croiser en leurs milieux et planter un piquet à chaque extrémité",
+              "correct": true
+            },
+            {
+              "id": "choix-bout",
+              "text": "Attacher les cordes par une extrémité",
+              "correct": false
+            },
+            {
+              "id": "choix-quart",
+              "text": "Croiser les cordes n'importe où, à condition qu'elles soient tendues",
+              "correct": false
+            }
+          ],
+          "explanation": "Les cordes sont les diagonales : même longueur et même milieu, c'est un rectangle. Si elles se croisent ailleurs qu'en leurs milieux, on n'obtient même pas un parallélogramme."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 20,
+      "blocks": [
+        {
+          "id": "ex-cote-inscrit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "K est un point du cercle de diamètre [LM]. Le rayon du cercle est 6,5 cm et KL = 5 cm. Calcule KM.",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Le diamètre LM mesure 13 cm. KLM est rectangle en K. KM² = 13² − 5² = 169 − 25 = 144, donc KM = 12 cm. Le rayon n'est pas l'hypoténuse : il faut le doubler."
+        },
+        {
+          "id": "ex-antenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Trois villages forment un triangle rectangle. On veut placer une antenne à égale distance des trois. Où la mettre ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-droit",
+              "text": "Au village situé à l'angle droit",
+              "correct": false
+            },
+            {
+              "id": "choix-int",
+              "text": "Au centre d'un cercle placé à l'intérieur du triangle",
+              "correct": false
+            },
+            {
+              "id": "choix-hyp",
+              "text": "Au milieu du segment qui joint les deux villages les plus éloignés",
+              "correct": true
+            }
+          ],
+          "explanation": "Le point à égale distance des trois sommets est le centre du cercle circonscrit : le milieu de l'hypoténuse, qui est le plus long côté."
+        },
+        {
+          "id": "ex-aire-inscrit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle ABC est inscrit dans un cercle de diamètre [AB]. AC = 9 cm et BC = 4 cm. Quelle est son aire ?",
+          "competencies": ["c4.geo.triangles.utiliser-cercle-circonscrit"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 18,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "C est sur le cercle de diamètre [AB], donc ABC est rectangle en C. Les côtés de l'angle droit sont [AC] et [BC] : 9 × 4 ÷ 2 = 18 cm²."
+        },
+        {
+          "id": "ex-diametre-rectangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour tracer un rectangle ABCD sans équerre, Nour trace un cercle de centre O et de rayon 3,5 cm, puis deux diamètres [AC] et [BD]. Combien mesure [BD] ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "[BD] est un diamètre : 2 × 3,5 = 7 cm. Les deux diagonales du rectangle ont la même longueur."
+        },
+        {
+          "id": "ex-diagonales-rectangle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux segments [AC] et [BD] ont la même longueur. Ils se coupent au milieu de [AC], mais pas au milieu de [BD]. ABCD est-il un rectangle ?",
+          "competencies": ["c4.geo.triangles.construire-rectangle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car les diagonales ont la même longueur",
+              "correct": false
+            },
+            {
+              "id": "choix-sec",
+              "text": "Oui, car les diagonales se coupent",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car les diagonales n'ont pas le même milieu",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut **les deux** : le même milieu et la même longueur. Sans milieu commun, ABCD n'est même pas un parallélogramme."
+        },
+        {
+          "id": "ex-rediger-cercle",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Trace un segment [AB] de 8 cm, puis un cercle de diamètre [AB] et de centre O. Place un point C sur ce cercle tel que AC = 4 cm. 1) Démontre que ABC est rectangle. 2) Quelle est la nature du triangle AOC ? Justifie. 3) Déduis-en la mesure des angles de ABC.",
+          "solution": "1) C est sur le cercle de diamètre [AB], donc ABC est rectangle en C. 2) OA = OC = 4 cm (rayon : 8 ÷ 2) et AC = 4 cm. Les trois côtés sont égaux : AOC est équilatéral. 3) L'angle en A mesure donc 60°. L'angle en C mesure 90°, et l'angle en B mesure 180 − 90 − 60 = 30°."
+        }
+      ]
+    }
+  ]
+}

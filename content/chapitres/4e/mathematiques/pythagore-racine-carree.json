@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "pythagore-racine-carree",
+  "title": "Racine carrée et théorème de Pythagore",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 59,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "utiliser la définition de la racine carrée",
+            "encadrer une racine carrée par deux entiers",
+            "calculer une longueur avec le théorème de Pythagore"
+          ]
+        },
+        {
+          "id": "auto-carre-neuf",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 11².",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 121,
+          "tolerance": 0,
+          "explanation": "11 × 11 = 121."
+        },
+        {
+          "id": "auto-aire-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Quelle est l'aire d'un carré de 6 cm de côté ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 36,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "6 × 6 = 36 cm²."
+        }
+      ]
+    },
+    {
+      "id": "racine",
+      "title": "La racine carrée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "intro-cote-carre",
+          "type": "prose",
+          "text": "Un carré a une aire de 49 cm². Quel est son côté ? On cherche un nombre positif dont le carré est 49 : c'est 7. On dit que 7 est la racine carrée de 49."
+        },
+        {
+          "id": "def-racine",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Racine carrée",
+          "text": "La **racine carrée** d'un nombre **positif** a est le nombre **positif** dont le carré est a. On la note $\\sqrt{a}$. Ainsi, $\\sqrt{a} \\times \\sqrt{a} = a$."
+        },
+        {
+          "id": "warning-moitie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ce n'est pas la moitié",
+          "text": "$\\sqrt{16} = 4$ parce que 4 × 4 = 16. Diviser 16 par 2 donne 8, et 8 × 8 = 64 : ce n'est pas la racine carrée de 16. Un nombre strictement négatif n'a pas de racine carrée."
+        },
+        {
+          "id": "ex-racine-parfait",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule $\\sqrt{81}$.",
+          "competencies": ["c4.num.racines.definir-racine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "9 × 9 = 81 et 9 est positif, donc la racine carrée de 81 est 9."
+        },
+        {
+          "id": "ex-racine-carre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Combien vaut $\\sqrt{13} \\times \\sqrt{13}$ ?",
+          "competencies": ["c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 13,
+          "tolerance": 0,
+          "explanation": "Par définition, la racine carrée de 13 est le nombre positif dont le carré est 13. Il est inutile de la calculer."
+        },
+        {
+          "id": "ex-definition-racine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle affirmation est vraie ?",
+          "competencies": ["c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-moit",
+              "text": "$\\sqrt{100} = 50$",
+              "correct": false
+            },
+            {
+              "id": "choix-neg",
+              "text": "$\\sqrt{-25} = -5$",
+              "correct": false
+            },
+            {
+              "id": "choix-vrai",
+              "text": "$\\sqrt{0{,}09} = 0{,}3$",
+              "correct": true
+            }
+          ],
+          "explanation": "0,3 × 0,3 = 0,09 et 0,3 est positif. √100 = 10, et non 50. Aucun nombre n'a pour carré −25 : (−5) × (−5) = 25."
+        },
+        {
+          "id": "ex-cote-aire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un terrain carré a une aire de 144 m². Quel est son périmètre ?",
+          "competencies": ["c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 48,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Le côté mesure √144 = 12 m, donc le périmètre est 4 × 12 = 48 m."
+        }
+      ]
+    },
+    {
+      "id": "encadrer",
+      "title": "Encadrer une racine carrée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "intro-encadrer",
+          "type": "prose",
+          "text": "20 n'est pas le carré d'un entier. Mais 20 est compris entre 16 et 25, donc √20 est compris entre 4 et 5."
+        },
+        {
+          "id": "methode-encadrer",
+          "type": "steps",
+          "title": "Encadrer √a par deux entiers consécutifs",
+          "steps": [
+            {
+              "text": "Chercher le plus grand carré d'entier inférieur ou égal à a."
+            },
+            {
+              "text": "Chercher le carré de l'entier suivant."
+            },
+            {
+              "text": "Conclure : √a est entre ces deux entiers."
+            }
+          ]
+        },
+        {
+          "id": "table-carres",
+          "type": "table",
+          "headers": ["Nombre", "Carré", "Nombre", "Carré"],
+          "rows": [
+            ["0", "0", "7", "49"],
+            ["1", "1", "8", "64"],
+            ["2", "4", "9", "81"],
+            ["3", "9", "10", "100"],
+            ["4", "16", "11", "121"],
+            ["5", "25", "12", "144"],
+            ["6", "36", "13", "169"]
+          ],
+          "caption": "Les carrés à connaitre par cœur vont de 0 à 12."
+        },
+        {
+          "id": "tip-calculatrice",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Avec la calculatrice",
+          "text": "La touche √ donne √20 ≈ 4,47. C'est une valeur **approchée** : on écrit ≈ et non =. La valeur exacte s'écrit √20."
+        },
+        {
+          "id": "ex-encadrer-quarante-deux",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Encadre √42 par deux entiers consécutifs.",
+          "competencies": ["c4.num.racines.encadrer-racine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "template": "{} < √42 < {}",
+          "bank": ["5", "6", "7", "8", "21"],
+          "expected": ["6", "7"],
+          "explanation": "36 < 42 < 49, donc 6 < √42 < 7."
+        },
+        {
+          "id": "ex-encadrer-quatre-vingt-dix",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Encadre √90 par deux entiers consécutifs.",
+          "competencies": ["c4.num.racines.encadrer-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "{} < √90 < {}",
+          "bank": ["8", "9", "10", "45", "11"],
+          "expected": ["9", "10"],
+          "explanation": "81 < 90 < 100, donc 9 < √90 < 10. 45 est la moitié de 90."
+        },
+        {
+          "id": "ex-placer-racine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sans calculatrice, de quel entier √65 est-il le plus proche ?",
+          "competencies": ["c4.num.racines.encadrer-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-neuf",
+              "text": "9",
+              "correct": false
+            },
+            {
+              "id": "choix-huit",
+              "text": "8",
+              "correct": true
+            },
+            {
+              "id": "choix-trente",
+              "text": "32",
+              "correct": false
+            }
+          ],
+          "explanation": "64 < 65 < 81, donc √65 est entre 8 et 9. 65 est juste après 64, donc √65 est tout près de 8. 32 est à peu près la moitié de 65, pas sa racine carrée."
+        }
+      ]
+    },
+    {
+      "id": "pythagore",
+      "title": "Le théorème de Pythagore",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "def-hypotenuse",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Hypoténuse",
+          "text": "Dans un triangle rectangle, l'**hypoténuse** est le côté opposé à l'angle droit. C'est le plus long des trois côtés."
+        },
+        {
+          "id": "fig-pythagore",
+          "type": "figure",
+          "alt": "Un triangle EFG rectangle en E. L'hypoténuse est [FG].",
+          "caption": "EFG est rectangle en E : l'hypoténuse est [FG].",
+          "spec": {
+            "points": [
+              {
+                "name": "E",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "F",
+                "x": 6,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "G",
+                "x": 0,
+                "y": 3.2,
+                "label": {
+                  "placement": "above-left"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["E", "F", "G"]
+              }
+            ],
+            "angleMarks": [
+              {
+                "vertex": "E",
+                "from": "F",
+                "to": "G",
+                "right": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "th-pythagore",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Théorème de Pythagore",
+          "text": "**Si** un triangle est rectangle, **alors** le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Ici : $FG^2 = EF^2 + EG^2$. On admet ce théorème."
+        },
+        {
+          "id": "calcul-hypotenuse",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Calculer l'hypoténuse : $EF = 12$ cm, $EG = 5$ cm",
+          "lines": [
+            {
+              "latex": "FG^2 = EF^2 + EG^2",
+              "note": "EFG est rectangle en E"
+            },
+            {
+              "latex": "FG^2 = 12^2 + 5^2",
+              "note": "on remplace"
+            },
+            {
+              "latex": "FG^2 = 144 + 25"
+            },
+            {
+              "latex": "FG^2 = 169"
+            }
+          ],
+          "conclusion": "FG est une longueur, donc $FG = \\sqrt{169} = 13$ cm."
+        },
+        {
+          "id": "calcul-autre-cote",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Calculer un autre côté : $FG = 10$ cm, $EF = 9$ cm",
+          "lines": [
+            {
+              "latex": "FG^2 = EF^2 + EG^2",
+              "note": "EFG est rectangle en E"
+            },
+            {
+              "latex": "100 = 81 + EG^2",
+              "note": "on remplace"
+            },
+            {
+              "latex": "19 = EG^2",
+              "note": "on soustrait 81",
+              "op": "-81"
+            }
+          ],
+          "conclusion": "$EG = \\sqrt{19} \\approx 4{,}4$ cm."
+        },
+        {
+          "id": "warning-carres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois pièges",
+          "text": "On additionne les **carrés**, pas les longueurs. On n'oublie pas la **racine carrée** à la fin. Et pour un côté de l'angle droit, on **soustrait** : le carré de l'hypoténuse moins l'autre carré."
+        },
+        {
+          "id": "ex-egalite-pythagore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le triangle MNP est rectangle en N. Quelle égalité est vraie ?",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mp",
+              "text": "$MP^2 = MN^2 + NP^2$",
+              "correct": true
+            },
+            {
+              "id": "choix-mn",
+              "text": "$MN^2 = MP^2 + NP^2$",
+              "correct": false
+            },
+            {
+              "id": "choix-sans",
+              "text": "$MP = MN + NP$",
+              "correct": false
+            }
+          ],
+          "explanation": "L'angle droit est en N, donc l'hypoténuse est [MP] : son carré est seul. La deuxième égalité prend [MN] pour l'hypoténuse. La troisième oublie les carrés."
+        },
+        {
+          "id": "ex-hypotenuse",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "RST est rectangle en R, avec RS = 9 cm et RT = 12 cm. Calcule ST.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "answer": 15,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "ST² = 9² + 12² = 81 + 144 = 225, donc ST = √225 = 15 cm."
+        },
+        {
+          "id": "ex-cote-droit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "UVW est rectangle en U, avec VW = 26 cm et UV = 10 cm. Calcule UW. Tu peux utiliser la calculatrice.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 24,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "26² = 10² + UW², donc UW² = 676 − 100 = 576 et UW = 24 cm. En ajoutant les carrés, on trouverait un côté plus long que l'hypoténuse."
+        },
+        {
+          "id": "ex-hypotenuse-arrondie",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "KLM est rectangle en K, avec KL = 4 cm et KM = 7 cm. Calcule LM, arrondi au dixième. Tu peux utiliser la calculatrice.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 8.1,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "LM² = 16 + 49 = 65, donc LM = √65 ≈ 8,1 cm."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 21,
+      "blocks": [
+        {
+          "id": "ex-echelle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une échelle de 5 m est posée contre un mur vertical. Son pied est à 1,4 m du mur, sur un sol horizontal. À quelle hauteur touche-t-elle le mur ? Tu peux utiliser la calculatrice.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4.8,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "L'échelle est l'hypoténuse. h² = 5² − 1,4² = 25 − 1,96 = 23,04. Donc h = 4,8 m."
+        },
+        {
+          "id": "ex-raccourci",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un champ rectangulaire mesure 80 m sur 150 m. Au lieu de suivre deux côtés, Sami traverse en diagonale. Combien de mètres gagne-t-il ? Tu peux utiliser la calculatrice.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": 60,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "La diagonale vérifie d² = 80² + 150² = 6 400 + 22 500 = 28 900, donc d = 170 m. Par les côtés : 80 + 150 = 230 m. Il gagne 230 − 170 = 60 m."
+        },
+        {
+          "id": "ex-diagonale-carre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Un carré a un côté de 3 cm. Encadre la longueur d de sa diagonale par deux entiers consécutifs.",
+          "competencies": ["c4.geo.pythagore.calculer-longueur", "c4.num.racines.encadrer-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "{} cm < d < {} cm",
+          "bank": ["3", "4", "5", "6", "18"],
+          "expected": ["4", "5"],
+          "explanation": "d² = 9 + 9 = 18. Comme 16 < 18 < 25, on a 4 < d < 5."
+        },
+        {
+          "id": "ex-carre-de-racine",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un carré a un côté de √7 cm. Quelle est son aire ?",
+          "competencies": ["c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "cm²",
+          "explanation": "L'aire est √7 × √7 = 7 cm²."
+        },
+        {
+          "id": "ex-carre-aire-encadrer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Une place carrée a une aire de 130 m². Encadre son côté c, en mètres, par deux entiers consécutifs.",
+          "competencies": ["c4.num.racines.encadrer-racine", "c4.num.racines.definir-racine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "{} < c < {}",
+          "bank": ["10", "11", "12", "65", "13"],
+          "expected": ["11", "12"],
+          "explanation": "c = √130. Comme 121 < 130 < 144, on a 11 < c < 12. 65 est la moitié de 130, pas sa racine carrée."
+        },
+        {
+          "id": "ex-rediger-pythagore",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "Un mât vertical de 6 m est tenu par un câble. Le câble part du sommet du mât et est fixé au sol, horizontal, à 2,5 m du pied. 1) Fais un schéma. 2) Calcule la longueur du câble. 3) On dispose d'un câble de 7 m. Est-il assez long si l'attache demande 40 cm de plus ?",
+          "solution": "1) Le mât et le sol forment un angle droit ; le câble est l'hypoténuse. 2) L² = 6² + 2,5² = 36 + 6,25 = 42,25. Donc L = √42,25 = 6,5 m. 3) Il faut 6,5 + 0,4 = 6,9 m. 6,9 est inférieur à 7 : le câble est assez long."
+        }
+      ]
+    }
+  ]
+}

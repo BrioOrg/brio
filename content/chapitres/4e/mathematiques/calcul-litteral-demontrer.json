@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "id": "calcul-litteral-demontrer",
+  "title": "Calcul littéral : développer, factoriser, démontrer",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 60,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "produire une formule et la tester",
+            "développer et factoriser une expression",
+            "démontrer une propriété avec des lettres"
+          ]
+        },
+        {
+          "id": "auto-substituer",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Calcule 4x + 3 pour x = 5.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 23,
+          "tolerance": 0,
+          "explanation": "4x signifie 4 × x : 4 × 5 + 3 = 23."
+        },
+        {
+          "id": "auto-reduire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Réduis 6x + 3x.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dixhuit",
+              "text": "18x",
+              "correct": false
+            },
+            {
+              "id": "choix-neuf",
+              "text": "9x",
+              "correct": true
+            },
+            {
+              "id": "choix-carre",
+              "text": "9x²",
+              "correct": false
+            }
+          ],
+          "explanation": "6 fois x plus 3 fois x font 9 fois x."
+        }
+      ]
+    },
+    {
+      "id": "formules",
+      "title": "Produire une formule",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-allumettes",
+          "type": "prose",
+          "text": "Avec des allumettes, on aligne des carrés collés : deux carrés voisins ont un côté en commun. 1 carré demande 4 allumettes, 2 carrés en demandent 7, 3 carrés en demandent 10. Pour n carrés, faut-il compter une à une ? Une formule répond pour tous les n à la fois."
+        },
+        {
+          "id": "exemple-allumettes",
+          "type": "callout",
+          "variant": "example",
+          "title": "Trouver la formule",
+          "text": "Le premier carré demande 4 allumettes et chaque nouveau carré en ajoute 3. Pour n carrés : 4 + 3(n − 1), c'est-à-dire 3n + 1. Test pour n = 3 : 3 × 3 + 1 = 10. C'est bien le nombre compté."
+        },
+        {
+          "id": "table-nombres",
+          "type": "table",
+          "headers": ["En mots", "Avec n entier"],
+          "rows": [
+            ["un nombre pair", "2n"],
+            ["un nombre impair", "2n + 1"],
+            ["un multiple de 5", "5n"],
+            ["l'entier qui suit n", "n + 1"]
+          ]
+        },
+        {
+          "id": "tip-tester",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Teste toujours ta formule",
+          "text": "Remplace la lettre par une petite valeur et compare avec un comptage direct. Un test raté prouve que la formule est fausse. Un test réussi ne prouve pas qu'elle est vraie partout, mais il est rassurant."
+        },
+        {
+          "id": "ex-formule-perimetre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un rectangle a une largeur x et une longueur qui dépasse la largeur de 3 cm. Quelle est la formule de son périmètre, en cm ?",
+          "competencies": ["c4.num.litteral.produire-formule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-quatre",
+              "text": "4x + 6",
+              "correct": true
+            },
+            {
+              "id": "choix-deux",
+              "text": "2x + 3",
+              "correct": false
+            },
+            {
+              "id": "choix-aire",
+              "text": "x(x + 3)",
+              "correct": false
+            }
+          ],
+          "explanation": "La longueur est x + 3. Le périmètre est 2 × (x + x + 3) = 2 × (2x + 3) = 4x + 6. 2x + 3 est seulement le demi-périmètre, et x(x + 3) est l'aire."
+        },
+        {
+          "id": "ex-formule-tables",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Autour d'une table carrée, on place 4 chaises. Si on aligne n tables collées, chaque table garde 2 chaises, et il reste une chaise à chaque bout. Quel est le nombre de chaises ?",
+          "competencies": ["c4.num.litteral.produire-formule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-quatre",
+              "text": "4n",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "2n + 2",
+              "correct": true
+            },
+            {
+              "id": "choix-n2",
+              "text": "2(n + 2)",
+              "correct": false
+            }
+          ],
+          "explanation": "Il y a 2 chaises par table, soit 2n, et 2 aux bouts : 2n + 2. Test pour n = 1 : 4 chaises, c'est juste. 4n échoue pour n = 2 : on compte 6 chaises, pas 8. 2(n + 2) donne 6 pour une seule table."
+        }
+      ]
+    },
+    {
+      "id": "developper",
+      "title": "Développer et factoriser",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "prop-distributivite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Distributivité simple",
+          "text": "Pour tous nombres k, a et b : $k(a + b) = ka + kb$ et $k(a - b) = ka - kb$."
+        },
+        {
+          "id": "def-developper",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Développer, factoriser",
+          "text": "**Développer**, c'est transformer un **produit** en somme ou en différence. **Factoriser**, c'est l'inverse : transformer une somme ou une différence en **produit**."
+        },
+        {
+          "id": "exemple-developper",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Développer $5(2x - 3)$",
+          "lines": [
+            {
+              "latex": "5(2x - 3)"
+            },
+            {
+              "latex": "5 \\times 2x - 5 \\times 3",
+              "note": "5 multiplie les deux termes"
+            },
+            {
+              "latex": "10x - 15"
+            }
+          ]
+        },
+        {
+          "id": "exemple-factoriser",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Factoriser $12x + 18$",
+          "lines": [
+            {
+              "latex": "12x + 18"
+            },
+            {
+              "latex": "6 \\times 2x + 6 \\times 3",
+              "note": "6 est un facteur commun"
+            },
+            {
+              "latex": "6(2x + 3)"
+            }
+          ]
+        },
+        {
+          "id": "exemple-factoriser-x",
+          "type": "calcul",
+          "mode": "egalites",
+          "title": "Factoriser $5x^2 + 3x$",
+          "lines": [
+            {
+              "latex": "5x^2 + 3x"
+            },
+            {
+              "latex": "x \\times 5x + x \\times 3",
+              "note": "x est un facteur commun, car x² = x × x"
+            },
+            {
+              "latex": "x(5x + 3)"
+            }
+          ]
+        },
+        {
+          "id": "warning-developper",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois pièges",
+          "text": "Le facteur multiplie **tous** les termes de la parenthèse : 5(2x − 3) n'est pas 10x − 3. Et avec un facteur négatif, attention aux signes : −2(x − 4) = −2x + 8. Enfin, 5x² et 3x ne s'additionnent pas : 5x² + 3x n'est pas 8x³."
+        },
+        {
+          "id": "tip-reduire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Réduire",
+          "text": "On ne regroupe que des termes semblables : 7x + 2x = 9x, mais 7x + 2 ne se réduit pas. Dans 9x, le nombre 9 s'appelle le **coefficient** de x."
+        },
+        {
+          "id": "ex-developper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Développe 4(3x + 7).",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-un",
+              "text": "12x + 7",
+              "correct": false
+            },
+            {
+              "id": "choix-tout",
+              "text": "40x",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "12x + 28",
+              "correct": true
+            }
+          ],
+          "explanation": "4 multiplie les deux termes : 4 × 3x = 12x et 4 × 7 = 28. 12x + 28 ne se réduit pas : ce sont des termes différents."
+        },
+        {
+          "id": "ex-developper-negatif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Développe −3(2x − 5).",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-bon",
+              "text": "−6x + 15",
+              "correct": true
+            },
+            {
+              "id": "choix-moins",
+              "text": "−6x − 15",
+              "correct": false
+            },
+            {
+              "id": "choix-un",
+              "text": "−6x − 5",
+              "correct": false
+            }
+          ],
+          "explanation": "−3 × 2x = −6x et −3 × (−5) = +15. Le produit de deux nombres négatifs est positif."
+        },
+        {
+          "id": "ex-factoriser",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Factorise 15x − 20 avec le plus grand facteur entier possible.",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "15x − 20 = {}({}x − {})",
+          "bank": ["5", "3", "4", "15", "20"],
+          "expected": ["5", "3", "4"],
+          "explanation": "5 est le plus grand diviseur commun à 15 et 20. 15x = 5 × 3x et 20 = 5 × 4, donc 15x − 20 = 5(3x − 4)."
+        },
+        {
+          "id": "ex-factoriser-x",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Factorise 7x² + 2x.",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-neuf",
+              "text": "9x³",
+              "correct": false
+            },
+            {
+              "id": "choix-x",
+              "text": "x(7x + 2)",
+              "correct": true
+            },
+            {
+              "id": "choix-sept",
+              "text": "7x(x + 2)",
+              "correct": false
+            }
+          ],
+          "explanation": "x est un facteur commun : 7x² = x × 7x et 2x = x × 2. 7x(x + 2) donnerait 7x² + 14x. On ne peut pas additionner 7x² et 2x."
+        },
+        {
+          "id": "ex-reduire-coefficient",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Développe et réduis 3(2x + 5) + 4x. Quel est le coefficient de x ?",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 10,
+          "tolerance": 0,
+          "explanation": "3(2x + 5) + 4x = 6x + 15 + 4x = 10x + 15. Le coefficient de x est 10."
+        }
+      ]
+    },
+    {
+      "id": "demontrer",
+      "title": "Démontrer avec des lettres",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-conjecture",
+          "type": "prose",
+          "text": "3 + 5 = 8 ; 7 + 9 = 16 ; 11 + 13 = 24. La somme de deux nombres impairs semble toujours paire. Mille exemples ne le prouvent pas. Le calcul littéral, si."
+        },
+        {
+          "id": "exemple-impairs",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une démonstration",
+          "text": "Deux nombres impairs s'écrivent 2n + 1 et 2p + 1, avec n et p entiers. Leur somme est 2n + 1 + 2p + 1 = 2n + 2p + 2 = 2(n + p + 1). C'est 2 multiplié par un entier : la somme est **paire**."
+        },
+        {
+          "id": "methode-demontrer",
+          "type": "steps",
+          "title": "La méthode",
+          "steps": [
+            {
+              "text": "Écrire les nombres de l'énoncé avec des lettres."
+            },
+            {
+              "text": "Calculer, en développant et en réduisant."
+            },
+            {
+              "text": "Mettre le résultat sous la forme attendue, souvent en factorisant."
+            },
+            {
+              "text": "Conclure par une phrase."
+            }
+          ]
+        },
+        {
+          "id": "warning-lettres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Vrai ou faux ?",
+          "text": "Pour prouver qu'une affirmation est **vraie** pour tous les nombres, des exemples ne suffisent pas. Pour prouver qu'elle est **fausse**, un seul **contre-exemple** suffit. Et deux nombres choisis **indépendamment** l'un de l'autre demandent deux lettres : 2n + 1 et 2p + 1. Deux entiers consécutifs s'écrivent avec une seule lettre : n et n + 1."
+        },
+        {
+          "id": "ex-consecutifs",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "On veut prouver que la somme de cinq entiers consécutifs est un multiple de 5. Complète.",
+          "competencies": ["c4.num.litteral.demontrer-propriete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "template": "n + (n + 1) + (n + 2) + (n + 3) + (n + 4) = {}n + {} = {}(n + {})",
+          "bank": ["2", "5", "10", "4", "5"],
+          "expected": ["5", "10", "5", "2"],
+          "explanation": "On réduit : cinq fois n donne 5n, et 1 + 2 + 3 + 4 = 10. Puis on factorise : 5n + 10 = 5(n + 2). C'est 5 multiplié par un entier, donc un multiple de 5."
+        },
+        {
+          "id": "ex-contre-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pour tout nombre x, 2x + 3 est égal à 5x. » Que peut-on dire ?",
+          "competencies": ["c4.num.litteral.demontrer-propriete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-vrai",
+              "text": "C'est vrai, car pour x = 1 on trouve 5 des deux côtés",
+              "correct": false
+            },
+            {
+              "id": "choix-jamais",
+              "text": "C'est faux : l'égalité n'est jamais vraie",
+              "correct": false
+            },
+            {
+              "id": "choix-faux",
+              "text": "C'est faux : pour x = 2, on trouve 7 et 10",
+              "correct": true
+            }
+          ],
+          "explanation": "Un contre-exemple suffit. L'égalité est vraie pour x = 1, mais pas pour tous les nombres."
+        },
+        {
+          "id": "ex-preuve-valable",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel argument prouve que la somme d'un entier et de son double est un multiple de 3 ?",
+          "competencies": ["c4.num.litteral.demontrer-propriete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-ex",
+              "text": "5 + 10 = 15 et 8 + 16 = 24 sont des multiples de 3",
+              "correct": false
+            },
+            {
+              "id": "choix-litt",
+              "text": "n + 2n = 3n, avec n entier",
+              "correct": true
+            },
+            {
+              "id": "choix-calc",
+              "text": "Un tableur l'a vérifié pour 1 000 nombres",
+              "correct": false
+            }
+          ],
+          "explanation": "n + 2n = 3n vaut pour **tous** les entiers n. Des exemples, même mille, laissent toujours des cas non vérifiés."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices et problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 20,
+      "blocks": [
+        {
+          "id": "ex-formule-carrelage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une suite de motifs, le motif numéro 1 compte 7 carreaux, et chaque motif en compte 5 de plus que le précédent. Combien de carreaux compte le motif numéro n ?",
+          "competencies": ["c4.num.litteral.produire-formule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-sept",
+              "text": "5n + 7",
+              "correct": false
+            },
+            {
+              "id": "choix-inv",
+              "text": "7n + 5",
+              "correct": false
+            },
+            {
+              "id": "choix-bon",
+              "text": "5n + 2",
+              "correct": true
+            }
+          ],
+          "explanation": "On part de 7 et on ajoute 5 à chaque motif suivant, soit n − 1 fois : 7 + 5(n − 1) = 5n + 2. Test pour n = 1 : 5 + 2 = 7. Les deux autres formules donnent 12 pour le motif 1."
+        },
+        {
+          "id": "ex-calcul-astucieux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En factorisant, calcule 37 × 48 + 37 × 52.",
+          "competencies": ["c4.num.litteral.developper-factoriser"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 3700,
+          "tolerance": 0,
+          "explanation": "37 est un facteur commun : 37 × (48 + 52) = 37 × 100 = 3 700."
+        },
+        {
+          "id": "ex-aire-deux-facons",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un rectangle de largeur 6 est partagé en deux rectangles de longueurs x et 4. Quelle égalité les aires illustrent-elles ?",
+          "competencies": [
+            "c4.num.litteral.developper-factoriser",
+            "c4.num.litteral.produire-formule"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-dist",
+              "text": "6(x + 4) = 6x + 24",
+              "correct": true
+            },
+            {
+              "id": "choix-un",
+              "text": "6(x + 4) = 6x + 4",
+              "correct": false
+            },
+            {
+              "id": "choix-som",
+              "text": "6(x + 4) = 10x",
+              "correct": false
+            }
+          ],
+          "explanation": "L'aire totale est 6 × (x + 4). La somme des deux aires est 6x + 6 × 4 = 6x + 24."
+        },
+        {
+          "id": "ex-programme-toujours",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme : « Choisir un nombre. Ajouter 4. Multiplier par 3. Soustraire le triple du nombre de départ. » On obtient toujours le même résultat. Lequel ?",
+          "competencies": ["c4.num.litteral.demontrer-propriete"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 12,
+          "tolerance": 0,
+          "explanation": "Avec x au départ : 3(x + 4) − 3x = 3x + 12 − 3x = 12. Le résultat ne dépend pas de x."
+        },
+        {
+          "id": "ex-somme-multiples",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "On veut prouver que la somme de deux multiples de 7 est un multiple de 7. Complète.",
+          "competencies": [
+            "c4.num.litteral.demontrer-propriete",
+            "c4.num.litteral.developper-factoriser"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "7n + 7p = {}({} + p)",
+          "bank": ["p", "14", "7", "n", "7n"],
+          "expected": ["7", "n"],
+          "explanation": "7 est un facteur commun : 7n + 7p = 7(n + p). n + p est un entier, donc la somme est un multiple de 7."
+        },
+        {
+          "id": "ex-rediger-demontrer",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 8,
+          "statement": "1) Calcule la somme de 14 et 15, puis de 23 et 24, puis de 50 et 51. Que remarques-tu sur la parité ? 2) Écris deux entiers consécutifs à l'aide de n. 3) Démontre ta remarque. 4) Léo affirme : « La somme de deux entiers consécutifs est toujours un multiple de 3. » A-t-il raison ?",
+          "solution": "1) 29 ; 47 ; 101 : les sommes sont impaires. 2) n et n + 1. 3) n + (n + 1) = 2n + 1, avec n entier : c'est l'écriture d'un nombre impair. La somme de deux entiers consécutifs est donc toujours impaire. 4) Non : 14 + 15 = 29 n'est pas un multiple de 3. Ce contre-exemple suffit."
+        }
+      ]
+    }
+  ]
+}

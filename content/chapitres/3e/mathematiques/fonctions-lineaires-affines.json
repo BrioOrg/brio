@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 1,
+  "id": "fonctions-lineaires-affines",
+  "title": "Fonctions linéaires et affines",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 69,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une situation de proportionnalité, dans un tableau ou sur un graphique ;",
+            "reconnaitre et représenter une fonction linéaire ou affine ;",
+            "modéliser une situation par une fonction et l'exploiter."
+          ]
+        },
+        {
+          "id": "auto-image",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On donne f(x) = 3x − 4. Calcule f(5).",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 11,
+          "tolerance": 0,
+          "explanation": "f(5) = 3 × 5 − 4 = 11."
+        },
+        {
+          "id": "auto-equation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la solution de l'équation 2x + 1 = 9 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-5",
+              "text": "5",
+              "correct": false
+            },
+            {
+              "id": "choix-10",
+              "text": "10",
+              "correct": false
+            },
+            {
+              "id": "choix-4",
+              "text": "4",
+              "correct": true
+            }
+          ],
+          "explanation": "2x = 8, donc x = 4. On trouve 5 si on ajoute 1 au lieu de le soustraire. On trouve 10 si on calcule 9 + 1 sans diviser par 2."
+        }
+      ]
+    },
+    {
+      "id": "lineaire",
+      "title": "Proportionnalité et fonction linéaire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-peches",
+          "type": "prose",
+          "text": "Des pêches coutent 3 € le kilogramme. Pour x kg, on paie 3x euros. À chaque masse correspond un prix : c'est une fonction, et sa formule traduit la proportionnalité."
+        },
+        {
+          "id": "def-lineaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fonction linéaire",
+          "text": "Une fonction **linéaire** est une fonction de la forme $f(x) = ax$, où $a$ est un nombre fixé, appelé **coefficient**. Elle modélise une situation de **proportionnalité** de coefficient $a$."
+        },
+        {
+          "id": "fig-lineaire",
+          "type": "figure",
+          "alt": "Droite de la fonction f, 3x, de l'origine au point d'abscisse 4 et d'ordonnée 12.",
+          "caption": "Le prix de x kg de pêches : une droite qui passe par l'origine.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 4,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "Masse (kg)"
+              },
+              "y": {
+                "from": 0,
+                "to": 12,
+                "step": 1,
+                "labelEvery": 3,
+                "title": "Prix (€)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "f",
+                "expr": "3x",
+                "domain": [0, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "def-graphique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La proportionnalité sur un graphique",
+          "text": "Une situation de proportionnalité est représentée par des points alignés sur une droite **passant par l'origine** du repère. Réciproquement, si les points sont alignés avec l'origine, la situation est proportionnelle."
+        },
+        {
+          "id": "methode-tableau",
+          "type": "steps",
+          "title": "Reconnaitre la proportionnalité dans un tableau",
+          "steps": [
+            {
+              "text": "Dans chaque colonne, diviser le nombre de la deuxième ligne par celui de la première."
+            },
+            {
+              "text": "Si **tous** les quotients sont égaux, il y a proportionnalité et ce quotient est le coefficient."
+            },
+            {
+              "text": "Si un seul quotient est différent, il n'y a pas proportionnalité."
+            }
+          ]
+        },
+        {
+          "id": "warning-augmente",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Quand l'un augmente, l'autre aussi » ne suffit pas",
+          "text": "L'aire d'un carré augmente avec son côté, mais elle n'est pas proportionnelle au côté : pour 1, 2 et 3 cm, on trouve 1, 4 et 9 cm². De même, des points alignés sur une droite qui ne passe pas par l'origine ne traduisent pas une proportionnalité."
+        },
+        {
+          "id": "ex-tableau-proportionnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un tableau donne des durées et des prix. Quelle série de couples (durée ; prix) correspond à une situation de proportionnalité ?",
+          "competencies": ["c4.ogd.proportionnalite.reconnaitre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus",
+              "text": "(2 ; 7), (4 ; 9), (6 ; 11)",
+              "correct": false
+            },
+            {
+              "id": "choix-prop",
+              "text": "(2 ; 7), (4 ; 14), (6 ; 21)",
+              "correct": true
+            },
+            {
+              "id": "choix-presque",
+              "text": "(2 ; 7), (4 ; 14), (6 ; 20)",
+              "correct": false
+            }
+          ],
+          "explanation": "7 ÷ 2 = 14 ÷ 4 = 21 ÷ 6 = 3,5 : les quotients sont tous égaux. Dans la première série, on ajoute 5 à la durée. Dans la troisième, 20 ÷ 6 est différent de 3,5 : une seule exception suffit."
+        },
+        {
+          "id": "ex-coefficient-lineaire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "f est une fonction linéaire et f(4) = 10. Quel est son coefficient ?",
+          "competencies": [
+            "c4.ogd.fonctions.lineaires-affines",
+            "c4.ogd.proportionnalite.reconnaitre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 2.5,
+          "tolerance": 0,
+          "explanation": "f(x) = ax, donc 4a = 10 et a = 10 ÷ 4 = 2,5."
+        },
+        {
+          "id": "ex-situation-proportionnelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle situation est une situation de proportionnalité ?",
+          "competencies": ["c4.ogd.proportionnalite.reconnaitre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perimetre",
+              "text": "Le périmètre d'un carré et la longueur de son côté",
+              "correct": true
+            },
+            {
+              "id": "choix-age",
+              "text": "L'âge d'un enfant et sa taille",
+              "correct": false
+            },
+            {
+              "id": "choix-taxi",
+              "text": "Le prix d'un taxi avec 4 € de prise en charge et la distance",
+              "correct": false
+            }
+          ],
+          "explanation": "Le périmètre est toujours 4 fois le côté. Un enfant deux fois plus âgé n'est pas deux fois plus grand. La prise en charge fixe empêche la proportionnalité : pour 0 km, on paie déjà 4 €."
+        }
+      ]
+    },
+    {
+      "id": "affine",
+      "title": "Fonctions affines",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "intro-livraison",
+          "type": "prose",
+          "text": "Le marchand livre à domicile pour 2 € de plus. Pour x kg, on paie maintenant 3x + 2 euros. La droite monte de la même façon, mais elle part de 2 : ce n'est plus une situation de proportionnalité."
+        },
+        {
+          "id": "def-affine",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fonction affine",
+          "text": "Une fonction **affine** est une fonction de la forme $f(x) = \\tone{1}{a}x + \\tone{2}{b}$, où $a$ et $b$ sont des nombres fixés. Sa représentation graphique est une **droite**. $\\tone{1}{a}$ est le **coefficient directeur** et $\\tone{2}{b}$ l'**ordonnée à l'origine** : $f(0) = b$."
+        },
+        {
+          "id": "tip-cas-particuliers",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Deux cas particuliers",
+          "text": "Si b = 0, la fonction est linéaire : une fonction linéaire est donc aussi affine. Si a = 0, la fonction est constante, et sa droite est horizontale."
+        },
+        {
+          "id": "fig-affine",
+          "type": "figure",
+          "alt": "Droite de la fonction g, 2x − 1, entre −1 et 3. Elle coupe l'axe vertical en −1. Quand x augmente de 1, g(x) augmente de 2.",
+          "caption": "g(x) = 2x − 1 : la droite passe par (0 ; −1). Quand x augmente de 1, l'image augmente de 2.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": -1,
+                "to": 3,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "x"
+              },
+              "y": {
+                "from": -3,
+                "to": 5,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "g(x)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "g",
+                "expr": "2x − 1",
+                "domain": [-1, 3],
+                "label": true,
+                "tone": 1
+              }
+            ],
+            "readings": [
+              {
+                "function": "g",
+                "x": 1
+              },
+              {
+                "function": "g",
+                "x": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "methode-tracer",
+          "type": "steps",
+          "title": "Tracer la droite d'une fonction affine",
+          "steps": [
+            {
+              "text": "Calculer deux images, par exemple f(0) et f(3)."
+            },
+            {
+              "text": "Placer les deux points et tracer la droite qui passe par eux."
+            },
+            {
+              "text": "Contrôler avec un troisième point."
+            }
+          ]
+        },
+        {
+          "id": "def-sens",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le sens de la droite",
+          "text": "Si a est positif, la droite monte quand on va vers la droite. Si a est négatif, elle descend. Quand x augmente de 1, f(x) varie de a."
+        },
+        {
+          "id": "warning-a-b",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne confonds pas a et b",
+          "text": "Dans f(x) = 5 − 2x, le coefficient directeur est −2 et l'ordonnée à l'origine est 5 : on peut écrire f(x) = −2x + 5. C'est le nombre qui multiplie x qui compte, pas celui qui est écrit en premier."
+        },
+        {
+          "id": "ex-reconnaitre-affine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces fonctions est affine, mais **pas** linéaire ?",
+          "competencies": ["c4.ogd.fonctions.lineaires-affines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-lin",
+              "text": "f(x) = −4x",
+              "correct": false
+            },
+            {
+              "id": "choix-aff",
+              "text": "f(x) = 7 − x",
+              "correct": true
+            },
+            {
+              "id": "choix-carre",
+              "text": "f(x) = x² + 1",
+              "correct": false
+            }
+          ],
+          "explanation": "7 − x = −1x + 7 : c'est la forme ax + b avec a = −1 et b = 7. La fonction −4x est linéaire, car b = 0. La troisième contient x² : elle n'est pas affine."
+        },
+        {
+          "id": "ex-lire-a-b",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On donne f(x) = 6 − 3x. Que valent le coefficient directeur a et l'ordonnée à l'origine b ?",
+          "competencies": ["c4.ogd.fonctions.lineaires-affines"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-inverse",
+              "text": "a = 6 et b = −3",
+              "correct": false
+            },
+            {
+              "id": "choix-signe",
+              "text": "a = 3 et b = 6",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "a = −3 et b = 6",
+              "correct": true
+            }
+          ],
+          "explanation": "f(x) = −3x + 6. Le coefficient directeur multiplie x, avec son signe : a = −3. L'ordonnée à l'origine est f(0) = 6."
+        },
+        {
+          "id": "fig-lire-droite",
+          "type": "figure",
+          "alt": "Une droite dans un repère. Elle passe par le point de coordonnées 0 et 4, puis par le point de coordonnées 2 et 0. Elle descend de gauche à droite.",
+          "caption": "La droite d'une fonction affine f.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": -1,
+                "to": 4,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "x"
+              },
+              "y": {
+                "from": -4,
+                "to": 6,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "f(x)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "f",
+                "expr": "−2x + 4",
+                "domain": [-1, 4],
+                "tone": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-lire-droite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la formule de la fonction représentée par cette droite ?",
+          "competencies": ["c4.ogd.fonctions.lineaires-affines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-juste",
+              "text": "$f(x) = -2x + 4$",
+              "correct": true
+            },
+            {
+              "id": "choix-monte",
+              "text": "$f(x) = 2x + 4$",
+              "correct": false
+            },
+            {
+              "id": "choix-inverse",
+              "text": "$f(x) = 4x - 2$",
+              "correct": false
+            }
+          ],
+          "explanation": "La droite coupe l'axe vertical en 4, donc b = 4. Quand x augmente de 1, l'image diminue de 2, donc a = −2. Avec 2x + 4, la droite monterait. Avec 4x − 2, elle couperait l'axe vertical en −2."
+        },
+        {
+          "id": "ex-point-droite",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La droite d'une fonction affine passe par les points (0 ; 3) et (2 ; 13). Quel est son coefficient directeur ?",
+          "competencies": ["c4.ogd.fonctions.lineaires-affines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "Quand x augmente de 2, l'image augmente de 13 − 3 = 10. Quand x augmente de 1, elle augmente donc de 10 ÷ 2 = 5."
+        }
+      ]
+    },
+    {
+      "id": "modeliser",
+      "title": "Modéliser une situation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "methode-modeliser",
+          "type": "steps",
+          "title": "Passer de la situation à la fonction",
+          "steps": [
+            {
+              "text": "Choisir la variable x et écrire ce qu'elle représente, avec son unité."
+            },
+            {
+              "text": "Repérer ce qui s'ajoute ou se retire pour chaque unité de x (c'est a, avec son signe) et la partie fixe (c'est b)."
+            },
+            {
+              "text": "Écrire la formule et la tester sur un cas simple."
+            },
+            {
+              "text": "Utiliser la fonction : une image se calcule, un antécédent se trouve avec une équation."
+            }
+          ]
+        },
+        {
+          "id": "exemple-bougie",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une bougie qui brule",
+          "text": "Une bougie mesure 20 cm et raccourcit de 3 cm par heure. Après x heures, sa hauteur est h(x) = 20 − 3x. Après 2 heures : h(2) = 14 cm. Elle mesure 5 cm quand 20 − 3x = 5, donc pour x = 5 heures."
+        },
+        {
+          "id": "tip-pourcentage",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Les pourcentages aussi",
+          "text": "Augmenter un prix x de 15 %, c'est le multiplier par 1,15. Cette évolution se modélise par la fonction linéaire f(x) = 1,15x. Baisser un prix de 30 %, c'est en garder 70 % : f(x) = 0,7x."
+        },
+        {
+          "id": "ex-modeliser-reservoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une cuve contient 500 L d'eau. On la vide au rythme de 20 L par minute. Quelle fonction donne le volume restant, en litres, après x minutes ?",
+          "competencies": ["c4.ogd.fonctions.modeliser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-plus",
+              "text": "V(x) = 500 + 20x",
+              "correct": false
+            },
+            {
+              "id": "choix-moins",
+              "text": "V(x) = 500 − 20x",
+              "correct": true
+            },
+            {
+              "id": "choix-prod",
+              "text": "V(x) = 480x",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque minute, on retire 20 L, donc on retire 20x litres après x minutes. V(x) = 480x donnerait 0 L au départ, ce qui est faux. Avec 500 + 20x, la cuve se remplirait."
+        },
+        {
+          "id": "ex-modeliser-duree",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cuve contient 600 L d'eau. On la vide au rythme de 25 L par minute. Au bout de combien de minutes reste-t-il 100 L ?",
+          "competencies": ["c4.ogd.fonctions.modeliser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "min",
+          "explanation": "On cherche x tel que 600 − 25x = 100. Donc 25x = 500 et x = 20 minutes."
+        },
+        {
+          "id": "ex-modeliser-remise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un magasin accorde 12 % de remise sur tous ses prix. Quelle fonction donne le nouveau prix d'un article qui coutait x euros ?",
+          "competencies": ["c4.ogd.fonctions.modeliser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-088",
+              "text": "f(x) = 0,88x",
+              "correct": true
+            },
+            {
+              "id": "choix-012",
+              "text": "f(x) = 0,12x",
+              "correct": false
+            },
+            {
+              "id": "choix-m12",
+              "text": "f(x) = x − 12",
+              "correct": false
+            }
+          ],
+          "explanation": "Il reste 88 % du prix : on multiplie par 0,88. Avec 0,12x, on calcule le montant de la remise. Avec x − 12, on enlève 12 € et non 12 %."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 26,
+      "blocks": [
+        {
+          "id": "fig-deux-tarifs",
+          "type": "figure",
+          "alt": "Deux droites dans un repère. En abscisse, le nombre de séances, de 0 à 10. En ordonnée, le prix en euros, de 0 à 80. Le tarif A part de l'origine et passe par le point 5 et 40. Le tarif B part de 20 et passe aussi par le point 5 et 40.",
+          "caption": "Prix de séances d'escalade, selon le tarif A ou B.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "Séances"
+              },
+              "y": {
+                "from": 0,
+                "to": 80,
+                "step": 10,
+                "labelEvery": 10,
+                "title": "Prix (€)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "A",
+                "expr": "8x",
+                "domain": [0, 10],
+                "label": true,
+                "tone": 1
+              },
+              {
+                "name": "B",
+                "expr": "4x + 20",
+                "domain": [0, 10],
+                "label": true,
+                "tone": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-graphique-proportionnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D'après ce graphique, quel tarif est proportionnel au nombre de séances ?",
+          "competencies": ["c4.ogd.proportionnalite.graphique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-b",
+              "text": "Le tarif B",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "Les deux, car ce sont des droites",
+              "correct": false
+            },
+            {
+              "id": "choix-a",
+              "text": "Le tarif A",
+              "correct": true
+            }
+          ],
+          "explanation": "La droite du tarif A passe par l'origine. Celle du tarif B part de 20 € : pour 0 séance, on paie déjà 20 €. Être une droite ne suffit pas."
+        },
+        {
+          "id": "fig-deux-tarifs-choix",
+          "type": "figure",
+          "alt": "Deux droites dans un repère. En abscisse, le nombre de séances, de 0 à 10. En ordonnée, le prix en euros, de 0 à 80. Le tarif A part de l'origine et passe par le point 5 et 40. Le tarif B part de 20 et passe aussi par le point 5 et 40.",
+          "caption": "Prix de séances d'escalade, selon le tarif A ou B.",
+          "spec": {
+            "axes": {
+              "x": {
+                "from": 0,
+                "to": 10,
+                "step": 1,
+                "labelEvery": 1,
+                "title": "Séances"
+              },
+              "y": {
+                "from": 0,
+                "to": 80,
+                "step": 10,
+                "labelEvery": 10,
+                "title": "Prix (€)"
+              },
+              "grid": true
+            },
+            "functions": [
+              {
+                "name": "A",
+                "expr": "8x",
+                "domain": [0, 10],
+                "label": true,
+                "tone": 1
+              },
+              {
+                "name": "B",
+                "expr": "4x + 20",
+                "domain": [0, 10],
+                "label": true,
+                "tone": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "ex-choisir-tarif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Léa prévoit 8 séances. D'après ce graphique, quel tarif est le plus avantageux pour elle ?",
+          "competencies": ["c4.ogd.proportionnalite.graphique", "c4.ogd.fonctions.modeliser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-b",
+              "text": "Le tarif B",
+              "correct": true
+            },
+            {
+              "id": "choix-a",
+              "text": "Le tarif A",
+              "correct": false
+            },
+            {
+              "id": "choix-egal",
+              "text": "Les deux coutent le même prix",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux droites se coupent pour 5 séances. Au-delà, la droite du tarif B est en dessous : pour 8 séances, le tarif B coute 52 € et le tarif A 64 €."
+        },
+        {
+          "id": "ex-points-alignes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un repère, on place les points (1 ; 4), (2 ; 6) et (3 ; 8). Ils sont alignés. La situation est-elle proportionnelle ?",
+          "competencies": [
+            "c4.ogd.proportionnalite.graphique",
+            "c4.ogd.proportionnalite.reconnaitre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car les points sont alignés",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car la droite ne passe pas par l'origine",
+              "correct": true
+            },
+            {
+              "id": "choix-plus",
+              "text": "Oui, car on ajoute toujours 2",
+              "correct": false
+            }
+          ],
+          "explanation": "La droite passe par (0 ; 2), pas par l'origine. On vérifie : 4 ÷ 1 = 4 mais 6 ÷ 2 = 3, les quotients sont différents. Quand x augmente de 1, on ajoute toujours 2 : cela montre que la fonction est affine, pas qu'elle est linéaire."
+        },
+        {
+          "id": "ex-temperature-fahrenheit",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La fonction f(x) = 1,8x + 32 convertit une température de degrés Celsius en degrés Fahrenheit. Quelle température en °C correspond à 77 °F ?",
+          "competencies": ["c4.ogd.fonctions.modeliser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 25,
+          "tolerance": 0,
+          "unit": "°C",
+          "explanation": "On cherche l'antécédent de 77 : 1,8x + 32 = 77, donc 1,8x = 45 et x = 25 °C."
+        },
+        {
+          "id": "ex-lineaire-ombre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "À midi, la longueur de l'ombre est proportionnelle à la hauteur de l'objet. Un piquet de 1,2 m a une ombre de 0,9 m. La fonction linéaire f donne la longueur de l'ombre en fonction de la hauteur. Quel est son coefficient ?",
+          "competencies": ["c4.ogd.fonctions.modeliser", "c4.ogd.proportionnalite.reconnaitre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 0.75,
+          "tolerance": 0,
+          "explanation": "On sait que f(1,2) = 0,9 : le coefficient est 0,9 ÷ 1,2 = 0,75. On divise l'ombre (l'image) par la hauteur (la variable)."
+        },
+        {
+          "id": "ex-origine-affine",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "f est une fonction affine de coefficient directeur 4, et f(3) = 5. Quelle est son ordonnée à l'origine ?",
+          "competencies": ["c4.ogd.fonctions.lineaires-affines"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "answer": -7,
+          "tolerance": 0,
+          "explanation": "f(x) = 4x + b et f(3) = 12 + b = 5, donc b = 5 − 12 = −7."
+        },
+        {
+          "id": "ex-rediger-tarifs",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "Un photographe propose deux formules. Formule 1 : 0,40 € par photo. Formule 2 : un forfait de 12 €, puis 0,10 € par photo. 1) Écris la fonction qui donne le prix de x photos avec chaque formule. Précise si elle est linéaire. 2) Pour combien de photos les prix sont-ils égaux ? 3) Trace les deux droites, pour x compris entre 0 et 60, et indique la formule la plus avantageuse selon le nombre de photos.",
+          "solution": "1) f(x) = 0,4x, qui est linéaire, et g(x) = 0,1x + 12, qui est affine mais pas linéaire. 2) 0,4x = 0,1x + 12, donc 0,3x = 12 et x = 40. Pour 40 photos, on paie 16 € dans les deux cas. 3) La droite de f passe par (0 ; 0) et (40 ; 16). Celle de g passe par (0 ; 12) et (40 ; 16). En dessous de 40 photos, la formule 1 est la moins chère. Au-dessus, c'est la formule 2."
+        }
+      ]
+    }
+  ]
+}

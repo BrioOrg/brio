@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "id": "droite-des-milieux",
+  "title": "La droite des milieux",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 45,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "connaitre les trois théorèmes de la droite des milieux",
+            "démontrer que deux droites sont parallèles",
+            "calculer une longueur ou trouver un milieu"
+          ]
+        },
+        {
+          "id": "auto-milieu",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "I est le milieu de [AB] et AI = 3,5 cm. Combien mesure [AB] ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "AB = 2 × AI = 7 cm."
+        },
+        {
+          "id": "auto-paralleles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux droites sont perpendiculaires à une même troisième. Que peut-on dire de ces deux droites ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-perp",
+              "text": "Elles sont perpendiculaires",
+              "correct": false
+            },
+            {
+              "id": "choix-par",
+              "text": "Elles sont parallèles",
+              "correct": true
+            },
+            {
+              "id": "choix-rien",
+              "text": "On ne peut rien dire",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux droites perpendiculaires à une même troisième sont parallèles entre elles."
+        }
+      ]
+    },
+    {
+      "id": "theoremes",
+      "title": "Les trois théorèmes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-milieux",
+          "type": "prose",
+          "text": "Trace un triangle, place les milieux de deux côtés, puis relie-les. Quel que soit le triangle, la droite obtenue semble parallèle au troisième côté. C'est toujours vrai."
+        },
+        {
+          "id": "fig-milieux",
+          "type": "figure",
+          "alt": "Un triangle ABC. I est le milieu de [AB] et J est le milieu de [AC]. Le segment [IJ] est tracé. Des traits de codage montrent que AI = IB et AJ = JC.",
+          "caption": "I est le milieu de [AB], J est le milieu de [AC].",
+          "spec": {
+            "points": [
+              {
+                "name": "A",
+                "x": 2,
+                "y": 6,
+                "label": {
+                  "placement": "above"
+                }
+              },
+              {
+                "name": "B",
+                "x": 0,
+                "y": 0,
+                "label": {
+                  "placement": "below-left"
+                }
+              },
+              {
+                "name": "C",
+                "x": 9,
+                "y": 0,
+                "label": {
+                  "placement": "below-right"
+                }
+              },
+              {
+                "name": "I",
+                "x": 1,
+                "y": 3,
+                "label": {
+                  "placement": "left"
+                }
+              },
+              {
+                "name": "J",
+                "x": 5.5,
+                "y": 3,
+                "label": {
+                  "placement": "above-right"
+                }
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": ["A", "B", "C"]
+              }
+            ],
+            "segments": [
+              {
+                "from": "I",
+                "to": "J"
+              },
+              {
+                "from": "A",
+                "to": "I"
+              },
+              {
+                "from": "I",
+                "to": "B"
+              },
+              {
+                "from": "A",
+                "to": "J"
+              },
+              {
+                "from": "J",
+                "to": "C"
+              }
+            ],
+            "lengthMarks": [
+              {
+                "segment": "AI",
+                "ticks": 1
+              },
+              {
+                "segment": "IB",
+                "ticks": 1
+              },
+              {
+                "segment": "AJ",
+                "ticks": 2
+              },
+              {
+                "segment": "JC",
+                "ticks": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "th-parallele",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Théorème 1 : deux milieux, donc des parallèles",
+          "text": "Si une droite passe par les **milieux de deux côtés** d'un triangle, alors elle est **parallèle** au troisième côté. Ici : (IJ) // (BC)."
+        },
+        {
+          "id": "th-longueur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Théorème 2 : la longueur",
+          "text": "Le segment qui joint les milieux de deux côtés d'un triangle mesure la **moitié** du troisième côté. Ici : IJ = BC ÷ 2."
+        },
+        {
+          "id": "th-milieu",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Théorème 3 : trouver un milieu",
+          "text": "Si une droite passe par le milieu d'un côté d'un triangle et est **parallèle à un deuxième côté**, alors elle coupe le troisième côté en son **milieu**."
+        },
+        {
+          "id": "warning-hypotheses",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Vérifie les hypothèses",
+          "text": "Le théorème 1 demande **deux** milieux. Un point qui « a l'air » au milieu ne suffit pas : il faut un codage ou une donnée de l'énoncé. Et la longueur IJ est la moitié du côté **parallèle**, pas d'un autre côté. Rappel utile : deux droites parallèles à une même troisième sont parallèles entre elles."
+        },
+        {
+          "id": "ex-longueur-milieux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans le triangle RST, M est le milieu de [RS] et N est le milieu de [RT]. ST = 11 cm. Combien mesure [MN] ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 5.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "M et N sont les milieux de deux côtés : MN est la moitié du troisième côté, [ST]. 11 ÷ 2 = 5,5 cm."
+        },
+        {
+          "id": "ex-paralleles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle EFG, K est le milieu de [EF] et L est le milieu de [FG]. Quelle affirmation est vraie ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-ef",
+              "text": "(KL) est parallèle à (EF)",
+              "correct": false
+            },
+            {
+              "id": "choix-fg",
+              "text": "(KL) est parallèle à (FG)",
+              "correct": false
+            },
+            {
+              "id": "choix-eg",
+              "text": "(KL) est parallèle à (EG)",
+              "correct": true
+            }
+          ],
+          "explanation": "K et L sont les milieux de [EF] et de [FG]. Le troisième côté est [EG] : (KL) // (EG). La droite (KL) coupe les deux autres côtés, elle ne leur est pas parallèle."
+        },
+        {
+          "id": "ex-double-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un triangle, le segment qui joint les milieux de deux côtés mesure 7,2 cm. Combien mesure le troisième côté ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 14.4,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Ce segment est la moitié du troisième côté : 2 × 7,2 = 14,4 cm. En divisant par 2, on trouverait un côté plus court que le segment."
+        }
+      ]
+    },
+    {
+      "id": "choisir",
+      "title": "Choisir le bon théorème",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "table-choix",
+          "type": "table",
+          "headers": ["Je sais que", "Je veux montrer que", "Théorème"],
+          "rows": [
+            ["deux points sont des milieux", "des droites sont parallèles", "1"],
+            ["deux points sont des milieux", "une longueur est la moitié d'une autre", "2"],
+            [
+              "un point est un milieu et des droites sont parallèles",
+              "un autre point est un milieu",
+              "3"
+            ]
+          ]
+        },
+        {
+          "id": "exemple-demontrer",
+          "type": "callout",
+          "variant": "example",
+          "title": "Rédiger une démonstration",
+          "text": "**On sait que**, dans le triangle ABC, D est le milieu de [AB] et que E est le milieu de [AC]. **Or**, si une droite passe par les milieux de deux côtés d'un triangle, alors elle est parallèle au troisième côté. **Donc** (DE) est parallèle à (BC)."
+        },
+        {
+          "id": "idee-preuve",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pourquoi est-ce vrai ?",
+          "text": "Prolonge [IJ] au-delà de J d'une longueur IJ : tu obtiens un point K, et J est le milieu de [IK]. J est aussi le milieu de [AC], donc AICK est un parallélogramme : [KC] est parallèle à [AI] et de même longueur. Comme I est le milieu de [AB], BCKI est aussi un parallélogramme. Donc (IK) // (BC) et BC = IK = 2 × IJ. Cela prouve les théorèmes 1 et 2. Le théorème 3 est admis."
+        },
+        {
+          "id": "ex-choisir-theoreme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle ABC, M est le milieu de [AB]. La parallèle à (BC) passant par M coupe [AC] en N. Que peut-on conclure ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-mil",
+              "text": "N est le milieu de [AC]",
+              "correct": true
+            },
+            {
+              "id": "choix-moitie",
+              "text": "AN est la moitié de AB",
+              "correct": false
+            },
+            {
+              "id": "choix-perp",
+              "text": "(MN) est perpendiculaire à (AC)",
+              "correct": false
+            }
+          ],
+          "explanation": "C'est le théorème 3 : une droite qui passe par le milieu d'un côté, parallèlement à un deuxième, coupe le troisième en son milieu. AN est donc la moitié de AC, pas de AB. Rien ne parle d'angle droit."
+        },
+        {
+          "id": "ex-hypothese-manquante",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le triangle ABC, M est le milieu de [AB] et N est un point de [AC], sans autre information. Peut-on affirmer que (MN) est parallèle à (BC) ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui, car M est un milieu",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non, car on ne sait pas si N est le milieu de [AC]",
+              "correct": true
+            },
+            {
+              "id": "choix-fig",
+              "text": "Oui, si la figure le montre",
+              "correct": false
+            }
+          ],
+          "explanation": "Le théorème 1 demande les milieux de **deux** côtés. Une figure peut tromper : elle ne prouve rien."
+        },
+        {
+          "id": "ex-dq-milieu",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans le triangle DEF, P est le milieu de [DE]. La parallèle à (EF) passant par P coupe [DF] en Q. DF = 13 cm. Calcule DQ.",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 6.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "D'après le théorème 3, Q est le milieu de [DF]. Donc DQ = 13 ÷ 2 = 6,5 cm."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "ex-perimetre-milieux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un triangle a des côtés de 8 cm, 10 cm et 15 cm. On joint les milieux de ses trois côtés. Quel est le périmètre du petit triangle obtenu ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 16.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Chaque côté du petit triangle est la moitié d'un côté du grand : 4 + 5 + 7,5 = 16,5 cm. C'est la moitié du périmètre, 33 cm."
+        },
+        {
+          "id": "ex-etang",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Pour connaitre la largeur PQ d'un étang, on choisit un point O. On place R au milieu de [OP] et S au milieu de [OQ]. On mesure RS = 48 m. Quelle est la largeur de l'étang ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 96,
+          "tolerance": 0,
+          "unit": "m",
+          "explanation": "Dans le triangle OPQ, R et S sont les milieux de deux côtés. Donc RS = PQ ÷ 2 et PQ = 2 × 48 = 96 m."
+        },
+        {
+          "id": "ex-varignon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "ABCD est un quadrilatère. I, J, K et L sont les milieux de [AB], [BC], [CD] et [DA]. Pourquoi (IJ) et (KL) sont-elles parallèles ?",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 4,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-figure",
+              "text": "Parce que I, J, K et L sont tous des milieux d'un même triangle",
+              "correct": false
+            },
+            {
+              "id": "choix-paral",
+              "text": "Parce que ABCD est un parallélogramme",
+              "correct": false
+            },
+            {
+              "id": "choix-diag",
+              "text": "Parce qu'elles sont toutes les deux parallèles à la diagonale (AC)",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans ABC, (IJ) // (AC). Dans ACD, (KL) // (AC). Deux droites parallèles à une même droite sont parallèles entre elles. ABCD est quelconque, et les quatre milieux n'appartiennent pas à un seul triangle."
+        },
+        {
+          "id": "ex-varignon-longueur",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "ABCD est un quadrilatère. I est le milieu de [AB] et J est le milieu de [BC]. AC = 9 cm. Calcule IJ.",
+          "competencies": ["c4.geo.triangles.utiliser-droite-milieux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 4.5,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "Dans le triangle ABC, I et J sont les milieux de deux côtés. IJ = AC ÷ 2 = 4,5 cm."
+        },
+        {
+          "id": "ex-rediger-milieux",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 10,
+          "statement": "ABC est un triangle avec AB = 6 cm, AC = 8 cm et BC = 10 cm. I est le milieu de [BC] et J est le milieu de [AC]. 1) Fais une figure. 2) Démontre que (IJ) est parallèle à (AB). 3) Calcule IJ. 4) Démontre que ABC est rectangle en A. Que peux-tu en déduire pour les droites (IJ) et (AC) ?",
+          "solution": "1) Trace [BC] de 10 cm, puis place A au compas, à 6 cm de B et à 8 cm de C. 2) On sait que I est le milieu de [BC] et J le milieu de [AC]. Or, si une droite passe par les milieux de deux côtés d'un triangle, elle est parallèle au troisième côté. Donc (IJ) // (AB). 3) IJ = AB ÷ 2 = 3 cm. 4) BC² = 100 et AB² + AC² = 36 + 64 = 100. D'après la réciproque du théorème de Pythagore, ABC est rectangle en A : (AB) est perpendiculaire à (AC). Comme (IJ) // (AB), la droite (IJ) est aussi perpendiculaire à (AC)."
+        }
+      ]
+    }
+  ]
+}

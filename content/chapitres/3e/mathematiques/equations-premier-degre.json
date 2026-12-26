@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "id": "equations-premier-degre",
+  "title": "Équations du premier degré et problèmes",
+  "subject": "mathematiques",
+  "level": "3e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 74,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "résoudre une équation du premier degré avec l'inconnue dans un ou deux membres ;",
+            "mettre un problème en équation ;",
+            "vérifier une solution et l'interpréter dans la situation."
+          ]
+        },
+        {
+          "id": "auto-equation",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 6x = −15.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": -2.5,
+          "tolerance": 0,
+          "explanation": "On divise les deux membres par 6 : x = −15 ÷ 6 = −2,5."
+        },
+        {
+          "id": "auto-tester",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel nombre est solution de l'équation 3x + 1 = x + 7 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-2",
+              "text": "2",
+              "correct": false
+            },
+            {
+              "id": "choix-4",
+              "text": "4",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "3",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour x = 3 : 3 × 3 + 1 = 10 et 3 + 7 = 10, l'égalité est vraie. Pour 2, on trouve 7 et 9. Pour 4, on trouve 13 et 11."
+        }
+      ]
+    },
+    {
+      "id": "resoudre",
+      "title": "Résoudre une équation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "def-regles",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les deux règles",
+          "text": "Une équation garde les mêmes solutions si on **ajoute** ou on **soustrait** un même nombre (ou une même expression) aux deux membres, ou si on **multiplie** ou on **divise** les deux membres par un même nombre **non nul**."
+        },
+        {
+          "id": "intro-balance",
+          "type": "prose",
+          "text": "L'équation 5x + 3 = 2x + 15 ressemble à une balance en équilibre. Il y a des x des deux côtés : on commence par les rassembler d'un seul côté, puis on isole x."
+        },
+        {
+          "id": "calcul-deux-membres",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $5x + 3 = 2x + 15$",
+          "lines": [
+            {
+              "latex": "5x + 3 = 2x + 15"
+            },
+            {
+              "latex": "3x + 3 = 15",
+              "note": "on soustrait 2x aux deux membres",
+              "op": "-2x"
+            },
+            {
+              "latex": "3x = 12",
+              "note": "on soustrait 3",
+              "op": "-3"
+            },
+            {
+              "latex": "x = 4",
+              "note": "on divise par 3",
+              "op": "\\div 3"
+            }
+          ],
+          "conclusion": "Vérification : 5 × 4 + 3 = 23 et 2 × 4 + 15 = 23. La solution est $4$."
+        },
+        {
+          "id": "warning-signe",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne change pas de membre au hasard",
+          "text": "Dans 3x + 3 = 15, on **soustrait** 3 car 3 est ajouté. Dans 3x = 12, on **divise** par 3 car 3 multiplie x. Soustraire 3 ici donnerait x = 9, ce qui est faux : 3 × 9 = 27."
+        },
+        {
+          "id": "ex-ax-b-c",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 4x − 7 = 13.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "On ajoute 7 : 4x = 20. On divise par 4 : x = 5. Vérification : 4 × 5 − 7 = 13."
+        },
+        {
+          "id": "ex-deux-membres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 7x + 2 = 3x + 30.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 3,
+          "answer": 7,
+          "tolerance": 0,
+          "explanation": "On soustrait 3x : 4x + 2 = 30. On soustrait 2 : 4x = 28, donc x = 7. Vérification : 7 × 7 + 2 = 51 et 3 × 7 + 30 = 51."
+        },
+        {
+          "id": "ex-solution-negative",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 2x + 9 = 5x + 21.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -4,
+          "tolerance": 0,
+          "explanation": "On soustrait 5x : −3x + 9 = 21. Puis −3x = 12 et x = 12 ÷ (−3) = −4. Vérification : 2 × (−4) + 9 = 1 et 5 × (−4) + 21 = 1."
+        },
+        {
+          "id": "warning-melanger",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne mélange pas les nombres et les x",
+          "text": "Dans 5 + 3x = 11, on ne peut pas écrire 8x = 11 : 5 est un nombre, 3x est un terme en x. On soustrait 5 : 3x = 6, donc x = 2."
+        },
+        {
+          "id": "ex-trouver-erreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour résoudre 8 − 2x = 14, un élève écrit : « 6x = 14 ». Quelle est son erreur ?",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-melange",
+              "text": "Il a regroupé 8 et −2x, qui ne sont pas de même nature",
+              "correct": true
+            },
+            {
+              "id": "choix-diviser",
+              "text": "Il aurait dû diviser par 8",
+              "correct": false
+            },
+            {
+              "id": "choix-ajouter",
+              "text": "Il aurait dû ajouter 2 aux deux membres",
+              "correct": false
+            }
+          ],
+          "explanation": "8 est un nombre et −2x est un terme en x : on ne peut pas les réduire. On soustrait 8 : −2x = 6, donc x = −3. Ajouter 2 ne supprime pas −2x, car 2 multiplie x. Diviser par 8 n'isole pas x non plus."
+        }
+      ]
+    },
+    {
+      "id": "parentheses-fractions",
+      "title": "Parenthèses et fractions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "methode-generale",
+          "type": "steps",
+          "title": "La méthode complète",
+          "steps": [
+            {
+              "text": "Développer pour supprimer les parenthèses."
+            },
+            {
+              "text": "S'il y a des fractions, multiplier les deux membres par un dénominateur commun."
+            },
+            {
+              "text": "Rassembler les x dans un membre et les nombres dans l'autre."
+            },
+            {
+              "text": "Diviser par le nombre qui multiplie x, puis vérifier dans l'équation de départ."
+            }
+          ]
+        },
+        {
+          "id": "calcul-parentheses",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $3(x - 2) = x + 5$",
+          "lines": [
+            {
+              "latex": "3(x - 2) = x + 5"
+            },
+            {
+              "latex": "3x - 6 = x + 5",
+              "note": "on développe"
+            },
+            {
+              "latex": "2x - 6 = 5",
+              "note": "on soustrait x",
+              "op": "-x"
+            },
+            {
+              "latex": "2x = 11",
+              "note": "on ajoute 6",
+              "op": "+6"
+            },
+            {
+              "latex": "x = 5{,}5",
+              "note": "on divise par 2",
+              "op": "\\div 2"
+            }
+          ],
+          "conclusion": "La solution est $5{,}5$. Vérification : 3 × 3,5 = 10,5 et 5,5 + 5 = 10,5."
+        },
+        {
+          "id": "calcul-fraction",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Résoudre $\\dfrac{x}{3} + 2 = \\dfrac{x}{2}$",
+          "lines": [
+            {
+              "latex": "\\dfrac{x}{3} + 2 = \\dfrac{x}{2}"
+            },
+            {
+              "latex": "2x + 12 = 3x",
+              "note": "on multiplie par 6",
+              "op": "\\times 6"
+            },
+            {
+              "latex": "12 = x",
+              "note": "on soustrait 2x",
+              "op": "-2x"
+            }
+          ],
+          "conclusion": "La solution est $12$. Vérification : 12 ÷ 3 + 2 = 6 et 12 ÷ 2 = 6."
+        },
+        {
+          "id": "warning-tous-les-termes",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Multiplie tous les termes",
+          "text": "En multipliant par 6, on multiplie **chaque** terme des deux membres, y compris le nombre 2. Écrire 2x + 2 = 3x est une erreur fréquente."
+        },
+        {
+          "id": "ex-developper-resoudre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 2(x + 3) = 5x − 9.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 5,
+          "tolerance": 0,
+          "explanation": "2x + 6 = 5x − 9. On soustrait 2x : 6 = 3x − 9. On ajoute 9 : 15 = 3x, donc x = 5. Vérification : 2 × 8 = 16 et 25 − 9 = 16."
+        },
+        {
+          "id": "ex-fraction",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation $\\dfrac{x}{4} - 1 = 5$.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 24,
+          "tolerance": 0,
+          "explanation": "On ajoute 1 : x ÷ 4 = 6. On multiplie par 4 : x = 24. Vérification : 24 ÷ 4 − 1 = 5."
+        },
+        {
+          "id": "exemple-aucune",
+          "type": "callout",
+          "variant": "example",
+          "title": "Aucune solution",
+          "text": "Parfois les x disparaissent. L'équation x + 1 = x + 4 donne 1 = 4, ce qui est toujours faux : elle n'a pas de solution."
+        },
+        {
+          "id": "ex-sans-solution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut-on dire de l'équation 2x + 3 = 2x + 7 ?",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-zero",
+              "text": "Sa solution est 0",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune",
+              "text": "Elle n'a pas de solution",
+              "correct": true
+            },
+            {
+              "id": "choix-quatre",
+              "text": "Sa solution est 4",
+              "correct": false
+            }
+          ],
+          "explanation": "En soustrayant 2x, on obtient 3 = 7, ce qui est toujours faux. Aucun nombre ne convient. Zéro n'est pas solution : il donnerait 3 = 7. 4 est l'écart entre 7 et 3, pas une solution : pour x = 4, on trouve 11 et 15."
+        }
+      ]
+    },
+    {
+      "id": "mettre-en-equation",
+      "title": "Mettre un problème en équation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "methode-probleme",
+          "type": "steps",
+          "title": "Les quatre étapes",
+          "steps": [
+            {
+              "text": "**Choisir l'inconnue** : écrire ce que x représente, avec son unité."
+            },
+            {
+              "text": "**Traduire** l'énoncé par une équation."
+            },
+            {
+              "text": "**Résoudre** l'équation."
+            },
+            {
+              "text": "**Conclure** par une phrase, après avoir vérifié que la solution convient au problème."
+            }
+          ]
+        },
+        {
+          "id": "exemple-piscine",
+          "type": "callout",
+          "variant": "example",
+          "title": "Deux tarifs de piscine",
+          "text": "Tarif A : 4 € l'entrée. Tarif B : un abonnement de 15 €, puis 2,50 € l'entrée. Pour combien d'entrées paie-t-on le même prix ?"
+        },
+        {
+          "id": "calcul-piscine",
+          "type": "calcul",
+          "mode": "equation",
+          "title": "Soit $x$ le nombre d'entrées",
+          "lines": [
+            {
+              "latex": "4x = 15 + 2{,}5x"
+            },
+            {
+              "latex": "1{,}5x = 15",
+              "note": "on soustrait 2,5x",
+              "op": "-2{,}5x"
+            },
+            {
+              "latex": "x = 10",
+              "note": "on divise par 1,5",
+              "op": "\\div 1{,}5"
+            }
+          ],
+          "conclusion": "Pour 10 entrées, les deux tarifs coutent 40 €."
+        },
+        {
+          "id": "warning-interpreter",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La solution répond-elle à la question ?",
+          "text": "Une équation peut donner x = 3,5 alors que x est un nombre d'élèves, ou une longueur négative. Relis la question avant de conclure : on demande peut-être 2x et non x."
+        },
+        {
+          "id": "warning-double",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le double de quoi ?",
+          "text": "Le double de x + 5 s'écrit 2(x + 5), et non 2x + 5 : on double toute la somme. Et si le temps passe, tous les âges augmentent."
+        },
+        {
+          "id": "ex-traduire-ages",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Karim a 12 ans et son père a 40 ans. Dans x années, le père aura le double de l'âge de Karim. Quelle équation traduit la situation ?",
+          "competencies": ["c4.num.equations.mettre-en-equation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-seul",
+              "text": "40 + x = 2 × 12 + x",
+              "correct": false
+            },
+            {
+              "id": "choix-pere",
+              "text": "40 = 2(12 + x)",
+              "correct": false
+            },
+            {
+              "id": "choix-juste",
+              "text": "40 + x = 2(12 + x)",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans x années, ils auront 40 + x et 12 + x ans. Le double porte sur tout l'âge de Karim, donc sur la parenthèse entière. Dans le deuxième choix, le père ne vieillit pas."
+        },
+        {
+          "id": "ex-ages-resoudre",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Karim a 12 ans et son père a 40 ans. Dans combien d'années le père aura-t-il le double de l'âge de Karim ?",
+          "competencies": ["c4.num.equations.mettre-en-equation", "c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 16,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "40 + x = 24 + 2x, donc 40 = 24 + x et x = 16. Vérification : dans 16 ans, 56 ans et 28 ans."
+        },
+        {
+          "id": "ex-consecutifs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La somme de trois nombres entiers consécutifs est 96. Quel est le plus petit de ces nombres ?",
+          "competencies": ["c4.num.equations.mettre-en-equation", "c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 31,
+          "tolerance": 0,
+          "explanation": "On note x le plus petit : x + (x + 1) + (x + 2) = 96. Donc 3x + 3 = 96, 3x = 93 et x = 31. Vérification : 31 + 32 + 33 = 96."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 29,
+      "blocks": [
+        {
+          "id": "ex-resoudre-complet",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Résous l'équation 5(x − 1) − 2x = 4x + 3.",
+          "competencies": ["c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": -8,
+          "tolerance": 0,
+          "explanation": "5x − 5 − 2x = 4x + 3, soit 3x − 5 = 4x + 3. On soustrait 3x : −5 = x + 3, donc x = −8. Vérification : 5 × (−9) + 16 = −29 et −32 + 3 = −29."
+        },
+        {
+          "id": "ex-perimetre-rectangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La longueur d'un rectangle mesure 5 cm de plus que sa largeur. Son périmètre est 58 cm. Quelle est sa **longueur** ?",
+          "competencies": ["c4.num.equations.mettre-en-equation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 17,
+          "tolerance": 0,
+          "unit": "cm",
+          "explanation": "On note x la largeur. 2(x + x + 5) = 58, donc 4x + 10 = 58 et x = 12. On demande la longueur : 12 + 5 = 17 cm."
+        },
+        {
+          "id": "ex-location-velo",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une société loue des vélos : 6 € de frais fixes, puis 3,50 € par heure. Une autre société demande 5 € par heure, sans frais. Pour quelle durée, en heures, les deux prix sont-ils égaux ?",
+          "competencies": ["c4.num.equations.mettre-en-equation", "c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 4,
+          "answer": 4,
+          "tolerance": 0,
+          "unit": "h",
+          "explanation": "On note x la durée. 6 + 3,5x = 5x, donc 6 = 1,5x et x = 4. Pour 4 heures, on paie 20 € dans les deux cas."
+        },
+        {
+          "id": "ex-billets",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une cagnotte contient 18 billets, uniquement des billets de 5 € et de 10 €. Elle vaut 135 €. Combien y a-t-il de billets de 10 € ?",
+          "competencies": ["c4.num.equations.mettre-en-equation"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 5,
+          "answer": 9,
+          "tolerance": 0,
+          "explanation": "On note x le nombre de billets de 10 €. Il y a 18 − x billets de 5 €. 10x + 5(18 − x) = 135, donc 5x + 90 = 135 et x = 9. Vérification : 90 € et 45 €."
+        },
+        {
+          "id": "ex-programmes-egaux",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Programme A : multiplier par 4, puis soustraire 6. Programme B : ajouter 3, puis multiplier le résultat par 2. Quel nombre de départ donne le même résultat avec les deux programmes ?",
+          "competencies": ["c4.num.equations.mettre-en-equation", "c4.num.equations.premier-degre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 6,
+          "tolerance": 0,
+          "explanation": "4x − 6 = 2(x + 3), soit 4x − 6 = 2x + 6. Donc 2x = 12 et x = 6. Vérification : 24 − 6 = 18 et 9 × 2 = 18."
+        },
+        {
+          "id": "ex-angles-triangle",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans un triangle, le deuxième angle mesure le double du premier, et le troisième mesure 20° de plus que le premier. Combien mesure le premier angle ?",
+          "competencies": ["c4.num.equations.mettre-en-equation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 40,
+          "tolerance": 0,
+          "unit": "°",
+          "explanation": "On note x le premier angle. x + 2x + x + 20 = 180, donc 4x = 160 et x = 40. Les angles mesurent 40°, 80° et 60°."
+        },
+        {
+          "id": "ex-rediger-spectacle",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 7,
+          "statement": "Un théâtre a vendu 250 places : des places adultes à 14 € et des places enfants à 8 €. La recette est de 2 900 €. 1) Mets ce problème en équation. 2) Combien de places enfants ont été vendues ?",
+          "solution": "1) On note x le nombre de places enfants. Il y a 250 − x places adultes. L'équation est 8x + 14(250 − x) = 2 900. 2) 8x + 3 500 − 14x = 2 900, donc −6x = −600 et x = 100. Vérification : 100 × 8 + 150 × 14 = 800 + 2 100 = 2 900. Le théâtre a vendu 100 places enfants."
+        }
+      ]
+    }
+  ]
+}

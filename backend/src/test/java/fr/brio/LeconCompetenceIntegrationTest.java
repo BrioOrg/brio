@@ -97,7 +97,7 @@ class LeconCompetenceIntegrationTest {
     // critère 1 : le lien vise la bonne leçon, dans le chapitre du niveau de l'élève d'abord
     @Test
     void shouldPreferTheChapterOfTheRequestedLevel() throws Exception {
-        String code = "c4.num.relatifs.addition-soustraction";
+        String code = "c4.num.puissances.exposants";
         ingerer("lc-prio-3e", "3e", "published", section("prio-3e-s", "Leçon 3e", "lesson", exo("prio-3e-e", code)));
         ingerer("lc-prio-5e", "5e", "published", section("prio-5e-s", "Leçon 5e", "lesson", exo("prio-5e-e", code)));
 
@@ -168,7 +168,7 @@ class LeconCompetenceIntegrationTest {
     // critère 4 : non rattachable (code seulement en section d'exercices) → 204 sans corps
     @Test
     void shouldReturnNoContentWhenTheCodeOnlyAppearsInAnExercisesSection() throws Exception {
-        String code = "c4.num.fractions.egalite-simplifier";
+        String code = "c4.num.arithmetique.decomposition";
         ingerer(
                 "lc-seulement-exercices",
                 "5e",
@@ -192,7 +192,7 @@ class LeconCompetenceIntegrationTest {
     // critère 4 : un chapitre d'annale n'est pas une leçon
     @Test
     void shouldReturnNoContentForAnAnnaleChapter(@TempDir Path contentDir) throws Exception {
-        String code = "c4.num.fractions.comparer";
+        String code = "c4.num.puissances.dix";
         Path dossier = Files.createDirectories(contentDir.resolve("annales/3e/mathematiques"));
         Files.writeString(dossier.resolve("_index.json"), "[\"lc-annale\"]");
         Files.writeString(
@@ -223,7 +223,7 @@ class LeconCompetenceIntegrationTest {
     // critère 4 : un exercice de cours de prof n'est pas dans le contenu officiel
     @Test
     void shouldReturnNoContentForATeacherCourseExercise() throws Exception {
-        String code = "c4.num.fractions.addition-soustraction";
+        String code = "c4.num.puissances.ecriture-scientifique";
         UUID auteur = UUID.randomUUID();
         UUID coursId = coursEditionService.creerBrouillon(new CreerBrouillonCommand(
                 auteur,

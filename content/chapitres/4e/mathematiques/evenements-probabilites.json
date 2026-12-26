@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "id": "evenements-probabilites",
+  "title": "Évènements et probabilités",
+  "subject": "mathematiques",
+  "level": "4e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 63,
+  "status": "published",
+  "sections": [
+    {
+      "id": "automatismes",
+      "title": "Automatismes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire des évènements avec le vocabulaire des ensembles",
+            "calculer la probabilité d'un évènement et de son contraire",
+            "étudier deux épreuves et comparer fréquences et probabilités"
+          ]
+        },
+        {
+          "id": "auto-fraction-decimale",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Écris 3/4 sous forme décimale.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.75,
+          "tolerance": 0,
+          "explanation": "3 ÷ 4 = 0,75."
+        },
+        {
+          "id": "auto-issues",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance un dé à 6 faces. Combien d'issues donnent un nombre impair ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 3,
+          "tolerance": 0,
+          "explanation": "1, 3 et 5 : trois issues."
+        }
+      ]
+    },
+    {
+      "id": "evenements",
+      "title": "Décrire des évènements",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "intro-univers",
+          "type": "prose",
+          "text": "On fait tourner une roue partagée en 10 secteurs égaux, numérotés de 1 à 10. Chaque numéro est une **issue**. L'ensemble de toutes les issues est {1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9 ; 10}."
+        },
+        {
+          "id": "def-evenement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Évènement",
+          "text": "Un **évènement** est un ensemble d'issues. Ici, A : « obtenir un multiple de 3 » est l'ensemble {3 ; 6 ; 9}. B : « obtenir un nombre pair » est l'ensemble {2 ; 4 ; 6 ; 8 ; 10}."
+        },
+        {
+          "id": "table-vocabulaire",
+          "type": "table",
+          "headers": ["Vocabulaire", "Signification", "Avec A et B"],
+          "rows": [
+            [
+              "réunion A ∪ B",
+              "A **ou** B se réalise (ou les deux)",
+              "{2 ; 3 ; 4 ; 6 ; 8 ; 9 ; 10}"
+            ],
+            ["intersection A ∩ B", "A **et** B se réalisent en même temps", "{6}"],
+            [
+              "complémentaire de A (évènement contraire)",
+              "A ne se réalise pas",
+              "{1 ; 2 ; 4 ; 5 ; 7 ; 8 ; 10}"
+            ],
+            ["ensemble vide ∅", "aucune issue : évènement impossible", "« obtenir 12 »"]
+          ]
+        },
+        {
+          "id": "warning-ou",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le « ou » des mathématiques",
+          "text": "« A ou B » accepte aussi que les deux se réalisent. L'issue 6 est dans A ∪ B, mais on ne l'écrit qu'**une fois**. Le contraire de « obtenir un nombre pair » est « obtenir un nombre impair ». Le contraire de « strictement plus que 7 » est « 7 **ou moins** »."
+        },
+        {
+          "id": "ex-intersection",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance un dé à 6 faces. A : « obtenir un nombre pair ». B : « obtenir un nombre supérieur ou égal à 4 ». Quel ensemble est A ∩ B ?",
+          "competencies": ["c4.ogd.probabilites.decrire-evenements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-inter",
+              "text": "{4 ; 6}",
+              "correct": true
+            },
+            {
+              "id": "choix-union",
+              "text": "{2 ; 4 ; 5 ; 6}",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "{4 ; 5 ; 6}",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut les deux à la fois : pair et au moins 4. 5 est impair et 2 est trop petit. {2 ; 4 ; 5 ; 6} est la réunion."
+        },
+        {
+          "id": "ex-reunion",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On tire une carte numérotée de 1 à 12. A : « obtenir un multiple de 4 ». B : « obtenir un multiple de 6 ». Combien d'issues contient A ∪ B ?",
+          "competencies": ["c4.ogd.probabilites.decrire-evenements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "A = {4 ; 8 ; 12} et B = {6 ; 12}. A ∪ B = {4 ; 6 ; 8 ; 12} : 4 issues. 12 est dans les deux, mais ne compte qu'une fois."
+        },
+        {
+          "id": "ex-contraire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On tire 3 boules dans un sac. Quel est le contraire de « obtenir au moins une boule rouge » ?",
+          "competencies": ["c4.ogd.probabilites.decrire-evenements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-une",
+              "text": "Obtenir une seule boule rouge",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune",
+              "text": "N'obtenir aucune boule rouge",
+              "correct": true
+            },
+            {
+              "id": "choix-trois",
+              "text": "Obtenir trois boules rouges",
+              "correct": false
+            }
+          ],
+          "explanation": "« Au moins une » veut dire une, deux ou trois. La seule possibilité qui reste est « aucune »."
+        },
+        {
+          "id": "ex-vide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance un dé à 6 faces. Quel évènement est l'ensemble vide ?",
+          "competencies": ["c4.ogd.probabilites.decrire-evenements"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-un",
+              "text": "« Obtenir un nombre plus petit que 2 »",
+              "correct": false
+            },
+            {
+              "id": "choix-tous",
+              "text": "« Obtenir un nombre plus petit que 10 »",
+              "correct": false
+            },
+            {
+              "id": "choix-sept",
+              "text": "« Obtenir un multiple de 7 »",
+              "correct": true
+            }
+          ],
+          "explanation": "Aucune face ne porte un multiple de 7 : l'évènement est impossible. « Plus petit que 2 » est réalisé par 1, et « plus petit que 10 » est réalisé par toutes les faces : il est certain."
+        }
+      ]
+    },
+    {
+      "id": "calculer",
+      "title": "Calculer une probabilité",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "prop-equiprobable",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Issues équiprobables",
+          "text": "Quand toutes les issues ont la même chance, la probabilité d'un évènement est le nombre d'issues **favorables** divisé par le nombre **total** d'issues. C'est un nombre compris entre 0 et 1."
+        },
+        {
+          "id": "prop-contraire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Évènement contraire",
+          "text": "On note p(A) la probabilité de A. La probabilité du contraire de A est **1 − p(A)**. Une issue réalise soit A, soit son contraire, jamais les deux."
+        },
+        {
+          "id": "exemple-contraire",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "Avec la roue à 10 secteurs, p(multiple de 3) = 3/10. La probabilité de ne pas obtenir un multiple de 3 est 1 − 3/10 = 7/10."
+        },
+        {
+          "id": "warning-equiprobable",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une chance sur deux ?",
+          "text": "« Je gagne ou je perds, donc c'est une chance sur deux » est faux. On compte les issues **équiprobables**, pas les évènements. Avec un dé, « obtenir 6 » a une probabilité de 1/6, pas de 1/2."
+        },
+        {
+          "id": "ex-proba-simple",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un sac contient 3 billes vertes, 9 jaunes et 8 noires, indiscernables au toucher. On tire une bille au hasard. Quelle est la probabilité qu'elle soit noire ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer-evenement-contraire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.4,
+          "tolerance": 0,
+          "explanation": "Il y a 20 billes, dont 8 noires : 8 ÷ 20 = 0,4. Il y a trois couleurs, mais la probabilité n'est pas 1/3."
+        },
+        {
+          "id": "ex-proba-contraire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La probabilité de gagner à une loterie est 0,08. Quelle est la probabilité de perdre ?",
+          "competencies": ["c4.ogd.probabilites.calculer-evenement-contraire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 0.92,
+          "tolerance": 0,
+          "explanation": "Perdre est le contraire de gagner : 1 − 0,08 = 0,92."
+        },
+        {
+          "id": "ex-proba-carte",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On tire au hasard une carte numérotée de 1 à 20. Quelle est la probabilité de **ne pas** obtenir un multiple de 5 ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.calculer-evenement-contraire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.8,
+          "tolerance": 0,
+          "explanation": "Il y a 4 multiples de 5 : 5 ; 10 ; 15 ; 20. Leur probabilité est 4/20 = 0,2. Celle du contraire est 1 − 0,2 = 0,8."
+        }
+      ]
+    },
+    {
+      "id": "deux-epreuves",
+      "title": "Deux épreuves à la suite",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-piece-de",
+          "type": "prose",
+          "text": "On lance une pièce équilibrée, puis un dé équilibré à 6 faces. Chaque issue est un couple, comme (pile ; 4). Un tableau les montre toutes."
+        },
+        {
+          "id": "table-piece-de",
+          "type": "table",
+          "headers": ["Pièce / Dé", "1", "2", "3", "4", "5", "6"],
+          "rows": [
+            ["Pile", "P1", "P2", "P3", "P4", "P5", "P6"],
+            ["Face", "F1", "F2", "F3", "F4", "F5", "F6"]
+          ],
+          "caption": "2 × 6 = 12 issues équiprobables."
+        },
+        {
+          "id": "exemple-piece-de",
+          "type": "callout",
+          "variant": "example",
+          "title": "Lire le tableau",
+          "text": "« Pile et un nombre pair » est réalisé par P2, P4 et P6 : sa probabilité est 3/12 = 1/4."
+        },
+        {
+          "id": "arbre-deux-pieces",
+          "type": "tree",
+          "outcomes": true,
+          "root": {
+            "children": [
+              {
+                "label": "P",
+                "children": [
+                  {
+                    "label": "P"
+                  },
+                  {
+                    "label": "F"
+                  }
+                ]
+              },
+              {
+                "label": "F",
+                "children": [
+                  {
+                    "label": "P"
+                  },
+                  {
+                    "label": "F"
+                  }
+                ]
+              }
+            ]
+          },
+          "alt": "Arbre de deux lancers d'une pièce. Premier lancer : P ou F. Second lancer : P ou F. Il y a quatre issues.",
+          "caption": "Deux pièces : 4 issues équiprobables."
+        },
+        {
+          "id": "warning-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "(P ; F) et (F ; P) sont deux issues",
+          "text": "Avec deux pièces, « un pile et un face » se réalise de deux façons. Sa probabilité est 2/4 = 1/2, et non 1/3. De même, avec deux dés, « obtenir un 1 et un 2 » regroupe **deux** issues, (1 ; 2) et (2 ; 1) : on les compte toutes."
+        },
+        {
+          "id": "ex-compter-issues",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance un dé à 6 faces, puis on tire une carte parmi 4 cartes numérotées de 1 à 4. Combien d'issues y a-t-il ?",
+          "competencies": ["c4.ogd.probabilites.etudier-deux-epreuves"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 24,
+          "tolerance": 0,
+          "explanation": "À chaque face du dé correspondent 4 cartes : 6 × 4 = 24 issues. On multiplie, on n'ajoute pas."
+        },
+        {
+          "id": "ex-deux-pieces",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance deux pièces équilibrées. Quelle est la probabilité d'obtenir **au moins** un face ? Donne la réponse sous forme décimale.",
+          "competencies": [
+            "c4.ogd.probabilites.etudier-deux-epreuves",
+            "c4.ogd.probabilites.calculer-evenement-contraire"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.75,
+          "tolerance": 0,
+          "explanation": "Les issues sont PP, PF, FP et FF. Trois contiennent au moins un face : 3/4 = 0,75. On peut aussi faire 1 − 1/4, car le contraire est « deux piles »."
+        },
+        {
+          "id": "ex-double",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance deux dés équilibrés à 6 faces. Quelle est la probabilité d'obtenir un double (deux fois le même nombre) ?",
+          "competencies": ["c4.ogd.probabilites.etudier-deux-epreuves"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 3,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-trente",
+              "text": "1/36",
+              "correct": false
+            },
+            {
+              "id": "choix-six",
+              "text": "1/6",
+              "correct": true
+            },
+            {
+              "id": "choix-tiers",
+              "text": "1/3",
+              "correct": false
+            }
+          ],
+          "explanation": "Il y a 36 issues et 6 doubles, de (1 ; 1) à (6 ; 6) : 6/36 = 1/6. 1/36 est la probabilité d'un double **précis**, comme (3 ; 3)."
+        }
+      ]
+    },
+    {
+      "id": "frequences",
+      "title": "Fréquences et probabilités",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "intro-frequences",
+          "type": "prose",
+          "text": "Un groupe lance 50 fois une pièce équilibrée et obtient 28 piles : la fréquence de pile est 28/50 = 0,56. Un autre groupe obtient 23 piles : 0,46. Les fréquences **fluctuent**, alors que la probabilité reste 0,5."
+        },
+        {
+          "id": "chart-des",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Fréquences sur 60 lancers (%)",
+          "series": [
+            {
+              "label": "Fréquence observée",
+              "data": [
+                {
+                  "label": "1",
+                  "value": 15
+                },
+                {
+                  "label": "2",
+                  "value": 20
+                },
+                {
+                  "label": "3",
+                  "value": 10
+                },
+                {
+                  "label": "4",
+                  "value": 20
+                },
+                {
+                  "label": "5",
+                  "value": 15
+                },
+                {
+                  "label": "6",
+                  "value": 20
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Fréquences observées pour un dé lancé 60 fois : 1 : 15 %, 2 : 20 %, 3 : 10 %, 4 : 20 %, 5 : 15 %, 6 : 20 %.",
+          "xLabel": "Face",
+          "yLabel": "%",
+          "yStep": 5,
+          "yMax": 20
+        },
+        {
+          "id": "chart-des-probabilites",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Probabilité de chaque face (%)",
+          "series": [
+            {
+              "label": "Probabilité",
+              "data": [
+                {
+                  "label": "1",
+                  "value": 16.7
+                },
+                {
+                  "label": "2",
+                  "value": 16.7
+                },
+                {
+                  "label": "3",
+                  "value": 16.7
+                },
+                {
+                  "label": "4",
+                  "value": 16.7
+                },
+                {
+                  "label": "5",
+                  "value": 16.7
+                },
+                {
+                  "label": "6",
+                  "value": 16.7
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. La probabilité de chaque face d'un dé équilibré, de 1 à 6, est environ 16,7 %. Les six barres ont la même hauteur.",
+          "xLabel": "Face",
+          "yLabel": "%",
+          "yStep": 5,
+          "yMax": 20
+        },
+        {
+          "id": "lire-des",
+          "type": "prose",
+          "text": "Un dé équilibré a été lancé 60 fois. Compare les deux diagrammes. Pour les probabilités, les six barres ont la même hauteur : 1/6, soit environ 17 %. Les fréquences observées, elles, vont de 10 % à 20 % : avec 60 lancers seulement, de tels écarts sont normaux."
+        },
+        {
+          "id": "prop-fluctuation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fluctuation",
+          "text": "Quand on refait la même expérience, les fréquences changent d'une fois à l'autre. Plus le nombre de répétitions est **grand**, plus elles se rapprochent, en général, des probabilités."
+        },
+        {
+          "id": "simulateur-de",
+          "type": "simulateur-probabilites",
+          "experiment": "die",
+          "consigne": "Lance le dé 60 fois et note les fréquences, puis recommence. Que remarques-tu ? Essaie ensuite avec beaucoup plus de lancers."
+        },
+        {
+          "id": "warning-memoire",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le hasard n'a pas de mémoire",
+          "text": "Un écart entre fréquence et probabilité ne prouve pas que le dé est truqué, surtout avec peu de lancers. Et une face peu sortie n'est pas « en retard » : au prochain lancer, sa probabilité est la même."
+        },
+        {
+          "id": "ex-frequence",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance 80 fois un dé équilibré à 6 faces. La face 5 sort 12 fois. Quelle est la fréquence observée de la face 5 ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.comparer-distributions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.15,
+          "tolerance": 0,
+          "explanation": "La fréquence est 12 ÷ 80 = 0,15. C'est une valeur observée : la probabilité est 1/6 ≈ 0,17."
+        },
+        {
+          "id": "ex-truque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On lance 10 fois une pièce et on obtient 7 piles. Que peut-on conclure ?",
+          "competencies": ["c4.ogd.probabilites.comparer-distributions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-truq",
+              "text": "La pièce est truquée, car on attendait 5 piles",
+              "correct": false
+            },
+            {
+              "id": "choix-face",
+              "text": "Face sortira plus souvent aux prochains lancers",
+              "correct": false
+            },
+            {
+              "id": "choix-rien",
+              "text": "Rien de sûr : avec 10 lancers, un tel écart est courant",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec peu de lancers, les fréquences fluctuent beaucoup. Il faudrait beaucoup plus de lancers pour soupçonner la pièce. Et le hasard n'a pas de mémoire."
+        },
+        {
+          "id": "ex-beaucoup",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Trois groupes lancent une pièce équilibrée. Groupe A : 20 lancers. Groupe B : 200 lancers. Groupe C : 5 000 lancers. Lequel a le plus de chances d'obtenir une fréquence de pile très proche de 0,5 ?",
+          "competencies": ["c4.ogd.probabilites.comparer-distributions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-c",
+              "text": "Le groupe C",
+              "correct": true
+            },
+            {
+              "id": "choix-a",
+              "text": "Le groupe A",
+              "correct": false
+            },
+            {
+              "id": "choix-egal",
+              "text": "Les trois ont les mêmes chances",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus le nombre de lancers est grand, plus la fréquence se rapproche, en général, de la probabilité. La pièce est la même, mais pas la taille des fluctuations."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Problèmes",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "ex-roue-couleurs",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une roue a 8 secteurs égaux : 3 bleus, 1 rouge et 4 blancs. On la fait tourner. Quelle est la probabilité d'obtenir « bleu ou rouge » ? Donne la réponse sous forme décimale.",
+          "competencies": [
+            "c4.ogd.probabilites.calculer-evenement-contraire",
+            "c4.ogd.probabilites.decrire-evenements"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 0.5,
+          "tolerance": 0,
+          "explanation": "Bleu ou rouge : 3 + 1 = 4 secteurs sur 8, soit 0,5."
+        },
+        {
+          "id": "ex-somme-des",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance deux dés équilibrés à 4 faces, numérotées de 1 à 4. Quelle est la probabilité que la somme soit égale à 5 ? Donne la réponse sous forme décimale.",
+          "competencies": ["c4.ogd.probabilites.etudier-deux-epreuves"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 3,
+          "answer": 0.25,
+          "tolerance": 0,
+          "explanation": "Il y a 4 × 4 = 16 issues. La somme 5 s'obtient avec (1 ; 4), (2 ; 3), (3 ; 2) et (4 ; 1) : 4/16 = 0,25."
+        },
+        {
+          "id": "ex-attendu",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On lance 600 fois un dé équilibré à 6 faces. Environ combien de fois peut-on s'attendre à obtenir la face 6 ?",
+          "competencies": ["c4.ogd.probabilites.comparer-distributions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "answer": 100,
+          "tolerance": 0,
+          "explanation": "La probabilité est 1/6 : 600 ÷ 6 = 100. Le nombre obtenu en sera proche, mais rarement égal."
+        },
+        {
+          "id": "ex-rediger-proba",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Rédige la solution complète sur ta feuille.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 9,
+          "statement": "Un jeu consiste à lancer deux pièces équilibrées. On gagne si les deux pièces donnent le même résultat. 1) Donne toutes les issues. 2) Écris l'évènement « gagner » comme un ensemble, puis calcule sa probabilité. 3) Quel est l'évènement contraire ? Quelle est sa probabilité ? 4) Sur 40 parties, Emma a gagné 24 fois. Calcule la fréquence de ses victoires. Le jeu est-il truqué ?",
+          "solution": "1) (P ; P), (P ; F), (F ; P), (F ; F). 2) Gagner = {(P ; P) ; (F ; F)} : 2 issues sur 4, soit 1/2. 3) « Obtenir deux résultats différents » : 1 − 1/2 = 1/2. 4) 24 ÷ 40 = 0,6. C'est un peu plus que 0,5. Mais avec 40 parties, un tel écart peut venir du hasard. On ne peut pas conclure."
+        }
+      ]
+    }
+  ]
+}
