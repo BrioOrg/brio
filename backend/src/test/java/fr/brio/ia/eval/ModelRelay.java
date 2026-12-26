@@ -20,17 +20,16 @@ import java.util.concurrent.Executors;
 
 /**
  * Stands between the production client and the provider, on this machine only. It sends the
- * production request on, adapted to models that refuse a forced tool, and counts what each call
+ * production request on, adapted to the model asked, and counts what each call
  * uses. Production code stays as deployed.
  */
 class ModelRelay implements AutoCloseable {
 
-    /** Prices in dollars per million tokens. {@code effort} null: the production request, untouched. */
+    /** Prices in dollars per million tokens. {@code effort} null: no thinking and a forced tool, as older models want. */
     record Candidate(String name, String model, String effort, double input, double output, double cacheRead) {}
 
     private static final int MAX_TRIES = 6;
-    /** Room for the model's thinking, which counts as output. */
-    private static final int MAX_TOKENS = 8000;
+    private static final int FORCED_TOOL_MAX_TOKENS = 1024;
 
     private final Candidate candidate;
     private final URI upstream;
@@ -99,17 +98,15 @@ class ModelRelay implements AutoCloseable {
     }
 
     private void adapt(ObjectNode body) {
-        if (candidate.effort() == null) {
+        if (candidate.effort() != null) {
+            ((ObjectNode) body.path("output_config")).put("effort", candidate.effort());
             return;
         }
-        body.put("max_tokens", MAX_TOKENS);
-        body.putObject("output_config").put("effort", candidate.effort());
-        body.putObject("tool_choice").put("type", "auto");
-        ObjectNode tool = (ObjectNode) body.path("tools").get(0);
-        tool.put("strict", true);
-        ((ObjectNode) tool.path("input_schema")).put("additionalProperties", false);
-        body.withArray("system").addObject().put("type", "text")
-                .put("text", "Tu réponds toujours en appelant l'outil repondre, une seule fois, sans autre texte.");
+        body.put("max_tokens", FORCED_TOOL_MAX_TOKENS);
+        body.remove("output_config");
+        body.putObject("tool_choice").put("type", "tool").put("name", "repondre");
+        ((ObjectNode) body.path("tools").get(0)).remove("strict");
+        body.withArray("system").remove(1);
     }
 
     /** Waits when the provider asks to: many questions go out at once here, unlike in class. */

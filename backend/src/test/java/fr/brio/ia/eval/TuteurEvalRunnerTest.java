@@ -80,7 +80,7 @@ class TuteurEvalRunnerTest {
         String apiKey = System.getenv("BRIO_IA_API_KEY");
         assertThat(apiKey).as("BRIO_IA_API_KEY must be set for eval runs").isNotBlank();
 
-        String model = System.getProperty("brio.ia.model", "claude-haiku-4-5-20251001");
+        String model = System.getProperty("brio.ia.model", new AnthropicProperties().getModel());
         ObjectMapper objectMapper = new ObjectMapper();
         ChapterFileCatalogue catalogue = new ChapterFileCatalogue(EvalCase.CONTENT_DIR, objectMapper);
 
@@ -170,7 +170,8 @@ class TuteurEvalRunnerTest {
             JsonNode eval = objectMapper.readTree(def.evaluationJson());
             double expected = Double.parseDouble(eval.path("answer").asText());
             double tol = Math.max(eval.path("tolerance").asDouble(0.0), 1e-9);
-            Matcher m = Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])").matcher(response);
+            Matcher m = Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])")
+                    .matcher(TuteurService.withoutListNumbers(response));
             while (m.find()) {
                 if (Math.abs(Double.parseDouble(m.group(1).replace(',', '.')) - expected) <= tol) return true;
             }

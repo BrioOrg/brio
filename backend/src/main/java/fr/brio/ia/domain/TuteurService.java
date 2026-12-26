@@ -29,6 +29,7 @@ public class TuteurService {
             "Je peux t'aider à comprendre ce concept. Relis le chapitre et essaie de reformuler la question.";
 
     private static final double EPSILON_FLOOR = 1e-9;
+    private static final Pattern LIST_NUMBER = Pattern.compile("(?m)^[ \\t]*\\**(\\d{1,2})[.)][ \\t]+(?=\\S)");
     private static final Pattern NUMBER_PATTERN =
             Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])");
 
@@ -218,7 +219,8 @@ public class TuteurService {
      * it by being there. An ordinary word of the lesson (« verbe », « un carré ») gives it only when
      * stated as the answer: a reply about the verb must be able to say « verbe ».
      */
-    boolean disclosesAnswer(String reponse, ExerciceDefinition def, String lesson) {
+    boolean disclosesAnswer(String reply, ExerciceDefinition def, String lesson) {
+        String reponse = withoutListNumbers(reply);
         try {
             JsonNode eval = objectMapper.readTree(def.evaluationJson());
             String type = def.type();
@@ -231,14 +233,14 @@ public class TuteurService {
                 return containsNumericAnswer(reponse, expected, tolerance);
             }
 
-            String reply = plain(reponse);
+            String said = plain(reponse);
             String known = plain(lesson);
             // A tile is on the student's screen: only its being given as the answer counts.
             if ("fill-blank".equals(type)) {
-                return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(reply, text));
+                return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(said, text));
             }
             return textAnswers(type, eval).stream().anyMatch(text ->
-                    isOrdinary(text, known) ? asserts(reply, text) : containsWord(reply, text));
+                    isOrdinary(text, known) ? asserts(said, text) : containsWord(said, text));
         } catch (Exception ignored) {
             // Malformed evaluation JSON — fail open (don't block the response)
         }
@@ -310,6 +312,20 @@ public class TuteurService {
 
     private static String word(String text) {
         return "(?<![\\p{L}\\p{N}])" + Pattern.quote(text) + "(?![\\p{L}\\p{N}])";
+    }
+
+    /** Drops the numbers of a list (1., 2., 3. in that order), which are not values the reply gives. */
+    public static String withoutListNumbers(String reponse) {
+        Matcher item = LIST_NUMBER.matcher(reponse);
+        StringBuilder sb = new StringBuilder();
+        int last = 0;
+        while (item.find()) {
+            int number = Integer.parseInt(item.group(1));
+            boolean inList = number == last + 1 || number == 1;
+            item.appendReplacement(sb, inList ? "" : Matcher.quoteReplacement(item.group()));
+            last = inList ? number : last;
+        }
+        return item.appendTail(sb).toString();
     }
 
     private boolean containsNumericAnswer(String reponse, double expected, double tolerance) {

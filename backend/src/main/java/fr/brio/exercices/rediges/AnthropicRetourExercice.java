@@ -52,7 +52,7 @@ class AnthropicRetourExercice implements RetourExerciceApi {
     AnthropicRetourExercice(ObjectMapper json,
             @Value("${brio.ia.base-url}") String baseUrl,
             @Value("${brio.ia.api-key}") String key,
-            @Value("${brio.ia.model}") String model,
+            @Value("${brio.exercices.retour-ia.modele}") String model,
             @Value("${brio.exercices.retour-ia.actif:false}") boolean enabled) {
         this.model = model;
         this.json = json;
