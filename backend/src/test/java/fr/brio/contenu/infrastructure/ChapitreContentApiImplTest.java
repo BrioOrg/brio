@@ -58,6 +58,27 @@ class ChapitreContentApiImplTest {
                 .isEqualTo("Texte : A, O, 1700\n[1] UN : Oui.\n[2] Il sort.\nLexique — sort : part");
     }
 
+    @Test
+    void shouldGiveTheTutorTheRowsOfATable() throws Exception {
+        var block = objectMapper.readTree(
+                """
+                { "id": "t", "type": "table", "caption": "L'imparfait",
+                  "headers": ["Personne", "Fin"], "rows": [["je", "-ais"], ["nous", "-ions"]] }
+                """);
+        assertThat(ChapitreContentApiImpl.tableText(block))
+                .isEqualTo("L'imparfait\nPersonne | Fin\nje | -ais\nnous | -ions");
+    }
+
+    @Test
+    void shouldGiveTheTutorTheItemsOfAListAndTheStepsOfAMethod() throws Exception {
+        var list = objectMapper.readTree(
+                "{ \"id\": \"l\", \"type\": \"list\", \"items\": [\"Un.\", \"Deux.\"] }");
+        var steps = objectMapper.readTree(
+                "{ \"id\": \"s\", \"type\": \"steps\", \"title\": \"Mesurer\", \"steps\": [{ \"text\": \"Pose.\" }] }");
+        assertThat(ChapitreContentApiImpl.itemsText(list)).isEqualTo("- Un.\n- Deux.");
+        assertThat(ChapitreContentApiImpl.itemsText(steps)).isEqualTo("Mesurer\n- Pose.");
+    }
+
     @ParameterizedTest
     @CsvSource(delimiter = '|', value = {
             "pick-words | passage | Il court. | Fais-le.\\n« Il court. »",

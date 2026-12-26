@@ -56,7 +56,7 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
                 .map(v -> parseDocument(v.getContent(), "course version " + coursId));
     }
 
-    private ChapitreDocument parseDocument(String content, String label) {
+    ChapitreDocument parseDocument(String content, String label) {
         try {
             return toDocument(objectMapper.readTree(content));
         } catch (Exception e) {
@@ -112,12 +112,55 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, SentenceText.forTutor(b));
         }
 
-        // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"
+        if ("table".equals(type)) {
+            return new TextBlock(id, type, tableText(b));
+        }
+
+        if ("list".equals(type) || "objectives".equals(type) || "steps".equals(type)) {
+            return new TextBlock(id, type, itemsText(b));
+        }
+
+        if ("callout".equals(type) && b.hasNonNull("title")) {
+            return new TextBlock(id, type, b.path("title").asText() + " : " + b.path("text").asText(""));
+        }
+
+        // prose: "text"; formula: "latex"; chart, reference: "title"
         String text = b.has("text") ? b.path("text").asText("")
                 : b.has("latex") ? b.path("latex").asText("")
                 : b.has("title") ? b.path("title").asText("")
                 : b.path("alt").asText("");
         return new TextBlock(id, type, text);
+    }
+
+    /** A table as the tutor reads it: its caption, its headers, then one line per row. */
+    static String tableText(JsonNode b) {
+        List<String> lines = new ArrayList<>();
+        if (b.hasNonNull("caption")) {
+            lines.add(b.path("caption").asText());
+        }
+        if (!b.path("headers").isEmpty()) {
+            lines.add(cells(b.path("headers")));
+        }
+        b.path("rows").forEach(row -> lines.add(cells(row)));
+        return String.join("\n", lines);
+    }
+
+    private static String cells(JsonNode row) {
+        List<String> cells = new ArrayList<>();
+        row.forEach(cell -> cells.add(cell.asText("")));
+        return String.join(" | ", cells);
+    }
+
+    /** A list, the objectives or the steps of a method: the title, then one line per item. */
+    static String itemsText(JsonNode b) {
+        List<String> lines = new ArrayList<>();
+        if (b.hasNonNull("title")) {
+            lines.add(b.path("title").asText());
+        }
+        for (JsonNode item : b.path("steps".equals(b.path("type").asText()) ? "steps" : "items")) {
+            lines.add("- " + (item.isObject() ? item.path("text").asText("") : item.asText("")));
+        }
+        return String.join("\n", lines);
     }
 
     /** The French exercises are about a sentence that is not in their prompt: the tutor reads both. */
