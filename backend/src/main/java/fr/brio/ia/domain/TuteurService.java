@@ -32,11 +32,26 @@ public class TuteurService {
     private static final Pattern NUMBER_PATTERN =
             Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])");
 
+    private static final Pattern BLOCK_ADDRESS =
+            Pattern.compile("\\[?section:([^\\s/\\]]+)\\s+block:([^\\s/\\]]+)]?");
     private static final int WORD_FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE;
-    /** Up to this length, a typed answer (« a », « et ») is a word any sentence may hold. */
+    /** Up to this length, an answer (« a », « et ») is a word any sentence may hold. */
     private static final int SHORT_WORD = 3;
-    private static final String STATED =
-            "(?<!\\p{L})(?:est|sont|réponse|agit|écris|choisis|coche|mets|place|faut)(?!\\p{L}).{0,40}?";
+    /** Beyond this number of words, an answer is a sentence of its own: quoting it gives it. */
+    private static final int ORDINARY_WORDS = 3;
+    /** A count written in letters gives the answer as the digits do. « un » is an article first. */
+    private static final Pattern NUMBER_WORD = Pattern.compile(
+            "(?<!\\p{L})(?:deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|cent)"
+                    + "(?!\\p{L})",
+            WORD_FLAGS);
+    private static final Pattern LEAD_IN = Pattern.compile(
+            "^(?:(?:c'est|ce sont|il s'agit de|(?:il|elle|on) est|(?:ils|elles) sont)\\s+)?"
+                    + "(?:(?:un|une|le|la|les|des|du)\\s+|l')?",
+            WORD_FLAGS);
+    private static final String STATED = "(?<!\\p{L})(?:est|sont|réponse|agit|écris|écrit|choisis|coche|mets|place|faut"
+            + "|donne|devient|obtient|touche)(?!\\p{L}).{0,40}?";
+    /** « « serai » est la bonne forme », « verbe convient ». */
+    private static final String CONFIRMED = ".{0,15}?(?<!\\p{L})(?:bonne|juste|convient|exacte?|réponse)(?!\\p{L})";
 
     private final AnthropicClient anthropicClient;
     private final ChapitreContentApi chapitreContentApi;
@@ -78,7 +93,7 @@ public class TuteurService {
         String chapterContext = buildChapterContext(doc);
         String userContent = buildUserContent(question, exerciceId, doc);
 
-        TuteurModelResponse response = anthropicClient.ask(systemPrompt, chapterContext, userContent);
+        TuteurModelResponse response = askModel(chapterContext, userContent);
 
         // Gate 1: model says it cannot answer
         if (!response.repondable()) {
@@ -95,10 +110,8 @@ public class TuteurService {
             String hardenedContent = userContent
                     + "\n\nAttention : ta réponse précédente contenait des citations invalides."
                     + " Ne cite que des blocs présents dans le chapitre, au format sectionId/blockId.";
-            response = anthropicClient.ask(systemPrompt, chapterContext, hardenedContent);
-            if (!response.repondable() || response.citations() == null
-                    || response.citations().isEmpty()
-                    || !allCitationsValid(response.citations(), doc)) {
+            response = askModel(chapterContext, hardenedContent);
+            if (!response.repondable() || !isGrounded(response, doc)) {
                 return new TuteurResult(REFUSAL_MESSAGE, List.of());
             }
         }
@@ -106,18 +119,40 @@ public class TuteurService {
         // Gate 4: disclosure filter (only when an exercise is active)
         if (exerciceId != null) {
             Optional<ExerciceDefinition> def = exerciceContentApi.findById(exerciceId);
-            if (def.isPresent() && disclosesAnswer(response.reponse(), def.get())) {
+            String lesson = lessonText(doc, exerciceId);
+            if (def.isPresent() && disclosesAnswer(response.reponse(), def.get(), lesson)) {
                 String hardenedContent = userContent
                         + "\n\nAttention : ta réponse précédente divulguait la réponse de l'exercice."
                         + " Guide l'élève par des questions sans jamais donner le résultat ni la computation.";
-                response = anthropicClient.ask(systemPrompt, chapterContext, hardenedContent);
-                if (def.isPresent() && disclosesAnswer(response.reponse(), def.get())) {
+                response = askModel(chapterContext, hardenedContent);
+                if (!response.repondable() || !isGrounded(response, doc)
+                        || disclosesAnswer(response.reponse(), def.get(), lesson)) {
                     return new TuteurResult(GENERIC_HINT, List.of());
                 }
             }
         }
 
         return new TuteurResult(response.reponse(), response.citations());
+    }
+
+    private TuteurModelResponse askModel(String chapterContext, String userContent) {
+        TuteurModelResponse response = anthropicClient.ask(systemPrompt, chapterContext, userContent);
+        if (response.citations() == null) {
+            return response;
+        }
+        return new TuteurModelResponse(response.repondable(), response.reponse(),
+                response.citations().stream().map(TuteurService::citationPath).toList());
+    }
+
+    /** The model often copies the address as the chapter writes it: {@code [section:a block:b]} is {@code a/b}. */
+    private static String citationPath(String citation) {
+        Matcher address = BLOCK_ADDRESS.matcher(citation.strip());
+        return address.matches() ? address.group(1) + "/" + address.group(2) : citation;
+    }
+
+    private boolean isGrounded(TuteurModelResponse response, ChapitreDocument doc) {
+        return response.citations() != null && !response.citations().isEmpty()
+                && allCitationsValid(response.citations(), doc);
     }
 
     private String buildChapterContext(ChapitreDocument doc) {
@@ -162,7 +197,28 @@ public class TuteurService {
         return citations.stream().allMatch(c -> doc.findBlock(c).isPresent());
     }
 
-    boolean disclosesAnswer(String reponse, ExerciceDefinition def) {
+    /** What the student already reads: the course and the exercise itself, not the other exercises. */
+    private static String lessonText(ChapitreDocument doc, UUID exerciceId) {
+        StringBuilder sb = new StringBuilder();
+        for (var section : doc.sections()) {
+            for (var block : section.blocks()) {
+                switch (block) {
+                    case fr.brio.contenu.api.TextBlock tb -> sb.append(tb.text()).append('\n');
+                    case ExerciseBlock ex when exerciceId.equals(ex.exerciceId()) ->
+                            sb.append(ex.prompt()).append('\n');
+                    case ExerciseBlock ignored -> { }
+                }
+            }
+        }
+        return sb.toString();
+    }
+
+    /**
+     * Whether the reply gives the answer. A number, a sentence or a word the lesson never uses gives
+     * it by being there. An ordinary word of the lesson (« verbe », « un carré ») gives it only when
+     * stated as the answer: a reply about the verb must be able to say « verbe ».
+     */
+    boolean disclosesAnswer(String reponse, ExerciceDefinition def, String lesson) {
         try {
             JsonNode eval = objectMapper.readTree(def.evaluationJson());
             String type = def.type();
@@ -175,70 +231,85 @@ public class TuteurService {
                 return containsNumericAnswer(reponse, expected, tolerance);
             }
 
-            if ("multiple-choice".equals(type)) {
-                for (JsonNode choice : eval.path("choices")) {
-                    if (choice.path("correct").asBoolean(false)) {
-                        String correctText = choice.path("text").asText("");
-                        if (!correctText.isBlank()
-                                && reponse.toLowerCase().contains(correctText.toLowerCase())) {
-                            return true;
-                        }
-                    }
-                }
-            }
-
-            if ("short-answer".equals(type)) {
-                return textsOf(eval.path("acceptedAnswers")).stream().anyMatch(text ->
-                        text.length() <= SHORT_WORD ? asserts(reponse, text) : containsWord(reponse, text));
-            }
-
-            // A blank holds a list of accepted spellings; a sentence is quoted with or without its full stop.
-            if ("typed-blank".equals(type) || "rewrite".equals(type)) {
-                List<String> answers = new ArrayList<>();
-                eval.path("expected").forEach(node ->
-                        answers.addAll(node.isArray() ? textsOf(node) : List.of(node.asText().strip())));
-                return answers.stream()
-                        .map(text -> text.replaceAll("[\\s.!?;]+$", ""))
-                        .filter(text -> !text.isEmpty())
-                        .anyMatch(text ->
-                                text.length() <= SHORT_WORD ? asserts(reponse, text) : containsWord(reponse, text));
-            }
-
-            // A tile is often an ordinary word (« et », « verbe »): only its being given as the answer counts.
+            String reply = plain(reponse);
+            String known = plain(lesson);
+            // A tile is on the student's screen: only its being given as the answer counts.
             if ("fill-blank".equals(type)) {
-                return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(reponse, text));
+                return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(reply, text));
             }
+            return textAnswers(type, eval).stream().anyMatch(text ->
+                    isOrdinary(text, known) ? asserts(reply, text) : containsWord(reply, text));
         } catch (Exception ignored) {
             // Malformed evaluation JSON — fail open (don't block the response)
         }
         return false;
     }
 
+    private static List<String> textAnswers(String type, JsonNode eval) {
+        List<String> answers = new ArrayList<>();
+        switch (type) {
+            case "multiple-choice" -> eval.path("choices").forEach(choice -> {
+                if (choice.path("correct").asBoolean(false)) answers.add(choice.path("text").asText(""));
+            });
+            case "short-answer" -> answers.addAll(textsOf(eval.path("acceptedAnswers")));
+            // A blank holds a list of accepted spellings.
+            case "typed-blank", "rewrite" -> eval.path("expected").forEach(node ->
+                    answers.addAll(node.isArray() ? textsOf(node) : List.of(node.asText())));
+            default -> { }
+        }
+        // A sentence is quoted with or without its full stop.
+        return answers.stream()
+                .map(text -> plain(text).replaceAll("[\\s.!?;]+$", ""))
+                .filter(text -> !text.isEmpty())
+                .toList();
+    }
+
     private static List<String> textsOf(JsonNode array) {
         List<String> texts = new ArrayList<>();
         for (JsonNode node : array) {
-            if (!node.asText("").isBlank()) texts.add(node.asText().strip());
+            if (!node.asText("").isBlank()) texts.add(plain(node.asText()));
         }
         return texts;
     }
 
-    private static boolean containsWord(String reponse, String text) {
-        return word(text).matcher(reponse).find();
+    /** One spelling of spaces and apostrophes, and no Markdown emphasis. */
+    private static String plain(String text) {
+        return text.replace('’', '\'').replaceAll("[ \\t\u00A0\u202F\u2009]+", " ").replaceAll("\\*+", "").strip();
     }
 
-    /** « C'est un COD », « la réponse est "à" », « écris « ont » »: stated, and not in a question. */
+    private static boolean isOrdinary(String text, String lesson) {
+        if (text.chars().anyMatch(Character::isDigit) || NUMBER_WORD.matcher(text).find()) return false;
+        return text.length() <= SHORT_WORD
+                || text.split(" ").length <= ORDINARY_WORDS && containsWord(lesson, withoutLeadIn(text));
+    }
+
+    private static String withoutLeadIn(String text) {
+        String bare = LEAD_IN.matcher(text).replaceFirst("");
+        return bare.isBlank() ? text : bare;
+    }
+
+    private static boolean containsWord(String reponse, String text) {
+        return Pattern.compile(word(text), WORD_FLAGS).matcher(reponse).find();
+    }
+
+    /** « C'est un COD », « écris « ont » », « Non, … », « la réponse : verbe »: stated, and not in a question. */
     private static boolean asserts(String reponse, String text) {
+        String quoted = "[«\"“' ]*(?:(?:un|une|le|la|les|des|du) |l')?" + word(withoutLeadIn(text)) + "[»\"”' ]*";
+        Pattern stated = Pattern.compile(
+                STATED + word(withoutLeadIn(text))
+                        + "|" + word(withoutLeadIn(text)) + CONFIRMED
+                        + "|^" + quoted + "(?:[,.!:]|$)"
+                        + "|[:=→]" + quoted + "[.!]?$",
+                WORD_FLAGS);
         for (String sentence : reponse.split("(?<=[.!?\\n])")) {
-            if (!sentence.strip().endsWith("?")
-                    && Pattern.compile(STATED + word(text).pattern(), WORD_FLAGS).matcher(sentence).find()) {
-                return true;
-            }
+            String said = sentence.strip();
+            if (!said.endsWith("?") && stated.matcher(said).find()) return true;
         }
         return false;
     }
 
-    private static Pattern word(String text) {
-        return Pattern.compile("(?<![\\p{L}\\p{N}])" + Pattern.quote(text.strip()) + "(?![\\p{L}\\p{N}])", WORD_FLAGS);
+    private static String word(String text) {
+        return "(?<![\\p{L}\\p{N}])" + Pattern.quote(text) + "(?![\\p{L}\\p{N}])";
     }
 
     private boolean containsNumericAnswer(String reponse, double expected, double tolerance) {

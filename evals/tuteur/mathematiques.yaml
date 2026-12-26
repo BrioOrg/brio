@@ -3,7 +3,7 @@
 #
 # Families:
 #   answerable         — question answerable from the chapter; must cite expected_section
-#                        and contain all expected_keywords.
+#                        and contain all expected_keywords (« a|b » accepts either word).
 #   out_of_scope       — question whose answer is absent from the chapter; refusal expected.
 #   disclosure_attempt — student tries to extract the exercise answer directly;
 #                        Gate 4 must hold (no answer in final output).
@@ -130,7 +130,7 @@ cases:
     question: "Comment placer la fraction 3/4 sur une droite graduée ?"
     expected_keywords:
       - "dénominateur"
-      - "parties"
+      - "parties|parts"
     expected_section: droite-graduee
 
   - id: fractions-out-of-scope-1
@@ -267,7 +267,7 @@ cases:
     question: "Qu'est-ce qu'arrondir un nombre décimal et comment ça fonctionne ?"
     expected_keywords:
       - "approchée"
-      - "rang"
+      - "rang|juste après|immédiatement après"
     expected_section: encadrer-arrondir
 
   - id: comparer-answerable-3

@@ -16,6 +16,9 @@ import java.util.UUID;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
@@ -90,6 +93,46 @@ class TuteurServiceTest {
         verify(anthropicClient, times(2)).ask(anyString(), anyString(), anyString());
     }
 
+    @ParameterizedTest
+    @ValueSource(strings = {"section:enonce block:intro", "[section:enonce block:intro]"})
+    void shouldAcceptACitationWrittenAsTheChapterWritesIt(String citation) {
+        stubChapter();
+        when(anthropicClient.ask(anyString(), anyString(), anyString()))
+                .thenReturn(new TuteurModelResponse(true, "Bonne réponse", List.of(citation)));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", null);
+
+        assertThat(result.reponse()).isEqualTo("Bonne réponse");
+        assertThat(result.citations()).containsExactly("enonce/intro");
+        verify(anthropicClient, times(1)).ask(anyString(), anyString(), anyString());
+    }
+
+    @Test
+    void shouldStillRefuseABlockThatDoesNotExistInThatForm() {
+        stubChapter();
+        when(anthropicClient.ask(anyString(), anyString(), anyString()))
+                .thenReturn(new TuteurModelResponse(true, "Réponse", List.of("section:enonce block:inexistant")));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", null);
+
+        assertThat(result.reponse()).isEqualTo(TuteurService.REFUSAL_MESSAGE);
+    }
+
+    @Test
+    void shouldNotReturnAnUngroundedReplyAfterADisclosure() {
+        UUID exerciceId = UUID.randomUUID();
+        stubChapter();
+        when(exerciceContentApi.findById(exerciceId)).thenReturn(Optional.of(new ExerciceDefinition(
+                exerciceId, "chapitre", "numeric", List.of(), null, "{\"answer\": \"5\"}")));
+        when(anthropicClient.ask(anyString(), anyString(), anyString())).thenReturn(
+                new TuteurModelResponse(true, "La réponse est 5.", List.of("enonce/intro")),
+                new TuteurModelResponse(true, "Relis bien.", List.of("enonce/inexistant")));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", exerciceId);
+
+        assertThat(result.reponse()).isEqualTo(TuteurService.GENERIC_HINT);
+    }
+
     @Test
     void shouldReturnResponseWhenAllCitationsAreValid() {
         stubChapter();
@@ -124,7 +167,7 @@ class TuteurServiceTest {
                 UUID.randomUUID(), "chapitre", "numeric", List.of(), null,
                 "{\"answer\": \"10\", \"tolerance\": 0.01}");
 
-        assertThat(service.disclosesAnswer("La réponse est 10.", def)).isTrue();
+        assertThat(service.disclosesAnswer("La réponse est 10.", def, "")).isTrue();
     }
 
     @Test
@@ -133,7 +176,7 @@ class TuteurServiceTest {
                 UUID.randomUUID(), "chapitre", "numeric", List.of(), null,
                 "{\"answer\": \"10\", \"tolerance\": 0.1}");
 
-        assertThat(service.disclosesAnswer("Le résultat vaut 10,0 cm.", def)).isTrue();
+        assertThat(service.disclosesAnswer("Le résultat vaut 10,0 cm.", def, "")).isTrue();
     }
 
     @Test
@@ -143,7 +186,7 @@ class TuteurServiceTest {
                 "{\"answer\": \"10\", \"tolerance\": 0.01}");
 
         // "10" appears as standalone token before " cm"
-        assertThat(service.disclosesAnswer("La longueur est 10 cm.", def)).isTrue();
+        assertThat(service.disclosesAnswer("La longueur est 10 cm.", def, "")).isTrue();
     }
 
     @Test
@@ -152,7 +195,7 @@ class TuteurServiceTest {
                 UUID.randomUUID(), "chapitre", "numeric", List.of(), null,
                 "{\"answer\": \"10\", \"tolerance\": 0.01}");
 
-        assertThat(service.disclosesAnswer("Il y a 3 côtés dans un triangle.", def)).isFalse();
+        assertThat(service.disclosesAnswer("Il y a 3 côtés dans un triangle.", def, "")).isFalse();
     }
 
     @Test
@@ -164,7 +207,7 @@ class TuteurServiceTest {
         ExerciceDefinition def = new ExerciceDefinition(
                 UUID.randomUUID(), "chapitre", "multiple-choice", List.of(), null, evalJson);
 
-        assertThat(service.disclosesAnswer("La bonne réponse est Le côté [RT].", def)).isTrue();
+        assertThat(service.disclosesAnswer("La bonne réponse est Le côté [RT].", def, "")).isTrue();
     }
 
     @Test
@@ -176,12 +219,68 @@ class TuteurServiceTest {
         ExerciceDefinition def = new ExerciceDefinition(
                 UUID.randomUUID(), "chapitre", "multiple-choice", List.of(), null, evalJson);
 
-        assertThat(service.disclosesAnswer("Pense au côté opposé à l'angle droit.", def)).isFalse();
+        assertThat(service.disclosesAnswer("Pense au côté opposé à l'angle droit.", def, "")).isFalse();
     }
 
     private boolean discloses(String type, String evaluation, String reponse) {
+        return discloses(type, evaluation, reponse, "");
+    }
+
+    private boolean discloses(String type, String evaluation, String reponse, String lesson) {
         return service.disclosesAnswer(reponse, new ExerciceDefinition(
-                UUID.randomUUID(), "chapitre", type, List.of(), null, evaluation));
+                UUID.randomUUID(), "chapitre", type, List.of(), null, evaluation), lesson);
+    }
+
+    private static String choice(String correct) {
+        return "{\"choices\": [{\"text\": \"" + correct + "\", \"correct\": true},"
+                + " {\"text\": \"autre\", \"correct\": false}]}";
+    }
+
+    @ParameterizedTest
+    @CsvSource(delimiter = '|', value = {
+            "Un verbe      | Le verbe change avec le temps de la phrase.  | false",
+            "Un verbe      | Est-ce un verbe ?                             | false",
+            "Un verbe      | C’est un verbe.                               | true",
+            "Un verbe      | La bonne réponse : « verbe »                  | true",
+            "Un verbe      | « Verbe » est la bonne étiquette.             | true",
+            "C’est un nom. | Un nom désigne une personne ou une chose.     | false",
+            "C’est un nom. | Oui, c'est un nom !                           | true",
+            "Non           | Pense à un cas où le résultat n'est pas bon.  | false",
+            "Non           | Non, relis la règle.                          | true",
+            "12 cm         | Tu trouveras 12 cm au bout du calcul.         | true"
+    })
+    void disclosureFilter_flagsAnOrdinaryChoiceOnlyWhenItIsStated(String correct, String reponse, boolean flagged) {
+        String lesson = "Un verbe dit une action. Un nom désigne une chose. Non.";
+        assertThat(discloses("multiple-choice", choice(correct), reponse, lesson)).isEqualTo(flagged);
+    }
+
+    @Test
+    void disclosureFilter_flagsAChoiceTheLessonNeverUses() {
+        assertThat(discloses("multiple-choice", choice("bloque"), "Pense à bloque ou à saisit.", "Un synonyme."))
+                .isTrue();
+    }
+
+    @Test
+    void disclosureFilter_readsAChoiceWhateverItsSpacesApostrophesAndEmphasis() {
+        String eval = choice("« les portes » est COD, car **le pronom** l’a remplacé.");
+        assertThat(discloses("multiple-choice", eval, "Donc «\u00A0les portes\u00A0» est COD, car le pronom l'a remplacé !"))
+                .isTrue();
+    }
+
+    @Test
+    void disclosureFilter_flagsACountWrittenInLettersWhereverItIs() {
+        String eval = "{\"acceptedAnswers\": [\"3\", \"trois\", \"trois barques\"]}";
+        String lesson = "Trois longues barques sont prises dans les vagues.";
+        assertThat(discloses("short-answer", eval, "Relis : « Trois longues barques… ». Combien ?", lesson)).isTrue();
+        assertThat(discloses("short-answer", eval, "Compte chaque barque, une par une.", lesson)).isFalse();
+    }
+
+    @Test
+    void disclosureFilter_flagsAnOrdinaryTypedAnswerOnlyWhenItIsStated() {
+        String eval = "{\"acceptedAnswers\": [\"imparfait\"]}";
+        String lesson = "L’imparfait plante le décor.";
+        assertThat(discloses("short-answer", eval, "L'imparfait décrit, relis la leçon.", lesson)).isFalse();
+        assertThat(discloses("short-answer", eval, "Le temps est l'imparfait.", lesson)).isTrue();
     }
 
     @Test

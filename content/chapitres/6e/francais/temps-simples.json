@@ -204,9 +204,9 @@
           "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 1,
-          "template": "Demain, tu (grimper) {} en haut du phare et nous (être) {} fiers de toi.",
-          "expected": [["grimperas"], ["serons"]],
-          "explanation": "« tu grimpe**ras** », avec un -s. Le verbe *être* change de radical au futur : « nous **se**rons »."
+          "template": "Demain, tu (grimper) {} en haut du phare et nous (aller) {} sur la plage.",
+          "expected": [["grimperas"], ["irons"]],
+          "explanation": "« tu grimpe**ras** », avec un -s. Le verbe *aller* change de radical au futur : « nous **i**rons »."
         },
         {
           "id": "piege-futur",
