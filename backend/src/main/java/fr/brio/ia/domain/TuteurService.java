@@ -32,6 +32,8 @@ public class TuteurService {
     private static final Pattern NUMBER_PATTERN =
             Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])");
 
+    private static final Pattern BLOCK_ADDRESS =
+            Pattern.compile("\\[?section:([^\\s/\\]]+)\\s+block:([^\\s/\\]]+)]?");
     private static final int WORD_FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE;
     /** Up to this length, an answer (« a », « et ») is a word any sentence may hold. */
     private static final int SHORT_WORD = 3;
@@ -91,7 +93,7 @@ public class TuteurService {
         String chapterContext = buildChapterContext(doc);
         String userContent = buildUserContent(question, exerciceId, doc);
 
-        TuteurModelResponse response = anthropicClient.ask(systemPrompt, chapterContext, userContent);
+        TuteurModelResponse response = askModel(chapterContext, userContent);
 
         // Gate 1: model says it cannot answer
         if (!response.repondable()) {
@@ -108,10 +110,8 @@ public class TuteurService {
             String hardenedContent = userContent
                     + "\n\nAttention : ta réponse précédente contenait des citations invalides."
                     + " Ne cite que des blocs présents dans le chapitre, au format sectionId/blockId.";
-            response = anthropicClient.ask(systemPrompt, chapterContext, hardenedContent);
-            if (!response.repondable() || response.citations() == null
-                    || response.citations().isEmpty()
-                    || !allCitationsValid(response.citations(), doc)) {
+            response = askModel(chapterContext, hardenedContent);
+            if (!response.repondable() || !isGrounded(response, doc)) {
                 return new TuteurResult(REFUSAL_MESSAGE, List.of());
             }
         }
@@ -124,14 +124,35 @@ public class TuteurService {
                 String hardenedContent = userContent
                         + "\n\nAttention : ta réponse précédente divulguait la réponse de l'exercice."
                         + " Guide l'élève par des questions sans jamais donner le résultat ni la computation.";
-                response = anthropicClient.ask(systemPrompt, chapterContext, hardenedContent);
-                if (def.isPresent() && disclosesAnswer(response.reponse(), def.get(), lesson)) {
+                response = askModel(chapterContext, hardenedContent);
+                if (!response.repondable() || !isGrounded(response, doc)
+                        || disclosesAnswer(response.reponse(), def.get(), lesson)) {
                     return new TuteurResult(GENERIC_HINT, List.of());
                 }
             }
         }
 
         return new TuteurResult(response.reponse(), response.citations());
+    }
+
+    private TuteurModelResponse askModel(String chapterContext, String userContent) {
+        TuteurModelResponse response = anthropicClient.ask(systemPrompt, chapterContext, userContent);
+        if (response.citations() == null) {
+            return response;
+        }
+        return new TuteurModelResponse(response.repondable(), response.reponse(),
+                response.citations().stream().map(TuteurService::citationPath).toList());
+    }
+
+    /** The model often copies the address as the chapter writes it: {@code [section:a block:b]} is {@code a/b}. */
+    private static String citationPath(String citation) {
+        Matcher address = BLOCK_ADDRESS.matcher(citation.strip());
+        return address.matches() ? address.group(1) + "/" + address.group(2) : citation;
+    }
+
+    private boolean isGrounded(TuteurModelResponse response, ChapitreDocument doc) {
+        return response.citations() != null && !response.citations().isEmpty()
+                && allCitationsValid(response.citations(), doc);
     }
 
     private String buildChapterContext(ChapitreDocument doc) {

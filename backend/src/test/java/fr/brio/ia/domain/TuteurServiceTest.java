@@ -18,6 +18,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
@@ -90,6 +91,46 @@ class TuteurServiceTest {
 
         assertThat(result.reponse()).isEqualTo(TuteurService.REFUSAL_MESSAGE);
         verify(anthropicClient, times(2)).ask(anyString(), anyString(), anyString());
+    }
+
+    @ParameterizedTest
+    @ValueSource(strings = {"section:enonce block:intro", "[section:enonce block:intro]"})
+    void shouldAcceptACitationWrittenAsTheChapterWritesIt(String citation) {
+        stubChapter();
+        when(anthropicClient.ask(anyString(), anyString(), anyString()))
+                .thenReturn(new TuteurModelResponse(true, "Bonne réponse", List.of(citation)));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", null);
+
+        assertThat(result.reponse()).isEqualTo("Bonne réponse");
+        assertThat(result.citations()).containsExactly("enonce/intro");
+        verify(anthropicClient, times(1)).ask(anyString(), anyString(), anyString());
+    }
+
+    @Test
+    void shouldStillRefuseABlockThatDoesNotExistInThatForm() {
+        stubChapter();
+        when(anthropicClient.ask(anyString(), anyString(), anyString()))
+                .thenReturn(new TuteurModelResponse(true, "Réponse", List.of("section:enonce block:inexistant")));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", null);
+
+        assertThat(result.reponse()).isEqualTo(TuteurService.REFUSAL_MESSAGE);
+    }
+
+    @Test
+    void shouldNotReturnAnUngroundedReplyAfterADisclosure() {
+        UUID exerciceId = UUID.randomUUID();
+        stubChapter();
+        when(exerciceContentApi.findById(exerciceId)).thenReturn(Optional.of(new ExerciceDefinition(
+                exerciceId, "chapitre", "numeric", List.of(), null, "{\"answer\": \"5\"}")));
+        when(anthropicClient.ask(anyString(), anyString(), anyString())).thenReturn(
+                new TuteurModelResponse(true, "La réponse est 5.", List.of("enonce/intro")),
+                new TuteurModelResponse(true, "Relis bien.", List.of("enonce/inexistant")));
+
+        TuteurResult result = service.ask("3e", "mathematiques", "theoreme-de-pythagore", "Question", exerciceId);
+
+        assertThat(result.reponse()).isEqualTo(TuteurService.GENERIC_HINT);
     }
 
     @Test
