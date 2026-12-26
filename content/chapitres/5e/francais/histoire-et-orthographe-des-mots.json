@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "histoire-et-orthographe-des-mots",
+  "title": "L’histoire des mots et leur orthographe",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "savoir d’où viennent les mots français ;",
+            "reconnaitre des racines latines et grecques ;",
+            "t’en servir pour ne plus hésiter sur une lettre."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "L’**étymologie** est l’histoire d’un mot : d’où il vient, comment il a changé."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De quelle langue vient la plus grande partie du français ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de l’anglais",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "du latin",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "de l’arabe",
+              "correct": false
+            }
+          ],
+          "explanation": "Le français est une langue **romane**, comme l’italien et l’espagnol : il vient du latin parlé."
+        }
+      ]
+    },
+    {
+      "id": "d-ou-viennent-les-mots",
+      "title": "D’où viennent les mots",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-racines",
+          "type": "table",
+          "headers": ["Racine", "Sens", "Mots français"],
+          "rows": [
+            ["*aqua* (latin)", "eau", "aquatique, aquarium"],
+            ["*manus* (latin)", "main", "manuel, manuscrit"],
+            ["*hydro-* (grec)", "eau", "hydravion, hydraulique"],
+            ["*bio-* (grec)", "vie", "biologie, biographie"],
+            ["*-graphie* (grec)", "écriture, dessin", "orthographe, photographie"],
+            ["*télé-* (grec)", "loin", "téléphone, télescope"],
+            ["*chrono-* (grec)", "temps", "chronomètre, chronologie"]
+          ]
+        },
+        {
+          "id": "p-voyageurs",
+          "type": "prose",
+          "text": "D’autres mots ont **voyagé** jusqu’à nous : *algèbre* vient de l’arabe, *piano* et *opéra* de l’italien, *match* de l’anglais, *yaourt* du turc, *chocolat* du nahuatl, une langue du Mexique, par l’espagnol. On appelle cela des **emprunts**."
+        },
+        {
+          "id": "def-doublet",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un ancêtre, deux enfants",
+          "text": "Un mot latin a parfois donné **deux** mots : *fragilis* a donné *frêle*, usé par des siècles d’oral, et *fragile*, repris plus tard du latin écrit. *hospitale* a donné *hôtel* et *hôpital*."
+        },
+        {
+          "id": "ex-chronologie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Avec les racines du tableau, que veut dire *chronomètre* ?",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un appareil qui écrit au loin",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un appareil qui mesure l’eau",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un appareil qui mesure le temps",
+              "correct": true
+            }
+          ],
+          "explanation": "*chrono-* : le temps ; *-mètre* : mesure."
+        },
+        {
+          "id": "ex-racines",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le sens de la racine.",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "aqua : {}. bio- : {}. télé- : {}.",
+          "bank": ["loin", "eau", "vie"],
+          "expected": ["eau", "vie", "loin"],
+          "explanation": "Pense à *aquarium*, *biologie*, *téléphone*."
+        },
+        {
+          "id": "ex-emprunt",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’où vient le mot *algèbre* ?",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de l’italien",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de l’arabe",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "du nahuatl",
+              "correct": false
+            }
+          ],
+          "explanation": "Les savants de langue arabe ont transmis beaucoup de mathématiques, et le mot avec elles."
+        },
+        {
+          "id": "ex-biographie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*bio-* + *-graphie* : qu’est-ce qu’une biographie ?",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le récit écrit d’une vie",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "la science des êtres vivants",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un dessin d’animal",
+              "correct": false
+            }
+          ],
+          "explanation": "vie + écriture. La science des êtres vivants, c’est la biologie."
+        }
+      ]
+    },
+    {
+      "id": "la-famille-aide",
+      "title": "La famille aide à écrire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-muettes",
+          "type": "prose",
+          "text": "Pourquoi un *g* dans *doigt* ? Le latin disait *digitus*, et le français a gardé *digital*. La lettre muette rappelle l’histoire du mot, et sa **famille** la fait entendre."
+        },
+        {
+          "id": "table-lettres-muettes",
+          "type": "table",
+          "headers": ["Mot", "Lettre muette", "Un mot de la famille qui la fait entendre"],
+          "rows": [
+            ["temps", "p", "temporel"],
+            ["corps", "p", "corporel"],
+            ["galop", "p", "galoper"],
+            ["sang", "g", "sanguin"],
+            ["bond", "d", "bondir"],
+            ["camp", "p", "camper"]
+          ]
+        },
+        {
+          "id": "def-circonflexe",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’accent qui remplace un *s*",
+          "text": "L’accent circonflexe rappelle souvent un *s* disparu, qui vit encore dans la famille : forêt / fore**s**tier, hôpital / ho**s**pitalier, bête / be**s**tial."
+        },
+        {
+          "id": "piege-limite",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La famille ne dit pas tout",
+          "text": "*abri / abriter* : pas de *t* à *abri*. *bijou / bijoutier* : pas de *t* non plus. La famille donne une **piste** ; en cas de doute, vérifie dans le dictionnaire."
+        },
+        {
+          "id": "ex-muette",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot en entier. Pense à *refuser*.",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Il a opposé un (refu_) {}.",
+          "expected": [["refus"]],
+          "explanation": "refu**s**, refu**s**er : la famille fait entendre le *s*."
+        },
+        {
+          "id": "ex-muette-deux",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les mots en entier. Pense à *tardif* et à *outiller*.",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il est (tar_) {} pour réparer (l’outi_) l’{}.",
+          "expected": [["tard"], ["outil"]],
+          "explanation": "tar**d**if → tard ; outi**ll**er → outil."
+        },
+        {
+          "id": "ex-foret",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot de la famille explique l’accent de *forêt* ?",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "forage",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "forestier",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "fort",
+              "correct": false
+            }
+          ],
+          "explanation": "Le *s* de *forestier* a disparu dans *forêt* : l’accent circonflexe en garde la trace."
+        },
+        {
+          "id": "ex-main",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ai mangé, je n’ai plus … » Quel mot convient ? Pense à *famine*.",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "faim",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "fain",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "fin",
+              "correct": false
+            }
+          ],
+          "explanation": "fa**m**ine → fai**m**. « fin » existe aussi, mais c’est le mot de *finir*."
+        }
+      ]
+    },
+    {
+      "id": "des-regularites",
+      "title": "Des régularités utiles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-regles",
+          "type": "table",
+          "headers": ["Régularité", "Exemples", "À retenir"],
+          "rows": [
+            [
+              "*m* devant *m, b, p*",
+              "emmener, timbre, camper",
+              "sauf *bonbon, bonbonne, embonpoint, néanmoins*"
+            ],
+            ["*ss* entre deux voyelles pour le son [s]", "poisson, poison", "*s* seul fait [z]"],
+            ["*ç* devant *a, o, u*", "façade, leçon, reçu", "pas de cédille devant *e* et *i*"],
+            [
+              "*gu* devant *e* et *i*",
+              "guitare, vague",
+              "sans le *u*, *g* se lit comme un *j* : *girafe*"
+            ],
+            [
+              "noms féminins en *-té*",
+              "beauté, liberté",
+              "pas de *e* final, sauf ce qu’on compte ou contient (*assiettée*) et *dictée, montée, jetée, portée, pâtée*"
+            ]
+          ]
+        },
+        {
+          "id": "ex-m-devant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est mal écrit ?",
+          "competencies": ["c4.voc.orthographe.appliquer-regularites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une jambe",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un bonbon",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une chanbre",
+              "correct": true
+            }
+          ],
+          "explanation": "Devant *b*, on écrit *m* : *chambre*. « bonbon » est une exception."
+        },
+        {
+          "id": "ex-ss",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Avec *s* ou *ss* ? Écris les mots en entier.",
+          "competencies": ["c4.voc.orthographe.appliquer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le pêcheur range ses (poi_ons) {} dans un vieux (va_e) {}.",
+          "expected": [["poissons"], ["vase"]],
+          "explanation": "Le son [s] entre deux voyelles demande *ss* ; le son [z], un seul *s*."
+        },
+        {
+          "id": "ex-cedille",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Avec *c* ou *ç* ? Écris les mots en entier.",
+          "competencies": ["c4.voc.orthographe.appliquer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le (ma_on) {} a (re_u) {} une lettre de (Fran_e) {}.",
+          "expected": [["maçon"], ["reçu"], ["France"]],
+          "explanation": "Cédille devant *o* et *u*, pour garder le son [s]. Pas de cédille devant *e*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-hydro",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un *hydravion* se pose…",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sur l’eau",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "sur la glace seulement",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "loin de la mer",
+              "correct": false
+            }
+          ],
+          "explanation": "*hydro-* : l’eau, en grec."
+        },
+        {
+          "id": "ex-accent",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot en entier. Pense à *hospitalier*.",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le blessé est à (l’h_pital) l’{}.",
+          "expected": [["hôpital"]],
+          "explanation": "Le *s* de *hospitalier* est devenu un accent circonflexe."
+        },
+        {
+          "id": "ex-famille-longue",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les mots en entier. Pense à *accorder* et à *profondeur*.",
+          "competencies": ["c4.voc.orthographe.utiliser-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous sommes (d’accor_) d’{} : le puits est (profon_) {}.",
+          "expected": [["accord"], ["profond"]],
+          "explanation": "accor**d**er → accord ; profon**d**eur → profond."
+        },
+        {
+          "id": "ex-te",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel nom s’écrit bien ?",
+          "competencies": ["c4.voc.orthographe.appliquer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la fiertée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la fiertés",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la fierté",
+              "correct": true
+            }
+          ],
+          "explanation": "Les noms féminins de qualité en *-té* n’ont pas de *e* final."
+        },
+        {
+          "id": "ex-m-ou-n",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Avec *m* ou *n* ? Écris les mots en entier.",
+          "competencies": ["c4.voc.orthographe.appliquer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La (tro_pette) {} et le (ta_bour) {} couvrent la (cha_son) {}.",
+          "expected": [["trompette"], ["tambour"], ["chanson"]],
+          "explanation": "*m* devant *p* et *b*, *n* devant *s*."
+        },
+        {
+          "id": "ex-doublet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Écouter* et *ausculter* viennent du même mot latin. Que fait le médecin qui ausculte ?",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il regarde la gorge du malade.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il écoute le corps du malade.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il écrit une ordonnance.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux mots ont le même ancêtre, *auscultare*, qui voulait dire « écouter »."
+        },
+        {
+          "id": "ex-voyage",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Choisis trois mots de ta journée (un aliment, un objet, un sport). Cherche leur origine dans un dictionnaire et raconte leur voyage en une phrase chacun.",
+          "competencies": ["c4.voc.formation.connaitre-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : *Abricot* est venu de l’arabe. *Tomate* vient du nahuatl, par l’espagnol. *Tennis* nous vient de l’anglais, qui l’avait formé sur le français « tenez ! ».\nL’origine est donnée au début ou à la fin de l’article, souvent entre crochets ou entre parenthèses."
+        }
+      ]
+    }
+  ]
+}

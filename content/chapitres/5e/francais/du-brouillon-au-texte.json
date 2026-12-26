@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "id": "du-brouillon-au-texte",
+  "title": "Du brouillon au texte",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 49,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "choisir l’écrit de travail qui t’aide : liste, schéma, résumé ;",
+            "retravailler un brouillon avec quatre gestes ;",
+            "réviser ton texte en suivant une consigne à la fois."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **brouillon** sert à chercher. Il a le droit d’être raturé, désordonné, incomplet : personne ne le note."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert un brouillon ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à recopier le texte au propre deux fois",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à montrer une belle écriture",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à essayer et à changer d’avis",
+              "correct": true
+            }
+          ],
+          "explanation": "Un brouillon sans rature n’a sans doute pas beaucoup servi."
+        }
+      ]
+    },
+    {
+      "id": "ecrits-de-travail",
+      "title": "Écrire pour réfléchir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-ecrits",
+          "type": "prose",
+          "text": "Avant même le brouillon, on peut écrire **pour soi**. Ces écrits de travail ont des formes différentes selon ce qu’on veut faire."
+        },
+        {
+          "id": "table-ecrits",
+          "type": "table",
+          "headers": ["Écrit de travail", "Il sert à…", "À quoi il ressemble"],
+          "rows": [
+            ["la liste", "trouver beaucoup d’idées, vite", "des mots, un par ligne"],
+            ["le schéma (ou carte)", "relier les idées", "un mot au centre, des flèches"],
+            ["le plan", "choisir l’ordre", "des étapes numérotées"],
+            ["la synthèse", "garder l’essentiel d’un cours ou d’un texte", "quelques phrases à soi"]
+          ]
+        },
+        {
+          "id": "tip-liste",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Une liste sans juger",
+          "text": "Pendant deux minutes, note tout, même les idées bizarres. **Ensuite seulement**, entoure les trois meilleures."
+        },
+        {
+          "id": "piege-synthese",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une synthèse n’est pas une copie",
+          "text": "Recopier des phrases du texte ne résume rien. Ferme le document, dis l’idée à voix haute, puis écris-la avec **tes** mots."
+        },
+        {
+          "id": "ex-quel-ecrit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu dois inventer un personnage et tu n’as aucune idée. Par quoi commencer ?",
+          "competencies": ["c4.ecr.reflechir.produire-ecrits-travail"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une liste d’idées en vrac",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une synthèse",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le texte au propre",
+              "correct": false
+            }
+          ],
+          "explanation": "La liste fait venir les idées sans les juger. On trie après."
+        },
+        {
+          "id": "ex-associer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel écrit de travail convient ?",
+          "competencies": ["c4.ecr.reflechir.produire-ecrits-travail"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Décider de l’ordre des paragraphes : {}. Retenir l’essentiel d’un documentaire : {}. Relier les personnages d’un roman : {}.",
+          "bank": ["la synthèse", "le schéma", "le plan"],
+          "expected": ["le plan", "la synthèse", "le schéma"],
+          "explanation": "L’ordre, l’essentiel, les liens."
+        },
+        {
+          "id": "ex-synthese",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le martinet vole des mois sans se poser. Il mange, boit et dort en plein vol. » Quelle est la meilleure synthèse ?",
+          "competencies": ["c4.ecr.reflechir.produire-ecrits-travail"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le martinet mange, boit, dort, vole des mois et ne se pose pas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les oiseaux volent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le martinet vit presque toujours en vol.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une idée, avec d’autres mots. La deuxième phrase recopie tout, la troisième oublie l’essentiel."
+        }
+      ]
+    },
+    {
+      "id": "quatre-gestes",
+      "title": "Les quatre gestes du brouillon",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "brouillon",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le brouillon de Lou",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Il y avait un chien. Il y avait une maison. Le chien était devant la maison."
+            },
+            {
+              "text": "Le chien a regardé Lou et Lou a eu peur et elle a couru et elle est tombée."
+            },
+            {
+              "text": "Elle aime aussi beaucoup les glaces à la vanille."
+            },
+            {
+              "text": "Le chien est venu. Il a posé sa tête sur son genou."
+            }
+          ]
+        },
+        {
+          "id": "table-gestes",
+          "type": "table",
+          "headers": ["Geste", "Question", "Exemple chez Lou"],
+          "rows": [
+            ["**Ajouter**", "Que manque-t-il au lecteur ?", "la taille du chien, son pelage"],
+            ["**Supprimer**", "Qu’est-ce qui ne sert à rien ?", "ce qui n’aide pas l’histoire"],
+            [
+              "**Remplacer**",
+              "Y a-t-il mieux que *il y avait*, *faire*, *être* ?",
+              "« elle a couru » → « elle s’enfuit »"
+            ],
+            ["**Déplacer**", "Est-ce au bon endroit ?", "décrire le chien **avant** la peur"]
+          ]
+        },
+        {
+          "id": "tip-ordre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Du grand au petit",
+          "text": "Commence par les **idées** (ajouter, déplacer, supprimer). Garde l’**orthographe** pour la fin : inutile de corriger une phrase que tu vas supprimer."
+        },
+        {
+          "id": "ex-supprimer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel paragraphe Lou devrait-elle supprimer ?",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le paragraphe 1",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le paragraphe 3",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le paragraphe 4",
+              "correct": false
+            }
+          ],
+          "explanation": "Les glaces n’ont aucun lien avec l’histoire.",
+          "about": {
+            "extract": "brouillon",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-remplacer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase améliore le mieux le paragraphe 1 ?",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y avait un chien, il y avait une maison, le chien était devant.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le chien était un chien de maison.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Devant la maison grise, un chien énorme montait la garde.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une seule phrase, un verbe précis, et deux détails que l’on voit.",
+          "about": {
+            "extract": "brouillon",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-decouper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut faire Lou avec le paragraphe 2 ?",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ajouter encore un « et ».",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Couper la phrase et supprimer des « et ».",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Mettre tout le paragraphe en majuscules.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Lou recula. Elle courut, trébucha, tomba. » Des phrases courtes font sentir la peur.",
+          "about": {
+            "extract": "brouillon",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-nommer-gestes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel geste a-t-on fait ?",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« un chien » → « un chien au poil trempé » : {}. « il a dit » → « il murmura » : {}. « Bref, voilà, elle partit » → « Elle partit » : {}.",
+          "bank": ["supprimer", "ajouter", "remplacer"],
+          "expected": ["ajouter", "remplacer", "supprimer"],
+          "explanation": "Un détail de plus, un verbe à la place d’un autre, des mots en moins."
+        }
+      ]
+    },
+    {
+      "id": "reviser",
+      "title": "Réviser avec des consignes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-reviser",
+          "type": "prose",
+          "text": "On ne peut pas tout vérifier d’un coup. Relis **plusieurs fois**, avec **une seule question** à chaque passage."
+        },
+        {
+          "id": "table-passages",
+          "type": "table",
+          "headers": ["Relecture", "Ce que je cherche"],
+          "rows": [
+            ["1", "Ai-je répondu à **toute** la consigne ?"],
+            ["2", "Peut-on suivre l’histoire ou les idées ? (reprises, connecteurs)"],
+            ["3", "Chaque verbe s’accorde-t-il avec son sujet ?"],
+            ["4", "Les accords dans le groupe nominal, les participes"],
+            ["5", "Majuscules, points, guillemets"]
+          ]
+        },
+        {
+          "id": "piege-consigne",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Relis la consigne mot à mot",
+          "text": "« Raconte **au passé**, en **vingt lignes**, avec **un dialogue** » : trois demandes. Coche-les une par une."
+        },
+        {
+          "id": "ex-consigne-oubliee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Consigne : « Décris un marché en faisant entendre deux bruits. » Texte : « Les étals débordaient de couleurs. Une marchande criait ses prix. L’air sentait la menthe. » Que faut-il ajouter ?",
+          "competencies": ["c4.ecr.reviser.reviser-consignes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un deuxième bruit",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une deuxième couleur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un deuxième marché",
+              "correct": false
+            }
+          ],
+          "explanation": "On entend seulement la marchande. L’odeur est réussie, mais elle ne remplace pas un bruit."
+        },
+        {
+          "id": "ex-present-passe",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Consigne : « Raconte au passé simple. » Corrige cette phrase.",
+          "competencies": ["c4.ecr.reviser.reviser-consignes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Nora ouvre le coffre.",
+          "expected": ["Nora ouvrit le coffre."],
+          "explanation": "*ouvrir* au passé simple : elle ouvrit."
+        },
+        {
+          "id": "ex-accords",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Troisième relecture : mets les verbes à l’imparfait, bien accordés.",
+          "competencies": ["c4.ecr.reviser.reviser-consignes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les chiens de la ferme (aboyer) {} et le portail (grincer) {}.",
+          "expected": [["aboyaient"], ["grinçait"]],
+          "explanation": "« Les chiens » = *ils* ; « le portail » = *il*. Devant *a*, le *c* prend une cédille."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-premier-geste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Il te reste dix minutes et ton brouillon a une fin incompréhensible et trois fautes. Que fais-tu d’abord ?",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je corrige les trois fautes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je réécris la fin.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je recopie tout au propre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Du plus grand au plus petit : le sens d’abord, l’orthographe ensuite."
+        },
+        {
+          "id": "ex-alleger",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Allège la phrase : supprime les mots inutiles « en fait » et « vraiment ».",
+          "competencies": ["c4.ecr.reviser.retravailler-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "En fait, la porte était vraiment ouverte.",
+          "expected": ["La porte était ouverte."],
+          "explanation": "La phrase courte est plus forte. « La » prend une majuscule."
+        },
+        {
+          "id": "ex-notes-cours",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle prise de notes aide le mieux à réviser ?",
+          "competencies": ["c4.ecr.reflechir.produire-ecrits-travail"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Renart = goupil rusé ; trompe le corbeau ; critique des puissants",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Aujourd’hui, le professeur est entré et il a parlé de Renart.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Renart Renart Renart",
+              "correct": false
+            }
+          ],
+          "explanation": "Des mots-clés, des signes, l’essentiel."
+        },
+        {
+          "id": "ex-deux-consignes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Consigne : « Écris un dialogue à deux voix, sans jamais utiliser le verbe *dire*. » Quelle version la respecte ?",
+          "competencies": ["c4.ecr.reviser.reviser-consignes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Entre », dit Inès. « Non », répondit Paul.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Inès souffla à Paul d’entrer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Entre », souffla Inès. « Non », répondit Paul.",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux voix, un dialogue, et aucun *dire*. La dernière version est au discours indirect."
+        },
+        {
+          "id": "ex-lou",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Réécris le brouillon de Lou en quinze lignes. Garde ton propre brouillon : on doit y voir tes changements.",
+          "competencies": [
+            "c4.ecr.reviser.retravailler-brouillon",
+            "c4.ecr.reviser.reviser-consignes"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Fais une liste de cinq détails sur le chien et la maison.",
+            "Applique les quatre gestes : ajoute, supprime, remplace, déplace.",
+            "Relis trois fois, avec une question à chaque passage.",
+            "Recopie au propre."
+          ],
+          "checklist": [
+            "J’ai supprimé ce qui ne sert pas l’histoire.",
+            "On voit le chien avant la peur de Lou.",
+            "J’ai remplacé « il y avait » et « être » par des verbes précis.",
+            "La phrase pleine de « et » est coupée.",
+            "J’ai vérifié les verbes, puis les accords."
+          ],
+          "solution": "Au bout du chemin, une maison grise penchait vers la route. Devant la porte, un chien énorme montait la garde. Son poil trempé fumait dans le froid.\n\nIl leva la tête et fixa Lou.\n\nLou recula. Elle courut, trébucha, tomba dans la boue. Derrière elle, des pas lourds approchaient. Elle ferma les yeux.\n\nQuelque chose de tiède se posa sur son genou. C’était la tête du chien. Il soupira, comme s’il l’avait attendue toute la journée."
+        }
+      ]
+    }
+  ]
+}

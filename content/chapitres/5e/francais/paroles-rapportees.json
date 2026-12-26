@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "id": "paroles-rapportees",
+  "title": "Rapporter des paroles",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 43,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre des paroles au discours direct et au discours indirect ;",
+            "passer d’un discours à l’autre ;",
+            "insérer un dialogue bien ponctué dans un récit."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Dans un récit, on entend deux sortes de voix : celle du **narrateur**, qui raconte, et celles des **personnages**, qui parlent."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« — Qui a pris la lettre ? demanda Nour. » Qui parle dans « demanda Nour » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le narrateur",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Nour",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la lettre",
+              "correct": false
+            }
+          ],
+          "explanation": "Nour dit « Qui a pris la lettre ? ». Le narrateur précise que c’est elle qui parle."
+        }
+      ]
+    },
+    {
+      "id": "deux-facons",
+      "title": "Deux façons de rapporter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "La détective interroge le portier. Compare ces deux versions."
+        },
+        {
+          "id": "table-versions",
+          "type": "table",
+          "headers": ["Discours direct", "Discours indirect"],
+          "rows": [
+            ["Le portier dit : « Je dors ici. »", "Le portier dit **qu’il** dort **là**."],
+            ["Elle demande : « Où est la clé ? »", "Elle demande **où est** la clé."],
+            ["Elle ordonne : « Ouvrez. »", "Elle lui ordonne **d’ouvrir**."]
+          ]
+        },
+        {
+          "id": "def-direct",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Discours direct",
+          "text": "On cite les paroles **telles qu’elles ont été dites** : deux-points, guillemets ou tirets, *je* et *tu* du personnage, ponctuation de l’oral."
+        },
+        {
+          "id": "def-indirect",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Discours indirect",
+          "text": "Le narrateur **reprend les paroles dans sa phrase** : elles dépendent d’un verbe de parole (*dire que*, *demander si*, *ordonner de*). Pas de guillemets."
+        },
+        {
+          "id": "ex-identifier-direct",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est au discours direct ?",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il murmure qu’il faut le suivre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il murmure un secret.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il murmure : « Suivez-moi. »",
+              "correct": true
+            }
+          ],
+          "explanation": "Les paroles sont citées entre guillemets, après deux-points. La dernière phrase ne rapporte pas les mots prononcés."
+        },
+        {
+          "id": "ex-identifier-indirect",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est au discours indirect ?",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La détective affirme qu’elle connait le coupable.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« Je connais le coupable », affirme la détective.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La détective connait le coupable.",
+              "correct": false
+            }
+          ],
+          "explanation": "« affirme **que** » fait entrer les paroles dans la phrase. La dernière phrase raconte, sans rapporter de paroles."
+        },
+        {
+          "id": "ex-verbe-parole",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe de parole.",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le voisin jure qu’il n’a rien entendu cette nuit.",
+          "expected": [2],
+          "explanation": "« jure » introduit les paroles du voisin. « entendu » fait partie de ce qu’il dit."
+        }
+      ]
+    },
+    {
+      "id": "de-l-un-a-l-autre",
+      "title": "De l’un à l’autre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "table-changements",
+          "type": "table",
+          "headers": ["Ce qui change", "Direct", "Indirect"],
+          "rows": [
+            ["la personne", "Il dit : « **Je** pars. »", "Il dit qu’**il** part."],
+            [
+              "la question fermée",
+              "Elle demande : « Viens-**tu** ? »",
+              "Elle demande **si** je viens."
+            ],
+            ["l’ordre", "Il dit : « **Pars**. »", "Il dit **de partir**."],
+            [
+              "le temps, après un verbe au passé",
+              "Il a dit : « Je **suis** prêt. »",
+              "Il a dit qu’il **était** prêt."
+            ]
+          ]
+        },
+        {
+          "id": "piege-question-indirecte",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une question indirecte n’est plus une question",
+          "text": "« Je me demande **qui est là**. » Pas de point d’interrogation, pas de pronom inversé (« viens-tu » devient « je viens »), et pas de « est-ce que »."
+        },
+        {
+          "id": "ex-question-fermee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le portier demande : “Avez-vous froid ?” » Quelle est la version indirecte ?",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le portier demande si avons-nous froid ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le portier demande qu’avez-vous froid.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le portier demande si nous avons froid.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une question à laquelle on répond par oui ou non s’introduit par « si ». L’ordre normal sujet-verbe revient."
+        },
+        {
+          "id": "ex-vers-indirect",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets les paroles au discours indirect. Commence par « Omar dit qu’il ».",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Omar dit : « Je connais la maison. »",
+          "expected": ["Omar dit qu’il connait la maison.", "Omar dit qu’il connaît la maison."],
+          "explanation": "« Je » devient « il », car c’est Omar qui parle. Plus de guillemets."
+        },
+        {
+          "id": "ex-vers-direct",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets les paroles au discours direct. Garde « Nour dit » au début.",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Nour dit qu’elle a trouvé une trace.",
+          "expected": ["Nour dit : « J’ai trouvé une trace. »"],
+          "explanation": "« elle a » redevient « j’ai » : on retrouve les mots de Nour."
+        },
+        {
+          "id": "ex-ordre-indirect",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle dit au chien : “Cherche !” » Quelle est la version indirecte ?",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle dit au chien qu’il cherche !",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle dit au chien de chercher.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle dit au chien cherche.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un ordre devient *de* + infinitif."
+        }
+      ]
+    },
+    {
+      "id": "inserer-un-dialogue",
+      "title": "Insérer un dialogue",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-modele",
+          "type": "prose",
+          "text": "Voici un dialogue bien présenté."
+        },
+        {
+          "id": "texte-dialogue",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La cave du portier",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Nour poussa la porte de la cave. Une lampe tremblait au fond."
+            },
+            {
+              "text": "« Qui va là ? grogna une voix."
+            },
+            {
+              "text": "— C’est moi, répondit-elle. Je cherche le portier."
+            },
+            {
+              "text": "— Il est sorti. »"
+            },
+            {
+              "text": "La lampe s’éteignit aussitôt."
+            }
+          ]
+        },
+        {
+          "id": "tip-regles",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Cinq règles",
+          "text": "1. Ouvre les **guillemets** au début du dialogue. 2. Va **à la ligne** à chaque nouvelle personne. 3. Mets un **tiret** devant chaque nouvelle réplique, sauf la première. 4. Ferme les guillemets à la fin. 5. Garde le récit **en dehors**."
+        },
+        {
+          "id": "def-incise",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’incise",
+          "text": "« grogna une voix » et « répondit-elle » sont des **incises** : elles disent qui parle. Le sujet y est **après** le verbe, sans majuscule."
+        },
+        {
+          "id": "piege-dit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Varier sans exagérer",
+          "text": "*dire* peut devenir *murmurer, répliquer, avouer, ordonner, s’étonner*… Choisis le verbe qui dit **comment** on parle. Dans un échange rapide, on peut se passer d’incise."
+        },
+        {
+          "id": "ex-tiret",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert le tiret du paragraphe 4 ?",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il montre que le narrateur reprend le récit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il montre que Nour réfléchit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il montre qu’une autre personne prend la parole.",
+              "correct": true
+            }
+          ],
+          "explanation": "Nour vient de parler ; c’est maintenant la voix qui répond.",
+          "about": {
+            "extract": "texte-dialogue",
+            "from": 2,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-incise-bonne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle incise est bien écrite ?",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Suivez cette ombre », la détective ordonna.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« Suivez cette ombre », ordonna la détective.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« Suivez cette ombre », Ordonna la détective.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans une incise, le verbe vient avant le sujet, et sans majuscule."
+        },
+        {
+          "id": "ex-verbe-incise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Plus bas, … Nour, on pourrait nous entendre. » Quel verbe convient le mieux ?",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "chuchota",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "hurla",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "chanta",
+              "correct": false
+            }
+          ],
+          "explanation": "Nour a peur d’être entendue : elle parle tout bas."
+        },
+        {
+          "id": "ex-hors-dialogue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi « La lampe s’éteignit aussitôt » est-il après les guillemets fermants ?",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que la phrase est trop courte pour un dialogue.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que c’est le narrateur qui raconte, pas un personnage qui parle.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Parce que la phrase est une question.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les guillemets encadrent seulement ce que disent les personnages.",
+          "about": {
+            "extract": "texte-dialogue",
+            "from": 4,
+            "to": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "ex-direct-indirect",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Direct ou indirect ?",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Il avoue qu’il a peur. » : discours {}. « Il avoue : “J’ai peur.” » : discours {}.",
+          "bank": ["direct", "indirect"],
+          "expected": ["indirect", "direct"],
+          "explanation": "« qu’il » fait entrer les paroles dans la phrase. Les deux-points et les guillemets les citent."
+        },
+        {
+          "id": "ex-si",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète le discours indirect.",
+          "competencies": ["c4.gra.paroles.identifier-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« As-tu vu quelqu’un ? » → Elle me demande {} j’ai vu quelqu’un.",
+          "expected": [["si"]],
+          "explanation": "La réponse est oui ou non : la question indirecte commence par « si »."
+        },
+        {
+          "id": "ex-replacer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Replace chaque morceau dans ce dialogue.",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} Avez-vous la clé ? {} Nour. {} Non, je l’ai perdue. »",
+          "bank": ["—", "demanda", "«"],
+          "expected": ["«", "demanda", "—"],
+          "explanation": "Le guillemet ouvre le dialogue, l’incise dit qui parle, le tiret annonce la réponse de l’autre."
+        },
+        {
+          "id": "ex-dialogue-correct",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un dialogue se place dans le récit. Quelle version est correcte ?",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il se retourna : « Partez ! »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il se retourna « : Partez ! »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Il se retourna : Partez ! »",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux-points annoncent les paroles, puis les guillemets s’ouvrent. « Il se retourna » appartient au récit."
+        },
+        {
+          "id": "ex-enquete",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Nour retrouve enfin le portier. Écris la scène en douze à quinze lignes, avec un dialogue d’au moins six répliques.",
+          "competencies": ["c4.gra.paroles.inserer-discours-direct"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Commence par deux phrases de récit.",
+            "Fais parler les deux personnages, chacun avec un but : l’une cherche, l’autre cache.",
+            "Ajoute trois incises avec des verbes différents.",
+            "Mets une phrase de paroles au discours indirect.",
+            "Reviens au récit pour terminer."
+          ],
+          "checklist": [
+            "J’ai ouvert et fermé les guillemets une seule fois.",
+            "Je vais à la ligne à chaque changement de personnage.",
+            "Il y a un tiret devant chaque réplique, sauf la première.",
+            "J’ai trois verbes de parole différents.",
+            "Une phrase de paroles est au discours indirect."
+          ],
+          "solution": "Le portier buvait un café derrière la gare. Nour s’assit en face de lui.\n\n« Vous avez quitté votre poste, commença-t-elle.\n\n— J’avais faim, bougonna l’homme.\n\n— À minuit ?\n\n— La faim n’a pas d’heure.\n\n— Et la clé de la cave, elle avait faim, elle aussi ? »\n\nLe portier rougit. Il jura qu’il n’avait rien volé. Puis il posa lentement la clé sur la table.\n\n« Je voulais protéger quelqu’un, avoua-t-il.\n\n— Qui ?\n\n— Votre mère. »\n\nNour sentit le sol se dérober sous ses pieds."
+        }
+      ]
+    }
+  ]
+}

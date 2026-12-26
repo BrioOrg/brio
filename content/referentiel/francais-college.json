@@ -628,6 +628,710 @@
       "domaine": "grammaire-et-orthographe",
       "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
       "programme": "cycle3-2025"
+    },
+    {
+      "code": "c4.lec.oeuvre.interpreter-parcours",
+      "intitule": "Comprendre et interpréter le parcours d'un personnage",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.culture.mobiliser-mots",
+      "intitule": "S'approprier les mots importants de l'univers d'une œuvre",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.utiliser-outils-analyse",
+      "intitule": "Recourir à quelques outils d'analyse pertinents pour lire un texte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.exploiter-contexte",
+      "intitule": "Tirer parti du contexte de production d'une œuvre pour la comprendre et l'interpréter",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.justifier-point-de-vue",
+      "intitule": "Justifier son point de vue de lecteur",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.controler-comprehension",
+      "intitule": "Développer des stratégies de compréhension et contrôler sa compréhension",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.culture.relier-textes",
+      "intitule": "Mettre en relation un texte nouveau avec des textes déjà lus et se constituer des repères dans l'histoire littéraire",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.comparer-langages",
+      "intitule": "Comparer les langages d'une œuvre littéraire et d'une œuvre artistique",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.heros.comparer-figures",
+      "intitule": "Comparer des héroïnes et des héros de différentes époques, de l'épopée au roman moderne",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.heros.interroger-valeurs",
+      "intitule": "S'interroger sur les valeurs et les stéréotypes que porte une figure héroïque",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.voyage.interpreter-images",
+      "intitule": "Percevoir comment les mots et les images d'un poème font voyager",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.theatre.analyser-renversement",
+      "intitule": "Comprendre comment le théâtre renverse les relations entre dominants et dominés",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.theatre.analyser-comique",
+      "intitule": "Comprendre les ressorts et le sens du comique au théâtre",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.recits.interpreter-personnages",
+      "intitule": "Comprendre que les personnages d'un conte ou d'une fable incarnent des facettes de l'être humain",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.recits.degager-morale",
+      "intitule": "Dégager et interroger la morale d'un récit",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.raconter-decrire",
+      "intitule": "Écrire un texte narratif et descriptif",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.planifier",
+      "intitule": "Planifier un écrit",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.argumenter",
+      "intitule": "Écrire un texte à visée argumentative à partir de consignes simples",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reflechir.reperer-idee-principale",
+      "intitule": "Repérer l'idée principale d'un message",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reviser.retravailler-brouillon",
+      "intitule": "Utiliser le brouillon pour retravailler son texte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reviser.reviser-consignes",
+      "intitule": "Réviser un écrit en suivant des consignes et le faire évoluer",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reflechir.produire-ecrits-travail",
+      "intitule": "Produire des écrits de travail : listes, synthèses, brouillons",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.jouer-sonorites",
+      "intitule": "Jouer avec les mots comme matériau sonore",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.ajuster-registre",
+      "intitule": "Distinguer les registres de langue et les utiliser en s'ajustant au contexte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.nommer-formes",
+      "intitule": "Reconnaitre et nommer les relations de forme entre les mots",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.deduire-composition",
+      "intitule": "S'appuyer sur la composition d'un mot pour en déduire le sens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.formation.connaitre-affixes",
+      "intitule": "Connaitre le sens des préfixes et des suffixes les plus fréquents",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.comprendre-neologisme",
+      "intitule": "Comprendre le fonctionnement du néologisme de forme et de sens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.comprendre.deduire-sens",
+      "intitule": "Savoir déduire, vérifier ou rechercher le sens d'un mot",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.comprendre.utiliser-dictionnaire",
+      "intitule": "Maitriser l'usage du dictionnaire de langue",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.nommer-sens",
+      "intitule": "Reconnaitre et nommer les relations de sens entre les mots",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.exploiter-variations",
+      "intitule": "Utiliser les mots en exploitant les variations de sens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.formation.connaitre-etymologie",
+      "intitule": "Connaitre quelques éléments latins, grecs ou empruntés aux langues étrangères",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.orthographe.utiliser-etymologie",
+      "intitule": "Utiliser l'étymologie et la dérivation pour orthographier des mots de même radical",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.orthographe.appliquer-regularites",
+      "intitule": "S'appuyer sur les régularités orthographiques",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.identifier-types",
+      "intitule": "Identifier trois types de phrases et analyser leurs effets dans un texte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.identifier-formes",
+      "intitule": "Reconnaitre les formes de phrases exclamative et négative et leurs caractéristiques",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.employer-ponctuation",
+      "intitule": "Identifier et réinvestir le rôle des signes de ponctuation",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.analyser-groupes",
+      "intitule": "Analyser les constituants du groupe sujet, du groupe verbal et du groupe circonstanciel",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-fonctions",
+      "intitule": "Identifier sujet, COD, COI, attribut du sujet et compléments circonstanciels à l'aide de manipulations",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.classes.distinguer-determinants-pronoms",
+      "intitule": "Distinguer les déterminants et les pronoms",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.classes.identifier-pronoms",
+      "intitule": "Identifier les pronoms personnels, démonstratifs et indéfinis",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.classes.identifier-invariables",
+      "intitule": "Identifier les prépositions, les adverbes et les mots subordonnants",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.structurer-groupe-nominal",
+      "intitule": "Comprendre la structure du groupe nominal minimal et du groupe nominal étendu",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-groupe-nominal",
+      "intitule": "Maitriser les chaines d'accord du groupe nominal",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.distinguer-simple-complexe",
+      "intitule": "Distinguer phrase simple, phrase complexe et phrase non verbale",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.relier-propositions",
+      "intitule": "Identifier et employer les relations entre les propositions et leurs effets de sens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.classes.identifier-coordonnants",
+      "intitule": "Identifier les mots coordonnants et comprendre leurs rôles",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.caracteriser-attribut",
+      "intitule": "Identifier les caractéristiques de l'attribut du sujet et les verbes attributifs, y compris occasionnels",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-attribut",
+      "intitule": "Maitriser les chaines d'accord de l'attribut du sujet",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-sujet-verbe",
+      "intitule": "Maitriser les cas complexes de l'accord sujet-verbe",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-participe-etre",
+      "intitule": "Justifier l'accord du participe passé employé avec l'auxiliaire être",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-participe-avoir",
+      "intitule": "Justifier l'accord du participe passé employé avec l'auxiliaire avoir, en distinguant COD antéposé et COI",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.analyser-forme-verbale",
+      "intitule": "Repérer le radical et les terminaisons d'une forme verbale",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.former-temps-simples",
+      "intitule": "Comprendre la morphologie des temps simples",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.varier-radical",
+      "intitule": "Conjuguer les verbes réguliers et irréguliers en fonction de la variation de leur radical",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.former-temps-composes",
+      "intitule": "Comprendre la morphologie du passé composé et du plus-que-parfait",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.former-temps-anterieurs",
+      "intitule": "Conjuguer un verbe, par imitation, au passé antérieur et au futur antérieur",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.interpreter-valeurs",
+      "intitule": "Approfondir les valeurs temporelles et aspectuelles des temps simples et composés",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.employer-modes",
+      "intitule": "Approfondir la maitrise des modes indicatif et impératif",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.paroles.identifier-discours",
+      "intitule": "Identifier des paroles rapportées aux discours direct et indirect",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.paroles.inserer-discours-direct",
+      "intitule": "Insérer des paroles au discours direct dans un texte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.registres.distinguer-ecrit-oral",
+      "intitule": "Comprendre les différences entre grammaire de l'écrit et grammaire de l'oral",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.enchainer-phrases",
+      "intitule": "Organiser la progression d'un texte et assurer sa cohérence par l'enchainement des phrases",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
+      "programme": "cycle4-2026"
     }
   ]
 }

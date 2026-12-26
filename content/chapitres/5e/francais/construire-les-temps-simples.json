@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "id": "construire-les-temps-simples",
+  "title": "Construire les temps simples",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "découper un verbe : radical, marque de temps, marque de personne ;",
+            "former les temps simples en les comparant ;",
+            "prévoir les radicaux qui changent."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un verbe conjugué donne deux informations : **quand** (le temps) et **qui** (la personne)."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nous grimpions. » À quelle personne est ce verbe ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "2e personne du pluriel",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "1re personne du pluriel",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "1re personne du singulier",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sujet est « nous », et la terminaison finit par *-ons*."
+        }
+      ]
+    },
+    {
+      "id": "demonter-un-verbe",
+      "title": "Démonter un verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Prends « nous grimp**i**ons » et « nous grimp**er**ons ». Le début est le même, la fin aussi. C’est le milieu qui change le temps."
+        },
+        {
+          "id": "table-decouper",
+          "type": "table",
+          "headers": ["Forme", "Radical", "Marque de temps", "Marque de personne"],
+          "rows": [
+            ["nous grimpions", "grimp", "i", "ons"],
+            ["nous grimperons", "grimp", "er", "ons"],
+            ["nous grimperions", "grimp", "er + i", "ons"],
+            ["ils grimpaient", "grimp", "ai", "ent"]
+          ]
+        },
+        {
+          "id": "def-radical",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Radical et terminaison",
+          "text": "Le **radical** porte le sens du verbe. La **terminaison** réunit la **marque de temps** et la **marque de personne**."
+        },
+        {
+          "id": "tip-personnes",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des marques fidèles",
+          "text": "*-ons* : nous. *-ez* : vous. *-nt* : ils, elles. *-s* : souvent tu. Ces marques reviennent à presque tous les temps."
+        },
+        {
+          "id": "ex-radical",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le radical de « vous traversiez » ?",
+          "competencies": ["c4.gra.conjugaison.analyser-forme-verbale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "travers-",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "traversi-",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "tra-",
+              "correct": false
+            }
+          ],
+          "explanation": "On enlève la marque de temps *-i-* et la marque de personne *-ez*."
+        },
+        {
+          "id": "ex-marque-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « elles sauteront », qu’indique « -er- » ?",
+          "competencies": ["c4.gra.conjugaison.analyser-forme-verbale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la personne : elles",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le temps : le futur",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le sens du verbe",
+              "correct": false
+            }
+          ],
+          "explanation": "On retrouve l’infinitif *sauter* dans la forme : c’est la marque du futur. « -ont » indique la personne."
+        },
+        {
+          "id": "ex-decouper",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Découpe la forme « tu marchais ».",
+          "competencies": ["c4.gra.conjugaison.analyser-forme-verbale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Radical : {}. Marque de temps : {}. Marque de personne : {}.",
+          "bank": ["s", "march", "ai"],
+          "expected": ["march", "ai", "s"],
+          "explanation": "march + ai (imparfait) + s (tu)."
+        }
+      ]
+    },
+    {
+      "id": "former-les-temps",
+      "title": "Former les temps simples",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-temps",
+          "type": "table",
+          "headers": ["Temps", "Formation", "Exemple"],
+          "rows": [
+            [
+              "imparfait",
+              "radical de *nous* au présent + ais, ais, ait, ions, iez, aient",
+              "nous finissons → je finissais"
+            ],
+            [
+              "futur",
+              "infinitif (sans *e* final) + ai, as, a, ons, ez, ont",
+              "prendre → je prendrai"
+            ],
+            [
+              "conditionnel présent",
+              "radical du futur + terminaisons de l’imparfait",
+              "je prendr**ais**"
+            ],
+            [
+              "passé simple",
+              "quatre séries : a, i, u, in",
+              "il sauta, il finit, il courut, il vint"
+            ],
+            ["impératif présent", "comme le présent, sans sujet", "prends, prenons, prenez"]
+          ]
+        },
+        {
+          "id": "piege-futur-conditionnel",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« je » : -rai ou -rais ?",
+          "text": "Remplace *je* par *nous* : « je partirai » → « nous partir**ons** » (futur). « je partirais » → « nous partir**ions** » (conditionnel)."
+        },
+        {
+          "id": "piege-imperatif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *s* aux verbes en *-er*",
+          "text": "À l’impératif : « tu grimpes » → « **Grimpe** ! » Exception devant *y* et *en* : « Vas-y », « Manges-en »."
+        },
+        {
+          "id": "ex-imparfait",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.conjugaison.former-temps-simples"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Autrefois, les bergers (franchir) {} ce col à pied.",
+          "expected": [["franchissaient"]],
+          "explanation": "nous franchiss-ons → ils franchiss-aient."
+        },
+        {
+          "id": "ex-futur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur simple.",
+          "competencies": ["c4.gra.conjugaison.former-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Demain, nous (attendre) {} le lever du soleil.",
+          "expected": [["attendrons"]],
+          "explanation": "attendr(e) + ons. Le *e* final de l’infinitif disparait."
+        },
+        {
+          "id": "ex-conditionnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si j’avais une corde, je … » Quelle forme est au conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "descendrais",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "descendrai",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "descendais",
+              "correct": false
+            }
+          ],
+          "explanation": "Radical du futur *descendr-* + terminaison de l’imparfait *-ais*. « nous descendrions » le confirme."
+        },
+        {
+          "id": "ex-passe-simple",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": ["c4.gra.conjugaison.former-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Soudain, la guide (apercevoir) {} une lueur.\nLes marcheurs (s’arrêter) s’{}.",
+          "expected": [["aperçut"], ["arrêtèrent"]],
+          "explanation": "*apercevoir* suit la série en *u*, avec une cédille. Les verbes en *-er* font *-èrent* à la 3e personne du pluriel."
+        }
+      ]
+    },
+    {
+      "id": "radicaux-qui-changent",
+      "title": "Quand le radical change",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-change",
+          "type": "prose",
+          "text": "Certains verbes ont plusieurs radicaux. Le plus souvent, le changement s’**entend** : je **viens**, nous **venons**, ils **viennent**."
+        },
+        {
+          "id": "table-radicaux",
+          "type": "table",
+          "headers": ["Verbe", "Présent", "Futur"],
+          "rows": [
+            ["appeler", "j’app**ell**e, nous app**el**ons", "j’app**ell**erai"],
+            ["acheter", "j’ach**è**te, nous ach**e**tons", "j’ach**è**terai"],
+            ["nettoyer", "je netto**i**e, nous netto**y**ons", "je netto**i**erai"],
+            ["manger", "je mange, nous mang**e**ons", "je mangerai"],
+            ["lancer", "je lance, nous lan**ç**ons", "je lancerai"],
+            ["voir", "je **voi**s, nous **voy**ons", "je **verr**ai"],
+            ["aller", "je **vai**s, nous **all**ons", "j’**ir**ai"],
+            ["pouvoir", "je **peu**x, nous **pouv**ons", "je **pourr**ai"]
+          ]
+        },
+        {
+          "id": "tip-oreille",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Écouter pour écrire",
+          "text": "Devant *a* et *o*, le *g* garde son *e* (« nous mangeons ») et le *c* prend une cédille (« nous lançons ») pour garder le **même son**."
+        },
+        {
+          "id": "ex-manger",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les chèvres (ronger) {} l’écorce.",
+          "expected": [["rongeaient"]],
+          "explanation": "Devant *a*, on garde un *e* pour que le *g* se prononce comme dans *ronger*."
+        },
+        {
+          "id": "ex-voir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Demain, tu … la vallée. » (*voir*, futur) Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "voiras",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "vois",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "verras",
+              "correct": true
+            }
+          ],
+          "explanation": "Le radical du futur de *voir* est *verr-*."
+        },
+        {
+          "id": "ex-nettoyer",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle (nettoyer) {} ses chaussures, puis nous (nettoyer) {} les nôtres.",
+          "expected": [["nettoie"], ["nettoyons"]],
+          "explanation": "Devant un *e* muet, *y* devient *i*. Il reste devant *-ons*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-reconnaitre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le temps de chaque forme.",
+          "competencies": [
+            "c4.gra.conjugaison.analyser-forme-verbale",
+            "c4.gra.conjugaison.former-temps-simples"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "nous grimpions : {} ; nous grimperons : {} ; nous grimperions : {}.",
+          "bank": ["futur simple", "conditionnel présent", "imparfait"],
+          "expected": ["imparfait", "futur simple", "conditionnel présent"],
+          "explanation": "*-i-* : imparfait. *-er-* : futur. Les deux ensemble : conditionnel."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel verbe n’est **pas** au même temps que les autres ?",
+          "competencies": ["c4.gra.conjugaison.analyser-forme-verbale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous partions",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "nous partirons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "nous courrons",
+              "correct": false
+            }
+          ],
+          "explanation": "« partirons » et « courrons » sont au futur, avec un *r* avant *-ons*. « partions » est à l’imparfait."
+        },
+        {
+          "id": "ex-imperatif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en ordre, à l’impératif.",
+          "competencies": ["c4.gra.conjugaison.former-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu regardes la carte.",
+          "expected": ["Regarde la carte."],
+          "explanation": "On supprime « Tu » et le *s* : *regarder* est un verbe en *-er*."
+        },
+        {
+          "id": "ex-irreguliers",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur simple.",
+          "competencies": ["c4.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous (aller) {} au refuge et tu (pouvoir) {} dormir.",
+          "expected": [["irons"], ["pourras"]],
+          "explanation": "Radicaux du futur : *ir-* et *pourr-*, avec deux *r*."
+        },
+        {
+          "id": "ex-passe-simple-trois",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": [
+            "c4.gra.conjugaison.former-temps-simples",
+            "c4.gra.conjugaison.varier-radical"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Le guide (venir) {} à notre rencontre et nous (tendre) {} une gourde.",
+          "expected": [["vint"], ["tendit"]],
+          "explanation": "*venir* : série en *in*. *tendre* : série en *i*. Le sujet de « tendit » est « Le guide » : « nous » est un complément."
+        },
+        {
+          "id": "ex-lancer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle forme est bien écrite ?",
+          "competencies": ["c4.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous avancons",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "nous avanceons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "nous avançons",
+              "correct": true
+            }
+          ],
+          "explanation": "Devant *o*, le *c* prend une cédille pour garder le son [s]."
+        },
+        {
+          "id": "ex-col",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris la même phrase de randonnée à quatre temps simples, avec « nous » : présent, imparfait, futur, conditionnel. Entoure la marque de temps quand il y en a une, et souligne la marque de personne.",
+          "competencies": ["c4.gra.conjugaison.analyser-forme-verbale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : nous **longeons** le torrent ; nous **longions** ; nous **longerons** ; nous **longerions**.\nMarques de temps : aucune au présent, *-i-* à l’imparfait, *-er-* au futur, *-er-* et *-i-* au conditionnel. Marque de personne : toujours *-ons*. As-tu gardé le *e* de « longeons » ?"
+        }
+      ]
+    }
+  ]
+}

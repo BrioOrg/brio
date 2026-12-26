@@ -19,6 +19,15 @@ the entry. `check-competencies.mjs` enforces the invariant: for any given niveau
 all non-deprecated entries must share one `programme` value. This prevents content
 from accidentally mixing entries from two programme generations.
 
+## Current state (francais-college.json)
+
+| Set | `programme` |
+|---|---|
+| 6e (Arrêté du 10 avril 2025) | `cycle3-2025` |
+| 5e (Arrêté du 18 février 2026, annexe 1), 64 entries | `cycle4-2026` |
+
+Skills Brio cannot practise or correct (speaking, reading aloud, reciting) get no code (ADR 0058).
+
 ## Current state (mathematiques-college.json)
 
 | Set | Count | `programme` |

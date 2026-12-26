@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "id": "devenir-heros",
+  "title": "Devenir héroïne ou héros",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 48,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Héros, héroïne : de qui parle-t-on ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comparer des héros d’époques très différentes ;",
+            "suivre le parcours d’un personnage et comprendre ses choix ;",
+            "te demander quelles valeurs, et quels clichés, un héros transporte."
+          ]
+        },
+        {
+          "id": "p-mots",
+          "type": "prose",
+          "text": "En grec ancien, un *héros* était un guerrier illustre, parfois à moitié divin. Aujourd’hui, le mot a deux sens : une personne d’un courage admirable, ou simplement le **personnage principal** d’une histoire. Celui-ci peut être peureux, ou ridicule."
+        },
+        {
+          "id": "table-mots",
+          "type": "table",
+          "headers": ["Mot", "Sens"],
+          "rows": [
+            ["une épopée", "un long récit, souvent en vers, qui célèbre les exploits d’un héros"],
+            ["un exploit", "une action extraordinaire"],
+            [
+              "une valeur",
+              "ce qu’une société trouve important : l’honneur, la liberté, la famille…"
+            ],
+            ["un stéréotype", "une idée toute faite sur un groupe de personnes"],
+            [
+              "un antihéros",
+              "un personnage principal qui n’a pas les qualités attendues d’un héros"
+            ]
+          ]
+        },
+        {
+          "id": "ex-mots-heros",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un personnage principal maladroit, qui a peur de tout, est…",
+          "competencies": ["c4.lec.culture.mobiliser-mots"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une épopée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un antihéros",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un stéréotype",
+              "correct": false
+            }
+          ],
+          "explanation": "Il tient le premier rôle sans avoir les qualités du héros."
+        },
+        {
+          "id": "ex-stereotype",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les filles ont peur, les garçons se battent. » Comment nommer une telle idée ?",
+          "competencies": ["c4.lec.culture.mobiliser-mots"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un stéréotype",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un exploit",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une épopée",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une idée toute faite sur un groupe. Les textes de ce chapitre vont la bousculer."
+        }
+      ]
+    },
+    {
+      "id": "hector",
+      "title": "Hector : le courage a un prix",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-hector",
+          "type": "prose",
+          "text": "La ville de Troie est assiégée par les Grecs, que le poète appelle les Akhaiens. Hector, le meilleur guerrier troyen, rentre un moment dans la ville. Sa femme Andromaque l’attend, avec leur bébé. Le traducteur a gardé les noms proches du grec : *Hektôr*, *Troiè*."
+        },
+        {
+          "id": "texte-hector",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Hector et Andromaque",
+          "author": "Homère",
+          "work": "Iliade, chant VI",
+          "date": "VIIIe siècle av. J.-C.",
+          "edition": "Traduction de Leconte de Lisle, XIXe siècle",
+          "passages": [
+            {
+              "text": "— Malheureux, ton courage te perdra ; et tu n’as pitié ni de ton fils enfant, ni de moi, misérable, qui serai bientôt ta veuve, car les Akhaiens te tueront en se ruant tous contre toi. Il vaudrait mieux pour moi, après t’avoir perdu, subir la sépulture, car rien ne me consolera quand tu auras accompli ta destinée, et il ne me restera que mes douleurs."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Et le grand Hektôr au casque mouvant lui répondit :"
+            },
+            {
+              "text": "— Certes, femme, ces inquiétudes me possèdent aussi, mais je redouterais cruellement les Troiens et les Troiennes aux longs péplos traînants, si, comme un lâche, je fuyais le combat. Et mon cœur ne me pousse point à fuir, car j’ai appris à être toujours audacieux et à combattre, parmi les premiers, pour la gloire de mon père et pour la mienne."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Ayant ainsi parlé, l’illustre Hektôr tendit les mains vers son fils, mais l’enfant se rejeta en arrière dans le sein de la nourrice à la belle ceinture, épouvanté à l’aspect de son père bien-aimé, et de l’airain et de la queue de cheval qui s’agitait terriblement sur le cône du casque. Et le père bien-aimé sourit et la mère vénérable aussi. Et l’illustre Hektôr ôta son casque et le déposa resplendissant sur la terre. Et il baisa son fils bien-aimé, et, le berçant dans ses bras, il supplia Zeus et les autres dieux :"
+            },
+            {
+              "text": "— Zeus, et vous, dieux, faites que mon fils s’illustre comme moi parmi les Troiens, qu’il soit plein de force et qu’il règne puissamment dans Troiè ! Qu’on dise un jour, le voyant revenir du combat : Celui-ci est plus brave que son père ! Qu’ayant tué le guerrier ennemi, il rapporte de sanglantes dépouilles, et que le cœur de sa mère en soit réjoui !"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "sépulture",
+              "definition": "tombeau"
+            },
+            {
+              "term": "airain",
+              "definition": "bronze"
+            },
+            {
+              "term": "dépouilles",
+              "definition": "armes prises à un ennemi vaincu"
+            },
+            {
+              "term": "péplos",
+              "definition": "grande robe de la Grèce antique"
+            }
+          ]
+        },
+        {
+          "id": "ex-demande",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que craint Andromaque ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "qu’Hector quitte Troie avec les Grecs",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "que son fils devienne guerrier",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "qu’Hector meure au combat",
+              "correct": true
+            }
+          ],
+          "explanation": "« ton courage te perdra », « serai bientôt ta veuve ».",
+          "about": {
+            "extract": "texte-hector",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-pourquoi-combattre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Hector refuse-t-il de rester à l’abri ?",
+          "competencies": ["c4.cul.heros.interroger-valeurs", "c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour l’honneur : il aurait honte de passer pour un lâche",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce qu’il est sûr de gagner",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce qu’il n’aime pas sa famille",
+              "correct": false
+            }
+          ],
+          "explanation": "« je redouterais cruellement les Troiens […] si, comme un lâche, je fuyais le combat ». Il combat aussi « pour la gloire de [s]on père ».",
+          "about": {
+            "extract": "texte-hector",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-casque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Hector ôte-t-il son casque ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce qu’il renonce au combat",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce qu’il est trop lourd",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce qu’il effraie son fils",
+              "correct": true
+            }
+          ],
+          "explanation": "L’enfant est « épouvanté ». En posant son casque, le guerrier redevient un père.",
+          "about": {
+            "extract": "texte-hector",
+            "from": 6,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-mot-fils",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Hector rêve que son fils rapporte quelque chose du combat. Quel nom le dit, dans le dernier paragraphe ?",
+          "competencies": ["c4.lec.culture.mobiliser-mots"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "dépouilles",
+            "dépouille",
+            "les dépouilles",
+            "des dépouilles",
+            "de sanglantes dépouilles",
+            "sanglantes dépouilles"
+          ],
+          "explanation": "« de sanglantes dépouilles » : ce mot appartient au vocabulaire de la guerre dans l’épopée.",
+          "about": {
+            "extract": "texte-hector",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "def-epique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le héros épique",
+          "text": "Le héros d’**épopée** défend tout un peuple. Il est fort, noble, et il connait son destin. Mais Homère montre aussi ce que l’exploit **coute** : une femme bientôt veuve, un enfant bientôt orphelin."
+        }
+      ]
+    },
+    {
+      "id": "don-quichotte",
+      "title": "Don Quichotte : le héros qui rêve",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-quichotte",
+          "type": "prose",
+          "text": "Plus de deux mille ans plus tard, en Espagne. Un vieil homme a trop lu de romans de chevalerie. Il se croit chevalier, prend un nom, un vieux cheval, et un paysan, Sancho, comme écuyer."
+        },
+        {
+          "id": "texte-quichotte",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Les moulins à vent",
+          "author": "Miguel de Cervantès",
+          "work": "L’Ingénieux Hidalgo Don Quichotte de la Manche, tome I",
+          "date": "1605",
+          "edition": "Traduction de Louis Viardot, XIXe siècle",
+          "passages": [
+            {
+              "text": "En ce moment ils découvrirent trente ou quarante moulins à vent qu’il y a dans cette plaine, et, dès que don Quichotte les vit, il dit à son écuyer :"
+            },
+            {
+              "text": "« La fortune conduit nos affaires mieux que ne pourrait y réussir notre désir même. Regarde, ami Sancho ; voilà devant nous au moins trente démesurés géants, auxquels je pense livrer bataille et ôter la vie à tous tant qu’ils sont. Avec leurs dépouilles, nous commencerons à nous enrichir ; car c’est prise de bonne guerre, et c’est grandement servir Dieu que de faire disparaître si mauvaise engeance de la face de la terre."
+            },
+            {
+              "text": "— Quels géants ? demanda Sancho Panza."
+            },
+            {
+              "text": "— Ceux que tu vois là-bas, lui répondit son maître, avec leurs grands bras, car il y en a qui les ont de presque deux lieues de long."
+            },
+            {
+              "text": "— Prenez donc garde, répliqua Sancho ; ce que nous voyons là-bas ne sont pas des géants, mais des moulins à vent, et ce qui paraît leurs bras, ce sont leurs ailes, qui, tournées par le vent, font tourner à leur tour la meule du moulin. »"
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "En disant ces mots, il se recommande du profond de son cœur à sa dame Dulcinée, la priant de le secourir en un tel péril ; puis, bien couvert de son écu, et la lance en arrêt, il se précipite, au plus grand galop de Rossinante, contre le premier moulin qui se trouvait devant lui ; mais, au moment où il perçait l’aile d’un grand coup de lance, le vent la chasse avec tant de furie qu’elle met la lance en pièces, et qu’elle emporte après elle le cheval et le chevalier, qui s’en alla rouler sur la poussière en fort mauvais état."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "écuyer",
+              "definition": "celui qui accompagne et sert un chevalier"
+            },
+            {
+              "term": "engeance",
+              "definition": "race méprisable"
+            },
+            {
+              "term": "lieues",
+              "definition": "une lieue fait environ quatre kilomètres"
+            },
+            {
+              "term": "écu",
+              "definition": "bouclier"
+            },
+            {
+              "term": "furie",
+              "definition": "violence"
+            }
+          ]
+        },
+        {
+          "id": "ex-voir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que voit vraiment Sancho ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des géants",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des moulins à vent",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un nuage de poussière",
+              "correct": false
+            }
+          ],
+          "explanation": "« ce que nous voyons là-bas ne sont pas des géants, mais des moulins à vent ».",
+          "about": {
+            "extract": "texte-quichotte",
+            "from": 5,
+            "to": 5
+          }
+        },
+        {
+          "id": "ex-parodie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la fin de la scène fait-elle rire ?",
+          "competencies": ["c4.cul.heros.comparer-figures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sancho gagne le combat à la place de son maitre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les géants s’enfuient devant don Quichotte.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un combat raconté comme un exploit finit par une chute.",
+              "correct": true
+            }
+          ],
+          "explanation": "Lance, écu, grand galop : tout est là pour un exploit. Et le chevalier « s’en alla rouler sur la poussière ».",
+          "about": {
+            "extract": "texte-quichotte",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-comparer-hector",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’Hector et don Quichotte ont en commun ?",
+          "competencies": ["c4.cul.heros.comparer-figures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous deux défendent leur ville assiégée.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tous deux affrontent le danger au nom d’un idéal.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Tous deux connaissent le vrai danger.",
+              "correct": false
+            }
+          ],
+          "explanation": "Hector combat pour l’honneur et pour Troie, don Quichotte pour un rêve de chevalerie. Mais lui seul se trompe d’ennemi."
+        },
+        {
+          "id": "piege-moquer",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ridicule, mais pas seulement",
+          "text": "On rit de don Quichotte. Pourtant, il veut **supprimer le mal** et il n’a pas peur. Aujourd’hui, on dit « se battre contre des moulins à vent » : lutter contre un ennemi qui n’existe pas."
+        }
+      ]
+    },
+    {
+      "id": "catalina",
+      "title": "Catalina : choisir sa vie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-catalina",
+          "type": "prose",
+          "text": "Espagne, 1600. Catalina de Erauso a quinze ans. Sa famille l’a placée dans un couvent quand elle était toute petite. Le titre du livre joue sur ses deux vies : *nonne* veut dire religieuse, et *alferez*, en espagnol, officier. Une nuit, elle prend les clés et ouvre les portes, l’une après l’autre. Ce récit est présenté comme celui de sa propre vie : c’est elle qui dit « je »."
+        },
+        {
+          "id": "texte-catalina",
+          "type": "extract",
+          "layout": "prose",
+          "title": "L’évasion",
+          "author": "Catalina de Erauso",
+          "work": "La Nonne Alferez",
+          "date": "début du XVIIe siècle",
+          "edition": "Traduction de José-Maria de Heredia, Paris, Alphonse Lemerre, 1894",
+          "passages": [
+            {
+              "text": "A la dernière qui était celle de dehors, j’ôtai mon scapulaire et me lançai dans la rue, sans l’avoir jamais vue ni savoir de quel côté tirer ni où aller. Je pris à l’aventure et m’en vins donner en une châtaigneraie qui est hors la ville, derrière et tout contre le couvent. Je m’y cachai et y demeurai trois jours, m’accommodant et coupant de quoi me vêtir. Je taillai et me fis dans une basquine de drap bleu que j’avais, des chausses, et d’un cotillon vert de tiretaine que je portais dessous, un pourpoint et des guêtres."
+            },
+            {
+              "text": "Ne sachant que faire de mon habit, je le laissai là. Je me coupai les cheveux et les jetai. La troisième nuit, je partis et, poussant à l’aventure à travers routes et villages, afin de gagner au large, je vins aboutir à Vitoria, à une vingtaine de lieues de San Sebastian, à pied et très lasse, sans avoir rien mangé que les herbes que je trouvais le long du chemin."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "scapulaire",
+              "definition": "partie de l’habit des religieuses, posée sur les épaules"
+            },
+            {
+              "term": "basquine",
+              "definition": "jupe espagnole"
+            },
+            {
+              "term": "chausses",
+              "definition": "sorte de culotte"
+            },
+            {
+              "term": "cotillon",
+              "definition": "jupon"
+            },
+            {
+              "term": "pourpoint",
+              "definition": "veste courte d’homme"
+            },
+            {
+              "term": "tiretaine",
+              "definition": "tissu épais de laine"
+            },
+            {
+              "term": "guêtres",
+              "definition": "jambières"
+            },
+            {
+              "term": "gagner au large",
+              "definition": "s’enfuir loin"
+            },
+            {
+              "term": "lieues",
+              "definition": "mesure de distance : une lieue fait environ quatre kilomètres"
+            }
+          ]
+        },
+        {
+          "id": "ex-transforme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait Catalina de sa jupe ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle y taille des vêtements d’homme.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle la vend pour acheter à manger.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle la laisse au couvent.",
+              "correct": false
+            }
+          ],
+          "explanation": "« des chausses », « un pourpoint » : elle change d’apparence, et de vie.",
+          "about": {
+            "extract": "texte-catalina",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-valeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle valeur guide Catalina ?",
+          "competencies": ["c4.cul.heros.interroger-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’obéissance",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la liberté",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la richesse",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle quitte la vie qu’on a choisie pour elle, sans savoir où aller.",
+          "about": {
+            "extract": "texte-catalina",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-stereotype-catalina",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel stéréotype de son époque Catalina renverse-t-elle ?",
+          "competencies": ["c4.cul.heros.interroger-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« L’aventure est réservée aux hommes. »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« Les voyageurs sont toujours riches. »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Les couvents sont tous à la campagne. »",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle marche seule, loin, dans la peur et la faim, comme les aventuriers des romans."
+        },
+        {
+          "id": "ex-comparer-trois",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel héros, quelle héroïne ?",
+          "competencies": ["c4.cul.heros.comparer-figures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Se bat pour sa ville : {}. Se bat contre un ennemi imaginaire : {}. Se bat pour choisir sa vie : {}.",
+          "bank": ["Catalina", "Hector", "don Quichotte"],
+          "expected": ["Hector", "don Quichotte", "Catalina"],
+          "explanation": "Trois combats, trois époques. Le mot *héros* ne veut pas dire la même chose à chaque fois."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-parcours",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle étape marque le **tournant** du parcours de Catalina ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-parcours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la rencontre avec un docteur à Vitoria",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le repas d’herbes en chemin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’ouverture de la dernière porte, vers la rue",
+              "correct": true
+            }
+          ],
+          "explanation": "Avant, elle obéit ; après, elle décide. Elle se lance dans la rue « sans l’avoir jamais vue ».",
+          "about": {
+            "extract": "texte-catalina",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-evolution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment la figure du héros change-t-elle d’Homère à Cervantès ?",
+          "competencies": ["c4.cul.heros.comparer-figures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le héros admirable peut devenir un personnage dont on rit.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le héros devient toujours un roi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le héros n’affronte plus aucun danger.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cervantès imite les récits héroïques pour s’en amuser : c’est une **parodie**."
+        },
+        {
+          "id": "ex-valeur-discutable",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Hector souhaite que son fils rapporte « de sanglantes dépouilles ». Que nous apprend ce vœu ?",
+          "competencies": ["c4.cul.heros.interroger-valeurs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hector ne connait pas bien son fils.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Troie est une ville riche.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans cette société, la gloire vient de la guerre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les valeurs d’un héros sont celles de son époque. On peut l’admirer et discuter son idéal.",
+          "about": {
+            "extract": "texte-hector",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-vocabulaire",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le mot juste.",
+          "competencies": ["c4.lec.culture.mobiliser-mots"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Iliade est une {}. Tuer un monstre est un {}. Pour Hector, l’honneur est une {}.",
+          "bank": ["valeur", "épopée", "exploit"],
+          "expected": ["épopée", "exploit", "valeur"],
+          "explanation": "Trois mots pour parler des héros."
+        },
+        {
+          "id": "ex-heros",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Qui mérite aujourd’hui le nom de héros ou d’héroïne ? Présente une personne, réelle ou inventée, en vingt lignes.",
+          "competencies": ["c4.cul.heros.interroger-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Raconte **un** moment où elle fait un choix difficile.",
+            "Dis quelle valeur guide ce choix.",
+            "Compare-la à Hector, à don Quichotte ou à Catalina.",
+            "Termine en expliquant pourquoi ce mot lui convient."
+          ],
+          "checklist": [
+            "On voit la personne agir.",
+            "Une valeur est nommée.",
+            "Il y a une comparaison avec un texte du chapitre.",
+            "J’évite les stéréotypes.",
+            "J’ai utilisé au moins trois mots du chapitre."
+          ],
+          "solution": "Ma voisine Salimata conduit le premier bus du matin. En février, la route a disparu sous l’eau. Elle aurait pu rentrer au dépôt. Mais une femme, dans le bus, devait être soignée à l’hôpital. Salimata a cherché un autre chemin, lentement, phares allumés, en parlant tout bas pour rassurer les passagers.\n\nPersonne n’a écrit d’épopée sur elle. Pourtant, comme Hector, elle a pensé aux autres avant de penser à elle. Mais Hector voulait la gloire ; Salimata n’en a parlé à personne. Sa valeur, c’est l’entraide.\n\nOn dit souvent que les héros sont forts et célèbres. C’est un stéréotype. Ma voisine est petite, fatiguée, et ses passagers ne connaissent pas son nom. Son exploit tient en vingt minutes. Je l’appelle quand même une héroïne."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "groupe-nominal-etendu",
+  "title": "Le groupe nominal étendu",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le nom noyau d’un groupe nominal ;",
+            "reconnaitre ce qui enrichit ce nom ;",
+            "accorder tout le groupe sans rien oublier."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un adjectif **épithète** est collé au nom : une ruelle **sombre**. Un **complément du nom** est relié au nom par une préposition : la ruelle **du marché**."
+        },
+        {
+          "id": "ex-rappel-adj",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’adjectif épithète.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Une vieille horloge sonne sur la place.",
+          "expected": [1],
+          "explanation": "« vieille » qualifie « horloge » et se place juste à côté."
+        }
+      ]
+    },
+    {
+      "id": "minimal-ou-etendu",
+      "title": "Minimal ou étendu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Regarde grandir ce groupe : « une horloge » → « une **vieille** horloge » → « une vieille horloge **de bois** » → « une vieille horloge de bois **qui retarde** »."
+        },
+        {
+          "id": "def-gn",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le groupe nominal",
+          "text": "Le groupe nominal **minimal** réunit un déterminant et un nom : c’est le strict nécessaire. Le groupe nominal **étendu** ajoute des **expansions**. Le nom principal s’appelle le **noyau**."
+        },
+        {
+          "id": "table-expansions",
+          "type": "table",
+          "headers": ["Expansion", "Exemple", "Repère"],
+          "rows": [
+            ["adjectif épithète", "une horloge **ancienne**", "collé au nom, sans verbe"],
+            [
+              "complément du nom",
+              "une horloge **de bois**",
+              "après une préposition : de, à, en, sans"
+            ],
+            [
+              "proposition relative",
+              "une horloge **qui retarde**",
+              "commence par *qui*, *que*, *dont*, *où*, *lequel*…, avec un verbe"
+            ]
+          ]
+        },
+        {
+          "id": "tip-noyau",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trouver le noyau",
+          "text": "Supprime tout ce qui peut l’être : « les petites clés dorées du coffre » → « les **clés** ». Le noyau, c’est ce qui reste avec le déterminant."
+        },
+        {
+          "id": "ex-noyau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le noyau de « la porte grinçante du vieux grenier » ?",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "grenier",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "grinçante",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "porte",
+              "correct": true
+            }
+          ],
+          "explanation": "On réduit à « la porte ». « grenier » est dans le complément du nom : il précise de quelle porte on parle."
+        },
+        {
+          "id": "ex-minimal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe nominal est minimal ?",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "cette lanterne rouge",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "cette lanterne",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "cette lanterne de papier",
+              "correct": false
+            }
+          ],
+          "explanation": "Un déterminant et un nom, rien de plus. « rouge » et « de papier » sont des expansions."
+        },
+        {
+          "id": "ex-cdn",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « un manteau à capuche », qu’est-ce que « à capuche » ?",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un adjectif épithète",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une proposition relative",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un complément du nom",
+              "correct": true
+            }
+          ],
+          "explanation": "La préposition « à » le relie au nom « manteau », et il ne contient pas de verbe."
+        },
+        {
+          "id": "ex-expansions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque expansion.",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "une rue pavée : {} ; une rue sans issue : {} ; une rue qui descend : {}.",
+          "bank": ["complément du nom", "proposition relative", "adjectif épithète"],
+          "expected": ["adjectif épithète", "complément du nom", "proposition relative"],
+          "explanation": "« pavée » est collé au nom, « sans issue » a une préposition, « qui descend » contient un verbe."
+        }
+      ]
+    },
+    {
+      "id": "reperer-dans-la-phrase",
+      "title": "Le repérer dans la phrase",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-reperer",
+          "type": "prose",
+          "text": "Un groupe nominal étendu fait **bloc** : on peut remplacer tout le groupe par un seul pronom."
+        },
+        {
+          "id": "phrase-bloc",
+          "type": "sentence",
+          "text": "[L’horloger] [répare] [la petite montre en argent de Nadia].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "« Il **la** répare » : le pronom remplace tout le groupe."
+        },
+        {
+          "id": "piege-coupe",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne coupe pas le groupe trop tôt",
+          "text": "Dans « Il cherche la clé **du coffre** », le COD est « la clé du coffre », pas seulement « la clé »."
+        },
+        {
+          "id": "ex-groupe-entier",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les cinq mots du groupe nominal étendu dont le noyau est « échelle ».",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le ramoneur installe une longue échelle de bois contre la façade.",
+          "expected": [3, 4, 5, 6, 7],
+          "explanation": "« Il **l’**installe contre la façade » : le pronom remplace « une longue échelle de bois »."
+        },
+        {
+          "id": "ex-remplacer-groupe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nadia admire les vitraux colorés de la chapelle. » Que remplace « les » dans « Nadia les admire » ?",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les vitraux",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les vitraux colorés de la chapelle",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la chapelle",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pronom remplace tout le groupe : « de la chapelle » dépend du nom « vitraux »."
+        }
+      ]
+    },
+    {
+      "id": "chaine-d-accord",
+      "title": "La chaine d’accord",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-chaine",
+          "type": "prose",
+          "text": "Le noyau donne son **genre** et son **nombre** au déterminant et aux adjectifs. C’est une chaine : si un maillon manque, l’accord est faux."
+        },
+        {
+          "id": "table-chaine",
+          "type": "table",
+          "headers": ["Déterminant", "Adjectif", "Noyau", "Adjectif"],
+          "rows": [
+            ["un", "petit", "carreau", "cassé"],
+            ["des", "petits", "carreaux", "cassés"],
+            ["une", "petite", "vitre", "cassée"],
+            ["des", "petites", "vitres", "cassées"]
+          ]
+        },
+        {
+          "id": "piege-cdn-accord",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le complément du nom ne commande pas",
+          "text": "« des **boites** de carton **vides** » : ce sont les boites qui sont vides. « une boite de **chocolats noirs** » : ce sont les chocolats qui sont noirs. Demande-toi : **qu’est-ce qui est… ?**"
+        },
+        {
+          "id": "tip-deux-noms",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un adjectif pour deux noms",
+          "text": "L’adjectif se met au pluriel. Si l’un des noms est masculin, il se met au masculin pluriel : « un toit et une cour **voisins** »."
+        },
+        {
+          "id": "ex-accord-simple",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde les adjectifs entre parenthèses.",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "des ruelles (étroit) {} et des toits (gris) {}",
+          "expected": [["étroites"], ["gris"]],
+          "explanation": "« ruelles » est féminin pluriel. « gris » se termine déjà par *s* : il ne change pas au masculin pluriel."
+        },
+        {
+          "id": "ex-accord-cdn",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif avec le nom qu’il qualifie.",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle ouvre les portes du palais, (lourd) {} et grinçantes.",
+          "expected": [["lourdes"]],
+          "explanation": "Ce sont les **portes** qui sont lourdes : « grinçantes » le confirme."
+        },
+        {
+          "id": "ex-qui-est-rond",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« une boite de biscuits … » Quelle orthographe veut dire que les biscuits sont ronds ?",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une boite de biscuits ronds",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une boite de biscuits ronde",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une boite de biscuits rondes",
+              "correct": false
+            }
+          ],
+          "explanation": "« ronds » s’accorde avec « biscuits », masculin pluriel. « ronde » dirait que la boite est ronde."
+        },
+        {
+          "id": "ex-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le groupe nominal au pluriel.",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "un ancien tableau effacé",
+          "expected": ["des anciens tableaux effacés", "d’anciens tableaux effacés"],
+          "explanation": "Tous les maillons changent : « anciens », « tableaux » (avec *x*) et « effacés ». Devant un adjectif, « d’anciens » est plus soigné."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-noyau-long",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom noyau du groupe nominal.",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "les longs couloirs sombres du château abandonné",
+          "expected": [2],
+          "explanation": "On réduit à « les couloirs ». « château » appartient au complément du nom."
+        },
+        {
+          "id": "ex-deux-noms",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif avec les deux noms.",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "une lampe et un tapis (persan) {}",
+          "expected": [["persans"]],
+          "explanation": "Deux noms, dont un masculin : l’adjectif se met au masculin pluriel."
+        },
+        {
+          "id": "ex-ambigu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« la fille du roi blessée » : qui est blessé ?",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le roi",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la fille",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "les deux",
+              "correct": false
+            }
+          ],
+          "explanation": "« blessée » est au féminin singulier : il s’accorde avec « fille ». Pour le roi, on écrirait « blessé »."
+        },
+        {
+          "id": "ex-enrichir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe contient **deux** expansions du nom « jardin » ?",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un jardin secret derrière lequel coule une rivière",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un jardin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un jardin d’hiver",
+              "correct": false
+            }
+          ],
+          "explanation": "« secret » est une épithète et « derrière lequel coule une rivière » une proposition relative. « d’hiver » est la seule expansion du dernier groupe."
+        },
+        {
+          "id": "ex-feminin",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « un marchand » par « une marchande » et accorde.",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "un marchand matinal et discret",
+          "expected": ["une marchande matinale et discrète"],
+          "explanation": "Le déterminant et les deux adjectifs suivent le noyau : « matinale », « discrète » avec un accent grave."
+        },
+        {
+          "id": "ex-chaine-longue",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde les adjectifs avec « lettres ».",
+          "competencies": ["c4.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les (premier) {} lettres de ma tante sont restées fermées.",
+          "expected": [["premières"]],
+          "explanation": "« lettres » est féminin pluriel : « premières », avec un accent grave."
+        },
+        {
+          "id": "ex-objet",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Choisis un objet qui t’est cher. Décris-le dans un groupe nominal étendu qui contient une épithète, un complément du nom et une proposition relative. Encadre le noyau.",
+          "competencies": ["c4.gra.constituants.structurer-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : « le petit **carnet** de cuir que ma grand-mère m’a offert ». Noyau : *carnet*. Épithète : *petit*. Complément du nom : *de cuir*. Proposition relative : *que ma grand-mère m’a offert*.\nVérifie les accords : que qualifie chaque adjectif ?"
+        }
+      ]
+    }
+  ]
+}

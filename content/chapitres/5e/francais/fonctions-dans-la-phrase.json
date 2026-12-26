@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "fonctions-dans-la-phrase",
+  "title": "Les fonctions dans la phrase",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 38,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "découper une phrase en groupes ;",
+            "nommer la fonction de chaque groupe ;",
+            "prouver ta réponse avec une manipulation."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "La **nature** (ou classe) d’un mot se lit dans le dictionnaire : nom, verbe, adjectif… La **fonction** d’un groupe dépend de la phrase : sujet, COD, attribut…"
+        },
+        {
+          "id": "ex-nature-fonction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le potier façonne un vase. » Lequel de ces mots nomme une **fonction** ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "nom commun",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "déterminant",
+              "correct": false
+            }
+          ],
+          "explanation": "« un vase » a la fonction de COD. « nom commun » et « déterminant » disent la nature des mots."
+        }
+      ]
+    },
+    {
+      "id": "trois-grands-groupes",
+      "title": "Trois grands groupes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-decouper",
+          "type": "prose",
+          "text": "Une phrase se découpe d’abord en **grands morceaux** : de qui on parle, ce qu’on en dit, et dans quelles circonstances."
+        },
+        {
+          "id": "phrase-groupes",
+          "type": "sentence",
+          "text": "[Chaque matin], [le potier du village] [allume] [son four].",
+          "groups": ["adverbial", "subject", "verb", "direct-object"],
+          "caption": "« Chaque matin » se déplace et se supprime. Le sujet et « allume son four » sont indispensables."
+        },
+        {
+          "id": "def-groupes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sujet, verbal, circonstanciel",
+          "text": "Le **groupe sujet** commande l’accord du verbe. Le **groupe verbal** contient le verbe et ses compléments : on ne peut pas les supprimer sans abimer la phrase ou changer son sens. Le **groupe circonstanciel** se supprime et se déplace le plus souvent."
+        },
+        {
+          "id": "tip-sujet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Encadrer le sujet",
+          "text": "Encadre le groupe par « C’est… qui » : « **C’est** le potier du village **qui** allume son four. » Tu obtiens tout le groupe sujet, pas seulement un nom."
+        },
+        {
+          "id": "ex-groupe-sujet",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe sujet (quatre mots).",
+          "competencies": ["c4.gra.constituants.analyser-groupes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ce matin, la jeune apprentie rousse prépare la terre.",
+          "expected": [2, 3, 4, 5],
+          "explanation": "« C’est **la jeune apprentie rousse** qui prépare la terre. » « Ce matin » se déplace : c’est un groupe circonstanciel."
+        },
+        {
+          "id": "ex-groupe-verbal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pendant l’hiver, l’apprentie décore des assiettes. » Quel est le groupe verbal ?",
+          "competencies": ["c4.gra.constituants.analyser-groupes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pendant l’hiver",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "décore des assiettes",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "l’apprentie décore",
+              "correct": false
+            }
+          ],
+          "explanation": "Le groupe verbal réunit le verbe et son complément. « Pendant l’hiver » est circonstanciel et « l’apprentie » est le sujet."
+        },
+        {
+          "id": "ex-supprimer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe peut-on supprimer dans « Le potier range ses outils dans l’atelier » sans abimer la phrase ?",
+          "competencies": ["c4.gra.constituants.analyser-groupes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dans l’atelier",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le potier",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ses outils",
+              "correct": false
+            }
+          ],
+          "explanation": "« Le potier range ses outils » reste une phrase correcte. Sans sujet, ou avec « Le potier range dans l’atelier », il manque quelque chose."
+        }
+      ]
+    },
+    {
+      "id": "dans-le-groupe-verbal",
+      "title": "Dans le groupe verbal",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "p-verbal",
+          "type": "prose",
+          "text": "Après le verbe, trois compagnons possibles : le **COD**, le **COI** et l’**attribut du sujet**."
+        },
+        {
+          "id": "phrase-cod",
+          "type": "sentence",
+          "text": "[L’apprentie] [observe] [le four].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "COD : aucune préposition. « Elle **l’**observe. »"
+        },
+        {
+          "id": "phrase-coi",
+          "type": "sentence",
+          "text": "[L’apprentie] [parle] [au potier].",
+          "groups": ["subject", "verb", "indirect-object"],
+          "caption": "COI : une préposition (*à*, *de*). « Elle **lui** parle. »"
+        },
+        {
+          "id": "phrase-attribut",
+          "type": "sentence",
+          "text": "[L’apprentie] [semble] [patiente].",
+          "groups": ["subject", "verb", "attribute"],
+          "caption": "Attribut : il dit comment est le sujet, après un verbe d’état."
+        },
+        {
+          "id": "table-tests",
+          "type": "table",
+          "headers": ["Fonction", "Test", "Exemple"],
+          "rows": [
+            ["COD", "remplacer par *le, la, les, l’, en*", "Il cuit les bols → Il **les** cuit"],
+            ["COI", "remplacer par *lui, leur, y, en*", "Il pense à la fête → Il **y** pense"],
+            [
+              "Attribut du sujet",
+              "remplacer le verbe par *être*",
+              "Il parait fatigué → Il **est** fatigué"
+            ]
+          ]
+        },
+        {
+          "id": "tip-en",
+          "type": "callout",
+          "variant": "tip",
+          "title": "*en* : COD ou COI ?",
+          "text": "Le pronom *en* remplace les deux. Reviens au verbe : *acheter quelque chose* (« Il en achète » : COD), parler **de** quelque chose (« Il en parle » : COI)."
+        },
+        {
+          "id": "piege-du",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Attention à « du », « des », « au »",
+          "text": "« Il parle **du** four » : *du* = *de le*. Il y a une préposition cachée, c’est un COI. Mais dans « Il achète **du** sable », *du* est un déterminant (« un peu de ») : c’est un COD."
+        },
+        {
+          "id": "ex-coi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient un COI ?",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le potier appelle son frère.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le potier est son frère.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le potier ressemble à son frère.",
+              "correct": true
+            }
+          ],
+          "explanation": "ressembler **à** : la préposition introduit un COI. « appelle son frère » contient un COD, et « est son frère » un attribut."
+        },
+        {
+          "id": "ex-pronom-coi",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Remplace « aux clients » par un pronom.",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le potier répond aux clients. → Le potier {} répond.",
+          "expected": [["leur"]],
+          "explanation": "répondre **à** : « aux clients » est COI. Au pluriel, on le remplace par « leur », sans *s*."
+        },
+        {
+          "id": "ex-du-four",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’apprentie se souvient du feu. » Quelle est la fonction de « du feu » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI, car on se souvient **de** quelque chose",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "COD, car « du » est un déterminant",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément circonstanciel de lieu",
+              "correct": false
+            }
+          ],
+          "explanation": "*du* = *de le*. On dit « Elle **s’en** souvient »."
+        },
+        {
+          "id": "ex-fonctions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la fonction des groupes cités.",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Il vend des tasses » : « des tasses » est {}. « Il obéit au maitre » : « au maitre » est {}. « Il devient célèbre » : « célèbre » est {}.",
+          "bank": ["COI", "attribut du sujet", "COD"],
+          "expected": ["COD", "COI", "attribut du sujet"],
+          "explanation": "On dit « Il **en** vend », « Il **lui** obéit », et *devenir* est un verbe d’état."
+        }
+      ]
+    },
+    {
+      "id": "circonstances",
+      "title": "Les circonstances",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-cc",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Quatre circonstances",
+          "text": "Le complément circonstanciel (CC) précise le **temps** (quand ?), le **lieu** (où ?), la **manière** (comment ?) ou la **cause** (pourquoi ?)."
+        },
+        {
+          "id": "table-cc",
+          "type": "table",
+          "headers": ["CC de…", "Exemple"],
+          "rows": [
+            ["temps", "Le four refroidit **pendant la nuit**."],
+            ["lieu", "Les vases sèchent **sur l’étagère**."],
+            ["manière", "Elle peint **avec soin**."],
+            ["cause", "Le bol a éclaté **à cause de la chaleur**."]
+          ]
+        },
+        {
+          "id": "piege-lieu-essentiel",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un groupe de lieu ne se supprime pas toujours",
+          "text": "« Il va **à l’atelier**. » Sans ce groupe, la phrase est incomplète. Le sens (où ?) aide alors plus que la suppression."
+        },
+        {
+          "id": "ex-cause",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient un complément circonstanciel de cause ?",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le vase s’est brisé en mille morceaux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le vase s’est brisé en hiver.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le vase s’est brisé en raison du gel.",
+              "correct": true
+            }
+          ],
+          "explanation": "« en raison du gel » dit **pourquoi**. « en hiver » dit quand, et « en mille morceaux » dit de quelle façon."
+        },
+        {
+          "id": "ex-maniere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le potier travaille en silence dans la cour depuis midi. » Quel groupe indique la manière ?",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dans la cour",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "en silence",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "depuis midi",
+              "correct": false
+            }
+          ],
+          "explanation": "« en silence » répond à *comment ?* « dans la cour » dit où, « depuis midi » dit depuis quand."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-cc-temps",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois mots du complément circonstanciel de temps.",
+          "competencies": [
+            "c4.gra.constituants.identifier-fonctions",
+            "c4.gra.constituants.analyser-groupes"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le village organise un marché à chaque printemps sur la place.",
+          "expected": [5, 6, 7],
+          "explanation": "On peut dire « À chaque printemps, le village organise un marché » : le groupe se déplace et dit quand."
+        },
+        {
+          "id": "ex-meme-mot",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « le soir » est-il COD ?",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le potier travaille le soir.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le soir, le potier se repose.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le potier attend le soir.",
+              "correct": true
+            }
+          ],
+          "explanation": "*attendre quelque chose* : « Il **l’**attend ». Ailleurs, « le soir » dit quand et peut se déplacer."
+        },
+        {
+          "id": "ex-pronominaliser",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « à la cliente » par un pronom.",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le potier offre un bol à la cliente.",
+          "expected": ["Le potier lui offre un bol.", "Il lui offre un bol."],
+          "explanation": "« à la cliente » est COI : « lui », même au féminin, placé avant le verbe."
+        },
+        {
+          "id": "ex-sujet-inverse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Sur le mur sèchent trois assiettes bleues. » Quel est le groupe sujet ?",
+          "competencies": ["c4.gra.constituants.analyser-groupes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sur le mur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "trois assiettes bleues",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le mur",
+              "correct": false
+            }
+          ],
+          "explanation": "« Ce sont trois assiettes bleues **qui** sèchent. » Le sujet est placé après le verbe, et le verbe est bien au pluriel."
+        },
+        {
+          "id": "ex-groupe-coi",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots du COI.",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Hier, l’apprentie a téléphoné au maire avec impatience.",
+          "expected": [5, 6],
+          "explanation": "téléphoner **à** : « Elle **lui** a téléphoné ». « Hier » dit quand, « avec impatience » dit comment."
+        },
+        {
+          "id": "ex-decouper-phrase",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Découpe la phrase « Dans l’atelier, la cloche annonce la pause ».",
+          "competencies": ["c4.gra.constituants.analyser-groupes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Groupe circonstanciel : {}. Groupe sujet : {}. Groupe verbal : {}.",
+          "bank": ["annonce la pause", "Dans l’atelier", "la cloche"],
+          "expected": ["Dans l’atelier", "la cloche", "annonce la pause"],
+          "explanation": "« Dans l’atelier » se déplace, « la cloche » commande le verbe, et « la pause » reste collée à « annonce »."
+        },
+        {
+          "id": "ex-atelier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris trois phrases sur un métier que tu aimes : une avec un COI, une avec un attribut du sujet, une avec un complément circonstanciel de cause. Souligne et nomme ces groupes.",
+          "competencies": ["c4.gra.constituants.identifier-fonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : La vétérinaire s’occupe **d’un chat** (COI : elle s’en occupe). Elle reste **calme** (attribut : elle est calme). Le chat miaule **à cause de la piqure** (CC de cause : pourquoi ?).\nVérifie chaque groupe avec un test : un pronom, le verbe *être*, ou une question."
+        }
+      ]
+    }
+  ]
+}

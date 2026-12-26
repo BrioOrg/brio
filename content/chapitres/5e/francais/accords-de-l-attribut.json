@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "id": "accords-de-l-attribut",
+  "title": "L’attribut du sujet et ses accords",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre un attribut du sujet, même après un verbe inattendu ;",
+            "trouver le sujet qui commande l’accord ;",
+            "accorder l’attribut sans te laisser piéger."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "L’**attribut du sujet** dit ce qu’est le sujet ou comment il est, le plus souvent après un **verbe d’état** : *être, sembler, paraitre, devenir, rester, demeurer, avoir l’air*."
+        },
+        {
+          "id": "ex-rappel-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le violon semble ancien. » Quelle est la fonction de « ancien » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "épithète",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "attribut du sujet",
+              "correct": true
+            }
+          ],
+          "explanation": "*sembler* est un verbe d’état : « ancien » dit comment est le violon."
+        }
+      ]
+    },
+    {
+      "id": "reconnaitre",
+      "title": "Ce qui fait un attribut",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "L’attribut n’est pas toujours un adjectif. Regarde ce qui suit le verbe *être*."
+        },
+        {
+          "id": "table-natures",
+          "type": "table",
+          "headers": ["Phrase", "Nature de l’attribut"],
+          "rows": [
+            ["La cheffe est **exigeante**.", "adjectif"],
+            ["La cheffe est **une ancienne pianiste**.", "groupe nominal"],
+            ["Cette baguette est **la mienne**.", "pronom"],
+            ["Son but est **de jouer juste**.", "groupe infinitif"]
+          ]
+        },
+        {
+          "id": "def-attribut",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trois caractéristiques",
+          "text": "L’attribut **désigne ou qualifie le sujet**, il **ne se supprime pas**, et il se remplace par **le** : « Elles sont prêtes → Elles **le** sont. » Ces deux tests marchent avec les **verbes d’état**."
+        },
+        {
+          "id": "ex-nature",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ma sœur est devenue violoncelliste. » Quelle est la nature de l’attribut ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un adjectif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un nom",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un verbe",
+              "correct": false
+            }
+          ],
+          "explanation": "« violoncelliste » nomme un métier : c’est un nom, ici sans déterminant."
+        },
+        {
+          "id": "ex-epithete-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « désert » est-il attribut du sujet ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il traverse un théâtre désert.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le théâtre désert fait peur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le théâtre reste désert.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Le théâtre **est** désert » garde le sens. Ailleurs, « désert » est collé au nom « théâtre » : c’est une épithète."
+        },
+        {
+          "id": "ex-groupe-attribut",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois mots de l’attribut du sujet.",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Après le concert, Ilan devient un musicien célèbre dans la région.",
+          "expected": [5, 6, 7],
+          "explanation": "Ilan et le musicien célèbre sont une seule personne. « dans la région » se supprime."
+        }
+      ]
+    },
+    {
+      "id": "verbes-surprise",
+      "title": "Des verbes attributifs par surprise",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-occasionnels",
+          "type": "prose",
+          "text": "Certains verbes d’action sont **occasionnellement attributifs** : « Elle **rentre fatiguée** », « Il **naquit prince** », « Ils **vivent heureux** »."
+        },
+        {
+          "id": "tip-test-etre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test « et elle est… »",
+          "text": "« Elle rentre fatiguée » = elle rentre **et elle est fatiguée**. « fatiguée » décrit bien le sujet : c’est un attribut."
+        },
+        {
+          "id": "piege-adverbe",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne confonds pas avec l’adverbe",
+          "text": "« Elle chante **juste** » dit **comment** elle chante, pas comment elle est : « juste » est ici un adverbe, il ne s’accorde pas. « Elle reste **juste** (équitable) » : attribut."
+        },
+        {
+          "id": "ex-occasionnel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe est-il employé comme verbe attributif ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les musiciens repartent demain.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les musiciens repartent ravis.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les musiciens repartent en bus.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils repartent **et ils sont ravis**. « demain » dit quand, « en bus » dit comment ils voyagent."
+        },
+        {
+          "id": "ex-tomber",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « tomber » est-il attributif ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La cheffe tombe malade.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La partition tombe du pupitre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La pluie tombe depuis midi.",
+              "correct": false
+            }
+          ],
+          "explanation": "« La cheffe **est** malade » : « malade » qualifie le sujet. Dans les autres phrases, il s’agit d’une vraie chute."
+        },
+        {
+          "id": "ex-attribut-surprise",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’attribut du sujet.",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La vieille contrebasse arrive intacte dans son étui.",
+          "expected": [4],
+          "explanation": "Elle arrive et elle est intacte. « vieille » est épithète de « contrebasse »."
+        }
+      ]
+    },
+    {
+      "id": "accorder",
+      "title": "Accorder l’attribut",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "phrase-accord",
+          "type": "sentence",
+          "text": "[Les répétitions] [paraissent] [interminables].",
+          "groups": ["subject", "verb", "attribute"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            },
+            {
+              "group": 3,
+              "with": 1
+            }
+          ],
+          "caption": "L’attribut va chercher son genre et son nombre dans le sujet."
+        },
+        {
+          "id": "tip-noyau",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Remonte au noyau",
+          "text": "« Les **cordes** de ce violon sont usées. » Qu’est-ce qui est usé ? Les cordes. Le violon, plus proche du verbe, est un piège."
+        },
+        {
+          "id": "piege-pronoms",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quand le sujet est un pronom",
+          "text": "« Tu es prêt » ou « Tu es prête » : cherche **qui** est « tu ». Avec « on » qui veut dire « nous », l’accord au pluriel est admis : « On est prêts »."
+        },
+        {
+          "id": "ex-accord-noyau",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’attribut.",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les notes de ce morceau sont (aigu) {}.",
+          "expected": [["aigües", "aiguës"]],
+          "explanation": "Ce sont les **notes** qui sont aiguës, au féminin pluriel. Les deux places du tréma sont admises."
+        },
+        {
+          "id": "ex-accord-coordonnes",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’attribut avec tout le sujet.",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La flute et la harpe semblent (désaccordé) {}.",
+          "expected": [["désaccordées"]],
+          "explanation": "Deux noms féminins : féminin pluriel."
+        },
+        {
+          "id": "ex-mixte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Lucie et son frère sont … » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "contentes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "contents",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "content",
+              "correct": false
+            }
+          ],
+          "explanation": "Un sujet féminin et un sujet masculin : l’accord se fait au masculin pluriel."
+        },
+        {
+          "id": "ex-l-air",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les chanteuses restent muettes. » Si on remplace « Les chanteuses » par « Le chœur », que devient l’attribut ?",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "muet",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "muets",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "muette",
+              "correct": false
+            }
+          ],
+          "explanation": "« Le chœur » désigne plusieurs personnes, mais c’est un nom masculin **singulier**."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-changer-sujet",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le comédien » par « Les comédiennes ».",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le comédien parait inquiet.",
+          "expected": ["Les comédiennes paraissent inquiètes."],
+          "explanation": "Le verbe et l’attribut changent : « inquiètes », féminin pluriel, avec un accent grave."
+        },
+        {
+          "id": "ex-sujet-inverse",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’attribut entre parenthèses.",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "(Nombreux) {} sont les spectatrices ce soir.",
+          "expected": [["Nombreuses"]],
+          "explanation": "Le sujet « les spectatrices » est après le verbe. L’attribut, placé en tête, s’accorde quand même."
+        },
+        {
+          "id": "ex-le-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les places sont-elles gratuites ? — Oui, elles … sont. » Quel pronom remplace l’attribut ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pronom qui remplace un attribut est toujours « le »."
+        },
+        {
+          "id": "ex-juste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « fort » est-il attribut ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce ténor semble fort.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ce ténor chante fort.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ce fort ténor chante bien.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Ce ténor est fort » garde le sens. Dans « chante fort », c’est un adverbe ; dans « fort ténor », une épithète."
+        },
+        {
+          "id": "ex-occasionnel-accord",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’attribut.",
+          "competencies": [
+            "c4.gra.accords.accorder-attribut",
+            "c4.gra.constituants.caracteriser-attribut"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Mes cousines sont reparties (enchanté) {} du spectacle.",
+          "expected": [["enchantées"]],
+          "explanation": "Elles sont reparties et elles sont enchantées : l’attribut s’accorde avec « Mes cousines »."
+        },
+        {
+          "id": "ex-fonction-adjectif",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Épithète ou attribut du sujet ?",
+          "competencies": ["c4.gra.constituants.caracteriser-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Dans « une salle comble », « comble » est {}. Dans « La salle demeure comble », « comble » est {}.",
+          "bank": ["épithète", "COD", "attribut du sujet"],
+          "expected": ["épithète", "attribut du sujet"],
+          "explanation": "Collé au nom, l’adjectif est épithète. Après le verbe d’état *demeurer*, il est attribut."
+        },
+        {
+          "id": "ex-orchestre",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Présente un orchestre imaginaire en cinq phrases. Utilise au moins quatre attributs, dont un groupe nominal et un attribut après un verbe comme *rentrer*, *partir* ou *vivre*. Relie chaque attribut à son sujet par une flèche.",
+          "competencies": ["c4.gra.accords.accorder-attribut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Les violonistes sont **rêveuses**. Le tambour est **un ancien boulanger**. La harpe parait **immense**. Les trompettes restent **silencieuses**. Le public repart **conquis**.\nVérifie : pour chaque attribut, demande « qui est… ? », puis accorde."
+        }
+      ]
+    }
+  ]
+}

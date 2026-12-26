@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "sujets-difficiles",
+  "title": "Accorder le verbe : les cas complexes",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le vrai sujet, même loin du verbe ;",
+            "accorder avec plusieurs sujets ;",
+            "éviter les pièges de *tout le monde*, *chacun* et *qui*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le verbe s’accorde avec son **sujet**, en personne et en nombre. Pour trouver le sujet : « C’est… **qui** »."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les abeilles (sortir) {} de la ruche.",
+          "expected": [["sortent"]],
+          "explanation": "« Les abeilles » = *elles* : la terminaison est *-ent*."
+        }
+      ]
+    },
+    {
+      "id": "le-sujet-eloigne",
+      "title": "Quand le sujet est loin",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Lis cette phrase : « La reine **des abeilles** pond des œufs. » Juste avant le verbe, il y a « abeilles », au pluriel. Pourtant, « pond » est au singulier. Pourquoi ?"
+        },
+        {
+          "id": "phrase-eloigne",
+          "type": "sentence",
+          "text": "[La reine des abeilles] [pond] [des œufs].",
+          "groups": ["subject", "verb", "direct-object"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "Le noyau du sujet est « reine » : c’est elle qui pond."
+        },
+        {
+          "id": "tip-noyau",
+          "type": "callout",
+          "variant": "tip",
+          "title": "La méthode en trois gestes",
+          "text": "1. Encadre tout le groupe sujet avec « C’est… qui ». 2. Trouve son **nom noyau**. 3. Remplace le groupe par *il, elle, ils* ou *elles*, puis accorde."
+        },
+        {
+          "id": "piege-voisin",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le voisin du verbe est un piège",
+          "text": "Le mot placé juste avant le verbe n’est pas toujours le sujet : « Les cadres de la ruche **sont** en bois », « Il **les observe** ». Le pronom *les* est un COD, il ne commande rien."
+        },
+        {
+          "id": "ex-noyau-sujet",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom noyau du groupe sujet.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La colonie des abeilles noires survit à l’hiver.",
+          "expected": [1],
+          "explanation": "« **Elle** survit » : c’est la colonie. « abeilles » est dans le complément du nom."
+        },
+        {
+          "id": "ex-eloigne",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le miel des fleurs sauvages (avoir) {} un gout puissant.",
+          "expected": [["a"]],
+          "explanation": "« **Il** a un gout puissant » : le noyau est « miel », au singulier."
+        },
+        {
+          "id": "ex-ecran",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’apiculteur les … avec douceur. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "soulèvent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "soulève",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "soulèves",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sujet est « L’apiculteur ». Le pronom « les » est un COD : il est entre le sujet et le verbe pour nous piéger."
+        },
+        {
+          "id": "ex-relative-ecran",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La ruche, malgré les rafales, (tenir) {} bon.",
+          "expected": [["tient"]],
+          "explanation": "« malgré les rafales » s’enlève : « La ruche tient bon »."
+        }
+      ]
+    },
+    {
+      "id": "plusieurs-sujets",
+      "title": "Plusieurs noms, un seul verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-plusieurs",
+          "type": "prose",
+          "text": "Quand le sujet réunit plusieurs noms, on les remplace par **un seul pronom**."
+        },
+        {
+          "id": "table-plusieurs",
+          "type": "table",
+          "headers": ["Sujet", "Pronom", "Accord"],
+          "rows": [
+            ["Le voile et les gants", "ils", "Le voile et les gants **protègent**"],
+            ["Lina et moi", "nous", "Lina et moi **récoltons** le miel"],
+            ["Lina et toi", "vous", "Lina et toi **récoltez** le miel"],
+            ["Tout le monde", "il", "Tout le monde **recule**"],
+            ["Chacun, personne, rien", "il", "Personne ne **bouge**"]
+          ]
+        },
+        {
+          "id": "piege-tout-le-monde",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Beaucoup de gens, un seul mot",
+          "text": "« Tout le monde », « la foule », « l’équipe » désignent plusieurs personnes, mais ces mots sont au **singulier** : « L’équipe **arrive** »."
+        },
+        {
+          "id": "def-quantite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La plupart, beaucoup de",
+          "text": "Après *la plupart des*, *beaucoup de*, *peu de* suivis d’un nom pluriel, le verbe se met au **pluriel** : « Beaucoup d’abeilles **meurent** en hiver. »"
+        },
+        {
+          "id": "ex-deux-noms",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La fumée et le froid (calmer) {} les insectes.",
+          "expected": [["calment"]],
+          "explanation": "« La fumée et le froid » = *ils*."
+        },
+        {
+          "id": "ex-toi-et-moi",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Mon frère et moi (surveiller) {} la ruche.",
+          "expected": [["surveillons"]],
+          "explanation": "« Mon frère et moi » = *nous*."
+        },
+        {
+          "id": "ex-tout-le-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tout le monde attend la récolte.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Tout le monde attendent la récolte.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Tout le monde attends la récolte.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Tout le monde » = *il* : 3e personne du singulier."
+        },
+        {
+          "id": "ex-plupart",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La plupart des fleurs … au printemps. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "s’ouvre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "s’ouvres",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "s’ouvrent",
+              "correct": true
+            }
+          ],
+          "explanation": "Après « la plupart des » et un nom pluriel, le verbe est au pluriel."
+        }
+      ]
+    },
+    {
+      "id": "sujet-cache",
+      "title": "Sujet inversé, sujet qui",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-inverse",
+          "type": "prose",
+          "text": "Le sujet peut se placer **après** le verbe : « Dans l’herbe **bourdonnent** mille insectes. » « C’est… qui » le retrouve : « Ce sont mille insectes **qui** bourdonnent. »"
+        },
+        {
+          "id": "def-qui",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le pronom *qui*",
+          "text": "*qui* n’a pas de personne à lui : le verbe s’accorde avec le mot que *qui* remplace. « C’est **moi** qui **suis** l’apicultrice. » « Les abeilles **qui dansent** indiquent les fleurs. »"
+        },
+        {
+          "id": "piege-moi-qui",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« C’est moi qui… »",
+          "text": "On n’écrit pas « C’est moi qui **a** gouté », mais « C’est moi qui **ai** gouté » : *moi qui* = *je*."
+        },
+        {
+          "id": "ex-inverse",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Au fond du jardin (se cacher) se {} deux ruches.",
+          "expected": [["cachent"]],
+          "explanation": "« Ce sont deux ruches **qui** se cachent. »"
+        },
+        {
+          "id": "ex-moi-qui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est toi qui … raison. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "as",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "a",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ai",
+              "correct": false
+            }
+          ],
+          "explanation": "*toi qui* = *tu* : « tu as raison »."
+        },
+        {
+          "id": "ex-qui-pluriel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Voici les ouvrières qui (nettoyer) {} la ruche.",
+          "expected": [["nettoient"]],
+          "explanation": "*qui* remplace « les ouvrières » : 3e personne du pluriel. Devant un *e* muet, le *y* devient *i*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-singulier-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Les ouvrières » par « La reine ».",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les ouvrières de la ruche sortent et reviennent.",
+          "expected": ["La reine de la ruche sort et revient."],
+          "explanation": "Les deux verbes s’accordent avec le noyau « reine » : « sort », « revient »."
+        },
+        {
+          "id": "ex-sujet-inverse-noyau",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom noyau du sujet de « brille ».",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Entre les branches brille une goutte dorée de miel.",
+          "expected": [5],
+          "explanation": "« C’est une goutte dorée de miel **qui** brille. » « branches » est dans un groupe de lieu."
+        },
+        {
+          "id": "ex-collectif",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un essaim de milliers d’insectes s’(approcher) s’{}.\nPersonne ne (crier) {}.",
+          "expected": [["approche"], ["crie"]],
+          "explanation": "Le noyau est « essaim », au singulier : c’est la masse qui avance. « Personne » est au singulier."
+        },
+        {
+          "id": "ex-elle-et-toi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ta sœur et toi … les cadres. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "rangent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "range",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "rangez",
+              "correct": true
+            }
+          ],
+          "explanation": "« Ta sœur et toi » = *vous*."
+        },
+        {
+          "id": "ex-erreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une erreur d’accord ?",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les ailes de l’abeille battent très vite.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le bruit des ailes rappellent un moteur.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le vol des abeilles rappelle une danse.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le noyau est « bruit » : « Le bruit des ailes **rappelle** un moteur »."
+        },
+        {
+          "id": "ex-pieges",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est moi qui (faire) {} le feu, et ce sont eux qui (porter) {} les cadres.",
+          "expected": [["fais"], ["portent"]],
+          "explanation": "*moi qui* = *je* ; *eux qui* = *ils*."
+        },
+        {
+          "id": "ex-ruche",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte la visite d’une ruche en cinq phrases au présent. Utilise un sujet éloigné de son verbe, un sujet composé de deux noms, *tout le monde*, un sujet inversé et *c’est moi qui*.",
+          "competencies": ["c4.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Le chapeau des apiculteurs **possède** un voile. Le maitre et son élève **avancent**. Tout le monde **se tait**. Dans la boite **grouillent** des centaines d’abeilles. C’est moi qui **tiens** l’enfumoir.\nPour chaque verbe, remplace le sujet par un pronom."
+        }
+      ]
+    }
+  ]
+}

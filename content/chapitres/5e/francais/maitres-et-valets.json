@@ -1,0 +1,834 @@
+{
+  "schemaVersion": 1,
+  "id": "maitres-et-valets",
+  "title": "Maitres et valets : le théâtre sens dessus dessous",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 47,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Qui commande ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "voir comment un valet prend le pouvoir par la parole ;",
+            "reconnaitre ce qui fait rire au théâtre, et à quoi sert ce rire ;",
+            "t’appuyer sur l’époque d’une pièce pour la comprendre."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Au théâtre, chaque prise de parole est une **réplique**. Les **didascalies** sont les indications de l’auteur : gestes, ton, décor. Elles ne se disent pas."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui prononce une didascalie sur scène ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "personne",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le valet",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le maitre",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une indication pour ceux qui jouent, imprimée souvent en italique."
+        },
+        {
+          "id": "def-contexte",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le monde de Molière",
+          "text": "Au XVIIe siècle, la société française est très **hiérarchisée** : on nait noble, bourgeois ou paysan. Un domestique dépend de son maitre, qui peut le battre ou le renvoyer. Lui répondre est un risque. **Sur scène**, tout devient possible."
+        }
+      ]
+    },
+    {
+      "id": "un-souper-a-l-economie",
+      "title": "Un souper à l’économie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-avare",
+          "type": "prose",
+          "text": "Harpagon est très riche et très avare. Il doit donner un souper, sans dépenser. Dans beaucoup d’éditions actuelles, cette scène porte le numéro 1. Maitre Jacques est à la fois son cuisinier **et** son cocher. Valère, l’intendant, flatte Harpagon : il aime sa fille en secret."
+        },
+        {
+          "id": "scene-souper",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Manger pour vivre",
+          "author": "Molière",
+          "work": "L’Avare, acte III, scène 5",
+          "date": "1668",
+          "edition": "Paris, Firmin-Didot, 1890",
+          "passages": [
+            {
+              "speaker": "Maître Jacques",
+              "text": "Combien serez-vous de gens à table ?"
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Nous serons huit ou dix ; mais il ne faut prendre que huit : quand il y a à manger pour huit, il y en a bien pour dix."
+            },
+            {
+              "speaker": "Valère",
+              "text": "Cela s’entend."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Eh bien ! il faudra quatre grands potages et cinq assiettes… Potages… Entrées."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Que diable ! voilà pour traiter toute une ville entière."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Rôt…"
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "*(mettant la main sur la bouche de maître Jacques)* Ah ! traître, tu manges tout mon bien."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Entremets…"
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "*(mettant encore la main sur la bouche de maître Jacques)* Encore ?"
+            },
+            {
+              "speaker": "Valère",
+              "text": "*(à maître Jacques)* Est-ce que vous avez envie de faire crever tout le monde ? et Monsieur a-t-il invité des gens pour les assassiner à force de mangeaille ? Allez-vous-en lire un peu les préceptes de la santé, et demander aux médecins s’il y a rien de plus préjudiciable à l’homme que de manger avec excès."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Il a raison."
+            },
+            {
+              "speaker": "Valère",
+              "text": "Apprenez, maître Jacques, vous et vos pareils, que c’est un coupe-gorge qu’une table remplie de trop de viandes ; que pour se bien montrer ami de ceux que l’on invite, il faut que la frugalité règne dans les repas qu’on donne ; et que, suivant le dire d’un ancien, « il faut manger pour vivre, et non pas vivre pour manger »."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Ah ! que cela est bien dit ! Approche, que je t’embrasse pour ce mot. Voilà la plus belle sentence que j’aie entendue de ma vie : « Il faut vivre pour manger, et non pas manger pour vi… » Non, ce n’est pas cela. Comment est-ce que tu dis ?"
+            },
+            {
+              "speaker": "Valère",
+              "text": "Qu’« il faut manger pour vivre, et non pas vivre pour manger. »"
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "*(à maître Jacques)* Oui. Entends-tu ? *(À Valère)* Qui est le grand homme qui a dit cela ?"
+            },
+            {
+              "speaker": "Valère",
+              "text": "Je ne me souviens pas maintenant de son nom."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Souviens-toi de m’écrire ces mots : je les veux faire graver en lettres d’or sur la cheminée de ma salle."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "traiter",
+              "definition": "ici, nourrir des invités"
+            },
+            {
+              "term": "rôt",
+              "definition": "viande rôtie"
+            },
+            {
+              "term": "entremets",
+              "definition": "plat servi avant le dessert"
+            },
+            {
+              "term": "préceptes",
+              "definition": "conseils, règles"
+            },
+            {
+              "term": "préjudiciable",
+              "definition": "nuisible"
+            },
+            {
+              "term": "frugalité",
+              "definition": "fait de manger peu et simplement"
+            },
+            {
+              "term": "sentence",
+              "definition": "phrase qui donne une leçon"
+            }
+          ]
+        },
+        {
+          "id": "ex-comique-mots",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Harpagon veut répéter la belle phrase de Valère. Que se passe-t-il ?",
+          "competencies": ["c4.cul.theatre.analyser-comique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il la chante.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il refuse de la dire.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il la dit à l’envers.",
+              "correct": true
+            }
+          ],
+          "explanation": "« vivre pour manger » : il dit exactement le contraire de ce qui lui plait. C’est un **comique de mots**.",
+          "about": {
+            "extract": "scene-souper",
+            "from": 12,
+            "to": 13
+          }
+        },
+        {
+          "id": "ex-comique-geste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Harpagon met la main sur la bouche de maitre Jacques. Quel comique est-ce ?",
+          "competencies": ["c4.cul.theatre.analyser-comique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un comique de geste",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un comique de mots",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un comique de caractère uniquement",
+              "correct": false
+            }
+          ],
+          "explanation": "On rit d’un mouvement, répété deux fois. Il révèle aussi le caractère d’Harpagon : le seul **nom** d’un plat le fait souffrir.",
+          "about": {
+            "extract": "scene-souper",
+            "from": 5,
+            "to": 9
+          }
+        },
+        {
+          "id": "ex-huit-dix",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« quand il y a à manger pour huit, il y en a bien pour dix. » De quel défaut rit-on ?",
+          "competencies": ["c4.cul.theatre.analyser-comique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la gourmandise",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la lâcheté",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’avarice",
+              "correct": true
+            }
+          ],
+          "explanation": "Harpagon invite dix personnes et en nourrit huit : c’est un **comique de caractère**.",
+          "about": {
+            "extract": "scene-souper",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "table-comiques",
+          "type": "table",
+          "headers": ["Comique de…", "On rit…"],
+          "rows": [
+            ["mots", "d’un jeu de langage, d’une répétition, d’une phrase ratée"],
+            ["gestes", "d’un mouvement, d’un coup, d’une grimace"],
+            ["situation", "d’un malentendu, d’une surprise, d’une cachette"],
+            ["caractère", "d’un défaut poussé à l’extrême"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dire-la-verite",
+      "title": "Dire la vérité au maitre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-verite",
+          "type": "prose",
+          "text": "Un peu plus tard, Harpagon demande à maitre Jacques ce que l’on dit de lui en ville."
+        },
+        {
+          "id": "scene-verite",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La fable de tout le monde",
+          "author": "Molière",
+          "work": "L’Avare, acte III, scène 5",
+          "date": "1668",
+          "edition": "Paris, Firmin-Didot, 1890. Passages coupés signalés par […]",
+          "passages": [
+            {
+              "speaker": "Harpagon",
+              "text": "Pourrais-je savoir de vous, maître Jacques, ce que l’on dit de moi ?"
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Oui, monsieur, si j’étais assuré que cela ne vous fâchât point."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Non, en aucune façon."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Pardonnez-moi ; je sais fort bien que je vous mettrais en colère."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "Point du tout ; au contraire, c’est me faire plaisir, et je suis bien aise d’apprendre comme on parle de moi."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Monsieur, puisque vous le voulez, je vous dirai franchement qu’on se moque partout de vous […]. Celui-là conte qu’une fois vous fîtes assigner le chat d’un de vos voisins, pour vous avoir mangé un reste d’un gigot de mouton […]. Vous êtes la fable et la risée de tout le monde ; et jamais on ne parle de vous que sous les noms d’avare, de ladre, de vilain et de fesse-mathieu."
+            },
+            {
+              "speaker": "Harpagon",
+              "text": "*(en battant maître Jacques)* Vous êtes un sot, un maraud, un coquin, et un impudent."
+            },
+            {
+              "speaker": "Maître Jacques",
+              "text": "Eh bien, ne l’avais-je pas deviné ? Vous ne m’avez pas voulu croire. Je vous l’avais bien dit que je vous fâcherais de vous dire la vérité."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "assigner",
+              "definition": "ici, convoquer devant la justice"
+            },
+            {
+              "term": "risée",
+              "definition": "personne dont tout le monde se moque"
+            },
+            {
+              "term": "ladre",
+              "definition": "avare"
+            },
+            {
+              "term": "vilain",
+              "definition": "ici, avare"
+            },
+            {
+              "term": "fesse-mathieu",
+              "definition": "usurier, homme qui prête de l’argent très cher"
+            },
+            {
+              "term": "maraud",
+              "definition": "vaurien"
+            }
+          ]
+        },
+        {
+          "id": "ex-ruse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi maitre Jacques prévient-il deux fois Harpagon avant de parler ?",
+          "competencies": ["c4.cul.theatre.analyser-renversement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a oublié ce qu’on lui a dit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il sait qu’un domestique risque d’être puni.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il veut faire payer ses paroles.",
+              "correct": false
+            }
+          ],
+          "explanation": "« si j’étais assuré que cela ne vous fâchât point » : la prudence rappelle qui commande.",
+          "about": {
+            "extract": "scene-verite",
+            "from": 2,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-renversement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi les rôles sont-ils renversés pendant la longue réplique ?",
+          "competencies": ["c4.cul.theatre.analyser-renversement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le maitre sert le repas au valet.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le valet devient plus riche que le maitre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le valet juge le maitre, qui doit l’écouter.",
+              "correct": true
+            }
+          ],
+          "explanation": "La parole passe au domestique. Le pouvoir change de camp, le temps d’une tirade.",
+          "about": {
+            "extract": "scene-verite",
+            "from": 6,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-baton",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment se termine ce renversement ?",
+          "competencies": [
+            "c4.cul.theatre.analyser-renversement",
+            "c4.cul.theatre.analyser-comique"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Harpagon remercie maitre Jacques et change.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Harpagon frappe maitre Jacques : l’ordre ancien revient.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Maitre Jacques devient intendant.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il avait promis de ne pas se fâcher. On rit de lui, mais c’est le valet qui reçoit les coups.",
+          "about": {
+            "extract": "scene-verite",
+            "from": 7,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-chat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre l’histoire du chat ?",
+          "competencies": ["c4.cul.theatre.analyser-comique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’avarice d’Harpagon est poussée jusqu’à l’absurde.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Harpagon adore les animaux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le voisin est un voleur.",
+              "correct": false
+            }
+          ],
+          "explanation": "Faire un procès à un chat pour un reste de gigot : l’**exagération** fait rire.",
+          "about": {
+            "extract": "scene-verite",
+            "from": 6,
+            "to": 6
+          }
+        },
+        {
+          "id": "def-rire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "À quoi sert ce rire ?",
+          "text": "La comédie fait rire **des défauts** des puissants. Le public du XVIIe siècle pouvait reconnaitre des gens réels. Molière disait vouloir corriger les hommes **en les divertissant**."
+        }
+      ]
+    },
+    {
+      "id": "figaro",
+      "title": "Un siècle plus tard : Figaro",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-figaro",
+          "type": "prose",
+          "text": "1775. Quatorze ans plus tard, la Révolution française éclatera. Le Comte Almaviva retrouve par hasard son ancien valet, Figaro, devenu barbier à Séville. Figaro raconte comment un ministre lui a jadis retiré son emploi. Dans la première réplique, « lui » désigne ce ministre."
+        },
+        {
+          "id": "scene-figaro",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Dignes d’être valets",
+          "author": "Beaumarchais",
+          "work": "Le Barbier de Séville, acte I, scène 2",
+          "date": "1775",
+          "edition": "Texte de l’édition ancienne, orthographe modernisée",
+          "passages": [
+            {
+              "speaker": "Le Comte",
+              "text": "Puissamment raisonné ! et tu ne lui fis pas représenter…"
+            },
+            {
+              "speaker": "Figaro",
+              "text": "Je me crus trop heureux d’en être oublié ; persuadé qu’un Grand nous fait assez de bien quand il ne nous fait pas de mal."
+            },
+            {
+              "speaker": "Le Comte",
+              "text": "Tu ne dis pas tout. Je me souviens qu’à mon service tu étais un assez mauvais sujet."
+            },
+            {
+              "speaker": "Figaro",
+              "text": "Eh mon Dieu, Monseigneur, c’est qu’on veut que le pauvre soit sans défaut."
+            },
+            {
+              "speaker": "Le Comte",
+              "text": "Paresseux, dérangé…"
+            },
+            {
+              "speaker": "Figaro",
+              "text": "Aux vertus qu’on exige dans un Domestique, votre Excellence connaît-elle beaucoup de Maîtres qui fussent dignes d’être Valets ?"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "représenter",
+              "definition": "ici, faire remarquer"
+            },
+            {
+              "term": "un Grand",
+              "definition": "un homme puissant, un noble"
+            },
+            {
+              "term": "dérangé",
+              "definition": "ici, qui mène une vie peu sérieuse"
+            },
+            {
+              "term": "vertus",
+              "definition": "qualités morales"
+            }
+          ]
+        },
+        {
+          "id": "ex-grand",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« un Grand nous fait assez de bien quand il ne nous fait pas de mal. » Que pense Figaro des puissants ?",
+          "competencies": ["c4.cul.theatre.analyser-renversement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils sont toujours généreux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il vaut mieux qu’ils nous oublient.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Ils travaillent plus que les valets.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le compliment cache une critique : c’est de l’**ironie**.",
+          "about": {
+            "extract": "scene-figaro",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-retourne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Comte reproche à Figaro ses défauts. Que répond Figaro ?",
+          "competencies": ["c4.cul.theatre.analyser-renversement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les maitres ont ces défauts, eux aussi.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il promet de se corriger.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il accuse un autre valet.",
+              "correct": false
+            }
+          ],
+          "explanation": "Si l’on exigeait des maitres autant de vertus, peu d’entre eux pourraient être valets : l’accusation se retourne.",
+          "about": {
+            "extract": "scene-figaro",
+            "from": 3,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-epoque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi cette réplique est-elle audacieuse en 1775 ?",
+          "competencies": ["c4.lec.oeuvre.exploiter-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les valets n’existent plus.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le théâtre est interdit en France.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La société place encore les nobles au-dessus des autres.",
+              "correct": true
+            }
+          ],
+          "explanation": "Sous l’Ancien Régime, la naissance donne des privilèges. Figaro mesure les gens à leur **mérite**."
+        },
+        {
+          "id": "ex-contexte-dates",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque pièce à son contexte.",
+          "competencies": ["c4.lec.oeuvre.exploiter-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Avare : le siècle de {}. Le Barbier de Séville : quelques années avant {}.",
+          "bank": ["la Révolution française", "Louis XIV", "Jules César"],
+          "expected": ["Louis XIV", "la Révolution française"],
+          "explanation": "1668, puis 1775. Entre les deux, le valet parle de plus en plus haut."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-comique-situation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un valet déguisé en maitre donne des ordres à son propre maitre, déguisé en valet. Quel comique domine ?",
+          "competencies": ["c4.cul.theatre.analyser-comique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le comique de situation",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le comique de mots",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "aucun, c’est tragique",
+              "correct": false
+            }
+          ],
+          "explanation": "On rit parce que les places sont échangées, et que nous le savons."
+        },
+        {
+          "id": "ex-deux-valets",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence entre maitre Jacques et Figaro ?",
+          "competencies": ["c4.cul.theatre.analyser-renversement"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Figaro obéit davantage.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Maitre Jacques parle de politique.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Figaro attaque tous les puissants, pas seulement un maitre avare.",
+              "correct": true
+            }
+          ],
+          "explanation": "Maitre Jacques parle d’Harpagon. Figaro parle « d’un Grand », « de Maitres » en général."
+        },
+        {
+          "id": "ex-contexte-baton",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XVIIe siècle, un maitre peut battre son domestique. Comment ce fait aide-t-il à lire *L’Avare* ?",
+          "competencies": ["c4.lec.oeuvre.exploiter-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On comprend pourquoi Harpagon est avare.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On comprend le risque que prend maitre Jacques en parlant.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "On comprend que la scène est impossible.",
+              "correct": false
+            }
+          ],
+          "explanation": "Connaitre l’époque donne du poids à son courage… et à sa prudence."
+        },
+        {
+          "id": "ex-cocher",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Maitre Jacques est à la fois cuisinier et cocher. Que nous apprend ce détail ?",
+          "competencies": ["c4.lec.oeuvre.exploiter-contexte", "c4.cul.theatre.analyser-comique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous les cuisiniers conduisaient des carrosses.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Maitre Jacques est très riche.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Harpagon fait faire deux métiers à un seul homme pour payer moins.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une grande maison avait beaucoup de domestiques. Le détail dit l’avarice, et fait rire."
+        },
+        {
+          "id": "ex-scene",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris une scène d’une page : un valet (ou une employée) fait comprendre à son maitre un défaut, sans le dire directement.",
+          "competencies": [
+            "c4.cul.theatre.analyser-renversement",
+            "c4.cul.theatre.analyser-comique"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Choisis le défaut : paresse, vanité, gourmandise…",
+            "Trouve la ruse du valet : un exemple, une question, un faux compliment.",
+            "Prépare un renversement : à un moment, c’est le valet qui commande.",
+            "Ajoute trois didascalies et deux sortes de comique."
+          ],
+          "checklist": [
+            "Les noms sont devant les répliques.",
+            "Les didascalies disent un geste ou un ton.",
+            "On devine le défaut sans qu’il soit nommé.",
+            "Il y a un renversement.",
+            "On rit au moins deux fois."
+          ],
+          "solution": "MONSIEUR DE LAPLUME, *devant un miroir.* Comment me trouves-tu, Zerbine ?\n\nZERBINE. Grand, Monsieur. Si grand que je n’ai pas vu l’heure.\n\nMONSIEUR DE LAPLUME. Quelle heure ?\n\nZERBINE. Celle de votre rendez-vous avec le roi. Mais le miroir vous parlait, je n’ai pas osé l’interrompre.\n\nMONSIEUR DE LAPLUME, *sursautant.* Mon chapeau ! Vite !\n\nZERBINE, *s’asseyant dans le fauteuil.* À gauche. Non, l’autre gauche. Baissez-vous. Plus bas.\n\nMONSIEUR DE LAPLUME, *à quatre pattes.* Je ne le vois pas !\n\nZERBINE. C’est qu’il est sur votre tête, Monsieur. Depuis une heure que vous l’admirez."
+        }
+      ]
+    }
+  ]
+}

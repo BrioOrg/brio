@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "id": "raconter-et-decrire",
+  "title": "Raconter et décrire",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 44,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "construire un plan avant d’écrire ;",
+            "glisser une description utile dans un récit ;",
+            "relier tes phrases pour que le lecteur ne se perde pas."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **récit** fait avancer l’histoire : que se passe-t-il ? Une **description** arrête l’image : que voit-on, qu’entend-on, que sent-on ?"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les murs suintaient. Une odeur de cave montait des marches. » Que fait ce passage ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il raconte une suite d’actions.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il décrit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il donne des ordres.",
+              "correct": false
+            }
+          ],
+          "explanation": "Rien ne se passe : on voit et on sent le lieu."
+        }
+      ]
+    },
+    {
+      "id": "lire-pour-ecrire",
+      "title": "Lire pour écrire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-gare",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La gare fermée",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Maud arriva la première devant la gare. Personne n’y entrait plus depuis dix ans."
+            },
+            {
+              "text": "Au rez-de-chaussée, des planches barraient les portes. Plus haut, une horloge sans aiguilles regardait la place. Tout en haut, sur le toit, un arbre avait poussé entre les tuiles."
+            },
+            {
+              "text": "Maud posa la main sur la poignée. Celle-ci était tiède."
+            },
+            {
+              "text": "Alors, derrière les planches, un haut-parleur grésilla : « Le train de 18 h 04 entre en gare. »"
+            }
+          ]
+        },
+        {
+          "id": "p-lecture",
+          "type": "prose",
+          "text": "Le deuxième paragraphe **décrit**, les autres **racontent**. La description n’est pas là pour faire joli : elle installe le mystère et prépare la suite."
+        },
+        {
+          "id": "ex-ordre-description",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre la gare est-elle décrite ?",
+          "competencies": ["c4.ecr.produire.raconter-decrire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de bas en haut",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "de gauche à droite",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "de près, puis de loin",
+              "correct": false
+            }
+          ],
+          "explanation": "« Au rez-de-chaussée », « Plus haut », « Tout en haut » : le regard monte.",
+          "about": {
+            "extract": "texte-gare",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-detail",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel détail annonce que quelque chose d’étrange va se passer ?",
+          "competencies": ["c4.ecr.produire.raconter-decrire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les planches sur les portes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’arrivée de Maud",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la poignée tiède",
+              "correct": true
+            }
+          ],
+          "explanation": "Une gare fermée depuis dix ans devrait être froide : quelqu’un, ou quelque chose, est là.",
+          "about": {
+            "extract": "texte-gare",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel temps domine dans la description ?",
+          "competencies": ["c4.ecr.produire.raconter-decrire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’imparfait",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le passé simple",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le futur",
+              "correct": false
+            }
+          ],
+          "explanation": "« barraient », « regardait » : l’imparfait pose le décor. Le passé simple (« arriva », « posa ») fait avancer.",
+          "about": {
+            "extract": "texte-gare",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "tip-sens",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Cinq sens, un ordre",
+          "text": "Une bonne description choisit **un ordre** (haut/bas, près/loin, dehors/dedans) et utilise **plusieurs sens** : la vue, mais aussi un bruit, une odeur, un contact."
+        }
+      ]
+    },
+    {
+      "id": "faire-un-plan",
+      "title": "Faire un plan",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-plan",
+          "type": "table",
+          "headers": ["Étape", "Question à te poser", "Pour *La gare fermée*"],
+          "rows": [
+            ["Départ", "Qui ? Où ? Quand ?", "Maud, devant une gare fermée"],
+            ["Événement", "Qu’est-ce qui change ?", "Un haut-parleur annonce un train"],
+            [
+              "Suite",
+              "Que tente le personnage ? Que rate-t-il ?",
+              "Elle entre ; le quai est éclairé"
+            ],
+            ["Fin", "Qu’est-ce qui a changé pour lui ?", "Elle trouve le billet de son grand-père"]
+          ]
+        },
+        {
+          "id": "tip-notes",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des notes, pas des phrases",
+          "text": "Un plan tient en **quelques mots** par étape. Écris la **fin** avant de commencer : tu sauras où tu vas."
+        },
+        {
+          "id": "piege-trop",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trop d’événements tue le récit",
+          "text": "Une seule aventure bien racontée vaut mieux que dix péripéties résumées. Pour deux pages, un événement principal suffit."
+        },
+        {
+          "id": "ex-etapes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "À quelle étape du plan appartient chaque note ?",
+          "competencies": ["c4.ecr.produire.planifier"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "« Un matin d’hiver, Ilyès, seul au refuge » : {}. « Une empreinte géante devant la porte » : {}. « Il rentre, il n’a plus peur du noir » : {}.",
+          "bank": ["fin", "événement", "départ"],
+          "expected": ["départ", "événement", "fin"],
+          "explanation": "On présente, quelque chose arrive, le personnage a changé."
+        },
+        {
+          "id": "ex-bonne-note",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle note est la plus utile dans un plan ?",
+          "competencies": ["c4.ecr.produire.planifier"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y aura une fin très belle et émouvante.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Maud marcha lentement, puis elle s’arrêta et regarda.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Fin : Maud garde le billet, ne dit rien à personne.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une bonne note dit **ce qui se passe**. La dernière est déjà une phrase du récit."
+        },
+        {
+          "id": "ex-placer-description",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où placer une description du quai dans ce plan ?",
+          "competencies": ["c4.ecr.produire.planifier"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "après la dernière phrase",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "quand Maud découvre le quai",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "au milieu du dialogue le plus rapide",
+              "correct": false
+            }
+          ],
+          "explanation": "On décrit quand le personnage **découvre** : le lecteur regarde avec lui."
+        }
+      ]
+    },
+    {
+      "id": "enchainer",
+      "title": "Enchainer les phrases",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-enchainer",
+          "type": "prose",
+          "text": "Dans un texte, chaque phrase s’appuie sur la précédente. Deux outils : les **reprises** et les **connecteurs**."
+        },
+        {
+          "id": "table-outils",
+          "type": "table",
+          "headers": ["Outil", "Exemple"],
+          "rows": [
+            ["reprise par un pronom", "la poignée → **celle-ci**, **elle**"],
+            ["reprise par un autre groupe nominal", "la gare → **le vieux bâtiment**"],
+            ["connecteur de temps", "d’abord, puis, soudain, le lendemain"],
+            ["connecteur de lieu", "au-dessus, plus loin, derrière"],
+            ["connecteur logique", "donc, pourtant, car"]
+          ]
+        },
+        {
+          "id": "piege-ambigu",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un pronom pour deux noms",
+          "text": "« Maud suit Lila. **Elle** tremble. » Qui tremble ? Si deux noms conviennent, répète le nom ou écris « **celle-ci** », qui reprend le dernier nommé."
+        },
+        {
+          "id": "ex-reprise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Une locomotive apparut. … crachait une fumée bleue. » Quelle reprise convient ?",
+          "competencies": ["c4.gra.phrase.enchainer-phrases"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le train de midi et demi de la veille",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une locomotive",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La vieille machine",
+              "correct": true
+            }
+          ],
+          "explanation": "« La vieille machine » reprend « Une locomotive » sans la répéter. « Une » ferait croire à une deuxième locomotive."
+        },
+        {
+          "id": "ex-connecteurs",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les connecteurs.",
+          "competencies": ["c4.gra.phrase.enchainer-phrases"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Maud tira la porte : elle résista. {}, elle passa par la fenêtre. {} s’étendait un quai brillant de propreté. {}, tout était fermé depuis dix ans.",
+          "bank": ["Derrière", "Alors", "Pourtant"],
+          "expected": ["Alors", "Derrière", "Pourtant"],
+          "explanation": "Une suite dans le temps, un lieu, une opposition."
+        },
+        {
+          "id": "ex-ambigu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle suite de phrases sait-on **qui** crie ?",
+          "competencies": ["c4.gra.phrase.enchainer-phrases"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Maud croise Lila. Elle crie.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Maud voit Noé. Celui-ci crie.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Noé suit Malik. Il crie.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Celui-ci » reprend « Noé », et le masculin écarte Maud. Dans les autres, deux noms conviennent."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 23,
+      "blocks": [
+        {
+          "id": "ex-reprise-pronom",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui remplacent « le chef de gare ».",
+          "competencies": ["c4.gra.phrase.enchainer-phrases"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le chef de gare lève sa lampe. Il sourit. Maud le salue.",
+          "expected": [7, 10],
+          "explanation": "« Il » est sujet, « le » est COD : tous deux reprennent « Le chef de gare ». « sa » accompagne « lampe »."
+        },
+        {
+          "id": "ex-pause",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le monstre bondit. Ses yeux étaient verts, ses poils longs, ses oreilles rondes, sa queue… Maud s’enfuit. » Quel est le défaut ?",
+          "competencies": ["c4.ecr.produire.raconter-decrire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La description arrive au milieu d’une action rapide et la casse.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il manque un connecteur de lieu.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’y a pas assez d’adjectifs.",
+              "correct": false
+            }
+          ],
+          "explanation": "Quand tout va vite, un seul détail frappant suffit."
+        },
+        {
+          "id": "ex-plan-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ranger ces notes ? a. Il reconnait la voix de sa sœur. b. Nuit, phare, Tom monte. c. Un appel vient de la mer.",
+          "competencies": ["c4.ecr.produire.planifier"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "a, b, c",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "b, c, a",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "c, a, b",
+              "correct": false
+            }
+          ],
+          "explanation": "Le départ (qui, où, quand), l’événement, puis la découverte."
+        },
+        {
+          "id": "ex-gare",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris la suite de *La gare fermée*, en une page.",
+          "competencies": ["c4.ecr.produire.raconter-decrire", "c4.ecr.produire.planifier"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Note ton plan : événement, tentative, fin.",
+            "Décris le quai en quatre phrases, dans un ordre précis, avec au moins deux sens.",
+            "Raconte au passé simple, décris à l’imparfait.",
+            "Relis en suivant chaque pronom : sait-on qui il désigne ?"
+          ],
+          "checklist": [
+            "Ma fin est prévue dans mon plan.",
+            "Ma description suit un ordre.",
+            "On voit, et on entend ou on sent.",
+            "Mes phrases sont reliées par des reprises et des connecteurs.",
+            "Chaque pronom désigne une seule personne ou une seule chose."
+          ],
+          "solution": "Plan : elle entre — le quai est éclairé — un contrôleur l’attend — le billet du grand-père.\n\nMaud se glissa entre deux planches. Le quai s’étendait devant elle, propre comme un sou neuf. Au sol, les pavés luisaient. Sur les bancs, des journaux du jour attendaient leurs lecteurs. Au-dessus, des lampes jaunes bourdonnaient, et l’air sentait le charbon.\n\nUn contrôleur s’approcha. Celui-ci souleva sa casquette et tendit un petit carton. « Votre grand-père n’est jamais venu le chercher », dit-il.\n\nMaud lut le billet. Il était à son nom.\n\nQuand elle releva la tête, le quai était vide, et la poussière avait dix ans."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "id": "plaire-et-instruire",
+  "title": "Fables et contes : plaire et instruire",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 49,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Plaire et instruire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre ce qu’un personnage de fable ou de conte dit de nous ;",
+            "trouver une morale, et la discuter ;",
+            "défendre ton point de vue de lecteur, texte à l’appui."
+          ]
+        },
+        {
+          "id": "p-intro",
+          "type": "prose",
+          "text": "Une **fable** est un court récit, souvent en vers, avec une **morale**. Un **conte** est un récit merveilleux. Au XVIIe siècle, La Fontaine et Perrault veulent les deux à la fois : **plaire** et **instruire**."
+        },
+        {
+          "id": "tip-controle",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Vérifie que tu comprends",
+          "text": "À la fin de chaque passage, arrête-toi : **qui** parle ? **que** vient-il de se passer ? **qu’est-ce que** je n’ai pas compris ? Relis alors les deux phrases d’avant, puis regarde le glossaire."
+        }
+      ]
+    },
+    {
+      "id": "le-loup-et-l-agneau",
+      "title": "Le Loup et l’Agneau",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "fable-loup",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Le Loup et l’Agneau",
+          "author": "Jean de La Fontaine",
+          "work": "Fables, livre I, fable 10",
+          "date": "1668",
+          "edition": "Texte du projet Gutenberg, vers 23 d’après l’édition illustrée par Grandville",
+          "passages": [
+            {
+              "text": "La raison du plus fort est toujours la meilleure :"
+            },
+            {
+              "text": "Nous l’allons montrer tout à l’heure."
+            },
+            {
+              "text": "Un Agneau se désaltérait",
+              "stanza": true
+            },
+            {
+              "text": "Dans le courant d’une onde pure."
+            },
+            {
+              "text": "Un loup survient à jeun, qui cherchait aventure,"
+            },
+            {
+              "text": "Et que la faim en ces lieux attirait."
+            },
+            {
+              "text": "« Qui te rend si hardi de troubler mon breuvage ?"
+            },
+            {
+              "text": "Dit cet animal plein de rage :"
+            },
+            {
+              "text": "Tu seras châtié de ta témérité."
+            },
+            {
+              "text": "— Sire, répond l’agneau, que Votre Majesté"
+            },
+            {
+              "text": "Ne se mette pas en colère ;"
+            },
+            {
+              "text": "Mais plutôt qu’elle considère"
+            },
+            {
+              "text": "Que je me vas désaltérant"
+            },
+            {
+              "text": "Dans le courant,"
+            },
+            {
+              "text": "Plus de vingt pas au-dessous d’Elle ;"
+            },
+            {
+              "text": "Et que par conséquent, en aucune façon"
+            },
+            {
+              "text": "Je ne puis troubler sa boisson."
+            },
+            {
+              "text": "— Tu la troubles, reprit cette bête cruelle ;"
+            },
+            {
+              "text": "Et je sais que de moi tu médis l’an passé."
+            },
+            {
+              "text": "— Comment l’aurais-je fait si je n’étais pas né ?"
+            },
+            {
+              "text": "Reprit l’agneau ; je tette encor ma mère."
+            },
+            {
+              "text": "— Si ce n’est toi, c’est donc ton frère."
+            },
+            {
+              "text": "— Je n’en ai point. — C’est donc quelqu’un des tiens ;"
+            },
+            {
+              "text": "Car vous ne m’épargnez guère,"
+            },
+            {
+              "text": "Vous, vos bergers et vos chiens."
+            },
+            {
+              "text": "On me l’a dit : il faut que je me venge. »"
+            },
+            {
+              "text": "Là-dessus, au fond des forêts"
+            },
+            {
+              "text": "Le loup l’emporte et puis le mange,"
+            },
+            {
+              "text": "Sans autre forme de procès."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "tout à l’heure",
+              "definition": "ici, tout de suite"
+            },
+            {
+              "term": "onde",
+              "definition": "eau"
+            },
+            {
+              "term": "témérité",
+              "definition": "audace imprudente"
+            },
+            {
+              "term": "je me vas désaltérant",
+              "definition": "je suis en train de boire"
+            },
+            {
+              "term": "médis",
+              "definition": "du verbe *médire* : dire du mal"
+            },
+            {
+              "term": "procès",
+              "definition": "jugement"
+            }
+          ]
+        },
+        {
+          "id": "ex-arguments",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’agneau ne peut-il pas troubler l’eau du loup ?",
+          "competencies": ["c4.lec.comprendre.controler-comprehension"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il boit la nuit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il boit plus bas que lui dans le courant.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il ne boit que du lait.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Plus de vingt pas au-dessous d’Elle » : l’eau coule du loup vers l’agneau.",
+          "about": {
+            "extract": "fable-loup",
+            "from": 10,
+            "to": 17
+          }
+        },
+        {
+          "id": "ex-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Plus de vingt pas au-dessous d’**Elle** ». Qui est « Elle » ?",
+          "competencies": ["c4.lec.comprendre.controler-comprehension"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Votre Majesté », donc le loup",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’eau pure",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la mère de l’agneau",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pronom reprend « Votre Majesté », nom féminin. En cas de doute, remonte quelques vers plus haut.",
+          "about": {
+            "extract": "fable-loup",
+            "from": 10,
+            "to": 15
+          }
+        },
+        {
+          "id": "ex-incarne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que le loup représente ?",
+          "competencies": ["c4.cul.recits.interpreter-personnages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ceux qui ont toujours raison",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "ceux qui protègent les faibles",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ceux qui abusent de leur force et se cherchent des excuses",
+              "correct": true
+            }
+          ],
+          "explanation": "Chaque reproche est démonté par l’agneau. Le loup change alors de prétexte.",
+          "about": {
+            "extract": "fable-loup",
+            "from": 7,
+            "to": 26
+          }
+        },
+        {
+          "id": "ex-morale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La raison du plus fort est toujours la meilleure. » Que veut dire La Fontaine ?",
+          "competencies": ["c4.cul.recits.degager-morale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le plus fort impose ses raisons, même quand il a tort.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il faut toujours donner raison aux plus forts.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les plus forts réfléchissent mieux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le récit le prouve : l’agneau a raison, et il est mangé. C’est un **constat** amer, pas un conseil.",
+          "about": {
+            "extract": "fable-loup",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "piege-morale",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Constat ou conseil ?",
+          "text": "Une morale peut dire **ce qu’il faut faire** (« Ne te fie pas aux flatteurs ») ou montrer **comment va le monde**. Demande-toi si l’auteur approuve ou dénonce."
+        }
+      ]
+    },
+    {
+      "id": "la-fable-en-image",
+      "title": "La fable en image",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-image",
+          "type": "prose",
+          "text": "Près de deux siècles plus tard, le dessinateur Grandville illustre la fable. Prends une minute pour regarder avant de répondre."
+        },
+        {
+          "id": "image-loup",
+          "type": "image",
+          "asset": "images/plaire-et-instruire/loup-agneau-grandville.webp",
+          "alt": "Gravure en noir et blanc. À droite, un loup sombre est assis sur une hauteur, un linge noué autour du corps ; il penche la tête, la gueule entrouverte. À gauche, plus bas, un agneau clair, un ruban au cou, est à moitié dans l’eau et lève la tête et une patte vers lui. Au loin, un berger tourné vers son chien lève un fouet, près de son troupeau ; une tour se dresse à l’horizon.",
+          "caption": "*Le Loup et l’Agneau*",
+          "credit": "J. J. Grandville, gravure de Brévière, vers 1838. Projet Gutenberg. Domaine public.",
+          "width": 1000,
+          "height": 755
+        },
+        {
+          "id": "ex-hauteur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment l’image montre-t-elle que le loup domine ?",
+          "competencies": ["c4.lec.oeuvre.comparer-langages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il est plus petit que l’agneau.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il porte une couronne.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il est placé plus haut, et l’agneau lève la tête vers lui.",
+              "correct": true
+            }
+          ],
+          "explanation": "La position dans l’image traduit les mots « Votre Majesté »."
+        },
+        {
+          "id": "ex-contraste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que rappelle le contraste entre le loup sombre et l’agneau clair ?",
+          "competencies": ["c4.lec.oeuvre.comparer-langages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la nuit et le jour qui se suivent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’opposition entre la cruauté et l’innocence",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la richesse et la pauvreté",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte dit « cette bête cruelle ». Le dessin le dit avec du noir et du blanc."
+        },
+        {
+          "id": "ex-berger",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le berger est au loin, tourné vers son chien. Que dit ce détail, absent du passage au bord de l’eau ?",
+          "competencies": ["c4.lec.oeuvre.comparer-langages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le berger a donné l’agneau au loup.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La scène se passe dans une ville.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Personne ne viendra aider l’agneau.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’illustrateur **interprète** : il ajoute un détail qui renforce la solitude de la victime."
+        }
+      ]
+    },
+    {
+      "id": "les-fees",
+      "title": "Les Fées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-fees",
+          "type": "prose",
+          "text": "Dans ce conte de Perrault, une mère gâte sa fille ainée et maltraite la cadette. Au XVIIe siècle, *honnêteté* veut dire politesse, bonté envers les autres."
+        },
+        {
+          "id": "conte-fees",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Les Fées",
+          "author": "Charles Perrault",
+          "work": "Histoires ou Contes du temps passé",
+          "date": "1697",
+          "edition": "Le Cabinet des fées, New York, Appleton, 1859",
+          "passages": [
+            {
+              "text": "Il était une fois une veuve qui avait deux filles : l’aînée lui ressemblait si fort et d’humeur et de visage, que qui la voyait voyait la mère : elles étaient toutes deux si désagréables et si orgueilleuses, qu’on ne pouvait vivre avec elles. La cadette qui était le vrai portrait de son père pour la douceur et pour l’honnêteté, était avec cela une des plus belles filles qu’on eût su voir."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Un jour qu’elle était à cette fontaine, il vint à elle une pauvre femme qui la pria de lui donner à boire."
+            },
+            {
+              "text": "— Oui-dà, ma bonne mère, dit cette belle fille."
+            },
+            {
+              "text": "Et, rinçant aussitôt sa cruche, elle puisa de l’eau au plus bel endroit de la fontaine, et la lui présenta, soutenant toujours la cruche, afin qu’elle bût plus aisément."
+            },
+            {
+              "text": "La bonne femme, ayant bu, lui dit :"
+            },
+            {
+              "text": "— Vous êtes si belle, si bonne et si honnête, que je ne puis m’empêcher de vous faire un don (car c’était une fée qui avait pris la forme d’une pauvre femme de village, pour voir jusqu’où irait l’honnêteté de cette jeune fille). Je vous donne pour don, poursuivit la fée, qu’à chaque parole que vous direz il vous sortira de la bouche ou une fleur ou une pierre précieuse."
+            },
+            {
+              "text": "[La mère, émerveillée, envoie alors sa fille ainée à la fontaine.]"
+            },
+            {
+              "text": "Elle y alla, mais toujours en grondant. Elle prit le plus beau flacon d’argent qui fût dans le logis. Elle ne fut pas plus tôt arrivée à la fontaine, qu’elle vit sortir du bois une dame magnifiquement vêtue, qui vint lui demander à boire ; c’était la même fée, qui avait pris l’air et les habits d’une princesse, pour voir jusqu’où irait la malhonnêteté de cette fille."
+            },
+            {
+              "text": "— Est-ce que je suis ici venue, lui dit cette brutale orgueilleuse, pour vous donner à boire ? Justement, j’ai apporté un flacon d’argent tout exprès pour donner à boire à madame ! j’en suis d’avis : buvez à même si vous voulez."
+            },
+            {
+              "text": "— Vous n’êtes guère honnête, reprit la fée sans se mettre en colère. Eh bien, puisque vous êtes si obligeante, je vous donne pour don qu’à chaque parole que vous direz il vous sortira de la bouche ou un serpent, ou un crapaud."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "honnêteté",
+              "definition": "ici, politesse et bonté"
+            },
+            {
+              "term": "puisa",
+              "definition": "prit de l’eau avec un récipient"
+            },
+            {
+              "term": "flacon",
+              "definition": "petite bouteille"
+            },
+            {
+              "term": "brutale",
+              "definition": "ici, personne grossière"
+            },
+            {
+              "term": "obligeante",
+              "definition": "serviable ; la fée se moque"
+            }
+          ]
+        },
+        {
+          "id": "ex-dons",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que symbolisent les fleurs et les pierres précieuses ?",
+          "competencies": ["c4.cul.recits.interpreter-personnages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la richesse de la mère",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la valeur des paroles aimables",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le prix de l’eau",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce qui sort de la bouche montre ce que valent les paroles : perles pour la douceur, crapauds pour l’insulte.",
+          "about": {
+            "extract": "conte-fees",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-deguisement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la fée prend-elle, la seconde fois, l’allure d’une princesse ?",
+          "competencies": [
+            "c4.lec.comprendre.controler-comprehension",
+            "c4.cul.recits.interpreter-personnages"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour éprouver l’ainée",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour se protéger de la pluie",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour épouser un prince",
+              "correct": false
+            }
+          ],
+          "explanation": "« pour voir jusqu’où irait la malhonnêteté de cette fille » : même devant une grande dame, elle reste grossière.",
+          "about": {
+            "extract": "conte-fees",
+            "from": 9,
+            "to": 10
+          }
+        },
+        {
+          "id": "ex-morale-fees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle morale tire-t-on de ce conte ?",
+          "competencies": ["c4.cul.recits.degager-morale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il ne faut jamais parler aux inconnus.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les paroles aimables valent plus que l’or.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "L’ainée est toujours la préférée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Perrault l’écrit à la fin : « les douces paroles / Ont encor plus de force »."
+        },
+        {
+          "id": "ex-discuter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est une morale injuste : la cadette est récompensée parce qu’elle est belle. » Quelle réponse s’appuie sur le texte ?",
+          "competencies": ["c4.lec.comprendre.justifier-point-de-vue"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fée dit « si belle », mais aussi « si bonne et si honnête » : elle récompense surtout un geste.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "C’est faux, parce que je n’aime pas cette idée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "C’est vrai, tous les contes sont injustes.",
+              "correct": false
+            }
+          ],
+          "explanation": "On cite le texte, puis on l’explique. Et la question reste ouverte : la beauté est bien nommée en premier.",
+          "about": {
+            "extract": "conte-fees",
+            "from": 5,
+            "to": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "le-grillon",
+      "title": "Relier les textes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "fable-grillon",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Le Grillon",
+          "author": "Jean-Pierre Claris de Florian",
+          "work": "Fables, livre II, fable 11",
+          "date": "1792",
+          "edition": "Fables de Florian, orthographe modernisée",
+          "passages": [
+            {
+              "text": "Un pauvre petit grillon,"
+            },
+            {
+              "text": "Caché dans l’herbe fleurie,"
+            },
+            {
+              "text": "Regardait un papillon"
+            },
+            {
+              "text": "Voltigeant dans la prairie."
+            },
+            {
+              "text": "L’insecte ailé brillait des plus vives couleurs ;"
+            },
+            {
+              "text": "L’azur, le pourpre et l’or éclataient sur ses ailes ;"
+            },
+            {
+              "text": "Jeune, beau, petit-maître, il court de fleurs en fleurs,"
+            },
+            {
+              "text": "Prenant et quittant les plus belles."
+            },
+            {
+              "text": "Ah ! disait le grillon, que son sort et le mien"
+            },
+            {
+              "text": "Sont différents ! Dame nature"
+            },
+            {
+              "text": "Pour lui fit tout et pour moi rien."
+            },
+            {
+              "text": "Je n’ai point de talent, encor moins de figure ;"
+            },
+            {
+              "text": "Nul ne prend garde à moi, l’on m’ignore ici-bas :"
+            },
+            {
+              "text": "Autant vaudrait n’exister pas."
+            },
+            {
+              "text": "Comme il parlait, dans la prairie"
+            },
+            {
+              "text": "Arrive une troupe d’enfants :"
+            },
+            {
+              "text": "Aussitôt les voilà courants"
+            },
+            {
+              "text": "Après ce papillon dont ils ont tous envie."
+            },
+            {
+              "text": "Chapeaux, mouchoirs, bonnets, servent à l’attraper."
+            },
+            {
+              "text": "L’insecte vainement cherche à leur échapper,"
+            },
+            {
+              "text": "Il devient bientôt leur conquête."
+            },
+            {
+              "text": "L’un le saisit par l’aile, un autre par le corps ;"
+            },
+            {
+              "text": "Un troisième survient, et le prend par la tête."
+            },
+            {
+              "text": "Il ne fallait pas tant d’efforts"
+            },
+            {
+              "text": "Pour déchirer la pauvre bête."
+            },
+            {
+              "text": "Oh ! oh ! dit le grillon, je ne suis plus fâché ;"
+            },
+            {
+              "text": "Il en coûte trop cher pour briller dans le monde."
+            },
+            {
+              "text": "Combien je vais aimer ma retraite profonde !"
+            },
+            {
+              "text": "Pour vivre heureux vivons cachés."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "petit-maître",
+              "definition": "jeune élégant, content de lui"
+            },
+            {
+              "term": "courants",
+              "definition": "on écrirait aujourd’hui « courant »"
+            },
+            {
+              "term": "figure",
+              "definition": "ici, beauté"
+            },
+            {
+              "term": "conquête",
+              "definition": "ici, prise"
+            }
+          ]
+        },
+        {
+          "id": "ex-change",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment le grillon change-t-il d’avis ?",
+          "competencies": ["c4.lec.comprendre.controler-comprehension"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "D’abord heureux, il devient jaloux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il admire les enfants, puis les imite.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "D’abord jaloux du papillon, il est finalement content d’être inconnu.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Dame nature / Pour lui fit tout et pour moi rien », puis « je ne suis plus fâché ».",
+          "about": {
+            "extract": "fable-grillon",
+            "from": 9,
+            "to": 29
+          }
+        },
+        {
+          "id": "ex-papillon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que représente le papillon ?",
+          "competencies": ["c4.cul.recits.interpreter-personnages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ceux qui cherchent à briller et à être vus",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "ceux qui travaillent sans bruit",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ceux qui protègent les enfants",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est « petit-maitre », il « court de fleurs en fleurs » : son éclat attire l’envie, et le danger.",
+          "about": {
+            "extract": "fable-grillon",
+            "from": 5,
+            "to": 8
+          }
+        },
+        {
+          "id": "table-reperes",
+          "type": "table",
+          "headers": ["Époque", "Auteur", "Repère"],
+          "rows": [
+            [
+              "VIe siècle av. J.-C.",
+              "Ésope",
+              "fables grecques en prose ; il a déjà raconté un loup et un agneau"
+            ],
+            ["1668", "La Fontaine", "reprend Ésope, en vers"],
+            ["1697", "Perrault", "met par écrit des contes de tradition orale"],
+            ["1792", "Florian", "fables publiées pendant la Révolution"]
+          ]
+        },
+        {
+          "id": "ex-esope",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La Fontaine a repris un sujet d’Ésope. Que peut-on en conclure ?",
+          "competencies": ["c4.lec.culture.relier-textes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La Fontaine a vécu avant Ésope.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ésope a copié La Fontaine.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les auteurs réécrivent des histoires plus anciennes.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ésope est bien plus ancien. Réécrire n’est pas copier : La Fontaine ajoute les vers, le dialogue, l’humour."
+        },
+        {
+          "id": "ex-chronologie",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Range les auteurs du plus ancien au plus récent.",
+          "competencies": ["c4.lec.culture.relier-textes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{}, puis {}, puis Perrault, puis {}.",
+          "bank": ["Florian", "Ésope", "La Fontaine"],
+          "expected": ["Ésope", "La Fontaine", "Florian"],
+          "explanation": "Antiquité, 1668, 1697, 1792."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 23,
+      "blocks": [
+        {
+          "id": "ex-rapprocher",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans les deux fables, que se passe-t-il quand un être fragile rencontre des plus forts ?",
+          "competencies": ["c4.lec.culture.relier-textes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il gagne grâce à la ruse.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il est détruit, sans raison valable.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il est protégé par un berger.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’agneau est mangé, le papillon déchiré alors qu’« il ne fallait pas tant d’efforts ». Relier deux textes, c’est trouver l’idée commune."
+        },
+        {
+          "id": "ex-morale-grillon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pour vivre heureux vivons cachés. » Quelle phrase **discute** cette morale ?",
+          "competencies": [
+            "c4.cul.recits.degager-morale",
+            "c4.lec.comprendre.justifier-point-de-vue"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le grillon le dit au dernier vers.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le papillon est de toutes les couleurs.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Se cacher protège, mais on risque alors de ne jamais aider personne.",
+              "correct": true
+            }
+          ],
+          "explanation": "Discuter, c’est peser le pour et le contre. Les deux autres phrases rappellent seulement le texte."
+        },
+        {
+          "id": "ex-preuve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu affirmes : « Le loup a décidé dès le début de manger l’agneau. » Quel passage le prouve le mieux ?",
+          "competencies": ["c4.lec.comprendre.justifier-point-de-vue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Dans le courant d’une onde pure »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« Et que la faim en ces lieux attirait »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« Vous, vos bergers et vos chiens »",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est venu « à jeun » et cherche à manger : ses reproches sont des prétextes.",
+          "about": {
+            "extract": "fable-loup",
+            "from": 5,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-fable",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris une fable, en vers ou en prose, avec deux animaux et une morale. Vingt lignes au plus.",
+          "competencies": ["c4.cul.recits.degager-morale", "c4.cul.recits.interpreter-personnages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Choisis un défaut humain et l’animal qui l’incarnera.",
+            "Invente une rencontre et un court dialogue.",
+            "Écris la morale en une phrase, au début ou à la fin.",
+            "Vérifie : le récit prouve-t-il vraiment la morale ?"
+          ],
+          "checklist": [
+            "Chaque animal représente un trait humain.",
+            "Il y a un dialogue.",
+            "La morale tient en une phrase.",
+            "Le récit prouve la morale."
+          ],
+          "solution": "**Le Paon et la Taupe**\n\nUn paon disait à la taupe : « Ma pauvre, tu n’as rien à montrer.\n\n— C’est vrai, dit-elle. Je creuse. »\n\nVint l’orage. Le vent coucha les arbres, la grêle hacha les plumes du paon. Il frappa à la porte de terre.\n\n« Entre, dit la taupe, il y a de la place. Mais plie ta queue : ici, personne ne la verra. »\n\nMorale : *Ce qui brille au soleil n’abrite pas de la pluie.*"
+        }
+      ]
+    }
+  ]
+}
