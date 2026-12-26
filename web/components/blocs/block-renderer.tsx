@@ -47,6 +47,7 @@ export type Block = {
   solution?: string
   template?: string
   bank?: string[]
+  passage?: string
   // other block fields
   [key: string]: unknown
 }
@@ -397,6 +398,7 @@ export const CORRIGES_AUTOMATIQUEMENT = new Set([
   'numeric',
   'short-answer',
   'fill-blank',
+  'pick-words',
 ])
 
 function ExerciseBlock({
@@ -422,6 +424,7 @@ function ExerciseBlock({
     solution,
     template,
     bank,
+    passage,
   } = block
 
   if (
@@ -443,6 +446,7 @@ function ExerciseBlock({
         courseSection={courseSection}
         template={template}
         bank={bank}
+        passage={passage}
       />
     )
   }

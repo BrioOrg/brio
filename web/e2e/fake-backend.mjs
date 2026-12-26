@@ -1414,6 +1414,17 @@ function evaluer(block, answer) {
       )
       return { correct, choiceFeedback: [], expectedValue: null }
     }
+    case 'pick-words': {
+      const words = answer?.words
+      if (!Array.isArray(words) || words.length === 0 || !words.every(Number.isInteger)) return null
+      const picked = [...new Set(words)]
+      const right = (w) => block.expected.includes(w)
+      return {
+        correct: picked.length === block.expected.length && picked.every(right),
+        choiceFeedback: picked.map((w) => ({ choiceId: String(w), correct: right(w) })),
+        expectedValue: null,
+      }
+    }
     default:
       return null
   }

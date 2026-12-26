@@ -11,6 +11,7 @@ import {
   checkChart,
   checkExtract,
   checkExtractLink,
+  checkPickWords,
   checkSolid,
   checkTones,
   checkFunctionPlot,
@@ -98,7 +99,8 @@ export type Brouillon = {
 // QCM, réponse courte, numérique, texte à trous (schéma « $defs » + evaluators du module
 // exercices). « paper » (sur feuille, `$defs/paperFields`) est auto-évalué côté élève. Les champs
 // de correction sont retirés à la publication par l'ExerciceExtractor (ADR 0019 §4).
-export type ExerciceType = 'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'paper'
+export type ExerciceType =
+  'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'pick-words' | 'paper'
 
 // Un « préréglage » d'exercice : même `exerciseType` côté schéma, mais pré-rempli pour un usage
 // courant. `true-false` = un QCM à deux propositions « Vrai » / « Faux » — aucun changement de
@@ -223,6 +225,13 @@ export const BLOCS: {
     label: 'Texte à trous',
     description: 'Une phrase à compléter avec des étiquettes, corrigée automatiquement',
     icone: '⎵',
+  },
+  {
+    type: 'exercise',
+    exerciseType: 'pick-words',
+    label: 'Repérer des mots',
+    description: 'Des mots à toucher dans une phrase ou un texte, corrigé automatiquement',
+    icone: '☝',
   },
   {
     type: 'exercise',
@@ -467,6 +476,8 @@ function nouvelExercice(exerciseType: ExerciceType, preset?: ExercicePreset): Bl
     case 'fill-blank':
       // Pas de trou au départ : `expected` et `bank` suivent la phrase (voir synchroniserTrous).
       return { ...base, template: '', bank: [], expected: [], caseSensitive: false }
+    case 'pick-words':
+      return { ...base, passage: '', expected: [] }
     case 'paper':
       // `statement` (facultatif) n'est ajouté qu'à la saisie : une chaîne vide n'est pas du
       // richText valide. `solution` est montré à l'élève : ce n'est pas un champ de correction.
@@ -656,6 +667,7 @@ const TROP_DE_BONNES_REPONSES = 'TOO_MANY_CORRECT_CHOICES'
 const OBJECTIFS_VIDES = 'EMPTY_OBJECTIVES'
 const REPONSES_EN_DOUBLE = 'DUPLICATE_ANSWERS'
 const REFERENCE_NON_VERIFIEE = 'REFERENCE_UNVERIFIED'
+const MOTS_A_TROUVER = 'PICK_WORDS_EXPECTED'
 const SCRATCH_INVALIDE = 'SCRATCH_INVALID'
 
 const LIBELLES_CHAMPS: Record<string, string> = {
@@ -981,6 +993,15 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
     case 'numeric':
       if (typeof b.answer !== 'number' || !Number.isFinite(b.answer)) {
         p.push({ code: 'REQUIRED', champ: 'answer' })
+      }
+      break
+    case 'pick-words':
+      for (const i of checkPickWords(b)) {
+        p.push({
+          code: i.path === 'passage' ? 'EMPTY' : MOTS_A_TROUVER,
+          champ: i.path,
+          message: i.message,
+        })
       }
       break
     case 'fill-blank': {
@@ -1679,6 +1700,7 @@ const CODES_CORRECTION = new Set([
   AUCUNE_BONNE_REPONSE,
   TROP_DE_BONNES_REPONSES,
   REPONSES_EN_DOUBLE,
+  MOTS_A_TROUVER,
   'BLANK_COUNT_MISMATCH',
   'ANSWER_NOT_IN_BANK',
 ])

@@ -60,6 +60,11 @@ si un code est ainsi partagé pour en garder une trace lisible.
   de formulations correctes : un nom (« hypoténuse »), une définition courte, un terme technique.
   Voir ci-dessous pour les règles d'authoring.
 
+- **`pick-words`** quand la réponse est à repérer dans une phrase ou un court texte (ADR 0060) :
+  `passage` en texte simple, `expected` = rangs des mots à partir de 0. L'élève touche les mots.
+  La réponse doit être indiscutable, et le nombre de mots annoncé s'il y en a plusieurs.
+  Un article élidé (« l’ ») et un pronom inversé (« dit-elle ») comptent comme des mots.
+
 - **`free-text`**, **`ordering`** ne sont pas encore utilisables (pas d'évaluateur ou de
   rendu) — ne pas les introduire.
 
@@ -129,7 +134,7 @@ sans attestation devra alors passer la checklist ci-dessous.
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
 2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
-   `numeric`, `short-answer` et `fill-blank` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `numeric`, `short-answer`, `fill-blank` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
    - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :

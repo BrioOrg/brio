@@ -13,6 +13,7 @@ import { TextInput } from '@/components/ui/text-input'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
+import { RepererMots } from '@/components/reperer-mots'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { subjectCharacter, subjectOfPath } from '@/lib/matiere-style'
 import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
@@ -47,6 +48,8 @@ type ExerciceWidgetProps = {
   template?: string
   /** fill-blank: the pool of tiles the student picks from. */
   bank?: string[]
+  /** pick-words: the text whose words are picked. */
+  passage?: string
 } & (
   | { exerciceId: string; apercu?: false }
   /**
@@ -79,6 +82,8 @@ type PaperExerciseProps = {
 export function PaperExercise({ id, prompt, statement, solution }: PaperExerciseProps) {
   const [revealed, setRevealed] = useState(false)
   const [selfResult, setSelfResult] = useState<'ok' | 'review' | null>(null)
+  const matiere = subjectOfPath(useModeChapitre()?.chemin)
+  const maths = !matiere || matiere === 'mathematiques'
 
   return (
     <div id={id} className="rounded-xl border-2 border-line bg-surface-panel p-5">
@@ -96,7 +101,11 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
 
       <p className="mb-4 flex items-start gap-2 rounded-md border border-line bg-surface-raised px-3 py-2.5 font-prose text-sm text-ink-muted">
         <Icon name="book-open" weight="bold" size={18} className="mt-0.5 shrink-0 text-accent" />
-        <span>Fais-le d’abord au brouillon — c’est ça, faire des maths.</span>
+        <span>
+          {maths
+            ? 'Fais-le d’abord au brouillon — c’est ça, faire des maths.'
+            : 'Fais-le d’abord au brouillon, puis relis-toi.'}
+        </span>
       </p>
 
       {!revealed ? (
@@ -115,7 +124,7 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
           {selfResult === null ? (
             <div className="mt-4">
               <p className="mb-2 font-prose text-sm font-semibold text-ink">
-                As-tu réussi ta démonstration&nbsp;?
+                {maths ? 'As-tu réussi ta démonstration\u00a0?' : 'As-tu réussi\u00a0?'}
               </p>
               <div className="flex flex-wrap gap-2">
                 <Button variant="secondary" onClick={() => setSelfResult('review')}>
@@ -175,6 +184,7 @@ export function ExerciceWidget({
   placeholder,
   template,
   bank,
+  passage,
   apercu,
 }: ExerciceWidgetProps) {
   const { setActiveExerciceId } = useChapterInteraction()
@@ -186,6 +196,8 @@ export function ExerciceWidget({
   const [selectedIds, setSelectedIds] = useState<string[]>([])
   const [numericValue, setNumericValue] = useState('')
   const [shortAnswerText, setShortAnswerText] = useState('')
+  // pick-words: ranks of the words picked in the passage.
+  const [mots, setMots] = useState<number[]>([])
   const [loading, setLoading] = useState(false)
   const [result, setResult] = useState<SoumissionResult | null>(null)
   const [xpGain, setXpGain] = useState<number | null>(null)
@@ -300,6 +312,13 @@ export function ExerciceWidget({
     })
   }
 
+  function basculerMot(mot: number) {
+    markActive()
+    setValidationError(null)
+    if (courant && !mots.includes(mot)) jouer('selection')
+    setMots((prev) => (prev.includes(mot) ? prev.filter((m) => m !== mot) : [...prev, mot]))
+  }
+
   function toggleChoice(choiceId: string) {
     markActive()
     // Interactive mode: the badge of an option being picked pops, with its sound (#251); the
@@ -344,6 +363,11 @@ export function ExerciceWidget({
         setValidationError('Remplis tous les trous.')
         return
       }
+    } else if (exerciseType === 'pick-words') {
+      if (mots.length === 0) {
+        setValidationError('Touche au moins un mot du texte.')
+        return
+      }
     }
 
     const answer: Record<string, unknown> =
@@ -353,7 +377,9 @@ export function ExerciceWidget({
           ? { text: shortAnswerText }
           : exerciseType === 'fill-blank'
             ? { blanks: filledBlanks.map((b) => (b !== null && bank ? bank[b] : '')) }
-            : { value: Number(numericValue) }
+            : exerciseType === 'pick-words'
+              ? { words: mots }
+              : { value: Number(numericValue) }
 
     if (!exerciceId) return // preview: nothing to grade against
 
@@ -392,6 +418,7 @@ export function ExerciceWidget({
     setSelectedIds([])
     setNumericValue('')
     setShortAnswerText('')
+    setMots([])
     setFilledBlanks(Array(blankCount).fill(null))
     setError(null)
   }
@@ -547,6 +574,33 @@ export function ExerciceWidget({
                 )
               })}
             </div>
+          </div>
+        )}
+
+        {exerciseType === 'pick-words' && passage && (
+          <div className="mb-4">
+            <RepererMots
+              passage={passage}
+              choisis={mots}
+              verdicts={
+                result
+                  ? new Map(
+                      result.choiceFeedback.map((c) => [
+                        Number(c.choiceId),
+                        c.correct ? 'juste' : 'faux',
+                      ])
+                    )
+                  : undefined
+              }
+              onBasculer={basculerMot}
+            />
+            {result && result.correct !== true && (
+              <p role="status" className="mt-2 font-prose text-sm text-ink">
+                {result.choiceFeedback.every((c) => c.correct)
+                  ? 'Tes mots sont justes, mais il en manque.'
+                  : 'Un mot barré est en trop.'}
+              </p>
+            )}
           </div>
         )}
 

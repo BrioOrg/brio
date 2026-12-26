@@ -11,6 +11,7 @@ import { CodeEditeur } from '@/components/prof/code-editeur'
 import { CompetencesPicker } from '@/components/prof/competences-picker'
 import { ExtraitEditeur } from '@/components/prof/extrait-editeur'
 import { LienTexteEditeur } from '@/components/prof/lien-texte-editeur'
+import { RepererMotsEditeur } from '@/components/prof/reperer-mots-editeur'
 import { FigureEditeur } from '@/components/prof/figure-editeur'
 import { SolideEditeur } from '@/components/prof/solide-editeur'
 import { GraphiqueEditeur } from '@/components/prof/graphique-editeur'
@@ -796,6 +797,7 @@ const EXERCICE_LABELS: Record<string, string> = {
   'short-answer': 'Réponse courte',
   numeric: 'Numérique',
   'fill-blank': 'Texte à trous',
+  'pick-words': 'Repérer des mots',
   paper: 'Exercice sur feuille',
 }
 
@@ -882,6 +884,9 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc, extraits = [] }: Props
         )}
         {exerciseType === 'numeric' && (
           <NumeriqueEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+        )}
+        {exerciseType === 'pick-words' && (
+          <RepererMotsEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
         )}
         {exerciseType === 'fill-blank' && (
           <TexteATrousEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />

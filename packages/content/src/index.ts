@@ -394,3 +394,6 @@ export {
   markGlossary,
   parseExtract,
 } from './extract'
+// Words picked in a passage (ADR 0060)
+export type { PassageToken, PickWordsIssue } from './words'
+export { checkPickWords, splitWords, wordsOf } from './words'

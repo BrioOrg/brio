@@ -121,6 +121,7 @@ let checkFunctionPlot
 let checkCalculatrice
 let checkExtract
 let checkExtractLink
+let checkPickWords
 // packages/content imports its own modules without an extension, as the bundlers expect; Node's
 // type stripping does not guess one, so add `.ts` to the relative imports it cannot resolve.
 register(
@@ -153,6 +154,7 @@ try {
   ;({ checkFunctionPlot } = await import('../packages/content/src/function-rules.ts'))
   ;({ checkCalculatrice } = await import('../packages/content/src/calculatrice-rules.ts'))
   ;({ checkExtract, checkExtractLink } = await import('../packages/content/src/extract.ts'))
+  ;({ checkPickWords } = await import('../packages/content/src/words.ts'))
 } catch (e) {
   console.error(
     '✗ check-content loads packages/content as TypeScript: run `pnpm check:content`\n' +
@@ -1012,6 +1014,7 @@ function checkExtracts(doc, file) {
       const path = `sections[id=${section.id}].blocks[${i}]`
       const link = block.type === 'exercise' ? checkExtractLink(block.about, extracts) : null
       const issues = block.type === 'extract' ? checkExtract(block) : link ? [link] : []
+      if (block.exerciseType === 'pick-words') issues.push(...checkPickWords(block))
       for (const issue of issues) fail(file, `${path}.${issue.path}`, issue.message)
     }
   }

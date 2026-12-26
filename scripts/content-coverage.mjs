@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url'
 
 const LEVELS = ['6e', '5e', '4e', '3e']
 /** Same list as backend TypesCorrigeables: the types a submission can grade. */
-const GRADABLE = new Set(['multiple-choice', 'short-answer', 'numeric', 'fill-blank'])
+const GRADABLE = new Set(['multiple-choice', 'short-answer', 'numeric', 'fill-blank', 'pick-words'])
 /** AUTHORING.md, « Volume minimum d'exercices ». */
 const MIN_EXERCISES = 3
 const MAX_PAPER = 2
@@ -29,7 +29,7 @@ const COMPLETION = 0.8
 /** Below this many single-answer QCMs, the position of the right choice says nothing. */
 const MIN_QCM_FOR_POSITION = 4
 /** What a student receives: never an answer, nor an explanation that states it. */
-const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'template', 'bank', 'unit', 'statement', 'program']
+const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'template', 'bank', 'passage', 'unit', 'statement', 'program']
 
 const pct = (n) => `${Math.round(n * 100)} %`
 
