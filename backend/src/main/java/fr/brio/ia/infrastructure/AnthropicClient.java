@@ -9,6 +9,7 @@ import fr.brio.ia.domain.TuteurIndisponibleException;
 import fr.brio.ia.domain.TuteurModelResponse;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
@@ -18,15 +19,21 @@ import org.springframework.web.client.RestClientResponseException;
 
 /**
  * Thin HTTP wrapper around the Anthropic Messages API.
- * Forces the repondre tool on every call; callers receive a parsed
- * TuteurModelResponse directly.
+ * Asks for the repondre tool on every call; callers receive a parsed
+ * TuteurModelResponse directly. The model refuses a forced tool, so the
+ * instruction asks for it and a reply without it is asked again once.
  */
 @Component
 public class AnthropicClient {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(AnthropicClient.class);
     private static final String MESSAGES_PATH = "/v1/messages";
-    private static final int MAX_TOKENS = 1024;
+    /** Room for the model's thinking, which counts as output. */
+    private static final int MAX_TOKENS = 8000;
+    private static final String EFFORT = "low";
+    private static final int MAX_TRIES = 2;
+    private static final String TOOL_INSTRUCTION =
+            "Tu réponds toujours en appelant l'outil repondre, une seule fois, sans autre texte.";
 
     private final RestClient restClient;
     private final AnthropicProperties properties;
@@ -46,13 +53,19 @@ public class AnthropicClient {
     public TuteurModelResponse ask(String systemPrompt, String chapterContext, String userContent) {
         MessagesRequest request = buildRequest(systemPrompt, chapterContext, userContent);
         try {
-            String responseBody = restClient.post()
-                    .uri(MESSAGES_PATH)
-                    .contentType(org.springframework.http.MediaType.APPLICATION_JSON)
-                    .body(request)
-                    .retrieve()
-                    .body(String.class);
-            return parseResponse(responseBody);
+            for (int attempt = 1; attempt <= MAX_TRIES; attempt++) {
+                String responseBody = restClient.post()
+                        .uri(MESSAGES_PATH)
+                        .contentType(org.springframework.http.MediaType.APPLICATION_JSON)
+                        .body(request)
+                        .retrieve()
+                        .body(String.class);
+                Optional<TuteurModelResponse> response = parseResponse(responseBody);
+                if (response.isPresent()) {
+                    return response.get();
+                }
+            }
+            throw new TuteurIndisponibleException();
         } catch (RestClientResponseException ex) {
             LOGGER.warn("Tutor provider returned HTTP {}", ex.getStatusCode().value());
             throw new TuteurIndisponibleException();
@@ -64,7 +77,8 @@ public class AnthropicClient {
 
     private MessagesRequest buildRequest(String systemPrompt, String chapterContext, String userContent) {
         List<SystemBlock> system = List.of(
-                new SystemBlock("text", systemPrompt, new CacheControl("ephemeral")));
+                new SystemBlock("text", systemPrompt, new CacheControl("ephemeral")),
+                new SystemBlock("text", TOOL_INSTRUCTION, null));
 
         List<ContentBlock> userBlocks = List.of(
                 new ContentBlock("text", chapterContext, new CacheControl("ephemeral")),
@@ -75,18 +89,30 @@ public class AnthropicClient {
                 MAX_TOKENS,
                 system,
                 List.of(buildRepondreTool()),
-                new ToolChoice("tool", "repondre"),
+                new ToolChoice("auto"),
+                new OutputConfig(EFFORT),
                 List.of(new MessageBlock("user", userBlocks)));
     }
 
-    private TuteurModelResponse parseResponse(String responseBody) {
+    /** Empty when the reply has no complete tool call: asking again can succeed. */
+    private Optional<TuteurModelResponse> parseResponse(String responseBody) {
         try {
             JsonNode root = objectMapper.readTree(responseBody);
+            String stop = root.path("stop_reason").asText();
+            if ("refusal".equals(stop)) {
+                LOGGER.warn("Tutor provider declined the question");
+                return Optional.of(new TuteurModelResponse(false, "", List.of()));
+            }
+            // Any other stop can leave a tool call cut short.
+            if (!"tool_use".equals(stop)) {
+                LOGGER.warn("Tutor provider stopped without the answer tool ({})", stop);
+                return Optional.empty();
+            }
             for (JsonNode part : root.path("content")) {
                 if ("tool_use".equals(part.path("type").asText())
                         && "repondre".equals(part.path("name").asText())
                         && part.path("input").isObject()) {
-                    return objectMapper.treeToValue(part.path("input"), TuteurModelResponse.class);
+                    return Optional.of(objectMapper.treeToValue(part.path("input"), TuteurModelResponse.class));
                 }
             }
         } catch (JsonProcessingException | IllegalArgumentException ex) {
@@ -94,7 +120,7 @@ public class AnthropicClient {
             throw new TuteurIndisponibleException();
         }
         LOGGER.warn("Tutor provider response omitted the answer tool");
-        throw new TuteurIndisponibleException();
+        return Optional.empty();
     }
 
     private ToolDefinition buildRepondreTool() {
@@ -112,11 +138,13 @@ public class AnthropicClient {
         InputSchema inputSchema = new InputSchema(
                 "object",
                 Map.of("repondable", repondableSchema, "reponse", reponseSchema, "citations", citationsSchema),
-                List.of("repondable", "reponse", "citations"));
+                List.of("repondable", "reponse", "citations"),
+                false);
 
         return new ToolDefinition(
                 "repondre",
                 "Fournit une réponse structurée à la question de l'étudiant à partir du contenu du chapitre.",
+                true,
                 inputSchema);
     }
 
@@ -128,8 +156,10 @@ public class AnthropicClient {
             List<SystemBlock> system,
             List<ToolDefinition> tools,
             @JsonProperty("tool_choice") ToolChoice toolChoice,
+            @JsonProperty("output_config") OutputConfig outputConfig,
             List<MessageBlock> messages) {}
 
+    @JsonInclude(JsonInclude.Include.NON_NULL)
     record SystemBlock(
             String type,
             String text,
@@ -140,14 +170,18 @@ public class AnthropicClient {
     record ToolDefinition(
             String name,
             String description,
+            boolean strict,
             @JsonProperty("input_schema") InputSchema inputSchema) {}
 
     record InputSchema(
             String type,
             Map<String, Object> properties,
-            List<String> required) {}
+            List<String> required,
+            boolean additionalProperties) {}
 
-    record ToolChoice(String type, String name) {}
+    record ToolChoice(String type) {}
+
+    record OutputConfig(String effort) {}
 
     record MessageBlock(String role, List<ContentBlock> content) {}
 

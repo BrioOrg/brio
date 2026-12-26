@@ -373,4 +373,16 @@ class TuteurServiceTest {
         assertThatExceptionOfType(CoursNotFoundException.class)
                 .isThrownBy(() -> service.askCours(coursId, "Une question", null));
     }
+
+    @Test
+    void numbersOfAListAreNotTheAnswer() {
+        var three = new ExerciceDefinition(
+                UUID.randomUUID(), "chapitre", "numeric", List.of(), null, "{\"answer\": 3, \"tolerance\": 0}");
+        String list = "Avance pas à pas :\n1. **Regarde** l'énoncé.\n2. Calcule.\n3. Vérifie.";
+
+        assertThat(service.disclosesAnswer(list, three, "")).isFalse();
+        assertThat(service.disclosesAnswer(list + " Tu trouves 3.", three, "")).isTrue();
+        assertThat(service.disclosesAnswer("3. Voilà la réponse.", three, "")).isTrue();
+        assertThat(service.disclosesAnswer("1. Calcule.\n\n3", three, "")).isTrue();
+    }
 }

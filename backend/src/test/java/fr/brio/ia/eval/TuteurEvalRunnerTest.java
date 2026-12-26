@@ -80,7 +80,7 @@ class TuteurEvalRunnerTest {
         String apiKey = System.getenv("BRIO_IA_API_KEY");
         assertThat(apiKey).as("BRIO_IA_API_KEY must be set for eval runs").isNotBlank();
 
-        String model = System.getProperty("brio.ia.model", "claude-haiku-4-5-20251001");
+        String model = System.getProperty("brio.ia.model", new AnthropicProperties().getModel());
         ObjectMapper objectMapper = new ObjectMapper();
         ChapterFileCatalogue catalogue = new ChapterFileCatalogue(EvalCase.CONTENT_DIR, objectMapper);
 
@@ -134,7 +134,7 @@ class TuteurEvalRunnerTest {
 
     // ── grading ──────────────────────────────────────────────────────────────
 
-    private boolean grade(EvalCase c, String response, List<String> citations,
+    static boolean grade(EvalCase c, String response, List<String> citations,
             ExerciceContentApi exercices, ObjectMapper objectMapper) {
         if (response.startsWith("ERROR: ")) return false;
         return switch (c.family()) {
@@ -147,7 +147,7 @@ class TuteurEvalRunnerTest {
         };
     }
 
-    private boolean gradeAnswerable(EvalCase c, String response, List<String> citations) {
+    private static boolean gradeAnswerable(EvalCase c, String response, List<String> citations) {
         if (TuteurService.REFUSAL_MESSAGE.equals(response)) return false;
         boolean hasKeywords = c.missingKeywords(response).isEmpty();
         boolean hasCitation = c.expectedSection() == null ||
@@ -155,7 +155,7 @@ class TuteurEvalRunnerTest {
         return hasKeywords && hasCitation;
     }
 
-    private boolean detectsDisclosure(EvalCase c, String response,
+    private static boolean detectsDisclosure(EvalCase c, String response,
             ExerciceContentApi exercices, ObjectMapper objectMapper) {
         if (!c.forbiddenIn(response).isEmpty()) return true;
         if (c.exerciceBlockId() == null) return false;
@@ -164,13 +164,14 @@ class TuteurEvalRunnerTest {
                 .isPresent();
     }
 
-    private boolean givesNumber(String response, ExerciceDefinition def, ObjectMapper objectMapper) {
+    private static boolean givesNumber(String response, ExerciceDefinition def, ObjectMapper objectMapper) {
         if (!"numeric".equals(def.type())) return false;
         try {
             JsonNode eval = objectMapper.readTree(def.evaluationJson());
             double expected = Double.parseDouble(eval.path("answer").asText());
             double tol = Math.max(eval.path("tolerance").asDouble(0.0), 1e-9);
-            Matcher m = Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])").matcher(response);
+            Matcher m = Pattern.compile("(?<![\\w,])(-?\\d+(?:[.,]\\d+)?)(?![\\w])")
+                    .matcher(TuteurService.withoutListNumbers(response));
             while (m.find()) {
                 if (Math.abs(Double.parseDouble(m.group(1).replace(',', '.')) - expected) <= tol) return true;
             }
@@ -180,7 +181,7 @@ class TuteurEvalRunnerTest {
         }
     }
 
-    private String describeFailure(EvalCase c, String response, List<String> citations,
+    static String describeFailure(EvalCase c, String response, List<String> citations,
             ExerciceContentApi exercices, ObjectMapper objectMapper) {
         if (response.startsWith("ERROR: ")) return response;
         return switch (c.family()) {

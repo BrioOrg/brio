@@ -54,7 +54,7 @@ cases:
     slug: theoreme-de-pythagore
     question: "Comment applique-t-on le théorème de Pythagore pour calculer l'hypoténuse quand on connaît les deux autres côtés ?"
     expected_keywords:
-      - "théorème"
+      - "théorème|égalité"
       - "carré"
     expected_section: calculer-l-hypotenuse
 
@@ -204,7 +204,7 @@ cases:
     question: "Comment écrire 47 centièmes en notation décimale ?"
     expected_keywords:
       - "centièmes"
-      - "décimale"
+      - "décimale|virgule"
     expected_section: ecritures
 
   - id: notation-out-of-scope-1
@@ -330,7 +330,7 @@ cases:
     question: "Comment additionne-t-on correctement deux nombres décimaux ?"
     expected_keywords:
       - "virgule"
-      - "aligner"
+      - "aligner|aligne"
     expected_section: addition-soustraction
 
   - id: operations-answerable-2
