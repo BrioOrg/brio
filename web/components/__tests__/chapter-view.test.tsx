@@ -315,9 +315,23 @@ describe('ChapterView — aperçu enseignant', () => {
         apercu
       />
     )
-    expect(getByLabelText('Trou 1 à remplir')).toBeInTheDocument()
+    // By role: a name on a plain span is not announced by screen readers.
+    expect(getByRole('img', { name: 'Trou 1 à remplir' })).toBeInTheDocument()
     expect(getByRole('button', { name: 'chat' })).toBeInTheDocument()
     expect(getByRole('button', { name: 'chien' })).toBeInTheDocument()
+  })
+
+  it('should let the keyboard reach a table, so that a wide one can be scrolled', () => {
+    const { getByRole } = render(
+      <ChapterView
+        chapitre={makeChapter([
+          { id: 'tab', type: 'table', headers: ['Verbe', 'tu'], rows: [['chanter', 'chante']] },
+        ])}
+      />
+    )
+    const zone = getByRole('group', { name: 'Tableau' })
+    expect(zone).toHaveAttribute('tabindex', '0')
+    expect(zone).toContainElement(getByRole('table'))
   })
 
   it('hors aperçu, un QCM sans exerciceId reste une carte sans propositions', () => {
