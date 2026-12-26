@@ -14,7 +14,7 @@ les faire travailler ni les corriger (ADR 0058).
 | Slug prévu | Titre | Compétences | Statut |
 |---|---|---|---|
 | `recits-des-origines` | Récits des origines | `c3.cul.origines.comparer-recits`<br>`c3.cul.origines.interpreter-symboles`<br>`c3.lec.comprendre.degager-sens-global` | 🔲 |
-| `poesie` | Dire le monde en poésie | `c3.cul.poesie.reconnaitre-formes`<br>`c3.cul.poesie.apprecier-images`<br>`c3.voc.comprendre.elucider-mot` | 🔲 |
+| `poesie` | Dire le monde en poésie | `c3.cul.poesie.reconnaitre-formes`<br>`c3.cul.poesie.apprecier-images`<br>`c3.voc.comprendre.elucider-mot` | 📝 |
 | `ruses-au-theatre` | Ruses au théâtre | `c3.cul.theatre.comprendre-ruse`<br>`c3.lec.comprendre.rattacher-genre` | 🔲 |
 | `recits-d-aventure` | Récits d’aventure | `c3.cul.aventure.analyser-elan`<br>`c3.lec.comprendre.reperer-liens-logiques`<br>`c3.lec.comprendre.reperer-explicite` | 🔲 |
 | `monstres` | Rencontrer des monstres | `c3.cul.monstres.caracteriser`<br>`c3.cul.monstres.percevoir-humanite`<br>`c3.cul.monstres.degager-visee`<br>`c3.lec.comprendre.inferer-implicite`<br>`c3.lec.comprendre.suivre-reprises`<br>`c3.lec.comprendre.justifier-reponse`<br>`c3.lec.oeuvre.relier-references` | 📝 |
