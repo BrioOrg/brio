@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "id": "sujet-et-verbe",
+  "title": "Le sujet et l’accord du verbe",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 38,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le groupe sujet, même quand il se cache ;",
+            "accorder le verbe avec son sujet ;",
+            "te relire sans tomber dans les pièges."
+          ]
+        },
+        {
+          "id": "rappel-verbe",
+          "type": "prose",
+          "text": "Pour trouver le verbe conjugué, change le temps de la phrase : le mot qui change est le verbe. « Le phare **brille**. » → « Le phare **brillait**. »"
+        },
+        {
+          "id": "ex-rappel-verbe",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe conjugué.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Les vagues frappent le rocher.",
+          "expected": [2],
+          "explanation": "Au passé, on dit « Les vagues **frappaient** le rocher » : le mot qui change est « frappent »."
+        },
+        {
+          "id": "ex-rappel-terminaisons",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les pronoms devant le bon verbe.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "{} regardons la mer. {} regardes la mer. {} regardent la mer.",
+          "bank": ["Tu", "Vous", "Nous", "Elles"],
+          "expected": ["Nous", "Tu", "Elles"],
+          "explanation": "-ons va avec *nous*, -es avec *tu*, -ent avec *ils* ou *elles*. Avec *vous*, on écrirait « regardez »."
+        }
+      ]
+    },
+    {
+      "id": "trouver-le-sujet",
+      "title": "Trouver le groupe sujet",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Compare ces deux phrases. Qu’est-ce qui change dans le verbe ? Quel groupe a provoqué ce changement ?"
+        },
+        {
+          "id": "phrase-singulier",
+          "type": "sentence",
+          "text": "[Le gardien] [allume] [la lampe].",
+          "groups": ["subject", "verb", "direct-object"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "« Le gardien » est au singulier : le verbe aussi."
+        },
+        {
+          "id": "phrase-pluriel",
+          "type": "sentence",
+          "text": "[Les gardiens] [allument] [la lampe].",
+          "groups": ["subject", "verb", "direct-object"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "« la lampe » n’a pas bougé : c’est le sujet qui commande."
+        },
+        {
+          "id": "def-sujet",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le sujet",
+          "text": "Le sujet est le mot ou le groupe de mots qui **commande l’accord du verbe**. Le verbe prend la même personne et le même nombre que lui."
+        },
+        {
+          "id": "tip-c-est-qui",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test « c’est … qui »",
+          "text": "Encadre le groupe par « c’est … qui » : « **C’est** le gardien **qui** allume la lampe. » Seul le sujet entre dans ce cadre. Tu peux aussi le remplacer par *il*, *elle*, *ils* ou *elles*."
+        },
+        {
+          "id": "ex-test",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le matin, les pêcheurs quittent le port. » Quelle phrase montre quel est le sujet ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est le matin que les pêcheurs quittent le port.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est le port que les pêcheurs quittent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ce sont les pêcheurs qui quittent le port.",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec « ce sont … **qui** », on trouve le sujet : « les pêcheurs ». Les deux autres phrases utilisent « **que** » : elles isolent un autre groupe."
+        },
+        {
+          "id": "ex-groupe-sujet",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe sujet.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ce soir, un grand bateau entre dans le port.",
+          "expected": [2, 3, 4],
+          "explanation": "« C’est **un grand bateau** qui entre dans le port. » Le groupe sujet compte trois mots. « Ce soir » dit quand."
+        },
+        {
+          "id": "ex-quel-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Au loin, la lumière du phare guide les marins. » Quel est le groupe sujet ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les marins",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la lumière du phare",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "du phare",
+              "correct": false
+            }
+          ],
+          "explanation": "« C’est **la lumière du phare** qui guide les marins. » Le groupe est entier : « du phare » complète « la lumière ». « les marins » vient après le verbe, et ce ne sont pas eux qui guident."
+        }
+      ]
+    },
+    {
+      "id": "accorder-le-verbe",
+      "title": "Accorder le verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-regle",
+          "type": "prose",
+          "text": "Pour accorder un verbe sans te tromper, suis toujours les mêmes étapes :"
+        },
+        {
+          "id": "regle-accord",
+          "type": "list",
+          "items": [
+            "D’abord, je trouve le verbe.",
+            "Ensuite, je trouve son sujet avec « c’est … qui ».",
+            "Puis je remplace le sujet par un pronom : *il*, *elle*, *ils*, *elles*, *nous* ou *vous*.",
+            "Enfin, j’écris la terminaison qui va avec ce pronom."
+          ]
+        },
+        {
+          "id": "table-sujets",
+          "type": "table",
+          "headers": ["Le sujet", "Je pense", "J’écris"],
+          "rows": [
+            ["Le gardien et son fils", "ils", "Le gardien et son fils **montent**"],
+            ["Lina et moi", "nous", "Lina et moi **montons**"],
+            ["Lina et toi", "vous", "Lina et toi **montez**"],
+            ["Tout le monde", "il", "Tout le monde **monte**"]
+          ]
+        },
+        {
+          "id": "ex-accord-present",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes entre parenthèses au présent.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les mouettes (crier) {}.\nLe vent (pousser) {} les nuages.",
+          "expected": [["crient"], ["pousse"]],
+          "explanation": "Les mouettes → elles **crient**. Le vent → il **pousse** : « les nuages » n’est pas le sujet."
+        },
+        {
+          "id": "ex-deux-sujets",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes entre parenthèses au présent.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Noé et sa sœur (chercher) {} des crabes.\nInès et moi (observer) {} les bateaux.",
+          "expected": [["cherchent"], ["observons"]],
+          "explanation": "Noé et sa sœur → ils **cherchent**. Inès et moi → nous **observons**."
+        },
+        {
+          "id": "ex-tout-le-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tout le monde regardent l’horizon.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tout le monde regardes l’horizon.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Tout le monde regarde l’horizon.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Tout le monde » parle de plusieurs personnes, mais c’est un singulier : on pense « **il** regarde »."
+        },
+        {
+          "id": "ex-mettre-au-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le marin » par « Les marins ». Change seulement ce qui s’accorde avec le sujet.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le marin plie la voile et rentre au port.",
+          "expected": ["Les marins plient la voile et rentrent au port."],
+          "explanation": "Les deux verbes ont le même sujet : « Les marins **plient** […] et **rentrent** ». « la voile » n’est pas le sujet : elle ne change pas."
+        }
+      ]
+    },
+    {
+      "id": "les-pieges",
+      "title": "Quand le sujet se cache",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-pieges",
+          "type": "prose",
+          "text": "Le sujet n’est pas toujours juste devant le verbe. Voici les trois pièges les plus fréquents."
+        },
+        {
+          "id": "piege-loin",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 1 : un nom s’est glissé avant le verbe",
+          "text": "« Les lumières **du port** brillent. » Le nom le plus proche du verbe est « port », au singulier. Mais ce sont les **lumières** qui brillent : le verbe est au pluriel."
+        },
+        {
+          "id": "phrase-loin",
+          "type": "sentence",
+          "text": "[Les lumières du port] [brillent].",
+          "groups": ["subject", "verb"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "On accorde avec le nom principal du groupe : « lumières »."
+        },
+        {
+          "id": "ex-nom-proche",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes entre parenthèses au présent.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le bruit des vagues (réveiller) {} Malo.\nLes volets de la maison (claquer) {}.",
+          "expected": [["réveille"], ["claquent"]],
+          "explanation": "C’est **le bruit** qui réveille Malo : singulier. Ce sont **les volets** qui claquent : pluriel."
+        },
+        {
+          "id": "piege-pronom",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 2 : un pronom est collé au verbe",
+          "text": "« Le gardien **les** salue. » Ici, « les » n’est pas le sujet : il remplace les personnes saluées. « C’est le gardien qui les salue » : le verbe reste au singulier."
+        },
+        {
+          "id": "ex-pronom-ecran",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le capitaine les appelle.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le capitaine les appellent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le capitaine les appelles.",
+              "correct": false
+            }
+          ],
+          "explanation": "« C’est **le capitaine** qui les appelle » : on pense « il appelle ». Le mot « les » est placé devant le verbe, mais il ne commande pas l’accord."
+        },
+        {
+          "id": "piege-inverse",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 3 : le sujet est après le verbe",
+          "text": "« Dans le ciel tournent **trois mouettes**. » « Ce sont trois mouettes qui tournent » : le sujet est derrière le verbe, et l’accord ne change pas."
+        },
+        {
+          "id": "ex-sujet-inverse",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe sujet.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Au bout de la jetée attendent deux vieux pêcheurs.",
+          "expected": [6, 7, 8],
+          "explanation": "« Ce sont **deux vieux pêcheurs** qui attendent. » Le sujet est après le verbe. « Au bout de la jetée » dit où."
+        }
+      ]
+    },
+    {
+      "id": "exercices-sujet-verbe",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-choisir-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe peut être le sujet de « … dansent sur l’eau » ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La barque des enfants",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les reflets de la lune",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le reflet des étoiles",
+              "correct": false
+            }
+          ],
+          "explanation": "« dansent » est au pluriel : il faut un sujet au pluriel, « **Les reflets** de la lune ». Dans les deux autres groupes, le nom principal est au singulier : « La barque », « Le reflet »."
+        },
+        {
+          "id": "ex-deux-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes qui ont pour sujet « Les enfants ».",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Les enfants ramassent des galets, construisent une tour, puis la mer arrive.",
+          "expected": [2, 5],
+          "explanation": "Les enfants ramassent et construisent. Le verbe « arrive » a un autre sujet : « la mer »."
+        },
+        {
+          "id": "ex-melange",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes entre parenthèses au présent.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "template": "Les cris de la mouette (surprendre) {} Zoé.\nSous le rocher (dormir) {} un crabe.\nLe marin les (saluer) {}.",
+          "expected": [["surprennent"], ["dort"], ["salue"]],
+          "explanation": "Ce sont **les cris** qui surprennent Zoé. C’est **un crabe** qui dort. C’est **le marin** qui les salue."
+        },
+        {
+          "id": "ex-corriger",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tom a écrit : « Le frère de mes voisines arrivent demain. » Quelle remarque l’aide à se corriger ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le verbe s’accorde avec « demain », qui est au singulier.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le verbe s’accorde avec « voisines », qui est au pluriel.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le verbe s’accorde avec « Le frère », qui est au singulier.",
+              "correct": true
+            }
+          ],
+          "explanation": "« C’est **le frère** de mes voisines qui arrive » : il **arrive**. Tom a accordé avec « voisines », le nom le plus proche du verbe. « demain » dit quand."
+        },
+        {
+          "id": "ex-imparfait",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « La vague » par « Les vagues ». Change seulement ce qui s’accorde avec le sujet.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La vague montait et frappait la porte du phare.",
+          "expected": ["Les vagues montaient et frappaient la porte du phare."],
+          "explanation": "À l’imparfait aussi, le verbe suit le sujet : « elles **montaient** », « elles **frappaient** ». « la porte du phare » n’est pas le sujet."
+        },
+        {
+          "id": "ex-qui-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les marins que le gardien salue rentrent au port. » Quel est le sujet du verbe « salue » ?",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les marins",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le gardien",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "au port",
+              "correct": false
+            }
+          ],
+          "explanation": "« C’est **le gardien** qui salue » : le verbe est au singulier. Les marins sont salués, et ce sont eux qui **rentrent** : ils sont le sujet de l’autre verbe."
+        },
+        {
+          "id": "ex-inverser",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « un vieux bateau » par « trois vieux bateaux ». Change seulement ce qui s’accorde.",
+          "competencies": ["c3.gra.accords.accorder-sujet-verbe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Dans la baie flotte un vieux bateau.",
+          "expected": ["Dans la baie flottent trois vieux bateaux."],
+          "explanation": "« Ce sont trois vieux bateaux qui **flottent** » : le sujet est après le verbe, et le verbe passe au pluriel."
+        }
+      ]
+    }
+  ]
+}
