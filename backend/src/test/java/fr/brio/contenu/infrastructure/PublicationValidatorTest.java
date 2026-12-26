@@ -58,7 +58,7 @@ class PublicationValidatorTest {
     private void targetChapterExists() {
         Chapitre chapitre = new Chapitre(
                 "theoreme-de-pythagore", "{\"sections\":[{\"id\":\"enonce-du-theoreme\"}]}",
-                "3e", "mathematiques", 0, "published", "Pythagore", 0, "hash");
+                "3e", "mathematiques", 0, "published", "Pythagore", 0, null, "hash");
         lenient().doReturn(Optional.of(chapitre)).when(chapitreRepository)
                 .findByNiveauCodeAndMatiereCodeAndIdAndStatut(
                         "3e", "mathematiques", "theoreme-de-pythagore", "published");
@@ -95,7 +95,7 @@ class PublicationValidatorTest {
     void shouldBlockPublicationWhenAnchorIsNotASectionOfTarget() throws Exception {
         Chapitre chapitre = new Chapitre(
                 "theoreme-de-pythagore", "{\"sections\":[{\"id\":\"autre-section\"}]}",
-                "3e", "mathematiques", 0, "published", "Pythagore", 0, "hash");
+                "3e", "mathematiques", 0, "published", "Pythagore", 0, null, "hash");
         lenient().doReturn(Optional.of(chapitre)).when(chapitreRepository)
                 .findByNiveauCodeAndMatiereCodeAndIdAndStatut(any(), any(), any(), any());
 

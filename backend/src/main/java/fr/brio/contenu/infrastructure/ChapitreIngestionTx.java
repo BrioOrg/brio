@@ -89,6 +89,7 @@ class ChapitreIngestionTx {
 
         String titre = doc.get("title").asText();
         int duree = doc.path("estimatedDurationMinutes").asInt(0);
+        String rubrique = doc.path("strand").asText(null);
         String statut = doc.path("status").asText("published");
 
         // Pre-fetch existing exercises to reuse UUIDs (ADR 0010).
@@ -109,14 +110,14 @@ class ChapitreIngestionTx {
 
         if (existing.isEmpty()) {
             chapitreRepository.save(new Chapitre(
-                    chapitreId, contentJson, niveau, matiere, ordre, statut, titre, duree, hash));
+                    chapitreId, contentJson, niveau, matiere, ordre, statut, titre, duree, rubrique, hash));
             exerciceRepository.saveAll(newExercices);
             publierStructure(doc, chapitreId, niveau, matiere, ordre);
             return new ChapterResult(chapitreId, ChapterResult.Status.CREATED, null);
         }
 
         Chapitre chapitre = existing.get();
-        chapitre.update(contentJson, hash, titre, duree, statut, ordre);
+        chapitre.update(contentJson, hash, titre, duree, rubrique, statut, ordre);
         chapitreRepository.save(chapitre);
 
         upsertExercices(chapitreId, newExercices, existingUuids.keySet());

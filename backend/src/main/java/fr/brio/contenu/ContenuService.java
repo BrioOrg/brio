@@ -102,7 +102,8 @@ public class ContenuService {
                     .computeIfAbsent(ch.getNiveauCode(), k -> new LinkedHashMap<>())
                     .computeIfAbsent(ch.getMatiereCode(), k -> new ArrayList<>())
                     .add(new CatalogueChapitreDto(
-                            ch.getId(), ch.getTitre(), ch.getDureeEstimeeMinutes(), ch.getOrdre()));
+                            ch.getId(), ch.getTitre(), ch.getDureeEstimeeMinutes(), ch.getOrdre(),
+                            ch.getRubrique()));
         }
 
         return niveaux.stream()

@@ -1155,6 +1155,20 @@ function checkWrittenExerciseCatalogue(exercises, file) {
   }
 }
 
+// Headings the catalogue lists chapters under (ADR 0064). A chapter without one, or with a
+// misspelt one, would open a stray group in front of students.
+const STRANDS = new Map([['francais', ['Lire', 'Langue', 'Écrire']]])
+
+function checkStrand(doc, file) {
+  const allowed = STRANDS.get(doc.subject)
+  if (allowed && !allowed.includes(doc.strand)) {
+    fail(file, 'strand', `expected one of ${allowed.join(', ')}, got ${doc.strand ?? 'nothing'}`)
+  }
+  if (!allowed && doc.strand !== undefined) {
+    fail(file, 'strand', `${doc.subject} chapters are a single list: no strand`)
+  }
+}
+
 const filesById = new Map()
 
 let fileCount = 0
@@ -1179,6 +1193,7 @@ for (const file of contentFiles) {
     checkToneBlocks(doc, file)
     checkBlockIds(doc, file)
     if (isChapterFile(file) && typeof doc.id === 'string') {
+      checkStrand(doc, file)
       filesById.set(doc.id, [...(filesById.get(doc.id) ?? []), file])
     }
     fileCount++

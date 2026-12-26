@@ -25,6 +25,11 @@
       "description": "Free-text school level, e.g. '3e', 'seconde'. Not a controlled taxonomy yet.",
       "$ref": "#/$defs/plainText"
     },
+    "strand": {
+      "description": "French heading the chapter is listed under in the catalogue, shown as written, e.g. 'Lire', 'Langue', 'Écrire' (ADR 0064). Absent when the subject is a single list.",
+      "$ref": "#/$defs/plainText",
+      "maxLength": 40
+    },
     "difficulty": { "$ref": "#/$defs/difficulty" },
     "estimatedDurationMinutes": { "$ref": "#/$defs/durationMinutes" },
     "status": {
