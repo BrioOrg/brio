@@ -733,12 +733,27 @@ function capitaliser(s: string): string {
 const NODE_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
 /**
- * Normalisation d'une réponse courte, celle du correcteur (ADR 0012) : espaces de bord retirés,
- * accents retirés, minuscules sauf `caseSensitive`, ponctuation finale ignorée.
+ * Normalisation d'une réponse courte, celle du correcteur (ADR 0012) : apostrophes, espaces et
+ * ligatures unifiés, accents retirés sauf `exactSpelling`, minuscules sauf `caseSensitive`,
+ * ponctuation finale ignorée.
  */
-function normaliserReponse(reponse: string, sensibleCasse: boolean): string {
-  const sansAccents = reponse.trim().normalize('NFD').replace(/\p{M}/gu, '')
-  return (sensibleCasse ? sansAccents : sansAccents.toLowerCase()).replace(/[\s.!?;]+$/, '')
+function normaliserReponse(
+  reponse: string,
+  sensibleCasse: boolean,
+  accentsObligatoires: boolean
+): string {
+  const texte = reponse
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/\s+/g, ' ')
+    .replace(/œ/g, 'oe')
+    .replace(/Œ/g, 'OE')
+    .replace(/æ/g, 'ae')
+    .replace(/Æ/g, 'AE')
+    .trim()
+  const lettres = accentsObligatoires
+    ? texte.normalize('NFC')
+    : texte.normalize('NFD').replace(/\p{M}/gu, '')
+  return (sensibleCasse ? lettres : lettres.toLowerCase()).replace(/[\s.!?;]+$/, '')
 }
 
 type ProblemeBrut = { code: string; champ?: string; gravite?: Gravite; message?: string }
@@ -901,7 +916,9 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
       if (new Set(remplies).size < remplies.length) {
         p.push({ code: REPONSES_EN_DOUBLE, champ: 'acceptedAnswers' })
       } else {
-        const normalisees = remplies.map((r) => normaliserReponse(r, b.caseSensitive === true))
+        const normalisees = remplies.map((r) =>
+          normaliserReponse(r, b.caseSensitive === true, b.exactSpelling === true)
+        )
         if (new Set(normalisees).size < normalisees.length) {
           p.push({ code: REPONSES_EN_DOUBLE, champ: 'acceptedAnswers', gravite: 'avertissement' })
         }
@@ -1599,7 +1616,14 @@ export function exerciceComplet(bloc: Bloc): boolean {
 }
 
 // Champs de correction d'un exercice : saisis dans l'éditeur, jamais montrés à l'élève.
-const CHAMPS_CORRECTION = ['expected', 'acceptedAnswers', 'answer', 'tolerance', 'caseSensitive']
+const CHAMPS_CORRECTION = [
+  'expected',
+  'acceptedAnswers',
+  'answer',
+  'tolerance',
+  'caseSensitive',
+  'exactSpelling',
+]
 
 function blocPourApercu(bloc: Bloc): Bloc {
   if (bloc.type === 'written') return { id: bloc.id, type: 'prose', text: bloc.titre }

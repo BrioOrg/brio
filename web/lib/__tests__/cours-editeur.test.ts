@@ -683,6 +683,11 @@ describe('validation avant publication', () => {
       })
       // Sensible à la casse : « M » et « m » sont deux réponses distinctes.
       expect(codes(court(['M', 'm'], true))).toEqual([])
+      // Accents obligatoires : « a » et « à » aussi ; la forme de l’apostrophe ne compte jamais.
+      expect(codes({ ...court(['a', 'à']), exactSpelling: true })).toEqual([])
+      expect(codes({ ...court(["l'eau", 'l’eau']), exactSpelling: true })).toEqual([
+        'DUPLICATE_ANSWERS:acceptedAnswers',
+      ])
     })
   })
 

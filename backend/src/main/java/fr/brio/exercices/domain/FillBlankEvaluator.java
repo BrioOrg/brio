@@ -61,8 +61,10 @@ class FillBlankEvaluator implements Evaluator {
             if (blank == null || !blank.isTextual() || blank.asText().isBlank()) {
                 throw new InvalidAnswerException("Blank " + (i + 1) + " must be a non-empty string");
             }
-            String submitted = ShortAnswerEvaluator.normalise(blank.asText(), caseSensitive);
-            String expected = ShortAnswerEvaluator.normalise(expectedNode.get(i).asText(), caseSensitive);
+            // Accents always count: the student places a tile the author wrote, so « a » where « à »
+            // is expected is a wrong choice, never a keyboard slip (ADR 0012).
+            String submitted = ShortAnswerEvaluator.normalise(blank.asText(), caseSensitive, true);
+            String expected = ShortAnswerEvaluator.normalise(expectedNode.get(i).asText(), caseSensitive, true);
             if (submitted.equals(expected)) {
                 correctCount++;
             }

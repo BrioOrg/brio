@@ -3,6 +3,7 @@
 - **Status**: Accepted
 - **Date**: 2026-08-23
 - **Deciders**: Pierce
+- **Amended**: 2026-12-26 (#517) — accents can count, and typography never does (see Amendment)
 
 ## Context
 
@@ -23,7 +24,7 @@ introducing false positives.
 
 We grade short-answer exercises with **deterministic normalised exact match**:
 
-1. Apply the same normalisation pipeline to the submitted text *and* to every
+1. Apply the same normalisation pipeline to the submitted text _and_ to every
    accepted answer before comparing.
 2. Normalisation pipeline (in order):
    - Trim leading and trailing whitespace.
@@ -40,9 +41,22 @@ We grade short-answer exercises with **deterministic normalised exact match**:
    only feedback channel available to a student who answers incorrectly.
 5. Accepted answers are never sent to clients.
 
+### Amendment (#517): spelling exercises
+
+French needs to tell `a` from `à`, which step 2 made impossible.
+
+- `exactSpelling: true` on a short answer keeps accents. The default stays lenient, so existing
+  exercises are graded as before. Case and end punctuation are still ignored.
+- On `fill-blank`, accents **always** count. The student places a tile the author wrote, so a
+  different accent is a different choice, never a keyboard slip.
+- In every case, what the keyboard decides is unified first: apostrophe shape (`’` and `'`), kind
+  and number of spaces, ligatures (`œ` and `oe`).
+- Other accepted spellings, such as the 1990 forms, are listed in `acceptedAnswers`.
+
 ## Consequences
 
 ### Positive
+
 - Grading is free, instant, and fully deterministic — reproducible in unit tests
   without any external dependency.
 - Explainable to students and teachers: "your answer is compared letter-for-letter
@@ -53,15 +67,17 @@ We grade short-answer exercises with **deterministic normalised exact match**:
   labels) without requiring separate exercise types.
 
 ### Negative / trade-offs
+
 - Teachers must enumerate variants explicitly (`hypothénuse`, `l'hypothénuse`,
   `les deux côtés de l'angle droit`, …). Authoring overhead is real.
 - A misspelling that preserves the root (`hypothenus`) is marked incorrect even
   if the student clearly understood the concept. This is by design: the evaluator
   tests knowledge, not approximate recall.
-- French synonyms or regional vocabulary (e.g. *cathètes* vs *côtés de l'angle
-  droit*) must be explicit variants; the system will not infer equivalence.
+- French synonyms or regional vocabulary (e.g. _cathètes_ vs _côtés de l'angle
+  droit_) must be explicit variants; the system will not infer equivalence.
 
 ### Follow-ups
+
 - AUTHORING.md must document the variant-enumeration requirement and make
   `explanation` mandatory for short-answer exercises.
 - A linting rule or schema constraint could enforce `explanation` presence on

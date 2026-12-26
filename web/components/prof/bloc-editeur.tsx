@@ -956,15 +956,26 @@ function ReponseCourteEditeur({ bloc, onModifier, onFocusBloc }: Props) {
     <div>
       <div className="mb-2 flex items-center justify-between gap-2">
         <LabelCorrection>Réponses acceptées</LabelCorrection>
-        <label className="flex shrink-0 items-center gap-1.5 font-prose text-xs text-ink-muted">
-          <input
-            type="checkbox"
-            checked={bloc.caseSensitive === true}
-            onChange={(e) => onModifier({ caseSensitive: e.target.checked })}
-            className="accent-accent"
-          />
-          Sensible à la casse
-        </label>
+        <span className="flex flex-wrap justify-end gap-x-4 gap-y-1">
+          <label className="flex shrink-0 items-center gap-1.5 font-prose text-xs text-ink-muted">
+            <input
+              type="checkbox"
+              checked={bloc.exactSpelling === true}
+              onChange={(e) => onModifier({ exactSpelling: e.target.checked || undefined })}
+              className="accent-accent"
+            />
+            Accents obligatoires
+          </label>
+          <label className="flex shrink-0 items-center gap-1.5 font-prose text-xs text-ink-muted">
+            <input
+              type="checkbox"
+              checked={bloc.caseSensitive === true}
+              onChange={(e) => onModifier({ caseSensitive: e.target.checked })}
+              className="accent-accent"
+            />
+            Sensible à la casse
+          </label>
+        </span>
       </div>
       <ul className={`flex flex-col gap-1.5 ${marqueGroupe}`} {...groupe('acceptedAnswers')}>
         {reponses.map((r, i) => (

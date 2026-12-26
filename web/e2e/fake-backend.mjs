@@ -120,6 +120,7 @@ const SENSITIVE_EVAL_FIELDS = [
   'tolerance',
   'acceptedAnswers',
   'caseSensitive',
+  'exactSpelling',
   'referenceAnswer',
   'rubric',
   'items',
@@ -1364,8 +1365,16 @@ async function exercice(exerciceId) {
 }
 
 // Mirrors ShortAnswerEvaluator.normalise (ADR 0012).
-function normalise(text, caseSensitive) {
-  let out = text.trim().normalize('NFD').replace(/\p{M}/gu, '')
+function normalise(text, caseSensitive, exactSpelling) {
+  let out = text
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/\s+/g, ' ')
+    .replace(/œ/g, 'oe')
+    .replace(/Œ/g, 'OE')
+    .replace(/æ/g, 'ae')
+    .replace(/Æ/g, 'AE')
+    .trim()
+  out = exactSpelling ? out.normalize('NFC') : out.normalize('NFD').replace(/\p{M}/gu, '')
   if (!caseSensitive) out = out.toLowerCase()
   return out.replace(/[\s.!?;]+$/, '')
 }
@@ -1373,6 +1382,7 @@ function normalise(text, caseSensitive) {
 /** Mirrors the backend's evaluators. `null`: an answer the backend would reject (400). */
 function evaluer(block, answer) {
   const caseSensitive = block.caseSensitive === true
+  const exact = block.exactSpelling === true
   switch (block.exerciseType) {
     case 'multiple-choice': {
       if (!Array.isArray(answer?.choiceIds)) return null
@@ -1389,15 +1399,18 @@ function evaluer(block, answer) {
     }
     case 'short-answer': {
       if (typeof answer?.text !== 'string' || answer.text.trim() === '') return null
-      const saisie = normalise(answer.text, caseSensitive)
-      const correct = block.acceptedAnswers.some((a) => normalise(a, caseSensitive) === saisie)
+      const saisie = normalise(answer.text, caseSensitive, exact)
+      const correct = block.acceptedAnswers.some(
+        (a) => normalise(a, caseSensitive, exact) === saisie
+      )
       return { correct, choiceFeedback: [], expectedValue: null }
     }
     case 'fill-blank': {
       const blanks = answer?.blanks
       if (!Array.isArray(blanks) || blanks.length !== block.expected.length) return null
       const correct = block.expected.every(
-        (e, i) => normalise(String(blanks[i]), caseSensitive) === normalise(e, caseSensitive)
+        (e, i) =>
+          normalise(String(blanks[i]), caseSensitive, true) === normalise(e, caseSensitive, true)
       )
       return { correct, choiceFeedback: [], expectedValue: null }
     }

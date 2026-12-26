@@ -70,7 +70,7 @@ si un code est ainsi partagé pour en garder une trace lisible.
 #### Authoring d'un exercice `short-answer`
 
 L'évaluateur applique un pipeline de normalisation identique à la soumission et à chaque
-`acceptedAnswer` avant de comparer : trim → suppression des accents (NFD) → minuscules (sauf
+`acceptedAnswer` avant de comparer : trim → suppression des accents (sauf `exactSpelling: true`) → minuscules (sauf
 `caseSensitive: true`) → suppression de la ponctuation et des espaces finaux (`[\s.!?;]+`).
 
 **`acceptedAnswers`** — liste exhaustive des formulations correctes après normalisation.
@@ -89,7 +89,13 @@ L'évaluateur applique un pipeline de normalisation identique à la soumission e
   fin d'`acceptedAnswer`.
 
 **`caseSensitive`** — laisser à `false` sauf si la casse est sémantiquement significative
-(noms de points géométriques, variables). La normalisation des accents s'applique toujours.
+(noms de points géométriques, variables). Les accents
+dépendent de `exactSpelling`.
+
+**`exactSpelling`** — `true` quand l'exercice évalue l'orthographe (`a` / `à`, `mange` / `mangé`) :
+les accents comptent. `false` par défaut. Lister alors les graphies admises, dont celles de 1990
+(`"connaître"` et `"connaitre"`). L'apostrophe (`'` ou `’`), les espaces et `œ` / `oe` ne comptent
+jamais. Dans un `fill-blank`, les accents comptent toujours.
 
 **`explanation`** — **obligatoire** sur un `short-answer`. C'est le seul retour disponible
 quand l'élève se trompe ; sans lui, l'interface affiche un message générique qui ne l'aide pas.

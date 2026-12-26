@@ -349,7 +349,12 @@
           "uniqueItems": true
         },
         "caseSensitive": {
-          "description": "Controls case-folding only. NFD normalisation and accent removal always apply regardless of this flag — a student typing on a phone keyboard should not be penalised for missing accents. Use true for answers where letter case is semantically meaningful: variable names (x ≠ X), point labels (M ≠ m). Default false for natural-language answers.",
+          "description": "Controls case-folding only; accents are controlled by exactSpelling. Use true for answers where letter case is semantically meaningful: variable names (x ≠ X), point labels (M ≠ m). Default false for natural-language answers.",
+          "type": "boolean",
+          "default": false
+        },
+        "exactSpelling": {
+          "description": "Accents count (a ≠ à, mange ≠ mangé). For exercises that assess spelling. Default false: a student typing on a phone keyboard is not penalised for missing accents. Apostrophe shape, spaces and ligatures (œ/oe) never count either way.",
           "type": "boolean",
           "default": false
         }
@@ -399,7 +404,7 @@
           "items": { "$ref": "#/$defs/plainText" }
         },
         "caseSensitive": {
-          "description": "Same semantics as short-answer: NFD normalisation and accent removal always apply; this flag only controls case-folding. Default false.",
+          "description": "Controls case-folding only. Accents always count: the student places a tile as the author wrote it. Default false.",
           "type": "boolean",
           "default": false
         }

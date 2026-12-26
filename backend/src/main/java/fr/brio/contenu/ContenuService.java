@@ -42,7 +42,7 @@ public class ContenuService {
     // are what the student sees and stay in the chapter JSONB.
     public static final List<String> SENSITIVE_EVAL_FIELDS = List.of(
             "answer", "tolerance", "acceptedAnswers",
-            "caseSensitive", "referenceAnswer", "rubric", "items",
+            "caseSensitive", "exactSpelling", "referenceAnswer", "rubric", "items",
             "expected"
     );
 
