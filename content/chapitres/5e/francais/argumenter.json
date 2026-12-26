@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "id": "argumenter",
+  "title": "Convaincre avec des arguments",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 44,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer l’idée principale d’un texte ;",
+            "soutenir ton avis avec des arguments et des exemples ;",
+            "organiser un court texte pour convaincre."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **avis** dit ce que tu penses. Un **argument** dit **pourquoi**. Un **exemple** montre un cas précis."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il faut un garage à vélos, **car les élèves viendraient plus souvent à vélo**. » Qu’est-ce que la partie en gras ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un avis",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un exemple",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un argument",
+              "correct": true
+            }
+          ],
+          "explanation": "« car » introduit une raison."
+        }
+      ]
+    },
+    {
+      "id": "idee-principale",
+      "title": "Trouver l’idée principale",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-cour",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Une cour pour tous",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Dans beaucoup de cours de récréation, un terrain de sport occupe presque toute la place."
+            },
+            {
+              "text": "Les élèves qui ne jouent pas restent sur les bords. Certains s’assoient dans les escaliers, d’autres longent les murs. Lire ou discuter au calme devient difficile."
+            },
+            {
+              "text": "Une cour devrait offrir plusieurs espaces : un pour courir, un pour s’assoir, un pour jardiner. Chacun y trouverait sa place."
+            },
+            {
+              "text": "Au collège des Tilleuls, on a ainsi peint des jeux au sol et installé six bancs."
+            }
+          ]
+        },
+        {
+          "id": "def-idee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’idée principale",
+          "text": "C’est **ce que l’auteur veut faire comprendre**, en une phrase. Les détails, les exemples et les chiffres la soutiennent. Le **thème**, lui, dit seulement de quoi on parle."
+        },
+        {
+          "id": "tip-methode",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions",
+          "text": "1. **De qui ou de quoi** parle-t-on ? (le thème) 2. **Qu’en dit-on** surtout ? 3. Si je supprime cette phrase, le texte a-t-il encore un sens ? Si non, c’est l’idée principale."
+        },
+        {
+          "id": "ex-theme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le **thème** du texte ?",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les règles du football",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la cour de récréation",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "l’histoire du collège des Tilleuls",
+              "correct": false
+            }
+          ],
+          "explanation": "Toutes les phrases parlent de la cour. Le collège des Tilleuls n’est qu’un exemple.",
+          "about": {
+            "extract": "texte-cour",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est l’**idée principale** du texte ?",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y a six bancs dans un collège.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les élèves s’assoient parfois dans les escaliers.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Une cour devrait avoir plusieurs espaces pour que chacun y ait sa place.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les deux autres phrases sont des détails qui soutiennent cette idée.",
+          "about": {
+            "extract": "texte-cour",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-role-paragraphe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert le dernier paragraphe ?",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il change de sujet.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il donne un exemple réel de ce que l’auteur propose.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il contredit l’idée principale.",
+              "correct": false
+            }
+          ],
+          "explanation": "« ainsi » relie l’exemple à l’idée du paragraphe précédent.",
+          "about": {
+            "extract": "texte-cour",
+            "from": 4,
+            "to": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "batir-un-argument",
+      "title": "Bâtir un argument",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-trio",
+          "type": "prose",
+          "text": "Un paragraphe solide suit trois temps : j’**affirme**, j’**explique**, je **montre**."
+        },
+        {
+          "id": "table-trio",
+          "type": "table",
+          "headers": ["Temps", "Ce qu’on écrit", "Mots utiles"],
+          "rows": [
+            ["J’affirme", "Lire à voix haute aide à mieux écrire.", "je pense que, selon moi"],
+            [
+              "J’explique",
+              "On entend les répétitions et les phrases trop longues.",
+              "car, parce que, en effet"
+            ],
+            [
+              "Je montre",
+              "Hier, j’ai corrigé trois phrases rien qu’en m’écoutant.",
+              "par exemple, ainsi"
+            ]
+          ]
+        },
+        {
+          "id": "piege-gout",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« J’aime » n’est pas un argument",
+          "text": "« Il faut un club d’échecs parce que j’adore ça » ne convainc que toi. Cherche une raison **qui vaut pour les autres** : « parce qu’on y apprend à réfléchir avant d’agir »."
+        },
+        {
+          "id": "piege-exemple-seul",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un exemple ne prouve pas tout seul",
+          "text": "« Mon cousin dort peu et il a de bonnes notes » : un cas ne fait pas une règle. L’exemple **illustre** un argument, il ne le remplace pas."
+        },
+        {
+          "id": "ex-meilleur-argument",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu veux convaincre le collège d’ouvrir la bibliothèque à midi. Quel est le meilleur argument ?",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les élèves qui mangent tôt auraient un endroit calme pour travailler.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La bibliothèque, c’est trop bien.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Moi, je n’aime pas la cour.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette raison concerne beaucoup d’élèves. Les deux autres ne disent que ton gout."
+        },
+        {
+          "id": "ex-trois-temps",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel temps est-ce ?",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le vélo est bon pour la santé. » : {}. « En effet, on bouge sans même y penser. » : {}. « Ainsi, ma voisine n’est presque plus essoufflée. » : {}.",
+          "bank": ["je montre", "j’affirme", "j’explique"],
+          "expected": ["j’affirme", "j’explique", "je montre"],
+          "explanation": "« En effet » annonce l’explication, « Ainsi » l’exemple."
+        },
+        {
+          "id": "ex-exemple-adapte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Un potager au collège apprend la patience. » Quel exemple convient ?",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les radis sont rouges et blancs.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les 6e ont attendu trois mois avant de gouter leurs radis.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le potager est derrière le gymnase.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’exemple doit montrer la **patience**, pas seulement parler du potager."
+        }
+      ]
+    },
+    {
+      "id": "organiser",
+      "title": "Organiser pour convaincre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-organisation",
+          "type": "table",
+          "headers": ["Partie", "Contenu"],
+          "rows": [
+            ["Introduction", "le sujet, puis ton avis, en deux phrases"],
+            ["Un paragraphe par argument", "j’affirme, j’explique, je montre"],
+            ["Une objection (si tu peux)", "« On pourrait répondre que… Pourtant, … »"],
+            ["Conclusion", "ton avis redit autrement, et une proposition"]
+          ]
+        },
+        {
+          "id": "tip-ordre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le plus fort à la fin",
+          "text": "Range tes arguments du plus simple au plus fort : le lecteur garde le dernier en mémoire. Relie-les par **d’abord, de plus, enfin**."
+        },
+        {
+          "id": "ex-objection",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« On pourrait répondre que des bancs coutent cher. Pourtant, … » Quelle suite répond à l’objection ?",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des parents proposent de les fabriquer avec nous.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "les bancs sont souvent verts.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "je ne sais pas combien ils coutent.",
+              "correct": false
+            }
+          ],
+          "explanation": "On prend l’objection au sérieux, puis on montre qu’il y a une solution."
+        },
+        {
+          "id": "ex-message",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un camarade termine ainsi : « Bref, moins de bruit, c’est plus de concentration pour tous. » Quelle est son idée principale ?",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il faut parler plus bref.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tout le monde est concentré.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il faut réduire le bruit pour mieux travailler.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Bref » annonce qu’il résume son message."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-titre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel titre résume le mieux ce message ? « L’eau du robinet est contrôlée tous les jours. Elle ne produit pas de déchets. Prenez une gourde ! »",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Buvons l’eau du robinet",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les contrôles du lundi",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La fabrication des gourdes",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux premières phrases sont des arguments, la dernière une invitation : tout mène à cette idée."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu défends : « Il faut plus d’arbres dans la cour. » Quel argument est **hors sujet** ?",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les arbres font de l’ombre quand il fait chaud.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les arbres abritent des oiseaux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les tables de la cantine sont en bois.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les tables en bois ne disent rien de l’intérêt des arbres dans la cour."
+        },
+        {
+          "id": "ex-connecteurs",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les mots de liaison.",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{}, un club de théâtre donne confiance. {}, on y rencontre des élèves d’autres classes. {}, le spectacle réunit tout le collège.",
+          "bank": ["De plus", "Enfin", "D’abord"],
+          "expected": ["D’abord", "De plus", "Enfin"],
+          "explanation": "Trois arguments, dans l’ordre."
+        },
+        {
+          "id": "ex-detail",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les abeilles disparaissent. En vingt ans, mon voisin a perdu la moitié de ses ruches. Plantons des fleurs, protégeons-les ! » Quel est le **détail** ?",
+          "competencies": ["c4.ecr.reflechir.reperer-idee-principale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la première phrase",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la phrase sur le voisin",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la dernière phrase",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un exemple. Sans elle, le message reste clair : les abeilles sont menacées, il faut agir."
+        },
+        {
+          "id": "ex-lettre",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Le conseil de vie collégienne demande des idées pour améliorer le collège. Écris une lettre de vingt lignes pour défendre **une** proposition.",
+          "competencies": ["c4.ecr.produire.argumenter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Note ta proposition et trois raisons ; garde les deux meilleures.",
+            "Trouve un exemple précis pour chaque raison.",
+            "Imagine ce qu’on pourrait te répondre.",
+            "Rédige : introduction, deux paragraphes, objection, conclusion."
+          ],
+          "checklist": [
+            "Mon avis est clair dès l’introduction.",
+            "Chaque paragraphe affirme, explique et montre.",
+            "Mes raisons valent pour les autres, pas seulement pour moi.",
+            "J’ai répondu à une objection.",
+            "Mes paragraphes sont reliés par des connecteurs.",
+            "Le registre est courant, avec « vous »."
+          ],
+          "solution": "Chers membres du conseil,\n\nBeaucoup d’élèves oublient leur matériel. Je propose de créer une armoire de prêt.\n\nD’abord, elle éviterait de perdre du temps. En effet, un élève sans compas attend souvent qu’un voisin ait fini. Mardi, trois d’entre nous n’ont pas pu terminer leur figure.\n\nDe plus, cette armoire réduirait le gaspillage. On y rangerait les objets trouvés que personne ne réclame. Ainsi, une règle perdue servirait à nouveau.\n\nOn pourrait répondre que les objets ne reviendraient pas. Pourtant, un simple cahier de prêt suffit à la bibliothèque : il suffirait ici aussi.\n\nUne armoire, un cahier, quelques volontaires : essayons pendant un mois.\n\nRespectueusement,\nYanis, 5e C"
+        }
+      ]
+    }
+  ]
+}

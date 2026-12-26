@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "id": "ecrit-et-oral",
+  "title": "À l’écrit, à l’oral : choisir son registre",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 40,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer ce qui distingue l’oral de l’écrit ;",
+            "reconnaitre les registres familier, courant et soutenu ;",
+            "choisir le registre qui convient à la situation."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "On ne parle pas à son meilleur ami comme on écrit à la maire de sa ville. Ce n’est pas « bien » ou « mal » : c’est **adapté** ou non."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À qui dirais-tu : « T’as vu le match ? » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "au proviseur, dans une lettre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à un ami",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "à des inconnus, dans un discours",
+              "correct": false
+            }
+          ],
+          "explanation": "La phrase est familière : elle convient entre amis."
+        }
+      ]
+    },
+    {
+      "id": "grammaire-de-l-oral",
+      "title": "L’oral a sa grammaire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Une radio de collège enregistre Samir. Puis il recopie ses paroles pour le journal. Compare."
+        },
+        {
+          "id": "table-oral-ecrit",
+          "type": "table",
+          "headers": ["À l’oral", "À l’écrit", "Ce qui change"],
+          "rows": [
+            ["Le bus, il est passé.", "Le bus est passé.", "le sujet n’est plus répété"],
+            ["Je sais pas.", "Je ne sais pas.", "le *ne* revient"],
+            ["Tu viens quand ?", "Quand viens-tu ?", "l’ordre de la question change"],
+            ["Y a du monde.", "Il y a du monde.", "le sujet *il* revient"]
+          ]
+        },
+        {
+          "id": "def-oral",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux grammaires",
+          "text": "À l’**oral**, la voix, les gestes et la situation aident à comprendre : on répète, on hésite, on raccourcit. À l’**écrit**, le lecteur est loin : la phrase doit tout dire, avec sa ponctuation et ses mots de liaison."
+        },
+        {
+          "id": "piege-oral-faux",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Oral ne veut pas dire faux",
+          "text": "Un exposé, un discours, une pièce de théâtre sont de l’oral **préparé**. Et un message entre amis est un écrit très proche de l’oral. Le **support** ne suffit pas : regarde aussi la situation."
+        },
+        {
+          "id": "ex-marque-oral",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une marque de l’oral spontané ?",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ma sœur, elle adore ce chanteur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ma sœur adore ce chanteur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Quel chanteur ta sœur adore-t-elle ?",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sujet est dit deux fois : « Ma sœur » et « elle ». C’est courant à l’oral."
+        },
+        {
+          "id": "ex-negation",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris cette phrase d’oral pour un article de journal.",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "J’ai pas vu l’incendie.",
+          "expected": ["Je n’ai pas vu l’incendie."],
+          "explanation": "À l’écrit, la négation a ses deux mots : « n’… pas »."
+        },
+        {
+          "id": "ex-reprise",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris cette phrase d’oral pour un article de journal : ne garde qu’un sujet, « Les pompiers ».",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les pompiers, ils sont arrivés vite.",
+          "expected": ["Les pompiers sont arrivés vite."],
+          "explanation": "La virgule et le pronom « ils » disparaissent."
+        },
+        {
+          "id": "ex-pourquoi-oral",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pose ça là. » Pourquoi cette phrase est-elle claire à l’oral, mais pas dans une lettre ?",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À l’oral, les mots ont un autre sens dans le dictionnaire.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "À l’écrit, l’impératif est interdit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À l’oral, on voit ce que désignent « ça » et « là ».",
+              "correct": true
+            }
+          ],
+          "explanation": "La situation et le geste complètent les mots. Le lecteur, lui, ne voit rien."
+        }
+      ]
+    },
+    {
+      "id": "trois-registres",
+      "title": "Trois registres de langue",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "table-registres",
+          "type": "table",
+          "headers": ["Familier", "Courant", "Soutenu"],
+          "rows": [
+            ["un bouquin", "un livre", "un ouvrage"],
+            ["bosser", "travailler", "œuvrer"],
+            ["avoir la trouille", "avoir peur", "être effrayé, redouter"],
+            ["C’est où ?", "Où est-ce ?", "Où cela se trouve-t-il ?"]
+          ]
+        },
+        {
+          "id": "def-registre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le registre",
+          "text": "Le registre **familier** s’emploie entre proches. Le **courant** convient presque partout. Le **soutenu** se trouve surtout en littérature et dans les occasions solennelles."
+        },
+        {
+          "id": "tip-choisir",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions pour choisir",
+          "text": "**À qui** je parle ? **Où**, et par quel moyen ? **Pour quoi faire** ? Dans le doute, choisis le registre courant."
+        },
+        {
+          "id": "piege-soutenu",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trop soutenu, ça ne va pas non plus",
+          "text": "« Auriez-vous l’obligeance de me faire parvenir le ballon ? » dans la cour de récréation fait rire. Un registre mal choisi crée un **décalage**, que les auteurs comiques utilisent exprès."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel est le registre de chaque phrase ?",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "« Il a piqué ma trousse. » : {}. « Il a pris ma trousse. » : {}. « Il a dérobé ma trousse. » : {}.",
+          "bank": ["courant", "soutenu", "familier"],
+          "expected": ["familier", "courant", "soutenu"],
+          "explanation": "« piquer » s’emploie entre amis, « prendre » partout, et « dérober » surtout à l’écrit."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est familier ?",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un gamin",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un enfant",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un garçon",
+              "correct": false
+            }
+          ],
+          "explanation": "« gamin » est familier. « enfant » et « garçon » conviennent partout."
+        },
+        {
+          "id": "ex-mail",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu écris au directeur d’un musée. Quelle phrase convient ?",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tu peux nous filer les horaires ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Envoie les horaires, merci d’avance.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Pourriez-vous nous envoyer les horaires des visites ?",
+              "correct": true
+            }
+          ],
+          "explanation": "On vouvoie, on demande poliment, avec des mots courants. « filer » est familier."
+        },
+        {
+          "id": "ex-decalage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un roi de comédie s’écrie : « Gardes, virez-moi ce type ! » Pourquoi est-ce drôle ?",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un roi n’a pas le droit de donner des ordres.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un roi parle dans un registre familier qu’on n’attend pas.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le mot « gardes » est soutenu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le décalage entre le personnage et ses mots fait rire."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "ex-courant",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace le mot familier « bagnole » par un mot courant.",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Sa bagnole est en panne.",
+          "expected": [
+            "Sa voiture est en panne.",
+            "Son automobile est en panne.",
+            "Son auto est en panne."
+          ],
+          "explanation": "« voiture » convient partout. « automobile » est accepté aussi : l’accord du déterminant change alors."
+        },
+        {
+          "id": "ex-interview",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une interview écrite, que garde-t-on des paroles de quelqu’un ?",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous les « euh » et les répétitions.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Seulement les questions du journaliste.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ses idées et ses mots, sans les hésitations.",
+              "correct": true
+            }
+          ],
+          "explanation": "On passe de l’oral à l’écrit : on reste fidèle au sens, et on allège."
+        },
+        {
+          "id": "ex-question",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris cette question avec une inversion du sujet.",
+          "competencies": ["c4.gra.registres.distinguer-ecrit-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu pars où ?",
+          "expected": ["Où pars-tu ?"],
+          "explanation": "Le mot interrogatif passe en tête, le sujet après le verbe, avec un trait d’union."
+        },
+        {
+          "id": "ex-trois-situations",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je te prie de bien vouloir m’excuser. » Dans quelle situation cette phrase sonne-t-elle juste ?",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "en bousculant un ami pendant un match",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "dans une lettre d’excuses",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "dans un message très pressé à son frère",
+              "correct": false
+            }
+          ],
+          "explanation": "La formule est soignée et prend du temps : elle convient à une lettre."
+        },
+        {
+          "id": "ex-personnage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un roman, un personnage dit : « J’sais pas, moi. » Pourquoi l’auteur écrit-il ainsi ?",
+          "competencies": [
+            "c4.gra.registres.distinguer-ecrit-oral",
+            "c4.voc.employer.ajuster-registre"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour faire entendre sa façon de parler.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce que l’auteur ne connait pas la négation.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que tout le roman est en langage familier.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’auteur imite l’oral à l’écrit : le personnage semble vivant."
+        },
+        {
+          "id": "ex-radio",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte le même incident (une porte de classe bloquée) deux fois : dans un message à un ami, puis dans un mot au principal. Cinq lignes chacun.",
+          "competencies": ["c4.voc.employer.ajuster-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Écris d’abord le message, comme tu parles.",
+            "Pour le principal, choisis « vous » et des mots courants.",
+            "Compare les deux : souligne ce qui a changé."
+          ],
+          "checklist": [
+            "Le mot au principal n’a aucun mot familier.",
+            "Les négations y ont leurs deux mots.",
+            "Il commence par une formule d’appel et se termine par une formule de politesse.",
+            "Les deux textes racontent les mêmes faits."
+          ],
+          "solution": "Message : « Devine quoi ! La porte de la 12 veut plus s’ouvrir, on est coincés dehors. Le prof, il est allé chercher quelqu’un. Trop drôle ! »\n\nMot : « Monsieur le Principal, la porte de la salle 12 ne s’ouvre plus depuis ce matin. Notre professeur est allé chercher de l’aide. Nous attendons dans le couloir. Pourriez-vous nous indiquer une autre salle ? Respectueusement, les élèves de 5e B. »\n\nLe *ne* est revenu, « on » est devenu « nous », et le sujet n’est plus répété."
+        }
+      ]
+    }
+  ]
+}

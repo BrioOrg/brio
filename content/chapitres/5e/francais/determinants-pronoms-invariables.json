@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "determinants-pronoms-invariables",
+  "title": "Déterminants, pronoms et mots invariables",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer un déterminant et un pronom ;",
+            "reconnaitre les pronoms personnels, démonstratifs et indéfinis ;",
+            "reconnaitre les prépositions, les adverbes et les mots subordonnants."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **nom** est souvent précédé d’un déterminant : *une* carte, *cette* ile, *mes* bottes."
+        },
+        {
+          "id": "ex-rappel-det",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le déterminant.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Marin déplie cette carte avec soin.",
+          "expected": [2],
+          "explanation": "« cette » accompagne le nom « carte »."
+        }
+      ]
+    },
+    {
+      "id": "accompagner-ou-remplacer",
+      "title": "Accompagner ou remplacer ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Lis ces deux phrases : « Je lis **la** carte. » et « Je **la** lis. » Le mot « la » est écrit de la même façon. Fait-il le même travail ?"
+        },
+        {
+          "id": "table-la",
+          "type": "table",
+          "headers": ["Phrase", "Ce que fait « la »", "Classe"],
+          "rows": [
+            ["Je lis **la** carte.", "Il **accompagne** le nom « carte »", "déterminant"],
+            ["Je **la** lis.", "Il **remplace** « la carte », devant un verbe", "pronom"]
+          ]
+        },
+        {
+          "id": "def-det-pronom",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Déterminant ou pronom",
+          "text": "Un **déterminant** se place avant un nom et s’accorde avec lui. Un **pronom** est tout seul, sans nom après lui. Le plus souvent, il remplace un groupe nominal."
+        },
+        {
+          "id": "tip-suivant",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Regarde le mot suivant",
+          "text": "Suivi d’un **nom** (ou d’un adjectif et d’un nom) → déterminant. Suivi d’un **verbe** → pronom."
+        },
+        {
+          "id": "ex-les",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « les » est-il un pronom ?",
+          "competencies": ["c4.gra.classes.distinguer-determinants-pronoms"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les randonneurs les suivent.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Voici les traces du loup.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il efface toutes les traces.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans « les suivent », « les » est devant un verbe et remplace un nom. Ailleurs, il accompagne « traces ». Dans la première phrase, le premier « Les » est bien un déterminant."
+        },
+        {
+          "id": "ex-pronom-l",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom qui remplace « le sentier ».",
+          "competencies": ["c4.gra.classes.distinguer-determinants-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ils cherchent le sentier et le trouvent enfin.",
+          "expected": [5],
+          "explanation": "Le premier « le » accompagne « sentier ». Le second est devant le verbe « trouvent » : il remplace « le sentier »."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le guide leur montre leur chemin. » Que peut-on dire des deux « leur » ?",
+          "competencies": ["c4.gra.classes.distinguer-determinants-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le premier est un déterminant, le second un pronom.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le premier est un pronom, le second un déterminant.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Ce sont deux déterminants.",
+              "correct": false
+            }
+          ],
+          "explanation": "« leur montre » : devant un verbe, il remplace « aux randonneurs ». « leur chemin » : il accompagne un nom."
+        },
+        {
+          "id": "piege-leur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« leur » ou « leurs »",
+          "text": "Le **pronom** *leur*, devant un verbe, ne prend jamais de *s* : « Il **leur** parle. » Le **déterminant** s’accorde : « **leurs** bottes »."
+        }
+      ]
+    },
+    {
+      "id": "trois-familles",
+      "title": "Trois familles de pronoms",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-pronoms",
+          "type": "table",
+          "headers": ["Pronoms", "Ce qu’ils font", "Exemples"],
+          "rows": [
+            [
+              "personnels",
+              "désignent celui qui parle, celui à qui l’on parle, ou remplacent un groupe",
+              "je, tu, il, elle, le, la, les, lui, leur, eux"
+            ],
+            [
+              "démonstratifs",
+              "montrent ou reprennent",
+              "celui, celle, ceux, celles, ce, ceci, cela, ça"
+            ],
+            [
+              "indéfinis",
+              "désignent de façon vague ou une quantité",
+              "on, personne, rien, chacun, quelqu’un, certains, plusieurs, tout"
+            ]
+          ]
+        },
+        {
+          "id": "piege-ce",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« ce » : déterminant ou pronom ?",
+          "text": "« **Ce** sommet est haut » : déterminant, devant un nom. « **Ce** sont des loups », « **C’**est lui » : pronom, devant le verbe *être*."
+        },
+        {
+          "id": "piege-certains",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« certains », « plusieurs », « aucun »",
+          "text": "« **Certains** loups hurlent » : déterminant. « **Certains** hurlent » : pronom. Cherche le nom juste après."
+        },
+        {
+          "id": "ex-demonstratif",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom démonstratif.",
+          "competencies": ["c4.gra.classes.identifier-pronoms"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Notre tente est légère, mais celle de Marin pèse trois kilos.",
+          "expected": [5],
+          "explanation": "« celle » reprend « tente » : la tente de Marin."
+        },
+        {
+          "id": "ex-indefini",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom indéfini.",
+          "competencies": ["c4.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans ce refuge isolé, personne ne parle après minuit.",
+          "expected": [4],
+          "explanation": "« personne » désigne « aucun être humain » : c’est un pronom indéfini, sujet de « parle »."
+        },
+        {
+          "id": "ex-classer-pronoms",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Classe les pronoms.",
+          "competencies": ["c4.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Nous avançons » : « Nous » est {}. « Chacun porte son sac » : « Chacun » est {}. « Cela suffit » : « Cela » est {}.",
+          "bank": ["démonstratif", "personnel", "indéfini"],
+          "expected": ["personnel", "indéfini", "démonstratif"],
+          "explanation": "« Nous » désigne ceux qui parlent, « Chacun » une quantité, « Cela » montre ou reprend."
+        },
+        {
+          "id": "ex-certains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « plusieurs » est-il un pronom ?",
+          "competencies": [
+            "c4.gra.classes.distinguer-determinants-pronoms",
+            "c4.gra.classes.identifier-pronoms"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les loups approchent, et plusieurs grognent.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Plusieurs loups grognent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On compte plusieurs traces dans la neige.",
+              "correct": false
+            }
+          ],
+          "explanation": "« plusieurs grognent » : aucun nom ne suit. Dans les autres phrases, « plusieurs » accompagne « loups » ou « traces »."
+        }
+      ]
+    },
+    {
+      "id": "mots-invariables",
+      "title": "Des mots qui ne changent pas",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-invariables",
+          "type": "prose",
+          "text": "Certains mots ne prennent jamais ni genre ni nombre. Ils n’ont pas tous le même travail."
+        },
+        {
+          "id": "table-invariables",
+          "type": "table",
+          "headers": ["Classe", "Son travail", "Exemples"],
+          "rows": [
+            [
+              "préposition",
+              "introduit un nom, un pronom ou un infinitif",
+              "à, de, dans, sur, avec, sans, pour, chez, sous"
+            ],
+            [
+              "adverbe",
+              "modifie un verbe, un adjectif, un adverbe ou toute la phrase",
+              "très, vite, hier, lentement, trop, ici"
+            ],
+            [
+              "mot subordonnant",
+              "introduit une proposition, avec son verbe conjugué",
+              "que, quand, parce que, si, qui"
+            ]
+          ]
+        },
+        {
+          "id": "tip-apres",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Que vient-il après ?",
+          "text": "dans **la neige** : un groupe nominal → préposition. quand **il neige** : une proposition avec un verbe conjugué → mot subordonnant. Il marche **vite** : rien n’est introduit → adverbe."
+        },
+        {
+          "id": "ex-preposition",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche la préposition.",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le guide marche prudemment sur la glace.",
+          "expected": [4],
+          "explanation": "« sur » introduit le groupe nominal « la glace ». « prudemment » est un adverbe : il dit comment il marche."
+        },
+        {
+          "id": "ex-adverbe",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’adverbe.",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La neige tombe doucement sur le refuge.",
+          "expected": [3],
+          "explanation": "« doucement » modifie le verbe « tombe ». « sur » est une préposition."
+        },
+        {
+          "id": "ex-subordonnant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est un subordonnant dans « On repart quand le vent faiblit » ?",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "quand",
+              "correct": true
+            }
+          ],
+          "explanation": "« quand » introduit la proposition « le vent faiblit », qui a son verbe conjugué. « On » est un pronom, « le » un déterminant."
+        },
+        {
+          "id": "ex-avant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il se lève avant l’aube. » Quelle est la classe de « avant » ?",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "préposition, car il introduit « l’aube »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "adverbe, car il dit quand",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "subordonnant, car il introduit une proposition",
+              "correct": false
+            }
+          ],
+          "explanation": "Un groupe nominal suit. Dans « Il est arrivé avant », sans rien après, ce serait un adverbe."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-classe-invariables",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la classe de chaque mot.",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« sans » dans « sans bruit » : {}. « trop » dans « trop froid » : {}. « parce que » dans « parce que je tremble » : {}.",
+          "bank": ["adverbe", "préposition", "mot subordonnant"],
+          "expected": ["préposition", "adverbe", "mot subordonnant"],
+          "explanation": "« sans » introduit un nom, « trop » modifie l’adjectif « froid », « parce que » introduit une proposition."
+        },
+        {
+          "id": "ex-remplacer",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Remplace les mots répétés par un pronom.",
+          "competencies": [
+            "c4.gra.classes.distinguer-determinants-pronoms",
+            "c4.gra.classes.identifier-pronoms"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Marin prend la lampe et range la lampe. → Marin prend la lampe et {} range.",
+          "expected": [["la"]],
+          "explanation": "« la » remplace « la lampe », juste avant le verbe."
+        },
+        {
+          "id": "ex-ce-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « ce » est-il un pronom ?",
+          "competencies": [
+            "c4.gra.classes.distinguer-determinants-pronoms",
+            "c4.gra.classes.identifier-pronoms"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce loup nous observe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Regarde ce vieux pont.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ce sera une longue nuit.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Ce » est devant le verbe *être* : il est sujet. Ailleurs, il accompagne « loup » et « pont », même avec l’adjectif « vieux » entre les deux."
+        },
+        {
+          "id": "ex-leur-leurs",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec « leur » ou « leurs ».",
+          "competencies": ["c4.gra.classes.distinguer-determinants-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les guides rangent {} cordes. On {} apporte du thé.",
+          "expected": [["leurs"], ["leur"]],
+          "explanation": "« leurs cordes » : déterminant devant un nom pluriel. « leur apporte » : pronom devant un verbe, sans *s*."
+        },
+        {
+          "id": "ex-tous-pronoms",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux pronoms.",
+          "competencies": ["c4.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Elle ouvre la boite, mais rien ne bouge.",
+          "expected": [0, 5],
+          "explanation": "« Elle » est un pronom personnel, « rien » un pronom indéfini. « la » accompagne « boite »."
+        },
+        {
+          "id": "ex-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si tu entends un bruit, siffle. » Quelle est la classe de « Si » ?",
+          "competencies": ["c4.gra.classes.identifier-invariables"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "adverbe",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "mot subordonnant",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "préposition",
+              "correct": false
+            }
+          ],
+          "explanation": "« Si » introduit la proposition « tu entends un bruit ». Dans « Il fait si froid », ce serait un adverbe."
+        },
+        {
+          "id": "ex-refuge",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris quatre phrases qui racontent une nuit en refuge. Utilise un pronom démonstratif, un pronom indéfini, un adverbe et un mot subordonnant. Souligne-les et nomme-les.",
+          "competencies": ["c4.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : **Personne** (pronom indéfini) ne dort. Le vent souffle **violemment** (adverbe). Mon sac est trempé, **celui** (pronom démonstratif) de Lina est sec. Nous partirons **quand** (mot subordonnant) le jour se lèvera.\nPour chaque pronom, vérifie qu’aucun nom ne le suit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "id": "prefixes-suffixes-racines",
+  "title": "Préfixes, suffixes et mots nouveaux",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "démonter un mot pour en deviner le sens ;",
+            "connaitre les préfixes et les suffixes les plus utiles ;",
+            "comprendre comment naissent les mots nouveaux."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Les mots d’une même **famille** ont une partie commune, le **radical** : *terre, terrain, enterrer, terrestre*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’est **pas** de la famille de *dent* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "accident",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "dentiste",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "édenté",
+              "correct": false
+            }
+          ],
+          "explanation": "« accident » contient les mêmes lettres, mais il n’a aucun rapport de sens avec les dents."
+        }
+      ]
+    },
+    {
+      "id": "demonter-un-mot",
+      "title": "Démonter un mot",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Prends *incroyable* : **in**-croy-**able**. Au centre, « croy » (croire). Devant, « in- » (pas). Derrière, « -able » (qu’on peut). Le mot veut dire : « qu’on ne peut pas croire »."
+        },
+        {
+          "id": "def-derive",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Mot dérivé, mot composé",
+          "text": "Un mot **dérivé** ajoute au radical un **préfixe** (devant) ou un **suffixe** (derrière) : *re-faire*, *fleur-iste*. Un mot **composé** réunit plusieurs mots : *porte-clés, pomme de terre, portemanteau*."
+        },
+        {
+          "id": "piege-faux-prefixe",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Tous les débuts ne sont pas des préfixes",
+          "text": "*re* est un préfixe dans *relire* (lire à nouveau), pas dans *regarder* ni dans *renard*. Enlève-le : s’il ne reste pas un mot qui explique le sens, ce n’est pas un préfixe."
+        },
+        {
+          "id": "ex-decouper",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Découpe le mot *déplaçable*.",
+          "competencies": ["c4.voc.relations.nommer-formes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Préfixe : {}. Radical : {}. Suffixe : {}.",
+          "bank": ["plaç", "able", "dé"],
+          "expected": ["dé", "plaç", "able"],
+          "explanation": "dé- + plaç (placer) + -able : qu’on peut déplacer."
+        },
+        {
+          "id": "ex-compose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est **composé** ?",
+          "competencies": ["c4.voc.relations.nommer-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "souriceau",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "chauffage",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "chauve-souris",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux mots, « chauve » et « souris », en font un nouveau. Les autres sont dérivés : souri(s) + -ceau, chauff(er) + -age."
+        },
+        {
+          "id": "ex-faux-prefixe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot « dé- » est-il un préfixe ?",
+          "competencies": ["c4.voc.relations.nommer-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "désert",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "décoller",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "dentelle",
+              "correct": false
+            }
+          ],
+          "explanation": "*décoller*, c’est le contraire de *coller*. « sert » n’explique pas *désert*."
+        },
+        {
+          "id": "ex-deduire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sans dictionnaire : que veut dire *indéchirable* ?",
+          "competencies": ["c4.voc.relations.deduire-composition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "qui est déjà déchiré",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "qu’on déchire facilement",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "qu’on ne peut pas déchirer",
+              "correct": true
+            }
+          ],
+          "explanation": "in- (pas) + déchir(er) + -able (qu’on peut)."
+        }
+      ]
+    },
+    {
+      "id": "prefixes-et-suffixes",
+      "title": "Des pièces à connaitre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "table-prefixes",
+          "type": "table",
+          "headers": ["Préfixe", "Sens", "Exemple"],
+          "rows": [
+            ["re-, ré-", "à nouveau", "revoir"],
+            ["dé-, dés-", "contraire, séparation", "désarmer"],
+            ["in-, im-, il-, ir-", "contraire", "impossible, illisible"],
+            ["pré-", "avant", "prévoir"],
+            ["sur-", "au-dessus, trop", "surcharger"],
+            ["sous-", "au-dessous, pas assez", "sous-marin"],
+            ["anti-", "contre", "antivol"],
+            ["inter-", "entre", "international"]
+          ]
+        },
+        {
+          "id": "table-suffixes",
+          "type": "table",
+          "headers": ["Suffixe", "Sens", "Exemple"],
+          "rows": [
+            ["-able, -ible", "qu’on peut", "lisible"],
+            ["-eur, -euse, -iste", "personne qui fait", "nageuse, dentiste"],
+            ["-eur (nom féminin)", "qualité", "blancheur"],
+            ["-ette, -ot, -eau", "petit", "maisonnette, chevreau"],
+            ["-âtre", "proche de, souvent péjoratif", "verdâtre"],
+            ["-ment", "de façon (adverbe) ; action (nom)", "doucement, roulement"],
+            ["-té, -esse", "qualité (nom)", "bonté, sagesse"]
+          ]
+        },
+        {
+          "id": "tip-nature",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le suffixe change la classe",
+          "text": "*grand* (adjectif) → grand**eur** (nom) → grand**ir** (verbe) → grand**ement** (adverbe). Le préfixe, lui, change le sens, et rarement la classe (*terre* → *enterrer*)."
+        },
+        {
+          "id": "ex-pre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire le préfixe de *préhistoire* ?",
+          "competencies": ["c4.voc.formation.connaitre-affixes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "contre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "avant",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "à nouveau",
+              "correct": false
+            }
+          ],
+          "explanation": "La préhistoire est la période d’**avant** l’histoire, avant l’écriture."
+        },
+        {
+          "id": "ex-sens-affixes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le sens du préfixe.",
+          "competencies": ["c4.voc.formation.connaitre-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "surchauffer : {}. antirouille : {}. recommencer : {}.",
+          "bank": ["contre", "à nouveau", "trop"],
+          "expected": ["trop", "contre", "à nouveau"],
+          "explanation": "Chauffer trop, un produit contre la rouille, commencer à nouveau."
+        },
+        {
+          "id": "ex-diminutif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot le suffixe veut-il dire « petit » ?",
+          "competencies": ["c4.voc.formation.connaitre-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "fillette",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "voyageuse",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "blancheur",
+              "correct": false
+            }
+          ],
+          "explanation": "Une fillette est une petite fille. « -euse » désigne celle qui fait, « -eur » une qualité."
+        },
+        {
+          "id": "ex-contraire",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace l’adjectif par son contraire, formé avec un préfixe.",
+          "competencies": ["c4.voc.formation.connaitre-affixes", "c4.voc.relations.nommer-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Cette écriture est lisible.",
+          "expected": ["Cette écriture est illisible."],
+          "explanation": "Devant *l*, *in-* devient *il-* : deux *l*."
+        }
+      ]
+    },
+    {
+      "id": "mots-nouveaux",
+      "title": "Des mots tout neufs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-nouveaux",
+          "type": "prose",
+          "text": "La langue ne s’arrête jamais. Un mot nouveau s’appelle un **néologisme**."
+        },
+        {
+          "id": "def-neologisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux sortes de néologismes",
+          "text": "**De forme** : on fabrique un mot, par dérivation, par composition (*covoiturage*), ou en mélangeant deux mots : c’est un **mot-valise** (*courriel*, de *courrier* et *électronique*). **De sens** : un mot ancien prend un sens nouveau (la *souris* de l’ordinateur)."
+        },
+        {
+          "id": "ex-sens-nouveau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot a gagné un **sens** nouveau avec l’informatique ?",
+          "competencies": ["c4.voc.employer.comprendre-neologisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "courriel",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "navigateur",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "cyberattaque",
+              "correct": false
+            }
+          ],
+          "explanation": "Un navigateur voyageait sur les mers ; c’est aussi, aujourd’hui, un logiciel. Les deux autres mots ont été fabriqués."
+        },
+        {
+          "id": "ex-mot-valise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le mot *clavardage* (discuter en ligne, au Québec) mélange deux mots. Lesquels ?",
+          "competencies": ["c4.voc.employer.comprendre-neologisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "clavier et bavardage",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "clé et regard",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "classe et gardiennage",
+              "correct": false
+            }
+          ],
+          "explanation": "clav(ier) + (b)avardage : on bavarde avec un clavier. C’est un **mot-valise**."
+        },
+        {
+          "id": "ex-invention",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un auteur invente l’adjectif *inétonnable*. De qui parle-t-il ?",
+          "competencies": [
+            "c4.voc.employer.comprendre-neologisme",
+            "c4.voc.relations.deduire-composition"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de quelqu’un qui étonne tout le monde",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de quelqu’un d’un peu étonné",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "de quelqu’un que rien n’étonne",
+              "correct": true
+            }
+          ],
+          "explanation": "in- (pas) + étonn(er) + -able (qu’on peut) : le mot n’est pas dans le dictionnaire, mais on le comprend."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-nommer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Dérivé ou composé ?",
+          "competencies": ["c4.voc.relations.nommer-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "ouvre-boite : {}. rougeâtre : {}. survol : {}.",
+          "bank": ["dérivé", "composé"],
+          "expected": ["composé", "dérivé", "dérivé"],
+          "explanation": "« ouvre » et « boite » sont deux mots. « -âtre » est un suffixe et « sur- » un préfixe."
+        },
+        {
+          "id": "ex-emmurer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après sa composition, que veut dire *emmurer* ?",
+          "competencies": ["c4.voc.relations.deduire-composition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "enfermer entre des murs",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "peindre un mur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "abattre un mur",
+              "correct": false
+            }
+          ],
+          "explanation": "em- (mettre dans, comme dans *emprisonner*) + mur."
+        },
+        {
+          "id": "ex-nom-qualite",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le nom de la même famille, avec le suffixe *-té*.",
+          "competencies": ["c4.voc.relations.nommer-formes", "c4.voc.formation.connaitre-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Une réponse honnête montre de l’{}.",
+          "expected": [["honnêteté"]],
+          "explanation": "honnête + -té : le nom désigne la qualité."
+        },
+        {
+          "id": "ex-portable",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Il y a cent ans, « portable » voulait seulement dire « qu’on peut porter ». Aujourd’hui, c’est aussi un téléphone. Quel phénomène est-ce ?",
+          "competencies": ["c4.voc.employer.comprendre-neologisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un néologisme de forme",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un mot composé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un néologisme de sens",
+              "correct": true
+            }
+          ],
+          "explanation": "Le mot existait : il a pris un sens de plus."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot « in- » n’est-il **pas** un préfixe de sens contraire ?",
+          "competencies": [
+            "c4.voc.relations.nommer-formes",
+            "c4.voc.relations.deduire-composition"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "invisible",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "instrument",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "inattendu",
+              "correct": false
+            }
+          ],
+          "explanation": "« strument » n’existe pas. *invisible* : pas visible ; *inattendu* : pas attendu."
+        },
+        {
+          "id": "ex-machine",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Invente trois machines et leur nom : un mot dérivé, un mot composé, un mot-valise. Pour chacun, explique le sens grâce à ses morceaux.",
+          "competencies": ["c4.voc.employer.comprendre-neologisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : *un détristeur* (dé- + triste + -eur : l’appareil qui enlève la tristesse) ; *un range-pensées* (deux mots) ; *un parapluche* (parapluie + peluche : un parapluie tout doux).\nVérifie qu’un camarade devine le sens sans ton aide."
+        }
+      ]
+    }
+  ]
+}

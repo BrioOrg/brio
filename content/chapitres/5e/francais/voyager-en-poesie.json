@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 1,
+  "id": "voyager-en-poesie",
+  "title": "Voyager en poésie",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 45,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Embarquer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "voir comment une image te transporte ailleurs ;",
+            "nommer les outils du poète : comparaison, métaphore, personnification ;",
+            "écouter les sons et t’en servir."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un poème s’écrit en **vers**, regroupés en **strophes**. Deux vers qui finissent par le même son **riment**. On compte les **syllabes** : un vers de douze syllabes est un **alexandrin**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot rime avec *voyage* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "voyageur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "rivage",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "vague",
+              "correct": false
+            }
+          ],
+          "explanation": "*voyage* et *rivage* finissent tous les deux par « -age »."
+        }
+      ]
+    },
+    {
+      "id": "marcher",
+      "title": "Partir à pied",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-rimbaud",
+          "type": "prose",
+          "text": "Arthur Rimbaud a quinze ans quand il écrit ce poème. Il rêve de quitter sa ville."
+        },
+        {
+          "id": "poeme-sensation",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Sensation",
+          "author": "Arthur Rimbaud",
+          "work": "Poésies complètes",
+          "date": "mars 1870",
+          "edition": "Paris, Léon Vanier, 1895",
+          "passages": [
+            {
+              "text": "Par les soirs bleus d’été, j’irai dans les sentiers,"
+            },
+            {
+              "text": "Picoté par les blés, fouler l’herbe menue :"
+            },
+            {
+              "text": "Rêveur, j’en sentirai la fraîcheur à mes pieds."
+            },
+            {
+              "text": "Je laisserai le vent baigner ma tête nue !"
+            },
+            {
+              "text": "Je ne parlerai pas, je ne penserai rien ;",
+              "stanza": true
+            },
+            {
+              "text": "Mais l’amour infini me montera dans l’âme,"
+            },
+            {
+              "text": "Et j’irai loin, bien loin, comme un bohémien"
+            },
+            {
+              "text": "Par la Nature, — heureux comme avec une femme."
+            }
+          ]
+        },
+        {
+          "id": "ex-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quel temps sont la plupart des verbes ?",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "au futur",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "à l’imparfait",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "au passé composé",
+              "correct": false
+            }
+          ],
+          "explanation": "« j’irai », « j’en sentirai », « Je laisserai » : le voyage n’a pas commencé, il est **rêvé**.",
+          "about": {
+            "extract": "poeme-sensation",
+            "from": 1,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel sens domine dans la première strophe ?",
+          "competencies": ["c4.cul.voyage.interpreter-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le gout",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le toucher",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "l’ouïe",
+              "correct": false
+            }
+          ],
+          "explanation": "« Picoté », « fouler », « la fraicheur à mes pieds », « baigner ma tête nue » : on sent le voyage sur la peau.",
+          "about": {
+            "extract": "poeme-sensation",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-baigner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je laisserai le vent **baigner** ma tête nue ! » Pourquoi cette image surprend-elle ?",
+          "competencies": [
+            "c4.cul.voyage.interpreter-images",
+            "c4.lec.comprendre.utiliser-outils-analyse"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’eau baigne, pas le vent : l’air devient doux comme une eau.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le poète a oublié son chapeau à la plage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le vent apporte toujours la pluie.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une **métaphore** : on parle du vent avec un mot de l’eau, sans outil de comparaison.",
+          "about": {
+            "extract": "poeme-sensation",
+            "from": 4,
+            "to": 4
+          }
+        },
+        {
+          "id": "def-images",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trois images",
+          "text": "**Comparaison** : deux choses rapprochées par un outil (*comme, tel, pareil à*). **Métaphore** : le même rapprochement, **sans** outil. **Personnification** : une chose ou un animal agit comme un être humain."
+        }
+      ]
+    },
+    {
+      "id": "prendre-la-mer",
+      "title": "Prendre la mer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-heredia",
+          "type": "prose",
+          "text": "José-Maria de Heredia raconte le départ des conquérants espagnols vers l’Amérique, au temps de Christophe Colomb. Ils cherchent de l’or. *Cipango* est l’ancien nom du Japon, qu’ils croyaient atteindre."
+        },
+        {
+          "id": "poeme-conquerants",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Les Conquérants",
+          "author": "José-Maria de Heredia",
+          "work": "Les Trophées",
+          "date": "1893",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Comme un vol de gerfauts hors du charnier natal,"
+            },
+            {
+              "text": "Fatigués de porter leurs misères hautaines,"
+            },
+            {
+              "text": "De Palos de Moguer, routiers et capitaines"
+            },
+            {
+              "text": "Partaient, ivres d’un rêve héroïque et brutal."
+            },
+            {
+              "text": "Ils allaient conquérir le fabuleux métal",
+              "stanza": true
+            },
+            {
+              "text": "Que Cipango mûrit dans ses mines lointaines,"
+            },
+            {
+              "text": "Et les vents alizés inclinaient leurs antennes"
+            },
+            {
+              "text": "Aux bords mystérieux du monde Occidental."
+            },
+            {
+              "text": "Chaque soir, espérant des lendemains épiques,",
+              "stanza": true
+            },
+            {
+              "text": "L’azur phosphorescent de la mer des Tropiques"
+            },
+            {
+              "text": "Enchantait leur sommeil d’un mirage doré ;"
+            },
+            {
+              "text": "Ou penchés à l’avant des blanches caravelles,",
+              "stanza": true
+            },
+            {
+              "text": "Ils regardaient monter en un ciel ignoré"
+            },
+            {
+              "text": "Du fond de l’Océan des étoiles nouvelles."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "gerfauts",
+              "definition": "grands faucons"
+            },
+            {
+              "term": "charnier",
+              "definition": "ici, le nid où les oiseaux de proie déchirent leurs victimes"
+            },
+            {
+              "term": "routiers",
+              "definition": "soldats d’aventure"
+            },
+            {
+              "term": "antennes",
+              "definition": "longues pièces de bois qui portent les voiles"
+            },
+            {
+              "term": "hautaines",
+              "definition": "fières"
+            },
+            {
+              "term": "alizés",
+              "definition": "vents réguliers des tropiques"
+            },
+            {
+              "term": "épiques",
+              "definition": "dignes d’une épopée, héroïques"
+            },
+            {
+              "term": "phosphorescent",
+              "definition": "qui brille dans la nuit"
+            },
+            {
+              "term": "azur",
+              "definition": "bleu du ciel ou de la mer"
+            },
+            {
+              "term": "caravelles",
+              "definition": "navires à voiles"
+            },
+            {
+              "term": "ignoré",
+              "definition": "ici, inconnu"
+            }
+          ]
+        },
+        {
+          "id": "ex-outil",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui introduit la comparaison.",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Comme un vol de gerfauts hors du charnier natal",
+          "expected": [0],
+          "explanation": "Les conquérants sont comparés à des oiseaux de proie : rapides, affamés, violents."
+        },
+        {
+          "id": "ex-gerfauts",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que révèle la comparaison avec les gerfauts ?",
+          "competencies": ["c4.cul.voyage.interpreter-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ces hommes ont peur des oiseaux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ces hommes savent voler.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ces hommes partent comme des rapaces, prêts à saisir leur proie.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le mot « brutal » le confirme, à la fin de la strophe : le rêve est « héroïque **et** brutal ».",
+          "about": {
+            "extract": "poeme-conquerants",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-etoiles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que ressent-on devant les « étoiles nouvelles » du dernier vers ?",
+          "competencies": ["c4.cul.voyage.interpreter-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’émerveillement devant un monde inconnu",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’ennui d’un trajet trop long",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la colère d’avoir perdu",
+              "correct": false
+            }
+          ],
+          "explanation": "En changeant d’hémisphère, on découvre un autre ciel. « ignoré » et « nouvelles » disent l’inconnu.",
+          "about": {
+            "extract": "poeme-conquerants",
+            "from": 12,
+            "to": 14
+          }
+        },
+        {
+          "id": "piege-conquete",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ce que le poème ne dit pas",
+          "text": "Le poème fait rêver du départ. L’histoire, elle, raconte la suite : la conquête a détruit des peuples et des empires entiers. Un poème peut être beau **et** se discuter."
+        },
+        {
+          "id": "tip-sonnet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Reconnaitre un sonnet",
+          "text": "Quatorze vers : deux strophes de quatre vers (**quatrains**), puis deux strophes de trois (**tercets**). C’est un **sonnet**."
+        },
+        {
+          "id": "ex-sonnet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans ce sonnet, quelle partie nous montre les marins sur leurs navires, la nuit ?",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le premier quatrain",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le second quatrain",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "les deux tercets",
+              "correct": true
+            }
+          ],
+          "explanation": "« Chaque soir », « l’avant des blanches caravelles » : les six derniers vers. Le premier quatrain raconte le départ, le second le trajet et le but.",
+          "about": {
+            "extract": "poeme-conquerants",
+            "from": 1,
+            "to": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "rever-au-port",
+      "title": "Rester au port, et rêver",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-noailles",
+          "type": "prose",
+          "text": "Anna de Noailles regarde un port de Sicile depuis sa chambre. Elle ne part pas. Et pourtant…"
+        },
+        {
+          "id": "poeme-palerme",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Le Port de Palerme (début)",
+          "author": "Anna de Noailles",
+          "work": "Les Vivants et les Morts",
+          "date": "1913",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Je regardais souvent, de ma chambre si chaude,"
+            },
+            {
+              "text": "Le vieux port goudronné de Palerme, le bruit"
+            },
+            {
+              "text": "Que faisaient les marchands, divisés par la fraude,"
+            },
+            {
+              "text": "Autour des sacs de grains, de farine et de fruits,"
+            },
+            {
+              "text": "Sous un beau ciel, teinté de splendeur et d’ennui…"
+            },
+            {
+              "text": "J’aimais la rade noire et sa pauvre marine,",
+              "stanza": true
+            },
+            {
+              "text": "Les vaisseaux délabrés d’où j’entendais jaillir"
+            },
+            {
+              "text": "Cet éternel souhait du cœur humain : partir !"
+            },
+            {
+              "text": "— Les vapeurs, les sifflets faisaient un bruit d’usine"
+            },
+            {
+              "text": "Dans ces cieux où le soir est si lent à venir…"
+            },
+            {
+              "text": "C’était l’heure où le vent, en hésitant, se lève",
+              "stanza": true
+            },
+            {
+              "text": "Sur la ville et le port que son aile assainit."
+            },
+            {
+              "text": "Mon cœur fondait d’amour, comme un nuage crève."
+            },
+            {
+              "text": "J’avais soif d’un breuvage ineffable et béni,"
+            },
+            {
+              "text": "Et je sentais s’ouvrir, en cercles infinis,"
+            },
+            {
+              "text": "Dans le désert d’azur les citernes du rêve."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "rade",
+              "definition": "grand bassin où les navires s’abritent"
+            },
+            {
+              "term": "délabrés",
+              "definition": "en très mauvais état"
+            },
+            {
+              "term": "vapeurs",
+              "definition": "ici, bateaux à vapeur"
+            },
+            {
+              "term": "ineffable",
+              "definition": "si fort qu’on ne peut pas le dire"
+            },
+            {
+              "term": "citernes",
+              "definition": "grands réservoirs d’eau"
+            }
+          ]
+        },
+        {
+          "id": "ex-souhait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’« éternel souhait du cœur humain » ?",
+          "competencies": ["c4.cul.voyage.interpreter-images"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dormir",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "partir",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "gagner de l’argent",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot est mis en valeur : en fin de vers, après deux-points, avec un point d’exclamation.",
+          "about": {
+            "extract": "poeme-palerme",
+            "from": 6,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-nuage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mon cœur fondait d’amour, comme un nuage crève. » Quelle image est-ce ?",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une personnification",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une rime",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une comparaison",
+              "correct": true
+            }
+          ],
+          "explanation": "L’outil est « comme » : le cœur déborde comme un nuage qui éclate en pluie.",
+          "about": {
+            "extract": "poeme-palerme",
+            "from": 13,
+            "to": 13
+          }
+        },
+        {
+          "id": "ex-vent-hesite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« le vent, en hésitant, se lève » : quelle image reconnais-tu ?",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une comparaison",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une personnification",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un sonnet",
+              "correct": false
+            }
+          ],
+          "explanation": "Hésiter, se lever : le vent agit comme une personne.",
+          "about": {
+            "extract": "poeme-palerme",
+            "from": 11,
+            "to": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-musique",
+      "title": "La musique des mots",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-sons",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Répéter un son",
+          "text": "Répéter une **consonne** s’appelle une **allitération** : « **s**ous le **s**able **s**ec, un **s**erpent **s**e gli**ss**e ». Répéter une **voyelle** s’appelle une **assonance** : « la v**a**gue p**a**sse et s’ét**a**le »."
+        },
+        {
+          "id": "tip-effet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le son et le sens",
+          "text": "Des sons doux ([l], [m], [s]) peuvent bercer, des sons durs ([t], [k], [r]) peuvent claquer. Dis le vers à voix haute avant de décider : le son **soutient** le sens, il ne le remplace pas."
+        },
+        {
+          "id": "ex-alliteration",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le train traine, tremble, traverse la terre. » Quel son se répète ?",
+          "competencies": ["c4.voc.employer.jouer-sonorites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "[t]",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "[m]",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "[v]",
+              "correct": false
+            }
+          ],
+          "explanation": "Les [t], souvent suivis de [r], imitent les secousses du train."
+        },
+        {
+          "id": "ex-choisir-son",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu veux faire entendre des vagues douces. Quel vers choisis-tu ?",
+          "competencies": ["c4.voc.employer.jouer-sonorites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le roc craque et casse à grands coups.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La mer murmure et mêle ses lames lentes.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un grand cargo cogne contre le quai.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les [m] et les [l] glissent. Les [k] et les [r] cognent."
+        },
+        {
+          "id": "ex-completer-rime",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète pour que les vers riment.",
+          "competencies": ["c4.voc.employer.jouer-sonorites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je prends la mer, je prends le vent,\nJe laisse mon port en {}.\nLà-bas, sous un ciel de velours,\nJ’attends le lever du {}.",
+          "bank": ["jour", "rêvant", "soleil"],
+          "expected": ["rêvant", "jour"],
+          "explanation": "*vent / rêvant* et *velours / jour* : les sons finaux se répondent. « soleil » a le bon sens, mais ne rime pas."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "ex-metaphore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une métaphore ?",
+          "competencies": ["c4.lec.comprendre.utiliser-outils-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La lune est une lampe oubliée.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La lune brille comme une lampe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La lune éclaire le port.",
+              "correct": false
+            }
+          ],
+          "explanation": "Lune et lampe sont rapprochées sans outil. Avec « comme », ce serait une comparaison."
+        },
+        {
+          "id": "ex-trois-voyages",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui rapproche les trois poèmes ?",
+          "competencies": ["c4.cul.voyage.interpreter-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les trois poètes traversent l’océan.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les trois voyages se terminent mal.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le voyage commence par un rêve.",
+              "correct": true
+            }
+          ],
+          "explanation": "Rimbaud écrit au futur, les conquérants sont « ivres d’un rêve », et Anna de Noailles rêve de sa chambre."
+        },
+        {
+          "id": "ex-assonance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « Un oiseau rouge roule et tourne sur la houle », quelle voyelle se répète ?",
+          "competencies": ["c4.voc.employer.jouer-sonorites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "[ou]",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "[i]",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "[é]",
+              "correct": false
+            }
+          ],
+          "explanation": "r**ou**ge, r**ou**le, t**ou**rne, h**ou**le : c’est une assonance."
+        },
+        {
+          "id": "ex-voyage",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris un poème de deux strophes de quatre vers sur un voyage rêvé.",
+          "competencies": ["c4.voc.employer.jouer-sonorites", "c4.cul.voyage.interpreter-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 15,
+          "steps": [
+            "Choisis un lieu et note dix mots : ce qu’on y voit, entend, touche.",
+            "Invente une comparaison et une métaphore.",
+            "Répète un son dans un vers au moins.",
+            "Lis à voix haute et corrige ce qui accroche."
+          ],
+          "checklist": [
+            "On voyage : j’ai utilisé au moins deux sens.",
+            "Il y a une comparaison et une métaphore.",
+            "Un son se répète, et je sais pourquoi je l’ai choisi.",
+            "Mes vers riment, ou j’ai choisi exprès de ne pas rimer."
+          ],
+          "solution": "J’irai au bout du long désert,\nLà où le sable est une mer.\nLe soir viendra, comme un renard,\nPoser ses pattes sur mon départ.\n\nSous mes sandales, un silence\nDe soie, de sel et de distance.\nEt quand la lune ouvrira l’œil,\nLa nuit me tiendra le seuil.\n\nComparaison : « comme un renard ». Métaphore : « le sable est une mer ». Allitération en [s] dans la deuxième strophe : on entend le sable glisser."
+        }
+      ]
+    }
+  ]
+}

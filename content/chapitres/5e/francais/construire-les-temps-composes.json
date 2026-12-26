@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "id": "construire-les-temps-composes",
+  "title": "Construire les temps composés",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "former le passé composé et le plus-que-parfait ;",
+            "fabriquer, sur le même modèle, le futur antérieur et le passé antérieur ;",
+            "comprendre quelle action a lieu avant l’autre."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un temps **simple** s’écrit en un mot : « il peignait ». Un temps **composé** s’écrit en deux mots : « il **a peint** »."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle forme est à un temps composé ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "elle a dessiné",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "elle dessinera",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "elle dessinait",
+              "correct": false
+            }
+          ],
+          "explanation": "Auxiliaire « a » + participe passé « dessiné »."
+        }
+      ]
+    },
+    {
+      "id": "une-seule-recette",
+      "title": "Une seule recette",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-recette",
+          "type": "prose",
+          "text": "Tous les temps composés suivent la même recette : **auxiliaire conjugué + participe passé**. Seul le temps de l’auxiliaire change."
+        },
+        {
+          "id": "table-recette",
+          "type": "table",
+          "headers": ["Temps composé", "Auxiliaire au…", "*peindre*", "*sortir*"],
+          "rows": [
+            ["passé composé", "présent", "j’**ai** peint", "je **suis** sorti(e)"],
+            ["plus-que-parfait", "imparfait", "j’**avais** peint", "j’**étais** sorti(e)"],
+            ["futur antérieur", "futur simple", "j’**aurai** peint", "je **serai** sorti(e)"],
+            ["passé antérieur", "passé simple", "j’**eus** peint", "je **fus** sorti(e)"]
+          ]
+        },
+        {
+          "id": "def-compose",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Temps composé",
+          "text": "Un temps composé exprime souvent une action **terminée** ou **antérieure** : elle a eu lieu **avant** une autre."
+        },
+        {
+          "id": "tip-auxiliaire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "*être* ou *avoir* ?",
+          "text": "La plupart des verbes prennent *avoir*. Prennent *être* : *aller, venir, partir, arriver, naitre, mourir, rester, tomber*… et tous les verbes avec *se* : « elle **s’est** levée »."
+        },
+        {
+          "id": "ex-auxiliaire",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’auxiliaire.",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le peintre avait mélangé ses couleurs avant midi.",
+          "expected": [2],
+          "explanation": "« avait » (imparfait de *avoir*) + « mélangé » : plus-que-parfait."
+        },
+        {
+          "id": "ex-reconnaitre-pqp",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle forme est au plus-que-parfait ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ils ont accroché",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "ils avaient accroché",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "ils accrochaient",
+              "correct": false
+            }
+          ],
+          "explanation": "Auxiliaire à l’**imparfait** + participe passé. « accrochaient » est un temps simple."
+        },
+        {
+          "id": "ex-passe-compose",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé composé : écris les deux mots.",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Hier, nous (visiter) {} l’atelier.",
+          "expected": [["avons visité"]],
+          "explanation": "*avoir* au présent + participe passé. Le COD est après : pas d’accord."
+        },
+        {
+          "id": "ex-pqp-etre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au plus-que-parfait : écris les deux mots.",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La galeriste (arriver) {} avant nous.",
+          "expected": [["était arrivée"]],
+          "explanation": "*arriver* prend *être*, à l’imparfait. Accord avec « La galeriste »."
+        }
+      ]
+    },
+    {
+      "id": "participe",
+      "title": "Trouver le participe passé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-participes",
+          "type": "table",
+          "headers": ["Finale", "Exemples"],
+          "rows": [
+            ["-é", "peigné, allé, né"],
+            ["-i", "fini, sorti, suivi"],
+            ["-u", "vu, tenu, voulu, lu"],
+            ["-s", "mis, pris, assis"],
+            ["-t", "peint, ouvert, écrit, fait"]
+          ]
+        },
+        {
+          "id": "piege-infinitif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*-é* ou *-er* ?",
+          "text": "Après un auxiliaire, c’est le participe : « il a dessin**é** ». Remplace par *vendre / vendu* : « il a vend**u** »."
+        },
+        {
+          "id": "ex-participes",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les participes passés. Pense à l’accord avec le COD placé avant.",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle a (offrir) {} une toile qu’un ami avait (peindre) {} pour moi.",
+          "expected": [["offert"], ["peinte"]],
+          "explanation": "*offrir* → offert, *peindre* → peint. « qu’ » remplace « une toile », COD placé avant : « peinte »."
+        },
+        {
+          "id": "ex-e-er",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a … tout l’après-midi. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dessiné",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "dessiner",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dessinait",
+              "correct": false
+            }
+          ],
+          "explanation": "Après l’auxiliaire « a », il faut un participe passé. On dirait « il a **vendu** », pas « il a vendre »."
+        }
+      ]
+    },
+    {
+      "id": "avant-une-autre-action",
+      "title": "Avant une autre action",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-avant",
+          "type": "prose",
+          "text": "Le **futur antérieur** va avec le futur : « Quand la peinture **aura séché**, je la **vernirai**. » D’abord elle sèche, ensuite je vernis."
+        },
+        {
+          "id": "p-avant-passe",
+          "type": "prose",
+          "text": "Le **passé antérieur** va avec le passé simple, dans les récits : « Dès qu’elle **eut signé** la toile, elle **sourit**. »"
+        },
+        {
+          "id": "tip-imiter",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Procède par imitation",
+          "text": "Pars du passé composé et change l’auxiliaire : *il a fini* → il **aura** fini → il **eut** fini. Avec *être* : *elle est partie* → elle **sera** partie → elle **fut** partie."
+        },
+        {
+          "id": "piege-eut-eut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*eut* ou *eût* ?",
+          "text": "Au passé antérieur, *eut* et *fut* n’ont **pas** d’accent circonflexe."
+        },
+        {
+          "id": "ex-futur-anterieur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur antérieur : écris les deux mots.",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand tu (finir) {} ton croquis, tu me le montreras.",
+          "expected": [["auras fini"]],
+          "explanation": "*avoir* au futur + participe passé, sur le modèle « tu as fini »."
+        },
+        {
+          "id": "ex-passe-anterieur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle forme est au passé antérieur ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "il aura terminé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "il avait terminé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "il eut terminé",
+              "correct": true
+            }
+          ],
+          "explanation": "L’auxiliaire est au passé simple : « eut ». Les autres sont au futur antérieur et au plus-que-parfait."
+        },
+        {
+          "id": "ex-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Dès que le modèle fut parti, Ava rangea ses pinceaux. » Quelle action a lieu en premier ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le modèle part.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ava range ses pinceaux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les deux actions ont lieu en même temps.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le passé antérieur « fut parti » marque l’action qui précède « rangea »."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-nommer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le temps de chaque forme.",
+          "competencies": [
+            "c4.gra.conjugaison.former-temps-composes",
+            "c4.gra.conjugaison.former-temps-anterieurs"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "elle était tombée : {} ; elle est tombée : {} ; elle sera tombée : {}.",
+          "bank": ["futur antérieur", "plus-que-parfait", "passé composé"],
+          "expected": ["plus-que-parfait", "passé composé", "futur antérieur"],
+          "explanation": "Regarde l’auxiliaire : imparfait, présent, futur."
+        },
+        {
+          "id": "ex-passe-anterieur-imiter",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé antérieur : écris les deux mots.",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand il (poser) {} son pinceau, le silence tomba.",
+          "expected": [["eut posé"]],
+          "explanation": "« il a posé » → « il **eut** posé », avec l’auxiliaire au passé simple."
+        },
+        {
+          "id": "ex-pqp",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le gardien a fermé la salle.",
+          "expected": ["Le gardien avait fermé la salle."],
+          "explanation": "Seul l’auxiliaire change : « a » devient « avait »."
+        },
+        {
+          "id": "ex-futur-ant",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase au futur antérieur.",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les visiteuses sont sorties.",
+          "expected": ["Les visiteuses seront sorties."],
+          "explanation": "« sont » devient « seront ». L’accord avec le sujet ne change pas."
+        },
+        {
+          "id": "ex-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les enfants … assis devant la fresque. » (*s’asseoir*, passé composé) Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.former-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "s’ont",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "se ont",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "se sont",
+              "correct": true
+            }
+          ],
+          "explanation": "Les verbes avec *se* prennent toujours *être*."
+        },
+        {
+          "id": "ex-tableau",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte la naissance d’un tableau en quatre phrases : une au passé composé, une au plus-que-parfait, une avec un futur antérieur et un futur, une avec un passé antérieur et un passé simple.",
+          "competencies": ["c4.gra.conjugaison.former-temps-anterieurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Mina **a choisi** une grande toile. Elle **avait** toujours **rêvé** de peindre la mer. Quand elle **aura terminé**, elle l’offrira à son oncle. Dès qu’il **eut vu** le tableau, il pleura de joie.\nSouligne chaque auxiliaire et nomme son temps."
+        }
+      ]
+    }
+  ]
+}

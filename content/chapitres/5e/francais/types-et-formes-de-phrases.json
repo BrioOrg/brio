@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "id": "types-et-formes-de-phrases",
+  "title": "Types et formes de phrases",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 40,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre les trois types de phrases et leur effet ;",
+            "reconnaitre une phrase négative et une phrase exclamative ;",
+            "choisir la ponctuation qui convient."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une **phrase** commence par une majuscule et se termine par un point, un point d’interrogation, un point d’exclamation ou des points de suspension."
+        },
+        {
+          "id": "ex-rappel-phrases",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien de phrases contient ce texte ? « Le phare s’allume. Qui est là-haut ? Personne ne répond. »",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Trois",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Deux",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque phrase a sa majuscule et son signe final : un point, un point d’interrogation, un point."
+        }
+      ]
+    },
+    {
+      "id": "trois-types",
+      "title": "Trois types de phrases",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Un gardien de phare parle à son apprentie. Compare : que cherche-t-il à faire à chaque fois ?"
+        },
+        {
+          "id": "table-types",
+          "type": "table",
+          "headers": ["Phrase", "Ce que fait celui qui parle", "Type"],
+          "rows": [
+            ["La lampe éclaire la mer.", "Il **affirme**, il informe", "déclarative"],
+            ["La lampe éclaire-t-elle la mer ?", "Il **demande**", "interrogative"],
+            ["Éclaire la mer.", "Il **ordonne** ou il conseille", "impérative (ou injonctive)"]
+          ]
+        },
+        {
+          "id": "def-types",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le type d’une phrase",
+          "text": "Toute phrase a **un seul type** : déclaratif, interrogatif ou impératif. Le type dit **pourquoi** on parle : affirmer, demander, ou faire agir."
+        },
+        {
+          "id": "piege-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un ordre sans impératif",
+          "text": "Pour donner un ordre, on emploie souvent l’impératif : « **Monte** vite. » Mais on peut aussi écrire « **Ne pas courir** dans l’escalier » (infinitif) ou « **Que chacun se taise** » (subjonctif)."
+        },
+        {
+          "id": "ex-type-question",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On a enlevé la ponctuation. Quelle phrase est interrogative ?",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "As-tu vérifié la lampe",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Vérifie la lampe",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Tu vérifies la lampe chaque soir",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est l’inversion « As-tu » qui montre la question. « Vérifie » donne un ordre, la dernière phrase affirme."
+        },
+        {
+          "id": "ex-type-infinitif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Fermer la porte en sortant. » Quel est le type de cette phrase ?",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Déclarative : elle raconte ce que fait quelqu’un.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Interrogative : elle demande si la porte est fermée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Impérative : elle dit ce qu’il faut faire.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le verbe est à l’infinitif, mais la phrase sert à faire agir : c’est une consigne."
+        },
+        {
+          "id": "ex-effet-question",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Fallait-il descendre ? Et si l’escalier s’écroulait ? » Quel est l’effet de ces questions dans un récit ?",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles font partager les doutes du personnage.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elles donnent des ordres au lecteur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elles informent sur la hauteur de l’escalier.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le personnage se parle à lui-même : on hésite avec lui."
+        },
+        {
+          "id": "ex-classer-types",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le type de chaque phrase.",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le vent se lève. » : {}. « Rentre les voiles. » : {}. « Où est la corde ? » : {}.",
+          "bank": ["impérative", "déclarative", "interrogative"],
+          "expected": ["déclarative", "impérative", "interrogative"],
+          "explanation": "La première informe, la deuxième donne un ordre, la troisième demande."
+        }
+      ]
+    },
+    {
+      "id": "des-formes",
+      "title": "Des formes qui s’ajoutent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "p-formes",
+          "type": "prose",
+          "text": "Au type s’ajoutent des **formes**. Elles changent la phrase, mais pas sa raison d’être."
+        },
+        {
+          "id": "table-formes",
+          "type": "table",
+          "headers": ["Forme", "Exemple", "Comment la reconnaitre"],
+          "rows": [
+            ["affirmative", "Il entend un bruit.", "pas de négation"],
+            [
+              "négative",
+              "Il **n’**entend **aucun** bruit.",
+              "deux mots encadrent le verbe : ne… pas, ne… plus, ne… jamais, ne… rien, ne… aucun"
+            ],
+            [
+              "exclamative",
+              "**Quel** bruit il entend **!**",
+              "un sentiment fort, un point d’exclamation, souvent *que*, *comme* ou *quel*"
+            ]
+          ]
+        },
+        {
+          "id": "def-formes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Type et forme",
+          "text": "Une phrase a **un type** et peut avoir **plusieurs formes**. « Ne crie pas ! » est de type impératif, de forme négative **et** exclamative."
+        },
+        {
+          "id": "piege-exclamation",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Exclamatif n’est pas un type",
+          "text": "Beaucoup d’élèves ajoutent un « type exclamatif ». L’exclamation est une **forme** : elle s’ajoute à une affirmation (« Il est tard ! ») ou à un ordre (« Viens ! »)."
+        },
+        {
+          "id": "ex-negation",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots de la négation.",
+          "competencies": ["c4.gra.phrase.identifier-formes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La lampe ne tourne plus depuis minuit.",
+          "expected": [2, 4],
+          "explanation": "« ne… plus » encadre le verbe « tourne ». La lampe tournait avant, c’est fini."
+        },
+        {
+          "id": "ex-forme-ne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est à la forme négative ?",
+          "competencies": ["c4.gra.phrase.identifier-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le gardien refuse de descendre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le gardien descend malgré la tempête.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le gardien ne descend jamais avant l’aube.",
+              "correct": true
+            }
+          ],
+          "explanation": "« ne… jamais » encadre le verbe. « refuse » a un sens négatif, mais la phrase ne contient aucune négation : sa forme est affirmative."
+        },
+        {
+          "id": "ex-forme-exclamative",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On a enlevé la ponctuation. Quelle phrase est exclamative ?",
+          "competencies": ["c4.gra.phrase.identifier-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pourquoi la mer est-elle noire",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Comme la mer est noire",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La mer est noire comme l’encre",
+              "correct": false
+            }
+          ],
+          "explanation": "« Comme » en tête exprime un sentiment fort. Dans « noire comme l’encre », « comme » sert à comparer."
+        },
+        {
+          "id": "ex-mettre-negatif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la forme négative avec « ne… pas ».",
+          "competencies": ["c4.gra.phrase.identifier-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le bateau approche.",
+          "expected": ["Le bateau n’approche pas."],
+          "explanation": "« n’… pas » encadre le verbe. *ne* devient *n’* devant une voyelle."
+        },
+        {
+          "id": "ex-type-et-forme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ne lâche pas la corde ! » Quelle analyse est juste ?",
+          "competencies": ["c4.gra.phrase.identifier-formes", "c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Type exclamatif, forme négative",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Type négatif, forme impérative",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Type impératif, formes négative et exclamative",
+              "correct": true
+            }
+          ],
+          "explanation": "La phrase donne un ordre : c’est son type. « ne… pas » et le point d’exclamation ajoutent deux formes."
+        }
+      ]
+    },
+    {
+      "id": "ponctuer",
+      "title": "Bien ponctuer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-ponctuer",
+          "type": "prose",
+          "text": "À l’oral, la voix sépare les groupes. À l’écrit, la **ponctuation** fait ce travail."
+        },
+        {
+          "id": "table-ponctuation",
+          "type": "table",
+          "headers": ["Signe", "Son rôle", "Exemple"],
+          "rows": [
+            [
+              "la virgule",
+              "séparer les éléments d’une liste, détacher un complément en tête",
+              "Au large, un cargo passe."
+            ],
+            [
+              "les deux-points",
+              "annoncer une explication, une liste ou des paroles",
+              "Il a peur : la porte bat."
+            ],
+            ["les points de suspension", "laisser la phrase en suspens", "Il ouvrit la porte…"],
+            ["les guillemets", "encadrer des paroles", "« Entrez ! »"]
+          ]
+        },
+        {
+          "id": "piege-virgule-sujet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Jamais de virgule entre le sujet et son verbe",
+          "text": "On n’écrit pas « Le vieux gardien du phare, monte l’escalier ». La virgule ne sépare pas le sujet et le verbe, même si le sujet est long."
+        },
+        {
+          "id": "ex-virgule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien ponctuée ?",
+          "competencies": ["c4.gra.phrase.employer-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce soir le gardien, prépare la soupe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ce soir, le gardien prépare la soupe.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Ce soir le gardien prépare, la soupe.",
+              "correct": false
+            }
+          ],
+          "explanation": "La virgule détache « Ce soir », placé en tête. Elle ne sépare ni le sujet et le verbe, ni le verbe et son COD."
+        },
+        {
+          "id": "ex-deux-points",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle sourit [?] le bateau est rentré. » Quel signe, à la place de [?], montre que la fin **explique** le début ?",
+          "competencies": ["c4.gra.phrase.employer-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les deux-points",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "les points de suspension",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le point d’interrogation",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle sourit **parce que** le bateau est rentré : les deux-points annoncent cette explication."
+        },
+        {
+          "id": "ex-sens-virgule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Léo, dit Anna, a faim. » Qui a faim ?",
+          "competencies": ["c4.gra.phrase.employer-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Anna",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Léo",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "On ne peut pas le savoir.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux virgules isolent « dit Anna ». Il reste : « Léo a faim ». Sans virgules, « Léo dit : Anna a faim » voudrait dire autre chose."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-ponctuer-dialogue",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les signes qui manquent.",
+          "competencies": ["c4.gra.phrase.employer-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Prends la lampe {} les sacs et la corde. Pourquoi trembles-tu {} J’ai peur {} il fait nuit.",
+          "bank": [":", "?", ","],
+          "expected": [",", "?", ":"],
+          "explanation": "La virgule sépare les éléments de la liste. « Pourquoi » pose une question. Les deux-points annoncent la raison de la peur."
+        },
+        {
+          "id": "ex-imperatif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en phrase impérative, à la 2e personne du singulier.",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu fermes la fenêtre.",
+          "expected": ["Ferme la fenêtre."],
+          "explanation": "À l’impératif, il n’y a pas de sujet, et les verbes en *-er* perdent leur *s* : « ferme »."
+        },
+        {
+          "id": "ex-phrase-negative",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Écris le contraire avec « ne… rien ».",
+          "competencies": ["c4.gra.phrase.identifier-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle voit quelque chose.",
+          "expected": ["Elle ne voit rien."],
+          "explanation": "« rien » remplace « quelque chose » : on n’ajoute pas *pas*."
+        },
+        {
+          "id": "ex-effet-imperatif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Marche. Respire. Ne te retourne pas. » Quel effet produisent ces phrases ?",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On ressent l’urgence, comme si quelqu’un nous guidait.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "On prend le temps d’observer un paysage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On apprend pourquoi le personnage a fui.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des ordres brefs, l’un après l’autre : il faut agir, pas réfléchir."
+        },
+        {
+          "id": "ex-analyse-double",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Que cette nuit est longue ! » Quelle analyse est juste ?",
+          "competencies": ["c4.gra.phrase.identifier-types", "c4.gra.phrase.identifier-formes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Type interrogatif, forme affirmative",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Type impératif, forme exclamative",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Type déclaratif, forme exclamative",
+              "correct": true
+            }
+          ],
+          "explanation": "La phrase affirme que la nuit est longue, avec un sentiment fort. Personne ne pose de question ni ne donne d’ordre."
+        },
+        {
+          "id": "ex-manger",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« On mange, les enfants ! » À quoi sert la virgule ?",
+          "competencies": ["c4.gra.phrase.employer-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle montre que l’on parle **aux** enfants.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle sépare deux verbes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle montre que les enfants parlent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans la virgule, les enfants deviendraient le COD : on les mangerait !"
+        },
+        {
+          "id": "ex-phare",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris un message d’alerte de quatre phrases envoyé depuis un phare : une déclarative, une interrogative, une impérative, et une phrase négative. Note le type de chacune.",
+          "competencies": ["c4.gra.phrase.identifier-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : « La tempête approche. (déclarative) Voyez-vous notre lumière ? (interrogative) Changez de route. (impérative) Le port n’est plus sûr. (déclarative, forme négative) »\nVérifie : l’ordre fait-il agir ? La question se termine-t-elle par un point d’interrogation ? La négation a-t-elle bien ses deux mots ?"
+        }
+      ]
+    }
+  ]
+}

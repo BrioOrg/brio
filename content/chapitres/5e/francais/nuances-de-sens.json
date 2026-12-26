@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "id": "nuances-de-sens",
+  "title": "Trouver et nuancer le sens des mots",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "deviner un mot inconnu, puis vérifier ;",
+            "lire vite un article de dictionnaire ;",
+            "nommer les liens de sens entre les mots, et jouer avec leurs nuances."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Deux mots de sens proche sont des **synonymes** (*rapide, vif*). Deux mots de sens opposé sont des **antonymes** (*rapide, lent*)."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’antonyme de *humide* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "mouillé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "froid",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "sec",
+              "correct": true
+            }
+          ],
+          "explanation": "« mouillé » est un synonyme. « froid » n’a pas de rapport direct."
+        }
+      ]
+    },
+    {
+      "id": "deviner-puis-verifier",
+      "title": "Deviner, puis vérifier",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-orage",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Avant l’orage",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "L’air était lourd. Dans le verger, les feuilles pendaient, **flasques**, comme de vieux chiffons."
+            },
+            {
+              "text": "Le chien haletait, la langue sortie. Même les mouches, d’ordinaire si **pugnaces**, avaient renoncé à se battre pour les poires tombées."
+            },
+            {
+              "text": "Soudain, une rafale fit claquer la **persienne** contre le mur, et Aya courut fermer la fenêtre."
+            }
+          ]
+        },
+        {
+          "id": "tip-indices",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois sortes d’indices",
+          "text": "1. Le **contexte** : ce qui entoure le mot (une comparaison, une cause, un exemple). 2. La **forme** du mot : son radical, son préfixe. 3. La **classe** : est-ce un nom, un adjectif, un verbe ? Ensuite, **vérifie** en remplaçant le mot par ton idée."
+        },
+        {
+          "id": "ex-flasques",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le texte, que veut dire *flasques* ?",
+          "competencies": ["c4.voc.comprendre.deduire-sens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "vertes et brillantes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "molles, sans tenue",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "coupantes",
+              "correct": false
+            }
+          ],
+          "explanation": "La comparaison aide : « comme de vieux chiffons », et les feuilles « pendaient ».",
+          "about": {
+            "extract": "texte-orage",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-pugnaces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel indice permet de deviner le sens de *pugnaces* ?",
+          "competencies": ["c4.voc.comprendre.deduire-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« la langue sortie »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« les poires tombées »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« avaient renoncé à se battre »",
+              "correct": true
+            }
+          ],
+          "explanation": "D’habitude, elles se battent : *pugnace* veut dire « qui aime le combat, qui ne lâche pas ».",
+          "about": {
+            "extract": "texte-orage",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-persienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut-on deviner de la *persienne* ?",
+          "competencies": ["c4.voc.comprendre.deduire-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est un oiseau du verger.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est une sorte de volet.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est une branche de poirier.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle claque contre le mur, près de la fenêtre. Le dictionnaire précise : un volet fait de lames qui laissent passer l’air.",
+          "about": {
+            "extract": "texte-orage",
+            "from": 3,
+            "to": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "lire-un-article",
+      "title": "Lire un article de dictionnaire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-article",
+          "type": "prose",
+          "text": "Voici un article, écrit à la façon d’un dictionnaire : « **GLACE**, n. f. **1.** Eau gelée. *La glace du lac.* **2.** Crème sucrée et glacée. *Une glace à la fraise.* **3.** Plaque de verre ; miroir. *Se regarder dans la glace.* **4.** *Fig.* *Rompre la glace* : faire cesser la gêne. »"
+        },
+        {
+          "id": "table-abreviations",
+          "type": "table",
+          "headers": ["Abréviation", "Ce qu’elle veut dire"],
+          "rows": [
+            ["n. f., n. m.", "nom féminin, nom masculin"],
+            ["adj., v., adv.", "adjectif, verbe, adverbe"],
+            ["fig.", "sens figuré"],
+            ["fam.", "familier"],
+            ["syn., ant. (ou contr.)", "synonyme, antonyme (ou contraire)"]
+          ]
+        },
+        {
+          "id": "piege-premier-sens",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne t’arrête pas au sens n° 1",
+          "text": "Le bon sens est celui qui va **dans ta phrase**. Lis tous les exemples, puis remplace le mot par la définition."
+        },
+        {
+          "id": "ex-sens-glace",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle ajusta son chapeau devant la glace. » Quel sens de l’article convient ?",
+          "competencies": ["c4.voc.comprendre.utiliser-dictionnaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le sens 3",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le sens 1",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le sens 2",
+              "correct": false
+            }
+          ],
+          "explanation": "On se regarde dans un miroir."
+        },
+        {
+          "id": "ex-abreviation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « n. f. » après GLACE ?",
+          "competencies": ["c4.voc.comprendre.utiliser-dictionnaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est un nom familier.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est un nom féminin.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est un nom au sens figuré.",
+              "correct": false
+            }
+          ],
+          "explanation": "« n. » : nom ; « f. » : féminin. « fam. » et « fig. » s’écrivent autrement."
+        },
+        {
+          "id": "ex-chercher",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu lis « ils acquirent un moulin ». Quel mot cherches-tu dans le dictionnaire ?",
+          "competencies": ["c4.voc.comprendre.utiliser-dictionnaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "acquérir",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "acquirent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "acquit",
+              "correct": false
+            }
+          ],
+          "explanation": "Les verbes sont rangés à l’**infinitif**. « acquirent » est le passé simple de *acquérir* (obtenir, acheter)."
+        }
+      ]
+    },
+    {
+      "id": "relations-et-nuances",
+      "title": "Relations et nuances",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-relations",
+          "type": "table",
+          "headers": ["Relation", "Définition", "Exemple"],
+          "rows": [
+            ["synonymie", "sens proche", "peur, crainte"],
+            ["antonymie", "sens contraire", "monter, descendre"],
+            ["polysémie", "un mot, plusieurs sens liés", "une *feuille* d’arbre, de papier"],
+            ["homonymie", "même son, sens sans rapport", "un *seau*, un *saut*, un *sot*"],
+            ["mot générique", "un mot qui en englobe d’autres", "*fruit* : poire, figue, cerise"]
+          ]
+        },
+        {
+          "id": "def-sens-propre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sens propre, sens figuré",
+          "text": "Le **sens propre** est le sens premier, concret : « un cœur **de pierre** » pour une statue. Le **sens figuré** est une image : « avoir un cœur de pierre », être insensible."
+        },
+        {
+          "id": "tip-intensite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "L’échelle des synonymes",
+          "text": "Les synonymes ne sont presque jamais égaux : *inquiétude* < *peur* < *terreur*. Choisir le bon degré, c’est ça, la **nuance**."
+        },
+        {
+          "id": "ex-nommer-relations",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme la relation entre les mots.",
+          "competencies": ["c4.voc.relations.nommer-sens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "fier et orgueilleux : {}. accepter et refuser : {}. outil et marteau : {}.",
+          "bank": ["antonymie", "mot générique", "synonymie"],
+          "expected": ["synonymie", "antonymie", "mot générique"],
+          "explanation": "Sens proche, sens contraire, puis un mot qui englobe l’autre."
+        },
+        {
+          "id": "ex-homonymes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels mots sont des homonymes ?",
+          "competencies": ["c4.voc.relations.nommer-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "verre et bouteille",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la clé de la porte et la clé du succès",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "verre et vers",
+              "correct": true
+            }
+          ],
+          "explanation": "Même son, aucun lien de sens. Les deux « clés » sont un seul mot, au sens propre puis au sens figuré."
+        },
+        {
+          "id": "ex-degre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Range du plus faible au plus fort.",
+          "competencies": ["c4.voc.employer.exploiter-variations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "triste, malheureux, désespéré",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "désespéré, triste, malheureux",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "malheureux, désespéré, triste",
+              "correct": false
+            }
+          ],
+          "explanation": "« désespéré » : on n’a plus aucun espoir, c’est le degré le plus fort."
+        },
+        {
+          "id": "ex-figure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe *dévorer* est-il au sens figuré ?",
+          "competencies": ["c4.voc.employer.exploiter-variations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le loup dévore l’agneau.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Affamé, il dévora le pain.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle dévore ce roman.",
+              "correct": true
+            }
+          ],
+          "explanation": "On ne mange pas un roman : on le lit avec passion."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-polysemie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le *bras* du fauteuil », « le *bras* de l’enfant », « un *bras* de mer » : quelle relation ?",
+          "competencies": ["c4.voc.relations.nommer-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "homonymie",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "polysémie",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "antonymie",
+              "correct": false
+            }
+          ],
+          "explanation": "Un seul mot, plusieurs sens liés par une même idée de forme allongée, qui part sur le côté."
+        },
+        {
+          "id": "ex-pejoratif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot donne la vision la plus **péjorative** d’une vieille maison ?",
+          "competencies": ["c4.voc.employer.exploiter-variations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une demeure",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un logis",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une bicoque",
+              "correct": true
+            }
+          ],
+          "explanation": "« bicoque » se moque : la maison est petite et en mauvais état. « demeure » fait penser à une belle maison."
+        },
+        {
+          "id": "ex-verbe-dico",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu lis « ils burent aux yeux de tous ». Sous quel mot chercher *burent* ?",
+          "competencies": ["c4.voc.comprendre.utiliser-dictionnaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "burer",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "boire",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "buter",
+              "correct": false
+            }
+          ],
+          "explanation": "Passé simple de *boire* : on cherche l’infinitif."
+        },
+        {
+          "id": "ex-ordre-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un article, que veut dire la mention « fam. » avant un sens ?",
+          "competencies": ["c4.voc.comprendre.utiliser-dictionnaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce sens s’emploie entre proches.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ce sens parle de la famille.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ce sens est très connu.",
+              "correct": false
+            }
+          ],
+          "explanation": "« fam. » = familier : c’est une indication de registre."
+        },
+        {
+          "id": "ex-jeu",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec le nom qui a les deux sens.",
+          "competencies": ["c4.voc.employer.exploiter-variations", "c4.voc.relations.nommer-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "On la trouve dans la forêt, et on écrit dessus : c’est une {}.",
+          "expected": [["feuille"]],
+          "explanation": "Feuille d’arbre, feuille de papier : la devinette joue sur la polysémie."
+        },
+        {
+          "id": "ex-contexte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le guide, **laconique**, répondit : “Oui.” » Que veut dire *laconique* ?",
+          "competencies": ["c4.voc.comprendre.deduire-sens"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "qui ment souvent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "qui parle très peu",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "qui parle très fort",
+              "correct": false
+            }
+          ],
+          "explanation": "Sa réponse tient en un mot : c’est l’indice."
+        },
+        {
+          "id": "ex-nuances",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris trois fois la même phrase, « Il marcha vers la porte », en changeant seulement le verbe. À chaque fois, on doit deviner une émotion différente. Note l’émotion.",
+          "competencies": ["c4.voc.employer.exploiter-variations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Il **se traina** vers la porte (épuisement). Il **bondit** vers la porte (joie ou peur). Il **se glissa** vers la porte (crainte d’être vu).\nCherche d’autres idées sous *marcher* dans un dictionnaire de synonymes, puis vérifie leur sens."
+        }
+      ]
+    }
+  ]
+}

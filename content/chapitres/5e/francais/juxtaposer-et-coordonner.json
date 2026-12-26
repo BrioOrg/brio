@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "id": "juxtaposer-et-coordonner",
+  "title": "Juxtaposer et coordonner",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer phrase simple, phrase complexe et phrase non verbale ;",
+            "relier deux propositions de trois façons ;",
+            "choisir le mot de liaison qui donne le bon sens."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un verbe est **conjugué** quand il change avec la personne et le temps. *courir* et *en courant* ne sont pas conjugués."
+        },
+        {
+          "id": "ex-rappel-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes conjugués.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le train siffle, puis il entre en gare.",
+          "expected": [2, 5],
+          "explanation": "« sifflait », « entrait » : ces deux verbes changent avec le temps."
+        }
+      ]
+    },
+    {
+      "id": "compter-les-verbes",
+      "title": "Compter les verbes conjugués",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Trois phrases, trois constructions. Compte les verbes conjugués."
+        },
+        {
+          "id": "table-sortes",
+          "type": "table",
+          "headers": ["Phrase", "Verbes conjugués", "Nom"],
+          "rows": [
+            ["Silence sur le quai.", "0", "phrase non verbale"],
+            ["Le train entre en gare.", "1", "phrase simple"],
+            ["Le train entre en gare et les portes s’ouvrent.", "2", "phrase complexe"]
+          ]
+        },
+        {
+          "id": "def-proposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La proposition",
+          "text": "Une **proposition** est un ensemble de mots organisé autour d’un verbe conjugué. Phrase simple : **une** proposition. Phrase complexe : **au moins deux**."
+        },
+        {
+          "id": "piege-longueur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La longueur ne compte pas",
+          "text": "« Sur le quai désert de la petite gare, un vieil homme attend sa fille depuis midi. » Cette phrase est longue, mais elle n’a qu’un verbe conjugué : c’est une phrase **simple**."
+        },
+        {
+          "id": "ex-non-verbale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est non verbale ?",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Départ dans cinq minutes.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Partons !",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le train part.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Départ » est un nom : aucun verbe conjugué. « Partons ! » est très court, mais c’est un verbe conjugué à l’impératif."
+        },
+        {
+          "id": "ex-complexe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est complexe ?",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle arrive trop tard sur le quai de la gare du Nord.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle voudrait courir plus vite.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle court, elle arrive trop tard.",
+              "correct": true
+            }
+          ],
+          "explanation": "« court » et « arrive » : deux verbes conjugués. Dans la dernière phrase, « courir » est à l’infinitif."
+        },
+        {
+          "id": "ex-effet-non-verbale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nuit noire. Pluie glacée. Aucun bruit. » Quel est l’effet de ces phrases non verbales ?",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles posent un décor en quelques touches rapides.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elles racontent une longue suite d’actions.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elles donnent des ordres au personnage.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans verbe, il n’y a pas d’action : on voit le décor, comme sur des photos."
+        },
+        {
+          "id": "ex-compter",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Simple, complexe ou non verbale ?",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Tout le monde descend. » : phrase {}. « Attention à la marche ! » : phrase {}. « Je monte et tu restes. » : phrase {}.",
+          "bank": ["complexe", "non verbale", "simple"],
+          "expected": ["simple", "non verbale", "complexe"],
+          "explanation": "Un verbe conjugué (« descend »), puis aucun, puis deux (« monte », « restes »)."
+        }
+      ]
+    },
+    {
+      "id": "trois-liens",
+      "title": "Trois façons de relier",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-liens",
+          "type": "table",
+          "headers": ["Relation", "Comment ?", "Exemple"],
+          "rows": [
+            [
+              "juxtaposition",
+              "un signe de ponctuation : , ; :",
+              "Le contrôleur siffle, les portes claquent."
+            ],
+            [
+              "coordination",
+              "un mot coordonnant",
+              "Le contrôleur siffle **et** les portes claquent."
+            ],
+            [
+              "subordination",
+              "un mot subordonnant",
+              "Les portes claquent **quand** le contrôleur siffle."
+            ]
+          ]
+        },
+        {
+          "id": "def-dependance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Égales ou dépendantes",
+          "text": "Les propositions juxtaposées ou coordonnées sont **au même niveau** : chacune peut former une phrase. Une proposition **subordonnée** dépend d’une autre : « quand le contrôleur siffle » ne tient pas toute seule."
+        },
+        {
+          "id": "ex-juxtaposition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient deux propositions juxtaposées ?",
+          "competencies": ["c4.gra.phrase.relier-propositions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le quai se vide car la pluie tombe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le quai se vide dès que la pluie tombe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La pluie tombe, le quai se vide.",
+              "correct": true
+            }
+          ],
+          "explanation": "Seule la virgule les relie. « car » coordonne et « dès que » subordonne."
+        },
+        {
+          "id": "ex-subordination",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je t’attendrai si tu manques ton train. » Quelle est la relation entre les propositions ?",
+          "competencies": ["c4.gra.phrase.relier-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la coordination",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la subordination",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la juxtaposition",
+              "correct": false
+            }
+          ],
+          "explanation": "« si » est un mot subordonnant : « si tu manques ton train » dépend de « Je t’attendrai »."
+        },
+        {
+          "id": "ex-coordonner",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie les deux phrases en une seule avec « mais ».",
+          "competencies": ["c4.gra.phrase.relier-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le train est parti. Elle sourit.",
+          "expected": [
+            "Le train est parti, mais elle sourit.",
+            "Le train est parti mais elle sourit."
+          ],
+          "explanation": "Le premier point disparait, « elle » perd sa majuscule. « mais » coordonne les deux propositions."
+        }
+      ]
+    },
+    {
+      "id": "mots-coordonnants",
+      "title": "Choisir le mot coordonnant",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-coordonnants",
+          "type": "prose",
+          "text": "Les **conjonctions de coordination** sont *mais, ou, et, donc, or, ni, car*. Des **adverbes** coordonnent aussi : *puis, ensuite, pourtant, cependant*."
+        },
+        {
+          "id": "table-sens",
+          "type": "table",
+          "headers": ["Mot", "Le lien qu’il exprime"],
+          "rows": [
+            ["et, ni, puis", "l’addition, la succession"],
+            ["mais, pourtant, cependant", "l’opposition"],
+            ["ou", "le choix"],
+            ["car", "la cause"],
+            ["donc", "la conséquence"],
+            ["or", "un fait nouveau qui change la situation"]
+          ]
+        },
+        {
+          "id": "piege-car-donc",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« car » et « donc » se croisent",
+          "text": "« Il court **car** il est en retard » : *car* annonce la **cause**. « Il est en retard, **donc** il court » : *donc* annonce la **conséquence**."
+        },
+        {
+          "id": "tip-juxtaposer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Quand on enlève le mot",
+          "text": "« Il est en retard : il court. » Le lien reste, mais c’est au lecteur de le deviner. La **juxtaposition** va plus vite ; la **coordination** explique."
+        },
+        {
+          "id": "ex-coordonnant",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot coordonnant.",
+          "competencies": ["c4.gra.classes.identifier-coordonnants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le guichet est fermé, donc nous prenons le billet au distributeur.",
+          "expected": [4],
+          "explanation": "« donc » relie les deux propositions et annonce une conséquence."
+        },
+        {
+          "id": "ex-car",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle vérifie l’heure … sa montre retarde. » Quel mot exprime la cause ?",
+          "competencies": ["c4.gra.classes.identifier-coordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "donc",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "ou",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "car",
+              "correct": true
+            }
+          ],
+          "explanation": "La montre retarde : c’est la raison pour laquelle elle vérifie."
+        },
+        {
+          "id": "ex-role-et",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « Un homme et une femme attendent », que relie « et » ?",
+          "competencies": ["c4.gra.classes.identifier-coordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "deux propositions",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "deux groupes nominaux",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "deux verbes",
+              "correct": false
+            }
+          ],
+          "explanation": "Il n’y a qu’un verbe conjugué, « attendent ». Un mot coordonnant peut aussi relier des mots ou des groupes, pas seulement des propositions."
+        },
+        {
+          "id": "ex-effet-juxta",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il entre, il regarde, il s’enfuit. » Quel effet produit la juxtaposition ?",
+          "competencies": ["c4.gra.phrase.relier-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’action va vite, comme en accéléré.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les causes sont clairement expliquées.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le temps semble ne plus avancer.",
+              "correct": false
+            }
+          ],
+          "explanation": "Aucun mot de liaison : les actions s’enchainent sans pause."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-choisir",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place le mot qui convient.",
+          "competencies": ["c4.gra.classes.identifier-coordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il neige, {} le train roule normalement. Restes-tu ici {} viens-tu avec moi ? Le pont est coupé, {} nous faisons un détour.",
+          "bank": ["donc", "ou", "pourtant"],
+          "expected": ["pourtant", "ou", "donc"],
+          "explanation": "Une opposition, un choix, une conséquence."
+        },
+        {
+          "id": "ex-or",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je pensais voyager seule. Or, … » Quelle suite convient ?",
+          "competencies": ["c4.gra.classes.identifier-coordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "je voyageais seule.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un inconnu s’assit en face de moi.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le train est un moyen de transport.",
+              "correct": false
+            }
+          ],
+          "explanation": "*or* introduit un fait nouveau qui change la situation."
+        },
+        {
+          "id": "ex-car-suite",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie les deux phrases en une seule avec « car ».",
+          "competencies": [
+            "c4.gra.phrase.relier-propositions",
+            "c4.gra.classes.identifier-coordonnants"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le train ralentit. Un cerf traverse la voie.",
+          "expected": [
+            "Le train ralentit car un cerf traverse la voie.",
+            "Le train ralentit, car un cerf traverse la voie."
+          ],
+          "explanation": "Le cerf est la cause. « un » perd sa majuscule."
+        },
+        {
+          "id": "ex-sens-change",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il est tard, mais je pars » et « Il est tard, donc je pars » : quelle est la différence ?",
+          "competencies": [
+            "c4.gra.phrase.relier-propositions",
+            "c4.gra.classes.identifier-coordonnants"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avec « mais », je pars malgré l’heure ; avec « donc », je pars à cause de l’heure.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Avec « mais », je reste ; avec « donc », je pars.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’y a aucune différence.",
+              "correct": false
+            }
+          ],
+          "explanation": "« mais » oppose, « donc » donne la conséquence. Dans les deux cas, je pars, mais pas pour la même raison."
+        },
+        {
+          "id": "ex-trois-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois verbes conjugués de cette phrase complexe.",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le chien aboie, sa maitresse sursaute et le wagon entier rit.",
+          "expected": [2, 5, 10],
+          "explanation": "Trois verbes conjugués, donc trois propositions : les deux premières sont juxtaposées, la troisième est coordonnée."
+        },
+        {
+          "id": "ex-laquelle-simple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est simple ?",
+          "competencies": ["c4.gra.phrase.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Malo descend et il perd son écharpe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Malo perd son écharpe quand il descend.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "En descendant du train, Malo perd son écharpe rouge.",
+              "correct": true
+            }
+          ],
+          "explanation": "« En descendant » n’est pas conjugué : il ne reste que « perd »."
+        },
+        {
+          "id": "ex-quai",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte une arrivée en gare en cinq phrases : une non verbale, une simple, et trois complexes (une juxtaposition, une coordination, une subordination). Note le lien de chacune.",
+          "competencies": ["c4.gra.phrase.relier-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Foule sur le quai. (non verbale) Le train freine. (simple) Les portes s’ouvrent, les gens descendent. (juxtaposition) Je cherche ma sœur, mais je ne vois personne. (coordination) Je crie son nom quand j’aperçois son chapeau. (subordination)\nCompte les verbes conjugués de chaque phrase pour vérifier."
+        }
+      ]
+    }
+  ]
+}

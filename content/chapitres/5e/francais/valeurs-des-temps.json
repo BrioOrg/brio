@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "id": "valeurs-des-temps",
+  "title": "Choisir le bon temps, le bon mode",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 41,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre pourquoi un auteur choisit un temps ;",
+            "faire la différence entre une action qui dure et une action qui surgit ;",
+            "employer l’indicatif et l’impératif à bon escient."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un même temps peut avoir plusieurs **valeurs** : il ne sert pas toujours à dire la même chose."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La Terre tourne autour du Soleil. » Pourquoi emploie-t-on le présent ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que c’est toujours vrai.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce que cela se passe seulement en ce moment.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que c’est un ordre.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le présent de **vérité générale**."
+        }
+      ]
+    },
+    {
+      "id": "decor-et-action",
+      "title": "Le décor et l’action",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Lis ce début : « La nuit **tombait** sur la foire. Les lampions **se balançaient**. Soudain, un cri **retentit**. » Où est le décor ? Où est l’événement ?"
+        },
+        {
+          "id": "table-recit",
+          "type": "table",
+          "headers": ["Temps", "Valeur dans un récit au passé", "Exemple"],
+          "rows": [
+            [
+              "imparfait",
+              "décor, description, action en cours ou qui se répète",
+              "Les manèges tournaient."
+            ],
+            [
+              "passé simple",
+              "action de premier plan, vue d’un seul coup, du début à la fin",
+              "Un cri retentit."
+            ],
+            [
+              "plus-que-parfait",
+              "action antérieure : un retour en arrière",
+              "Il avait perdu son billet."
+            ]
+          ]
+        },
+        {
+          "id": "def-aspect",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un film ou une photo ?",
+          "text": "L’**imparfait** montre l’action **en train de se faire**, sans dire quand elle finit. Le **passé simple** la montre **d’un bloc**, avec un début et une fin."
+        },
+        {
+          "id": "piege-duree",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La durée ne décide pas",
+          "text": "« Il **régna** vingt ans » : l’action est longue, mais on la voit en entier, donc passé simple. Ce qui compte, c’est la façon de regarder l’action."
+        },
+        {
+          "id": "ex-premier-plan",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le dompteur parlait à ses lions quand la lumière s’éteignit. » Quelle action surgit ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le dompteur parle",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la lumière s’éteint",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "les deux actions",
+              "correct": false
+            }
+          ],
+          "explanation": "« s’éteignit » (passé simple) interrompt « parlait » (imparfait), déjà en cours."
+        },
+        {
+          "id": "ex-choisir-temps",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les verbes au bon endroit.",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le vent {} depuis des heures. Tout à coup, le chapiteau {}.",
+          "bank": ["souffla", "soufflait", "se déchira", "se déchirait"],
+          "expected": ["soufflait", "se déchira"],
+          "explanation": "« depuis des heures » : action en cours, imparfait. « Tout à coup » : événement, passé simple."
+        },
+        {
+          "id": "ex-repetition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Chaque soir, elle nourrissait les chevaux. » Quelle est la valeur de l’imparfait ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une habitude, une action répétée",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une action soudaine",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une action à venir",
+              "correct": false
+            }
+          ],
+          "explanation": "« Chaque soir » montre que l’action revient."
+        },
+        {
+          "id": "ex-retour-arriere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il fouilla ses poches : il avait oublié la clé. » Que se passe-t-il en premier ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il fouille ses poches.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il retrouve la clé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il oublie la clé.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le plus-que-parfait « avait oublié » revient en arrière, avant « fouilla »."
+        }
+      ]
+    },
+    {
+      "id": "present-et-futur",
+      "title": "Présent et futur : plusieurs visages",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-present",
+          "type": "table",
+          "headers": ["Valeur du présent", "Exemple"],
+          "rows": [
+            ["ce qui se passe maintenant", "Regarde, l’acrobate **monte** !"],
+            ["ce qui est toujours vrai (vérité générale)", "Le feu **brule**."],
+            ["ce qui se répète", "Le cirque **vient** chaque été."],
+            [
+              "un passé rendu vivant (présent de narration)",
+              "Le lion s’échappa. Aussitôt, la foule **hurle**."
+            ],
+            ["un futur proche", "Attends-moi, j’**arrive** dans cinq minutes."]
+          ]
+        },
+        {
+          "id": "tip-substituer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pour trouver la valeur",
+          "text": "Ajoute un mot : *en ce moment*, *toujours*, *chaque jour*, *bientôt*. Celui qui convient te donne la valeur."
+        },
+        {
+          "id": "ex-narration",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il ouvrit la cage. Le tigre bondit, renverse le seau et disparait. » Pourquoi « renverse » est-il au présent ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour nous faire vivre la scène comme si on y était.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce que c’est toujours vrai.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que l’action se passe demain.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un présent de **narration** au milieu d’un récit au passé."
+        },
+        {
+          "id": "ex-valeurs-present",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la valeur du présent.",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le train part dans une heure. » : {}. « Un triangle a trois côtés. » : {}.",
+          "bank": ["action répétée", "futur proche", "vérité générale"],
+          "expected": ["futur proche", "vérité générale"],
+          "explanation": "« dans une heure » annonce un futur. Un triangle a **toujours** trois côtés."
+        }
+      ]
+    },
+    {
+      "id": "indicatif-et-imperatif",
+      "title": "Indicatif et impératif",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "def-modes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le mode",
+          "text": "Le **mode** dit comment on présente l’action. L’**indicatif** la présente comme réelle ou certaine. L’**impératif** sert à faire agir : ordre, conseil, prière, interdiction."
+        },
+        {
+          "id": "table-modes",
+          "type": "table",
+          "headers": ["Ce qu’on compare", "Indicatif", "Impératif"],
+          "rows": [
+            ["Personnes", "six", "trois : tu, nous, vous"],
+            ["Sujet exprimé", "oui : « Tu tiens la corde. »", "non : « Tiens la corde. »"],
+            ["Négation", "« Tu ne bouges pas. »", "« Ne bouge pas. »"],
+            ["Pronom", "« Tu **la** tiens. »", "« Tiens-**la**. »"]
+          ]
+        },
+        {
+          "id": "piege-etre-avoir",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois impératifs à part",
+          "text": "*être* : **sois, soyons, soyez**. *avoir* : **aie, ayons, ayez**. *savoir* : **sache, sachons, sachez**."
+        },
+        {
+          "id": "p-futur-ordre",
+          "type": "prose",
+          "text": "L’indicatif peut aussi donner un ordre : « Tu **rangeras** les cordes » (futur). C’est plus ferme, ou plus poli, selon le ton."
+        },
+        {
+          "id": "ex-mode",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe est-il à l’impératif ?",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Vous rejoignez la piste.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Rejoignez-vous la piste ce soir ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Rejoignez la piste.",
+              "correct": true
+            }
+          ],
+          "explanation": "Pas de sujet, et la phrase fait agir. Dans la question, le sujet « vous » est après le verbe."
+        },
+        {
+          "id": "ex-sois",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets à l’impératif, 2e personne du singulier.",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(être) {} prudent, et (avoir) {} confiance.",
+          "expected": [["Sois"], ["aie"]],
+          "explanation": "Deux formes particulières : « sois », « aie »."
+        },
+        {
+          "id": "ex-ordre-pronom",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en ordre, à l’impératif.",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu la lances.",
+          "expected": ["Lance-la."],
+          "explanation": "Le sujet et le *s* disparaissent. Le pronom passe après le verbe, avec un trait d’union."
+        },
+        {
+          "id": "ex-ordre-futur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Vous éteindrez les projecteurs avant de partir. » Que fait cette phrase ?",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle raconte ce qui s’est passé hier.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle donne un ordre avec le futur de l’indicatif.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle donne un ordre à l’impératif.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sujet « Vous » est exprimé et « éteindrez » est au futur : c’est l’indicatif, mais la phrase fait agir."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "ex-recit",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets les verbes à l’imparfait ou au passé simple.",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La trapéziste (saluer) {} la foule depuis un moment, quand la corde (casser) {}.",
+          "expected": [["saluait"], ["cassa"]],
+          "explanation": "Action en cours à l’imparfait, événement qui l’interrompt au passé simple."
+        },
+        {
+          "id": "ex-regna",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le vieux clown travailla quarante ans sous ce chapiteau. » Pourquoi le passé simple ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’action a été très brève.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’action se répète chaque jour devant nous.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On voit toute sa carrière d’un bloc, finie.",
+              "correct": true
+            }
+          ],
+          "explanation": "La durée ne compte pas : le récit résume ces quarante ans en une seule action achevée."
+        },
+        {
+          "id": "ex-interdiction",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en interdiction, à l’impératif.",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Vous touchez les cordes.",
+          "expected": ["Ne touchez pas les cordes.", "Ne touchez pas aux cordes."],
+          "explanation": "« Ne… pas » encadre le verbe, et le sujet « Vous » disparait."
+        },
+        {
+          "id": "ex-bon-mode",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase donne un conseil à un ami ?",
+          "competencies": ["c4.gra.conjugaison.employer-modes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il prend son temps.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Prends ton temps.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Tu prenais ton temps.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’impératif sert aussi à conseiller. Les deux autres racontent."
+        },
+        {
+          "id": "ex-foire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en dix lignes un incident dans une foire, au passé.",
+          "competencies": ["c4.gra.conjugaison.interpreter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Plante le décor à l’imparfait.",
+            "Fais surgir l’incident au passé simple, avec « soudain ».",
+            "Ajoute un retour en arrière au plus-que-parfait.",
+            "Termine par une réplique à l’impératif."
+          ],
+          "checklist": [
+            "Mon décor est à l’imparfait.",
+            "L’incident est au passé simple.",
+            "Il y a au moins un plus-que-parfait.",
+            "Quelqu’un donne un ordre ou un conseil.",
+            "J’ai vérifié les accords des verbes."
+          ],
+          "solution": "La foire brillait dans la nuit. Les enfants tournaient sur le manège et l’odeur du sucre flottait partout. Soudain, la musique s’arrêta. La grande roue resta immobile, tout en haut. Dans une nacelle, une petite fille se mit à pleurer. Le forain pâlit : il avait oublié de vérifier le moteur. Il courut vers la machine et tira un levier rouillé. Rien ne bougea. Alors une vieille dame leva la tête et cria doucement : « Regarde les étoiles, petite. Compte-les, et la roue repartira. »"
+        }
+      ]
+    }
+  ]
+}

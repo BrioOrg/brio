@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "accord-du-participe-passe",
+  "title": "L’accord du participe passé",
+  "subject": "francais",
+  "level": "5e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "accorder le participe passé avec *être* ;",
+            "trouver le COD et sa place avec *avoir* ;",
+            "ne plus confondre COD et COI."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Aux temps composés, le verbe s’écrit en deux mots : un **auxiliaire** (*être* ou *avoir*) et un **participe passé** : « ils **ont plongé** », « elle **est partie** »."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les plongeurs ont exploré l’épave. » Quel est l’auxiliaire ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "être",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "explorer",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "avoir",
+              "correct": true
+            }
+          ],
+          "explanation": "« ont » est le présent du verbe *avoir*."
+        }
+      ]
+    },
+    {
+      "id": "avec-etre",
+      "title": "Avec être : comme un adjectif",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "phrase-etre",
+          "type": "sentence",
+          "text": "[Les plongeuses] [sont descendues].",
+          "groups": ["subject", "verb"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "Avec *être*, le participe s’accorde avec le sujet."
+        },
+        {
+          "id": "def-etre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’accord avec être",
+          "text": "Le participe passé employé avec *être* s’accorde en **genre et en nombre avec le sujet** : « elle est tombé**e** », « ils sont tombé**s** »."
+        },
+        {
+          "id": "tip-trouver",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trouver la lettre finale muette",
+          "text": "Mets le participe au féminin : « elle est **mise** » → « il est **mis** » ; « elle est **ouverte** » → « il est **ouvert** »."
+        },
+        {
+          "id": "ex-etre-simple",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-etre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La barque est (partir) {} avant l’aube.",
+          "expected": [["partie"]],
+          "explanation": "« La barque » est féminin singulier."
+        },
+        {
+          "id": "ex-etre-deux",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La plongeuse et sa sœur sont (remonter) {} lentement.",
+          "expected": [["remontées"]],
+          "explanation": "Le sujet réunit deux féminins : féminin pluriel."
+        },
+        {
+          "id": "ex-etre-justifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les amphores sont restées au fond. » Comment justifier « restées » ?",
+          "competencies": ["c4.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’auxiliaire est *être* : accord avec « Les amphores ».",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’auxiliaire est *être* : accord avec « au fond ».",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il y a un COD placé avant le verbe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec *être*, on regarde le sujet : « Les amphores », féminin pluriel."
+        }
+      ]
+    },
+    {
+      "id": "avec-avoir",
+      "title": "Avec avoir : où est le COD ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Compare : « Elle a trouvé **les pièces**. » et « **Les pièces**, elle **les** a trouvé**es**. » Le COD a changé de place, et le participe aussi a changé."
+        },
+        {
+          "id": "def-avoir",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’accord avec avoir",
+          "text": "Avec *avoir*, le participe ne s’accorde **jamais avec le sujet**. Il s’accorde avec le **COD, seulement s’il est placé avant** le verbe."
+        },
+        {
+          "id": "tip-questions",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions",
+          "text": "1. L’auxiliaire est-il *avoir* ? 2. Y a-t-il un COD (*qui ?* ou *quoi ?* après le verbe) ? 3. Est-il **avant** le verbe ? Trois oui : j’accorde avec le COD."
+        },
+        {
+          "id": "table-cod",
+          "type": "table",
+          "headers": ["Phrase", "COD", "Place", "Participe"],
+          "rows": [
+            ["Ils ont ouvert la malle.", "la malle", "après", "ouvert"],
+            ["La malle, ils **l’**ont ouverte.", "l’ (= la malle)", "avant", "ouverte"],
+            ["Ils ont plongé.", "aucun", "—", "plongé"]
+          ]
+        },
+        {
+          "id": "ex-avoir-apres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les plongeuses ont … une ancre. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "trouvées",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "trouvée",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "trouvé",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec *avoir*, pas d’accord avec le sujet. Le COD « une ancre » est après le verbe : pas d’accord non plus."
+        },
+        {
+          "id": "ex-avoir-avant",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Cette ancre, nous l’avons (nettoyer) {} hier.",
+          "expected": [["nettoyée"]],
+          "explanation": "« l’ » remplace « Cette ancre » : COD féminin singulier, placé avant."
+        },
+        {
+          "id": "ex-avoir-les",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Voici les cartes. Je les ai (perdre) {} dans la cale.",
+          "expected": [["perdues"]],
+          "explanation": "« les » = « les cartes » : COD féminin pluriel, avant le verbe."
+        }
+      ]
+    },
+    {
+      "id": "cod-ou-coi",
+      "title": "Le piège du COI",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-coi",
+          "type": "prose",
+          "text": "« Je **les** ai **vues** » mais « Je **leur** ai **parlé** ». Les deux pronoms sont avant le verbe. Un seul est COD."
+        },
+        {
+          "id": "piege-leur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« leur », « lui » ne font pas accorder",
+          "text": "On parle **à** quelqu’un : *lui* et *leur* sont des COI. Le participe **ne s’accorde pas** : « Les plongeuses, il leur a répond**u**. »"
+        },
+        {
+          "id": "piege-me-te",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*me, te, nous, vous* : COD ou COI ?",
+          "text": "« Il **nous** a **vus** » (voir quelqu’un : COD, accord). « Il **nous** a **souri** » (sourire **à** quelqu’un : COI, pas d’accord). Essaie avec *les* ou *leur*."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les marins ? Le capitaine leur a … » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "téléphonés",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "téléphoné",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "téléphonées",
+              "correct": false
+            }
+          ],
+          "explanation": "téléphoner **à** : « leur » est COI, pas d’accord."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "COD ou COI ?",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Dans « Il les a suivis », « les » est {}. Dans « Il leur a souri », « leur » est {}.",
+          "bank": ["COI", "COD", "sujet"],
+          "expected": ["COD", "COI"],
+          "explanation": "*suivre quelqu’un* : COD, donc accord. sourire **à** quelqu’un : COI, donc pas d’accord."
+        },
+        {
+          "id": "ex-nous",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé. (« nous » désigne deux filles.)",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La tempête nous a (surprendre) {}.",
+          "expected": [["surprises"]],
+          "explanation": "*surprendre quelqu’un* : « nous » est COD, féminin pluriel, placé avant."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-pronominaliser",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « la perle » par un pronom et accorde.",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Zoé a rapporté la perle.",
+          "expected": ["Zoé l’a rapportée.", "Elle l’a rapportée."],
+          "explanation": "« l’ » est un COD féminin placé avant : « rapportée »."
+        },
+        {
+          "id": "ex-justifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ces lampes, je les ai achetées. » Pourquoi « achetées » prend-il *-es* ?",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que le sujet « je » est une fille.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que l’auxiliaire *avoir* demande toujours l’accord.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que le COD « les » est placé avant et remplace « ces lampes ».",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec *avoir*, seul compte le COD placé avant."
+        },
+        {
+          "id": "ex-melange",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les participes passés.",
+          "competencies": [
+            "c4.gra.accords.accorder-participe-etre",
+            "c4.gra.accords.accorder-participe-avoir"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La plongeuse est (arriver) {} et elle a (fermer) {} la trappe.",
+          "expected": [["arrivée"], ["fermé"]],
+          "explanation": "Avec *être*, accord avec « La plongeuse ». Avec *avoir*, le COD « la trappe » est après : pas d’accord."
+        },
+        {
+          "id": "ex-etre-inverse",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-etre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "De la grotte est (sortir) {} une énorme pieuvre.",
+          "expected": [["sortie"]],
+          "explanation": "Le sujet « une énorme pieuvre » est après le verbe, mais il commande quand même l’accord."
+        },
+        {
+          "id": "ex-changer-sujet",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le plongeur » par « Les plongeuses ».",
+          "competencies": [
+            "c4.gra.accords.accorder-participe-etre",
+            "c4.gra.accords.accorder-participe-avoir"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le plongeur est remonté et a crié.",
+          "expected": ["Les plongeuses sont remontées et ont crié."],
+          "explanation": "« remontées » s’accorde avec le sujet (*être*). « crié » reste invariable : *avoir*, sans COD."
+        },
+        {
+          "id": "ex-erreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les histoires qu’il a raconté sont vraies.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les histoires qu’il a racontées sont vraies.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il a racontées des histoires vraies.",
+              "correct": false
+            }
+          ],
+          "explanation": "« qu’ » remplace « Les histoires » : COD féminin pluriel placé avant. Dans la dernière phrase, le COD est après."
+        },
+        {
+          "id": "ex-epave",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte la découverte d’une épave en cinq phrases au passé composé. Utilise deux verbes avec *être*, un COD après le verbe et deux COD avant (*l’* ou *les*). Justifie chaque accord.",
+          "competencies": ["c4.gra.accords.accorder-participe-avoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Nous sommes **descendues** (*être*, sujet féminin pluriel). Une ombre est **passée** (*être*, sujet féminin). J’ai **vu** une malle (COD après). Je l’ai **ouverte** (*l’* = la malle, avant). Les pièces, je les ai **comptées** (*les* = les pièces, avant)."
+        }
+      ]
+    }
+  ]
+}
