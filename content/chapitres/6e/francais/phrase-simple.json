@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "phrase-simple",
+  "title": "Analyser une phrase simple",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "découper une phrase simple en groupes ;",
+            "reconnaître un complément circonstanciel ;",
+            "donner la fonction de chaque groupe, sans en oublier."
+          ]
+        },
+        {
+          "id": "rappel-fonctions",
+          "type": "prose",
+          "text": "Tu connais déjà le **sujet**, qui commande l’accord du verbe, et le **COD**, qui complète le verbe sans préposition : « Zoé (sujet) prépare **son sac** (COD). »"
+        },
+        {
+          "id": "ex-rappel-verbe",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe conjugué.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Au lever du jour, les randonneurs quittent le refuge.",
+          "expected": [6],
+          "explanation": "Au passé, on dirait « les randonneurs **quittaient** le refuge »."
+        },
+        {
+          "id": "ex-rappel-cod",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La guide porte une corde. » Quel est le COD ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La guide",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "porte",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une corde",
+              "correct": true
+            }
+          ],
+          "explanation": "La guide **la** porte : « une corde » complète le verbe sans préposition. « La guide » est le sujet."
+        }
+      ]
+    },
+    {
+      "id": "decouper-la-phrase",
+      "title": "Découper la phrase en groupes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Une phrase n’est pas une suite de mots isolés : les mots se rangent en **groupes**. Observe cette phrase, puis la même, plus riche."
+        },
+        {
+          "id": "phrase-courte",
+          "type": "sentence",
+          "text": "[Zoé] [grimpe].",
+          "groups": ["subject", "verb"],
+          "caption": "Deux groupes suffisent : un sujet et un verbe."
+        },
+        {
+          "id": "phrase-riche",
+          "type": "sentence",
+          "text": "[Ce matin], [Zoé] [prépare] [son sac] [dans la cabane].",
+          "groups": ["adverbial", "subject", "verb", "direct-object", "adverbial"],
+          "caption": "Cinq groupes, chacun avec son rôle. On appelle ce rôle sa **fonction**."
+        },
+        {
+          "id": "def-constituant",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La fonction d’un groupe",
+          "text": "La **fonction** est le rôle d’un groupe dans la phrase : sujet, COD, COI, attribut du sujet, complément circonstanciel. Le verbe conjugué est le centre : tous ces groupes s’organisent autour de lui."
+        },
+        {
+          "id": "ex-decoupage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel découpage respecte les groupes de la phrase ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le vieux / chien de la guide / suit le / groupe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le vieux chien de la guide / suit / le groupe.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le vieux chien / de la guide suit / le groupe.",
+              "correct": false
+            }
+          ],
+          "explanation": "On peut dire « **Il** suit le groupe » : « Le vieux chien de la guide » forme un seul groupe. Un déterminant ne se sépare jamais de son nom."
+        },
+        {
+          "id": "ex-sujet-entier",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe sujet.",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans la brume, un aigle immense survole la vallée.",
+          "expected": [3, 4, 5],
+          "explanation": "« C’est **un aigle immense** qui survole la vallée. » « Dans la brume » dit où."
+        }
+      ]
+    },
+    {
+      "id": "les-circonstances",
+      "title": "Où, quand, comment ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-cc",
+          "type": "prose",
+          "text": "Compare : « Zoé prépare son sac » et « **Ce matin**, Zoé prépare son sac **dans la cabane** ». Les groupes ajoutés donnent les circonstances de l’action."
+        },
+        {
+          "id": "def-cc",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le complément circonstanciel (CC)",
+          "text": "Il précise les **circonstances** : le lieu (*où ?*), le temps (*quand ?*), la manière (*comment ?*), la cause (*pourquoi ?*). On peut presque toujours le **supprimer** et le **déplacer**."
+        },
+        {
+          "id": "table-tests",
+          "type": "table",
+          "headers": ["Je teste", "Un complément circonstanciel", "Un COD"],
+          "rows": [
+            [
+              "Je le supprime",
+              "« Zoé mange un fruit sur un rocher » → « Zoé mange un fruit » : la phrase reste juste",
+              "« La guide montre le sommet » → « La guide montre » : il manque quelque chose"
+            ],
+            [
+              "Je le déplace",
+              "**Sur un rocher**, Zoé mange un fruit",
+              "On ne dit pas « **Un fruit** Zoé mange »"
+            ]
+          ]
+        },
+        {
+          "id": "ex-supprimer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe peut-on supprimer et déplacer dans « Les randonneurs traversent un torrent avant midi » ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "avant midi",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un torrent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les randonneurs",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Avant midi**, les randonneurs traversent un torrent » : le groupe se déplace, et on peut l’enlever. C’est un complément circonstanciel de temps."
+        },
+        {
+          "id": "ex-trouver-cc",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du complément circonstanciel.",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La guide allume un feu derrière la cabane.",
+          "expected": [5, 6, 7],
+          "explanation": "« **Derrière la cabane**, la guide allume un feu. » Le groupe se déplace et dit où."
+        },
+        {
+          "id": "ex-circonstances",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle circonstance donne chaque complément ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Malo avance « prudemment » : la {}. Malo s’arrête « à cause du vent » : la {}. Malo dort « pendant la pause » : le {}.",
+          "bank": ["manière", "lieu", "cause", "temps"],
+          "expected": ["manière", "cause", "temps"],
+          "explanation": "*Comment* avance-t-il ? Prudemment. *Pourquoi* s’arrête-t-il ? À cause du vent. *Quand* dort-il ? Pendant la pause."
+        },
+        {
+          "id": "ex-deplacer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase en plaçant le complément circonstanciel au début.",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les marmottes sifflent près du sentier.",
+          "expected": [
+            "Près du sentier, les marmottes sifflent.",
+            "Près du sentier les marmottes sifflent."
+          ],
+          "explanation": "« **Près du sentier**, les marmottes sifflent. » Le complément circonstanciel se déplace. Une virgule le sépare souvent du reste."
+        }
+      ]
+    },
+    {
+      "id": "avec-une-preposition",
+      "title": "COI ou complément circonstanciel ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-coi",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le complément d’objet indirect (COI)",
+          "text": "Le COI complète le verbe avec une **préposition**, le plus souvent *à* ou *de* : « Malo parle **à la guide** ». C’est le verbe qui la demande : on parle **à** quelqu’un, on se souvient **de** quelque chose."
+        },
+        {
+          "id": "phrase-coi",
+          "type": "sentence",
+          "text": "[Malo] [téléphone] [à sa sœur] [avant le départ].",
+          "groups": ["subject", "verb", "indirect-object", "adverbial"],
+          "caption": "Malo **lui** téléphone avant le départ : « à sa sœur » est COI."
+        },
+        {
+          "id": "piege-preposition",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une préposition ne suffit pas",
+          "text": "« Malo parle **à la guide** » : à qui ? C’est un COI. « Malo parle **à voix basse** » : comment ? C’est un complément circonstanciel. Regarde le sens. Si le groupe désigne une personne, essaie *lui* ou *leur* : « Malo **lui** parle »."
+        },
+        {
+          "id": "ex-coi-cc",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le groupe en gras est-il un COI ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le soleil se couche **à huit heures**.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les enfants jouent **à l’ombre**.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Inès répond **à son frère**.",
+              "correct": true
+            }
+          ],
+          "explanation": "Inès **lui** répond : on répond **à** quelqu’un. « à huit heures » dit quand, « à l’ombre » dit où."
+        },
+        {
+          "id": "ex-de",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La guide se souvient de cette tempête. » Quelle est la fonction de « de cette tempête » ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Complément circonstanciel de temps",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COI",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "COD",
+              "correct": false
+            }
+          ],
+          "explanation": "On se souvient **de** quelque chose : le verbe demande cette préposition. On dirait « La guide **s’en** souvient ». Le groupe dit de quoi elle se souvient, et non quand. Il n’est pas COD, à cause de la préposition."
+        }
+      ]
+    },
+    {
+      "id": "exercices-analyse",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "methode",
+          "type": "prose",
+          "text": "**Pour tout analyser :** cherche le verbe, puis le sujet. Vérifie ensuite chaque groupe qui reste : est-ce qu’il dit ce qu’est le sujet, est-ce qu’il complète le verbe, est-ce qu’il donne une circonstance ?"
+        },
+        {
+          "id": "ex-analyse-1",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Analyse « Le soir, Inès écrit une lettre ».",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le soir » est {}. « Inès » est {}. « une lettre » est {}.",
+          "bank": ["sujet", "COD", "COI", "complément circonstanciel"],
+          "expected": ["complément circonstanciel", "sujet", "COD"],
+          "explanation": "« Le soir » dit quand et se déplace. « C’est **Inès** qui écrit ». Inès **l’**écrit : « une lettre » est COD. Un groupe sans préposition peut être complément circonstanciel."
+        },
+        {
+          "id": "ex-piege-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « la nuit » est-il COD ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les loups chassent la nuit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La nuit tombe sur la montagne.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Malo préfère la nuit.",
+              "correct": true
+            }
+          ],
+          "explanation": "Malo **la** préfère : le groupe complète le verbe. Dans la première phrase, « la nuit » dit quand les loups chassent. Dans la deuxième, c’est le sujet du verbe « tombe »."
+        },
+        {
+          "id": "ex-coi-entier",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du COI.",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Pendant la halte, les enfants pensent à leurs parents.",
+          "expected": [6, 7, 8],
+          "explanation": "On pense **à** quelqu’un : « à leurs parents » est COI. « Pendant la halte » dit quand."
+        },
+        {
+          "id": "ex-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Après la pluie, le sentier devient dangereux. » Quelle analyse est juste ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« dangereux » est attribut du sujet « le sentier ».",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« dangereux » est COD du verbe « devient ».",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Après la pluie » est sujet du verbe « devient ».",
+              "correct": false
+            }
+          ],
+          "explanation": "*devenir* est un verbe d’état : « dangereux » dit comment est le sentier. « Après la pluie » dit quand."
+        },
+        {
+          "id": "ex-enrichir",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la phrase avec le groupe qui a la bonne fonction.",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} (CC de temps), {} (sujet) photographie {} (COD).",
+          "bank": ["un chamois", "Au printemps", "la guide", "à Zoé"],
+          "expected": ["Au printemps", "la guide", "un chamois"],
+          "explanation": "« Au printemps, la guide photographie un chamois. » « à Zoé » commence par une préposition : ce n’est ni un sujet, ni un COD."
+        },
+        {
+          "id": "ex-analyse-2",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Analyse « Dans la vallée, la guide raconte une légende aux enfants ».",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "template": "« Dans la vallée » est {}. « la guide » est {}. « une légende » est {}. « aux enfants » est {}.",
+          "bank": ["COI", "attribut du sujet", "sujet", "complément circonstanciel", "COD"],
+          "expected": ["complément circonstanciel", "sujet", "COD", "COI"],
+          "explanation": "La guide **la leur** raconte : « la » remplace le COD « une légende », « leur » remplace le COI « aux enfants » (*aux* veut dire *à les*)."
+        },
+        {
+          "id": "ex-supprimer-tout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On garde seulement le sujet, le verbe et le COD de « Chaque été, le berger de Malo garde ses brebis près du lac ». Que reste-t-il ?",
+          "competencies": ["c3.gra.phrase.identifier-constituants"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le berger garde.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le berger de Malo garde ses brebis.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Chaque été, le berger garde ses brebis.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Chaque été » et « près du lac » sont des compléments circonstanciels. « de Malo » reste : il fait partie du groupe sujet. « ses brebis » est COD."
+        }
+      ]
+    }
+  ]
+}
