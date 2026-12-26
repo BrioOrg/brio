@@ -36,7 +36,7 @@ les faire travailler ni les corriger (ADR 0058).
 | `imperatif-et-conditionnel` | L’impératif et le conditionnel présents | `c3.gra.conjugaison.conjuguer-imperatif`<br>`c3.gra.conjugaison.conjuguer-conditionnel` | 📝 |
 | `temps-composes` | Les temps composés et le participe passé | `c3.gra.conjugaison.former-temps-composes`<br>`c3.gra.accords.accorder-participe-etre`<br>`c3.gra.accords.accorder-participe-avoir` | 📝 |
 | `formation-des-mots` | La formation des mots | `c3.voc.relations.decomposer-mot`<br>`c3.voc.relations.distinguer-formation`<br>`c3.voc.relations.decouvrir-etymologie`<br>`c3.voc.orthographe.ecrire-mots-frequents` | 📝 |
-| `sens-des-mots` | Le sens des mots | `c3.voc.relations.trouver-synonymes-antonymes`<br>`c3.voc.employer.respecter-registre`<br>`c3.voc.employer.utiliser-polysemie` | 🔲 |
+| `sens-des-mots` | Le sens des mots | `c3.voc.relations.trouver-synonymes-antonymes`<br>`c3.voc.employer.respecter-registre`<br>`c3.voc.employer.utiliser-polysemie` | 📝 |
 
 ## Écrire
 
