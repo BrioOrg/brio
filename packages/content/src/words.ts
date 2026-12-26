@@ -38,7 +38,11 @@ export function wordsOf(passage: string): string[] {
 
 export type PickWordsIssue = { path: 'passage' | 'expected'; message: string }
 
-export function checkPickWords(block: { passage?: unknown; expected?: unknown }): PickWordsIssue[] {
+export function checkPickWords(block: {
+  passage?: unknown
+  expected?: unknown
+  [key: string]: unknown
+}): PickWordsIssue[] {
   const count = typeof block.passage === 'string' ? wordsOf(block.passage).length : 0
   if (count === 0) return [{ path: 'passage', message: 'Écris la phrase ou le texte à observer.' }]
   const expected = Array.isArray(block.expected) ? (block.expected as unknown[]) : []
