@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "id": "imperatif-et-conditionnel",
+  "title": "L’impératif et le conditionnel présents",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "conjuguer un verbe à l’impératif présent ;",
+            "conjuguer un verbe au conditionnel présent ;",
+            "ne plus confondre « je viendrai » et « je viendrais »."
+          ]
+        },
+        {
+          "id": "rappel-temps",
+          "type": "prose",
+          "text": "Tu connais déjà les marques de l’**imparfait** (*-ais, -ais, -ait, -ions, -iez, -aient*) et le radical du **futur**, qui se termine par *r* : « je **chanter**ai », « nous **ser**ons »."
+        },
+        {
+          "id": "ex-rappel-imparfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel verbe est à l’imparfait ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous cachons",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "nous cacherons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "nous cachions",
+              "correct": true
+            }
+          ],
+          "explanation": "**-ions** est la marque de l’imparfait avec « nous ». « cachons » est au présent, « cacherons » au futur."
+        },
+        {
+          "id": "ex-rappel-futur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au futur.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Tu (trouver) {} la carte et nous (faire) {} une pause.",
+          "expected": [["trouveras"], ["ferons"]],
+          "explanation": "« tu trouve**ras** », « nous fe**rons** » : on entend un *r* avant la fin."
+        }
+      ]
+    },
+    {
+      "id": "imperatif",
+      "title": "L’impératif présent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "observer-imperatif",
+          "type": "prose",
+          "text": "Le club organise un jeu de piste. Sur le premier papier, on lit : « **Avance** jusqu’au puits. **Compte** dix pas. Ne **regarde** pas derrière toi ! » À qui parle ce message ? Où est le sujet des verbes ?"
+        },
+        {
+          "id": "def-imperatif",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’impératif",
+          "text": "L’**impératif** sert à donner un ordre, un conseil ou une consigne. Il n’a que **trois personnes** (*tu*, *nous*, *vous*) et son sujet n’est **pas écrit** : « Avance ! », « Avançons ! », « Avancez ! »"
+        },
+        {
+          "id": "table-imperatif",
+          "type": "table",
+          "headers": ["Verbe", "tu", "nous", "vous"],
+          "rows": [
+            ["*chanter*", "chante", "chantons", "chantez"],
+            ["*finir*", "finis", "finissons", "finissez"],
+            ["*prendre*", "prends", "prenons", "prenez"],
+            ["*faire*", "fais", "faisons", "faites"],
+            ["*aller*", "va", "allons", "allez"],
+            ["*être*", "sois", "soyons", "soyez"],
+            ["*avoir*", "aie", "ayons", "ayez"]
+          ]
+        },
+        {
+          "id": "piege-er",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *-s* pour les verbes en -er",
+          "text": "Au présent : « tu chante**s** ». À l’impératif : « **chante** ! », sans *-s*. C’est pareil pour *aller* : « tu vas », mais « **va** ! » Les autres verbes gardent leur *-s* : « fini**s** ! », « prend**s** ! »"
+        },
+        {
+          "id": "tip-y-en",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Et « vas-y » ?",
+          "text": "Devant *y* et *en*, on ajoute un *-s* pour que ce soit plus facile à dire : « va**s**-y », « mange**s**-en »."
+        },
+        {
+          "id": "ex-trouver-imperatif",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes à l’impératif.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Suivez la flèche rouge, puis tournez quand vous voyez le chêne.",
+          "expected": [0, 5],
+          "explanation": "« Suivez » et « tournez » donnent une consigne et n’ont pas de sujet écrit. « voyez » a un sujet : « vous »."
+        },
+        {
+          "id": "ex-er-sans-s",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle consigne est bien écrite ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Cherche sous la pierre !",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Cherches sous la pierre !",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Cherchent sous la pierre !",
+              "correct": false
+            }
+          ],
+          "explanation": "*chercher* est un verbe en -er : à l’impératif, avec « tu », il ne prend pas de *-s*."
+        },
+        {
+          "id": "ex-conjuguer-tu",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’impératif, à la 2e personne du singulier.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(Finir) {} ton goûter, (prendre) {} ta lampe et (fermer) {} la porte.",
+          "expected": [["Finis"], ["prends"], ["ferme"]],
+          "explanation": "« Fini**s** » et « prend**s** » gardent leur *-s*. *fermer* est un verbe en -er : « ferm**e** », sans *-s*."
+        },
+        {
+          "id": "ex-conjuguer-vous",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’impératif, à la 2e personne du pluriel.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(Être) {} discrets, (avoir) {} confiance et (faire) {} vite !",
+          "expected": [["Soyez"], ["ayez"], ["faites"]],
+          "explanation": "Trois verbes à connaître par cœur : **soyez**, **ayez**, **faites**."
+        },
+        {
+          "id": "ex-ordre-nous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme cette phrase en consigne : mets le verbe à l’impératif, à la même personne.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Nous cherchons un autre indice.",
+          "expected": ["Cherchons un autre indice !"],
+          "explanation": "On retire le sujet « Nous » : « **Cherchons** un autre indice ! »"
+        }
+      ]
+    },
+    {
+      "id": "conditionnel",
+      "title": "Le conditionnel présent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer-conditionnel",
+          "type": "prose",
+          "text": "Le deuxième message est mystérieux : « Si tu trouvais la clé, tu **ouvrirais** le coffre. J’**aimerais** t’aider, mais je dois me taire… » Ces actions ont-elles lieu ? Pas encore, et peut-être jamais."
+        },
+        {
+          "id": "def-conditionnel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Former le conditionnel présent",
+          "text": "On prend le **radical du futur** et on ajoute les **terminaisons de l’imparfait** : *chanter-* + *-ais* → « je chanter**ais** »."
+        },
+        {
+          "id": "table-conditionnel",
+          "type": "table",
+          "headers": ["Personne", "Futur", "Conditionnel"],
+          "rows": [
+            ["je", "je serai", "je ser**ais**"],
+            ["tu", "tu seras", "tu ser**ais**"],
+            ["il, elle, on", "elle sera", "elle ser**ait**"],
+            ["nous", "nous serons", "nous ser**ions**"],
+            ["vous", "vous serez", "vous ser**iez**"],
+            ["ils, elles", "ils seront", "ils ser**aient**"]
+          ]
+        },
+        {
+          "id": "table-emplois",
+          "type": "table",
+          "headers": ["Le conditionnel sert à…", "Exemple"],
+          "rows": [
+            ["demander poliment", "**Pourriez**-vous m’aider ?"],
+            ["exprimer un souhait", "J’**aimerais** gagner."],
+            [
+              "dire ce qui dépend d’une condition",
+              "Si nous avions une corde, nous **descendrions**."
+            ]
+          ]
+        },
+        {
+          "id": "piege-si",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de conditionnel juste après *si*",
+          "text": "« Si j’**avais** une boussole, je **trouverais** le nord. » Dans la proposition qui commence par *si*, le verbe est à l’imparfait. Le conditionnel est dans l’autre."
+        },
+        {
+          "id": "ex-reconnaitre-cond",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel verbe est au conditionnel ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous finirons",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "nous finirions",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "nous finissions",
+              "correct": false
+            }
+          ],
+          "explanation": "Le radical du futur *finir-* suivi de **-ions** : c’est le conditionnel. « finirons » est au futur, « finissions » à l’imparfait."
+        },
+        {
+          "id": "ex-conjuguer-cond",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au conditionnel présent.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Avec une échelle, tu (grimper) {} au mur et les autres (pouvoir) {} te suivre.",
+          "expected": [["grimperais"], ["pourraient"]],
+          "explanation": "Radicaux du futur : *grimper-* et *pourr-*. Terminaisons de l’imparfait : **-ais** et **-aient**."
+        },
+        {
+          "id": "ex-emploi-cond",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "À quoi sert le conditionnel ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Voudriez-vous me prêter ce plan ? » : {}. « Si la pluie cessait, nous partirions. » : {}.",
+          "bank": ["raconter le passé", "demander poliment", "dire ce qui dépend d’une condition"],
+          "expected": ["demander poliment", "dire ce qui dépend d’une condition"],
+          "explanation": "« Voudriez-vous » est plus poli que « Voulez-vous ». Le départ, lui, dépend de la pluie."
+        },
+        {
+          "id": "ex-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Si j’aurais une loupe, je lirais ce code.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Si j’avais une loupe, je lirais ce code.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Si j’avais une loupe, je lisais ce code.",
+              "correct": false
+            }
+          ],
+          "explanation": "Après *si*, l’imparfait : « j’avais ». Dans l’autre proposition, le conditionnel : « je lirais »."
+        }
+      ]
+    },
+    {
+      "id": "rai-ou-rais",
+      "title": "-rai ou -rais ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "intro-rai",
+          "type": "prose",
+          "text": "« Je viend**rai** » et « je viend**rais** » se prononcent presque de la même façon. Le premier est au **futur**, le second au **conditionnel**."
+        },
+        {
+          "id": "tip-nous",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Change de personne",
+          "text": "Remplace *je* par *nous*. Si tu dis « nous viend**rons** », écris **-rai** (futur). Si tu dis « nous viend**rions** », écris **-rais** (conditionnel)."
+        },
+        {
+          "id": "ex-rai-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Demain, je … le premier au rendez-vous. » Quelle forme convient ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "serais",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "serai",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "serait",
+              "correct": false
+            }
+          ],
+          "explanation": "« Demain, nous **serons** les premiers » : c’est le futur, donc **serai**."
+        },
+        {
+          "id": "ex-rai-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Futur ou conditionnel ? Écris la bonne forme.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Si j’étais invisible, je (passer) {} devant le gardien. C’est promis, ce soir je te (raconter) {} tout.",
+          "expected": [["passerais"], ["raconterai"]],
+          "explanation": "« Si nous étions invisibles, nous passe**rions** » : conditionnel. « Ce soir, nous te raconte**rons** tout » : futur."
+        }
+      ]
+    },
+    {
+      "id": "exercices-modes",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-imp-negatif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme cette phrase en consigne : mets le verbe à l’impératif, à la même personne.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu ne touches pas au coffre.",
+          "expected": ["Ne touche pas au coffre !"],
+          "explanation": "« Ne **touche** pas au coffre ! » On retire le sujet, et ce verbe en -er perd son *-s*."
+        },
+        {
+          "id": "ex-imp-mixte",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’impératif, à la 2e personne du singulier.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(Aller) {} jusqu’au pont, puis (attendre) {} le signal.",
+          "expected": [["Va"], ["attends"]],
+          "explanation": "« **Va** », sans *-s*, et « attend**s** », avec un *-s*."
+        },
+        {
+          "id": "ex-present-ou-imp",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe est-il à l’impératif ?",
+          "competencies": ["c3.gra.conjugaison.conjuguer-imperatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous prenons le sentier de gauche.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Prenons-nous le sentier de gauche ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Prenons le sentier de gauche.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le sujet n’est pas écrit et la phrase donne une consigne. Dans la question, le sujet « nous » est placé après le verbe : c’est le présent."
+        },
+        {
+          "id": "ex-cond-poli",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Rends cette demande plus polie : mets le verbe au conditionnel présent.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je veux un indice.",
+          "expected": ["Je voudrais un indice."],
+          "explanation": "Au futur : « je **voudr**ai ». Au conditionnel : « je voudr**ais** »."
+        },
+        {
+          "id": "ex-cond-irreguliers",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au conditionnel présent.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Sans ce brouillard, nous (voir) {} la tour et vous (aller) {} plus vite.",
+          "expected": [["verrions"], ["iriez"]],
+          "explanation": "Au futur : « nous **verr**ons », « vous **ir**ez ». On garde ces radicaux et on ajoute **-ions** et **-iez**."
+        },
+        {
+          "id": "ex-si-complet",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris chaque verbe au bon temps.",
+          "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "template": "Si tu (écouter) {} mieux, tu (entendre) {} la rivière.",
+          "expected": [["écoutais"], ["entendrais"]],
+          "explanation": "Après *si*, l’imparfait : « écout**ais** ». Dans l’autre proposition, le conditionnel : « entend**rais** »."
+        }
+      ]
+    }
+  ]
+}
