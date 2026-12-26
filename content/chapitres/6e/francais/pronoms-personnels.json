@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "pronoms-personnels",
+  "title": "Les pronoms personnels",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 39,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître les pronoms personnels ;",
+            "retrouver le mot que remplace un pronom ;",
+            "dire si un pronom est sujet, COD ou COI."
+          ]
+        },
+        {
+          "id": "rappel-pronom",
+          "type": "prose",
+          "text": "Un **pronom** remplace souvent un nom ou un groupe nominal. Il évite de répéter : « Jade entre. **Elle** allume la lampe. »"
+        },
+        {
+          "id": "ex-rappel-pronom",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Jade ouvre la porte, puis elle entre.",
+          "expected": [5],
+          "explanation": "« elle » remplace « Jade ». Devant « porte », « la » est un déterminant : il est suivi d’un nom."
+        },
+        {
+          "id": "ex-rappel-det-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « la » est-il un pronom ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Samir cherche la clé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Samir la cherche.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La clé a disparu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans « Samir **la** cherche », le mot est devant un verbe et remplace « la clé ». Dans les deux autres phrases, il est devant le nom « clé » : c’est un déterminant."
+        }
+      ]
+    },
+    {
+      "id": "reconnaitre-les-pronoms",
+      "title": "Reconnaître les pronoms personnels",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Une enquête commence au collège : la clé du gymnase a disparu. Dans ce dialogue, qui se cache derrière *je*, *tu* et *elle* ?"
+        },
+        {
+          "id": "replique-jade",
+          "type": "prose",
+          "text": "« Samir, as-**tu** vu Mme Costa ? demande Jade."
+        },
+        {
+          "id": "replique-samir",
+          "type": "prose",
+          "text": "– Oui, répond Samir. **Je** crois qu’**elle** cherche une clé. »"
+        },
+        {
+          "id": "def-pronom-personnel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le pronom personnel",
+          "text": "Un pronom personnel indique une **personne** : celle qui parle (*je*, *nous*), celle à qui on parle (*tu*, *vous*), ou celle dont on parle (*il*, *elle*, *ils*, *elles*)."
+        },
+        {
+          "id": "table-pronoms",
+          "type": "table",
+          "headers": ["Personne", "Sujet", "Complément"],
+          "rows": [
+            ["1re singulier", "je", "me, moi"],
+            ["2e singulier", "tu", "te, toi"],
+            ["3e singulier", "il, elle, on", "le, la, lui, se"],
+            ["1re pluriel", "nous", "nous"],
+            ["2e pluriel", "vous", "vous"],
+            ["3e pluriel", "ils, elles", "les, leur, eux, se"]
+          ]
+        },
+        {
+          "id": "tip-elision",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des pronoms raccourcis",
+          "text": "Devant une voyelle, *je*, *me*, *te*, *se*, *le* et *la* perdent leur dernière lettre : « **j’**arrive », « Samir **m’**aide », « Jade **l’**appelle »."
+        },
+        {
+          "id": "ex-trouver-pronoms",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux pronoms personnels.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Nous cherchons la clé et Mme Costa vous attend.",
+          "expected": [0, 7],
+          "explanation": "« Nous » désigne ceux qui parlent, « vous » ceux à qui on parle. « la » est devant le nom « clé » : c’est un déterminant."
+        },
+        {
+          "id": "ex-qui-parle",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Qui est désigné par chaque pronom de « Je te suis, dit Jade à Samir » ?",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Je » désigne {}. « te » désigne {}.",
+          "bank": ["Jade et Samir", "Samir", "Jade"],
+          "expected": ["Jade", "Samir"],
+          "explanation": "C’est Jade qui parle : « Je », c’est elle. Elle parle à Samir : « te », c’est lui."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « leur » est-il un pronom personnel ?",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les élèves rangent leur sac.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Jade et Samir comparent leur liste.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le gardien leur montre une trace.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Le gardien montre une trace **à eux** » : « leur » est devant un verbe et remplace un groupe. Devant les noms « sac » et « liste », c’est un déterminant."
+        }
+      ]
+    },
+    {
+      "id": "trouver-l-antecedent",
+      "title": "Retrouver l’antécédent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "def-antecedent",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’antécédent",
+          "text": "L’**antécédent** est le mot ou le groupe de mots que le pronom remplace. Le plus souvent, il est placé **avant** le pronom."
+        },
+        {
+          "id": "exemple-antecedent",
+          "type": "prose",
+          "text": "« Mme Costa ouvre **les casiers**. Elle **les** fouille un par un. » Que fouille-t-elle ? Les casiers. L’antécédent de « les » est « les casiers »."
+        },
+        {
+          "id": "tip-verifier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Je vérifie",
+          "text": "Remets l’antécédent à la place du pronom : « Elle fouille **les casiers** un par un. » Le sens est bon, le genre et le nombre aussi."
+        },
+        {
+          "id": "ex-antecedent-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les traces mènent au gymnase. Elles s’arrêtent devant un banc. » Quel est l’antécédent de « Elles » ?",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les traces",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "au gymnase",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un banc",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Les traces** s’arrêtent devant un banc. » « Elles » est au féminin pluriel, comme « Les traces »."
+        },
+        {
+          "id": "ex-antecedent-cod",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots remplacés par le pronom « le ».",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Samir ramasse un carnet rouge sous le banc et le donne à Jade.",
+          "expected": [2, 3, 4],
+          "explanation": "Samir donne **un carnet rouge** à Jade. On ne donne pas un banc ! Le premier « le » est un déterminant : il est devant « banc »."
+        },
+        {
+          "id": "ex-remettre-antecedent",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la deuxième phrase en remplaçant le pronom « la » par son antécédent.",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Une page est déchirée. Jade la recolle.",
+          "expected": [
+            "Jade recolle la page.",
+            "Jade recolle la page déchirée.",
+            "Jade recolle cette page.",
+            "Jade recolle cette page déchirée.",
+            "Jade recolle une page."
+          ],
+          "explanation": "« Jade recolle **la page**. » Le groupe nominal reprend sa place après le verbe."
+        },
+        {
+          "id": "piege-ambigu",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Quand on ne sait plus de qui on parle",
+          "text": "« Samir croise Malo. **Il** porte un sac. » Qui porte le sac ? Les deux réponses sont possibles. Quand tu écris, remplace le pronom : « **Malo** porte un sac. »"
+        },
+        {
+          "id": "ex-ambigu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel passage ne peut-on **pas** savoir qui est « elle » ?",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Jade appelle Samir. Elle a trouvé un indice.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le gardien salue Jade. Elle sourit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Jade parle avec Inès. Elle a une idée.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Elle » peut être Jade ou Inès. Dans les deux autres passages, une seule personne est désignée par un nom féminin : Jade."
+        }
+      ]
+    },
+    {
+      "id": "trouver-la-fonction",
+      "title": "Sujet, COD ou COI ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-fonction",
+          "type": "prose",
+          "text": "Comme un groupe nominal, un pronom a une **fonction** dans la phrase. Pour la trouver, remets l’antécédent à sa place."
+        },
+        {
+          "id": "phrase-cod",
+          "type": "sentence",
+          "text": "[Samir] [les] [suit].",
+          "groups": ["subject", "direct-object", "verb"],
+          "caption": "Samir suit **les traces**. Aucune préposition : « les » est COD."
+        },
+        {
+          "id": "phrase-coi",
+          "type": "sentence",
+          "text": "[Samir] [lui] [répond].",
+          "groups": ["subject", "indirect-object", "verb"],
+          "caption": "Samir répond **à Jade**. La préposition *à* est apparue : « lui » est COI."
+        },
+        {
+          "id": "def-coi",
+          "type": "callout",
+          "variant": "definition",
+          "title": "COD ou COI ?",
+          "text": "Le **COD** complète le verbe sans préposition. Le **COI** le complète avec une préposition, le plus souvent *à* ou *de*. Devant le verbe, le pronom fait souvent disparaître la préposition : il faut remettre le groupe pour la voir."
+        },
+        {
+          "id": "ex-lui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le gardien lui prête une lampe. » Quelle est la fonction de « lui » ?",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sujet, car « lui » désigne une personne.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COI, car on prête une lampe **à** quelqu’un.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "COD, car « lui » est placé devant le verbe.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Le gardien prête une lampe **à Jade** » : la préposition *à* montre que c’est un COI. Le COD est « une lampe ». Le sujet est « Le gardien »."
+        },
+        {
+          "id": "ex-fonctions-pronoms",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la fonction de chaque pronom de « Elle l’ouvre avec la clé ».",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Elle » est {}. « l’ » est {}.",
+          "bank": ["COI", "sujet", "COD"],
+          "expected": ["sujet", "COD"],
+          "explanation": "« C’est **elle** qui ouvre » : « Elle » est sujet. Elle ouvre **le placard**, sans préposition : « l’ » est COD."
+        },
+        {
+          "id": "ex-choisir-pronom",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Remplace « à ses amis », puis « les messages », par un pronom personnel.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Jade montre l’indice à ses amis. → Jade {} montre l’indice.\nSamir relit les messages. → Samir {} relit.",
+          "expected": [["leur"], ["les"]],
+          "explanation": "« à ses amis » est COI, au pluriel : **leur**. « les messages » est COD, au pluriel : **les**."
+        },
+        {
+          "id": "piege-leur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*leur*, sans -s devant un verbe",
+          "text": "Le pronom *leur* veut déjà dire « à eux » ou « à elles ». Il ne prend **jamais** de -s : « Jade **leur** parle. »"
+        }
+      ]
+    },
+    {
+      "id": "exercices-pronoms",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-pronoms-sujets",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux pronoms sujets.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Tu la reconnais, mais elle ne te voit pas.",
+          "expected": [0, 4],
+          "explanation": "« C’est **toi** qui la reconnais », « c’est **elle** qui ne te voit pas ». « la » et « te » sont des COD."
+        },
+        {
+          "id": "ex-antecedent-les",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les élèves ont vu deux silhouettes. Ils les décrivent au gardien. » Quel est l’antécédent de « les » ?",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les élèves",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "au gardien",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "deux silhouettes",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils décrivent **deux silhouettes** au gardien. « Les élèves » est l’antécédent de « Ils »."
+        },
+        {
+          "id": "ex-eviter-repetition",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase en remplaçant le deuxième « la clé » par un pronom.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Malo trouve la clé et Malo cache la clé.",
+          "expected": [
+            "Malo trouve la clé et Malo la cache.",
+            "Malo trouve la clé et la cache.",
+            "Malo trouve la clé et il la cache."
+          ],
+          "explanation": "« la clé » est COD, au féminin singulier : on la remplace par **la**, placé devant le verbe."
+        },
+        {
+          "id": "ex-leur-ou-leurs",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *leur* ou *leurs*.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le gardien {} rend la clé.\nLes élèves rangent {} loupes.",
+          "expected": [["leur"], ["leurs"]],
+          "explanation": "Devant le verbe « rend », c’est le pronom : **leur**, sans -s. Devant le nom pluriel « loupes », c’est un déterminant : **leurs**."
+        },
+        {
+          "id": "ex-preuve-coi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment prouver que « leur » est COI dans « Mme Costa leur sourit » ?",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "En remettant le groupe : elle sourit **à** ses élèves.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "En mettant la phrase au passé : elle leur souriait.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "En montrant que « leur » est au pluriel.",
+              "correct": false
+            }
+          ],
+          "explanation": "La préposition *à* apparaît quand on remet le groupe : c’est la preuve. Le passé sert à trouver le verbe, et un COD aussi peut être au pluriel."
+        },
+        {
+          "id": "ex-chaine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Jade tend le carnet à Samir. Il l’ouvre, puis il le lui rend. » Qui est désigné par « lui » ?",
+          "competencies": ["c3.gra.classes.trouver-antecedent"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Samir",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Jade",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le carnet",
+              "correct": false
+            }
+          ],
+          "explanation": "Samir ouvre le carnet, puis il rend le carnet **à Jade**. « il » désigne Samir, « le » désigne le carnet."
+        },
+        {
+          "id": "ex-tout-remplacer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace le sujet et le COD par des pronoms personnels.",
+          "competencies": ["c3.gra.classes.identifier-pronoms"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Mme Costa remercie les enquêteurs.",
+          "expected": ["Elle les remercie."],
+          "explanation": "« Mme Costa » est sujet : **Elle**. « les enquêteurs » est COD, au pluriel : **les**, placé devant le verbe."
+        }
+      ]
+    }
+  ]
+}
