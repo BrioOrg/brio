@@ -37,6 +37,16 @@ class ChapitreContentApiImplTest {
     }
 
     @Test
+    void shouldGiveTheTutorThePictureDescriptionCaptionAndCredit() throws Exception {
+        var block = objectMapper.readTree(
+                """
+                { "id": "i", "type": "image", "asset": "images/a.webp", "alt": "Une vague.",
+                  "caption": "La mer", "credit": "Musée" }
+                """);
+        assertThat(ChapitreContentApiImpl.imageText(block)).isEqualTo("Image : Une vague.\nLa mer\nMusée");
+    }
+
+    @Test
     void shouldGiveTheTutorAnExtractWithItsSourceAndPassageNumbers() throws Exception {
         var block = objectMapper.readTree(
                 """

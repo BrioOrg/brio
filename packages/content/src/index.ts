@@ -377,6 +377,10 @@ export {
   CALCULATRICE_MAX_EXPRESSIONS,
   MESSAGES_BLOC_CALCULATRICE,
 } from './calculatrice-rules'
+// Picture (ADR 0065)
+export type { PictureSpec } from './picture'
+export { checkPicture, pictureUrl } from './picture'
+
 // Text extract (ADR 0059)
 export type {
   ExtractIssue,
@@ -385,6 +389,7 @@ export type {
   ExtractPassage,
   ExtractSpec,
   GlossaryEntry,
+  PictureLink,
 } from './extract'
 export {
   checkExtract,

@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "id": "documents-et-images",
+  "title": "Lire un document et une image",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 69,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire ce qu’est un document et d’où il vient",
+            "décrire une image, puis l’interpréter",
+            "relier un texte, une image et un tableau",
+            "comparer deux documents de genres différents"
+          ]
+        },
+        {
+          "id": "intro-document",
+          "type": "prose",
+          "text": "Une photo, une affiche, un article, un poème : tout cela peut être un **document**. Pour bien le lire, pose-toi deux questions : qu’est-ce que c’est ? et d’où cela vient-il ?"
+        },
+        {
+          "id": "ex-rappel-legende",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment appelle-t-on le petit texte placé sous une image pour l’expliquer ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un titre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une légende",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un paragraphe",
+              "correct": false
+            }
+          ],
+          "explanation": "La **légende** accompagne l’image. Elle dit ce qu’elle montre et, souvent, qui l’a faite."
+        },
+        {
+          "id": "ex-rappel-documentaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel texte sert à donner des informations vraies ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un conte",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une fable",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un article de documentaire",
+              "correct": true
+            }
+          ],
+          "explanation": "Le documentaire informe. Le conte et la fable racontent une histoire inventée."
+        }
+      ]
+    },
+    {
+      "id": "la-source",
+      "title": "D’où vient ce document ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer-vague",
+          "type": "prose",
+          "text": "Regarde cette image, puis lis la fiche placée dessous."
+        },
+        {
+          "id": "image-vague",
+          "type": "image",
+          "asset": "images/documents-et-images/grande-vague-hokusai.webp",
+          "alt": "Dessin en couleurs. À gauche, une très haute vague bleue se dresse, bordée d’écume blanche aux bouts recourbés. Trois longues barques, avec des hommes penchés à bord, sont prises dans les vagues. Au loin, au centre, une petite montagne au sommet blanc.",
+          "caption": "*Sous la vague au large de Kanagawa*, dite « La Grande Vague »",
+          "credit": "Hokusai, vers 1830-1832. The Metropolitan Museum of Art, New York. Domaine public (CC0).",
+          "width": 1400,
+          "height": 941
+        },
+        {
+          "id": "table-fiche",
+          "type": "table",
+          "headers": ["Question", "Réponse"],
+          "rows": [
+            [
+              "Quelle est sa nature ?",
+              "une estampe : une image imprimée, ici à partir de planches de bois gravées"
+            ],
+            ["Qui l’a faite ?", "Hokusai, un artiste japonais"],
+            ["Quand ?", "vers 1830-1832"],
+            ["Où est-elle conservée ?", "au Metropolitan Museum of Art, à New York"]
+          ]
+        },
+        {
+          "id": "def-nature-source",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Nature et source",
+          "text": "La **nature** d’un document dit ce que c’est : photographie, tableau, affiche, article, poème… Sa **source** dit d’où il vient : l’auteur, le titre, la date, le livre, le site ou le musée."
+        },
+        {
+          "id": "piege-internet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Trouvé sur Internet » ne suffit pas",
+          "text": "Internet est un chemin, pas une source. Cherche le nom du site, l’auteur et la date. Sans eux, on ne peut pas savoir si le document est fiable."
+        },
+        {
+          "id": "ex-auteur-vague",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Qui a créé l’image de la grande vague ? Écris le nom de l’artiste.",
+          "competencies": ["c3.lec.documents.identifier-source"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Hokusai", "Katsushika Hokusai", "c’est Hokusai"],
+          "caseSensitive": false,
+          "explanation": "L’auteur est **Hokusai**. Le musée de New York conserve l’image, mais il ne l’a pas créée.",
+          "about": {
+            "image": "image-vague"
+          }
+        },
+        {
+          "id": "ex-source-complete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Léo présente une photo de baleine. Quelle indication donne vraiment sa source ?",
+          "competencies": ["c3.lec.documents.identifier-source"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une très belle photo, trouvée sur Internet.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Photo de Lina Morel, 2019, site du musée de la Mer.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Une photo prise pendant un voyage.",
+              "correct": false
+            }
+          ],
+          "explanation": "On y trouve l’auteur, la date et le site. Les autres ne permettent pas de retrouver la photo."
+        },
+        {
+          "id": "ex-natures",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle est la nature de chaque document ?",
+          "competencies": ["c3.lec.documents.identifier-source"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il est écrit en vers : c’est {}. Elle est faite avec un appareil : c’est {}. Il explique comment vit le castor : c’est {}.",
+          "bank": ["un article de documentaire", "un poème", "une photographie"],
+          "expected": ["un poème", "une photographie", "un article de documentaire"],
+          "explanation": "Les vers signalent le poème. L’article de documentaire donne des informations sur un animal réel."
+        }
+      ]
+    },
+    {
+      "id": "lire-une-image",
+      "title": "Lire une image",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "methode-image",
+          "type": "prose",
+          "text": "On lit une image en deux temps. D’abord, on **décrit** : on dit seulement ce que l’on voit. Ensuite, on **interprète** : on dit ce que l’image fait comprendre ou ressentir, et on le prouve avec un détail."
+        },
+        {
+          "id": "table-plans",
+          "type": "table",
+          "headers": ["Où regarder ?", "Dans « La Grande Vague »"],
+          "rows": [
+            ["Au **premier plan** (le plus près de nous)", "des vagues et une barque"],
+            ["À l’**arrière-plan** (le plus loin)", "une montagne enneigée, le mont Fuji"],
+            [
+              "Les couleurs",
+              "le bleu et le blanc de la mer, un ciel clair en haut et gris derrière le mont Fuji"
+            ],
+            ["Les lignes", "la grande vague monte et se recourbe"]
+          ]
+        },
+        {
+          "id": "exemple-interpreter",
+          "type": "callout",
+          "variant": "example",
+          "title": "Décrire, puis interpréter",
+          "text": "**Je vois** : les hommes sont minuscules à côté de la vague. **Je comprends** : la mer est bien plus forte qu’eux."
+        },
+        {
+          "id": "piege-image",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une impression se prouve",
+          "text": "« C’est triste » ne suffit pas. Ajoute « parce que… » et un détail de l’image : une couleur, une taille, un geste, une place."
+        },
+        {
+          "id": "ex-barques",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Combien de barques vois-tu dans l’image ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "3",
+            "trois",
+            "trois barques",
+            "3 barques",
+            "il y en a trois",
+            "il y a trois barques"
+          ],
+          "caseSensitive": false,
+          "explanation": "Il y en a **trois** : une à gauche, à demi cachée par l’écume, une au premier plan et une plus loin, à droite.",
+          "about": {
+            "image": "image-vague"
+          }
+        },
+        {
+          "id": "ex-decrire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase décrit l’image sans l’interpréter ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La mer est en colère contre les hommes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La vague de gauche est plus haute que les barques.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les rameurs sont courageux.",
+              "correct": false
+            }
+          ],
+          "explanation": "On peut le vérifier d’un regard. La colère et le courage sont des idées que l’image nous donne : c’est déjà interpréter.",
+          "about": {
+            "image": "image-vague"
+          }
+        },
+        {
+          "id": "ex-fuji-petit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le mont Fuji est la plus haute montagne du Japon. Pourquoi paraît-il plus petit que la vague ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que l’artiste s’est trompé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que la montagne est sous la mer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’il est à l’arrière-plan, très loin.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce qui est loin paraît petit. L’artiste s’en sert : la vague, toute proche, semble géante.",
+          "about": {
+            "image": "image-vague"
+          }
+        },
+        {
+          "id": "ex-griffes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au bord de la vague, l’écume a des bouts recourbés, comme des griffes. Quel effet cela produit-il ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La vague semble menacer les barques.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La mer semble calme et douce.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La scène devient drôle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des griffes au-dessus des hommes font penser à un animal qui attaque : la vague devient **menaçante**.",
+          "about": {
+            "image": "image-vague"
+          }
+        }
+      ]
+    },
+    {
+      "id": "document-composite",
+      "title": "Relier un texte, une image et un tableau",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "def-composite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un document composite",
+          "text": "Un document **composite** réunit plusieurs éléments : un texte, une image, un tableau, une carte… Chacun donne une partie des informations. Il faut les **relier** pour tout comprendre."
+        },
+        {
+          "id": "texte-moisson",
+          "type": "prose",
+          "text": "**La moisson au temps de Bruegel.** Au XVIe siècle, on récolte le blé à la main, en plein été. Le travail demande beaucoup de bras et dure toute la journée. On mange donc sur place, à l’ombre, avant de reprendre."
+        },
+        {
+          "id": "image-moisson",
+          "type": "image",
+          "asset": "images/documents-et-images/moissonneurs-bruegel.webp",
+          "alt": "Tableau d’un grand champ de blé doré. À gauche, un homme coupe le blé avec une faux et un autre porte des cruches. À droite, des gerbes de blé sont dressées et des femmes se penchent vers le sol. Au premier plan, sous un arbre, un groupe assis mange et un homme est allongé.",
+          "caption": "*Les Moissonneurs*",
+          "credit": "Pieter Bruegel l’Ancien, 1565, huile sur bois. The Metropolitan Museum of Art, New York. Domaine public (CC0).",
+          "width": 1400,
+          "height": 1032
+        },
+        {
+          "id": "table-moisson",
+          "type": "table",
+          "headers": ["Étape", "Ce que l’on fait"],
+          "rows": [
+            ["1. Faucher", "couper le blé avec une **faux**, une longue lame au bout d’un manche"],
+            ["2. Lier", "attacher les tiges en **gerbes**"],
+            ["3. Dresser", "mettre les gerbes debout pour qu’elles sèchent"],
+            ["4. Transporter", "emporter le blé sur une charrette"]
+          ]
+        },
+        {
+          "id": "tip-relier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Comment relier",
+          "text": "Prends un détail de l’image. Cherche dans le tableau le mot qui le nomme et ce qu’il veut dire. Puis cherche dans le texte ce qu’il ajoute : quand, pourquoi, comment."
+        },
+        {
+          "id": "ex-gerbes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le tableau des étapes dit : « Dresser : mettre les gerbes debout pour qu’elles sèchent. » Que montre cette étape dans l’image ?",
+          "competencies": ["c3.lec.documents.relier-informations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les personnes assises sous l’arbre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les cônes de blé debout, à droite",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "les bateaux, au loin",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot « debout » se retrouve dans l’image : les cônes de blé sont des **gerbes dressées**.",
+          "about": {
+            "image": "image-moisson"
+          }
+        },
+        {
+          "id": "ex-repas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le texte dit : « Le travail […] dure toute la journée. On mange donc sur place, à l’ombre […]. » Quel détail de l’image le montre ?",
+          "competencies": ["c3.lec.documents.relier-informations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le groupe assis sous l’arbre",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’homme qui coupe le blé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’église, derrière les arbres",
+              "correct": false
+            }
+          ],
+          "explanation": "Le groupe mange **sous l’arbre**, dans le champ : l’image montre ce que le texte explique.",
+          "about": {
+            "image": "image-moisson"
+          }
+        },
+        {
+          "id": "ex-etape",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un tableau donne les étapes de la moisson : « 1. Faucher : couper le blé. 2. Lier : attacher les tiges. 3. Dresser : mettre les gerbes debout. 4. Transporter : emporter le blé. » Dans l’image, à quelle étape travaille l’homme en chemise blanche, vu de dos, à gauche ?",
+          "competencies": ["c3.lec.documents.relier-informations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "lier",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "transporter",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dresser",
+              "correct": false
+            },
+            {
+              "id": "d",
+              "text": "faucher",
+              "correct": true
+            }
+          ],
+          "explanation": "Devant lui, le blé est encore debout ; à ses pieds, il est couché. Il est donc en train de **couper** : c’est l’étape « faucher ».",
+          "about": {
+            "image": "image-moisson"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comparer",
+      "title": "Comparer deux documents",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "situer-poeme",
+          "type": "prose",
+          "text": "Voici un autre document sur la mer. Dans ce poème, Victor Hugo raconte la vie d’un pêcheur très pauvre."
+        },
+        {
+          "id": "texte-pecheur",
+          "type": "extract",
+          "layout": "verse",
+          "title": "L’homme est en mer",
+          "author": "Victor Hugo",
+          "work": "« Les pauvres gens », La Légende des siècles",
+          "date": "1859",
+          "edition": "Texte du Projet Gutenberg, livre n° 12137. Des vers sont coupés à l’endroit marqué […].",
+          "passages": [
+            {
+              "text": "L’homme est en mer. Depuis l’enfance matelot,"
+            },
+            {
+              "text": "Il livre au hasard sombre une rude bataille."
+            },
+            {
+              "text": "Pluie ou bourrasque, il faut qu’il sorte, il faut qu’il aille,"
+            },
+            {
+              "text": "Car les petits enfants ont faim. Il part le soir,"
+            },
+            {
+              "text": "Quand l’eau profonde monte aux marches du musoir."
+            },
+            {
+              "text": "Il gouverne à lui seul sa barque à quatre voiles."
+            },
+            {
+              "text": "[…] Lui, seul, battu des flots qui toujours se reforment,"
+            },
+            {
+              "text": "Il s’en va dans l’abîme et s’en va dans la nuit."
+            },
+            {
+              "text": "Dur labeur ! tout est noir, tout est froid ; rien ne luit."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "bourrasque",
+              "definition": "coup de vent violent et court"
+            },
+            {
+              "term": "hasard",
+              "definition": "ici, le sort, que l’on ne peut pas prévoir"
+            },
+            {
+              "term": "musoir",
+              "definition": "bout d’une jetée, un mur construit dans la mer pour protéger un port"
+            },
+            {
+              "term": "gouverne",
+              "definition": "dirige"
+            },
+            {
+              "term": "flots",
+              "definition": "vagues"
+            },
+            {
+              "term": "abîme",
+              "definition": "gouffre très profond"
+            },
+            {
+              "term": "labeur",
+              "definition": "travail long et pénible"
+            },
+            {
+              "term": "luit",
+              "definition": "brille"
+            }
+          ]
+        },
+        {
+          "id": "methode-comparer",
+          "type": "prose",
+          "text": "Pour comparer, choisis les **mêmes questions** pour les deux documents. Cherche ce qui se ressemble, puis ce qui change."
+        },
+        {
+          "id": "table-comparer",
+          "type": "table",
+          "headers": ["Question", "« La Grande Vague »", "« L’homme est en mer »"],
+          "rows": [
+            ["Nature", "une image (estampe)", "un texte (poème)"],
+            ["Sujet", "des barques dans de hautes vagues", "un pêcheur dans la nuit"],
+            [
+              "Ce que l’on apprend en plus",
+              "la forme et la taille de la vague",
+              "pourquoi l’homme sort malgré le danger"
+            ]
+          ]
+        },
+        {
+          "id": "tip-comparer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des mots pour comparer",
+          "text": "Pour ce qui se ressemble : *les deux documents*, *comme*, *aussi*. Pour ce qui change : *mais*, *alors que*, *au contraire*."
+        },
+        {
+          "id": "ex-point-commun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La Grande Vague » de Hokusai montre trois barques et leurs rameurs, au milieu de vagues immenses. Quel point commun l’image et le poème ont-ils ?",
+          "competencies": ["c3.lec.documents.comparer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils expliquent comment naît une vague.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ils racontent une fête au bord de la mer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ils montrent des hommes face aux dangers de la mer.",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans l’image, la vague domine les barques. Dans le poème, le pêcheur livre « une rude **bataille** ».",
+          "about": {
+            "extract": "texte-pecheur"
+          }
+        },
+        {
+          "id": "ex-pourquoi-sortir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’image de la vague ne dit pas pourquoi les hommes sont en mer. Le poème, lui, explique pourquoi son pêcheur sort. Pour quelle raison ?",
+          "competencies": ["c3.lec.documents.comparer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il doit nourrir ses enfants.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il aime les tempêtes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il cherche un trésor.",
+              "correct": false
+            }
+          ],
+          "explanation": "Vers 4 : « **Car les petits enfants ont faim**. » Un texte peut donner une cause que l’image ne montre pas.",
+          "about": {
+            "extract": "texte-pecheur",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-seul-ensemble",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La Grande Vague » de Hokusai montre trois barques et leurs rameurs. Qu’est-ce qui change dans le poème ?",
+          "competencies": ["c3.lec.documents.comparer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il n’y a pas de barque.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le pêcheur est seul.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La mer est calme.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les barques de l’image portent plusieurs hommes. Le poème répète « à lui **seul** », « Lui, **seul** ».",
+          "about": {
+            "extract": "texte-pecheur",
+            "from": 6,
+            "to": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "image-sete",
+          "type": "image",
+          "asset": "images/documents-et-images/grande-vague-le-gray.webp",
+          "alt": "Photographie ancienne, dans des tons bruns. Au premier plan, des rochers sombres et une vague qui se brise en écume blanche. Au milieu, la mer agitée. Au loin, à gauche, une longue jetée. Au-dessus, un ciel de gros nuages, clair au centre.",
+          "caption": "*La Grande Vague, Sète*",
+          "credit": "Photographie de Gustave Le Gray, 1857. The Metropolitan Museum of Art, New York. Domaine public (CC0).",
+          "width": 1400,
+          "height": 1136
+        },
+        {
+          "id": "texte-le-gray",
+          "type": "prose",
+          "text": "**Une photo en deux morceaux.** En 1857, une seule prise de vue réussissait rarement à la fois le ciel et la mer : le ciel, trop clair, devenait tout blanc. Pour cette image, Gustave Le Gray a donc assemblé deux photos : une pour la mer, une pour le ciel. Au loin, on voit une **jetée** : un mur construit dans la mer pour protéger le port."
+        },
+        {
+          "id": "ex-nature-sete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la nature de cette image ?",
+          "competencies": ["c3.lec.documents.identifier-source"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un tableau",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une photographie",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une estampe",
+              "correct": false
+            }
+          ],
+          "explanation": "La légende le dit : « **Photographie** de Gustave Le Gray ». Elle a été faite avec un appareil.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-date-sete",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "En quelle année cette image a-t-elle été faite ?",
+          "competencies": ["c3.lec.documents.identifier-source"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["1857", "en 1857", "en l’année 1857", "l’année 1857"],
+          "caseSensitive": false,
+          "explanation": "La légende donne la date : **1857**.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-premier-plan",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que voit-on au premier plan de cette photographie ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une longue jetée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de gros nuages",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des rochers et de l’écume",
+              "correct": true
+            }
+          ],
+          "explanation": "Le premier plan est la partie la plus proche de nous, en bas : **des rochers et de l’écume**. La jetée est plus loin.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-preuve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Nina écrit : « Cette mer paraît agitée. » Quel détail de la photographie le prouve le mieux ?",
+          "competencies": ["c3.lec.documents.interpreter-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’écume blanche des vagues qui se brisent.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La couleur brune de la photographie.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La jetée au loin.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une impression se prouve par un détail qui va avec elle : les vagues **se brisent** en écume. La couleur brune vient de la technique, pas de la mer.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-deux-photos",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un texte explique : « Gustave Le Gray a assemblé deux photos : une pour la mer, une pour le ciel. » Zoé dit : « Ces nuages étaient au-dessus de cette vague quand il a pris la photo. » Que lui réponds-tu ?",
+          "competencies": ["c3.lec.documents.relier-informations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On ne peut pas le savoir : le ciel vient d’une autre photo.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "C’est sûr : on les voit ensemble sur l’image.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "C’est impossible : l’image est un dessin.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’image seule fait croire que tout a été pris ensemble. Le texte ajoute ce que l’œil ne voit pas : le ciel et la mer viennent de **deux photos**.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-affiche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une affiche annonce : « Exposition *La mer en images*, du mardi au samedi, de 10 h à 18 h. » En bas, une note ajoute : « Le jeudi, fermeture à 16 h. » Samir veut venir jeudi à 17 h. Que dois-tu lui dire ?",
+          "competencies": ["c3.lec.documents.relier-informations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tu peux venir : c’est ouvert jusqu’à 18 h.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’exposition est fermée toute la journée le jeudi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Viens plus tôt : le jeudi, elle ferme à 16 h.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut relier les deux informations : la note change l’horaire **du jeudi**. À 17 h, l’exposition est déjà fermée."
+        },
+        {
+          "id": "ex-comparer-vagues",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Compare « La Grande Vague » de Hokusai et la photographie de Le Gray. Quelle phrase est juste ?",
+          "competencies": ["c3.lec.documents.comparer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux images montrent la mer, mais l’une est une estampe et l’autre une photographie.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les deux images sont des photographies de la mer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’une montre la mer, l’autre montre un champ.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sujet est le même, **la mer**. La nature change : une estampe pour Hokusai, une photographie pour Le Gray.",
+          "about": {
+            "image": "image-sete"
+          }
+        },
+        {
+          "id": "ex-documentaire-poeme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Texte 1 : « Le vent pousse la surface de l’eau et forme les vagues. » Texte 2 : « Le vent hurle et la vague lui répond. » Quelle comparaison est juste ?",
+          "competencies": ["c3.lec.documents.comparer"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux textes racontent la vie d’un pêcheur.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le premier explique, le second fait imaginer.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le premier fait imaginer, le second explique.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le premier donne une information, comme un documentaire. Le second fait parler le vent et la vague : il crée une **image poétique**."
+        },
+        {
+          "id": "ex-decrire-image",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente « La Grande Vague » ou « Les Moissonneurs » à quelqu’un qui ne voit pas l’image.",
+          "competencies": [
+            "c3.lec.documents.identifier-source",
+            "c3.lec.documents.interpreter-image"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Choisis l’image et regarde-la bien.",
+            "Présente-la : sa nature, son auteur, sa date.",
+            "Décris le premier plan, puis l’arrière-plan.",
+            "Dis ce que tu ressens ou comprends, avec une preuve."
+          ],
+          "checklist": [
+            "J’ai donné la nature, l’auteur et la date.",
+            "J’ai décrit le premier plan et l’arrière-plan.",
+            "J’ai donné une impression avec « parce que » et un détail.",
+            "Chaque phrase commence par une majuscule et finit par un point."
+          ],
+          "solution": "« La Grande Vague » est une estampe de Hokusai, faite vers 1830-1832. Au premier plan, de hautes vagues bleues secouent une barque. À l’arrière-plan, on voit le mont Fuji, tout petit, avec son sommet blanc. La mer me paraît dangereuse parce que l’écume ressemble à des griffes au-dessus des hommes."
+        }
+      ]
+    }
+  ]
+}

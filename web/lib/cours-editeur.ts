@@ -1655,6 +1655,11 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
   if (!texteRempli(b.title)) p.push(probleme({ code: 'EMPTY', champ: 'title' }, {}, 'cours'))
   if (b.sections.length === 0) p.push(probleme({ code: 'EMPTY', champ: 'sections' }, {}, 'cours'))
   const textes = new Map(extraitsDuCours(b.sections).map((e) => [e.id, e.passages]))
+  const images = new Set(
+    b.sections.flatMap((s) =>
+      s.blocks.filter((x) => (x.type as string) === 'image').map((x) => x.id)
+    )
+  )
   for (const s of b.sections) {
     if (!texteRempli(s.title)) {
       p.push(probleme({ code: 'EMPTY', champ: 'title' }, { sectionId: s.id }, 'partie'))
@@ -1664,7 +1669,7 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
     }
     for (const bloc of s.blocks) {
       p.push(...problemesBloc(bloc, s.id))
-      const lien = bloc.type === 'exercise' ? checkExtractLink(bloc.about, textes) : null
+      const lien = bloc.type === 'exercise' ? checkExtractLink(bloc.about, textes, images) : null
       if (lien) {
         p.push(
           probleme(

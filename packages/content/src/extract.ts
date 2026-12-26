@@ -32,6 +32,9 @@ export type ExtractSpec = {
   glossary?: readonly GlossaryEntry[]
 }
 
+/** An exercise's link to the picture it is about (ADR 0065). */
+export type PictureLink = { image: string }
+
 /** An exercise's link to the text it is about: the whole extract, or some of its passages. */
 export type ExtractLink = { extract: string; from?: number; to?: number }
 
@@ -124,12 +127,22 @@ export function checkExtract(block: {
   return issues
 }
 
-/** Checks one exercise's link against the extracts of the same document (block id → passages). */
+/**
+ * Checks one exercise's link against the extracts (block id → passages) and the pictures of the same
+ * document.
+ */
 export function checkExtractLink(
   link: unknown,
-  extracts: ReadonlyMap<string, number>
+  extracts: ReadonlyMap<string, number>,
+  pictures: ReadonlySet<string> = new Set()
 ): ExtractIssue | null {
   if (link === undefined || link === null) return null
+  const { image } = link as Partial<PictureLink>
+  if (image !== undefined) {
+    return pictures.has(image)
+      ? null
+      : { path: 'about', message: 'L’image liée à cette question n’existe plus.' }
+  }
   const { extract, from, to } = link as Partial<ExtractLink>
   const count = extracts.get(extract ?? '')
   if (count === undefined) {

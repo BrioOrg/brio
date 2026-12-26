@@ -5,6 +5,8 @@ import {
   type CalculSpec,
   type ExtractLink,
   type ExtractSpec,
+  type PictureLink,
+  type PictureSpec,
   type SentenceSpec,
   type SolidSpec,
   type TreeSpec,
@@ -23,6 +25,7 @@ import { CitationChip } from '@/components/ui/chat/citation-chip'
 import { Icon } from '@/components/ui/icon'
 import { Extrait } from '@/components/extrait'
 import { PhraseAnalysee } from '@/components/phrase-analysee'
+import { ImageLegendee, ImageLiee } from '@/components/image-legendee'
 import { TexteLie } from '@/components/texte-lie'
 import { Etapes } from '@/components/chapitre-interactif/etapes'
 import { RichTextRenderer } from '@/components/blocs/rich-text'
@@ -56,13 +59,15 @@ export type Block = {
   [key: string]: unknown
 }
 
-/** The extracts of a document, by block id: what a question's `about` link opens (ADR 0059). */
-export function extraitsDe(sections: readonly { blocks: readonly Block[] }[]) {
+export type DocumentsLies = ReadonlyMap<string, Block>
+
+/** Texts and pictures of a document, by block id: what a question's `about` opens (ADR 0059, 0065). */
+export function extraitsDe(sections: readonly { blocks: readonly Block[] }[]): DocumentsLies {
   return new Map(
     sections.flatMap((s) =>
       s.blocks
-        .filter((b) => b.type === 'extract')
-        .map((b) => [b.id, b as unknown as ExtractSpec] as const)
+        .filter((b) => b.type === 'extract' || b.type === 'image')
+        .map((b) => [b.id, b] as const)
     )
   )
 }
@@ -74,7 +79,7 @@ export function BlockRenderer({
   extraits,
 }: {
   block: Block
-  extraits?: ReadonlyMap<string, ExtractSpec>
+  extraits?: DocumentsLies
   apercu: boolean
   courseSection?: CourseSection
 }) {
@@ -94,18 +99,7 @@ export function BlockRenderer({
       return <Callout id={block.id} block={block} />
 
     case 'image':
-      return (
-        <figure id={block.id} className="my-1">
-          <div className="rounded-md border border-line bg-surface-raised p-4 text-center font-prose text-sm italic text-ink-muted">
-            [{block.asset as string}]
-          </div>
-          {block.caption != null && (
-            <figcaption className="mt-1.5 text-center font-prose text-xs text-ink-muted">
-              {block.caption as string}
-            </figcaption>
-          )}
-        </figure>
-      )
+      return <ImageLegendee id={block.id} spec={block as unknown as PictureSpec} />
 
     case 'figure': {
       // A figure with sliders (ADR 0038) needs the client; every other one stays on the server.
@@ -167,7 +161,10 @@ export function BlockRenderer({
 
     case 'exercise':
       return (
-        <LinkedToText link={block.about as ExtractLink | undefined} extraits={extraits}>
+        <LinkedToText
+          link={block.about as ExtractLink | PictureLink | undefined}
+          extraits={extraits}
+        >
           <ExerciseBlock
             id={block.id}
             block={block}
@@ -393,15 +390,20 @@ function LinkedToText({
   extraits,
   children,
 }: {
-  link?: ExtractLink
-  extraits?: ReadonlyMap<string, ExtractSpec>
+  link?: ExtractLink | PictureLink
+  extraits?: DocumentsLies
   children: ReactNode
 }) {
-  const spec = link && extraits?.get(link.extract)
-  if (!spec) return children
+  if (!link) return children
+  const bloc = extraits?.get('image' in link ? link.image : link.extract)
+  if (!bloc) return children
   return (
     <div>
-      <TexteLie spec={spec} link={link} />
+      {'image' in link ? (
+        <ImageLiee spec={bloc as unknown as PictureSpec} />
+      ) : (
+        <TexteLie spec={bloc as unknown as ExtractSpec} link={link} />
+      )}
       {children}
     </div>
   )

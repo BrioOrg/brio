@@ -127,7 +127,7 @@ export const config = {
   // Node.js, not Edge: API_INTERNAL_URL is then read at request time, like everywhere else
   // on the server (ADR 0024 §5), instead of being frozen into the build.
   runtime: 'nodejs',
-  // Pages only: not Next's own files, nor the static ones in public/ (icons, fonts), which the
+  // Pages only: not Next's own files, nor the static ones in public/ (icons, fonts, images), which the
   // login page needs too. Add a folder here when public/ gets a new one.
-  matcher: ['/((?!_next/|icons/|fonts/|favicon\\.ico).*)'],
+  matcher: ['/((?!_next/|icons/|fonts/|images/|favicon\\.ico).*)'],
 }

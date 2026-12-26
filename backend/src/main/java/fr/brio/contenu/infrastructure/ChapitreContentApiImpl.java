@@ -104,11 +104,15 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, extractText(b));
         }
 
+        if ("image".equals(type)) {
+            return new TextBlock(id, type, imageText(b));
+        }
+
         if ("sentence".equals(type)) {
             return new TextBlock(id, type, SentenceText.forTutor(b));
         }
 
-        // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"; image: "alt"
+        // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"
         String text = b.has("text") ? b.path("text").asText("")
                 : b.has("latex") ? b.path("latex").asText("")
                 : b.has("title") ? b.path("title").asText("")
@@ -156,6 +160,17 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             parts.add(b.path("conclusion").asText());
         }
         return String.join(" ; ", parts);
+    }
+
+    /** A picture as the tutor reads it (ADR 0065): it does not see it, it reads its description. */
+    static String imageText(JsonNode b) {
+        StringBuilder text = new StringBuilder("Image : ").append(b.path("alt").asText(""));
+        for (String field : List.of("caption", "credit")) {
+            if (b.hasNonNull(field)) {
+                text.append('\n').append(b.path(field).asText());
+            }
+        }
+        return text.toString();
     }
 
     /**

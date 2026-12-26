@@ -83,6 +83,9 @@
  * 4d. Text extracts (ADR 0059): a source, no empty passage, every explained word present in the
  *    text; a question's `about` names an extract of the chapter and passages it has.
  *
+ * 4e. Pictures (ADR 0065): a WebP file under web/public/images, credited, of the stated size and at
+ *    most 300 kB; a question's `about.image` names a picture of the chapter.
+ *
  * 5. Chapter id uniqueness — a chapter's `id` is its slug and must be unique across
  *    content/chapitres and content/annales (ADR 0011, #218): ingestion keys chapters
  *    on `id` alone.
@@ -101,7 +104,7 @@
  * TypeScript (packages/content), so it
  * runs with Node's type stripping: `pnpm check:content` (node --experimental-strip-types). Exits non-zero on any problem.
  */
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { register } from 'node:module'
 import { join, relative } from 'node:path'
 
@@ -121,6 +124,8 @@ let checkFunctionPlot
 let checkCalculatrice
 let checkExtract
 let checkExtractLink
+let checkPicture
+let pictureUrl
 let checkPickWords
 let checkSentence
 let checkTypedBlank
@@ -156,6 +161,7 @@ try {
   ))
   ;({ checkFunctionPlot } = await import('../packages/content/src/function-rules.ts'))
   ;({ checkCalculatrice } = await import('../packages/content/src/calculatrice-rules.ts'))
+  ;({ checkPicture, pictureUrl } = await import('../packages/content/src/picture.ts'))
   ;({ checkExtract, checkExtractLink } = await import('../packages/content/src/extract.ts'))
   ;({ checkPickWords } = await import('../packages/content/src/words.ts'))
   ;({ checkSentence } = await import('../packages/content/src/sentence.ts'))
@@ -1008,17 +1014,31 @@ function checkScratchExercises(doc, file) {
 // --- Text extracts (ADR 0059) ---
 // Rules and French messages live in packages/content/src/extract.ts, shared with the editor.
 
+// --- Pictures (ADR 0065) ---
+
+function pictureFile(asset) {
+  const url = pictureUrl(asset)
+  const path = url && join(repoRoot, 'web/public', url)
+  return path && existsSync(path) ? readFileSync(path) : null
+}
+
 function checkExtracts(doc, file) {
   const extracts = new Map()
+  const pictures = new Set()
   for (const section of doc.sections ?? [])
     for (const block of section.blocks ?? [])
       if (block.type === 'extract') extracts.set(block.id, (block.passages ?? []).length)
+      else if (block.type === 'image') pictures.add(block.id)
   for (const section of doc.sections ?? []) {
     for (let i = 0; i < (section.blocks ?? []).length; i++) {
       const block = section.blocks[i]
       const path = `sections[id=${section.id}].blocks[${i}]`
-      const link = block.type === 'exercise' ? checkExtractLink(block.about, extracts) : null
+      const link =
+        block.type === 'exercise' ? checkExtractLink(block.about, extracts, pictures) : null
       const issues = block.type === 'extract' ? checkExtract(block) : link ? [link] : []
+      // The schema's example names a picture that is not on the site.
+      if (block.type === 'image' && file.startsWith(join(repoRoot, 'content')))
+        issues.push(...checkPicture(block, pictureFile(block.asset)))
       if (block.exerciseType === 'pick-words') issues.push(...checkPickWords(block))
       if (block.exerciseType === 'typed-blank') issues.push(...checkTypedBlank(block))
       if (block.exerciseType === 'rewrite') issues.push(...checkRewrite(block))

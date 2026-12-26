@@ -73,6 +73,10 @@ describe('checkExtractLink', () => {
     { extract: 't', from: 3 },
     { extract: 't', from: 1, to: 3 },
   ])('accepts %j', (link) => expect(checkExtractLink(link, extracts)).toBeNull())
+  it('finds a linked picture', () => {
+    expect(checkExtractLink({ image: 'i' }, extracts, new Set(['i']))).toBeNull()
+    expect(checkExtractLink({ image: 't' }, extracts, new Set(['i']))).not.toBeNull()
+  })
   it.each([{ extract: 'x' }, { extract: 't', from: 4 }, { extract: 't', from: 3, to: 2 }])(
     'refuses %j',
     (link) => expect(checkExtractLink(link, extracts)).not.toBeNull()

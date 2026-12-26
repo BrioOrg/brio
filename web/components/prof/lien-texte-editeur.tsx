@@ -19,6 +19,8 @@ export function LienTexteEditeur({
 }) {
   const { champ } = useChamp()
   const lien = bloc.about as ExtractLink | undefined
+  // A question of the catalogue may be about a picture (ADR 0065): that link is kept as it is.
+  if (lien && 'image' in lien) return null
   if (extraits.length === 0 && !lien) return null
   const connu = extraits.find((e) => e.id === lien?.extract)
   const borne = (cle: 'from' | 'to', v: string) =>
