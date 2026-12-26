@@ -17,7 +17,7 @@ les faire travailler ni les corriger (ADR 0058).
 | `poesie` | Dire le monde en poésie | `c3.cul.poesie.reconnaitre-formes`<br>`c3.cul.poesie.apprecier-images`<br>`c3.voc.comprendre.elucider-mot` | 🔲 |
 | `ruses-au-theatre` | Ruses au théâtre | `c3.cul.theatre.comprendre-ruse`<br>`c3.lec.comprendre.rattacher-genre` | 🔲 |
 | `recits-d-aventure` | Récits d’aventure | `c3.cul.aventure.analyser-elan`<br>`c3.lec.comprendre.reperer-liens-logiques`<br>`c3.lec.comprendre.reperer-explicite` | 🔲 |
-| `monstres` | Rencontrer des monstres | `c3.cul.monstres.caracteriser`<br>`c3.cul.monstres.percevoir-humanite`<br>`c3.cul.monstres.degager-visee`<br>`c3.lec.comprendre.inferer-implicite`<br>`c3.lec.comprendre.suivre-reprises`<br>`c3.lec.comprendre.justifier-reponse`<br>`c3.lec.oeuvre.relier-references` | 🔲 |
+| `monstres` | Rencontrer des monstres | `c3.cul.monstres.caracteriser`<br>`c3.cul.monstres.percevoir-humanite`<br>`c3.cul.monstres.degager-visee`<br>`c3.lec.comprendre.inferer-implicite`<br>`c3.lec.comprendre.suivre-reprises`<br>`c3.lec.comprendre.justifier-reponse`<br>`c3.lec.oeuvre.relier-references` | 📝 |
 | `documents-et-images` | Lire un document et une image | `c3.lec.documents.identifier-source`<br>`c3.lec.documents.comparer`<br>`c3.lec.documents.relier-informations`<br>`c3.lec.documents.interpreter-image` | 🚧 images |
 
 ## Langue

@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "id": "monstres",
+  "title": "Rencontrer des monstres : La Belle et la Bête",
+  "subject": "francais",
+  "level": "6e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 60,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "qu-est-ce-qu-un-monstre",
+      "title": "Qu’est-ce qu’un monstre ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître ce qui fait d’un personnage un monstre ;",
+            "découvrir la part d’humanité d’un monstre ;",
+            "comprendre ce qu’un texte ne dit pas directement ;",
+            "prouver ta réponse avec les mots du texte ;",
+            "trouver la leçon d’un conte."
+          ]
+        },
+        {
+          "id": "intro-monstre",
+          "type": "prose",
+          "text": "Les récits sont pleins de monstres, depuis l’Antiquité. Ils font peur, mais ils ne sont pas tous méchants."
+        },
+        {
+          "id": "def-monstre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Monstre",
+          "text": "Un monstre est un être **hors du commun**. Souvent, il mélange l’humain et l’animal, sa taille est démesurée ou son corps étonne. Il fait peur, ou pitié."
+        },
+        {
+          "id": "table-monstres",
+          "type": "table",
+          "headers": [
+            "Monstre",
+            "Où le rencontrer",
+            "Ce qui le rend monstrueux"
+          ],
+          "rows": [
+            [
+              "Le Minotaure",
+              "Mythe de Thésée",
+              "Corps d’homme, tête de taureau"
+            ],
+            [
+              "Le cyclope Polyphème",
+              "L’Odyssée, d’Homère",
+              "Géant, un seul œil, mange des hommes"
+            ],
+            [
+              "Méduse",
+              "Mythe de Persée",
+              "Des serpents pour cheveux, un regard qui change en pierre"
+            ],
+            [
+              "L’Ogre",
+              "Le Petit Poucet, de Charles Perrault",
+              "Mange des enfants"
+            ]
+          ],
+          "caption": "Quelques monstres célèbres."
+        },
+        {
+          "id": "ex-minotaure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Minotaure a un corps d’homme et une tête de taureau. Qu’est-ce qui fait de lui un monstre, d’après cette description ?",
+          "competencies": [
+            "c3.cul.monstres.caracteriser",
+            "c3.lec.oeuvre.relier-references"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Il est d’une taille démesurée.",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Il mélange l’humain et l’animal.",
+              "correct": true
+            },
+            {
+              "id": "choix-3",
+              "text": "Il a des pouvoirs magiques.",
+              "correct": false
+            }
+          ],
+          "explanation": "La description réunit un corps d’homme et une tête d’animal. Elle ne parle ni de sa taille, ni de pouvoirs."
+        },
+        {
+          "id": "ex-cyclope",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans l’Odyssée, le cyclope Polyphème dévore des compagnons d’Ulysse entrés dans sa grotte. Quel personnage de Charles Perrault lui ressemble le plus ?",
+          "competencies": [
+            "c3.lec.oeuvre.relier-references",
+            "c3.cul.monstres.caracteriser"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Le Loup, qui se déguise en grand-mère",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Barbe bleue, qui tue ses épouses",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "L’Ogre, qui veut manger les enfants réfugiés chez lui",
+              "correct": true
+            }
+          ],
+          "explanation": "Polyphème et l’Ogre mangent des êtres humains qui sont entrés chez eux. Le Loup va chez sa victime, et Barbe bleue tue, mais ne mange personne."
+        }
+      ]
+    },
+    {
+      "id": "la-rencontre",
+      "title": "La rencontre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "situer-rencontre",
+          "type": "prose",
+          "text": "Un marchand perdu dans la neige a passé la nuit dans un château. Il n’y a vu personne. Au matin, il s’apprête à repartir. Sa plus jeune fille, la Belle, lui avait demandé une rose."
+        },
+        {
+          "id": "texte-rencontre",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La rencontre",
+          "author": "Mme Leprince de Beaumont",
+          "work": "La Belle et la Bête",
+          "date": "1756",
+          "edition": "Texte de l’édition G. Gérard, Le Cabinet des Fées, New York, Appleton, 1859. Ponctuation et découpage en paragraphes adaptés.",
+          "passages": [
+            {
+              "text": "Le bonhomme, après avoir pris son chocolat, sortit pour aller chercher son cheval, et comme il passait sous un berceau de roses, il se souvint que la Belle lui en avait demandé, et cueillit une branche, où il y en avait plusieurs. En même temps, il entendit un grand bruit, et vit venir à lui une bête si horrible, qu’il fut tout près de s’évanouir."
+            },
+            {
+              "text": "Vous êtes bien ingrat ! lui dit la bête d’une voix terrible ; je vous ai sauvé la vie en vous recevant dans mon château, et, pour ma peine, vous me volez mes roses, que j’aime mieux que toutes choses au monde ! Il faut mourir pour réparer cette faute ; je ne vous donne qu’un quart d’heure pour demander pardon à Dieu."
+            },
+            {
+              "text": "Le marchand se jeta à genoux, et dit à la bête, en joignant les mains : Monseigneur, pardonnez-moi ; je ne croyais pas vous offenser en cueillant une rose pour une de mes filles qui m’en avait demandé."
+            },
+            {
+              "text": "Je ne m’appelle point monseigneur, répondit le monstre, mais la Bête. Je n’aime pas les compliments, moi, je veux qu’on dise ce que l’on pense ; ainsi, ne croyez pas me toucher par vos flatteries. Mais vous m’avez dit que vous aviez des filles ; je veux bien vous pardonner, à condition qu’une de vos filles vienne volontairement pour mourir à votre place. Ne me raisonnez pas ; partez ; et si vos filles refusent de mourir pour vous, jurez que vous reviendrez dans trois mois."
+            },
+            {
+              "text": "Le bonhomme n’avait pas dessein de sacrifier une de ses filles à ce vilain monstre ; mais il pensa : Au moins, j’aurai le plaisir de les embrasser encore une fois."
+            },
+            {
+              "text": "Il jura donc de revenir, et la Bête lui dit qu’il pouvait partir quand il voudrait. Mais, ajouta-t-elle, je ne veux pas que tu t’en ailles les mains vides. Retourne dans la chambre où tu as couché : tu y trouveras un grand coffre vide ; tu peux y mettre tout ce qu’il te plaira, je le ferai porter chez toi."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "berceau de roses",
+              "definition": "un petit passage couvert de rosiers, dans un jardin."
+            },
+            {
+              "term": "ingrat",
+              "definition": "qui oublie le bien qu’on lui a fait."
+            },
+            {
+              "term": "volontairement",
+              "definition": "de son plein gré, sans être forcée."
+            },
+            {
+              "term": "n’avait pas dessein",
+              "definition": "n’avait pas l’intention."
+            },
+            {
+              "term": "coffre",
+              "definition": "une grande caisse fermée par un couvercle."
+            }
+          ]
+        },
+        {
+          "id": "tip-implicite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Comprendre ce qui n’est pas dit",
+          "text": "Un texte ne dit pas tout. Pour trouver une information **implicite**, relie un indice du texte à ce que tu sais. Indice : un personnage pleure. Ce que tu sais : on pleure souvent de tristesse. Conclusion : il est sans doute triste."
+        },
+        {
+          "id": "ex-mot-horrible",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’adjectif qui montre que la bête fait peur.",
+          "competencies": [
+            "c3.cul.monstres.caracteriser",
+            "c3.lec.comprendre.justifier-reponse"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre",
+            "from": 1
+          },
+          "passage": "Il entendit un grand bruit, et vit venir à lui une bête si horrible, qu’il fut tout près de s’évanouir.",
+          "expected": [
+            13
+          ],
+          "explanation": "« Horrible » décrit la bête : elle inspire l’horreur. « Grand » est aussi un adjectif, mais il décrit le bruit."
+        },
+        {
+          "id": "ex-marchand-ressent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au paragraphe 1, le marchand est « tout près de s’évanouir ». Que ressent-il ?",
+          "competencies": [
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre",
+            "from": 1
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "De la terreur",
+              "correct": true
+            },
+            {
+              "id": "choix-2",
+              "text": "De la fatigue",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "De la honte",
+              "correct": false
+            }
+          ],
+          "explanation": "L’indice est « une bête si horrible, qu’il fut tout près de s’évanouir » : c’est la vue de la bête qui le met dans cet état. Il a bien dormi, et la bête ne lui a encore rien reproché."
+        },
+        {
+          "id": "tip-justifier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Prouver sa réponse",
+          "text": "Pour justifier une réponse, cite les mots **exacts** du texte entre guillemets. Vérifie que la citation prouve bien ton idée, et pas une autre."
+        },
+        {
+          "id": "ex-preuve-aide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle citation prouve que la Bête a aidé le marchand ?",
+          "competencies": [
+            "c3.lec.comprendre.justifier-reponse"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre",
+            "from": 2
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "« vous me volez mes roses »",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "« je vous ai sauvé la vie en vous recevant dans mon château »",
+              "correct": true
+            },
+            {
+              "id": "choix-3",
+              "text": "« je ne vous donne qu’un quart d’heure »",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle l’a reçu dans son château et lui a sauvé la vie : c’est une aide. Les deux autres citations montrent un reproche et une menace."
+        },
+        {
+          "id": "def-reprise",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Reprise nominale",
+          "text": "Pour ne pas répéter un nom, un texte désigne le même personnage par **d’autres groupes nominaux**. Exemple : le chat, l’animal, ce petit voleur. Chaque reprise peut donner un renseignement ou un jugement."
+        },
+        {
+          "id": "ex-reprises-bete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels groupes de mots désignent la Bête ? Il y a plusieurs réponses.",
+          "competencies": [
+            "c3.lec.comprendre.suivre-reprises"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre"
+          },
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "« une bête si horrible » (paragraphe 1)",
+              "correct": true
+            },
+            {
+              "id": "choix-2",
+              "text": "« Le bonhomme » (paragraphe 5)",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "« le monstre » (paragraphe 4)",
+              "correct": true
+            },
+            {
+              "id": "choix-4",
+              "text": "« une de ses filles » (paragraphe 5)",
+              "correct": false
+            },
+            {
+              "id": "choix-5",
+              "text": "« ce vilain monstre » (paragraphe 5)",
+              "correct": true
+            }
+          ],
+          "explanation": "La Bête est nommée « une bête si horrible », « le monstre », puis « ce vilain monstre ». « Le bonhomme » désigne le marchand, et « ses filles » sont celles du marchand."
+        },
+        {
+          "id": "ex-bonhomme",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel personnage est appelé « le bonhomme » dans ce texte ?",
+          "competencies": [
+            "c3.lec.comprendre.suivre-reprises"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre"
+          },
+          "acceptedAnswers": [
+            "le marchand",
+            "marchand",
+            "le père",
+            "le père de la Belle",
+            "père de la Belle"
+          ],
+          "caseSensitive": false,
+          "explanation": "« Le bonhomme » reprend « le marchand » : c’est lui qui cueille la branche de roses, puis demande pardon."
+        },
+        {
+          "id": "ex-coffre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au paragraphe 6, la Bête laisse le marchand emporter un coffre plein. Que découvre-t-on sur elle ?",
+          "competencies": [
+            "c3.cul.monstres.percevoir-humanite",
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-rencontre",
+            "from": 6
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Elle a peur du marchand.",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Elle ne veut plus qu’il revienne.",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "Elle peut se montrer généreuse.",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle offre « tout ce qu’il te plaira » : c’est un geste généreux. Elle vient de lui faire jurer de revenir, et c’est lui qui tremble devant elle."
+        }
+      ]
+    },
+    {
+      "id": "le-souper",
+      "title": "Un monstre humain ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "situer-souper",
+          "type": "prose",
+          "text": "La Belle a pris la place de son père au château. Le premier soir qu’elle y passe seule, la Bête vient la voir à table."
+        },
+        {
+          "id": "texte-souper",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le souper",
+          "author": "Mme Leprince de Beaumont",
+          "work": "La Belle et la Bête",
+          "date": "1756",
+          "edition": "Texte de l’édition G. Gérard, Le Cabinet des Fées, New York, Appleton, 1859. Ponctuation et découpage en paragraphes adaptés.",
+          "passages": [
+            {
+              "text": "Le soir, comme elle allait se mettre à table, elle entendit le bruit que faisait la Bête, et ne put s’empêcher de frémir."
+            },
+            {
+              "text": "La Belle, lui dit ce monstre, voulez-vous bien que je vous voie souper ?"
+            },
+            {
+              "text": "Vous êtes le maître, répondit la Belle en tremblant."
+            },
+            {
+              "text": "Non, répondit la Bête, il n’y a ici de maîtresse que vous. Vous n’avez qu’à me dire de m’en aller, si je vous ennuie ; je sortirai tout de suite. Dites-moi, n’est-ce pas que vous me trouvez bien laid ?"
+            },
+            {
+              "text": "Cela est vrai, dit la Belle, car je ne sais pas mentir, mais je crois que vous êtes fort bon."
+            },
+            {
+              "text": "Vous avez raison, dit le monstre ; mais, outre que je suis laid, je n’ai point d’esprit : je sais bien que je ne suis qu’une Bête."
+            },
+            {
+              "text": "On n’est pas Bête, reprit la Belle, quand on croit n’avoir point d’esprit : un sot n’a jamais su cela."
+            },
+            {
+              "text": "Mangez donc, la Belle, lui dit le monstre, et tâchez de ne vous point ennuyer dans votre maison ; car tout ceci est à vous ; et j’aurais du chagrin si vous n’étiez pas contente."
+            },
+            {
+              "text": "Vous avez bien de la bonté, dit la Belle. Je vous avoue que je suis bien contente de votre cœur ; quand j’y pense, vous ne me paraissez plus si laid."
+            },
+            {
+              "text": "Oh ! dame, oui, répondit la Bête, j’ai le cœur bon ; mais je suis un monstre."
+            },
+            {
+              "text": "Il y a bien des hommes qui sont plus monstres que vous, dit la Belle ; et je vous aime mieux avec votre figure que ceux qui avec la figure d’hommes cachent un cœur faux, corrompu, ingrat."
+            },
+            {
+              "text": "Si j’avais de l’esprit, reprit la Bête, je vous ferais un grand compliment pour vous remercier ; mais je suis un stupide, et tout ce que je puis vous dire, c’est que je vous suis bien obligé."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "frémir",
+              "definition": "trembler de peur."
+            },
+            {
+              "term": "esprit",
+              "definition": "ici, l’intelligence, l’art de bien parler."
+            },
+            {
+              "term": "sot",
+              "definition": "une personne peu intelligente."
+            },
+            {
+              "term": "chagrin",
+              "definition": "de la tristesse."
+            },
+            {
+              "term": "figure",
+              "definition": "ici, l’apparence, l’aspect."
+            },
+            {
+              "term": "corrompu",
+              "definition": "devenu mauvais, malhonnête."
+            },
+            {
+              "term": "stupide",
+              "definition": "ici, quelqu’un qui manque d’esprit."
+            },
+            {
+              "term": "obligé",
+              "definition": "reconnaissant : la Bête dit merci."
+            }
+          ]
+        },
+        {
+          "id": "tip-humanite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Chercher la part d’humanité",
+          "text": "Regarde ce que le monstre **dit**, ce qu’il **fait** et ce qu’il **ressent**. S’il demande la permission, s’il a du chagrin ou s’il remercie, il ressemble à un être humain."
+        },
+        {
+          "id": "ex-maitresse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au paragraphe 4, la Bête dit : « il n’y a ici de maîtresse que vous ». Que veut-elle dire ?",
+          "competencies": [
+            "c3.cul.monstres.percevoir-humanite",
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper",
+            "from": 4
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "C’est la Belle qui décide.",
+              "correct": true
+            },
+            {
+              "id": "choix-2",
+              "text": "La Belle doit lui obéir.",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "Une autre femme commande au château.",
+              "correct": false
+            }
+          ],
+          "explanation": "La suite l’explique : « Vous n’avez qu’à me dire de m’en aller ». La Bête est prête à obéir à la Belle."
+        },
+        {
+          "id": "ex-qualite",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui nomme la qualité que la Belle trouve à la Bête.",
+          "competencies": [
+            "c3.cul.monstres.percevoir-humanite",
+            "c3.lec.comprendre.justifier-reponse"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper",
+            "from": 5
+          },
+          "passage": "Cela est vrai, dit la Belle, car je ne sais pas mentir, mais je crois que vous êtes fort bon.",
+          "expected": [
+            19
+          ],
+          "explanation": "« vous êtes fort bon » : la Belle reconnaît la bonté de la Bête. « Vrai » ne décrit pas la Bête : la Belle dit seulement qu’elle est d’accord."
+        },
+        {
+          "id": "ex-dehors-dedans",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le portrait de la Bête d’après ce dialogue.",
+          "competencies": [
+            "c3.cul.monstres.percevoir-humanite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper",
+            "from": 5,
+            "to": 10
+          },
+          "template": "Son apparence est {}, mais son cœur est {}.",
+          "bank": [
+            "bon",
+            "laide",
+            "belle",
+            "faux"
+          ],
+          "expected": [
+            "laide",
+            "bon"
+          ],
+          "caseSensitive": false,
+          "explanation": "Son apparence est laide, mais elle a « le cœur bon ». Le conte oppose ce qu’on voit et ce qu’on est."
+        },
+        {
+          "id": "ex-regard-change",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle citation montre que le regard de la Belle sur la Bête change ?",
+          "competencies": [
+            "c3.lec.comprendre.justifier-reponse",
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper"
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "« répondit la Belle en tremblant »",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "« je ne sais pas mentir »",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "« quand j’y pense, vous ne me paraissez plus si laid »",
+              "correct": true
+            }
+          ],
+          "explanation": "« Ne… plus » marque un changement : elle le trouvait laid, elle le trouve moins laid. « En tremblant » montre sa peur du début."
+        }
+      ]
+    },
+    {
+      "id": "la-lecon-du-conte",
+      "title": "La leçon du conte",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "situer-fin",
+          "type": "prose",
+          "text": "La Belle a retrouvé la Bête mourante de chagrin. Elle vient de lui promettre de l’épouser."
+        },
+        {
+          "id": "texte-fin",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La fin du conte",
+          "author": "Mme Leprince de Beaumont",
+          "work": "La Belle et la Bête",
+          "date": "1756",
+          "edition": "Texte de l’édition G. Gérard, Le Cabinet des Fées, New York, Appleton, 1859. Ponctuation et découpage en paragraphes adaptés.",
+          "passages": [
+            {
+              "text": "À peine la Belle eut-elle prononcé ces paroles, qu’elle vit le château brillant de lumière : les feux d’artifice, la musique, tout lui annonçait une fête ; mais toutes ces beautés n’arrêtèrent point sa vue : elle se retourna vers sa chère Bête, dont le danger la faisait frémir."
+            },
+            {
+              "text": "Quelle fut sa surprise ! la Bête avait disparu, et elle ne vit plus à ses pieds qu’un prince plus beau que l’Amour, qui la remerciait d’avoir fini son enchantement."
+            },
+            {
+              "text": "Quoique ce prince méritât toute son attention, elle ne put s’empêcher de lui demander où était la Bête."
+            },
+            {
+              "text": "Vous la voyez à vos pieds, lui dit le prince. Une méchante fée m’avait condamné à rester sous cette figure jusqu’à ce qu’une belle fille consentît à m’épouser, et elle m’avait défendu de faire paraître mon esprit."
+            },
+            {
+              "text": "[…] Belle, lui dit cette dame, qui était une grande fée, venez recevoir la récompense de votre bon choix ; vous avez préféré la vertu à la beauté et à l’esprit, vous méritez de trouver toutes ces qualités réunies en une même personne."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "l’Amour",
+              "definition": "le dieu de l’amour dans l’Antiquité, représenté très beau."
+            },
+            {
+              "term": "enchantement",
+              "definition": "un sort magique."
+            },
+            {
+              "term": "consentît",
+              "definition": "acceptât."
+            },
+            {
+              "term": "vertu",
+              "definition": "ici, les qualités morales : la bonté, l’honnêteté."
+            }
+          ]
+        },
+        {
+          "id": "def-visee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Visée éducative",
+          "text": "Beaucoup de contes veulent **apprendre quelque chose** au lecteur. Pour trouver cette leçon, demande-toi qui est récompensé à la fin, et pourquoi."
+        },
+        {
+          "id": "ex-qui-est-prince",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe de mots désigne le même personnage que « la Bête » ?",
+          "competencies": [
+            "c3.lec.comprendre.suivre-reprises",
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-fin",
+            "from": 2,
+            "to": 4
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "« Une méchante fée »",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "« un prince plus beau que l’Amour »",
+              "correct": true
+            },
+            {
+              "id": "choix-3",
+              "text": "« une belle fille »",
+              "correct": false
+            }
+          ],
+          "explanation": "Quand la Belle demande où est la Bête, le prince répond : « Vous la voyez à vos pieds ». La Bête et le prince sont un seul personnage."
+        },
+        {
+          "id": "ex-vertu",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui nomme ce que la Belle a préféré.",
+          "competencies": [
+            "c3.cul.monstres.degager-visee",
+            "c3.lec.comprendre.justifier-reponse"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-fin",
+            "from": 5
+          },
+          "passage": "Belle, lui dit cette dame, qui était une grande fée, venez recevoir la récompense de votre bon choix ; vous avez préféré la vertu à la beauté et à l’esprit, vous méritez de trouver toutes ces qualités réunies en une même personne.",
+          "expected": [
+            22
+          ],
+          "explanation": "« vous avez préféré la vertu à la beauté et à l’esprit » : elle a choisi la vertu, plutôt que la beauté et l’esprit."
+        },
+        {
+          "id": "ex-lecon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle leçon ce conte donne-t-il au lecteur ?",
+          "competencies": [
+            "c3.cul.monstres.degager-visee"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-fin",
+            "from": 5
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Il ne faut pas juger quelqu’un sur son apparence.",
+              "correct": true
+            },
+            {
+              "id": "choix-2",
+              "text": "La beauté est toujours récompensée.",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "Il faut se méfier des inconnus.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Belle est récompensée parce qu’elle a vu la bonté derrière la laideur. La fée le dit : elle a préféré la vertu à la beauté."
+        }
+      ]
+    },
+    {
+      "id": "exercices-monstres",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-sifflement",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Dans cette phrase du conte, touche l’adjectif qui montre que la Bête fait peur.",
+          "competencies": [
+            "c3.cul.monstres.caracteriser",
+            "c3.lec.comprendre.justifier-reponse"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "passage": "Dans le moment, ce pauvre monstre voulut soupirer, et il fit un sifflement si épouvantable, que tout le palais en retentit.",
+          "expected": [
+            14
+          ],
+          "explanation": "Le sifflement est « épouvantable » : il cause de l’épouvante. « Pauvre » montre au contraire de la pitié pour le monstre."
+        },
+        {
+          "id": "ex-vrais-monstres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la Belle, au paragraphe 11, qui est plus monstrueux que la Bête ?",
+          "competencies": [
+            "c3.cul.monstres.degager-visee",
+            "c3.lec.comprendre.inferer-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper",
+            "from": 11
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Des hommes très laids",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Des hommes qui cachent un cœur mauvais",
+              "correct": true
+            },
+            {
+              "id": "choix-3",
+              "text": "Des animaux sauvages",
+              "correct": false
+            }
+          ],
+          "explanation": "La Belle parle de ceux qui, « avec la figure d’hommes », ont « un cœur faux, corrompu, ingrat ». Pour elle, c’est le cœur qui fait le monstre."
+        },
+        {
+          "id": "ex-quasimodo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans Notre-Dame de Paris, de Victor Hugo, la foule rejette Quasimodo à cause de son apparence. Il sauve pourtant Esmeralda. Quel est son point commun avec la Bête ?",
+          "competencies": [
+            "c3.lec.oeuvre.relier-references",
+            "c3.cul.monstres.percevoir-humanite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Il est changé en prince à la fin.",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Il vit seul dans un château enchanté.",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "Son apparence effraie, mais il est capable de bonté.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les deux personnages font peur à voir et se montrent bons. Quasimodo vit dans une cathédrale, et aucune magie ne le transforme."
+        },
+        {
+          "id": "ex-souffrance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu affirmes que la Bête souffre d’être un monstre. Quelle citation le prouve le mieux ?",
+          "competencies": [
+            "c3.lec.comprendre.justifier-reponse",
+            "c3.cul.monstres.percevoir-humanite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-souper",
+            "from": 8,
+            "to": 10
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "« j’ai le cœur bon ; mais je suis un monstre »",
+              "correct": true
+            },
+            {
+              "id": "choix-2",
+              "text": "« Mangez donc, la Belle »",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "« tout ceci est à vous »",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec « mais », la Bête oppose son cœur à ce qu’elle est aux yeux des autres. Les deux autres citations montrent sa politesse et sa générosité."
+        },
+        {
+          "id": "ex-role-fee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la fée récompense-t-elle la Belle à la fin du conte ?",
+          "competencies": [
+            "c3.cul.monstres.degager-visee"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "about": {
+            "extract": "texte-fin",
+            "from": 5
+          },
+          "multiple": false,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "Parce que la Belle est la plus jolie",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "Parce que la Belle a vaincu un monstre",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "Pour montrer au lecteur que la Belle a fait le bon choix",
+              "correct": true
+            }
+          ],
+          "explanation": "La fée parle de « la récompense de votre bon choix ». Dans un conte, récompenser un personnage, c’est montrer sa conduite en exemple."
+        },
+        {
+          "id": "ex-portrait",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Invente un monstre qui fait peur à voir, mais qui a une qualité humaine. Décris-le en cinq à huit phrases.",
+          "competencies": [
+            "c3.cul.monstres.caracteriser",
+            "c3.cul.monstres.percevoir-humanite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "solution": "Relis ton texte et vérifie chaque point. 1. On imagine le corps du monstre : sa taille, ses yeux, sa peau, sa voix. 2. Au moins deux adjectifs montrent qu’il fait peur. 3. Un geste ou une parole révèle sa qualité, sans que tu aies besoin de la nommer. 4. Tu le désignes de plusieurs façons : le monstre, la créature, ce géant."
+        }
+      ]
+    }
+  ]
+}
