@@ -17,6 +17,8 @@ describe('subject identity', () => {
   it('reads the subject of a catalogue chapter, never of a teacher course', () => {
     expect(subjectOfPath('/6e/francais/monstres')).toBe('francais')
     expect(subjectOfPath('/cours/1234')).toBeUndefined()
+    expect(subjectOfPath('/6e/francais/monstres/imprimer')).toBeUndefined()
+    expect(subjectOfPath('/prof/6e/francais/monstres')).toBeUndefined()
   })
 
   it('resolves both kinds of source without guessing from a title', () => {
