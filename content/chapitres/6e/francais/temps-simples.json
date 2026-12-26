@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "temps-simples",
+  "title": "Les temps simples : marques et valeurs",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître le présent, l’imparfait, le futur et le passé simple ;",
+            "écrire les verbes comme *appeler*, *manger* ou *lancer* ;",
+            "dire pourquoi un auteur choisit un temps."
+          ]
+        },
+        {
+          "id": "rappel-verbe",
+          "type": "prose",
+          "text": "Un verbe conjugué a deux parties : le **radical**, qui porte le sens, et la **terminaison**, qui indique la personne et le temps. Dans « nous chant**ons** », *chant-* est le radical et *-ons* la terminaison."
+        },
+        {
+          "id": "ex-rappel-terminaison",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la terminaison de « vous regardez » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "-ez",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "regard-",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "vous",
+              "correct": false
+            }
+          ],
+          "explanation": "On garde le radical *regard-* et on ajoute **-ez** pour « vous »."
+        },
+        {
+          "id": "ex-rappel-epoque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Demain, Nina visitera le phare. » Quand l’action a-t-elle lieu ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle est déjà finie.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle a lieu en ce moment.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle n’a pas encore eu lieu.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Demain » et « visitera » placent l’action dans l’avenir."
+        }
+      ]
+    },
+    {
+      "id": "reconnaitre-les-temps",
+      "title": "Reconnaître quatre temps",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Nina passe l’été près d’un phare. Lis ces quatre phrases : seule la terminaison du verbe change, et l’époque change avec elle."
+        },
+        {
+          "id": "table-observer",
+          "type": "table",
+          "headers": ["La phrase", "Le temps"],
+          "rows": [
+            ["Le phare **brille**.", "présent"],
+            ["Le phare **brillait**.", "imparfait"],
+            ["Le phare **brillera**.", "futur"],
+            ["Le phare **brilla**.", "passé simple"]
+          ]
+        },
+        {
+          "id": "table-marques",
+          "type": "table",
+          "headers": ["Personne", "Imparfait", "Futur"],
+          "rows": [
+            ["je", "-ais", "-rai"],
+            ["tu", "-ais", "-ras"],
+            ["il, elle, on", "-ait", "-ra"],
+            ["nous", "-ions", "-rons"],
+            ["vous", "-iez", "-rez"],
+            ["ils, elles", "-aient", "-ront"]
+          ]
+        },
+        {
+          "id": "def-marques",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux temps faciles à reconnaître",
+          "text": "À l’**imparfait** et au **futur**, les terminaisons sont les mêmes pour **tous** les verbes. Au futur, on entend toujours un **r** juste avant la fin : « je fini**rai** », « nous se**rons** »."
+        },
+        {
+          "id": "table-present-passe",
+          "type": "table",
+          "headers": ["Verbes", "Présent", "Passé simple (3e personne)"],
+          "rows": [
+            [
+              "en -er : *marcher*",
+              "il march**e**, ils march**ent**",
+              "il march**a**, ils march**èrent**"
+            ],
+            ["comme *finir*", "il fini**t**, ils fini**ssent**", "il fini**t**, ils fini**rent**"],
+            ["*prendre*", "il pren**d**, ils prenn**ent**", "il pri**t**, ils pri**rent**"],
+            ["*être*", "il est, ils sont", "il fut, ils furent"],
+            ["*avoir*", "il a, ils ont", "il eut, ils eurent"]
+          ]
+        },
+        {
+          "id": "ex-temps-imparfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quel temps est « nous écoutions les vagues » ?",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Au présent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Au futur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À l’imparfait",
+              "correct": true
+            }
+          ],
+          "explanation": "La terminaison **-ions** est celle de l’imparfait. Au présent, on écrirait « nous écoutons »."
+        },
+        {
+          "id": "ex-nommer-temps",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne le temps de chaque verbe.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« ils ramèrent » : {}. « ils ramaient » : {}. « ils rameront » : {}.",
+          "bank": ["futur", "présent", "passé simple", "imparfait"],
+          "expected": ["passé simple", "imparfait", "futur"],
+          "explanation": "**-èrent** est la marque du passé simple des verbes en -er, **-aient** celle de l’imparfait, **-ront** celle du futur."
+        },
+        {
+          "id": "ex-conjuguer-imparfait",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’imparfait.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Chaque soir, les pêcheurs (rentrer) {} au port et Nina (attendre) {} sur le quai.",
+          "expected": [["rentraient"], ["attendait"]],
+          "explanation": "« les pêcheurs » : **-aient**. « Nina » : **-ait**. On n’entend pas la différence, il faut donc chercher le sujet."
+        },
+        {
+          "id": "ex-conjuguer-futur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au futur.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Demain, tu (grimper) {} en haut du phare et nous (être) {} fiers de toi.",
+          "expected": [["grimperas"], ["serons"]],
+          "explanation": "« tu grimpe**ras** », avec un -s. Le verbe *être* change de radical au futur : « nous **se**rons »."
+        },
+        {
+          "id": "piege-futur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le *e* qu’on n’entend pas",
+          "text": "Le futur des verbes en -er garde le *e* de l’infinitif : « il cri**e**ra », « nous jou**e**rons ». Pense à l’infinitif *crier*, puis ajoute la terminaison."
+        },
+        {
+          "id": "ex-passe-simple",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au passé simple.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Soudain, une vague (frapper) {} la barque et les rames (tomber) {}.",
+          "expected": [["frappa"], ["tombèrent"]],
+          "explanation": "Verbes en -er : « une vague » → **-a**, « les rames » → **-èrent**."
+        }
+      ]
+    },
+    {
+      "id": "le-radical-change",
+      "title": "Quand le radical change",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "intro-radical",
+          "type": "prose",
+          "text": "Certains verbes en -er ont des terminaisons régulières, mais leur **radical** s’écrit de deux façons. Lis à voix haute : « nous app**e**lons », « j’app**e**lle ». Entends-tu la différence ?"
+        },
+        {
+          "id": "table-radicaux",
+          "type": "table",
+          "headers": ["Verbe", "Ce qui change", "Exemples"],
+          "rows": [
+            ["*lancer*", "*ç* devant a et o", "nous lan**ç**ons, il lan**ç**ait"],
+            ["*manger*", "*ge* devant a et o", "nous man**ge**ons, il man**ge**ait"],
+            [
+              "*appeler*, *jeter*",
+              "la consonne double devant un e muet",
+              "j’appe**ll**e, elle je**tt**era"
+            ],
+            ["*acheter*, *peser*", "*è* devant un e muet", "j’ach**è**te, il p**è**sera"],
+            [
+              "*nettoyer*, *appuyer*",
+              "*y* devient *i* devant un e muet",
+              "je netto**i**e, tu appu**i**es"
+            ]
+          ]
+        },
+        {
+          "id": "tip-son",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Écoute le son",
+          "text": "Le *ç* et le *ge* gardent le même son que l’infinitif. Sans cédille, « lan**c**ons » se lirait comme *flacon* ; sans *e*, « man**g**ons » se lirait comme *wagon*."
+        },
+        {
+          "id": "ex-cedille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.gra.conjugaison.varier-radical"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous avancons vers la falaise.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Nous avançons vers la falaise.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Nous avanceons vers la falaise.",
+              "correct": false
+            }
+          ],
+          "explanation": "Devant *o*, il faut une cédille pour garder le son [s] d’*avancer*."
+        },
+        {
+          "id": "ex-manger",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le verbe *plonger* au temps demandé.",
+          "competencies": ["c3.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Au présent : nous {}.\nÀ l’imparfait : elle {}.",
+          "expected": [["plongeons"], ["plongeait"]],
+          "explanation": "Devant *o* et *a*, on garde le *e* : « nous plon**ge**ons », « elle plon**ge**ait »."
+        },
+        {
+          "id": "ex-appeler",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au présent.",
+          "competencies": ["c3.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le pêcheur (jeter) {} l’ancre et nous (appeler) {} les autres.",
+          "expected": [["jette"], ["appelons"]],
+          "explanation": "Le *e* final de « je**tt**e » est muet : la consonne double. Dans « appe**l**ons », la terminaison s’entend : une seule consonne."
+        },
+        {
+          "id": "ex-acheter",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au présent.",
+          "competencies": ["c3.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nina (acheter) {} une lampe et (essuyer) {} la vitre.",
+          "expected": [["achète"], ["essuie"]],
+          "explanation": "Devant un *e* muet, *acheter* prend un accent grave, et le *y* d’*essuyer* devient *i*."
+        }
+      ]
+    },
+    {
+      "id": "choisir-un-temps",
+      "title": "Pourquoi ce temps ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "recit",
+          "type": "prose",
+          "text": "Lis ce début de récit : « La mer **était** calme et des mouettes **dormaient** sur le toit du phare. Soudain, la lampe **s’éteignit**. Nina **saisit** sa lanterne et **grimpa** l’escalier. »"
+        },
+        {
+          "id": "def-recit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Dans un récit au passé",
+          "text": "L’**imparfait** plante le décor ou raconte une habitude : « La mer **était** calme ». Le **passé simple** fait avancer l’histoire : « la lampe **s’éteignit** »."
+        },
+        {
+          "id": "table-present",
+          "type": "table",
+          "headers": ["Le présent peut dire…", "Exemple"],
+          "rows": [
+            ["ce qui se passe en ce moment", "Regarde, un bateau **arrive** !"],
+            ["une habitude", "Tous les matins, Yann **relève** ses filets."],
+            ["ce qui est toujours vrai", "La Lune **tourne** autour de la Terre."]
+          ]
+        },
+        {
+          "id": "ex-valeur-imparfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Une brume épaisse **couvrait** le port. » Pourquoi l’imparfait ?",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-valeurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour décrire le décor.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Pour raconter une action soudaine.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Pour annoncer la suite de l’histoire.",
+              "correct": false
+            }
+          ],
+          "explanation": "La phrase dit comment était le port. L’histoire n’avance pas : c’est une description."
+        },
+        {
+          "id": "ex-valeur-present",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Que dit le présent dans chaque phrase ?",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« L’eau de mer est salée. » : {}. « Chut, le bébé dort ! » : {}.",
+          "bank": ["une habitude", "ce qui se passe en ce moment", "ce qui est toujours vrai"],
+          "expected": ["ce qui est toujours vrai", "ce qui se passe en ce moment"],
+          "explanation": "L’eau de mer est salée hier, aujourd’hui et demain. Le bébé, lui, dort au moment où l’on parle."
+        },
+        {
+          "id": "ex-imparfait-ou-ps",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec l’imparfait ou le passé simple.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-valeurs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "template": "Comme chaque nuit, le vieux gardien (somnoler) {} dans son fauteuil. Tout à coup, une sirène (hurler) {}.",
+          "expected": [["somnolait"], ["hurla"]],
+          "explanation": "« Comme chaque nuit » annonce une habitude : imparfait. « Tout à coup » annonce une action qui fait avancer l’histoire : passé simple."
+        }
+      ]
+    },
+    {
+      "id": "exercices-temps",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-intrus-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel verbe **n’est pas** au futur ?",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous partirons",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "elles auront",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "tu montrais",
+              "correct": true
+            }
+          ],
+          "explanation": "« tu montrais » est à l’imparfait : le *r* appartient au radical *montr-*. Au futur, on dirait « tu montreras »."
+        },
+        {
+          "id": "ex-transposer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase à l’imparfait.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les touristes admirent le phare et prennent des photos.",
+          "expected": ["Les touristes admiraient le phare et prenaient des photos."],
+          "explanation": "Même terminaison pour les deux verbes : admir**aient**, pren**aient**."
+        },
+        {
+          "id": "ex-futur-irregulier",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes au futur.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-marques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je (faire) {} un dessin du phare et vous (venir) {} le voir.",
+          "expected": [["ferai"], ["viendrez"]],
+          "explanation": "Le radical change, mais pas les terminaisons : « je fe**rai** », « vous viend**rez** »."
+        },
+        {
+          "id": "ex-radical-mixte",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les verbes à l’imparfait.",
+          "competencies": ["c3.gra.conjugaison.varier-radical"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le vent (forcer) {} et les vagues (ravager) {} la digue.",
+          "expected": [["forçait"], ["ravageaient"]],
+          "explanation": "Devant *a*, il faut une cédille à « for**ç**ait » et un *e* à « rava**ge**aient » pour garder le son de l’infinitif."
+        },
+        {
+          "id": "ex-action-principale",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes qui font avancer l’histoire.",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Il pleuvait. Nina ouvrit la trappe et alluma sa lanterne, car il faisait noir.",
+          "expected": [3, 7],
+          "explanation": "« ouvrit » et « alluma » sont au passé simple : ce sont les actions qui se suivent. « pleuvait » et « faisait » sont à l’imparfait : ils décrivent le décor."
+        },
+        {
+          "id": "ex-present-verite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le présent dit-il quelque chose qui est toujours vrai ?",
+          "competencies": ["c3.gra.conjugaison.reconnaitre-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nina cherche ses bottes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une araignée a huit pattes.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le dimanche, nous pêchons.",
+              "correct": false
+            }
+          ],
+          "explanation": "Toutes les araignées ont huit pattes, à toutes les époques. La première phrase dit ce qui se passe maintenant, la troisième une habitude."
+        }
+      ]
+    }
+  ]
+}
