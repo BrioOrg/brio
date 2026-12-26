@@ -16,6 +16,7 @@ import {
   type NatureDevoir,
 } from '@brio/api-client'
 
+import { CORRIGES_AUTOMATIQUEMENT } from '@/components/blocs/block-renderer'
 import { ProfHead } from '@/components/prof/prof-head'
 import { apiBaseUrl } from '@/lib/api-base-url'
 import { aujourdhuiParis, finDeJourParis } from '@/lib/echeance'
@@ -81,7 +82,13 @@ function lireCours(content: unknown): { exercices: Element[]; sections: Element[
       })
     }
     for (const bloc of section.blocks ?? []) {
-      if (bloc.type === 'exercise' && typeof bloc.exerciceId === 'string') {
+      // Only what Brio corrects: a paper or writing exercise is never submitted, so a homework
+      // that counts one could not be finished (DerivationRendu).
+      if (
+        bloc.type === 'exercise' &&
+        typeof bloc.exerciceId === 'string' &&
+        CORRIGES_AUTOMATIQUEMENT.has(String(bloc.exerciseType))
+      ) {
         exercices.push({ id: bloc.exerciceId, libelle: texte(bloc) })
       }
     }

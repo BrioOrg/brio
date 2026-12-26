@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
-import { MODELE_DEFAUT, MODELES, contenuModele, type ModeleId } from '@/lib/cours-modeles'
+import {
+  MODELE_DEFAUT,
+  MODELES,
+  contenuModele,
+  modelesDeMatiere,
+  type ModeleId,
+} from '@/lib/cours-modeles'
 import type { Bloc, Section } from '@/lib/cours-editeur'
 
 function blocs(section: Section): Bloc[] {
@@ -68,6 +74,38 @@ describe('cours-modeles — le squelette généré', () => {
           if (b.type === 'exercise') expect(b.prompt ?? '').toBe('')
           if (b.type === 'prose') expect(b.text ?? '').toBe('')
         }
+      }
+    }
+  })
+})
+
+describe('cours-modeles — le français', () => {
+  const FRANCAIS: ModeleId[] = ['langue', 'texte', 'ecriture', 'serie-francais']
+
+  it('propose ses propres modèles en français, et les autres matières gardent les leurs', () => {
+    expect(modelesDeMatiere('francais').map((m) => m.id)).toEqual([...FRANCAIS, 'page-blanche'])
+    expect(modelesDeMatiere('mathematiques')).toBe(MODELES)
+    expect(modelesDeMatiere('')).toBe(MODELES)
+  })
+
+  it.each([
+    ['langue', ['Observer', 'La règle', 'S’entraîner']],
+    ['texte', ['Lire le texte', 'Comprendre', 'Analyser', 'Écrire']],
+    ['ecriture', ['Observer un modèle', 'La méthode', 'À toi d’écrire']],
+  ] as const)('« %s » pose ses parties dans l’ordre', (id, titres) => {
+    const { sections } = contenuModele(id)!
+    expect(sections.map((s) => s.title)).toEqual(titres)
+    expect(sections.at(-1)!.kind).toBe('exercises')
+    expect(sections.at(-1)!.blocks.some((b) => b.exerciseType === 'writing')).toBe(true)
+  })
+
+  it('n’utilise aucun outil de mathématiques et n’invente aucun contenu', () => {
+    for (const id of FRANCAIS) {
+      const blocs = contenuModele(id)!.sections.flatMap((s) => s.blocks)
+      expect(blocs.some((b) => b.exerciseType === 'numeric' || b.type === 'formula')).toBe(false)
+      for (const b of blocs) {
+        for (const champ of ['prompt', 'text', 'template', 'source', 'passage', 'solution'])
+          expect(b[champ] ?? '').toBe('')
       }
     }
   })
