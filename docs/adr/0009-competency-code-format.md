@@ -34,6 +34,8 @@ e.g. c4.geo.pythagore.calculer
   domains: `num` (nombres et calculs), `geo` (espace et géométrie), `gm`
   (grandeurs et mesures), `ogd` (organisation et gestion de données, fonctions),
   `algo` (algorithmique et programmation).
+  French (#518): `lec` (lecture), `cul` (culture littéraire et artistique), `ecr`
+  (écriture), `voc` (vocabulaire), `gra` (grammaire et orthographe).
 - **Segment 3 — theme**: an editorial grouping inside the domain
   (e.g. `pythagore`, `fractions`, `proportionnalite`).
 - **Segment 4 — capacite**: the observable capability, verb-first
@@ -60,7 +62,8 @@ the format `cycle{N}-{YYYY}` (e.g. `cycle3-2025`, `cycle4-2020`) identifying
 the official programme text that grounds it. Invariant enforced by
 `check-competencies.mjs`: for any given niveau, all non-deprecated entries must
 share the same `programme` value. This makes it impossible to accidentally author
-content mixing two programme generations for the same level.
+content mixing two programme generations for the same level. The invariant holds per
+subject (#518): French and maths may change programme in different years.
 
 **Deprecation mechanism** — three optional fields handle the lifecycle of a code
 when the official programme changes:
