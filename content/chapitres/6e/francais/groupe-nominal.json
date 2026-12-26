@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "groupe-nominal",
+  "title": "Le groupe nominal et ses accords",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver un groupe nominal entier dans une phrase ;",
+            "distinguer l’épithète et le complément du nom ;",
+            "accorder tous les mots du groupe."
+          ]
+        },
+        {
+          "id": "rappel",
+          "type": "prose",
+          "text": "Un **nom** nomme un être, une chose ou une idée. Un **déterminant** se place devant lui : **une** forêt, **ces** arbres."
+        },
+        {
+          "id": "ex-rappel-determinants",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux déterminants.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Un renard traverse la clairière.",
+          "expected": [0, 3],
+          "explanation": "« Un » est devant le nom « renard », « la » devant le nom « clairière »."
+        },
+        {
+          "id": "ex-rappel-genre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe est au féminin pluriel ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des sentiers",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une feuille",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des racines",
+              "correct": true
+            }
+          ],
+          "explanation": "On dit « **une** racine » : le nom est féminin, et « des » marque le pluriel. « sentier » est masculin, et « une feuille » est au singulier."
+        }
+      ]
+    },
+    {
+      "id": "reperer-le-groupe",
+      "title": "Repérer le groupe nominal",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Lis ces deux phrases. Laquelle te permet le mieux d’imaginer la forêt ? Quels mots ont été ajoutés autour du nom ?"
+        },
+        {
+          "id": "phrase-courte",
+          "type": "sentence",
+          "text": "[Le renard] [traverse] [la forêt].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "Deux groupes nominaux très courts : un déterminant et un nom."
+        },
+        {
+          "id": "phrase-longue",
+          "type": "sentence",
+          "text": "[Le petit renard roux] [traverse] [la forêt de sapins].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "Les groupes ont grandi, mais la phrase est construite de la même façon."
+        },
+        {
+          "id": "def-gn",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le groupe nominal",
+          "text": "Un groupe nominal est un groupe de mots organisé autour d’un **nom**, qu’on appelle le **nom noyau**. Il contient le plus souvent un déterminant, et parfois d’autres mots qui précisent le nom."
+        },
+        {
+          "id": "tip-remplacer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Où s’arrête le groupe ?",
+          "text": "Remplace-le **en entier** par un pronom. « La forêt de sapins est sombre » → « **Elle** est sombre ». Si des mots restent en trop, tu n’as pas pris tout le groupe."
+        },
+        {
+          "id": "ex-gn-entier",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe nominal sujet.",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Une vieille chouette grise surveille le sentier.",
+          "expected": [0, 1, 2, 3],
+          "explanation": "« **Elle** surveille le sentier » : le pronom remplace les quatre mots."
+        },
+        {
+          "id": "ex-gn-limite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le chemin de la rivière descend vers le village. » Quel est le groupe nominal sujet ?",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le chemin",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le chemin de la rivière",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la rivière",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Il** descend vers le village » : « il » remplace « Le chemin de la rivière ». Si on ne prend que « Le chemin », « de la rivière » reste en trop."
+        },
+        {
+          "id": "ex-noyaux",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux noms noyaux des groupes nominaux de cette phrase.",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Les hautes branches cachent un nid minuscule.",
+          "expected": [2, 5],
+          "explanation": "Autour de « branches » : « Les hautes branches ». Autour de « nid » : « un nid minuscule ». « hautes » et « minuscule » sont des adjectifs."
+        },
+        {
+          "id": "ex-gn-fonctions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « le vieux chêne » est-il COD ?",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le vieux chêne perd ses feuilles.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un écureuil dort dans le vieux chêne.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La foudre frappe le vieux chêne.",
+              "correct": true
+            }
+          ],
+          "explanation": "« La foudre **le** frappe » : le groupe complète directement le verbe. C’est le même groupe nominal partout, mais il est sujet dans la première phrase, et il dit où dans la deuxième."
+        }
+      ]
+    },
+    {
+      "id": "deux-expansions",
+      "title": "Épithète ou complément du nom ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-expansions",
+          "type": "prose",
+          "text": "Les mots qui enrichissent le nom s’appellent des **expansions**. En voici deux."
+        },
+        {
+          "id": "table-expansions",
+          "type": "table",
+          "headers": ["Expansion", "Épithète", "Complément du nom"],
+          "rows": [
+            ["Ce que c’est", "Un adjectif", "Le plus souvent, un nom ou un groupe nominal"],
+            ["Sa place", "Juste avant ou juste après le nom", "Après le nom"],
+            ["Ce qui le relie au nom", "Rien", "Une préposition : *de*, *à*, *en*, *sans*…"],
+            ["Exemple", "un sentier **étroit**", "un sentier **de montagne**"]
+          ]
+        },
+        {
+          "id": "note-prepositions",
+          "type": "callout",
+          "variant": "note",
+          "title": "Les prépositions qui se cachent",
+          "text": "Dans « le cri **du** hibou », *du* veut dire *de le*. Dans « le bord **des** étangs », *des* veut dire *de les*. Ce sont bien des compléments du nom."
+        },
+        {
+          "id": "ex-quelle-expansion",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel groupe y a-t-il un complément du nom ?",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une cabane en bois",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une minuscule cabane",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une cabane abandonnée",
+              "correct": false
+            }
+          ],
+          "explanation": "« en bois » est relié à « cabane » par la préposition *en*. « minuscule » et « abandonnée » sont des adjectifs épithètes : rien ne les relie au nom."
+        },
+        {
+          "id": "ex-nommer-expansions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque expansion du groupe « un épais tapis de feuilles ».",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« épais » est {}. « de feuilles » est {}.",
+          "bank": ["complément du nom", "épithète", "attribut du sujet"],
+          "expected": ["épithète", "complément du nom"],
+          "explanation": "« épais » est un adjectif placé juste avant le nom « tapis ». « de feuilles » complète « tapis » grâce à la préposition *de*. Il n’y a pas de verbe d’état : ce n’est pas un attribut."
+        },
+        {
+          "id": "ex-trouver-epithetes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux adjectifs épithètes.",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Des champignons rouges poussent au pied du grand hêtre.",
+          "expected": [2, 7],
+          "explanation": "« rouges » précise « champignons », « grand » précise « hêtre ». Aucune préposition ne les relie à leur nom."
+        },
+        {
+          "id": "piege-attribut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Épithète ou attribut ?",
+          "text": "« Le sentier **étroit** monte » : l’adjectif est dans le groupe nominal, c’est une épithète. « Le sentier **est étroit** » : le verbe *être* sépare l’adjectif du nom, c’est un attribut du sujet."
+        },
+        {
+          "id": "ex-epithete-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « profond » est-il épithète ?",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’étang est profond.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un étang profond borde le bois.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "L’étang semble profond.",
+              "correct": false
+            }
+          ],
+          "explanation": "« profond » est collé au nom, dans le groupe « Un étang profond ». Dans les deux autres phrases, un verbe d’état le sépare du nom : il est attribut du sujet."
+        }
+      ]
+    },
+    {
+      "id": "accorder-le-groupe",
+      "title": "Accorder tout le groupe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "regle-accord",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La chaîne d’accords",
+          "text": "Le nom noyau donne son **genre** et son **nombre** au déterminant et aux adjectifs épithètes : **ces** petit**es** feuille**s** dor**ées**."
+        },
+        {
+          "id": "piege-complement",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le complément du nom reste à part",
+          "text": "Il ne s’accorde pas avec le nom noyau : « un collier **de perles** », « des tables **en bois** ». Demande-toi seulement de quoi on parle : un collier est fait de plusieurs perles."
+        },
+        {
+          "id": "ex-accorder-epithetes",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les adjectifs entre parenthèses et accorde-les.",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Une brise (léger) {} agite les feuilles.\nLe garde ramasse des branches (mort) {}.",
+          "expected": [["légère"], ["mortes"]],
+          "explanation": "« brise » est au féminin singulier : **légère**. « branches » est au féminin pluriel : **mortes**."
+        },
+        {
+          "id": "ex-adjectif-loin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe est bien écrit ?",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des cris d’oiseau perçante",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des cris d’oiseau perçant",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des cris d’oiseau perçants",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont les **cris** qui sont perçants : l’adjectif s’accorde avec le nom noyau, au masculin pluriel, et non avec « oiseau »."
+        },
+        {
+          "id": "ex-gn-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets ce groupe nominal au pluriel. Commence par « des ».",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "un animal sauvage",
+          "expected": ["des animaux sauvages"],
+          "explanation": "« des **animaux** sauvage**s** » : les noms en -al font souvent leur pluriel en -aux, et l’adjectif suit le nom."
+        },
+        {
+          "id": "ex-deux-adjectifs",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les adjectifs entre parenthèses et accorde-les.",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "De (gros) {} racines (noueux) {} sortent du sol.",
+          "expected": [["grosses"], ["noueuses"]],
+          "explanation": "Les deux adjectifs précisent « racines », au féminin pluriel : **grosses** et **noueuses**."
+        }
+      ]
+    },
+    {
+      "id": "exercices-groupe-nominal",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-gn-cod",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du groupe nominal COD.",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Au printemps, Malo observe un nid de mésanges.",
+          "expected": [4, 5, 6, 7],
+          "explanation": "« Au printemps, Malo **l’**observe » : le pronom remplace « un nid de mésanges ». Le complément du nom fait partie du groupe."
+        },
+        {
+          "id": "ex-gn-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les longues oreilles du lièvre bougent. » Quelle phrase remplace tout le groupe sujet par un pronom ?",
+          "competencies": ["c3.gra.classes.identifier-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles du lièvre bougent.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elles bougent.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il bouge.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Elles » remplace « Les longues oreilles du lièvre » : le nom noyau est « oreilles ». Dans la première phrase, « du lièvre » reste en trop."
+        },
+        {
+          "id": "ex-remplacer-epithete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« un sentier **forestier** » : quel complément du nom peut remplacer l’épithète sans changer le sens ?",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tout près de la mer",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de forêt",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "très boisé",
+              "correct": false
+            }
+          ],
+          "explanation": "« un sentier **de forêt** » : un nom relié par la préposition *de*. « très boisé » contient un adjectif, sans préposition, et la mer change le sens."
+        },
+        {
+          "id": "ex-corriger-accord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Inès a écrit : « Les feuilles du chêne tombé tapissent le sol. » Elle veut dire que les feuilles sont tombées. Que doit-elle écrire ?",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les feuilles tombées du chêne tapissent le sol.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les feuilles tombés du chêne tapissent le sol.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La feuille du chêne tombées tapissent le sol.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans sa phrase, c’est le chêne qui est tombé. En rapprochant l’adjectif de « feuilles », on comprend ce qui est tombé, et on l’accorde au féminin pluriel."
+        },
+        {
+          "id": "ex-changer-noyau",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Un écureuil » par « Une biche ». Change seulement ce qui s’accorde.",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Un écureuil curieux et craintif observe les promeneurs.",
+          "expected": ["Une biche curieuse et craintive observe les promeneurs."],
+          "explanation": "Les deux épithètes s’accordent avec « biche », au féminin : **curieuse** et **craintive**. Le verbe reste au singulier."
+        },
+        {
+          "id": "ex-les-deux-expansions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe contient à la fois une épithète et un complément du nom ?",
+          "competencies": ["c3.gra.groupe-nominal.distinguer-expansions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la lumière douce et dorée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la lumière du soir",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la lumière dorée du soir",
+              "correct": true
+            }
+          ],
+          "explanation": "« dorée » est épithète et « du soir » est complément du nom. Le premier groupe a deux épithètes, le deuxième n’a qu’un complément du nom."
+        },
+        {
+          "id": "ex-changer-et-accorder",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Un tronc » par « Des branches ». Change seulement ce qui s’accorde.",
+          "competencies": ["c3.gra.accords.accorder-groupe-nominal"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Un tronc couvert de mousse barre le chemin étroit.",
+          "expected": ["Des branches couvertes de mousse barrent le chemin étroit."],
+          "explanation": "« couvertes » et « barrent » s’accordent avec « Des branches ». « de mousse » est un complément : il ne change pas. « étroit » s’accorde avec « le chemin »."
+        }
+      ]
+    }
+  ]
+}

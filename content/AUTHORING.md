@@ -76,6 +76,9 @@ si un code est ainsi partagé pour en garder une trace lisible.
   Dans ces deux types, les accents comptent. Une seule difficulté par phrase, sinon le résultat ne dit
   pas ce qui n'est pas su.
 
+  `template`, `passage` et `source` s'affichent **tels quels** : pas de `**gras**` ni de `==surligné==`,
+  l'élève verrait les signes. Citer le mot dans la consigne. `pnpm check:content` le refuse.
+
 - **`free-text`**, **`ordering`** ne sont pas encore utilisables (pas d'évaluateur ou de
   rendu) — ne pas les introduire.
 
