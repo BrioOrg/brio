@@ -66,5 +66,6 @@ Once they appear in the spec, replace the manual wrapper with a generated typed 
   from `content/`, stripped the way ingestion strips them, so fixtures never drift.
 - Playwright starts the fake backend (port 8099) and `next dev` (port 3100) itself. It must be
   `next dev`: the `/api` rewrite the browser relies on exists only in development.
+- CI splits them over four machines (job `e2e`); one part locally: `pnpm test:e2e -- --shard=1/4`.
 - A test that needs another endpoint adds a route to the fake backend, returning only what the
   real backend would return.

@@ -56,7 +56,29 @@ jobs:
       - run: pnpm build
       - run: pnpm lint
       - run: pnpm test
-      # E2E against a fake backend that reads content/ (web/e2e/fake-backend.mjs, #259).
+      - name: Token drift check
+        run: bash scripts/check-tokens.sh
+      - name: Contrast check
+        run: node scripts/check-contrast.mjs
+
+  # E2E against a fake backend that reads content/ (web/e2e/fake-backend.mjs, #259).
+  # Split over four machines, apart from the web job: this was CI's longest step by far.
+  e2e:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
       - name: Playwright version
         id: playwright
         run: echo "version=$(pnpm --filter web exec playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
@@ -72,18 +94,14 @@ jobs:
       - name: Install Chromium system dependencies
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: pnpm --filter web exec playwright install-deps chromium
-      - run: pnpm test:e2e
+      - run: pnpm test:e2e -- --shard=${{ matrix.shard }}/4
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.shard }}
           path: web/playwright-report/
           retention-days: 7
-      - name: Token drift check
-        run: bash scripts/check-tokens.sh
-      - name: Contrast check
-        run: node scripts/check-contrast.mjs
 
   content:
     runs-on: ubuntu-latest
