@@ -108,6 +108,29 @@ class PublicationValidatorTest {
                         ContentViolation.REFERENCE_ANCHOR_NOT_FOUND, "s1", "ref1", "target.anchor")));
     }
 
+    private static String questionAboutPicture(String image) {
+        return """
+                { "id": "i", "type": "image", "asset": "images/a.webp", "alt": "Une vague." },
+                { "id": "q", "type": "exercise", "exerciseType": "pick-words", "prompt": "Le nom ?",
+                  "passage": "La mer", "expected": [1], "about": { "image": "%s" } }
+                """.formatted(image);
+    }
+
+    @Test
+    void shouldAcceptAQuestionAboutAPictureOfTheDocument() throws Exception {
+        assertThatCode(() -> validator.validate(doc(questionAboutPicture("i"))))
+                .doesNotThrowAnyException();
+    }
+
+    @Test
+    void shouldBlockPublicationWhenTheLinkedPictureIsMissing() throws Exception {
+        assertThatThrownBy(() -> validator.validate(doc(questionAboutPicture("absente"))))
+                .isInstanceOf(InvalidContentException.class)
+                .extracting(e -> ((InvalidContentException) e).violations())
+                .isEqualTo(List.of(
+                        new ContentViolation(ContentViolation.EXTRACT_NOT_FOUND, "s1", "q", "about")));
+    }
+
     @Test
     void shouldBlockPublicationWhenFigureHasNoAltText() throws Exception {
         // Since #119 the backend consumes the canonical schema, which makes 'alt' required on

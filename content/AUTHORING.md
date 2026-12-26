@@ -160,7 +160,7 @@ sans attestation devra alors passer la checklist ci-dessous.
      imposer l'ordre dans la consigne.
 
 3. **Les contraintes de rendu actives** :
-   - Pas d'images : les figures sont déclaratives (voir « Figures » ci-dessous).
+   - Pas d'images en mathématiques : les figures sont déclaratives (voir « Figures » ci-dessous).
    - Une formule sur sa propre ligne est un bloc `formula` ; dans un texte, elle s'écrit entre
      `$...$` (voir « Formules » ci-dessous).
    - La notation simple sans LaTeX s'écrit directement en prose : `3,15 < 3,9`, `a < x < b`.
@@ -741,6 +741,18 @@ de mémoire : il est copié d'une édition identifiée, puis comparé mot à mot
 - `glossary` : les mots expliqués au toucher, écrits exactement comme dans le texte.
 - Une question sur le texte porte `"about": { "extract": "<id>", "from": 2, "to": 3 }` : l'élève rouvre
   le texte depuis la question, passages surlignés. Sans `from`, tout le texte est lié.
+
+### Images à étudier (ADR 0065)
+
+Un bloc `image` montre une œuvre ou une photographie. Jamais de figure mathématique.
+
+- `asset` : `images/<chapitre>/<nom>.webp`, fichier placé dans `web/public/`, 300 ko au plus (1 400 px de
+  large suffisent), avec ses `width` et `height`. Jamais d'adresse extérieure.
+- `credit` : auteur, date, musée ou site, licence. Domaine public ou licence libre seulement, vérifiés sur
+  le site qui conserve l'original.
+- `alt` : ce que l'on **voit**, sans l'interpréter et sans donner la réponse d'une question qui demande
+  d'interpréter. Un élève aveugle doit pouvoir répondre.
+- Une question sur l'image porte `"about": { "image": "<id>" }` : l'élève rouvre l'image en grand.
 
 ### Phrase analysée (ADR 0061)
 

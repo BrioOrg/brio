@@ -41,12 +41,13 @@ public class PublicationValidator {
         schemaValidator.validate(content);
         referentialValidator.assertCompetenciesExist(content);
         Map<String, Integer> extracts = extractSizes(content);
+        Set<String> images = imageIds(content);
         for (JsonNode section : content.path("sections")) {
             String sectionId = section.path("id").asText();
             for (JsonNode block : section.path("blocks")) {
                 String type = block.path("type").asText();
                 if ("exercise".equals(type) && block.hasNonNull("about")) {
-                    assertExtractLinkResolves(sectionId, block, extracts);
+                    assertExtractLinkResolves(sectionId, block, extracts, images);
                 }
                 if ("reference".equals(type) && "internal".equals(block.path("scope").asText())) {
                     assertInternalReferenceResolves(sectionId, block);
@@ -112,10 +113,25 @@ public class PublicationValidator {
         return sizes;
     }
 
+    private static Set<String> imageIds(JsonNode content) {
+        Set<String> ids = new HashSet<>();
+        for (JsonNode section : content.path("sections")) {
+            for (JsonNode block : section.path("blocks")) {
+                if ("image".equals(block.path("type").asText())) {
+                    ids.add(block.path("id").asText());
+                }
+            }
+        }
+        return ids;
+    }
+
     /** Same rule as {@code checkExtractLink} in packages/content/src/extract.ts. */
     private static void assertExtractLinkResolves(
-            String sectionId, JsonNode block, Map<String, Integer> extracts) {
+            String sectionId, JsonNode block, Map<String, Integer> extracts, Set<String> images) {
         JsonNode about = block.path("about");
+        if (images.contains(about.path("image").asText())) {
+            return;
+        }
         Integer count = extracts.get(about.path("extract").asText());
         if (count != null) {
             int from = about.path("from").asInt(1);
@@ -125,7 +141,7 @@ public class PublicationValidator {
             }
         }
         throw new InvalidContentException(
-                "Exercise '" + block.path("id").asText() + "' is linked to a text or passages not in the document",
+                "Exercise '" + block.path("id").asText() + "' is linked to a text, passages or an image not in the document",
                 violation(ContentViolation.EXTRACT_NOT_FOUND, sectionId, block, "about"));
     }
 

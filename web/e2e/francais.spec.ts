@@ -83,3 +83,17 @@ test('a student writes a text, rereads it with the list and compares it with an 
   await tache.getByRole('button', { name: 'Voir un exemple' }).click()
   await expect(tache.getByText('Sami chercha partout.')).toBeVisible()
 })
+
+test('a student sees the picture, then opens it from a question', async ({ page }) => {
+  await page.goto('/6e/francais/documents-et-images')
+  const image = page.locator('#image-vague').getByRole('img')
+  await image.scrollIntoViewIfNeeded()
+  await expect
+    .poll(() => image.evaluate((e) => (e as HTMLImageElement).naturalWidth))
+    .toBeGreaterThan(1000)
+
+  await page.getByRole('button', { name: 'Voir l’image' }).first().click()
+  await expect(page.getByRole('dialog', { name: 'L’image' }).getByRole('img')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+})
