@@ -728,6 +728,21 @@ de mémoire : il est copié d'une édition identifiée, puis comparé mot à mot
 - Une question sur le texte porte `"about": { "extract": "<id>", "from": 2, "to": 3 }` : l'élève rouvre
   le texte depuis la question, passages surlignés. Sans `from`, tout le texte est lié.
 
+### Phrase analysée (ADR 0061)
+
+Un bloc `sentence` nomme les groupes d'une phrase, entre crochets et dans l'ordre :
+
+```json
+{ "id": "phrase-1", "type": "sentence", "text": "[Léa] [semble] [fatiguée].",
+  "groups": ["subject", "verb", "attribute"], "agreements": [{ "group": 3, "with": 1 }] }
+```
+
+- Fonctions : `subject`, `verb`, `direct-object`, `indirect-object`, `attribute`, `adverbial`. Natures :
+  `noun`, `determiner`, `adjective`, `pronoun`, `adverb`, `preposition`, `conjunction`. Ne pas mêler les
+  deux dans une même phrase : c'est la confusion la plus fréquente des élèves.
+- La ponctuation reste hors des crochets. Les groupes ne s'emboîtent pas.
+- `agreements` se compte à partir de 1 : ici le groupe 3 s'accorde avec le groupe 1.
+
 ### Callouts
 
 Utiliser les variantes dans leur sens exact :

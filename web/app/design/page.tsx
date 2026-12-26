@@ -11,6 +11,7 @@ import { TransformationsDemo } from './transformations-demo'
 import { SolidRenderer } from '@/components/solid-renderer'
 import { BlocsCommunaute } from '@/components/blocs/blocs-communaute'
 import { CalculRenderer } from '@/components/calcul-renderer'
+import { PhraseAnalysee } from '@/components/phrase-analysee'
 import { Button } from '@/components/ui/button'
 import { Panel } from '@/components/ui/panel'
 import { OptionRow } from '@/components/ui/option-row'
@@ -389,6 +390,28 @@ export default function DesignPage() {
             Équation : l’opération sous les deux membres, ligne par ligne en mode interactif
           </Label>
           <CalculDemo />
+        </Section>
+
+        <Section title="Phrase analysée">
+          <Label>Le nom de chaque groupe est écrit : la couleur aide, elle ne dit rien seule</Label>
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <PhraseAnalysee
+              spec={{
+                text: '[Les deux sœurs] [semblent] [jalouses].',
+                groups: ['subject', 'verb', 'attribute'],
+                agreements: [
+                  { group: 2, with: 1 },
+                  { group: 3, with: 1 },
+                ],
+              }}
+            />
+            <PhraseAnalysee
+              spec={{
+                text: '[Ce matin], [le marchand] [cueille] [une rose].',
+                groups: ['adverbial', 'subject', 'verb', 'direct-object'],
+              }}
+            />
+          </div>
         </Section>
 
         {/* ── Scratch palette ───────────────────────────────────────────────── */}

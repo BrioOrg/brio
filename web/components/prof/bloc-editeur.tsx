@@ -10,6 +10,7 @@ import { CalculatriceEditeur } from '@/components/prof/calculatrice-editeur'
 import { CodeEditeur } from '@/components/prof/code-editeur'
 import { CompetencesPicker } from '@/components/prof/competences-picker'
 import { ExtraitEditeur } from '@/components/prof/extrait-editeur'
+import { PhraseEditeur } from '@/components/prof/phrase-editeur'
 import { LienTexteEditeur } from '@/components/prof/lien-texte-editeur'
 import { RepererMotsEditeur } from '@/components/prof/reperer-mots-editeur'
 import { FigureEditeur } from '@/components/prof/figure-editeur'
@@ -388,6 +389,9 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences, extrai
 
     case 'extract':
       return <ExtraitEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+
+    case 'sentence':
+      return <PhraseEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
     case 'reference':
       return <ReferenceEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />

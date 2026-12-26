@@ -26,6 +26,8 @@ public record ContentViolation(String code, String sectionId, String blockId, St
     public static final String REFERENCE_ANCHOR_NOT_FOUND = "REFERENCE_ANCHOR_NOT_FOUND";
     /** A question is linked to a text, or to passages, the document does not have. */
     public static final String EXTRACT_NOT_FOUND = "EXTRACT_NOT_FOUND";
+    /** The groups or agreements of an analysed sentence do not match its text. */
+    public static final String SENTENCE_INVALID = "SENTENCE_INVALID";
     public static final String UNKNOWN_COMPETENCY = "UNKNOWN_COMPETENCY";
     public static final String DEPRECATED_COMPETENCY = "DEPRECATED_COMPETENCY";
     public static final String EMPTY_COURSE = "EMPTY_COURSE";

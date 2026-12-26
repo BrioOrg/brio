@@ -56,6 +56,8 @@ public class PublicationValidator {
                         || "tree".equals(type)
                         || "solid".equals(type)) {
                     assertAltPresent(sectionId, block);
+                } else if ("sentence".equals(type)) {
+                    assertSentenceConsistent(sectionId, block);
                 } else if ("exercise".equals(type)
                         && "fill-blank".equals(block.path("exerciseType").asText())) {
                     assertFillBlankConsistent(sectionId, block);
@@ -122,6 +124,31 @@ public class PublicationValidator {
         throw new InvalidContentException(
                 "Exercise '" + block.path("id").asText() + "' is linked to a text or passages not in the document",
                 violation(ContentViolation.EXTRACT_NOT_FOUND, sectionId, block, "about"));
+    }
+
+    /** Same rule as {@code checkSentence} in packages/content/src/sentence.ts (ADR 0061). */
+    private static void assertSentenceConsistent(String sectionId, JsonNode block) {
+        String text = block.path("text").asText("");
+        int groups = SentenceText.groupCount(text);
+        String field = null;
+        if (groups < 0) {
+            field = "text";
+        } else if (groups == 0 || groups != block.path("groups").size()) {
+            field = "groups";
+        } else {
+            for (JsonNode agreement : block.path("agreements")) {
+                int group = agreement.path("group").asInt();
+                int with = agreement.path("with").asInt();
+                if (group < 1 || with < 1 || group > groups || with > groups || group == with) {
+                    field = "agreements";
+                }
+            }
+        }
+        if (field != null) {
+            throw new InvalidContentException(
+                    "Sentence '" + block.path("id").asText() + "' has inconsistent " + field,
+                    violation(ContentViolation.SENTENCE_INVALID, sectionId, block, field));
+        }
     }
 
     private void assertAltPresent(String sectionId, JsonNode block) {

@@ -397,3 +397,20 @@ export {
 // Words picked in a passage (ADR 0060)
 export type { PassageToken, PickWordsIssue } from './words'
 export { checkPickWords, splitWords, wordsOf } from './words'
+// Analysed sentence (ADR 0061)
+export type {
+  SentenceAgreement,
+  SentenceIssue,
+  SentencePart,
+  SentenceRole,
+  SentenceSpan,
+  SentenceSpec,
+} from './sentence'
+export {
+  SENTENCE_ROLES,
+  bracketSentence,
+  checkSentence,
+  parseSentence,
+  plainSentence,
+  sentenceSpans,
+} from './sentence'

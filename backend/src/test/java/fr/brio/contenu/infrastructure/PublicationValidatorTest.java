@@ -11,6 +11,8 @@ import java.util.Optional;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
@@ -147,6 +149,34 @@ class PublicationValidatorTest {
                 """;
         assertThatCode(() -> validator.validate(doc(objectives)))
                 .doesNotThrowAnyException();
+    }
+
+    @ParameterizedTest
+    @CsvSource(delimiter = '|', value = {
+            "[Il court. | \"subject\" | | text",
+            "[Il] [court]. | \"subject\" | | groups",
+            "[Il] [court]. | \"subject\", \"verb\" | { \"group\": 3, \"with\": 1 } | agreements",
+            "[Il] [court]. | \"subject\", \"verb\" | { \"group\": 1, \"with\": 1 } | agreements"
+    })
+    void shouldBlockPublicationWhenASentenceIsInconsistent(
+            String text, String groups, String agreement, String field) {
+        assertThatThrownBy(() -> validator.validate(doc(sentence(text, groups, agreement))))
+                .extracting(e -> ((InvalidContentException) e).violations())
+                .isEqualTo(List.of(new ContentViolation(
+                        ContentViolation.SENTENCE_INVALID, "s1", "p", field)));
+    }
+
+    @Test
+    void shouldAcceptAConsistentSentence() {
+        assertThatCode(() -> validator.validate(doc(sentence(
+                "[Il] [court].", "\"subject\", \"verb\"", "{ \"group\": 2, \"with\": 1 }"))))
+                .doesNotThrowAnyException();
+    }
+
+    private static String sentence(String text, String groups, String agreement) {
+        return """
+                { "id": "p", "type": "sentence", "text": "%s", "groups": [%s], "agreements": [%s] }
+                """.formatted(text, groups, agreement == null ? "" : agreement);
     }
 
     private static String fillBlank(String template, String bank, String expected) {

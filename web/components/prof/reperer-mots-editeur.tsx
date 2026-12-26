@@ -6,11 +6,8 @@ import { marqueChamp, marqueGroupe, useChamp } from '@/components/prof/problemes
 import { RepererMots } from '@/components/reperer-mots'
 import type { Bloc } from '@/lib/cours-editeur'
 
-/**
- * Keeps the chosen words when the passage is edited: those before the first changed word keep their
- * rank, those after the last changed one shift with the text, those in between are dropped.
- */
-export function suivreMots(avant: string, apres: string, choisis: readonly number[]): number[] {
+/** The words an edit changed, `debut` included and `fin` excluded, and how many it added. */
+export function motsModifies(avant: string, apres: string) {
   const a = wordsOf(avant)
   const b = wordsOf(apres)
   const max = Math.min(a.length, b.length)
@@ -18,9 +15,16 @@ export function suivreMots(avant: string, apres: string, choisis: readonly numbe
   while (debut < max && a[debut] === b[debut]) debut++
   let fin = 0
   while (fin < max - debut && a[a.length - 1 - fin] === b[b.length - 1 - fin]) fin++
-  return choisis.flatMap((n) =>
-    n < debut ? [n] : n >= a.length - fin ? [n + b.length - a.length] : []
-  )
+  return { debut, fin: a.length - fin, ajoutes: b.length - a.length }
+}
+
+/**
+ * Keeps the chosen words when the passage is edited: those before the first changed word keep their
+ * rank, those after the last changed one shift with the text, those in between are dropped.
+ */
+export function suivreMots(avant: string, apres: string, choisis: readonly number[]): number[] {
+  const { debut, fin, ajoutes } = motsModifies(avant, apres)
+  return choisis.flatMap((n) => (n < debut ? [n] : n >= fin ? [n + ajoutes] : []))
 }
 
 /** « Repérer des mots » (ADR 0060) : on écrit le texte, puis on touche les mots à trouver. */

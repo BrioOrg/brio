@@ -12,12 +12,14 @@ import {
   checkExtract,
   checkExtractLink,
   checkPickWords,
+  checkSentence,
   checkSolid,
   checkTones,
   checkFunctionPlot,
   type FigureSpec,
   formatNumber,
   parseScratch,
+  plainSentence,
   maxCategories,
   checkTree,
   findPath,
@@ -51,6 +53,7 @@ export type BlocType =
   | 'simulateur-probabilites'
   | 'table'
   | 'extract'
+  | 'sentence'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -126,6 +129,12 @@ export const BLOCS: {
     label: 'Texte à étudier',
     description: 'Un extrait numéroté, avec sa source et ses mots expliqués',
     icone: '«',
+  },
+  {
+    type: 'sentence',
+    label: 'Phrase analysée',
+    description: 'Une phrase dont les groupes sont nommés : sujet, verbe, COD…',
+    icone: 'S',
   },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
@@ -284,6 +293,7 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   calculatrice: 'Calculatrice',
   'simulateur-probabilites': 'Simulateur de probabilités',
   extract: 'Texte à étudier',
+  sentence: 'Phrase analysée',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -394,6 +404,8 @@ export function nouveauBloc(
       return { id: genId(), type, headers: ['', ''], rows: [['', '']] }
     case 'extract':
       return { id: genId(), type, layout: 'prose', author: '', work: '', passages: [] }
+    case 'sentence':
+      return { id: genId(), type, text: '', groups: [] }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -627,6 +639,7 @@ export function blocServi(bloc: Bloc): Bloc {
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'extract':
+    case 'sentence':
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'exercise':
@@ -763,6 +776,8 @@ export function libelleProbleme(code: string, champ?: string, niveau?: 'cours' |
       return 'Cette partie n’existe pas dans le chapitre cité.'
     case REFERENCE_NON_VERIFIEE:
       return 'Impossible de vérifier cette référence pour l’instant.'
+    case 'SENTENCE_INVALID':
+      return 'Un groupe ou un accord de la phrase est à revoir.'
     case 'EXTRACT_NOT_FOUND':
       return 'Cette question est liée à un texte ou à un passage qui n’existe plus.'
     case 'UNKNOWN_COMPETENCY':
@@ -902,6 +917,11 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
     case 'extract':
       for (const i of checkExtract(b)) {
         p.push({ code: 'EXTRACT_INVALID', champ: i.path, message: i.message })
+      }
+      break
+    case 'sentence':
+      for (const i of checkSentence(b)) {
+        p.push({ code: 'SENTENCE_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'tree':
@@ -1833,7 +1853,8 @@ export function apercuBloc(bloc: Bloc): string {
       ? ((bloc.rows[0] as unknown[])[0] as string)
       : ''
   const brut =
-    (typeof bloc.text === 'string' && bloc.text) ||
+    (typeof bloc.text === 'string' &&
+      (bloc.type === 'sentence' ? plainSentence(bloc.text) : bloc.text)) ||
     (typeof bloc.prompt === 'string' && bloc.prompt) ||
     (typeof bloc.title === 'string' && bloc.title) ||
     (typeof bloc.latex === 'string' && bloc.latex) ||

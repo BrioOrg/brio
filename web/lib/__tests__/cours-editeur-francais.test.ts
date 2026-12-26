@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  apercuBloc,
   blocServi,
   blocsDeMatiere,
   brouillonVersApercu,
@@ -134,6 +135,27 @@ describe('a text to study in a draft', () => {
     expect(lies({ extract: 't', from: 1, to: 2 })).toEqual([])
     expect(lies({ extract: 't', from: 3 })).toEqual([['EXTRACT_NOT_FOUND', 'q']])
     expect(lies({ extract: 'absent' })).toEqual([['EXTRACT_NOT_FOUND', 'q']])
+  })
+})
+
+describe('an analysed sentence', () => {
+  const phrase = (champs: object = {}) =>
+    ({
+      ...nouveauBloc('sentence'),
+      text: '[Il] [court].',
+      groups: ['subject', 'verb'],
+      ...champs,
+    }) as Bloc
+
+  it('starts empty, and says what is missing', () => {
+    expect(codes(nouveauBloc('sentence'))).toEqual([['SENTENCE_INVALID', 'text']])
+    expect(codes(phrase({ text: 'Il court.' }))).toEqual([['SENTENCE_INVALID', 'groups']])
+    expect(codes(phrase())).toEqual([])
+  })
+
+  it('is sent without empty fields, and summed up without its brackets', () => {
+    expect(blocServi(phrase({ agreements: undefined }))).not.toHaveProperty('agreements')
+    expect(apercuBloc(phrase())).toBe('Il court.')
   })
 })
 

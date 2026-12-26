@@ -104,6 +104,10 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, extractText(b));
         }
 
+        if ("sentence".equals(type)) {
+            return new TextBlock(id, type, SentenceText.forTutor(b));
+        }
+
         // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"; image: "alt"
         String text = b.has("text") ? b.path("text").asText("")
                 : b.has("latex") ? b.path("latex").asText("")
