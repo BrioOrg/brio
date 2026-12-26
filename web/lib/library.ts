@@ -44,7 +44,8 @@ export function saveExercise(body: ExerciseInput, id?: string) {
 export function archiveExercise(id: string) {
   return requestExercise(endpoint + '/' + id, z.void(), { method: 'DELETE' })
 }
-export const formats = BLOCS.filter((b) => b.type === 'exercise')
+// « writing » is read by nobody but its author: what a teacher assigns is « Réponse rédigée ».
+export const formats = BLOCS.filter((b) => b.type === 'exercise' && b.exerciseType !== 'writing')
 export function formatName(block: ExerciseBlock) {
   return block.type === 'written'
     ? 'Réponse rédigée'

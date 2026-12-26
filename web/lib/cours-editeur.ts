@@ -112,6 +112,7 @@ export type ExerciceType =
   | 'typed-blank'
   | 'rewrite'
   | 'pick-words'
+  | 'writing'
   | 'paper'
 
 // Un « préréglage » d'exercice : même `exerciseType` côté schéma, mais pré-rempli pour un usage
@@ -264,6 +265,13 @@ export const BLOCS: {
     label: 'Repérer des mots',
     description: 'Des mots à toucher dans une phrase ou un texte, corrigé automatiquement',
     icone: '☝',
+  },
+  {
+    type: 'exercise',
+    exerciseType: 'writing',
+    label: 'Texte à écrire',
+    description: 'Un texte guidé pas à pas, que l’élève relit seul avec une liste et un exemple',
+    icone: '¶',
   },
   {
     type: 'exercise',
@@ -517,6 +525,8 @@ function nouvelExercice(exerciseType: ExerciceType, preset?: ExercicePreset): Bl
       return { ...base, source: '', expected: [] }
     case 'pick-words':
       return { ...base, passage: '', expected: [] }
+    case 'writing':
+      return { ...base, checklist: [], solution: '' }
     case 'paper':
       // `statement` (facultatif) n'est ajouté qu'à la saisie : une chaîne vide n'est pas du
       // richText valide. `solution` est montré à l'élève : ce n'est pas un champ de correction.
@@ -670,6 +680,16 @@ export function blocServi(bloc: Bloc): Bloc {
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'exercise':
+      if (b.exerciseType === 'writing') {
+        const remplies = (v: unknown) =>
+          chaines(v)
+            .map((l) => l.trim())
+            .filter((l) => l !== '')
+        b.checklist = remplies(b.checklist)
+        const etapes = remplies(b.steps)
+        if (etapes.length > 0) b.steps = etapes
+        else delete b.steps
+      }
       return b.exerciseType === 'fill-blank' ? { ...b, bank: banqueServie(b.bank) } : b
     default:
       return b
@@ -723,6 +743,7 @@ const LIBELLES_CHAMPS: Record<string, string> = {
   expected: 'les réponses des trous',
   bank: 'les étiquettes',
   solution: 'la solution',
+  checklist: 'les points à vérifier',
   url: 'l’adresse',
   target: 'la cible',
   alt: 'le texte alternatif',
@@ -1080,6 +1101,23 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
       }
       break
     }
+    case 'writing':
+      if (!Array.isArray(b.checklist) || b.checklist.length < 2) {
+        p.push({
+          code: 'EMPTY',
+          champ: 'checklist',
+          message: 'Donne au moins deux points à vérifier.',
+        })
+      }
+      for (const champ of ['steps', 'checklist'] as const) {
+        if (chaines(b[champ]).length > 8) {
+          p.push({ code: 'TOO_MANY', champ, message: 'Garde huit lignes au plus.' })
+        }
+      }
+      if (!texteRempli(b.solution)) {
+        p.push({ code: 'EMPTY', champ: 'solution', message: 'Écris un exemple de texte.' })
+      }
+      break
     case 'paper':
       if (!texteRempli(b.solution)) p.push({ code: 'EMPTY', champ: 'solution' })
       break

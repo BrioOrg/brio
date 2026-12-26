@@ -11,6 +11,7 @@ import { TransformationsDemo } from './transformations-demo'
 import { SolidRenderer } from '@/components/solid-renderer'
 import { BlocsCommunaute } from '@/components/blocs/blocs-communaute'
 import { CalculRenderer } from '@/components/calcul-renderer'
+import { EcrireTexte } from '@/components/ecrire-texte'
 import { PhraseAnalysee } from '@/components/phrase-analysee'
 import { Button } from '@/components/ui/button'
 import { Panel } from '@/components/ui/panel'
@@ -412,6 +413,17 @@ export default function DesignPage() {
               }}
             />
           </div>
+        </Section>
+
+        <Section title="Texte à écrire">
+          <Label>L’élève se relit seul : une liste, un exemple, jamais de verdict</Label>
+          <EcrireTexte
+            id="demo-texte"
+            prompt="Présente le héros de ton récit en deux phrases."
+            steps={['Donne son nom et son âge.', 'Dis ce qu’il aime ou ce qui lui fait peur.']}
+            checklist={['Mes phrases commencent par une majuscule.', 'On sait qui est le héros.']}
+            solution="Malo a douze ans et vit au bord de la mer. Il n’a peur de rien, sauf du silence."
+          />
         </Section>
 
         {/* ── Scratch palette ───────────────────────────────────────────────── */}

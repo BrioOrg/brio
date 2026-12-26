@@ -40,6 +40,25 @@ class ContentSchemaValidatorTest {
         }
     }
 
+    /** ADR 0063: every field of a writing task is for the student, so nothing is stripped later. */
+    @Test
+    void shouldRequireAChecklistAndAnExampleOnAWritingTask() {
+        String task = """
+                { "id": "ex", "type": "exercise", "exerciseType": "writing", "prompt": "Raconte."%s }
+                """;
+        assertThatCode(() -> validator.validate(chapterWith(task.formatted(
+                ", \"steps\": [\"Un\"], \"checklist\": [\"Un\", \"Deux\"], \"solution\": \"Un exemple.\""))))
+                .doesNotThrowAnyException();
+        for (String missing : new String[] {
+            ", \"solution\": \"Un exemple.\"",
+            ", \"checklist\": [\"Un\"], \"solution\": \"Un exemple.\"",
+            ", \"checklist\": [\"Un\", \"Deux\"]"
+        }) {
+            assertThatThrownBy(() -> validator.validate(chapterWith(task.formatted(missing))))
+                    .isInstanceOf(RuntimeException.class);
+        }
+    }
+
     @Test
     void shouldAcceptTheFourAdditiveBlocks() {
         String blocks =

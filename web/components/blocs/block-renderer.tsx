@@ -26,6 +26,7 @@ import { PhraseAnalysee } from '@/components/phrase-analysee'
 import { TexteLie } from '@/components/texte-lie'
 import { Etapes } from '@/components/chapitre-interactif/etapes'
 import { RichTextRenderer } from '@/components/blocs/rich-text'
+import { EcrireTexte } from '@/components/ecrire-texte'
 import { SharedBlock } from '@/components/blocs/shared-block'
 import { lireBlocCalculatrice } from '@/lib/calculatrice-bloc'
 import { renderKatex } from '@/lib/katex'
@@ -464,6 +465,20 @@ function ExerciseBlock({
   // "Sur feuille" — self-assessed, no backend grading.
   if (exerciseType === 'paper' && prompt && solution) {
     return <PaperExercise id={id} prompt={prompt} statement={statement} solution={solution} />
+  }
+
+  // A text the student writes and checks alone (ADR 0063).
+  if (exerciseType === 'writing' && prompt && solution && Array.isArray(block.checklist)) {
+    return (
+      <EcrireTexte
+        id={id}
+        prompt={prompt}
+        statement={statement}
+        steps={Array.isArray(block.steps) ? (block.steps as string[]) : undefined}
+        checklist={block.checklist as string[]}
+        solution={solution}
+      />
+    )
   }
 
   // Fallback for unsupported exercise types (ordering, free-text): read-only card.
