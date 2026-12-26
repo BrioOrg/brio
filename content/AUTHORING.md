@@ -765,6 +765,34 @@ Rien n'est corrigé ni envoyé.
 - `solution` : un exemple du niveau d'un bon élève de la classe, qui respecte lui-même chaque point de
   la liste. L'écrire soi-même.
 
+### Écrire un chapitre de français
+
+Trois formes, une par rubrique (ADR 0058). `strand` est obligatoire : `"Lire"`, `"Langue"` ou
+`"Écrire"` (ADR 0064).
+
+| Forme | Fil | Bloc central |
+|---|---|---|
+| Lire | Entrer dans le texte → comprendre → interpréter → garder l’essentiel | `extract` |
+| Langue | Observer des phrases → manipuler → énoncer la règle → s’entraîner | `sentence` |
+| Écrire | Lire un modèle → préparer au brouillon → rendre le texte vivant → écrire | `writing` |
+
+- **La règle vient après l’observation.** L’élève voit deux ou trois phrases, les compare, puis lit la
+  règle. Un test (remplacer, déplacer, supprimer) vaut mieux qu’une définition : il se refait seul.
+- **Une phrase d’exercice n’a qu’une analyse possible.** La relire en cherchant une deuxième lecture ;
+  si elle existe, changer la phrase. Jamais de cas limite, sauf pour l’expliquer.
+- **Une question de lecture se prouve dans le texte.** L’`explanation` cite les mots qui répondent. Une
+  question où deux avis se défendent n’est pas un exercice corrigé : la poser dans le cours, sans note.
+- **Accorder tous les mots autorisés.** Pour `typed-blank`, `rewrite` et `short-answer`, écrire toutes
+  les réponses justes : le complément à une autre place, le mot avec ou
+  sans son déterminant. Une bonne réponse
+  refusée décourage plus qu’un exercice manquant.
+- `pick-words` compte les mots à partir de 0, ponctuation exclue (« La mer était calme » : `calme` = 3). Vérifier le rang, pas l’intuition.
+- Orthographe : si un mot attendu a deux orthographes admises (« connaître », « connaitre »), écrire les
+  deux dans `expected` : Brio n’en ajoute aucune de lui-même.
+- Phrases d’exemple : inventées pour Brio, ou citées avec leur source. Prénoms variés, aucune situation
+  qui réserve un rôle à un genre ou à une origine.
+- Deux textes à écrire au plus par chapitre : ils ne sont pas corrigés.
+
 ### Callouts
 
 Utiliser les variantes dans leur sens exact :

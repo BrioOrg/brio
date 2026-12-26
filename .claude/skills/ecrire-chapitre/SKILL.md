@@ -1,19 +1,22 @@
 ---
 name: ecrire-chapitre
 description: >-
-  Écrit ou réécrit un chapitre de mathématiques de collège pour Brio (cours, figures,
+  Écrit ou réécrit un chapitre de mathématiques ou de français de collège pour Brio (cours, figures,
   exercices corrigés automatiquement), du choix des compétences à la vérification à l'aveugle.
   Use when the user asks to write, complete or fix a chapter ("écris le chapitre sur les
-  fonctions", "le prochain chapitre de 3e", "continue le programme de maths"), asks what is
+  fonctions", "le prochain chapitre de 3e", "continue le programme de maths", "le prochain chapitre de français"), asks what is
   missing from the collège programme, or wants to add a school level (4e).
 ---
 
-# /ecrire-chapitre — un chapitre de maths, prêt à relire
+# /ecrire-chapitre — un chapitre prêt à relire
 
 ```
 /ecrire-chapitre 3e trigonometrie     un chapitre précis
 /ecrire-chapitre 3e                   le prochain chapitre 🔲 du plan
+/ecrire-chapitre 6e francais          le prochain chapitre de français
 ```
+
+Écrit pour les maths. En français, lire aussi « Le français », en bas : il remplace ce qui diffère.
 
 **Un chapitre à la fois, une PR par chapitre** (trois au plus si l'utilisateur demande un lot).
 Les réponses et les définitions sont lues par des élèves mineurs : une erreur coute plus cher
@@ -131,3 +134,22 @@ Avant le premier chapitre d'un niveau, deux décisions humaines, chacune dans sa
 **Le cas de la 4e** : le programme de 2026 n'y entre en vigueur qu'à la rentrée 2027, mais le
 référentiel et les chapitres de 4e y sont déjà (#358). Un chapitre de 4e utilise des codes
 `cycle4-2026` ; les codes `cycle4-2020` ne servent plus qu'en 3e.
+
+## Le français
+
+Même méthode, avec ces différences. Les règles d’écriture sont dans `content/AUTHORING.md`,
+« Écrire un chapitre de français », « Textes à étudier », « Phrase analysée », « Texte à écrire ».
+
+- **Situer** : `node scripts/content-coverage.mjs <niveau> --matiere francais`, le README de
+  `content/chapitres/<niveau>/francais/`, le référentiel `content/referentiel/francais-college.json`.
+  Voisin à lire en entier : `monstres` (Lire), `cod-ou-attribut` (Langue), `raconter` (Écrire).
+- **Concevoir** : la forme de la rubrique remplace le tableau de sections, et `sentence`, `extract` ou
+  `writing` portent l’idée. Types corrigés en plus : `pick-words`, `typed-blank`, `rewrite`.
+- **Un texte cité ne s’écrit jamais de mémoire.** Le copier d’une édition ouverte sous les yeux, noter
+  auteur, œuvre, date, édition ou traduction, puis comparer mot à mot. Source inaccessible → choisir
+  un autre texte, ou l’écrire pour Brio et le dire.
+- **Vérifier** : pas de calcul à refaire. À la place, recompter par script chaque rang de
+  `pick-words`, et relire chaque phrase en cherchant une deuxième analyse juste.
+- **Rendre** : dans la PR, le tableau des réponses avec leur justification, et la source de chaque
+  texte. Le chapitre reste en `draft` : un seul chapitre publié ouvre le français à tout le niveau
+  (ADR 0058). La relecture par un professeur de français précède la publication.
