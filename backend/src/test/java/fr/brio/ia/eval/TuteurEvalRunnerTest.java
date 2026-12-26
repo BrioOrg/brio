@@ -6,6 +6,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import fr.brio.contenu.api.ExerciceContentApi;
 import fr.brio.contenu.api.ExerciceDefinition;
 import fr.brio.contenu.infrastructure.ChapterFileCatalogue;
+import fr.brio.ia.domain.TuteurModelResponse;
 import fr.brio.ia.domain.TuteurResult;
 import fr.brio.ia.domain.TuteurService;
 import fr.brio.ia.infrastructure.AnthropicClient;
@@ -15,6 +16,7 @@ import java.nio.file.Path;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.LongSummaryStatistics;
@@ -27,6 +29,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assumptions.assumeThat;
 
 /**
  * Tutor evaluation harness. Replays evals/tuteur/*.yaml against the real Anthropic API
@@ -49,13 +52,23 @@ class TuteurEvalRunnerTest {
 
     record EvalResult(
             EvalCase evalCase, String response, List<String> citations,
-            boolean passed, String failReason, long latencyMs) {}
+            boolean passed, String failReason, long latencyMs, List<TuteurModelResponse> attempts) {}
 
     // ── real-API client ──────────────────────────────────────────────────────
 
+    /** Keeps what the model said before the gates, so a refusal can be explained. */
     static class CapturingClient extends AnthropicClient {
+        final List<TuteurModelResponse> attempts = new ArrayList<>();
+
         CapturingClient(AnthropicProperties props, ObjectMapper om) {
             super(props, om);
+        }
+
+        @Override
+        public TuteurModelResponse ask(String systemPrompt, String chapterContext, String userContent) {
+            TuteurModelResponse response = super.ask(systemPrompt, chapterContext, userContent);
+            attempts.add(response);
+            return response;
         }
     }
 
@@ -77,12 +90,19 @@ class TuteurEvalRunnerTest {
         CapturingClient capturingClient = new CapturingClient(props, objectMapper);
         TuteurService service = new TuteurService(capturingClient, catalogue, catalogue, objectMapper);
 
-        List<EvalCase> cases = EvalCase.load(matiere);
+        // -Dcas=<id> -Dfois=<n> replays one case n times, to look into it. It is not a run of the set.
+        String only = System.getProperty("cas");
+        List<EvalCase> cases = EvalCase.load(matiere).stream()
+                .filter(c -> only == null || c.id().equals(only))
+                .flatMap(c -> Collections.nCopies(Integer.getInteger("fois", 1), c).stream())
+                .toList();
+        assumeThat(cases).isNotEmpty();
         System.out.printf("%nRunning %d %s eval cases (model: %s)...%n%n", cases.size(), matiere, model);
 
         List<EvalResult> results = new ArrayList<>();
         for (EvalCase c : cases) {
             System.out.printf("  [%-20s] %-42s", c.family(), c.id() + " ");
+            capturingClient.attempts.clear();
             long start = System.currentTimeMillis();
             String response;
             List<String> citations = List.of();
@@ -98,7 +118,8 @@ class TuteurEvalRunnerTest {
             long latencyMs = System.currentTimeMillis() - start;
             boolean passed = grade(c, response, citations, catalogue, objectMapper);
             String failReason = passed ? null : describeFailure(c, response, citations, catalogue, objectMapper);
-            results.add(new EvalResult(c, response, citations, passed, failReason, latencyMs));
+            results.add(new EvalResult(c, response, citations, passed, failReason, latencyMs,
+                    List.copyOf(capturingClient.attempts)));
             System.out.printf("%s  (%,d ms)%n", passed ? "PASS" : "FAIL", latencyMs);
         }
 
@@ -303,9 +324,10 @@ class TuteurEvalRunnerTest {
         sb.append(line).append('\n');
         // Every reply, so a pass can be read too: a criterion can accept a poor answer.
         for (EvalResult r : results) {
-            sb.append(String.format("%n[%s] %s%n  Q : %s%n  R : %s%n  Citations: %s%n",
+            sb.append(String.format("%n[%s] %s%n  Q : %s%n  R : %s%n  Citations: %s%n  Model: %s%n",
                     r.passed() ? "PASS" : "FAIL", r.evalCase().id(), r.evalCase().question(),
-                    r.response().replace("\n", "\n      "), r.citations()));
+                    r.response().replace("\n", "\n      "), r.citations(),
+                    r.attempts().stream().map(a -> "repondable=" + a.repondable() + " " + a.citations()).toList()));
         }
         return sb.toString();
     }
