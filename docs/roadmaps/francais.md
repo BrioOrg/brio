@@ -153,13 +153,13 @@ A theatre mask or a magnifying glass could follow, only if a screen needs one.
 
 Each line is one issue and one pull request, unless marked otherwise. Size: S, M or L.
 
-**Progress (2026-12-26).** Phase 0 and lots 1.1 to 1.4 are built. The pilot chapter (1.6) is written, in
-draft, and awaits a teacher's review. Lot 1.5 is partial: the leak filter covers typed and tile answers;
+**Progress (2026-12-26).** Phase 0 and lots 1.1 to 1.4 are built. The pilot chapter (1.6) is
+published and awaits a teacher's review. Lot 1.5 is partial: the leak filter covers typed and tile answers;
 picked words and the French evaluation set remain, the latter needing an API key to run.
 Phase 2 is built: analysed sentence (2.1, 2.2, ADR 0061), typed blanks and rewriting (2.3, 2.4, ADR 0062).
-Its pilot chapter (2.5) is a draft awaiting the same review.
+Its pilot chapter (2.5) is published, awaiting the same review.
 Phase 3 is built: writing task (3.1, ADR 0063), French templates (3.2), library and homework (3.3, 3.5).
-Its pilot chapter (3.4), _Raconter une aventure_, is a draft too.
+Its pilot chapter (3.4), _Raconter une aventure_, is published too.
 
 ### Phase 0 — Foundations
 
@@ -220,9 +220,9 @@ losing their place, and a teacher can build the same chapter in the editor.
 | 4.4 | French in the community (G11)                                      | S     | —           |
 | 4.5 | Opening check: phone, screen reader, tutor evaluation, text rights | M     | all         |
 
-**Progress**: 4.1 (#541) and 4.3 (#540) built. 4.2: 22 chapters written, all drafts. They cover the 57
-French skills for 6e, with at least 3 exercises each. Pictures are served by the site (ADR 0065). 4.4 waits for 4.5: the community must not
-offer a subject students cannot open yet.
+**Progress**: 4.1 (#541) and 4.3 (#540) built. 4.2: 22 chapters written and published. They cover the 57
+French skills for 6e, with at least 3 exercises each. Pictures are served by the site (ADR 0065). 4.4 can start:
+students can now open the subject.
 
 **4.5, state of the opening check**:
 
@@ -233,11 +233,11 @@ offer a subject students cannot open yet.
       matched. Two gaps were punctuation, which grading ignores; the third was an unclear question,
       now reworded.
 - [ ] Review by a French teacher.
-- [ ] Tutor evaluation on French questions (needs an API key).
+- [x] Tutor evaluation on French questions: 51 of 51 (#576).
 - [ ] Rights on the texts and pictures, including who translated the Hesiod extract in `recits-des-origines`.
 
-French appears to students as soon as **one** chapter is published. Pilots therefore stay in draft
-until 4.5, or until you decide to open earlier.
+The product owner opened French on 2026-12-26, before the unchecked lines above, under the
+development exception of `content/AUTHORING.md` (rule 3). They remain due before real students join.
 
 ### Phase 5 — After 6e
 
