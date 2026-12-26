@@ -9,6 +9,8 @@ import { CalculEditeur } from '@/components/prof/calcul-editeur'
 import { CalculatriceEditeur } from '@/components/prof/calculatrice-editeur'
 import { CodeEditeur } from '@/components/prof/code-editeur'
 import { CompetencesPicker } from '@/components/prof/competences-picker'
+import { ExtraitEditeur } from '@/components/prof/extrait-editeur'
+import { LienTexteEditeur } from '@/components/prof/lien-texte-editeur'
 import { FigureEditeur } from '@/components/prof/figure-editeur'
 import { SolideEditeur } from '@/components/prof/solide-editeur'
 import { GraphiqueEditeur } from '@/components/prof/graphique-editeur'
@@ -28,6 +30,7 @@ import {
   type Bloc,
   type Choix,
   type Etape,
+  type ExtraitDuCours,
 } from '@/lib/cours-editeur'
 import { PROBABILITY_EXPERIMENT_IDS, PROBABILITY_EXPERIMENTS } from '@/lib/probability-simulator'
 
@@ -40,6 +43,8 @@ type Props = {
   onFocusBloc?: () => void
   /** Compétences du référentiel proposées au bloc « objectifs » (déjà filtrées au niveau du cours). */
   competences?: Competence[]
+  /** Les textes du cours, auxquels une question peut être reliée. */
+  extraits?: ExtraitDuCours[]
 }
 
 /** Zone de texte qui grandit toute seule avec son contenu. */
@@ -185,7 +190,7 @@ function ListeObjectifs({
   )
 }
 
-export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Props) {
+export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences, extraits }: Props) {
   const { champ } = useChamp()
   switch (bloc.type) {
     case 'heading': {
@@ -380,6 +385,9 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
     case 'table':
       return <TableEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
+    case 'extract':
+      return <ExtraitEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+
     case 'reference':
       return <ReferenceEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
@@ -399,7 +407,14 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences }: Prop
       return <CodeEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
     case 'exercise':
-      return <ExerciceEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+      return (
+        <ExerciceEditeur
+          bloc={bloc}
+          onModifier={onModifier}
+          onFocusBloc={onFocusBloc}
+          extraits={extraits}
+        />
+      )
   }
 }
 
@@ -798,7 +813,7 @@ function LabelCorrection({ children }: { children: ReactNode }) {
 
 const champCorrection = `rounded-md border border-line bg-surface-page px-2 py-1 font-prose text-sm text-ink focus:border-accent focus:outline-none ${marqueChamp}`
 
-function ExerciceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
+function ExerciceEditeur({ bloc, onModifier, onFocusBloc, extraits = [] }: Props) {
   const { champ } = useChamp()
   const exerciseType = (bloc.exerciseType as string) ?? 'paper'
 
@@ -855,6 +870,8 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc }: Props) {
         placeholder="La question posée à l’élève…"
         className="font-prose text-base leading-relaxed text-ink"
       />
+
+      <LienTexteEditeur bloc={bloc} extraits={extraits} onModifier={onModifier} />
 
       <div className="mt-3 border-t border-line pt-3">
         {exerciseType === 'multiple-choice' && (

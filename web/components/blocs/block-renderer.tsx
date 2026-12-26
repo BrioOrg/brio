@@ -1,8 +1,10 @@
-import { Fragment } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import {
   type FigureSpec,
   type ChartSpec,
   type CalculSpec,
+  type ExtractLink,
+  type ExtractSpec,
   type SolidSpec,
   type TreeSpec,
 } from '@brio/content'
@@ -18,6 +20,8 @@ import { TreeRenderer } from '@/components/tree-renderer'
 import { FigureParametree } from '@/components/figure-parametree'
 import { CitationChip } from '@/components/ui/chat/citation-chip'
 import { Icon } from '@/components/ui/icon'
+import { Extrait } from '@/components/extrait'
+import { TexteLie } from '@/components/texte-lie'
 import { Etapes } from '@/components/chapitre-interactif/etapes'
 import { RichTextRenderer } from '@/components/blocs/rich-text'
 import { SharedBlock } from '@/components/blocs/shared-block'
@@ -47,12 +51,25 @@ export type Block = {
   [key: string]: unknown
 }
 
+/** The extracts of a document, by block id: what a question's `about` link opens (ADR 0059). */
+export function extraitsDe(sections: readonly { blocks: readonly Block[] }[]) {
+  return new Map(
+    sections.flatMap((s) =>
+      s.blocks
+        .filter((b) => b.type === 'extract')
+        .map((b) => [b.id, b as unknown as ExtractSpec] as const)
+    )
+  )
+}
+
 export function BlockRenderer({
   block,
   apercu,
   courseSection,
+  extraits,
 }: {
   block: Block
+  extraits?: ReadonlyMap<string, ExtractSpec>
   apercu: boolean
   courseSection?: CourseSection
 }) {
@@ -102,6 +119,9 @@ export function BlockRenderer({
       )
     }
 
+    case 'extract':
+      return <Extrait id={block.id} spec={block as unknown as ExtractSpec} />
+
     case 'chart':
       return (
         <div id={block.id}>
@@ -139,7 +159,14 @@ export function BlockRenderer({
 
     case 'exercise':
       return (
-        <ExerciseBlock id={block.id} block={block} apercu={apercu} courseSection={courseSection} />
+        <LinkedToText link={block.about as ExtractLink | undefined} extraits={extraits}>
+          <ExerciseBlock
+            id={block.id}
+            block={block}
+            apercu={apercu}
+            courseSection={courseSection}
+          />
+        </LinkedToText>
       )
 
     case 'steps':
@@ -343,6 +370,25 @@ function StepFormula({ latex }: { latex: string }) {
       className="mt-1 overflow-x-auto py-1 text-ink"
       dangerouslySetInnerHTML={{ __html: html }}
     />
+  )
+}
+
+function LinkedToText({
+  link,
+  extraits,
+  children,
+}: {
+  link?: ExtractLink
+  extraits?: ReadonlyMap<string, ExtractSpec>
+  children: ReactNode
+}) {
+  const spec = link && extraits?.get(link.extract)
+  if (!spec) return children
+  return (
+    <div>
+      <TexteLie spec={spec} link={link} />
+      {children}
+    </div>
   )
 }
 

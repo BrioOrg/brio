@@ -710,6 +710,19 @@ jamais à décorer ni à signaler un état (juste, faux, important) : l'encre re
   1…4 est une erreur. Une teinte présente dans une figure et dans aucune formule est permise.
 - La couleur n'est jamais le seul indice : l'objet reste nommé (lettre, nombre) aux deux endroits.
 
+### Textes à étudier (ADR 0059)
+
+Un bloc `extract` porte un extrait : `layout` (`prose`, `verse`, `theatre`), `author`, `work`, et si
+possible `date` et `edition` (édition ou traduction **réellement copiée**). Un texte n'est jamais écrit
+de mémoire : il est copié d'une édition identifiée, puis comparé mot à mot.
+
+- `passages` : un paragraphe, un vers ou une réplique par entrée. C'est ce qui est numéroté, jamais la
+  ligne imprimée, qui change avec la largeur de l'écran. Dans un énoncé, écrire « au paragraphe 2 ».
+- `stanza: true` ouvre une strophe ; `speaker` nomme le personnage (absent sur une didascalie).
+- `glossary` : les mots expliqués au toucher, écrits exactement comme dans le texte.
+- Une question sur le texte porte `"about": { "extract": "<id>", "from": 2, "to": 3 }` : l'élève rouvre
+  le texte depuis la question, passages surlignés. Sans `from`, tout le texte est lié.
+
 ### Callouts
 
 Utiliser les variantes dans leur sens exact :

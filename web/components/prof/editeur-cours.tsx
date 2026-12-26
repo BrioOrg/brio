@@ -34,6 +34,7 @@ import {
   lireTampon,
   blocsDeMatiere,
   competenceDeMatiere,
+  extraitsDuCours,
   nouveauBloc,
   nouvelleSection,
   problemeReference,
@@ -661,6 +662,7 @@ function EditeurCoursContenu({ coursId }: { coursId: string }) {
                               onModifier={(patch) => majBloc(sectionActive.id, bloc.id, patch)}
                               onFocusBloc={() => setBlocActifId(bloc.id)}
                               competences={competencesDuNiveau}
+                              extraits={extraitsDuCours(brouillon.sections)}
                             />
                           )}
                         </BlocLigne>

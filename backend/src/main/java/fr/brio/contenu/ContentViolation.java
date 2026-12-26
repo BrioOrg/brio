@@ -24,6 +24,8 @@ public record ContentViolation(String code, String sectionId, String blockId, St
     public static final String ANSWER_NOT_IN_BANK = "ANSWER_NOT_IN_BANK";
     public static final String REFERENCE_CHAPTER_NOT_FOUND = "REFERENCE_CHAPTER_NOT_FOUND";
     public static final String REFERENCE_ANCHOR_NOT_FOUND = "REFERENCE_ANCHOR_NOT_FOUND";
+    /** A question is linked to a text, or to passages, the document does not have. */
+    public static final String EXTRACT_NOT_FOUND = "EXTRACT_NOT_FOUND";
     public static final String UNKNOWN_COMPETENCY = "UNKNOWN_COMPETENCY";
     public static final String DEPRECATED_COMPETENCY = "DEPRECATED_COMPETENCY";
     public static final String EMPTY_COURSE = "EMPTY_COURSE";

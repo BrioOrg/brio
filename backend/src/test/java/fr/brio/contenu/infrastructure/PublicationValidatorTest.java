@@ -156,6 +156,32 @@ class PublicationValidatorTest {
                 """.formatted(template, bank, expected);
     }
 
+    private static String questionAbout(String about) {
+        return """
+                { "id": "t", "type": "extract", "layout": "prose", "author": "A", "work": "O",
+                  "passages": [ { "text": "Un." }, { "text": "Deux." } ] },
+                { "id": "q", "type": "exercise", "exerciseType": "short-answer", "prompt": "Qui ?",
+                  "acceptedAnswers": ["A"], "about": %s }
+                """.formatted(about);
+    }
+
+    @Test
+    void shouldAcceptAQuestionLinkedToPassagesOfTheDocument() throws Exception {
+        for (String about : new String[] {
+                "{ \"extract\": \"t\" }", "{ \"extract\": \"t\", \"from\": 1, \"to\": 2 }"}) {
+            assertThatCode(() -> validator.validate(doc(questionAbout(about)))).doesNotThrowAnyException();
+        }
+    }
+
+    @Test
+    void shouldRejectAQuestionLinkedToAMissingTextOrPassage() {
+        for (String about : new String[] {
+                "{ \"extract\": \"x\" }", "{ \"extract\": \"t\", \"from\": 3 }"}) {
+            assertThatThrownBy(() -> validator.validate(doc(questionAbout(about))))
+                    .hasMessageContaining("linked to a text");
+        }
+    }
+
     @Test
     void shouldAcceptConsistentFillBlank() throws Exception {
         String ex = fillBlank("Le {} est opposé à l'angle {}.", "[\"droit\", \"côté\", \"aigu\"]",

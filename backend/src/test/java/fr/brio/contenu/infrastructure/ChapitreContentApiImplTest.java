@@ -35,6 +35,18 @@ class ChapitreContentApiImplTest {
     }
 
     @Test
+    void shouldGiveTheTutorAnExtractWithItsSourceAndPassageNumbers() throws Exception {
+        var block = objectMapper.readTree(
+                """
+                { "id": "t", "type": "extract", "layout": "theatre", "author": "A", "work": "O", "date": "1700",
+                  "passages": [ { "speaker": "UN", "text": "Oui." }, { "text": "Il sort." } ],
+                  "glossary": [ { "term": "sort", "definition": "part" } ] }
+                """);
+        assertThat(ChapitreContentApiImpl.extractText(block))
+                .isEqualTo("Texte : A, O, 1700\n[1] UN : Oui.\n[2] Il sort.\nLexique — sort : part");
+    }
+
+    @Test
     void shouldGiveTheTutorTheInstructionAndTheExpressionsOfACalculator() throws Exception {
         var block = objectMapper.readTree(
                 """

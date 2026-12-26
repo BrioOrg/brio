@@ -80,6 +80,9 @@
  *    packages/content/src/calculatrice-rules.ts, shared with the teacher editor. The expressions
  *    are calculator lines, not rich text: their `*` is a product.
  *
+ * 4d. Text extracts (ADR 0059): a source, no empty passage, every explained word present in the
+ *    text; a question's `about` names an extract of the chapter and passages it has.
+ *
  * 5. Chapter id uniqueness — a chapter's `id` is its slug and must be unique across
  *    content/chapitres and content/annales (ADR 0011, #218): ingestion keys chapters
  *    on `id` alone.
@@ -116,6 +119,8 @@ let checkFigureGeometry
 let expandTransformations
 let checkFunctionPlot
 let checkCalculatrice
+let checkExtract
+let checkExtractLink
 // packages/content imports its own modules without an extension, as the bundlers expect; Node's
 // type stripping does not guess one, so add `.ts` to the relative imports it cannot resolve.
 register(
@@ -147,6 +152,7 @@ try {
   ))
   ;({ checkFunctionPlot } = await import('../packages/content/src/function-rules.ts'))
   ;({ checkCalculatrice } = await import('../packages/content/src/calculatrice-rules.ts'))
+  ;({ checkExtract, checkExtractLink } = await import('../packages/content/src/extract.ts'))
 } catch (e) {
   console.error(
     '✗ check-content loads packages/content as TypeScript: run `pnpm check:content`\n' +
@@ -992,6 +998,25 @@ function checkScratchExercises(doc, file) {
   }
 }
 
+// --- Text extracts (ADR 0059) ---
+// Rules and French messages live in packages/content/src/extract.ts, shared with the editor.
+
+function checkExtracts(doc, file) {
+  const extracts = new Map()
+  for (const section of doc.sections ?? [])
+    for (const block of section.blocks ?? [])
+      if (block.type === 'extract') extracts.set(block.id, (block.passages ?? []).length)
+  for (const section of doc.sections ?? []) {
+    for (let i = 0; i < (section.blocks ?? []).length; i++) {
+      const block = section.blocks[i]
+      const path = `sections[id=${section.id}].blocks[${i}]`
+      const link = block.type === 'exercise' ? checkExtractLink(block.about, extracts) : null
+      const issues = block.type === 'extract' ? checkExtract(block) : link ? [link] : []
+      for (const issue of issues) fail(file, `${path}.${issue.path}`, issue.message)
+    }
+  }
+}
+
 function checkFigures(doc, file) {
   for (const section of doc.sections ?? []) {
     for (let i = 0; i < (section.blocks ?? []).length; i++) {
@@ -1138,6 +1163,7 @@ for (const file of contentFiles) {
     }
     walkStrings(doc, file, '')
     checkFigures(doc, file)
+    checkExtracts(doc, file)
     checkScratchExercises(doc, file)
     checkToneBlocks(doc, file)
     checkBlockIds(doc, file)

@@ -5,7 +5,11 @@ import type { Metadata } from 'next'
 import { cookies } from 'next/headers'
 import { notFound, redirect } from 'next/navigation'
 
-import { BlockRenderer, CORRIGES_AUTOMATIQUEMENT } from '@/components/blocs/block-renderer'
+import {
+  BlockRenderer,
+  CORRIGES_AUTOMATIQUEMENT,
+  extraitsDe,
+} from '@/components/blocs/block-renderer'
 import { SerieExercices } from '@/components/entrainement/serie-exercices'
 import { getChapitreByTriplet } from '@/lib/api'
 import { exercicesDuCours, getResultats } from '@/lib/entrainement'
@@ -42,6 +46,7 @@ export default async function SeriePage({
   // An exercise slide of the interactive mode already holds the figures the exercise is about.
   const deck = buildDeck(chapitre)
   const blocs = new Map(chapitre.sections.flatMap((s) => s.blocks.map((b) => [b.id, b] as const)))
+  const extraits = extraitsDe(chapitre.sections)
   const cours = `/${[niveau, matiere, slug].map(encodeURIComponent).join('/')}`
 
   return (
@@ -63,6 +68,7 @@ export default async function SeriePage({
                 key={id}
                 block={bloc}
                 apercu={false}
+                extraits={extraits}
                 courseSection={
                   e.sectionKind === 'exercises'
                     ? undefined

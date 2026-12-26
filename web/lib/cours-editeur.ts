@@ -9,6 +9,8 @@ import {
   checkCalcul,
   checkCalculatrice,
   checkChart,
+  checkExtract,
+  checkExtractLink,
   checkSolid,
   checkTones,
   checkFunctionPlot,
@@ -47,6 +49,7 @@ export type BlocType =
   | 'calculatrice'
   | 'simulateur-probabilites'
   | 'table'
+  | 'extract'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -116,6 +119,12 @@ export const BLOCS: {
   { type: 'heading', label: 'Titre', description: 'Un intertitre dans la section', icone: 'T' },
   { type: 'objectives', label: 'Objectifs', description: 'Ce que l’élève saura faire', icone: '★' },
   { type: 'prose', label: 'Texte', description: 'Un paragraphe d’explication', icone: '¶' },
+  {
+    type: 'extract',
+    label: 'Texte à étudier',
+    description: 'Un extrait numéroté, avec sa source et ses mots expliqués',
+    icone: '«',
+  },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
   { type: 'steps', label: 'Étapes', description: 'Un exemple résolu, étape par étape', icone: '≣' },
@@ -265,6 +274,7 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   calcul: 'Calcul',
   calculatrice: 'Calculatrice',
   'simulateur-probabilites': 'Simulateur de probabilités',
+  extract: 'Texte à étudier',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -373,6 +383,8 @@ export function nouveauBloc(
       // d'au moins une cellule. Une ligne d'en-têtes laissée vide est retirée à l'enregistrement
       // (blocServi) ; une cellule de corps vide est signalée avant publication.
       return { id: genId(), type, headers: ['', ''], rows: [['', '']] }
+    case 'extract':
+      return { id: genId(), type, layout: 'prose', author: '', work: '', passages: [] }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -603,6 +615,9 @@ export function blocServi(bloc: Bloc): Bloc {
       // Changer de sorte laisse les champs de l'ancienne à undefined : ils ne partent pas.
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
+    case 'extract':
+      for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
+      return b
     case 'exercise':
       return b.exerciseType === 'fill-blank' ? { ...b, bank: banqueServie(b.bank) } : b
     default:
@@ -736,6 +751,8 @@ export function libelleProbleme(code: string, champ?: string, niveau?: 'cours' |
       return 'Cette partie n’existe pas dans le chapitre cité.'
     case REFERENCE_NON_VERIFIEE:
       return 'Impossible de vérifier cette référence pour l’instant.'
+    case 'EXTRACT_NOT_FOUND':
+      return 'Cette question est liée à un texte ou à un passage qui n’existe plus.'
     case 'UNKNOWN_COMPETENCY':
     case 'DEPRECATED_COMPETENCY':
       return 'Une compétence citée n’existe pas ou plus dans le référentiel : retire-la.'
@@ -868,6 +885,11 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
     case 'simulateur-probabilites':
       if (!ProbabilityExperimentSchema.safeParse(b.experiment).success) {
         p.push({ code: 'INVALID_FORMAT', champ: 'experiment' })
+      }
+      break
+    case 'extract':
+      for (const i of checkExtract(b)) {
+        p.push({ code: 'EXTRACT_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'tree':
@@ -1520,6 +1542,7 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
   const p: Probleme[] = []
   if (!texteRempli(b.title)) p.push(probleme({ code: 'EMPTY', champ: 'title' }, {}, 'cours'))
   if (b.sections.length === 0) p.push(probleme({ code: 'EMPTY', champ: 'sections' }, {}, 'cours'))
+  const textes = new Map(extraitsDuCours(b.sections).map((e) => [e.id, e.passages]))
   for (const s of b.sections) {
     if (!texteRempli(s.title)) {
       p.push(probleme({ code: 'EMPTY', champ: 'title' }, { sectionId: s.id }, 'partie'))
@@ -1527,9 +1550,34 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
     if (s.blocks.length === 0) {
       p.push(probleme({ code: 'EMPTY', champ: 'blocks' }, { sectionId: s.id }, 'partie'))
     }
-    for (const bloc of s.blocks) p.push(...problemesBloc(bloc, s.id))
+    for (const bloc of s.blocks) {
+      p.push(...problemesBloc(bloc, s.id))
+      const lien = bloc.type === 'exercise' ? checkExtractLink(bloc.about, textes) : null
+      if (lien) {
+        p.push(
+          probleme(
+            { code: 'EXTRACT_NOT_FOUND', champ: lien.path, message: lien.message },
+            { sectionId: s.id, blocId: bloc.id }
+          )
+        )
+      }
+    }
   }
   return p
+}
+
+/** Un texte à étudier du cours, tel qu'une question le propose. */
+export type ExtraitDuCours = { id: string; nom: string; passages: number }
+
+export function extraitsDuCours(sections: Section[]): ExtraitDuCours[] {
+  return sections
+    .flatMap((s) => s.blocks)
+    .filter((b) => b.type === 'extract')
+    .map((b, i) => ({
+      id: b.id,
+      nom: [b.title, b.work].find(texteRempli)?.toString() ?? `Texte ${i + 1}`,
+      passages: Array.isArray(b.passages) ? b.passages.length : 0,
+    }))
 }
 
 /** Vrai si au moins un problème empêche l'envoi au serveur. */

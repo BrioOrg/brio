@@ -40,10 +40,14 @@ public class PublicationValidator {
     public void validate(JsonNode content) {
         schemaValidator.validate(content);
         referentialValidator.assertCompetenciesExist(content);
+        Map<String, Integer> extracts = extractSizes(content);
         for (JsonNode section : content.path("sections")) {
             String sectionId = section.path("id").asText();
             for (JsonNode block : section.path("blocks")) {
                 String type = block.path("type").asText();
+                if ("exercise".equals(type) && block.hasNonNull("about")) {
+                    assertExtractLinkResolves(sectionId, block, extracts);
+                }
                 if ("reference".equals(type) && "internal".equals(block.path("scope").asText())) {
                     assertInternalReferenceResolves(sectionId, block);
                 } else if ("image".equals(type)
@@ -88,6 +92,36 @@ public class PublicationValidator {
                     + "': anchor '" + anchor + "' is not a section of " + level + "/" + subject + "/" + slug,
                     violation(ContentViolation.REFERENCE_ANCHOR_NOT_FOUND, sectionId, block, "target.anchor"));
         }
+    }
+
+    /** The extract blocks of the document (ADR 0059): block id → number of passages. */
+    private static Map<String, Integer> extractSizes(JsonNode content) {
+        Map<String, Integer> sizes = new HashMap<>();
+        for (JsonNode section : content.path("sections")) {
+            for (JsonNode block : section.path("blocks")) {
+                if ("extract".equals(block.path("type").asText())) {
+                    sizes.put(block.path("id").asText(), block.path("passages").size());
+                }
+            }
+        }
+        return sizes;
+    }
+
+    /** Same rule as {@code checkExtractLink} in packages/content/src/extract.ts. */
+    private static void assertExtractLinkResolves(
+            String sectionId, JsonNode block, Map<String, Integer> extracts) {
+        JsonNode about = block.path("about");
+        Integer count = extracts.get(about.path("extract").asText());
+        if (count != null) {
+            int from = about.path("from").asInt(1);
+            int to = about.path("to").asInt(about.has("from") ? from : count);
+            if (from >= 1 && to >= from && to <= count) {
+                return;
+            }
+        }
+        throw new InvalidContentException(
+                "Exercise '" + block.path("id").asText() + "' is linked to a text or passages not in the document",
+                violation(ContentViolation.EXTRACT_NOT_FOUND, sectionId, block, "about"));
     }
 
     private void assertAltPresent(String sectionId, JsonNode block) {

@@ -9,6 +9,7 @@ import { FinDeChapitre } from '@/components/chapitre-interactif/fin-de-chapitre'
 import {
   BlockRenderer,
   CORRIGES_AUTOMATIQUEMENT,
+  extraitsDe,
   type Block,
 } from '@/components/blocs/block-renderer'
 
@@ -52,6 +53,7 @@ export function ChapterView({
   deck?: readonly Diapo[]
 }) {
   const diapoDe = deck ? diapoParBloc(deck) : null
+  const extraits = extraitsDe(chapitre.sections)
   const header =
     catalogueSlug && deck ? (
       <ChapterCover
@@ -118,6 +120,7 @@ export function ChapterView({
                           block={block}
                           apercu={apercu}
                           courseSection={courseSectionOf(section)}
+                          extraits={extraits}
                         />
                       ))}
                     </DiapoFrame>
@@ -128,6 +131,7 @@ export function ChapterView({
                       block={block}
                       apercu={apercu}
                       courseSection={courseSectionOf(section)}
+                      extraits={extraits}
                     />
                   ))}
             </div>
