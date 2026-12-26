@@ -1159,6 +1159,20 @@ function checkWrittenExerciseCatalogue(exercises, file) {
 // misspelt one, would open a stray group in front of students.
 const STRANDS = new Map([['francais', ['Lire', 'Langue', 'Écrire']]])
 
+// The text around the blanks, and the passages a student picks from or rewrites, are shown as
+// written: bold there would reach the student as asterisks.
+function checkPlainFields(doc, file) {
+  for (const section of doc.sections ?? []) {
+    for (const block of section.blocks ?? []) {
+      for (const field of ['template', 'passage', 'source']) {
+        if (block?.type === 'exercise' && /\*\*|==/.test(block[field] ?? '')) {
+          fail(file, `${block.id}.${field}`, 'shown as plain text: no ** nor == here')
+        }
+      }
+    }
+  }
+}
+
 function checkStrand(doc, file) {
   const allowed = STRANDS.get(doc.subject)
   if (allowed && !allowed.includes(doc.strand)) {
@@ -1192,6 +1206,7 @@ for (const file of contentFiles) {
     checkScratchExercises(doc, file)
     checkToneBlocks(doc, file)
     checkBlockIds(doc, file)
+    checkPlainFields(doc, file)
     if (isChapterFile(file) && typeof doc.id === 'string') {
       checkStrand(doc, file)
       filesById.set(doc.id, [...(filesById.get(doc.id) ?? []), file])
