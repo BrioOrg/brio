@@ -220,6 +220,10 @@ losing their place, and a teacher can build the same chapter in the editor.
 | 4.4 | French in the community (G11)                                      | S     | —           |
 | 4.5 | Opening check: phone, screen reader, tutor evaluation, text rights | M     | all         |
 
+**Progress**: 4.1 (#541) and 4.3 (#540) built. Three chapters written, all drafts: `monstres`,
+`cod-ou-attribut`, `raconter`. 4.4 waits for 4.5: the community must not offer a subject students
+cannot open yet.
+
 French appears to students as soon as **one** chapter is published. Pilots therefore stay in draft
 until 4.5, or until you decide to open earlier.
 

@@ -141,4 +141,31 @@ describe('ChapterAtlas', () => {
     fireEvent.change(search, { target: { value: '' } })
     expect(screen.getAllByRole('link')).toHaveLength(3)
   })
+
+  it('lists the chapters under their headings, in the order of the subject', async () => {
+    mock.mockResolvedValue(null)
+    const rubriques = ['Lire', 'Langue', 'Lire']
+    render(
+      <ChapterAtlas
+        niveau="6e"
+        niveauLibelle="Sixième"
+        matiere="francais"
+        matiereLibelle="Français"
+        chapters={CHAPTERS.map((c, i) => ({ ...c, rubrique: rubriques[i] }))}
+      />
+    )
+
+    // The first chapter is the featured one: « Lire » still comes first.
+    const titres = screen.getAllByRole('heading', { level: 3 })
+    expect(titres.map((t) => t.textContent)).toEqual(['Lire', 'Langue'])
+    expect(titres[0]!.nextElementSibling).toHaveTextContent('Pythagore')
+    expect(titres[0]!.nextElementSibling).not.toHaveTextContent('Fractions')
+    expect(titres[1]!.nextElementSibling).toHaveTextContent('Fractions')
+  })
+
+  it('shows no heading for a subject that is a single list', () => {
+    mock.mockResolvedValue(null)
+    renderAtlas()
+    expect(screen.queryByRole('heading', { level: 3 })).toBeNull()
+  })
 })

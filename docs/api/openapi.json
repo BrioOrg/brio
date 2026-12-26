@@ -6970,6 +6970,9 @@
           "ordre" : {
             "type" : "integer",
             "format" : "int32"
+          },
+          "rubrique" : {
+            "type" : "string"
           }
         }
       },

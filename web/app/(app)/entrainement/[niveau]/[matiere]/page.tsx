@@ -10,6 +10,7 @@ import { Icon } from '@/components/ui/icon'
 import { PageMain, PageTitle, PILL_TAB } from '@/components/ui/page'
 import { getCatalogue } from '@/lib/api'
 import { avancement, ENTRAINEMENT, getParcoursServeur } from '@/lib/entrainement'
+import { parRubrique } from '@/lib/rubriques'
 import { listCatalogueExercises } from '@/lib/exercise-library'
 
 export const metadata: Metadata = { title: 'S’entraîner — Brio' }
@@ -35,10 +36,12 @@ export default async function EntrainementMatierePage({
     listCatalogueExercises(niveau, matiere, cookie).catch(() => null),
   ])
   const chapitres = choix.chapitres
-    .map((chapitre) => {
+    .map((chapitre, index) => {
       const etape = parcours?.find((p) => p.chapitreId === chapitre.slug)
       return {
         ...chapitre,
+        // `ordre` starts at 0 and skips drafts: it sorts, it is not a number to show.
+        numero: index + 1,
         etape,
         brio: brio?.filter((e) => e.slug === chapitre.slug).length ?? 0,
         reussis: etape?.exercicesReussis ?? 0,
@@ -74,40 +77,48 @@ export default async function EntrainementMatierePage({
             description="Choisis un autre niveau pour t’entraîner."
           />
         ) : (
-          <ol className="grid sm:gap-x-10 lg:grid-cols-2">
-            {chapitres.map((c) => (
-              <li key={c.slug} className="min-w-0 border-b border-line">
-                <Link
-                  href={`/entrainement/${niveau}/${matiere}/${c.slug}`}
-                  className="bip-row flex h-full min-h-16 items-center gap-3 py-3"
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`grid h-10 w-10 shrink-0 place-items-center rounded-md border-2 font-extrabold ${
-                      c.fini
-                        ? 'border-on-tint bg-mint text-on-tint'
-                        : c.reussis > 0
-                          ? 'border-on-tint bg-sun text-on-tint'
-                          : 'border-ink'
-                    }`}
-                  >
-                    {c.fini ? <Icon name="check" weight="bold" size={20} /> : c.ordre}
-                  </span>
-                  <span className="grid min-w-0 flex-1">
-                    <strong className="text-lg font-extrabold leading-snug">{c.titre}</strong>
-                    <span className="text-sm text-ink-muted">{avancement(c.etape)}</span>
-                  </span>
-                  {c.brio > 0 && (
-                    <span className="shrink-0 rounded-pill border-2 border-on-tint bg-apricot px-3 py-1 text-sm font-extrabold text-on-tint">
-                      + {c.brio}{' '}
-                      <span className="max-sm:sr-only">exercice{c.brio > 1 ? 's' : ''}</span> Brio
-                    </span>
-                  )}
-                  <Icon name="caret-right" size={18} className="shrink-0" />
-                </Link>
-              </li>
-            ))}
-          </ol>
+          parRubrique(chapitres).map((groupe) => (
+            <div key={groupe.rubrique}>
+              {groupe.rubrique && (
+                <h3 className="mt-6 mb-2 text-lg font-extrabold">{groupe.rubrique}</h3>
+              )}
+              <ol className="grid sm:gap-x-10 lg:grid-cols-2">
+                {groupe.chapitres.map((c) => (
+                  <li key={c.slug} className="min-w-0 border-b border-line">
+                    <Link
+                      href={`/entrainement/${niveau}/${matiere}/${c.slug}`}
+                      className="bip-row flex h-full min-h-16 items-center gap-3 py-3"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={`grid h-10 w-10 shrink-0 place-items-center rounded-md border-2 font-extrabold ${
+                          c.fini
+                            ? 'border-on-tint bg-mint text-on-tint'
+                            : c.reussis > 0
+                              ? 'border-on-tint bg-sun text-on-tint'
+                              : 'border-ink'
+                        }`}
+                      >
+                        {c.fini ? <Icon name="check" weight="bold" size={20} /> : c.numero}
+                      </span>
+                      <span className="grid min-w-0 flex-1">
+                        <strong className="text-lg font-extrabold leading-snug">{c.titre}</strong>
+                        <span className="text-sm text-ink-muted">{avancement(c.etape)}</span>
+                      </span>
+                      {c.brio > 0 && (
+                        <span className="shrink-0 rounded-pill border-2 border-on-tint bg-apricot px-3 py-1 text-sm font-extrabold text-on-tint">
+                          + {c.brio}{' '}
+                          <span className="max-sm:sr-only">exercice{c.brio > 1 ? 's' : ''}</span>{' '}
+                          Brio
+                        </span>
+                      )}
+                      <Icon name="caret-right" size={18} className="shrink-0" />
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))
         )}
       </section>
     </PageMain>

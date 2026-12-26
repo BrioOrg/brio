@@ -2057,7 +2057,8 @@ async function catalogueMathematiques() {
             slug,
             titre: doc.title,
             dureeEstimeeMinutes: doc.estimatedDurationMinutes,
-            ordre: index + 1,
+            ordre: index,
+            rubrique: doc.strand ?? null,
           }
         })
       )

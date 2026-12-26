@@ -4,6 +4,7 @@ import { formatLectureDuration } from '@/lib/lecture-duration'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { getParcours } from '@/lib/progression'
+import { parRubrique } from '@/lib/rubriques'
 import { Icon } from '@/components/ui/icon'
 import { BipArt, BipLevel } from '@/components/ui/bip'
 import { subjectCharacter } from '@/lib/matiere-style'
@@ -15,6 +16,7 @@ export type AtlasChapter = {
   titre: string
   dureeEstimeeMinutes: number
   ordre: number
+  rubrique?: string | null
 }
 
 type ChapterAtlasProps = {
@@ -142,48 +144,55 @@ export function ChapterAtlas({
           <h2 id="chapitres" className="bip-heading">
             {term ? 'Résultats' : 'Autres chapitres'}
           </h2>
-          <ol className="divide-y divide-line border-b border-line border-t border-t-current">
-            {rows.map((chapter) => {
-              const pct = progress(chapter)
-              return (
-                <li key={chapter.slug}>
-                  <Link
-                    href={href(chapter)}
-                    className="bip-row grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4 gap-y-1 py-4 px-1 items-center"
-                  >
-                    <strong className="font-extrabold sm:text-lg">{chapter.titre}</strong>
-                    {pct > 0 ? (
-                      <Progress value={pct} complete={done(chapter)} />
-                    ) : (
-                      <span className="inline-flex items-center gap-2 text-sm text-ink-muted">
-                        <svg
-                          width="16"
-                          height="16"
-                          aria-hidden="true"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="2"
-                        >
-                          <circle cx="12" cy="12" r="10" />
-                          <path d="M12 5v7l5 3" />
-                        </svg>
-                        <span>
-                          <span className="sr-only">Lecture ≈ </span>
-                          {formatLectureDuration(chapter.dureeEstimeeMinutes)}
-                        </span>
-                      </span>
-                    )}
-                    <Icon
-                      name="caret-right"
-                      size={18}
-                      className="col-start-2 row-start-1 row-span-2 sm:col-start-3 sm:row-span-1"
-                    />
-                  </Link>
-                </li>
-              )
-            })}
-          </ol>
+          {parRubrique(rows, chapters).map((groupe) => (
+            <div key={groupe.rubrique}>
+              {groupe.rubrique && (
+                <h3 className="mt-6 mb-2 text-lg font-extrabold">{groupe.rubrique}</h3>
+              )}
+              <ol className="divide-y divide-line border-b border-line border-t border-t-current">
+                {groupe.chapitres.map((chapter) => {
+                  const pct = progress(chapter)
+                  return (
+                    <li key={chapter.slug}>
+                      <Link
+                        href={href(chapter)}
+                        className="bip-row grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4 gap-y-1 py-4 px-1 items-center"
+                      >
+                        <strong className="font-extrabold sm:text-lg">{chapter.titre}</strong>
+                        {pct > 0 ? (
+                          <Progress value={pct} complete={done(chapter)} />
+                        ) : (
+                          <span className="inline-flex items-center gap-2 text-sm text-ink-muted">
+                            <svg
+                              width="16"
+                              height="16"
+                              aria-hidden="true"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                            >
+                              <circle cx="12" cy="12" r="10" />
+                              <path d="M12 5v7l5 3" />
+                            </svg>
+                            <span>
+                              <span className="sr-only">Lecture ≈ </span>
+                              {formatLectureDuration(chapter.dureeEstimeeMinutes)}
+                            </span>
+                          </span>
+                        )}
+                        <Icon
+                          name="caret-right"
+                          size={18}
+                          className="col-start-2 row-start-1 row-span-2 sm:col-start-3 sm:row-span-1"
+                        />
+                      </Link>
+                    </li>
+                  )
+                })}
+              </ol>
+            </div>
+          ))}
         </section>
       )}
     </>

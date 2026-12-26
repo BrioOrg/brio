@@ -30,7 +30,7 @@ class LeconCompetenceServiceTest {
     }
 
     private static Chapitre chapitre(String id, String niveau, String matiere, String contentJson) {
-        return new Chapitre(id, contentJson, niveau, matiere, 0, "published", id, 10, "h-" + id);
+        return new Chapitre(id, contentJson, niveau, matiere, 0, "published", id, 10, null, "h-" + id);
     }
 
     private static String exo(String... codes) {

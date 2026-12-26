@@ -32,6 +32,8 @@ const CatalogueChapitreSchema = z.object({
   titre: z.string(),
   dureeEstimeeMinutes: z.number(),
   ordre: z.number(),
+  // Heading the chapter is listed under (ADR 0064); null when the subject is a single list.
+  rubrique: z.string().nullish(),
 })
 
 const CatalogueMatiereSchema = z.object({

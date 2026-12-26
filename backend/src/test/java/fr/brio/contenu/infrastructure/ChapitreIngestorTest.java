@@ -74,6 +74,18 @@ class ChapitreIngestorTest {
     }
 
     @Test
+    void shouldKeepTheHeadingOfAChapterWhenItHasOne() throws Exception {
+        JsonNode doc = loadFixture();
+        tx.ingestDocument(doc, "3e", "mathematiques", 0);
+        ((com.fasterxml.jackson.databind.node.ObjectNode) doc).put("strand", "Lire");
+        tx.ingestDocument(doc, "3e", "mathematiques", 0);
+
+        ArgumentCaptor<Chapitre> captor = ArgumentCaptor.forClass(Chapitre.class);
+        verify(chapitreRepository, org.mockito.Mockito.times(2)).save(captor.capture());
+        assertThat(captor.getAllValues()).extracting(Chapitre::getRubrique).containsExactly(null, "Lire");
+    }
+
+    @Test
     void shouldReturnCreatedStatusOnFirstIngest() throws Exception {
         JsonNode doc = loadFixture();
         ChapterResult result = tx.ingestDocument(doc, "3e", "mathematiques", 0);
@@ -84,7 +96,7 @@ class ChapitreIngestorTest {
     void shouldSkipChapterWhenHashUnchanged() throws Exception {
         JsonNode doc = loadFixture();
         String hash = tx.computeHash(doc);
-        Chapitre existing = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, hash);
+        Chapitre existing = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, null, hash);
         doReturn(Optional.of(existing)).when(chapitreRepository).findById("theoreme-de-pythagore");
 
         ChapterResult result = tx.ingestDocument(doc, "3e", "mathematiques", 0);
@@ -97,7 +109,7 @@ class ChapitreIngestorTest {
     @Test
     void shouldUpdateChapterWhenHashDiffers() throws Exception {
         JsonNode doc = loadFixture();
-        Chapitre existing = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, "stale-hash");
+        Chapitre existing = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, null, "stale-hash");
         doReturn(Optional.of(existing)).when(chapitreRepository).findById("theoreme-de-pythagore");
 
         ChapterResult result = tx.ingestDocument(doc, "3e", "mathematiques", 0);
@@ -124,7 +136,7 @@ class ChapitreIngestorTest {
         Exercice existingEx = Exercice.pourChapitre(existingUuid, "theoreme-de-pythagore",
                 "ex-reconnaitre-hypotenuse", "multiple-choice", "{}", List.of(), null);
 
-        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, "stale");
+        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, null, "stale");
         doReturn(Optional.of(existingChapter)).when(chapitreRepository).findById("theoreme-de-pythagore");
         doReturn(List.of(existingEx)).when(exerciceRepository).findByChapitreId("theoreme-de-pythagore");
 
@@ -142,7 +154,7 @@ class ChapitreIngestorTest {
         Exercice orphan = Exercice.pourChapitre(UUID.randomUUID(), "theoreme-de-pythagore",
                 "old-exercise-slug", "numeric", "{}", List.of(), null);
 
-        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, "stale");
+        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, null, "stale");
         doReturn(Optional.of(existingChapter)).when(chapitreRepository).findById("theoreme-de-pythagore");
         doReturn(List.of(orphan)).when(exerciceRepository).findByChapitreId("theoreme-de-pythagore");
 
@@ -164,7 +176,7 @@ class ChapitreIngestorTest {
                 "ex-reconnaitre-hypotenuse", "multiple-choice", "{}", List.of(), null);
         retired.retire();
 
-        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, "stale");
+        Chapitre existingChapter = new Chapitre("theoreme-de-pythagore", "{}", "3e", "mathematiques", 0, "published", "T", 0, null, "stale");
         doReturn(Optional.of(existingChapter)).when(chapitreRepository).findById("theoreme-de-pythagore");
         doReturn(List.of(retired)).when(exerciceRepository).findByChapitreId("theoreme-de-pythagore");
 
