@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "id": "phrase-complexe",
+  "title": "Phrase simple, phrase complexe",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver tous les verbes conjugués d’une phrase ;",
+            "délimiter les propositions ;",
+            "distinguer une phrase simple d’une phrase complexe."
+          ]
+        },
+        {
+          "id": "rappel-conjugue",
+          "type": "prose",
+          "text": "Un verbe **conjugué** change avec la personne et le temps : « elle **chante** », « elles **chantaient** ». Un verbe à l’**infinitif** ne change pas : « Elle veut **chanter** », « Elles voulaient **chanter** »."
+        },
+        {
+          "id": "ex-rappel-conjugue",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe conjugué.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "L’orchestre du collège prépare un concert.",
+          "expected": [4],
+          "explanation": "Au passé, on dirait « L’orchestre du collège **préparait** un concert »."
+        },
+        {
+          "id": "ex-rappel-infinitif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « Lina veut jouer du violon », quel verbe est à l’infinitif ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "jouer",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "veut",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Aucun des deux",
+              "correct": false
+            }
+          ],
+          "explanation": "Au passé, « Lina **voulait** jouer du violon » : « veut » a changé, il est conjugué. « jouer » n’a pas changé."
+        }
+      ]
+    },
+    {
+      "id": "la-proposition",
+      "title": "Qu’est-ce qu’une proposition ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Lis ces deux phrases. Combien d’actions raconte la première ? Et la seconde ?"
+        },
+        {
+          "id": "phrase-une-proposition",
+          "type": "sentence",
+          "text": "[Le chef] [lève] [sa baguette].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "Un seul verbe conjugué : « lève »."
+        },
+        {
+          "id": "phrase-deux-propositions",
+          "type": "sentence",
+          "text": "[Le chef] [lève] [sa baguette] et [le silence] [s’installe].",
+          "groups": ["subject", "verb", "direct-object", "subject", "verb"],
+          "caption": "Deux verbes conjugués, « lève » et « s’installe », chacun avec son sujet."
+        },
+        {
+          "id": "def-proposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La proposition",
+          "text": "Une **proposition** est un groupe de mots organisé autour d’**un verbe conjugué**. Il y a autant de propositions que de verbes conjugués."
+        },
+        {
+          "id": "table-delimiter",
+          "type": "table",
+          "headers": ["Étape", "Exemple"],
+          "rows": [
+            ["La phrase", "Le rideau s’ouvre et les élèves saluent."],
+            ["Je repère les verbes conjugués", "Le rideau **s’ouvre** et les élèves **saluent**."],
+            ["J’associe à chacun son sujet", "*Le rideau* s’ouvre ; *les élèves* saluent."],
+            ["Je sépare les propositions", "[Le rideau s’ouvre] et [les élèves saluent]."]
+          ]
+        },
+        {
+          "id": "ex-deux-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes conjugués.",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-proposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La salle applaudit, puis les lumières baissent.",
+          "expected": [2, 6],
+          "explanation": "La salle **applaudissait**, les lumières **baissaient** : les deux verbes changent au passé. Il y a donc deux propositions."
+        },
+        {
+          "id": "ex-compter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien y a-t-il de propositions dans « Le piano commence, la flûte répond et le public écoute » ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-proposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Deux",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Trois",
+              "correct": true
+            }
+          ],
+          "explanation": "Trois verbes conjugués : « commence », « répond », « écoute ». Il y a donc trois propositions."
+        },
+        {
+          "id": "ex-delimiter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel découpage sépare bien les propositions ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-proposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "[Malo tourne la page mais] [Lina joue par cœur.]",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "[Malo tourne la page] mais [Lina joue par cœur].",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "[Malo tourne] [la page mais Lina] [joue par cœur].",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque proposition réunit un verbe, son sujet et ses compléments. Le mot « mais » relie les deux : il reste entre elles."
+        }
+      ]
+    },
+    {
+      "id": "simple-ou-complexe",
+      "title": "Simple ou complexe ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-simple-complexe",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Phrase simple et phrase complexe",
+          "text": "Une **phrase simple** contient **un seul** verbe conjugué, donc une proposition. Une **phrase complexe** en contient **au moins deux**."
+        },
+        {
+          "id": "ex-reconnaitre-complexe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est complexe ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le concert commence à huit heures dans la grande salle du collège.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Malo range les chaises et Lina ferme le piano.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les longues répétitions du mercredi fatiguent les musiciens.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux verbes conjugués : « range » et « ferme ». Les deux autres phrases n’en ont qu’un : « commence » et « fatiguent »."
+        },
+        {
+          "id": "piege-longueur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 1 : longue ne veut pas dire complexe",
+          "text": "« Hier soir, sur la scène du théâtre, une jeune violoniste a joué un air très lent. » Cette phrase est longue, mais elle a un seul verbe conjugué : elle est **simple**. « Il joue, elle chante. » est courte, mais **complexe**."
+        },
+        {
+          "id": "piege-infinitif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 2 : l’infinitif ne compte pas",
+          "text": "« Lina **aime** jouer devant un public. » Seul « aime » est conjugué. La phrase est **simple**."
+        },
+        {
+          "id": "piege-compose",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Piège 3 : un temps composé, un seul verbe",
+          "text": "« Les musiciens **ont salué** le public. » L’auxiliaire et le participe passé forment ensemble **un** verbe conjugué. La phrase est **simple**."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Simple ou complexe ? Compte les verbes conjugués.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Inès a oublié sa partition. » : phrase {}. « Le chef sourit car le concert plaît. » : phrase {}.",
+          "bank": ["simple", "complexe", "nominale"],
+          "expected": ["simple", "complexe"],
+          "explanation": "« a oublié » est un seul verbe, au passé composé. Dans l’autre phrase, il y a deux verbes conjugués : « sourit » et « plaît »."
+        },
+        {
+          "id": "ex-piege-infinitif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la phrase « Malo espère devenir chanteur » est-elle simple ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce qu’elle est courte.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que « espère » est le seul verbe conjugué.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’elle a un seul sujet.",
+              "correct": false
+            }
+          ],
+          "explanation": "« devenir » est à l’infinitif : il ne compte pas. La longueur ne prouve rien, et une phrase complexe peut avoir un seul sujet : « Malo chante et danse »."
+        },
+        {
+          "id": "ex-seul-conjugue",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Cette phrase est simple. Touche son seul verbe conjugué.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Avant de jouer, Lina respire pour oublier sa peur.",
+          "expected": [4],
+          "explanation": "« Avant de jouer, Lina **respirait** pour oublier sa peur » : « jouer » et « oublier » sont à l’infinitif et ne changent pas."
+        }
+      ]
+    },
+    {
+      "id": "passer-de-l-une-a-l-autre",
+      "title": "Passer de l’une à l’autre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "intro-transformer",
+          "type": "prose",
+          "text": "Une phrase complexe évite d’écrire une suite de phrases trop courtes. À l’inverse, couper une phrase trop longue la rend plus claire. Savoir faire les deux t’aide à mieux écrire."
+        },
+        {
+          "id": "ex-reunir",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis ces deux phrases en une seule phrase complexe avec « et ».",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La musique ralentit. Les danseurs s’arrêtent.",
+          "expected": [
+            "La musique ralentit et les danseurs s’arrêtent.",
+            "La musique ralentit, et les danseurs s’arrêtent."
+          ],
+          "explanation": "« La musique ralentit **et** les danseurs s’arrêtent. » Une seule phrase, deux verbes conjugués : elle est complexe."
+        },
+        {
+          "id": "ex-couper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le rideau tombe et la salle se vide. » Comment en faire deux phrases simples ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le rideau tombe. La salle se vide.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le rideau tombe, la salle se vide.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le rideau tombe. Et vide.",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque phrase garde son sujet et son verbe conjugué, avec un point et une majuscule. Avec une virgule, il n’y a toujours qu’**une** phrase, et elle est complexe."
+        },
+        {
+          "id": "ex-devenir-complexe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle suite rend la phrase « Les spectateurs attendent … » complexe ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dans le grand hall du théâtre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "depuis presque une heure",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "et le chef cherche ses lunettes",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette suite apporte un deuxième verbe conjugué, « cherche ». Les deux autres sont des compléments circonstanciels sans verbe."
+        }
+      ]
+    },
+    {
+      "id": "exercices-phrases",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-trois-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois verbes conjugués.",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-proposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le batteur compte, la chanteuse approche du micro et tout le monde retient son souffle.",
+          "expected": [2, 5, 12],
+          "explanation": "« compte », « approche » et « retient » changeraient au passé : comptait, approchait, retenait. La phrase a trois propositions."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Trois de ces phrases sont simples. Laquelle est complexe ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nora voudrait apprendre à jouer du tambour.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les trompettes ont résonné jusque dans la cour.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Quand le chef arrive, les bavardages cessent.",
+              "correct": true
+            },
+            {
+              "id": "d",
+              "text": "Après le concert, les parents félicitent la chorale.",
+              "correct": false
+            }
+          ],
+          "explanation": "« arrive » et « cessent » sont conjugués. « voudrait apprendre à jouer » a deux infinitifs, et « ont résonné » est un seul verbe."
+        },
+        {
+          "id": "ex-compter-propositions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Combien chaque phrase a-t-elle de propositions ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-proposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Lina va jouer son premier solo. » : {}. « Le public se lève, crie et applaudit. » : {}.",
+          "bank": ["quatre", "une", "deux", "trois"],
+          "expected": ["une", "trois"],
+          "explanation": "« va jouer » : seul « va » est conjugué. Dans la seconde phrase, « se lève », « crie » et « applaudit » ont le même sujet, mais ce sont trois verbes conjugués."
+        },
+        {
+          "id": "ex-verifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tom affirme : « La phrase “Les choristes ont répété et ont ri” est simple, car elle a un seul sujet. » Que lui réponds-tu ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a raison : un seul sujet, donc une phrase simple.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il a tort : elle a quatre verbes conjugués.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il a tort : elle a deux verbes conjugués.",
+              "correct": true
+            }
+          ],
+          "explanation": "On compte les **verbes conjugués**, pas les sujets : « ont répété » et « ont ri » font deux propositions. Chaque temps composé compte pour un seul verbe."
+        },
+        {
+          "id": "ex-reunir-mais",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis ces deux phrases en une seule phrase complexe avec « mais ».",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-simple-complexe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Lina tremble un peu. Elle joue sans se tromper.",
+          "expected": [
+            "Lina tremble un peu, mais elle joue sans se tromper.",
+            "Lina tremble un peu mais elle joue sans se tromper.",
+            "Lina tremble un peu, mais joue sans se tromper.",
+            "Lina tremble un peu mais joue sans se tromper."
+          ],
+          "explanation": "« Lina tremble un peu, **mais** elle joue sans se tromper. » Deux verbes conjugués, « tremble » et « joue ». « se tromper » est à l’infinitif."
+        }
+      ]
+    }
+  ]
+}
