@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "id": "classes-de-mots",
+  "title": "Les classes de mots",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître un nom, un déterminant, un adjectif, un pronom et un verbe ;",
+            "dire quels mots peuvent changer de forme ;",
+            "ne plus confondre la classe d’un mot et sa fonction."
+          ]
+        },
+        {
+          "id": "rappel-dictionnaire",
+          "type": "prose",
+          "text": "Dans un dictionnaire, chaque mot est suivi d’une abréviation : *n.* pour nom, *adj.* pour adjectif, *v.* pour verbe. C’est sa **classe** : la famille à laquelle il appartient."
+        },
+        {
+          "id": "ex-rappel-familles",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Range chaque mot dans sa famille.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "« chapiteau » est un {}. « jongler » est un {}. « joyeux » est un {}.",
+          "bank": ["adjectif", "pronom", "verbe", "nom"],
+          "expected": ["nom", "verbe", "adjectif"],
+          "explanation": "« chapiteau » nomme une chose. « jongler » se conjugue : je jongle, tu jongles. « joyeux » dit comment est quelqu’un."
+        },
+        {
+          "id": "ex-rappel-noms",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux noms.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le clown porte un chapeau.",
+          "expected": [1, 4],
+          "explanation": "« clown » et « chapeau » nomment une personne et une chose. On peut mettre *un* devant : un clown, un chapeau."
+        }
+      ]
+    },
+    {
+      "id": "des-mots-qui-changent",
+      "title": "Des mots qui changent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Voici la même phrase, au singulier puis au pluriel. Cherche les mots qui ont changé, puis ceux qui sont restés identiques."
+        },
+        {
+          "id": "table-observer",
+          "type": "table",
+          "headers": ["Au singulier", "Au pluriel", "Le mot change ?"],
+          "rows": [
+            ["Le", "Les", "oui"],
+            ["petit", "petits", "oui"],
+            ["acrobate", "acrobates", "oui"],
+            ["saute", "sautent", "oui"],
+            ["très", "très", "non"],
+            ["haut", "haut", "non"]
+          ]
+        },
+        {
+          "id": "def-variable",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Variable ou invariable ?",
+          "text": "Un mot **variable** peut changer de forme : au pluriel, au féminin, ou selon la personne et le temps. Un mot **invariable** s’écrit toujours de la même façon."
+        },
+        {
+          "id": "table-variables",
+          "type": "table",
+          "headers": ["Classe", "À quoi la reconnaître", "Exemples"],
+          "rows": [
+            ["Nom", "Il nomme un être, une chose, une idée", "clown, piste, joie, Nora"],
+            ["Déterminant", "Il est placé devant le nom", "le, une, mes, cette, trois"],
+            ["Adjectif", "Il précise le nom et s’accorde avec lui", "grand, joyeuse, rouges"],
+            ["Pronom", "Souvent, il remplace un nom", "il, elles, nous, la, celui-ci"],
+            ["Verbe", "Il se conjugue", "saute, riait, finiront"]
+          ]
+        },
+        {
+          "id": "note-invariables",
+          "type": "callout",
+          "variant": "note",
+          "title": "Et les mots invariables ?",
+          "text": "Les adverbes (*très*, *hier*, *vite*), les prépositions (*dans*, *avec*, *pour*) et les conjonctions (*et*, *mais*, *quand*) ne changent jamais de forme."
+        },
+        {
+          "id": "ex-variable-ou-non",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est **invariable** ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "joyeux",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "souvent",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "piste",
+              "correct": false
+            }
+          ],
+          "explanation": "« souvent » est un adverbe : il s’écrit toujours pareil. On écrit « joyeuse » au féminin et « pistes » au pluriel."
+        },
+        {
+          "id": "ex-changer-au-pluriel",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Tu mets « Le jeune magicien » au pluriel. Touche les quatre mots qui vont changer.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le jeune magicien arrive toujours en retard.",
+          "expected": [0, 1, 2, 3],
+          "explanation": "« **Les jeunes magiciens arrivent** toujours en retard. »"
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Trois de ces mots sont des adjectifs. Quel est l’intrus ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "agile",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "drôle",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "trapèze",
+              "correct": true
+            },
+            {
+              "id": "d",
+              "text": "courageux",
+              "correct": false
+            }
+          ],
+          "explanation": "« trapèze » est un nom : on dit « un trapèze ». Les trois autres précisent un nom : une acrobate **agile**, un numéro **drôle**, un dompteur **courageux**."
+        }
+      ]
+    },
+    {
+      "id": "trouver-la-classe",
+      "title": "Trouver la classe d’un mot",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "intro-tests",
+          "type": "prose",
+          "text": "Tu hésites ? Ne regarde pas seulement le mot : **manipule-le** dans sa phrase."
+        },
+        {
+          "id": "table-tests",
+          "type": "table",
+          "headers": ["Je pense à…", "Je vérifie"],
+          "rows": [
+            ["un nom", "Je peux mettre un déterminant devant : **un** saut, **cette** joie"],
+            ["un déterminant", "Je peux le remplacer par *un*, *le*, *mon* ou *ce*"],
+            [
+              "un adjectif",
+              "Je peux le remplacer par un autre adjectif : un clown **triste**, un clown **drôle**"
+            ],
+            [
+              "un pronom",
+              "Je peux le remplacer par un groupe nominal : **elle** saute → **Nora** saute"
+            ],
+            ["un verbe", "Je peux le conjuguer : il saute, il **sautait**, il **sautera**"]
+          ]
+        },
+        {
+          "id": "phrase-natures",
+          "type": "sentence",
+          "text": "[Ces] [jeunes] [jongleurs] [lancent] [six] [balles].",
+          "groups": ["determiner", "adjective", "noun", "verb", "determiner", "noun"],
+          "caption": "« six » est un déterminant : il est placé devant le nom « balles »."
+        },
+        {
+          "id": "ex-determinants",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois déterminants.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ma sœur applaudit les acrobates pendant deux minutes.",
+          "expected": [0, 3, 6],
+          "explanation": "« Ma », « les » et « deux » sont placés devant un nom : sœur, acrobates, minutes."
+        },
+        {
+          "id": "ex-adjectifs",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux adjectifs.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Une immense toile bleue couvre la piste.",
+          "expected": [1, 3],
+          "explanation": "« immense » et « bleue » précisent le nom « toile ». On pourrait dire « une **vieille** toile **rouge** »."
+        },
+        {
+          "id": "ex-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase y a-t-il un pronom ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nora salue le public.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le public applaudit Nora.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle salue le public.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Elle » remplace un nom, par exemple « Nora ». Dans les deux autres phrases, « Nora » est un nom propre et « le » un déterminant."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la classe de chaque mot de « Notre cheval galope ».",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Notre » est un {}, « cheval » est un {}, « galope » est un {}.",
+          "bank": ["verbe", "adjectif", "nom", "déterminant"],
+          "expected": ["déterminant", "nom", "verbe"],
+          "explanation": "« Notre » est placé devant le nom « cheval » : on pourrait dire « **Le** cheval ». « galope » se conjugue : il galopait."
+        }
+      ]
+    },
+    {
+      "id": "deux-pieges",
+      "title": "Deux pièges",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "piege-meme-forme",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un même mot peut changer de classe",
+          "text": "« Il **ferme** la porte » : *ferme* se conjugue, c’est un verbe. « Il visite une **ferme** » : c’est un nom. « Il parle d’une voix **ferme** » : c’est un adjectif. Seule la phrase permet de répondre."
+        },
+        {
+          "id": "ex-porte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « porte » est-il un verbe ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le clown porte une perruque.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La porte du cirque grince.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le magicien passe par la porte.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Le clown **portait** une perruque » : le mot se conjugue. Dans les deux autres phrases, on trouve « la » devant « porte » : c’est un nom."
+        },
+        {
+          "id": "tip-le-la-les",
+          "type": "callout",
+          "variant": "tip",
+          "title": "*le*, *la*, *les* : déterminant ou pronom ?",
+          "text": "Devant un **nom**, c’est un déterminant : « **la** piste ». Devant un **verbe**, c’est un pronom : « Il **la** traverse »."
+        },
+        {
+          "id": "ex-les",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le dompteur les appelle. » Quelle est la classe de « les » ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un déterminant, car « les » est au pluriel.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un pronom, car il est devant un verbe et remplace un nom.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un nom, car il désigne des animaux.",
+              "correct": false
+            }
+          ],
+          "explanation": "« les » est placé devant le verbe « appelle » et remplace un groupe nominal, par exemple « les chevaux ». Un déterminant aussi peut être au pluriel, mais il est devant un nom."
+        },
+        {
+          "id": "piege-fonction",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Classe et fonction, ce n’est pas la même chose",
+          "text": "La **classe** dit ce qu’**est** le mot : un nom, un verbe… La **fonction** dit son **rôle** dans la phrase : sujet, COD… « clown » est toujours un nom. Il est dans le sujet de « Le clown rit », et dans le COD de « Je vois le clown »."
+        },
+        {
+          "id": "ex-classe-fonction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle réponse donne la **classe** du mot « jongleuse » dans « La jongleuse sourit » ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est le sujet du verbe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est un nom.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est elle qui sourit.",
+              "correct": false
+            }
+          ],
+          "explanation": "« nom » est une classe. « sujet » est une fonction : c’est le rôle du groupe « La jongleuse » dans cette phrase."
+        }
+      ]
+    },
+    {
+      "id": "exercices-classes",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes conjugués.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le rideau s’ouvre et les musiciens entrent.",
+          "expected": [3, 7],
+          "explanation": "On dirait au passé « Le rideau s’**ouvrait** et les musiciens **entraient** »."
+        },
+        {
+          "id": "ex-pronoms",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux pronoms.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le public aime Nora : il la rappelle trois fois.",
+          "expected": [4, 5],
+          "explanation": "« il » remplace « Le public », et « la » remplace « Nora ». Devant le verbe « rappelle », « la » est un pronom."
+        },
+        {
+          "id": "ex-mots-variables",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle liste tous les mots sont-ils variables ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "piste, grand, chanter",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "piste, avec, chanter",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "piste, grand, demain",
+              "correct": false
+            }
+          ],
+          "explanation": "Un nom, un adjectif et un verbe : les trois peuvent changer de forme. « avec » est une préposition et « demain » un adverbe : ils sont invariables."
+        },
+        {
+          "id": "ex-donner-la-classe",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Dans « Un rire fou secoue la salle », donne la classe des trois mots.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« rire » est un {}, « fou » est un {}, « secoue » est un {}.",
+          "bank": ["nom", "pronom", "verbe", "adjectif"],
+          "expected": ["nom", "adjectif", "verbe"],
+          "explanation": "On dit « **un** rire » : ici, c’est un nom, même si le verbe *rire* existe. « fou » précise ce nom, et « secoue » se conjugue."
+        },
+        {
+          "id": "ex-remplacer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Un clown **triste** entre en piste. » Quel mot, de la même classe, peut remplacer « triste » ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tristesse",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "lentement",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "maladroit",
+              "correct": true
+            }
+          ],
+          "explanation": "« triste » est un adjectif : on peut dire « un clown **maladroit** ». « tristesse » est un nom et « lentement » un adverbe invariable."
+        },
+        {
+          "id": "ex-tout-au-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Un acrobate » par « Des acrobates ». Change seulement les mots qui doivent changer.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Un acrobate prudent vérifie toujours la corde.",
+          "expected": ["Des acrobates prudents vérifient toujours la corde."],
+          "explanation": "Le déterminant, le nom, l’adjectif et le verbe ont changé. « toujours » est invariable, et « la corde » n’est pas concernée."
+        },
+        {
+          "id": "ex-tour-et-ferme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « tour » et « ferme » sont-ils tous les deux des noms ?",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le magicien ferme la boîte et commence son tour.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le cirque fait le tour de la ferme.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "D’une voix ferme, le magicien annonce un tour.",
+              "correct": false
+            }
+          ],
+          "explanation": "« **le** tour », « **la** ferme » : deux noms. Dans la première phrase, « ferme » se conjugue : c’est un verbe. Dans la dernière, il précise « voix » : c’est un adjectif."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Un seul de ces « leur » est un pronom. Touche-le.",
+          "competencies": ["c3.gra.classes.reconnaitre-variables"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "passage": "Leur numéro commence, le public leur sourit et leur chien aboie.",
+          "expected": [5],
+          "explanation": "« le public **leur** sourit » : « leur » est devant un verbe et veut dire « à eux ». Les deux autres sont devant un nom (numéro, chien) : ce sont des déterminants."
+        }
+      ]
+    }
+  ]
+}
