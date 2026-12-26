@@ -1,3 +1,4 @@
+import type { BipCharacter } from '@/components/ui/bip'
 import type { Catalogue, CoursVisible } from '@/lib/api'
 
 export type MatiereRepere = { code: string; libelle: string }
@@ -22,6 +23,18 @@ export function styleMatiere(code?: string) {
       label: 'Matière non précisée',
     }
   )
+}
+
+const CHARACTERS: Record<string, BipCharacter> = { mathematiques: 'calc', francais: 'plume' }
+
+/** The Bip character of a subject; the book stands for any subject without its own. */
+export function subjectCharacter(code?: string): BipCharacter {
+  return (code && CHARACTERS[code]) || 'book'
+}
+
+/** The subject in a catalogue chapter's path (`/6e/francais/<slug>`); a teacher course has none. */
+export function subjectOfPath(path?: string): string | undefined {
+  return path?.match(/^\/[3-6]e\/([^/]+)\/[^/]+$/)?.[1]
 }
 
 /** Resolve only sources actually present in the catalogue or the student's visible library. */

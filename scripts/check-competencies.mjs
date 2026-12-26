@@ -16,14 +16,24 @@ import { join, relative } from "node:path";
 const repoRoot = new URL("..", import.meta.url).pathname;
 
 const CODE_PATTERN =
-  /^c[34]\.(num|geo|gm|ogd|algo)\.[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
+  /^c[34]\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\.[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-const DOMAIN_BY_ABBREV = {
-  num: "nombres-et-calculs",
-  geo: "espace-et-geometrie",
-  gm: "grandeurs-et-mesures",
-  ogd: "organisation-et-gestion-de-donnees-fonctions",
-  algo: "algorithmique-et-programmation",
+// Per subject: a French file cannot declare a maths domain, nor the reverse.
+const DOMAINS_BY_SUBJECT = {
+  mathematiques: {
+    num: "nombres-et-calculs",
+    geo: "espace-et-geometrie",
+    gm: "grandeurs-et-mesures",
+    ogd: "organisation-et-gestion-de-donnees-fonctions",
+    algo: "algorithmique-et-programmation",
+  },
+  francais: {
+    lec: "lecture",
+    cul: "culture-litteraire-et-artistique",
+    ecr: "ecriture",
+    voc: "vocabulaire",
+    gra: "grammaire-et-orthographe",
+  },
 };
 
 const errors = [];
@@ -63,8 +73,9 @@ if (referentialFiles.length === 0) {
 
 const knownCodes = new Set();
 const deprecatedCodes = new Set();
+const subjectOfCode = new Map();
 
-// Map: niveau → Set of programme values seen on non-deprecated entries (for invariant check).
+// Map: "matiere niveau" → Set of programme values on non-deprecated entries (invariant check).
 const programmeByNiveau = {};
 
 for (const file of referentialFiles) {
@@ -72,6 +83,11 @@ for (const file of referentialFiles) {
   if (!doc) continue;
   if (!Array.isArray(doc.competences)) {
     fail(file, "missing 'competences' array");
+    continue;
+  }
+  const domains = DOMAINS_BY_SUBJECT[doc.matiere];
+  if (!domains) {
+    fail(file, `unknown matiere: ${JSON.stringify(doc.matiere)}`);
     continue;
   }
   for (const entry of doc.competences) {
@@ -85,6 +101,8 @@ for (const file of referentialFiles) {
       continue;
     }
 
+    subjectOfCode.set(code, doc.matiere);
+
     const isDeprecated = typeof entry.deprecatedSince === "string";
     if (isDeprecated) {
       deprecatedCodes.add(code);
@@ -96,10 +114,10 @@ for (const file of referentialFiles) {
     if (entry.cycle !== Number(cyclePart.slice(1))) {
       fail(file, `${code}: cycle ${entry.cycle} contradicts code prefix ${cyclePart}`);
     }
-    if (entry.domaine !== DOMAIN_BY_ABBREV[domainAbbrev]) {
+    if (entry.domaine !== domains[domainAbbrev]) {
       fail(
         file,
-        `${code}: domaine '${entry.domaine}' contradicts code segment '${domainAbbrev}' (expected '${DOMAIN_BY_ABBREV[domainAbbrev]}')`,
+        `${code}: domaine '${entry.domaine}' contradicts code segment '${domainAbbrev}' (expected '${domains[domainAbbrev]}')`,
       );
     }
 
@@ -108,20 +126,21 @@ for (const file of referentialFiles) {
         fail(file, `${code}: non-deprecated entry is missing 'programme' field`);
       } else {
         for (const niveau of (entry.niveaux ?? [])) {
-          if (!programmeByNiveau[niveau]) programmeByNiveau[niveau] = new Set();
-          programmeByNiveau[niveau].add(entry.programme);
+          const key = `${doc.matiere} ${niveau}`;
+          if (!programmeByNiveau[key]) programmeByNiveau[key] = new Set();
+          programmeByNiveau[key].add(entry.programme);
         }
       }
     }
   }
 }
 
-// Invariant: for each niveau, all non-deprecated entries must share one programme value.
+// Invariant: for each subject and niveau, all non-deprecated entries must share one programme value.
 for (const [niveau, programmes] of Object.entries(programmeByNiveau)) {
   if (programmes.size > 1) {
     errors.push(
       `Referential invariant violated: niveau '${niveau}' has entries from multiple programmes (${[...programmes].join(", ")}). ` +
-      "Each niveau must belong to exactly one non-deprecated programme.",
+      "Each niveau of a subject must belong to exactly one non-deprecated programme.",
     );
   }
 }
@@ -158,6 +177,8 @@ for (const file of chapterFiles) {
       fail(file, `deprecated competency code: ${code} — content must reference only non-deprecated codes`);
     } else if (!knownCodes.has(code)) {
       fail(file, `unknown competency code: ${code}`);
+    } else if (doc.subject && doc.subject !== subjectOfCode.get(code)) {
+      fail(file, `${code} belongs to ${subjectOfCode.get(code)}, not to ${doc.subject}`);
     }
   }
 }

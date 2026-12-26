@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import { getCatalogue } from '@/lib/api'
 import { SiteHeader } from '@/components/site-header'
 import { BipFeature } from '@/components/ui/bip'
+import { subjectCharacter } from '@/lib/matiere-style'
 import { PageMain, PageTitle } from '@/components/ui/page'
 import { EmptyState } from '@/components/ui/empty-state'
 
@@ -44,7 +45,7 @@ export default async function NiveauPage({ params }: { params: Promise<{ niveau:
                     title={matiereLibelle}
                     detail={`${chapitres.length} chapitre${chapitres.length > 1 ? 's' : ''}`}
                     action="Voir les chapitres"
-                    character={matiereCode === 'mathematiques' ? 'calc' : 'book'}
+                    character={subjectCharacter(matiereCode)}
                   />
                 </li>
               ))}

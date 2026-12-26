@@ -13,7 +13,7 @@ export function RichTextRenderer({ text }: { text: string }) {
   )
 }
 
-function RichTextSpan({ token }: { token: RichTextToken }) {
+export function RichTextSpan({ token }: { token: RichTextToken }) {
   switch (token.kind) {
     case 'text':
       return <>{token.value}</>

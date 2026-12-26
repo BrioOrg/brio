@@ -227,7 +227,7 @@ export default function DesignPage() {
             <BipAction href="/">Accueil</BipAction>
           </div>
           <ul className="flex flex-wrap gap-3">
-            {(['pancakes', 'taxi', 'percent', 'calc', 'tomato'] as const).map((name) => (
+            {(['pancakes', 'taxi', 'percent', 'calc', 'tomato', 'plume'] as const).map((name) => (
               <li key={name}>
                 <span className="bip-stamp">
                   <BipArt name={name} />

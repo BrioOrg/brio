@@ -60,6 +60,11 @@ si un code est ainsi partagé pour en garder une trace lisible.
   de formulations correctes : un nom (« hypoténuse »), une définition courte, un terme technique.
   Voir ci-dessous pour les règles d'authoring.
 
+- **`pick-words`** quand la réponse est à repérer dans une phrase ou un court texte (ADR 0060) :
+  `passage` en texte simple, `expected` = rangs des mots à partir de 0. L'élève touche les mots.
+  La réponse doit être indiscutable, et le nombre de mots annoncé s'il y en a plusieurs.
+  Un article élidé (« l’ ») et un pronom inversé (« dit-elle ») comptent comme des mots.
+
 - **`free-text`**, **`ordering`** ne sont pas encore utilisables (pas d'évaluateur ou de
   rendu) — ne pas les introduire.
 
@@ -70,7 +75,7 @@ si un code est ainsi partagé pour en garder une trace lisible.
 #### Authoring d'un exercice `short-answer`
 
 L'évaluateur applique un pipeline de normalisation identique à la soumission et à chaque
-`acceptedAnswer` avant de comparer : trim → suppression des accents (NFD) → minuscules (sauf
+`acceptedAnswer` avant de comparer : trim → suppression des accents (sauf `exactSpelling: true`) → minuscules (sauf
 `caseSensitive: true`) → suppression de la ponctuation et des espaces finaux (`[\s.!?;]+`).
 
 **`acceptedAnswers`** — liste exhaustive des formulations correctes après normalisation.
@@ -89,7 +94,13 @@ L'évaluateur applique un pipeline de normalisation identique à la soumission e
   fin d'`acceptedAnswer`.
 
 **`caseSensitive`** — laisser à `false` sauf si la casse est sémantiquement significative
-(noms de points géométriques, variables). La normalisation des accents s'applique toujours.
+(noms de points géométriques, variables). Les accents
+dépendent de `exactSpelling`.
+
+**`exactSpelling`** — `true` quand l'exercice évalue l'orthographe (`a` / `à`, `mange` / `mangé`) :
+les accents comptent. `false` par défaut. Lister alors les graphies admises, dont celles de 1990
+(`"connaître"` et `"connaitre"`). L'apostrophe (`'` ou `’`), les espaces et `œ` / `oe` ne comptent
+jamais. Dans un `fill-blank`, les accents comptent toujours.
 
 **`explanation`** — **obligatoire** sur un `short-answer`. C'est le seul retour disponible
 quand l'élève se trompe ; sans lui, l'interface affiche un message générique qui ne l'aide pas.
@@ -123,7 +134,7 @@ sans attestation devra alors passer la checklist ci-dessous.
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
 2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
-   `numeric`, `short-answer` et `fill-blank` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `numeric`, `short-answer`, `fill-blank` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
    - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :
@@ -703,6 +714,19 @@ jamais à décorer ni à signaler un état (juste, faux, important) : l'encre re
 - **Au plus trois teintes par bloc** : au-delà, `pnpm check:content` avertit. Une teinte hors
   1…4 est une erreur. Une teinte présente dans une figure et dans aucune formule est permise.
 - La couleur n'est jamais le seul indice : l'objet reste nommé (lettre, nombre) aux deux endroits.
+
+### Textes à étudier (ADR 0059)
+
+Un bloc `extract` porte un extrait : `layout` (`prose`, `verse`, `theatre`), `author`, `work`, et si
+possible `date` et `edition` (édition ou traduction **réellement copiée**). Un texte n'est jamais écrit
+de mémoire : il est copié d'une édition identifiée, puis comparé mot à mot.
+
+- `passages` : un paragraphe, un vers ou une réplique par entrée. C'est ce qui est numéroté, jamais la
+  ligne imprimée, qui change avec la largeur de l'écran. Dans un énoncé, écrire « au paragraphe 2 ».
+- `stanza: true` ouvre une strophe ; `speaker` nomme le personnage (absent sur une didascalie).
+- `glossary` : les mots expliqués au toucher, écrits exactement comme dans le texte.
+- Une question sur le texte porte `"about": { "extract": "<id>", "from": 2, "to": 3 }` : l'élève rouvre
+  le texte depuis la question, passages surlignés. Sans `from`, tout le texte est lié.
 
 ### Callouts
 

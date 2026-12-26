@@ -77,7 +77,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^c[34]\\.(num|geo|gm|ogd|algo)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
         "maxLength": 128
       },
       "uniqueItems": true
@@ -130,6 +130,7 @@
         { "$ref": "#/$defs/probabilitySimulatorBlock" },
         { "$ref": "#/$defs/objectivesBlock" },
         { "$ref": "#/$defs/listBlock" },
+        { "$ref": "#/$defs/extractBlock" },
         { "$ref": "#/$defs/unknownBlock" }
       ]
     },
@@ -259,6 +260,17 @@
           "description": "Optional worked correction shown after answering. Grounds AI correction feedback.",
           "$ref": "#/$defs/richText"
         },
+        "about": {
+          "description": "The text this question is about (ADR 0059): an extract block of the same document, and optionally the passages to look at. Both ends are included.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["extract"],
+          "properties": {
+            "extract": { "$ref": "#/$defs/nodeId" },
+            "from": { "type": "integer", "minimum": 1 },
+            "to": { "type": "integer", "minimum": 1 }
+          }
+        },
         "program": {
           "description": "Optional link to a Scratch programme this exercise predicts (ADR 0031 §7, #232). check-content runs the evaluator on the referenced programme and verifies what the sprite says (the last « dire ») against the expected answer, so a wrong computation is a CI error. Only for a numeric exercise, or a multiple-choice whose single correct choice is a number.",
           "type": "object",
@@ -293,6 +305,10 @@
         {
           "if": { "properties": { "exerciseType": { "const": "fill-blank" } } },
           "then": { "$ref": "#/$defs/fillBlankFields" }
+        },
+        {
+          "if": { "properties": { "exerciseType": { "const": "pick-words" } } },
+          "then": { "$ref": "#/$defs/pickWordsFields" }
         },
         {
           "if": { "properties": { "exerciseType": { "const": "free-text" } } },
@@ -349,7 +365,12 @@
           "uniqueItems": true
         },
         "caseSensitive": {
-          "description": "Controls case-folding only. NFD normalisation and accent removal always apply regardless of this flag — a student typing on a phone keyboard should not be penalised for missing accents. Use true for answers where letter case is semantically meaningful: variable names (x ≠ X), point labels (M ≠ m). Default false for natural-language answers.",
+          "description": "Controls case-folding only; accents are controlled by exactSpelling. Use true for answers where letter case is semantically meaningful: variable names (x ≠ X), point labels (M ≠ m). Default false for natural-language answers.",
+          "type": "boolean",
+          "default": false
+        },
+        "exactSpelling": {
+          "description": "Accents count (a ≠ à, mange ≠ mangé). For exercises that assess spelling. Default false: a student typing on a phone keyboard is not penalised for missing accents. Apostrophe shape, spaces and ligatures (œ/oe) never count either way.",
           "type": "boolean",
           "default": false
         }
@@ -399,9 +420,28 @@
           "items": { "$ref": "#/$defs/plainText" }
         },
         "caseSensitive": {
-          "description": "Same semantics as short-answer: NFD normalisation and accent removal always apply; this flag only controls case-folding. Default false.",
+          "description": "Controls case-folding only. Accents always count: the student places a tile as the author wrote it. Default false.",
           "type": "boolean",
           "default": false
+        }
+      }
+    },
+
+    "pickWordsFields": {
+      "description": "Extra fields required when exerciseType = 'pick-words' (ADR 0060). The student picks words of 'passage'. 'expected' is a correction field: stripped from the served document, never sent to a student.",
+      "type": "object",
+      "required": ["passage", "expected"],
+      "properties": {
+        "passage": {
+          "description": "Plain text, no markup: every word is a button.",
+          "$ref": "#/$defs/plainText"
+        },
+        "expected": {
+          "description": "Ranks, from 0, of the words to find, as split by packages/content/src/words.ts.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 0 }
         }
       }
     },
@@ -1282,6 +1322,62 @@
       ]
     },
 
+    "extractBlock": {
+      "description": "A passage of a literary or documentary text (ADR 0059). Its passages are numbered as paragraphs, verses or replies, never as printed lines, which move with the screen. Rules beyond this schema: packages/content/src/extract.ts.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "layout", "author", "work", "passages"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nodeId" },
+        "type": { "const": "extract" },
+        "layout": { "type": "string", "enum": ["prose", "verse", "theatre"] },
+        "title": { "$ref": "#/$defs/plainText" },
+        "author": {
+          "description": "Who wrote the text, or « Anonyme ».",
+          "$ref": "#/$defs/plainText"
+        },
+        "work": { "$ref": "#/$defs/plainText" },
+        "date": { "$ref": "#/$defs/plainText" },
+        "edition": {
+          "description": "Edition or translator the text was copied from.",
+          "$ref": "#/$defs/plainText"
+        },
+        "passages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text"],
+            "properties": {
+              "text": { "$ref": "#/$defs/richText" },
+              "speaker": {
+                "description": "Theatre: who speaks. Absent on a stage direction.",
+                "$ref": "#/$defs/plainText"
+              },
+              "stanza": {
+                "description": "Verse: a new stanza starts here.",
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "glossary": {
+          "description": "Words explained on tap. Each term must appear in a passage, as written.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["term", "definition"],
+            "properties": {
+              "term": { "$ref": "#/$defs/plainText" },
+              "definition": { "$ref": "#/$defs/richText" }
+            }
+          }
+        }
+      }
+    },
+
     "tableBlock": {
       "description": "A data table (numeric, variation, conversion). Structure only — no styling, alignment, or colour.",
       "type": "object",
@@ -1509,7 +1605,8 @@
               "calculatrice",
               "simulateur-probabilites",
               "objectives",
-              "list"
+              "list",
+              "extract"
             ]
           }
         }

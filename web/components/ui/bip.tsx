@@ -11,7 +11,7 @@ export function BipLogo({ href, label }: { href: string; label: string }) {
   )
 }
 
-export type BipCharacter = 'book' | 'tomato' | 'pancakes' | 'taxi' | 'percent' | 'calc'
+export type BipCharacter = 'book' | 'tomato' | 'pancakes' | 'taxi' | 'percent' | 'calc' | 'plume'
 
 export function BipArt({ name, className }: { name: BipCharacter; className?: string }) {
   return (

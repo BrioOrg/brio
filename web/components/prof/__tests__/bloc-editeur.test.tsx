@@ -59,6 +59,16 @@ describe('BlocEditeur — réponse courte', () => {
     expect(etat().acceptedAnswers).toEqual(['hypoténuse'])
     expect(etat().caseSensitive).toBe(true)
   })
+
+  it('rend les accents obligatoires, puis retire l’option', async () => {
+    render(<Harnais exerciseType="short-answer" />)
+
+    await userEvent.click(screen.getByLabelText('Accents obligatoires'))
+    expect(etat().exactSpelling).toBe(true)
+
+    await userEvent.click(screen.getByLabelText('Accents obligatoires'))
+    expect(etat().exactSpelling).toBeUndefined()
+  })
 })
 
 describe('BlocEditeur — numérique', () => {

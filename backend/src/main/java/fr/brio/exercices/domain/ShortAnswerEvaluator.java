@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.text.Normalizer;
 import java.util.List;
+import java.util.Locale;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -45,10 +46,12 @@ class ShortAnswerEvaluator implements Evaluator {
 
         boolean caseSensitive = eval.has("caseSensitive") && eval.get("caseSensitive").asBoolean();
 
-        String normalised = normalise(raw, caseSensitive);
+        boolean exactSpelling = eval.path("exactSpelling").asBoolean(false);
+
+        String normalised = normalise(raw, caseSensitive, exactSpelling);
         boolean correct = false;
         for (JsonNode accepted : answersNode) {
-            if (normalised.equals(normalise(accepted.asText(), caseSensitive))) {
+            if (normalised.equals(normalise(accepted.asText(), caseSensitive, exactSpelling))) {
                 correct = true;
                 break;
             }
@@ -60,15 +63,27 @@ class ShortAnswerEvaluator implements Evaluator {
         return new EvaluationResult(correct, score, List.of(), null, explanation);
     }
 
-    // Pipeline: trim → NFD + strip combining marks → lowercase (unless caseSensitive) → strip trailing [\s.!?;]+
-    static String normalise(String text, boolean caseSensitive) {
-        String result = text.trim();
-        result = Normalizer.normalize(result, Normalizer.Form.NFD)
-                .replaceAll("\\p{M}", "");
+    // Pipeline (ADR 0012): typography → NFD + strip combining marks (unless exactSpelling: NFC, accents
+    // kept) → lowercase (unless caseSensitive) → strip trailing [\s.!?;]+
+    static String normalise(String text, boolean caseSensitive, boolean exactSpelling) {
+        String result = foldTypography(text);
+        result = exactSpelling
+                ? Normalizer.normalize(result, Normalizer.Form.NFC)
+                : Normalizer.normalize(result, Normalizer.Form.NFD).replaceAll("\\p{M}", "");
         if (!caseSensitive) {
-            result = result.toLowerCase();
+            result = result.toLowerCase(Locale.ROOT);
         }
-        result = result.replaceAll("[\\s.!?;]+$", "");
-        return result;
+        return result.replaceAll("[\\s.!?;]+$", "");
+    }
+
+    // What the keyboard decides, not the student: apostrophe shape, kind of space, ligatures.
+    private static String foldTypography(String text) {
+        return text.replaceAll("[\u2018\u2019\u02BC]", "'")
+                .replaceAll("[\\s\u00A0\u202F\u2009]+", " ")
+                .replace("\u0153", "oe")
+                .replace("\u0152", "OE")
+                .replace("\u00E6", "ae")
+                .replace("\u00C6", "AE")
+                .strip();
     }
 }

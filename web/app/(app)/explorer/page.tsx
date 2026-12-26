@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { getCatalogue, getNiveauDeLEleve } from '@/lib/api'
 import Link from 'next/link'
 import { BipFeature, BipLevel } from '@/components/ui/bip'
+import { subjectCharacter } from '@/lib/matiere-style'
 import { Icon } from '@/components/ui/icon'
 import { EmptyState } from '@/components/ui/empty-state'
 
@@ -46,7 +47,7 @@ export default async function ExplorerPage() {
                 </>
               }
               detail={`${chapitres.length} chapitre${chapitres.length > 1 ? 's' : ''} à découvrir`}
-              character={matiereCode === 'mathematiques' ? 'calc' : 'book'}
+              character={subjectCharacter(matiereCode)}
               action="Voir les chapitres"
             />
           ))}

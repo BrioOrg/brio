@@ -100,6 +100,10 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, calculatriceText(b));
         }
 
+        if ("extract".equals(type)) {
+            return new TextBlock(id, type, extractText(b));
+        }
+
         // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"; image: "alt"
         String text = b.has("text") ? b.path("text").asText("")
                 : b.has("latex") ? b.path("latex").asText("")
@@ -136,6 +140,32 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             parts.add(b.path("conclusion").asText());
         }
         return String.join(" ; ", parts);
+    }
+
+    /**
+     * A text extract as the tutor reads it (ADR 0059): its source, its passages under the numbers
+     * the student sees, then the explained words.
+     */
+    static String extractText(JsonNode b) {
+        StringBuilder text = new StringBuilder("Texte : ")
+                .append(b.path("author").asText("")).append(", ").append(b.path("work").asText(""));
+        if (b.hasNonNull("date")) {
+            text.append(", ").append(b.path("date").asText());
+        }
+        int number = 1;
+        for (JsonNode passage : b.path("passages")) {
+            text.append("\n[").append(number++).append("] ");
+            String speaker = passage.path("speaker").asText("");
+            if (!speaker.isBlank()) {
+                text.append(speaker).append(" : ");
+            }
+            text.append(passage.path("text").asText("").strip());
+        }
+        for (JsonNode entry : b.path("glossary")) {
+            text.append("\nLexique — ").append(entry.path("term").asText(""))
+                    .append(" : ").append(entry.path("definition").asText(""));
+        }
+        return text.toString();
     }
 
     /**

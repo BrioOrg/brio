@@ -377,3 +377,23 @@ export {
   CALCULATRICE_MAX_EXPRESSIONS,
   MESSAGES_BLOC_CALCULATRICE,
 } from './calculatrice-rules'
+// Text extract (ADR 0059)
+export type {
+  ExtractIssue,
+  ExtractLayout,
+  ExtractLink,
+  ExtractPassage,
+  ExtractSpec,
+  GlossaryEntry,
+} from './extract'
+export {
+  checkExtract,
+  checkExtractLink,
+  formatExtract,
+  linkedRange,
+  markGlossary,
+  parseExtract,
+} from './extract'
+// Words picked in a passage (ADR 0060)
+export type { PassageToken, PickWordsIssue } from './words'
+export { checkPickWords, splitWords, wordsOf } from './words'

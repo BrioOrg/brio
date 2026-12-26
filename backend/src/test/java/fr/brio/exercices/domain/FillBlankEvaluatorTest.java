@@ -48,11 +48,20 @@ class FillBlankEvaluatorTest {
     }
 
     @Test
-    void shouldNormaliseAccentsAndCaseWhenNotCaseSensitive() {
+    void shouldIgnoreCaseWhenNotCaseSensitive() {
         String eval = """
                 {"expected": ["Café"], "caseSensitive": false}
                 """;
-        assertThat(evaluate(eval, "cafe").correct()).isTrue();
+        assertThat(evaluate(eval, "café").correct()).isTrue();
+    }
+
+    @Test
+    void shouldRejectATileThatDiffersOnlyByItsAccent() {
+        String eval = """
+                {"expected": ["à"], "caseSensitive": false}
+                """;
+        assertThat(evaluate(eval, "à").correct()).isTrue();
+        assertThat(evaluate(eval, "a").correct()).isFalse();
     }
 
     @Test

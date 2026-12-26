@@ -7,6 +7,7 @@ import type { ContenuAReprendre, DevoirEleveVue, MaClasse } from '@brio/api-clie
 
 import { ARevoir } from '@/components/a-revoir'
 import { BipAction, BipArt, BipProgress, type BipCharacter } from '@/components/ui/bip'
+import { subjectCharacter } from '@/lib/matiere-style'
 import { Icon } from '@/components/ui/icon'
 import { buildDeck } from '@brio/content'
 import { getChapitreByTriplet, getCatalogue, type CatalogueNiveau } from '@/lib/api'
@@ -217,7 +218,7 @@ function PremiereConnexion({ monNiveau }: { monNiveau?: CatalogueNiveau }) {
                 href={`/${monNiveau.niveauCode}/${matiereCode}`}
                 titre={matiereLibelle}
                 detail={`${chapitres.length} chapitre${chapitres.length > 1 ? 's' : ''}`}
-                art={matiereCode === 'mathematiques' ? 'calc' : 'book'}
+                art={subjectCharacter(matiereCode)}
               />
             </li>
           ))
@@ -296,7 +297,10 @@ function Exercices({
     .sort((a, b) => Number(!!b.illustration) - Number(!!a.illustration))
     .slice(0, 3)
   if (!cards.length) return null
-  const characters: BipCharacter[] = ['book', 'calc', 'tomato']
+  const characters: BipCharacter[] =
+    contenu.matiereCode === 'mathematiques'
+      ? ['book', 'calc', 'tomato']
+      : [subjectCharacter(contenu.matiereCode)]
   return (
     <section aria-labelledby="express-heading">
       <h2 className="bip-heading" id="express-heading">
@@ -309,7 +313,7 @@ function Exercices({
               href={`${lienReprendre(contenu)}?diapo=${encodeURIComponent(id)}`}
               titre={illustration?.[0] ?? title}
               detail={illustration ? `${minutes} min` : `Exercice ${number} · ${minutes} min`}
-              art={illustration?.[1] ?? characters[i]}
+              art={illustration?.[1] ?? characters[i % characters.length]}
             />
           </li>
         ))}

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * How far the maths chapters cover the official programme, and what a finished chapter must
+ * How far a subject's chapters cover the official programme, and what a finished chapter must
  * still fix. Complements check-content (is a file valid?) and check-competencies (do the codes
  * exist?): this one asks whether the catalogue teaches everything, with enough graded practice.
  *
@@ -11,6 +11,8 @@
  *   node scripts/content-coverage.mjs --aveugle <slug>    its exercises as a student receives them,
  *                                                     to solve again without seeing the answers
  *
+ * Maths by default; add `--matiere francais` for another subject.
+ *
  * Zero dependencies.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
@@ -18,7 +20,7 @@ import { fileURLToPath } from 'node:url'
 
 const LEVELS = ['6e', '5e', '4e', '3e']
 /** Same list as backend TypesCorrigeables: the types a submission can grade. */
-const GRADABLE = new Set(['multiple-choice', 'short-answer', 'numeric', 'fill-blank'])
+const GRADABLE = new Set(['multiple-choice', 'short-answer', 'numeric', 'fill-blank', 'pick-words'])
 /** AUTHORING.md, « Volume minimum d'exercices ». */
 const MIN_EXERCISES = 3
 const MAX_PAPER = 2
@@ -27,7 +29,7 @@ const COMPLETION = 0.8
 /** Below this many single-answer QCMs, the position of the right choice says nothing. */
 const MIN_QCM_FOR_POSITION = 4
 /** What a student receives: never an answer, nor an explanation that states it. */
-const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'template', 'bank', 'unit', 'statement', 'program']
+const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'template', 'bank', 'passage', 'unit', 'statement', 'program']
 
 const pct = (n) => `${Math.round(n * 100)} %`
 
@@ -109,13 +111,26 @@ export function blind(exercise) {
 function main(args) {
   const root = new URL('../content/', import.meta.url)
   const read = (path) => JSON.parse(readFileSync(new URL(path, root), 'utf8'))
+  const usage = (message) => {
+    console.error(`✗ ${message}`)
+    return 2
+  }
+  let subject = 'mathematiques'
+  const subjectAt = args.indexOf('--matiere')
+  if (subjectAt !== -1) {
+    subject = args[subjectAt + 1]
+    args = args.toSpliced(subjectAt, 2)
+  }
+  if (!subject || !existsSync(new URL(`referentiel/${subject}-college.json`, root))) {
+    return usage(`Matière inconnue : ${subject}`)
+  }
   const active = new Map(
-    read('referentiel/mathematiques-college.json')
+    read(`referentiel/${subject}-college.json`)
       .competences.filter((c) => !c.deprecatedSince)
       .map((c) => [c.code, c]),
   )
   const chaptersOf = (level) => {
-    const dir = `chapitres/${level}/mathematiques/`
+    const dir = `chapitres/${level}/${subject}/`
     if (!existsSync(new URL(dir, root))) return []
     return readdirSync(new URL(dir, root))
       .filter((f) => f.endsWith('.json') && f !== '_index.json')
@@ -123,10 +138,6 @@ function main(args) {
   }
   const codesOf = (level) =>
     [...active.values()].filter((c) => c.niveaux.includes(level)).map((c) => c.code)
-  const usage = (message) => {
-    console.error(`✗ ${message}`)
-    return 2
-  }
 
   for (const flag of ['--chapitre', '--aveugle']) {
     const at = args.indexOf(flag)

@@ -128,6 +128,34 @@ class ShortAnswerEvaluatorTest {
         assertThat(result.correct()).isTrue();
     }
 
+    // ---------- exactSpelling ----------
+
+    @ParameterizedTest(name = "exact spelling: ''{1}'' for ''{0}''")
+    @CsvSource({"à, a", "mangé, mange", "où, ou", "reçu, recu", "sûr, sur"})
+    void shouldRequireAccentsWhenExactSpelling(String expected, String typed) {
+        assertThat(evaluate(exact(expected), expected).correct()).isTrue();
+        assertThat(evaluate(exact(expected), typed).correct()).isFalse();
+    }
+
+    @Test
+    void shouldStillIgnoreCaseEndPunctuationAndAccentEncodingWhenExactSpelling() {
+        assertThat(evaluate(exact("mangé"), " Mangé. ").correct()).isTrue();
+        assertThat(evaluate(exact("mangé"), "mange\u0301").correct()).isTrue();
+    }
+
+    // ---------- typography never decides the result ----------
+
+    @Test
+    void shouldIgnoreApostropheSpaceAndLigatureShapes() {
+        assertThat(evaluate(exact("l'élève"), "l\u2019élève").correct()).isTrue();
+        assertThat(evaluate(exact("un cœur"), "un\u00A0 coeur").correct()).isTrue();
+        assertThat(evaluate("{\"acceptedAnswers\": [\"l\u2019œuvre\"]}", "l'oeuvre").correct()).isTrue();
+    }
+
+    private static String exact(String accepted) {
+        return "{\"acceptedAnswers\": [\"" + accepted + "\"], \"exactSpelling\": true}";
+    }
+
     // ---------- multi-word answers ----------
 
     @Test

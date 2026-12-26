@@ -9,6 +9,9 @@ import {
   checkCalcul,
   checkCalculatrice,
   checkChart,
+  checkExtract,
+  checkExtractLink,
+  checkPickWords,
   checkSolid,
   checkTones,
   checkFunctionPlot,
@@ -47,6 +50,7 @@ export type BlocType =
   | 'calculatrice'
   | 'simulateur-probabilites'
   | 'table'
+  | 'extract'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -95,7 +99,8 @@ export type Brouillon = {
 // QCM, réponse courte, numérique, texte à trous (schéma « $defs » + evaluators du module
 // exercices). « paper » (sur feuille, `$defs/paperFields`) est auto-évalué côté élève. Les champs
 // de correction sont retirés à la publication par l'ExerciceExtractor (ADR 0019 §4).
-export type ExerciceType = 'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'paper'
+export type ExerciceType =
+  'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'pick-words' | 'paper'
 
 // Un « préréglage » d'exercice : même `exerciseType` côté schéma, mais pré-rempli pour un usage
 // courant. `true-false` = un QCM à deux propositions « Vrai » / « Faux » — aucun changement de
@@ -116,6 +121,12 @@ export const BLOCS: {
   { type: 'heading', label: 'Titre', description: 'Un intertitre dans la section', icone: 'T' },
   { type: 'objectives', label: 'Objectifs', description: 'Ce que l’élève saura faire', icone: '★' },
   { type: 'prose', label: 'Texte', description: 'Un paragraphe d’explication', icone: '¶' },
+  {
+    type: 'extract',
+    label: 'Texte à étudier',
+    description: 'Un extrait numéroté, avec sa source et ses mots expliqués',
+    icone: '«',
+  },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
   { type: 'steps', label: 'Étapes', description: 'Un exemple résolu, étape par étape', icone: '≣' },
@@ -217,12 +228,50 @@ export const BLOCS: {
   },
   {
     type: 'exercise',
+    exerciseType: 'pick-words',
+    label: 'Repérer des mots',
+    description: 'Des mots à toucher dans une phrase ou un texte, corrigé automatiquement',
+    icone: '☝',
+  },
+  {
+    type: 'exercise',
     exerciseType: 'paper',
     label: 'Sur feuille',
     description: 'Un exercice résolu sur feuille, en auto-évaluation',
     icone: '✎',
   },
 ]
+
+/** Les outils de mathématiques : dans un cours de français, ils passent sous « Autres blocs ». */
+const BLOCS_MATHS = new Set<BlocType>([
+  'formula',
+  'calcul',
+  'calculatrice',
+  'simulateur-probabilites',
+  'figure',
+  'chart',
+  'tree',
+  'solid',
+  'code',
+])
+
+/** Le menu de contenu d'une matière. Rien n'est retiré : seul le français a un second groupe. */
+export function blocsDeMatiere(matiere?: string) {
+  const contenu = BLOCS.filter((b) => b.type !== 'exercise')
+  if (matiere !== 'francais') return { contenu, autres: [] }
+  return {
+    contenu: contenu.filter((b) => !BLOCS_MATHS.has(b.type)),
+    autres: contenu.filter((b) => BLOCS_MATHS.has(b.type)),
+  }
+}
+
+const DOMAINES_FRANCAIS = new Set(['lec', 'cul', 'ecr', 'voc', 'gra'])
+
+/** Le code appartient-il au référentiel de la matière ? Matière inconnue ou sans référentiel : oui. */
+export function competenceDeMatiere(code: string | undefined, matiere?: string): boolean {
+  if (matiere !== 'francais' && matiere !== 'mathematiques') return true
+  return DOMAINES_FRANCAIS.has(code?.split('.')[1] ?? '') === (matiere === 'francais')
+}
 
 export const BLOC_LABELS: Record<BlocType, string> = {
   heading: 'Titre',
@@ -234,6 +283,7 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   calcul: 'Calcul',
   calculatrice: 'Calculatrice',
   'simulateur-probabilites': 'Simulateur de probabilités',
+  extract: 'Texte à étudier',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -342,6 +392,8 @@ export function nouveauBloc(
       // d'au moins une cellule. Une ligne d'en-têtes laissée vide est retirée à l'enregistrement
       // (blocServi) ; une cellule de corps vide est signalée avant publication.
       return { id: genId(), type, headers: ['', ''], rows: [['', '']] }
+    case 'extract':
+      return { id: genId(), type, layout: 'prose', author: '', work: '', passages: [] }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -424,6 +476,8 @@ function nouvelExercice(exerciseType: ExerciceType, preset?: ExercicePreset): Bl
     case 'fill-blank':
       // Pas de trou au départ : `expected` et `bank` suivent la phrase (voir synchroniserTrous).
       return { ...base, template: '', bank: [], expected: [], caseSensitive: false }
+    case 'pick-words':
+      return { ...base, passage: '', expected: [] }
     case 'paper':
       // `statement` (facultatif) n'est ajouté qu'à la saisie : une chaîne vide n'est pas du
       // richText valide. `solution` est montré à l'élève : ce n'est pas un champ de correction.
@@ -572,6 +626,9 @@ export function blocServi(bloc: Bloc): Bloc {
       // Changer de sorte laisse les champs de l'ancienne à undefined : ils ne partent pas.
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
+    case 'extract':
+      for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
+      return b
     case 'exercise':
       return b.exerciseType === 'fill-blank' ? { ...b, bank: banqueServie(b.bank) } : b
     default:
@@ -610,6 +667,7 @@ const TROP_DE_BONNES_REPONSES = 'TOO_MANY_CORRECT_CHOICES'
 const OBJECTIFS_VIDES = 'EMPTY_OBJECTIVES'
 const REPONSES_EN_DOUBLE = 'DUPLICATE_ANSWERS'
 const REFERENCE_NON_VERIFIEE = 'REFERENCE_UNVERIFIED'
+const MOTS_A_TROUVER = 'PICK_WORDS_EXPECTED'
 const SCRATCH_INVALIDE = 'SCRATCH_INVALID'
 
 const LIBELLES_CHAMPS: Record<string, string> = {
@@ -705,6 +763,8 @@ export function libelleProbleme(code: string, champ?: string, niveau?: 'cours' |
       return 'Cette partie n’existe pas dans le chapitre cité.'
     case REFERENCE_NON_VERIFIEE:
       return 'Impossible de vérifier cette référence pour l’instant.'
+    case 'EXTRACT_NOT_FOUND':
+      return 'Cette question est liée à un texte ou à un passage qui n’existe plus.'
     case 'UNKNOWN_COMPETENCY':
     case 'DEPRECATED_COMPETENCY':
       return 'Une compétence citée n’existe pas ou plus dans le référentiel : retire-la.'
@@ -733,12 +793,27 @@ function capitaliser(s: string): string {
 const NODE_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
 /**
- * Normalisation d'une réponse courte, celle du correcteur (ADR 0012) : espaces de bord retirés,
- * accents retirés, minuscules sauf `caseSensitive`, ponctuation finale ignorée.
+ * Normalisation d'une réponse courte, celle du correcteur (ADR 0012) : apostrophes, espaces et
+ * ligatures unifiés, accents retirés sauf `exactSpelling`, minuscules sauf `caseSensitive`,
+ * ponctuation finale ignorée.
  */
-function normaliserReponse(reponse: string, sensibleCasse: boolean): string {
-  const sansAccents = reponse.trim().normalize('NFD').replace(/\p{M}/gu, '')
-  return (sensibleCasse ? sansAccents : sansAccents.toLowerCase()).replace(/[\s.!?;]+$/, '')
+function normaliserReponse(
+  reponse: string,
+  sensibleCasse: boolean,
+  accentsObligatoires: boolean
+): string {
+  const texte = reponse
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/\s+/g, ' ')
+    .replace(/œ/g, 'oe')
+    .replace(/Œ/g, 'OE')
+    .replace(/æ/g, 'ae')
+    .replace(/Æ/g, 'AE')
+    .trim()
+  const lettres = accentsObligatoires
+    ? texte.normalize('NFC')
+    : texte.normalize('NFD').replace(/\p{M}/gu, '')
+  return (sensibleCasse ? lettres : lettres.toLowerCase()).replace(/[\s.!?;]+$/, '')
 }
 
 type ProblemeBrut = { code: string; champ?: string; gravite?: Gravite; message?: string }
@@ -824,6 +899,11 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
         p.push({ code: 'INVALID_FORMAT', champ: 'experiment' })
       }
       break
+    case 'extract':
+      for (const i of checkExtract(b)) {
+        p.push({ code: 'EXTRACT_INVALID', champ: i.path, message: i.message })
+      }
+      break
     case 'tree':
       p.push(...problemesArbre(b))
       break
@@ -901,7 +981,9 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
       if (new Set(remplies).size < remplies.length) {
         p.push({ code: REPONSES_EN_DOUBLE, champ: 'acceptedAnswers' })
       } else {
-        const normalisees = remplies.map((r) => normaliserReponse(r, b.caseSensitive === true))
+        const normalisees = remplies.map((r) =>
+          normaliserReponse(r, b.caseSensitive === true, b.exactSpelling === true)
+        )
         if (new Set(normalisees).size < normalisees.length) {
           p.push({ code: REPONSES_EN_DOUBLE, champ: 'acceptedAnswers', gravite: 'avertissement' })
         }
@@ -911,6 +993,15 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
     case 'numeric':
       if (typeof b.answer !== 'number' || !Number.isFinite(b.answer)) {
         p.push({ code: 'REQUIRED', champ: 'answer' })
+      }
+      break
+    case 'pick-words':
+      for (const i of checkPickWords(b)) {
+        p.push({
+          code: i.path === 'passage' ? 'EMPTY' : MOTS_A_TROUVER,
+          champ: i.path,
+          message: i.message,
+        })
       }
       break
     case 'fill-blank': {
@@ -1472,6 +1563,7 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
   const p: Probleme[] = []
   if (!texteRempli(b.title)) p.push(probleme({ code: 'EMPTY', champ: 'title' }, {}, 'cours'))
   if (b.sections.length === 0) p.push(probleme({ code: 'EMPTY', champ: 'sections' }, {}, 'cours'))
+  const textes = new Map(extraitsDuCours(b.sections).map((e) => [e.id, e.passages]))
   for (const s of b.sections) {
     if (!texteRempli(s.title)) {
       p.push(probleme({ code: 'EMPTY', champ: 'title' }, { sectionId: s.id }, 'partie'))
@@ -1479,9 +1571,34 @@ export function problemesBrouillon(b: Brouillon): Probleme[] {
     if (s.blocks.length === 0) {
       p.push(probleme({ code: 'EMPTY', champ: 'blocks' }, { sectionId: s.id }, 'partie'))
     }
-    for (const bloc of s.blocks) p.push(...problemesBloc(bloc, s.id))
+    for (const bloc of s.blocks) {
+      p.push(...problemesBloc(bloc, s.id))
+      const lien = bloc.type === 'exercise' ? checkExtractLink(bloc.about, textes) : null
+      if (lien) {
+        p.push(
+          probleme(
+            { code: 'EXTRACT_NOT_FOUND', champ: lien.path, message: lien.message },
+            { sectionId: s.id, blocId: bloc.id }
+          )
+        )
+      }
+    }
   }
   return p
+}
+
+/** Un texte à étudier du cours, tel qu'une question le propose. */
+export type ExtraitDuCours = { id: string; nom: string; passages: number }
+
+export function extraitsDuCours(sections: Section[]): ExtraitDuCours[] {
+  return sections
+    .flatMap((s) => s.blocks)
+    .filter((b) => b.type === 'extract')
+    .map((b, i) => ({
+      id: b.id,
+      nom: [b.title, b.work].find(texteRempli)?.toString() ?? `Texte ${i + 1}`,
+      passages: Array.isArray(b.passages) ? b.passages.length : 0,
+    }))
 }
 
 /** Vrai si au moins un problème empêche l'envoi au serveur. */
@@ -1583,6 +1700,7 @@ const CODES_CORRECTION = new Set([
   AUCUNE_BONNE_REPONSE,
   TROP_DE_BONNES_REPONSES,
   REPONSES_EN_DOUBLE,
+  MOTS_A_TROUVER,
   'BLANK_COUNT_MISMATCH',
   'ANSWER_NOT_IN_BANK',
 ])
@@ -1599,7 +1717,14 @@ export function exerciceComplet(bloc: Bloc): boolean {
 }
 
 // Champs de correction d'un exercice : saisis dans l'éditeur, jamais montrés à l'élève.
-const CHAMPS_CORRECTION = ['expected', 'acceptedAnswers', 'answer', 'tolerance', 'caseSensitive']
+const CHAMPS_CORRECTION = [
+  'expected',
+  'acceptedAnswers',
+  'answer',
+  'tolerance',
+  'caseSensitive',
+  'exactSpelling',
+]
 
 function blocPourApercu(bloc: Bloc): Bloc {
   if (bloc.type === 'written') return { id: bloc.id, type: 'prose', text: bloc.titre }
