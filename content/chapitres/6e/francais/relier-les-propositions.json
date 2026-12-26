@@ -353,7 +353,7 @@
           "id": "ex-coordonner",
           "type": "exercise",
           "exerciseType": "rewrite",
-          "prompt": "Relie les deux phrases avec « donc ».",
+          "prompt": "Relie les deux phrases en plaçant « donc » entre elles.",
           "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 2,

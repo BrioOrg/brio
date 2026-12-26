@@ -242,7 +242,8 @@
           "source": "Les marmottes sifflent près du sentier.",
           "expected": [
             "Près du sentier, les marmottes sifflent.",
-            "Près du sentier les marmottes sifflent."
+            "Près du sentier les marmottes sifflent.",
+            "Près du sentier sifflent les marmottes."
           ],
           "explanation": "« **Près du sentier**, les marmottes sifflent. » Le complément circonstanciel se déplace. Une virgule le sépare souvent du reste."
         }

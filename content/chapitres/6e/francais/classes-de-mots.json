@@ -94,7 +94,7 @@
           "headers": ["Classe", "À quoi la reconnaître", "Exemples"],
           "rows": [
             ["Nom", "Il nomme un être, une chose, une idée", "clown, piste, joie, Nora"],
-            ["Déterminant", "Il est placé devant le nom", "le, une, mes, cette, trois"],
+            ["Déterminant", "Il est placé devant le nom", "le, une, mes, cette, notre"],
             ["Adjectif", "Il précise le nom et s’accorde avec lui", "grand, joyeuse, rouges"],
             ["Pronom", "Souvent, il remplace un nom", "il, elles, nous, la, celui-ci"],
             ["Verbe", "Il se conjugue", "saute, riait, finiront"]
