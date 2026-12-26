@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: 'Récupérer mon accès — brio',
 }
 
+// Never kept by the browser: the middleware must see every visit, the Back button's included, to
+// send a student who has a password to choose back to it (ADR 0036 §5).
+export const dynamic = 'force-dynamic'
+
 // PL-4 (#364, ADR 0036). Static Server Component: no field, no e-mail, nothing submitted, so
 // nothing can tell whether an account exists. Short sentences, the instruction first: the teacher
 // resets access to the student's OWN account (identifier + a provisional password, 7 days, single

@@ -3,11 +3,13 @@ import { defineConfig, devices } from '@playwright/test'
 // Fixed ports, away from a local `pnpm dev` (3000) and the real backend (8080).
 const BACKEND_PORT = 8099
 const WEB_PORT = 3100
+const NEXT_PORT = 3101
 
 /**
  * E2E tests run against a fake backend that reads `content/` (e2e/fake-backend.mjs, #259):
- * no Docker, no Java. `next dev` is required, not `next start`: the `/api` rewrite that
- * sends the browser's calls to the backend only exists in development (next.config.ts).
+ * no Docker, no Java. The pages come from the production build, behind a small proxy that plays
+ * Caddy's part (e2e/edge.mjs): with `next dev`, tests spent most of their time waiting for pages
+ * to compile. Run `next build` first; `pnpm test:e2e` does.
  */
 export default defineConfig({
   testDir: './e2e',
@@ -48,12 +50,15 @@ export default defineConfig({
       reuseExistingServer: !process.env.CI,
     },
     {
-      command: `next dev --port ${WEB_PORT}`,
+      command: 'node e2e/edge.mjs',
       url: `http://localhost:${WEB_PORT}`,
-      env: { API_INTERNAL_URL: `http://localhost:${BACKEND_PORT}` },
-      reuseExistingServer: !process.env.CI,
-      // The first compile of a page in `next dev` is slow on a cold CI runner.
-      timeout: 180_000,
+      env: {
+        EDGE_PORT: String(WEB_PORT),
+        NEXT_PORT: String(NEXT_PORT),
+        API_INTERNAL_URL: `http://localhost:${BACKEND_PORT}`,
+      },
+      // Never a server left running: it would silently test an older build.
+      reuseExistingServer: false,
     },
   ],
 })

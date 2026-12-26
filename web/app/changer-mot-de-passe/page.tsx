@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: 'Choisir mon mot de passe — brio',
 }
 
+// Never kept by the browser: the middleware must see every visit, the Back button's included, to
+// send a student who has a password to choose back to it (ADR 0036 §5).
+export const dynamic = 'force-dynamic'
+
 // After a teacher-led reset (ADR 0036): the student has logged in with the provisional password
 // and must choose their own before anything else. Outside the app shell, like /connexion: the
 // backend refuses every other call until the change is made, and the middleware sends every
