@@ -14,6 +14,7 @@ import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
 import { RepererMots } from '@/components/reperer-mots'
+import { PhraseACompleter, PhraseATransformer, SANS_CORRECTEUR } from '@/components/reponse-ecrite'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { subjectCharacter, subjectOfPath } from '@/lib/matiere-style'
 import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
@@ -50,6 +51,8 @@ type ExerciceWidgetProps = {
   bank?: string[]
   /** pick-words: the text whose words are picked. */
   passage?: string
+  /** rewrite: the sentence to transform. */
+  source?: string
 } & (
   | { exerciceId: string; apercu?: false }
   /**
@@ -185,6 +188,7 @@ export function ExerciceWidget({
   template,
   bank,
   passage,
+  source,
   apercu,
 }: ExerciceWidgetProps) {
   const { setActiveExerciceId } = useChapterInteraction()
@@ -198,6 +202,8 @@ export function ExerciceWidget({
   const [shortAnswerText, setShortAnswerText] = useState('')
   // pick-words: ranks of the words picked in the passage.
   const [mots, setMots] = useState<number[]>([])
+  // typed-blank: what is written in each blank.
+  const [saisies, setSaisies] = useState<string[]>([])
   const [loading, setLoading] = useState(false)
   const [result, setResult] = useState<SoumissionResult | null>(null)
   const [xpGain, setXpGain] = useState<number | null>(null)
@@ -236,7 +242,9 @@ export function ExerciceWidget({
   useEffect(() => {
     if (!refocus) return
     setRefocus(false)
-    const champ = formRef.current?.querySelector<HTMLElement>('input:not([disabled])')
+    const champ = formRef.current?.querySelector<HTMLElement>(
+      'input:not([disabled]), textarea:not([disabled])'
+    )
     ;(champ ?? enonceRef.current)?.focus()
   }, [refocus])
 
@@ -363,6 +371,16 @@ export function ExerciceWidget({
         setValidationError('Remplis tous les trous.')
         return
       }
+    } else if (exerciseType === 'typed-blank') {
+      if (Array.from({ length: blankCount }, (_, i) => saisies[i] ?? '').some((s) => !s.trim())) {
+        setValidationError('Remplis tous les trous.')
+        return
+      }
+    } else if (exerciseType === 'rewrite') {
+      if (!/[\p{L}\p{N}]/u.test(shortAnswerText)) {
+        setValidationError('Écris ta phrase.')
+        return
+      }
     } else if (exerciseType === 'pick-words') {
       if (mots.length === 0) {
         setValidationError('Touche au moins un mot du texte.')
@@ -373,13 +391,15 @@ export function ExerciceWidget({
     const answer: Record<string, unknown> =
       exerciseType === 'multiple-choice'
         ? { choiceIds: selectedIds }
-        : exerciseType === 'short-answer'
-          ? { text: shortAnswerText }
+        : exerciseType === 'short-answer' || exerciseType === 'rewrite'
+          ? { text: shortAnswerText.trim().replace(/\s+/g, ' ') }
           : exerciseType === 'fill-blank'
             ? { blanks: filledBlanks.map((b) => (b !== null && bank ? bank[b] : '')) }
-            : exerciseType === 'pick-words'
-              ? { words: mots }
-              : { value: Number(numericValue) }
+            : exerciseType === 'typed-blank'
+              ? { blanks: saisies }
+              : exerciseType === 'pick-words'
+                ? { words: mots }
+                : { value: Number(numericValue) }
 
     if (!exerciceId) return // preview: nothing to grade against
 
@@ -417,7 +437,8 @@ export function ExerciceWidget({
     setXpGain(null)
     setSelectedIds([])
     setNumericValue('')
-    setShortAnswerText('')
+    // A written sentence is corrected, not typed again: it stays, as the typed blanks do.
+    if (exerciseType !== 'rewrite') setShortAnswerText('')
     setMots([])
     setFilledBlanks(Array(blankCount).fill(null))
     setError(null)
@@ -431,6 +452,11 @@ export function ExerciceWidget({
     const fb = result.choiceFeedback.find((c) => c.choiceId === choiceId)
     return fb?.correct ? 'correct' : 'wrong'
   }
+
+  // typed-blank, rewrite: the server's verdict on each piece the student wrote.
+  const verdicts = result
+    ? new Map(result.choiceFeedback.map((c) => [Number(c.choiceId), c.correct === true]))
+    : undefined
 
   const submitDisabled =
     apercu || loading || (exerciseType === 'short-answer' && shortAnswerText.trim() === '')
@@ -515,6 +541,7 @@ export function ExerciceWidget({
             <TextInput
               label="Ta réponse"
               type="text"
+              {...SANS_CORRECTEUR}
               value={shortAnswerText}
               disabled={result !== null}
               onChange={(e) => {
@@ -574,6 +601,46 @@ export function ExerciceWidget({
                 )
               })}
             </div>
+          </div>
+        )}
+
+        {((exerciseType === 'typed-blank' && template) ||
+          (exerciseType === 'rewrite' && source)) && (
+          <div className="mb-4">
+            {exerciseType === 'rewrite' ? (
+              <PhraseATransformer
+                source={source ?? ''}
+                texte={shortAnswerText}
+                verdicts={verdicts}
+                onSaisir={(texte) => {
+                  markActive()
+                  setShortAnswerText(texte)
+                  setValidationError(null)
+                }}
+              />
+            ) : (
+              <PhraseACompleter
+                template={template ?? ''}
+                saisies={saisies}
+                verdicts={verdicts}
+                onSaisir={(trou, texte) => {
+                  markActive()
+                  setSaisies((prev) =>
+                    Array.from({ length: blankCount }, (_, i) =>
+                      i === trou ? texte : (prev[i] ?? '')
+                    )
+                  )
+                  setValidationError(null)
+                }}
+              />
+            )}
+            {result && result.correct !== true && (
+              <p role="status" className="mt-2 font-prose text-sm text-ink">
+                {result.choiceFeedback.every((c) => c.correct)
+                  ? 'Tes mots sont justes, mais il en manque.'
+                  : 'Ce qui est barré est à corriger.'}
+              </p>
+            )}
           </div>
         )}
 

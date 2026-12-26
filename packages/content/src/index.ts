@@ -414,3 +414,6 @@ export {
   plainSentence,
   sentenceSpans,
 } from './sentence'
+// Typed answers: blanks and rewritten sentences (ADR 0062)
+export type { TypedIssue } from './typed'
+export { checkRewrite, checkTypedBlank, typedWords } from './typed'

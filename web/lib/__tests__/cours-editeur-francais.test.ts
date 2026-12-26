@@ -169,12 +169,40 @@ describe('an exercise on picking words', () => {
   })
 })
 
+describe('exercises answered by writing', () => {
+  const mots = (champs: object) =>
+    codes({ ...nouveauBloc('exercise', 'typed-blank'), prompt: 'Conjugue.', ...champs } as Bloc)
+  const phrase = (champs: object) =>
+    codes({ ...nouveauBloc('exercise', 'rewrite'), prompt: 'Au pluriel.', ...champs } as Bloc)
+
+  it('start empty, and say what is missing', () => {
+    expect(mots({})).toEqual([['TYPED_ANSWER_INVALID', 'template']])
+    expect(mots({ template: '{} et {}', expected: [['a'], []] })).toEqual([
+      ['TYPED_ANSWER_INVALID', 'expected[1]'],
+    ])
+    expect(mots({ template: 'Nous {}.', expected: [['finissons']] })).toEqual([])
+    expect(phrase({})).toEqual([['TYPED_ANSWER_INVALID', 'source']])
+    expect(phrase({ source: 'Il dort.' })).toEqual([['TYPED_ANSWER_INVALID', 'expected']])
+    expect(phrase({ source: 'Il dort.', expected: ['Ils dorment.'] })).toEqual([])
+  })
+})
+
 describe('the preview as a student', () => {
   const apercu = (bloc: Bloc) =>
     brouillonVersApercu(cours(bloc)) as unknown as { [cle: string]: unknown }
 
   it.each([
     ['picked words', reperer(), 'expected'],
+    [
+      'rewritten sentence',
+      {
+        ...nouveauBloc('exercise', 'rewrite'),
+        prompt: 'Au pluriel.',
+        source: 'Il dort.',
+        expected: ['Ils dorment.'],
+      } as Bloc,
+      'expected',
+    ],
     [
       'typed answer',
       {

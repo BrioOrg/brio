@@ -12,7 +12,9 @@ import {
   checkExtract,
   checkExtractLink,
   checkPickWords,
+  checkRewrite,
   checkSentence,
+  checkTypedBlank,
   checkSolid,
   checkTones,
   checkFunctionPlot,
@@ -103,7 +105,14 @@ export type Brouillon = {
 // exercices). « paper » (sur feuille, `$defs/paperFields`) est auto-évalué côté élève. Les champs
 // de correction sont retirés à la publication par l'ExerciceExtractor (ADR 0019 §4).
 export type ExerciceType =
-  'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'pick-words' | 'paper'
+  | 'multiple-choice'
+  | 'short-answer'
+  | 'numeric'
+  | 'fill-blank'
+  | 'typed-blank'
+  | 'rewrite'
+  | 'pick-words'
+  | 'paper'
 
 // Un « préréglage » d'exercice : même `exerciseType` côté schéma, mais pré-rempli pour un usage
 // courant. `true-false` = un QCM à deux propositions « Vrai » / « Faux » — aucun changement de
@@ -234,6 +243,20 @@ export const BLOCS: {
     label: 'Texte à trous',
     description: 'Une phrase à compléter avec des étiquettes, corrigée automatiquement',
     icone: '⎵',
+  },
+  {
+    type: 'exercise',
+    exerciseType: 'typed-blank',
+    label: 'Mots à écrire',
+    description: 'Une phrase à trous où l’élève écrit les mots, sans étiquettes',
+    icone: '✏',
+  },
+  {
+    type: 'exercise',
+    exerciseType: 'rewrite',
+    label: 'Phrase à transformer',
+    description: 'Mettre au pluriel, changer de temps… corrigé mot par mot',
+    icone: '⇄',
   },
   {
     type: 'exercise',
@@ -488,6 +511,10 @@ function nouvelExercice(exerciseType: ExerciceType, preset?: ExercicePreset): Bl
     case 'fill-blank':
       // Pas de trou au départ : `expected` et `bank` suivent la phrase (voir synchroniserTrous).
       return { ...base, template: '', bank: [], expected: [], caseSensitive: false }
+    case 'typed-blank':
+      return { ...base, template: '', expected: [] }
+    case 'rewrite':
+      return { ...base, source: '', expected: [] }
     case 'pick-words':
       return { ...base, passage: '', expected: [] }
     case 'paper':
@@ -1013,6 +1040,12 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
     case 'numeric':
       if (typeof b.answer !== 'number' || !Number.isFinite(b.answer)) {
         p.push({ code: 'REQUIRED', champ: 'answer' })
+      }
+      break
+    case 'typed-blank':
+    case 'rewrite':
+      for (const i of b.exerciseType === 'rewrite' ? checkRewrite(b) : checkTypedBlank(b)) {
+        p.push({ code: 'TYPED_ANSWER_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'pick-words':

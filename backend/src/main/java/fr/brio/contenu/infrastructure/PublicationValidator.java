@@ -61,6 +61,9 @@ public class PublicationValidator {
                 } else if ("exercise".equals(type)
                         && "fill-blank".equals(block.path("exerciseType").asText())) {
                     assertFillBlankConsistent(sectionId, block);
+                } else if ("exercise".equals(type)
+                        && "typed-blank".equals(block.path("exerciseType").asText())) {
+                    assertOneAnswerPerBlank(sectionId, block);
                 }
             }
         }
@@ -168,15 +171,8 @@ public class PublicationValidator {
      */
     private void assertFillBlankConsistent(String sectionId, JsonNode block) {
         String id = block.path("id").asText();
-        String template = block.path("template").asText("");
-        int blanks = template.split("\\{}", -1).length - 1;
+        assertOneAnswerPerBlank(sectionId, block);
         JsonNode expected = block.path("expected");
-        if (expected.size() != blanks) {
-            throw new InvalidContentException(
-                    "Fill-blank exercise '" + id + "' has " + blanks + " blank(s) but "
-                    + expected.size() + " expected answer(s)",
-                    violation(ContentViolation.BLANK_COUNT_MISMATCH, sectionId, block, "expected"));
-        }
 
         Map<String, Integer> tiles = new HashMap<>();
         for (JsonNode tile : block.path("bank")) {
@@ -190,6 +186,17 @@ public class PublicationValidator {
                         + "' is not available in the bank",
                         violation(ContentViolation.ANSWER_NOT_IN_BANK, sectionId, block, "bank"));
             }
+        }
+    }
+
+    private static void assertOneAnswerPerBlank(String sectionId, JsonNode block) {
+        int blanks = block.path("template").asText("").split("\\{}", -1).length - 1;
+        int answers = block.path("expected").size();
+        if (answers != blanks) {
+            throw new InvalidContentException(
+                    "Fill-blank exercise '" + block.path("id").asText() + "' has " + blanks + " blank(s) but "
+                    + answers + " expected answer(s)",
+                    violation(ContentViolation.BLANK_COUNT_MISMATCH, sectionId, block, "expected"));
         }
     }
 

@@ -65,6 +65,17 @@ si un code est ainsi partagé pour en garder une trace lisible.
   La réponse doit être indiscutable, et le nombre de mots annoncé s'il y en a plusieurs.
   Un article élidé (« l’ ») et un pronom inversé (« dit-elle ») comptent comme des mots.
 
+- **`typed-blank`** quand l'élève doit **écrire** un mot dans une phrase (ADR 0062) : conjugaison,
+  accord, homophones. `template` avec `{}`, le verbe à conjuguer entre parenthèses juste avant ;
+  `expected` = pour chaque trou, la liste de ses orthographes acceptées (`[["finissons"], ["clé", "clef"]]`).
+
+- **`rewrite`** pour transformer une phrase entière (« mets la phrase au pluriel ») : `source`, puis
+  dans `expected` **toutes** les phrases correctes. Corrigé mot par mot ; la ponctuation ne compte pas,
+  donc ne pas faire porter l'exercice sur elle.
+
+  Dans ces deux types, les accents comptent. Une seule difficulté par phrase, sinon le résultat ne dit
+  pas ce qui n'est pas su.
+
 - **`free-text`**, **`ordering`** ne sont pas encore utilisables (pas d'évaluateur ou de
   rendu) — ne pas les introduire.
 
@@ -134,7 +145,7 @@ sans attestation devra alors passer la checklist ci-dessous.
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
 2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
-   `numeric`, `short-answer`, `fill-blank` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `numeric`, `short-answer`, `fill-blank`, `typed-blank`, `rewrite` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
    - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :

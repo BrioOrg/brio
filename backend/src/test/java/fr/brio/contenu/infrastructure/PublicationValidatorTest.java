@@ -173,6 +173,20 @@ class PublicationValidatorTest {
                 .doesNotThrowAnyException();
     }
 
+    @Test
+    void shouldCheckThatEachTypedBlankHasAnAnswer() {
+        String block = """
+                { "id": "ex1", "type": "exercise", "exerciseType": "typed-blank", "prompt": "Complète.",
+                  "template": "Nous {} et vous {}.", "expected": %s }
+                """;
+        assertThatCode(() -> validator.validate(doc(block.formatted("[[\"a\"], [\"b\", \"c\"]]"))))
+                .doesNotThrowAnyException();
+        assertThatThrownBy(() -> validator.validate(doc(block.formatted("[[\"a\"]]"))))
+                .extracting(e -> ((InvalidContentException) e).violations())
+                .isEqualTo(List.of(new ContentViolation(
+                        ContentViolation.BLANK_COUNT_MISMATCH, "s1", "ex1", "expected")));
+    }
+
     private static String sentence(String text, String groups, String agreement) {
         return """
                 { "id": "p", "type": "sentence", "text": "%s", "groups": [%s], "agreements": [%s] }
