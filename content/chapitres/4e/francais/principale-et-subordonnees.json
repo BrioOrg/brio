@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "id": "principale-et-subordonnees",
+  "title": "Proposition principale et subordonnées",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 38,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer la proposition principale et les subordonnées ;",
+            "nommer le mot qui les relie ;",
+            "démonter une phrase où les propositions s’emboitent ;",
+            "employer le point-virgule."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une **proposition** est un groupe de mots organisé autour d’un **verbe conjugué**. Autant de verbes conjugués, autant de propositions."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien de propositions compte la phrase « Le guide s’arrête, écoute, puis repart » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "trois",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "deux",
+              "correct": false
+            }
+          ],
+          "explanation": "Trois verbes conjugués : « s’arrête », « écoute », « repart »."
+        }
+      ]
+    },
+    {
+      "id": "dependre",
+      "title": "L’une dépend de l’autre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "Compare : « Le vent se lève, nous rentrons. » et « **Quand le vent se lève**, nous rentrons. » Dans la première phrase, chaque proposition peut vivre seule. Dans la seconde, « Quand le vent se lève » attend une suite."
+        },
+        {
+          "id": "def-principale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Principale et subordonnée",
+          "text": "La **subordonnée** dépend d’une autre proposition et commence par un mot **subordonnant**. La **principale** a une subordonnée sous sa dépendance et ne dépend d’aucune autre : elle n’a pas de subordonnant à elle."
+        },
+        {
+          "id": "tip-trouver",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois gestes",
+          "text": "1. Entoure les verbes conjugués. 2. Encadre les mots subordonnants. 3. Mets la subordonnée entre crochets : ce qui reste est la principale."
+        },
+        {
+          "id": "piege-ordre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La principale n’est pas toujours en tête",
+          "text": "« **Comme la nuit tombe**, le refuge allume ses lampes. » La subordonnée ouvre la phrase. C’est le subordonnant qui compte, pas la place."
+        },
+        {
+          "id": "ex-reperer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le sentier devient glissant dès que la pluie commence. » Quelle est la principale ?",
+          "competencies": ["c4.gra.phrase.analyser-subordination"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le sentier devient glissant",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "dès que la pluie commence",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la pluie commence",
+              "correct": false
+            }
+          ],
+          "explanation": "« dès que » introduit la subordonnée. On l’enlève, il reste la principale."
+        },
+        {
+          "id": "ex-en-tete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si le brouillard s’épaissit, nous attendrons au refuge. » Quelle proposition est subordonnée ?",
+          "competencies": ["c4.gra.phrase.analyser-subordination"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "nous attendrons au refuge",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les deux propositions",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Si le brouillard s’épaissit",
+              "correct": true
+            }
+          ],
+          "explanation": "« Si » est le subordonnant : la proposition dépend de « nous attendrons »."
+        },
+        {
+          "id": "ex-independantes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une subordonnée ?",
+          "competencies": ["c4.gra.phrase.analyser-subordination"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le chamois s’enfuit parce qu’il nous a entendus.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le chamois nous entend, il s’enfuit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le chamois nous entend et il s’enfuit.",
+              "correct": false
+            }
+          ],
+          "explanation": "« parce que » subordonne. La virgule juxtapose, « et » coordonne : dans ces cas, les propositions restent **indépendantes**."
+        }
+      ]
+    },
+    {
+      "id": "subordonnants",
+      "title": "Conjonction ou pronom relatif ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-subordonnants",
+          "type": "table",
+          "headers": ["Nature", "Mots", "Ce qu’ils font"],
+          "rows": [
+            [
+              "Conjonctions de subordination",
+              "que, quand, si, comme, lorsque, puisque, parce que, bien que, pour que…",
+              "Elles relient, sans remplacer un mot."
+            ],
+            [
+              "Pronoms relatifs",
+              "qui, que, dont, où, lequel…",
+              "Ils relient **et** remplacent un nom ou un pronom placé avant : l’**antécédent**."
+            ]
+          ]
+        },
+        {
+          "id": "piege-deux-que",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux *que* très différents",
+          "text": "« Le sommet **que** je vois » : *que* remplace « le sommet », c’est un pronom relatif. « Je vois **que** tu es fatigué » : *que* ne remplace rien, c’est une conjonction."
+        },
+        {
+          "id": "ex-que-relatif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase *que* est-il un pronom relatif ?",
+          "competencies": ["c4.gra.classes.identifier-subordonnants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je crois que la carte est ancienne.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il faut que tu tiennes la carte.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La carte que tu tiens est ancienne.",
+              "correct": true
+            }
+          ],
+          "explanation": "« que » remplace « La carte » : tu tiens **la carte**."
+        },
+        {
+          "id": "ex-touche-conj",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche la conjonction de subordination.",
+          "competencies": ["c4.gra.classes.identifier-subordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Nous partirons lorsque le guide donnera le signal.",
+          "expected": [2],
+          "explanation": "« lorsque » relie les deux propositions et ne remplace aucun mot."
+        },
+        {
+          "id": "ex-touche-relatif",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom relatif.",
+          "competencies": ["c4.gra.classes.identifier-subordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Je pense que le refuge où nous dormirons est ouvert.",
+          "expected": [5],
+          "explanation": "« où » remplace « le refuge ». « que » ne remplace rien : c’est une conjonction."
+        },
+        {
+          "id": "ex-nommer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque mot subordonnant.",
+          "competencies": ["c4.gra.classes.identifier-subordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« la corde dont il se sert » : dont est {}.\n« Il attend que la neige fonde » : que est {}.",
+          "bank": ["un pronom relatif", "une conjonction de subordination", "un déterminant"],
+          "expected": ["un pronom relatif", "une conjonction de subordination"],
+          "explanation": "« dont » a un antécédent, « la corde ». « que » n’en a pas."
+        }
+      ]
+    },
+    {
+      "id": "emboiter",
+      "title": "Des propositions qui s’emboitent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-emboiter",
+          "type": "prose",
+          "text": "Une subordonnée peut contenir elle-même une autre subordonnée. Lis : « Je crois **que** la cordée **qui** nous précède a trouvé le passage. » La relative « qui nous précède » est **à l’intérieur** de la conjonctive."
+        },
+        {
+          "id": "tip-crochets",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des crochets dans les crochets",
+          "text": "« Je crois [que la cordée [qui nous précède] a trouvé le passage]. » Commence toujours par la proposition la plus courte."
+        },
+        {
+          "id": "def-suite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Enchainer ou emboiter",
+          "text": "Des subordonnées peuvent se **suivre** au même niveau : « Il dit [que le temps change] et [qu’il faut descendre]. » Elles peuvent aussi s’**emboiter** : l’une dépend alors d’un mot de l’autre."
+        },
+        {
+          "id": "ex-compter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Quand il a vu que le pont était détruit, le guide a changé de route. » Combien de subordonnées ?",
+          "competencies": ["c4.gra.phrase.analyser-imbrication"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "deux",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "trois",
+              "correct": false
+            }
+          ],
+          "explanation": "« Quand il a vu… » et « que le pont était détruit ». La seconde dépend de « a vu », verbe de la première."
+        },
+        {
+          "id": "ex-dependre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle sait que le torrent qui gronde est dangereux. » De quel mot dépend la proposition « qui gronde » ?",
+          "competencies": ["c4.gra.phrase.analyser-imbrication"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "du verbe « sait »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de l’adjectif « dangereux »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "du nom « torrent »",
+              "correct": true
+            }
+          ],
+          "explanation": "La relative complète son antécédent, « torrent »."
+        },
+        {
+          "id": "ex-meme-niveau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase les deux subordonnées sont-elles au **même niveau** ?",
+          "competencies": ["c4.gra.phrase.analyser-imbrication"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il espère que le vent qui souffle tombera.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il espère que le jour viendra et que le vent tombera.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il espère que tu viendras quand le jour se lèvera.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux « que » coordonnés par « et » complètent « espère ». Dans les deux autres phrases, la dernière subordonnée est à l’intérieur de la première."
+        }
+      ]
+    },
+    {
+      "id": "point-virgule",
+      "title": "Le point-virgule",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-point-virgule",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Plus fort que la virgule",
+          "text": "Le **point-virgule** sépare deux propositions indépendantes **liées par le sens**. Il marque une pause plus forte que la virgule, plus faible que le point. On ne met pas de majuscule après."
+        },
+        {
+          "id": "piege-pas-subordonnee",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Jamais entre une principale et sa subordonnée",
+          "text": "« Nous rentrons ; parce qu’il neige. » est incorrect : la subordonnée ne peut pas être coupée ainsi de sa principale."
+        },
+        {
+          "id": "ex-role",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les uns montaient en silence ; les autres chantaient. » À quoi sert le point-virgule ?",
+          "competencies": ["c4.gra.phrase.employer-point-virgule"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à opposer deux actions liées, en les gardant dans la même phrase",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "à annoncer une explication",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à introduire des paroles",
+              "correct": false
+            }
+          ],
+          "explanation": "Le deux-points annonce ou introduit. Le point-virgule équilibre deux propositions."
+        },
+        {
+          "id": "ex-correct",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase emploie correctement le point-virgule ?",
+          "competencies": ["c4.gra.phrase.employer-point-virgule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quand le jour baissa ; il fallut se hâter.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le jour baissait ; il fallait se hâter.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il fallait se hâter ; Parce que le jour baissait.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux propositions sont indépendantes et liées par le sens."
+        },
+        {
+          "id": "ex-relier",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis ces deux phrases avec un point-virgule.",
+          "competencies": ["c4.gra.phrase.employer-point-virgule"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "L’hiver isole le village. L’été le réveille.",
+          "expected": ["L’hiver isole le village ; l’été le réveille."],
+          "explanation": "La seconde proposition perd sa majuscule."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-principale-longue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Bien que la pente soit raide, les randonneurs, qui ont l’habitude, avancent sans peine. » Quelle est la principale ?",
+          "competencies": [
+            "c4.gra.phrase.analyser-subordination",
+            "c4.gra.phrase.analyser-imbrication"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les randonneurs avancent sans peine",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "la pente est raide",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "qui ont l’habitude",
+              "correct": false
+            }
+          ],
+          "explanation": "On enlève « Bien que la pente soit raide », puis « qui ont l’habitude »."
+        },
+        {
+          "id": "ex-deux-subordonnants",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots subordonnants.",
+          "competencies": ["c4.gra.classes.identifier-subordonnants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Comme le refuge que nous cherchions était fermé, nous avons campé.",
+          "expected": [0, 3],
+          "explanation": "« Comme » est une conjonction, « que » un pronom relatif (antécédent : « le refuge »)."
+        },
+        {
+          "id": "ex-fusionner",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme la seconde phrase en subordonnée avec « parce que ».",
+          "competencies": ["c4.gra.phrase.analyser-subordination"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Nous faisons demi-tour. Le pont est coupé.",
+          "expected": [
+            "Nous faisons demi-tour parce que le pont est coupé.",
+            "Parce que le pont est coupé, nous faisons demi-tour."
+          ],
+          "explanation": "La seconde phrase devient une subordonnée : elle dépend de « Nous faisons demi-tour »."
+        },
+        {
+          "id": "ex-emboitement-long",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« On raconte que ceux qui dormaient là quand l’avalanche est tombée ont été sauvés. » De quel verbe dépend « quand l’avalanche est tombée » ?",
+          "competencies": ["c4.gra.phrase.analyser-imbrication"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "raconte",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "ont été sauvés",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dormaient",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle dit à quel moment ils **dormaient** là : trois niveaux emboités."
+        },
+        {
+          "id": "ex-demonter",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris une phrase qui contient une conjonctive et, à l’intérieur, une relative. Puis place les crochets et souligne la principale.",
+          "competencies": [
+            "c4.gra.phrase.analyser-subordination",
+            "c4.gra.phrase.analyser-imbrication"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : **Nadia affirme** [que le sentier [qui longe le lac] est ouvert].\n« que » est une conjonction, « qui » un pronom relatif dont l’antécédent est « le sentier »."
+        }
+      ]
+    }
+  ]
+}

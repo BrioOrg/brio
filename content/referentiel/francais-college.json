@@ -1332,6 +1332,831 @@
       "domaine": "grammaire-et-orthographe",
       "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Cinquième",
       "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.saisir-implicite",
+      "intitule": "Mettre en relation des informations pour comprendre l'implicite",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.caracteriser-genres",
+      "intitule": "Connaitre quelques caractéristiques des genres littéraires abordés dans l'année",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.comparer-oeuvres-arts",
+      "intitule": "Comparer des œuvres littéraires et artistiques en utilisant un vocabulaire adapté",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.mobiliser-notions",
+      "intitule": "Mobiliser à bon escient quelques notions littéraires et outils d'analyse pour interpréter un texte",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.culture.identifier-style",
+      "intitule": "Identifier quelques caractéristiques du style d'un auteur",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.interpreter-structure",
+      "intitule": "Comprendre et interpréter la structure globale d'une œuvre afin d'en appréhender les enjeux",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.justifier-reviser",
+      "intitule": "Défendre, justifier et réviser son point de vue de lecteur en s'appuyant sur des éléments du texte",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.oeuvre.situer-publication",
+      "intitule": "Comprendre et interpréter une œuvre dans son contexte de publication",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.culture.relier-contextes",
+      "intitule": "Relier les œuvres entre elles selon leurs contextes de création",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.culture.argumenter-exemples",
+      "intitule": "Argumenter en prenant appui sur des exemples littéraires",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Lecture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.fiction.brouiller-frontieres",
+      "intitule": "Percevoir comment un récit fantastique ou d'anticipation brouille les frontières du réel",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.fiction.questionner-present",
+      "intitule": "Comprendre qu'une fiction située dans un autre monde interroge les peurs et les choix d'une époque",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.terre.celebrer-monde",
+      "intitule": "Percevoir la diversité des regards que les poètes posent sur la nature et les êtres",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.terre.denoncer-injustices",
+      "intitule": "Comprendre qu'un poème peut mettre en lumière les injustices et les contradictions de son temps",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.valeurs.analyser-dilemme",
+      "intitule": "Comprendre un dilemme et le débat intérieur qu'il provoque chez un personnage de théâtre",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.valeurs.confronter-valeurs",
+      "intitule": "Percevoir comment des systèmes de valeurs s'incarnent et s'opposent sur scène",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.lumieres.analyser-critique",
+      "intitule": "Comprendre comment un texte critique ou dénonce : regard étranger, ironie, interpellation",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.cul.lumieres.mesurer-heritage",
+      "intitule": "Mesurer l'héritage des Lumières dans les combats pour l'égalité, la justice et la liberté",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Culture littéraire et artistique, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.meler-types",
+      "intitule": "Écrire un texte qui mêle narration, description et paroles rapportées, selon les codes d'un genre",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.exprimer-sentiments",
+      "intitule": "Écrire un texte qui exprime des sentiments et des idées",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.argumenter-avec-exemple",
+      "intitule": "Écrire un texte argumentatif présentant au moins un argument et un exemple qui l'illustre",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.produire.planifier-seul",
+      "intitule": "Planifier un écrit et devenir autonome",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reflechir.prendre-notes",
+      "intitule": "Prendre en notes un message : organisation du propos et enchainement des idées",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reflechir.choisir-support",
+      "intitule": "Choisir de façon autonome un support adapté à l'objectif d'écriture",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reflechir.ecrire-reflexif",
+      "intitule": "S'initier aux écrits réflexifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reviser.fixer-objectifs",
+      "intitule": "Construire des objectifs de relecture",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reviser.enrichir-lexique",
+      "intitule": "Améliorer un écrit en exploitant un lexique ou des lectures",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.ecr.reviser.utiliser-outils",
+      "intitule": "Utiliser dictionnaires, grammaire et vérificateur orthographique pour corriger un écrit",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Écriture, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.comprendre.nommer-analyse",
+      "intitule": "Enrichir son lexique de l'analyse littéraire, en particulier celui du théâtre et du roman",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.orthographe.raisonner-radicaux-verbaux",
+      "intitule": "Résoudre les difficultés orthographiques liées aux radicaux verbaux, à l'indicatif et à l'impératif",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.comprendre.questionner-emploi",
+      "intitule": "Questionner, en s'appuyant sur le contexte, les conditions d'emploi d'un lexique",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.analyser-sens-contexte",
+      "intitule": "Analyser en contexte le sens des mots : polysémie, synonymie, antonymie, homonymie, dénotation et connotation",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.consolider-sens",
+      "intitule": "Consolider la connaissance des glissements de sens et des locutions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.explorer-traductions",
+      "intitule": "Explorer la variation des mots en traduction et en adaptation",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.mettre-en-reseau",
+      "intitule": "Mettre les mots en réseau",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.classer-degres",
+      "intitule": "Classer des mots par degré d'intensité et de généralité et les utiliser",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.reprendre-developper",
+      "intitule": "Expérimenter les jeux d'expansion, de reprise ou de déplacement des mots",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.employer.comparer-vocabulaire",
+      "intitule": "Comparer le vocabulaire de textes de même genre ou de même période",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.comprendre.consulter-ouvrages",
+      "intitule": "Maitriser la consultation d'un dictionnaire ou d'une encyclopédie",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.formation.distinguer-regularites",
+      "intitule": "Approfondir la connaissance de la formation des mots, distinguer des régularités et des exceptions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.formation.justifier-affixes",
+      "intitule": "Décrire et justifier l'emploi des préfixes et des suffixes les plus fréquents",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.formation.observer-evolution",
+      "intitule": "Appréhender la dimension historique des mots : évolutions de sens et de graphies",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.relations.analyser-composition",
+      "intitule": "Consolider la connaissance de la composition des mots",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.orthographe.deduire-morphologie",
+      "intitule": "S'appuyer sur la morphologie des mots pour en déduire leur orthographe",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.voc.orthographe.distinguer-homophones",
+      "intitule": "Construire des réflexes orthographiques : les conjonctions et leurs homophones",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Vocabulaire et orthographe lexicale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.analyser-subordination",
+      "intitule": "Comprendre la relation de subordination entre proposition principale et proposition subordonnée",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.analyser-imbrication",
+      "intitule": "Analyser l'enchainement et l'imbrication des propositions subordonnées",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.classes.identifier-subordonnants",
+      "intitule": "Identifier et nommer les conjonctions de subordination et les pronoms relatifs",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.employer-point-virgule",
+      "intitule": "Employer à bon escient le point-virgule",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-fonction-relative",
+      "intitule": "Identifier la fonction de la proposition subordonnée relative",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.construire-relative",
+      "intitule": "Comprendre la construction d'une relative et choisir le pronom relatif qui convient",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-fonction-conjonctive",
+      "intitule": "Identifier les fonctions des propositions subordonnées conjonctives",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-opposition-condition",
+      "intitule": "Identifier les compléments circonstanciels d'opposition et de condition",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.analyser-fonctions-nominales",
+      "intitule": "Approfondir l'analyse du groupe nominal étendu et de ses différentes fonctions",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-apposition",
+      "intitule": "Identifier la fonction apposition",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-determinant-indefini",
+      "intitule": "Maitriser les accords dans un groupe nominal présentant un déterminant indéfini",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.identifier-interrogative-indirecte",
+      "intitule": "Identifier la subordonnée interrogative indirecte, dans une interrogation totale ou partielle",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.paroles.alterner-discours",
+      "intitule": "Insérer dans un texte des paroles au discours indirect en alternance avec le discours direct",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-plusieurs-personnes",
+      "intitule": "Accorder le verbe avec un sujet comportant plusieurs personnes",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-relatif-sujet",
+      "intitule": "Accorder le verbe dont le sujet est un pronom relatif",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.accords.accorder-participe-pronominal",
+      "intitule": "Découvrir l'accord du participe passé des verbes pronominaux",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.caracteriser-temps-composes",
+      "intitule": "Comprendre les éléments qui caractérisent le plus-que-parfait, le passé antérieur, le futur antérieur et le conditionnel passé",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.identifier-temps-composes",
+      "intitule": "Identifier un temps composé dans un texte en explicitant sa démarche",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.orthographier-participes",
+      "intitule": "Maitriser l'orthographe des participes passés, y compris ceux à consonne finale muette",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.former-conditionnel",
+      "intitule": "Identifier et former le conditionnel présent",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.interpreter-conditionnel",
+      "intitule": "Distinguer la valeur temporelle et les valeurs modales du conditionnel",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.construire-voix-passive",
+      "intitule": "Comprendre la construction de la voix passive",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.former-subjonctif",
+      "intitule": "Conjuguer au subjonctif présent les verbes réguliers et les principaux verbes irréguliers",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.interpreter-subjonctif",
+      "intitule": "Identifier les valeurs du mode subjonctif",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.maitriser-radicaux",
+      "intitule": "Conjuguer les principaux verbes irréguliers en fonction de la variation de leur radical",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.distinguer-borne",
+      "intitule": "Distinguer un procès borné d'un procès non borné et choisir entre passé simple et imparfait",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.conjugaison.distinguer-accompli",
+      "intitule": "Distinguer l'accompli et le non accompli, et choisir entre temps simple et temps composé",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.registres.identifier-registres",
+      "intitule": "Identifier les différents registres de langue",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.registres.employer-courant-soutenu",
+      "intitule": "Employer le registre courant ou soutenu dans un cadre scolaire et en exclure le registre familier",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.gra.phrase.organiser-subordonnees",
+      "intitule": "Organiser la progression d'un texte comportant des subordonnées et assurer sa cohésion",
+      "cycle": 4,
+      "niveaux": [
+        "4e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
+      "programme": "cycle4-2026"
     }
   ]
 }

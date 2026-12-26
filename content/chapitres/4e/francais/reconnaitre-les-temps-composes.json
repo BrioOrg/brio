@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "reconnaitre-les-temps-composes",
+  "title": "Reconnaitre et former les temps composés",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "former quatre temps composés ;",
+            "reconnaitre un temps en expliquant ta démarche ;",
+            "écrire sans erreur la fin des participes passés."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un temps **composé** a deux morceaux : un **auxiliaire** conjugué (*être* ou *avoir*) et un **participe passé**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « nous avions gravi la dune », quel est l’auxiliaire ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "avions",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "gravi",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "nous",
+              "correct": false
+            }
+          ],
+          "explanation": "« avions » vient du verbe *avoir*."
+        }
+      ]
+    },
+    {
+      "id": "machine",
+      "title": "La machine à temps composés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-machine",
+          "type": "prose",
+          "text": "À chaque temps simple correspond un temps composé. Seul **l’auxiliaire** change : son temps donne le nom de l’ensemble."
+        },
+        {
+          "id": "table-machine",
+          "type": "table",
+          "headers": ["Auxiliaire au…", "Temps composé", "Exemple"],
+          "rows": [
+            ["présent", "passé composé", "elle **a** trouvé"],
+            ["imparfait", "plus-que-parfait", "elle **avait** trouvé"],
+            ["passé simple", "passé antérieur", "elle **eut** trouvé"],
+            ["futur", "futur antérieur", "elle **aura** trouvé"],
+            ["conditionnel présent", "conditionnel passé", "elle **aurait** trouvé"]
+          ]
+        },
+        {
+          "id": "tip-demarche",
+          "type": "callout",
+          "variant": "tip",
+          "title": "La démarche en trois temps",
+          "text": "1. Je sépare l’auxiliaire du participe. 2. Je reconnais le **temps de l’auxiliaire**. 3. J’en déduis le temps du verbe."
+        },
+        {
+          "id": "piege-eut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*eut* et *fut*, sans accent",
+          "text": "Au passé antérieur : « il **eut** fini », « il **fut** parti ». Avec un accent (« qu’il **eût** »), c’est le subjonctif."
+        },
+        {
+          "id": "ex-pqp",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elles étaient arrivées avant la tempête de sable. » Quel est le temps ?",
+          "competencies": ["c4.gra.conjugaison.identifier-temps-composes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "imparfait",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "plus-que-parfait",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "passé antérieur",
+              "correct": false
+            }
+          ],
+          "explanation": "Auxiliaire *être* à l’imparfait + participe passé."
+        },
+        {
+          "id": "ex-cond-passe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Sans boussole, nous aurions perdu la piste. » Quel est le temps ?",
+          "competencies": ["c4.gra.conjugaison.identifier-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "conditionnel passé",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "futur antérieur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "plus-que-parfait",
+              "correct": false
+            }
+          ],
+          "explanation": "« aurions » est le conditionnel présent d’*avoir*."
+        },
+        {
+          "id": "ex-former",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la machine.",
+          "competencies": ["c4.gra.conjugaison.caracteriser-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Futur antérieur : auxiliaire au {}.\nPlus-que-parfait : auxiliaire à l’{}.\nPassé antérieur : auxiliaire au {}.",
+          "bank": ["imparfait", "futur", "passé simple", "conditionnel"],
+          "expected": ["futur", "imparfait", "passé simple"],
+          "explanation": "C’est toujours le temps de l’auxiliaire qui décide."
+        },
+        {
+          "id": "ex-fut-ant",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur antérieur.",
+          "competencies": ["c4.gra.conjugaison.caracteriser-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand le soleil (se coucher) se {}, nous repartirons.",
+          "expected": [["sera couché"]],
+          "explanation": "*se coucher* prend *être* : « sera » + « couché »."
+        },
+        {
+          "id": "ex-pqp-suite",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.caracteriser-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le guide (prévoir) {} deux outres d’eau.",
+          "expected": [["avait prévu"]],
+          "explanation": "« avait » (imparfait) + « prévu »."
+        }
+      ]
+    },
+    {
+      "id": "participes",
+      "title": "La fin des participes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-finales",
+          "type": "callout",
+          "variant": "definition",
+          "title": "-é, -i, -u… et les muettes",
+          "text": "Les verbes en *-er* font **-é** (comme *été* et *né*). Les autres font **-i** (*fini*), **-u** (*perdu*), ou gardent une **consonne muette** : *mis, pris, écrit, ouvert, peint*."
+        },
+        {
+          "id": "tip-feminin",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Fais parler la lettre muette",
+          "text": "Mets le participe au féminin : la piste **prise** → *pris* ; la porte **ouverte** → *ouvert* ; la tâche **finie** → *fini*, sans consonne."
+        },
+        {
+          "id": "piege-i-it",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*il finit* ou *il a fini* ?",
+          "text": "« il fini**t** » est une forme conjuguée ; « il a fini » est un participe. L’auxiliaire *a* te le montre. Le féminin donne ensuite la dernière lettre : *finie*, donc *fini*."
+        },
+        {
+          "id": "ex-muette",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.conjugaison.orthographier-participes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La caravane a (prendre) {} de l’avance et a (atteindre) {} l’oasis.",
+          "expected": [["pris"], ["atteint"]],
+          "explanation": "*prise, atteinte* : on entend la consonne au féminin."
+        },
+        {
+          "id": "ex-voyelle",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.conjugaison.orthographier-participes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il a (choisir) {} la bonne étoile et a (suivre) {} sa route.",
+          "expected": [["choisi"], ["suivi"]],
+          "explanation": "*choisie, suivie* : aucune consonne finale."
+        },
+        {
+          "id": "ex-distinguer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le vent a … les traces. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.orthographier-participes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "recouvri",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "recouvers",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "recouvert",
+              "correct": true
+            }
+          ],
+          "explanation": "*recouverte* → *recouvert*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-auxiliaire-indice",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui prouve que le verbe est au futur antérieur.",
+          "competencies": ["c4.gra.conjugaison.identifier-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Demain, à cette heure, nous aurons franchi le dernier col.",
+          "expected": [5],
+          "explanation": "« aurons » est le futur d’*avoir*. Avec « franchi », on obtient le futur antérieur."
+        },
+        {
+          "id": "ex-demarche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Dès qu’il eut bu, le chameau se releva. » Quelle explication est juste ?",
+          "competencies": ["c4.gra.conjugaison.identifier-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« eut » est le passé simple d’*avoir*, donc « eut bu » est au passé antérieur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« eut » est l’imparfait d’*avoir*, donc « eut bu » est au plus-que-parfait.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« bu » est au passé simple, donc le verbe aussi.",
+              "correct": false
+            }
+          ],
+          "explanation": "On regarde l’auxiliaire, jamais le participe."
+        },
+        {
+          "id": "ex-conditionnel-passe",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel passé.",
+          "competencies": ["c4.gra.conjugaison.caracteriser-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Avec une carte, vous (trouver) {} le puits.",
+          "expected": [["auriez trouvé"]],
+          "explanation": "« auriez » (conditionnel présent) + « trouvé »."
+        },
+        {
+          "id": "ex-participes-melange",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les participes passés.",
+          "competencies": ["c4.gra.conjugaison.orthographier-participes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous avions (remplir) {} les gourdes, (éteindre) {} le feu et (attendre) {} le signal.",
+          "expected": [["rempli"], ["éteint"], ["attendu"]],
+          "explanation": "*remplie, éteinte, attendue*."
+        },
+        {
+          "id": "ex-transposer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le verbe au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.caracteriser-temps-composes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La guide connait le désert.",
+          "expected": ["La guide avait connu le désert."],
+          "explanation": "« avait » + « connu ». L’action devient antérieure à un autre passé."
+        },
+        {
+          "id": "ex-fut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Quand ils … partis, le silence revint. » Quelle forme donne un passé antérieur ?",
+          "competencies": [
+            "c4.gra.conjugaison.caracteriser-temps-composes",
+            "c4.gra.conjugaison.identifier-temps-composes"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "étaient",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "seraient",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "furent",
+              "correct": true
+            }
+          ],
+          "explanation": "« furent » est le passé simple d’*être*."
+        },
+        {
+          "id": "ex-traversee",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte une traversée du désert en quatre phrases : une au plus-que-parfait, une au passé antérieur, une au futur antérieur, une au conditionnel passé. Souligne les auxiliaires.",
+          "competencies": [
+            "c4.gra.conjugaison.caracteriser-temps-composes",
+            "c4.gra.conjugaison.orthographier-participes"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Nous **avions** marché toute la nuit. Dès que le jour **fut** levé, nous vîmes la palmeraie. « Demain, vous **aurez** oublié la fatigue », dit le guide. Sans lui, nous nous **serions** perdus."
+        }
+      ]
+    }
+  ]
+}

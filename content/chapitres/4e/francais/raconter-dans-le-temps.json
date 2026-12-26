@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "raconter-dans-le-temps",
+  "title": "Borné ou non, accompli ou non : l’aspect",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire si une action est vue avec ou sans limites ;",
+            "dire si elle est en cours ou achevée ;",
+            "choisir le temps qui produit l’effet voulu."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un temps verbal ne dit pas seulement **quand**. Il dit aussi **comment on regarde** l’action : c’est l’**aspect**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il pleuvait. » et « Il plut. » se passent toutes les deux…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dans le futur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "dans le passé",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "au présent",
+              "correct": false
+            }
+          ],
+          "explanation": "Même époque, mais pas le même regard : c’est le sujet de ce chapitre."
+        }
+      ]
+    },
+    {
+      "id": "borne",
+      "title": "Avec ou sans bornes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-image",
+          "type": "prose",
+          "text": "Imagine une caméra. Au **passé simple**, elle filme l’action entière, du début à la fin : « La porte **claqua**. » À l’**imparfait**, elle est déjà dans la scène, et l’on ne voit ni le début ni la fin : « Le vent **soufflait**. »"
+        },
+        {
+          "id": "def-borne",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Borné, non borné",
+          "text": "Une action **bornée** a des limites : on la voit comme un tout. Une action **non bornée** est vue en train de se dérouler, sans limites."
+        },
+        {
+          "id": "table-borne",
+          "type": "table",
+          "headers": ["Temps", "Aspect", "Effet", "Exemple"],
+          "rows": [
+            ["passé simple", "borné", "l’action avance", "Elle **courut** jusqu’au pont."],
+            [
+              "imparfait",
+              "non borné",
+              "décor, habitude, arrière-plan",
+              "Elle **courait** le long du quai."
+            ]
+          ]
+        },
+        {
+          "id": "piege-duree",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Borné ne veut pas dire court",
+          "text": "« Il **régna** cinquante ans » : c’est long, mais on connait les limites. Passé simple. « Il **clignait** des yeux » : c’est bref, mais sans limites."
+        },
+        {
+          "id": "ex-interrompre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle … quand la lampe s’éteignit. » Quel verbe montre une action en cours ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "lisait",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "lut",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "a lu",
+              "correct": false
+            }
+          ],
+          "explanation": "La lecture était commencée : l’imparfait la montre de l’intérieur."
+        },
+        {
+          "id": "ex-regner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La tempête dura trois jours. » Pourquoi le passé simple ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’action est très brève.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’action a des limites : on la voit entière.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "L’action est une habitude.",
+              "correct": false
+            }
+          ],
+          "explanation": "« trois jours » pose les bornes, même si la durée est longue."
+        },
+        {
+          "id": "ex-choisir",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La nuit {} lentement. Soudain, un cri {} le silence.",
+          "bank": ["tombait", "déchira", "déchirait"],
+          "expected": ["tombait", "déchira"],
+          "explanation": "Décor sans bornes, puis évènement soudain."
+        },
+        {
+          "id": "ex-habitude",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Cette année-là, chaque soir, il … ses chaussures devant la porte. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "laissait",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "laissa",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "laissera",
+              "correct": false
+            }
+          ],
+          "explanation": "Une habitude se répète sans limites : imparfait."
+        }
+      ]
+    },
+    {
+      "id": "accompli",
+      "title": "En cours ou déjà fait",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Il **mange**. » L’action est en cours. « Il **a mangé**. » Elle est terminée ; il reste le résultat : il n’a plus faim."
+        },
+        {
+          "id": "def-accompli",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Accompli, non accompli",
+          "text": "Les temps **simples** montrent l’action sans dire qu’elle est déjà achevée : **non accompli**. Les temps **composés** la montrent achevée : **accompli**."
+        },
+        {
+          "id": "table-couples",
+          "type": "table",
+          "headers": ["Non accompli", "Accompli"],
+          "rows": [
+            ["il **ferme** (présent)", "il **a fermé** (passé composé)"],
+            ["il **fermait** (imparfait)", "il **avait fermé** (plus-que-parfait)"],
+            ["il **ferma** (passé simple)", "il **eut fermé** (passé antérieur)"],
+            ["il **fermera** (futur)", "il **aura fermé** (futur antérieur)"]
+          ]
+        },
+        {
+          "id": "tip-avant",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Accompli = souvent antérieur",
+          "text": "Dans une phrase à deux verbes, le temps composé montre l’action **finie avant** l’autre : « Quand il **aura fermé**, nous entrerons. »"
+        },
+        {
+          "id": "ex-resultat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« À minuit, tous les invités avaient quitté le bal. » Que comprend-on ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-accompli"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À minuit, les invités commencent à partir.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les invités partent après minuit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À minuit, la salle est déjà vide.",
+              "correct": true
+            }
+          ],
+          "explanation": "Plus-que-parfait : à ce moment, l’action est achevée."
+        },
+        {
+          "id": "ex-en-cours",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase l’action est-elle encore **en cours** ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-accompli"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À midi, le peintre finissait le portrait.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "À midi, le peintre avait fini le portrait.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À midi, le peintre aura fini le portrait.",
+              "correct": false
+            }
+          ],
+          "explanation": "Temps simple : non accompli."
+        },
+        {
+          "id": "ex-anterieur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.distinguer-accompli"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle retrouva la clé qu’elle (cacher) {} sous la pierre.",
+          "expected": [["avait cachée"]],
+          "explanation": "Cacher a eu lieu avant et c’est achevé. COD « qu’ » (= la clé) placé avant : accord."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "texte-pont",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le pont de fer",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Le brouillard couvrait le fleuve. Des lanternes tremblaient au loin."
+            },
+            {
+              "text": "Tout à coup, une barque surgit. Un homme se leva, jeta un sac dans l’eau et disparut."
+            },
+            {
+              "text": "Quand le veilleur arriva, la barque avait déjà filé."
+            }
+          ]
+        },
+        {
+          "id": "ex-decor",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le premier paragraphe est-il à l’imparfait ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il raconte des actions qui se suivent.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il parle de l’avenir.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il plante un décor, sans début ni fin.",
+              "correct": true
+            }
+          ],
+          "explanation": "« couvrait », « tremblaient » : on entre dans une scène déjà là.",
+          "about": {
+            "extract": "texte-pont",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-suite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel effet produisent les trois verbes « se leva, jeta, disparut » ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-borne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les actions se répètent chaque nuit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les actions s’enchainent, rapides et complètes.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les actions se passent en même temps.",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque action est bornée : la suivante commence quand elle est finie.",
+          "about": {
+            "extract": "texte-pont",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-deja",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre « avait déjà filé » ?",
+          "competencies": ["c4.gra.conjugaison.distinguer-accompli"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La barque part sous ses yeux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La barque partira bientôt.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le veilleur arrive trop tard.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’accompli : il ne reste que l’absence.",
+          "about": {
+            "extract": "texte-pont",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-basculer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le verbe au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.distinguer-accompli"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le train partait.",
+          "expected": ["Le train était parti."],
+          "explanation": "On passe de « en train de partir » à « déjà parti »."
+        },
+        {
+          "id": "ex-recit",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le récit.",
+          "competencies": [
+            "c4.gra.conjugaison.distinguer-borne",
+            "c4.gra.conjugaison.distinguer-accompli"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Il {} depuis une heure quand il {} qu’il {} ses gants.",
+          "bank": ["marchait", "avait oublié", "s’aperçut", "oublia"],
+          "expected": ["marchait", "s’aperçut", "avait oublié"],
+          "explanation": "Arrière-plan (imparfait), évènement (passé simple), fait achevé avant (plus-que-parfait)."
+        },
+        {
+          "id": "ex-scene",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris une scène de six phrases : deux à l’imparfait pour le décor, trois au passé simple pour l’action, une au plus-que-parfait pour un fait déjà accompli. Explique chaque choix.",
+          "competencies": [
+            "c4.gra.conjugaison.distinguer-borne",
+            "c4.gra.conjugaison.distinguer-accompli"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : La rue **dormait**. Une fenêtre **battait** (décor, non borné). Un chat **bondit**, **renversa** un pot et **s’enfuit** (actions bornées). La vieille dame **avait** encore **oublié** de fermer (fait accompli avant)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "registres-et-epoques",
+  "title": "Les registres de langue et les époques",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre les registres familier, courant et soutenu ;",
+            "t’exprimer comme il faut dans un cadre scolaire ;",
+            "te demander à quelle époque et dans quel lieu un mot s’emploie."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "On ne parle pas à un ami comme à un jury. Le **registre de langue** s’adapte à la personne, au lieu et au but."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À qui écrirait-on « Salut, ça roule ? » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à une directrice",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à un ami",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "à un inconnu",
+              "correct": false
+            }
+          ],
+          "explanation": "Formule familière."
+        }
+      ]
+    },
+    {
+      "id": "trois-registres",
+      "title": "Trois registres",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-registres",
+          "type": "table",
+          "headers": ["Registre", "Mots", "Phrases"],
+          "rows": [
+            ["familier", "bouquin, bosser, truc", "J’sais pas. Tu viens quand ?"],
+            ["courant", "livre, travailler, objet", "Je ne sais pas. Quand est-ce que tu viens ?"],
+            ["soutenu", "ouvrage, œuvrer", "Je l’ignore. Quand viens-tu ?"]
+          ]
+        },
+        {
+          "id": "def-indices",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Où regarder ?",
+          "text": "Trois indices : le **vocabulaire**, la **négation** (complète ou non), la **construction** des phrases et des questions."
+        },
+        {
+          "id": "piege-pas-faux",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Familier ne veut pas dire « faux »",
+          "text": "« C’est nul » n’est pas une faute de grammaire. C’est un choix qui convient entre amis, pas dans un devoir."
+        },
+        {
+          "id": "ex-identifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Veuillez excuser mon retard. » Quel est le registre ?",
+          "competencies": ["c4.gra.registres.identifier-registres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "soutenu",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "familier",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "courant",
+              "correct": false
+            }
+          ],
+          "explanation": "« Veuillez » est une tournure de politesse recherchée."
+        },
+        {
+          "id": "ex-mots-familiers",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots familiers.",
+          "competencies": ["c4.gra.registres.identifier-registres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le mec a perdu son manteau et il râle depuis ce matin.",
+          "expected": [1, 8],
+          "explanation": "*mec* : homme ; *râler* : protester."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Classe ces trois verbes de même sens.",
+          "competencies": ["c4.gra.registres.identifier-registres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Familier : {}. Courant : {}. Soutenu : {}.",
+          "bank": ["se tromper", "se planter", "s’égarer"],
+          "expected": ["se planter", "se tromper", "s’égarer"],
+          "explanation": "*s’égarer* s’emploie au sens figuré : « Je m’égare. »"
+        },
+        {
+          "id": "ex-indice",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui rend « Je comprends pas ta question » familier ?",
+          "competencies": ["c4.gra.registres.identifier-registres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le mot « question »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le verbe « comprendre »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’absence de « ne »",
+              "correct": true
+            }
+          ],
+          "explanation": "À l’oral détendu, le « ne » tombe. À l’écrit scolaire, il est obligatoire."
+        }
+      ]
+    },
+    {
+      "id": "oral-scolaire",
+      "title": "Parler devant la classe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-expose",
+          "type": "prose",
+          "text": "Un exposé, un oral, une lettre au collège : on attend le registre **courant**, parfois **soutenu**. On surveille les petits mots qui s’échappent : *du coup, genre, truc, ouais, ça*."
+        },
+        {
+          "id": "table-reformuler",
+          "type": "table",
+          "headers": ["On évite", "On préfère"],
+          "rows": [
+            ["Du coup, le roi il part.", "Le roi part donc."],
+            ["Il y a plein de trucs.", "Il y a de nombreux éléments."],
+            ["C’est trop bien.", "C’est très réussi."],
+            ["Genre, comme les loups.", "Par exemple, comme les loups."]
+          ]
+        },
+        {
+          "id": "tip-double-sujet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un seul sujet suffit",
+          "text": "« Le roi, **il** part » double le sujet. À l’écrit scolaire : « Le roi part. »"
+        },
+        {
+          "id": "ex-expose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu présentes un livre. Quelle phrase choisis-tu ?",
+          "competencies": ["c4.gra.registres.employer-courant-soutenu"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le héros affronte sa peur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le héros, il flippe mais il y va.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le héros, genre, il a la trouille.",
+              "correct": false
+            }
+          ],
+          "explanation": "Registre courant, un seul sujet, un verbe précis."
+        },
+        {
+          "id": "ex-courant",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au registre courant.",
+          "competencies": ["c4.gra.registres.employer-courant-soutenu"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "J’ai pas le temps.",
+          "expected": ["Je n’ai pas le temps."],
+          "explanation": "On rétablit la négation complète."
+        },
+        {
+          "id": "ex-soutenu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle question est au registre soutenu ?",
+          "competencies": ["c4.gra.registres.employer-courant-soutenu"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Est-ce que vous pouvez m’expliquer ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Vous m’expliquez, là ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Pourriez-vous m’éclairer sur ce point ?",
+              "correct": true
+            }
+          ],
+          "explanation": "Conditionnel, sujet inversé, verbe *éclairer* au sens figuré."
+        },
+        {
+          "id": "ex-mail",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu écris à une bibliothécaire. Quelle fin choisis-tu ?",
+          "competencies": ["c4.gra.registres.employer-courant-soutenu"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Merci pour le coup de main !",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je vous remercie de votre aide.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Allez, à plus !",
+              "correct": false
+            }
+          ],
+          "explanation": "« coup de main » et « à plus » sont familiers."
+        }
+      ]
+    },
+    {
+      "id": "epoques",
+      "title": "Les mots ont une époque et un lieu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-emploi",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les conditions d’emploi",
+          "text": "Certains mots sont **vieillis** (*ouïr*), **régionaux** (*une chocolatine*), **techniques** (*un isthme*) ou propres à la **francophonie** (*magasiner*, au Québec : faire des achats). Le dictionnaire l’indique par des abréviations : *vx, région., fam., litt.*"
+        },
+        {
+          "id": "tip-contexte",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Interroge le contexte",
+          "text": "Qui parle ? Où ? Quand ? Dans un roman du XVIIe siècle, *maitresse* désigne souvent une femme aimée, *cruel* un homme qui fait souffrir en amour."
+        },
+        {
+          "id": "piege-meme-mot",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un mot ancien peut avoir changé de sens",
+          "text": "Au XVIIe siècle, *ennui* voulait dire « grand chagrin ». Si tu lis « mes ennuis » dans une tragédie, le personnage souffre, il ne bâille pas."
+        },
+        {
+          "id": "ex-souper",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Québec, « souper » désigne le repas du soir. Pourquoi ce mot peut-il surprendre en France ?",
+          "competencies": ["c4.voc.comprendre.questionner-emploi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y est interdit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il y désigne une boisson.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il y est moins employé : on dit plutôt « diner ».",
+              "correct": true
+            }
+          ],
+          "explanation": "Le même mot change d’emploi selon le lieu."
+        },
+        {
+          "id": "ex-abreviation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un dictionnaire note : « **occire**, *vx* : tuer ». Dans quel texte ce mot convient-il ?",
+          "competencies": ["c4.voc.comprendre.questionner-emploi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un article de journal d’aujourd’hui",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un pastiche de roman de chevalerie",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une recette de cuisine",
+              "correct": false
+            }
+          ],
+          "explanation": "*vx* = vieux. Un pastiche imite le style d’une époque."
+        },
+        {
+          "id": "ex-ennui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une tragédie de 1670, une reine parle de son « mortel ennui ». Que ressent-elle ?",
+          "competencies": ["c4.voc.comprendre.questionner-emploi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un immense chagrin",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le manque d’occupation",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la fatigue du voyage",
+              "correct": false
+            }
+          ],
+          "explanation": "Le contexte (époque et genre) guide le sens."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-familier-courant",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au registre courant. Remplace « bouquin » et « t’as ».",
+          "competencies": ["c4.gra.registres.employer-courant-soutenu"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "T’as lu ce bouquin ?",
+          "expected": [
+            "As-tu lu ce livre ?",
+            "Est-ce que tu as lu ce livre ?",
+            "Tu as lu ce livre ?"
+          ],
+          "explanation": "« livre » est le mot courant. La question peut garder plusieurs formes."
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’a pas le même registre que les autres ?",
+          "competencies": ["c4.gra.registres.identifier-registres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "automobile",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "bagnole",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "véhicule",
+              "correct": false
+            }
+          ],
+          "explanation": "*bagnole* est familier."
+        },
+        {
+          "id": "ex-personnage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un romancier ferait-il dire « J’veux pas y aller, moi ! » à un enfant ?",
+          "competencies": [
+            "c4.gra.registres.identifier-registres",
+            "c4.voc.comprendre.questionner-emploi"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour rendre sa façon de parler vraisemblable",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce qu’il a oublié la négation",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que le roman interdit le registre courant",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans un dialogue, le registre fait partie du portrait."
+        },
+        {
+          "id": "ex-anachronisme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un récit situé en 1750, quel mot serait un anachronisme ?",
+          "competencies": ["c4.voc.comprendre.questionner-emploi"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "chandelle",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "carrosse",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "téléphoner",
+              "correct": true
+            }
+          ],
+          "explanation": "L’objet n’existe pas encore, donc le mot non plus."
+        },
+        {
+          "id": "ex-trois-fois",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte trois fois le même retard : à un ami, à ton professeur, dans une lettre très officielle. Trois phrases à chaque fois.",
+          "competencies": [
+            "c4.gra.registres.employer-courant-soutenu",
+            "c4.gra.registres.identifier-registres"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple. À un ami : « J’suis grave en retard, j’ai raté le bus. » Au professeur : « Je suis en retard, excusez-moi : j’ai manqué le bus. » Lettre : « Je vous prie de bien vouloir excuser mon retard, dû à un incident de transport. »"
+        }
+      ]
+    }
+  ]
+}

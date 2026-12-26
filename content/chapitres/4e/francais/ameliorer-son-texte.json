@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "id": "ameliorer-son-texte",
+  "title": "Relire et améliorer son texte",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 44,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "relire avec un seul but à la fois ;",
+            "remplacer les mots passe-partout ;",
+            "te servir d’un dictionnaire et d’un correcteur sans leur obéir aveuglément."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un écrivain garde souvent plusieurs **versions** d’une même page. Les ratures montrent le travail : on ajoute, on supprime, on déplace, on remplace."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait-on quand on **déplace** une phrase ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On change l’ordre du texte.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "On corrige l’orthographe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On enlève une idée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Quatre gestes : ajouter, supprimer, déplacer, remplacer."
+        }
+      ]
+    },
+    {
+      "id": "un-objectif",
+      "title": "Un objectif par relecture",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-objectifs",
+          "type": "prose",
+          "text": "Tout corriger d’un coup ne marche pas : l’œil saute les fautes. Lis **plusieurs fois**, avec **une seule question** à chaque passage."
+        },
+        {
+          "id": "table-passages",
+          "type": "table",
+          "headers": ["Passage", "Ma question"],
+          "rows": [
+            ["1. Le sens", "Comprend-on qui fait quoi ? Ai-je répondu au sujet ?"],
+            ["2. L’ordre", "Les paragraphes s’enchainent-ils ?"],
+            ["3. Les mots", "Y a-t-il des répétitions, des mots vagues ?"],
+            ["4. Les accords", "Chaque verbe a-t-il son sujet ? Chaque adjectif, son nom ?"],
+            ["5. La ponctuation", "Puis-je lire à voix haute sans m’étouffer ?"]
+          ]
+        },
+        {
+          "id": "tip-cible",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Vise tes erreurs à toi",
+          "text": "Regarde tes deux derniers devoirs. Quelle erreur revient ? Fais-en ton **premier** objectif."
+        },
+        {
+          "id": "ex-objectif-precis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel objectif de relecture est le plus utile ?",
+          "competencies": ["c4.ecr.reviser.fixer-objectifs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Améliorer tout le texte.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Relire vite.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Vérifier que chaque verbe s’accorde avec son sujet.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un bon objectif est précis : on sait quand il est atteint."
+        },
+        {
+          "id": "ex-ordre-passages",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi vérifier le sens **avant** l’orthographe ?",
+          "competencies": ["c4.ecr.reviser.fixer-objectifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Inutile de corriger une phrase que l’on va supprimer.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’orthographe n’a pas d’importance.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le correcteur s’occupe du sens.",
+              "correct": false
+            }
+          ],
+          "explanation": "On va du plus grand au plus petit."
+        },
+        {
+          "id": "ex-camarade",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un camarade relit ton texte et dit « C’est bien ». Que lui demandes-tu ?",
+          "competencies": ["c4.ecr.reviser.fixer-objectifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Combien de lignes as-tu lues ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Est-ce que tu veux mon stylo ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À quel endroit as-tu été perdu ou surpris ?",
+              "correct": true
+            }
+          ],
+          "explanation": "Une question précise donne une réponse utile."
+        }
+      ]
+    },
+    {
+      "id": "lexique",
+      "title": "Trouver des mots plus justes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-versions",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Deux versions",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Version 1. Il y avait un vieux moulin. Il y avait des oiseaux dessus. C’était beau et ça faisait un bruit bizarre."
+            },
+            {
+              "text": "Version 2. Un vieux moulin penchait au bord de l’eau. Des corneilles s’y disputaient en criant ; à chaque souffle, ses ailes gémissaient."
+            }
+          ]
+        },
+        {
+          "id": "table-passe-partout",
+          "type": "table",
+          "headers": ["Mot passe-partout", "Pistes"],
+          "rows": [
+            ["il y a", "un verbe d’action : *se dresser, couler, pendre*"],
+            ["faire", "*bâtir, préparer, commettre, parcourir*"],
+            ["dire", "*avouer, répliquer, souffler, protester*"],
+            ["chose, truc", "le nom exact"],
+            ["beau, bien, bizarre", "ce qu’on voit ou entend vraiment"]
+          ]
+        },
+        {
+          "id": "ex-changement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quoi la version 2 remplace-t-elle « un bruit bizarre » ?",
+          "competencies": ["c4.ecr.reviser.enrichir-lexique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "par un adjectif plus long",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "par un verbe précis : « gémissaient »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "par une comparaison",
+              "correct": false
+            }
+          ],
+          "explanation": "Le verbe fait entendre le bruit et donne une âme au moulin.",
+          "about": {
+            "extract": "texte-versions",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-verbe-precis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a fait une erreur. » Quel verbe est plus précis ?",
+          "competencies": ["c4.ecr.reviser.enrichir-lexique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "mettre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "construire",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "commettre",
+              "correct": true
+            }
+          ],
+          "explanation": "On **commet** une erreur."
+        },
+        {
+          "id": "ex-dire",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remplace « dit » par le verbe juste.",
+          "competencies": ["c4.ecr.reviser.enrichir-lexique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« C’est moi qui ai cassé le vase », {} Lina.\n« Pas du tout ! », {} Hugo.",
+          "bank": ["avoua", "protesta", "demanda"],
+          "expected": ["avoua", "protesta"],
+          "explanation": "Avouer une faute ; protester, c’est refuser vivement."
+        },
+        {
+          "id": "tip-lectures",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Voler (honnêtement) aux écrivains",
+          "text": "Note les mots qui te plaisent dans tes lectures. En relisant ton texte, essaie d’en réemployer **deux**. Tu empruntes le mot, jamais la phrase."
+        }
+      ]
+    },
+    {
+      "id": "outils",
+      "title": "Des outils, pas des maitres",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-outils",
+          "type": "table",
+          "headers": ["Outil", "Il sait", "Il ne sait pas"],
+          "rows": [
+            [
+              "correcteur automatique",
+              "signaler un mot inconnu, certains accords",
+              "deviner ce que tu veux dire"
+            ],
+            ["dictionnaire", "sens, orthographe, registre", "choisir le sens à ta place"],
+            [
+              "grammaire, tableaux de conjugaison",
+              "donner la règle, les formes",
+              "trouver le sujet de ton verbe"
+            ],
+            [
+              "dictionnaire de synonymes",
+              "proposer des mots proches",
+              "dire lequel va dans ta phrase"
+            ]
+          ]
+        },
+        {
+          "id": "piege-ver",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le correcteur ne voit pas tout",
+          "text": "« Le **ver** est posé sur la table » : aucun mot n’est mal écrit, le correcteur peut se taire. Pourtant, tu voulais un **verre**."
+        },
+        {
+          "id": "ex-correcteur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le correcteur ne souligne rien dans « Il marche ver la mer ». Que fais-tu ?",
+          "competencies": ["c4.ecr.reviser.utiliser-outils"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je laisse : le correcteur a raison.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je vérifie : ici, il faut *vers*.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je supprime la phrase.",
+              "correct": false
+            }
+          ],
+          "explanation": "*ver* existe : l’outil ne voit pas toujours l’erreur de sens."
+        },
+        {
+          "id": "ex-synonyme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le dictionnaire de synonymes propose *bouffer* pour *manger*. Tu écris un récit au registre courant. Que fais-tu ?",
+          "competencies": ["c4.ecr.reviser.utiliser-outils"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je l’écarte : le mot est familier.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Je le prends : un synonyme convient toujours.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je l’écris entre parenthèses.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un synonyme n’a ni la même force, ni le même registre."
+        },
+        {
+          "id": "ex-quel-outil",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu hésites entre « ils croivent » et « ils croient ». Quel outil règle la question ?",
+          "competencies": ["c4.ecr.reviser.utiliser-outils"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un dictionnaire de synonymes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un tableau de conjugaison",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une encyclopédie",
+              "correct": false
+            }
+          ],
+          "explanation": "On y lit : *ils croient*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-il-y-a",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Supprime « Il y a » et « qui ».",
+          "competencies": ["c4.ecr.reviser.enrichir-lexique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il y a une lampe qui brille au fond du jardin.",
+          "expected": ["Une lampe brille au fond du jardin."],
+          "explanation": "Le verbe d’action passe au premier plan."
+        },
+        {
+          "id": "ex-repetition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le renard sortit. Le renard huma l’air. Le renard avait faim. » Quel est ton objectif de relecture ?",
+          "competencies": ["c4.ecr.reviser.fixer-objectifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "varier les reprises du nom",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "vérifier les accords",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ajouter des dates",
+              "correct": false
+            }
+          ],
+          "explanation": "Par exemple : *l’animal*, *il*, ou une seule phrase avec une relative."
+        },
+        {
+          "id": "ex-suggestion",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le correcteur propose de changer « Les enfants que j’ai **vus** » en « **vu** ». Que réponds-tu ?",
+          "competencies": ["c4.ecr.reviser.utiliser-outils"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’accepte : l’outil connait mieux la règle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "J’accepte : *avoir* interdit l’accord.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je refuse : le COD « que » est placé avant, l’accord est juste.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est toi qui raisonnes, l’outil suggère."
+        },
+        {
+          "id": "ex-versions",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Prends un de tes textes. Fais trois passages : le sens, les mots, les accords. Utilise une couleur par passage et garde la première version. Écris ensuite deux phrases : qu’est-ce qui a le plus changé, et pourquoi ?",
+          "competencies": ["c4.ecr.reviser.fixer-objectifs", "c4.ecr.reviser.enrichir-lexique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "solution": "Un exemple de bilan : « J’ai supprimé tout mon premier paragraphe, parce que l’histoire ne commençait vraiment qu’au deuxième. J’ai aussi remplacé quatre *il y avait* par des verbes d’action. »"
+        }
+      ]
+    }
+  ]
+}

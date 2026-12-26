@@ -1,0 +1,953 @@
+{
+  "schemaVersion": 1,
+  "id": "dilemmes-sur-scene",
+  "title": "Obéir, désobéir : les dilemmes sur scène",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 58,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Choisir, c’est perdre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre ce qu’est un dilemme et ce qu’il fait au personnage ;",
+            "voir quelles valeurs s’affrontent ;",
+            "suivre la construction d’une pièce en cinq actes ;",
+            "employer les mots du théâtre et du roman."
+          ]
+        },
+        {
+          "id": "def-dilemme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le dilemme",
+          "text": "C’est un choix entre **deux solutions qui coutent toutes les deux**. Quoi qu’il décide, le personnage perd quelque chose d’essentiel."
+        },
+        {
+          "id": "table-mots-theatre",
+          "type": "table",
+          "headers": ["Mot", "Sens"],
+          "rows": [
+            ["réplique", "ce que dit un personnage à un autre"],
+            ["tirade", "longue réplique"],
+            ["monologue", "paroles d’un personnage **seul** en scène"],
+            ["stances", "monologue en strophes régulières"],
+            [
+              "litote",
+              "dire moins pour faire comprendre plus : « Ce n’est pas mauvais » pour « C’est très bon »"
+            ],
+            ["didascalie", "indication de jeu ou de décor, qui n’est pas prononcée"],
+            ["aparté", "paroles que les autres personnages sont censés ne pas entendre"],
+            ["exposition", "le début de la pièce, qui présente la situation"],
+            ["nœud", "le moment où le conflit se noue"],
+            ["dénouement", "la fin, où le conflit se règle"]
+          ]
+        },
+        {
+          "id": "ex-vrai-dilemme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle situation est un dilemme ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Choisir entre deux parfums de glace",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ne pas savoir l’heure",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dénoncer son meilleur ami ou laisser punir un innocent",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans les deux cas, on trahit : un ami, ou la justice."
+        }
+      ]
+    },
+    {
+      "id": "rodrigue",
+      "title": "Rodrigue : l’honneur ou l’amour",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-cid",
+          "type": "prose",
+          "text": "*Le Cid*, 1637. Rodrigue et Chimène s’aiment et vont se marier. Mais le père de Chimène, le Comte, a donné une gifle au père de Rodrigue. C’est une offense immense. Trop âgé pour se battre, le père demande à son fils de le venger. Rodrigue reste seul."
+        },
+        {
+          "id": "scene-stances",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Les stances de Rodrigue",
+          "author": "Pierre Corneille",
+          "work": "Le Cid, acte I, scène 6",
+          "date": "1637",
+          "edition": "Édition Marty-Laveaux, Hachette, XIXe siècle. Orthographe modernisée, coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Que je sens de rudes combats !"
+            },
+            {
+              "text": "Contre mon propre honneur mon amour s’intéresse :"
+            },
+            {
+              "text": "Il faut venger un père, et perdre une maîtresse :"
+            },
+            {
+              "text": "L’un m’anime le cœur, l’autre retient mon bras."
+            },
+            {
+              "text": "Réduit au triste choix ou de trahir ma flamme,"
+            },
+            {
+              "text": "Ou de vivre en infâme,"
+            },
+            {
+              "text": "Des deux côtés mon mal est infini."
+            },
+            {
+              "text": "Ô Dieu, l’étrange peine !"
+            },
+            {
+              "text": "Faut-il laisser un affront impuni ?"
+            },
+            {
+              "text": "Faut-il punir le père de Chimène ?"
+            },
+            {
+              "text": "[…]",
+              "stanza": true
+            },
+            {
+              "text": "Il vaut mieux courir au trépas.",
+              "stanza": true
+            },
+            {
+              "text": "Je dois à ma maîtresse aussi bien qu’à mon père :"
+            },
+            {
+              "text": "J’attire en me vengeant sa haine et sa colère ;"
+            },
+            {
+              "text": "J’attire ses mépris en ne me vengeant pas."
+            },
+            {
+              "text": "À mon plus doux espoir l’un me rend infidèle,"
+            },
+            {
+              "text": "Et l’autre indigne d’elle."
+            },
+            {
+              "text": "[…]",
+              "stanza": true
+            },
+            {
+              "text": "Allons, mon bras, sauvons du moins l’honneur,",
+              "stanza": true
+            },
+            {
+              "text": "Puisqu’après tout il faut perdre Chimène."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "maîtresse",
+              "definition": "au XVIIe siècle : la femme aimée"
+            },
+            {
+              "term": "flamme",
+              "definition": "ici, amour"
+            },
+            {
+              "term": "infâme",
+              "definition": "homme sans honneur"
+            },
+            {
+              "term": "affront",
+              "definition": "grave insulte"
+            },
+            {
+              "term": "trépas",
+              "definition": "mort"
+            }
+          ]
+        },
+        {
+          "id": "ex-deux-cotes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les deux solutions de Rodrigue ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "fuir l’Espagne ou devenir roi",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "venger son père et perdre Chimène, ou garder Chimène et perdre son honneur",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "épouser Chimène ou épouser une autre femme",
+              "correct": false
+            }
+          ],
+          "explanation": "« Il faut venger un père, et perdre une maîtresse ».",
+          "about": {
+            "extract": "scene-stances",
+            "from": 3,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-coeur-bras",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’un m’anime le cœur, l’autre retient mon bras. » Que montre la construction du vers ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il est coupé en deux, comme Rodrigue.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il est comique.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il annonce la mort du roi.",
+              "correct": false
+            }
+          ],
+          "explanation": "« L’un… l’autre » : deux moitiés de vers, deux forces égales et contraires.",
+          "about": {
+            "extract": "scene-stances",
+            "from": 4,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-monologue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Rodrigue parle seul en scène, en strophes. Quel mot désigne ce passage ?",
+          "competencies": ["c4.voc.comprendre.nommer-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un aparté",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des stances",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une didascalie",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une forme de monologue, plus musicale : le débat intérieur devient un chant."
+        },
+        {
+          "id": "ex-basculement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel argument fait pencher Rodrigue ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme", "c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "De toute façon, il perdra Chimène : autant sauver l’honneur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Chimène lui a demandé de se venger.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Son père a changé d’avis.",
+              "correct": false
+            }
+          ],
+          "explanation": "« J’attire ses mépris en ne me vengeant pas » : sans honneur, il ne serait plus digne d’elle.",
+          "about": {
+            "extract": "scene-stances",
+            "from": 12,
+            "to": 20
+          }
+        },
+        {
+          "id": "piege-honneur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’honneur en 1637",
+          "text": "Pour un noble, l’honneur vaut plus que la vie. Aujourd’hui, on ne règle plus une insulte à l’épée. Tu peux **comprendre** cette valeur sans la partager."
+        }
+      ]
+    },
+    {
+      "id": "chimene",
+      "title": "Chimène : le même devoir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-chimene",
+          "type": "prose",
+          "text": "Rodrigue a tué le Comte en duel. Le soir, il se présente chez Chimène et lui offre sa vie. Elle devrait le haïr."
+        },
+        {
+          "id": "scene-chimene",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Digne de toi",
+          "author": "Pierre Corneille",
+          "work": "Le Cid, acte III, scène 4",
+          "date": "1637",
+          "edition": "Édition Marty-Laveaux, Hachette, XIXe siècle. Orthographe modernisée, coupe signalée par […]",
+          "passages": [
+            {
+              "text": "Ah ! Rodrigue, il est vrai, quoique ton ennemie,"
+            },
+            {
+              "text": "Je ne puis te blâmer d’avoir fui l’infamie ;"
+            },
+            {
+              "text": "Et de quelque façon qu’éclatent mes douleurs,"
+            },
+            {
+              "text": "Je ne t’accuse point, je pleure mes malheurs."
+            },
+            {
+              "text": "Je sais ce que l’honneur, après un tel outrage,"
+            },
+            {
+              "text": "Demandait à l’ardeur d’un généreux courage :"
+            },
+            {
+              "text": "Tu n’as fait le devoir que d’un homme de bien ;"
+            },
+            {
+              "text": "Mais aussi, le faisant, tu m’as appris le mien."
+            },
+            {
+              "text": "[…]",
+              "stanza": true
+            },
+            {
+              "text": "Car enfin n’attends pas de mon affection",
+              "stanza": true
+            },
+            {
+              "text": "De lâches sentiments pour ta punition."
+            },
+            {
+              "text": "De quoi qu’en ta faveur notre amour m’entretienne,"
+            },
+            {
+              "text": "Ma générosité doit répondre à la tienne :"
+            },
+            {
+              "text": "Tu t’es, en m’offensant, montré digne de moi ;"
+            },
+            {
+              "text": "Je me dois, par ta mort, montrer digne de toi."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "infamie",
+              "definition": "perte totale de l’honneur"
+            },
+            {
+              "term": "outrage",
+              "definition": "offense très grave"
+            },
+            {
+              "term": "homme de bien",
+              "definition": "homme d’honneur"
+            },
+            {
+              "term": "générosité",
+              "definition": "au XVIIe siècle : grandeur d’âme, courage"
+            }
+          ]
+        },
+        {
+          "id": "p-hais",
+          "type": "prose",
+          "text": "Un peu plus loin, Rodrigue la supplie encore de le tuer. Elle répond seulement : « Va, je ne te hais point. »"
+        },
+        {
+          "id": "ex-miroir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« tu m’as appris le mien. » Que veut dire Chimène ?",
+          "competencies": ["c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle doit apprendre à se battre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle doit obéir à Rodrigue.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Comme lui, elle doit venger son père.",
+              "correct": true
+            }
+          ],
+          "explanation": "« le mien » = mon devoir. Les deux amants suivent la même règle : elle les unit **et** les sépare.",
+          "about": {
+            "extract": "scene-chimene",
+            "from": 5,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-digne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi demande-t-elle la mort de l’homme qu’elle aime ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme", "c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour rester digne de lui et de son père",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce qu’elle ne l’a jamais aimé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que le roi l’ordonne",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je me dois, par ta mort, montrer digne de toi. » Le dilemme est maintenant le sien.",
+          "about": {
+            "extract": "scene-chimene",
+            "from": 10,
+            "to": 15
+          }
+        },
+        {
+          "id": "ex-litote",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Va, je ne te hais point. » Quel mot désigne cette façon de parler ?",
+          "competencies": ["c4.voc.comprendre.nommer-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une exagération",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une énumération",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une litote",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut comprendre « Je t’aime ». Chimène ne peut pas le dire à celui qui a tué son père."
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "title": "La construction d’une pièce",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-cinq-actes",
+          "type": "table",
+          "headers": ["Acte", "Ce qui se passe dans *Le Cid*", "Rôle"],
+          "rows": [
+            [
+              "I",
+              "Le mariage se prépare, puis la gifle et le dilemme.",
+              "exposition et début du conflit"
+            ],
+            ["II", "Rodrigue tue le Comte. Chimène demande justice au roi.", "nœud"],
+            ["III", "Rodrigue et Chimène se retrouvent, la nuit.", "sommet du conflit"],
+            [
+              "IV",
+              "On apprend que Rodrigue a repoussé les Maures et sauvé le royaume.",
+              "retournement de situation"
+            ],
+            ["V", "Un dernier duel. Le roi repousse le mariage d’un an.", "dénouement"]
+          ]
+        },
+        {
+          "id": "tip-fil",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Chercher le fil",
+          "text": "Pour chaque acte, demande : qu’est-ce qui a **changé** depuis l’acte d’avant ? Si rien n’a changé, tu as manqué quelque chose."
+        },
+        {
+          "id": "ex-exposition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Corneille montre-t-il **d’abord** les préparatifs du mariage ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-structure"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour remplir la scène",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour que la gifle détruise un bonheur tout proche",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "pour présenter le décor de la bataille",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus le bonheur est proche, plus la chute est violente."
+        },
+        {
+          "id": "ex-role-acte4",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi la victoire de l’acte IV change-t-elle la situation ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-structure"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rodrigue oublie Chimène.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le Comte revient à la vie.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Rodrigue devient indispensable au royaume : le punir devient difficile.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une nouvelle valeur entre en jeu : le service de l’État."
+        },
+        {
+          "id": "ex-denouement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le roi remet le mariage à plus tard. Que penser de ce dénouement ?",
+          "competencies": [
+            "c4.lec.oeuvre.interpreter-structure",
+            "c4.cul.valeurs.confronter-valeurs"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tout redevient comme au début.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le conflit s’apaise sans être effacé.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Chimène épouse un autre homme.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le temps devra faire son œuvre : la mort du père ne s’oublie pas en un jour."
+        },
+        {
+          "id": "ex-mots-construction",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.voc.comprendre.nommer-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le début qui présente la situation s’appelle l’{}. Le conflit se serre : c’est le {}. La fin qui le règle est le {}.",
+          "bank": ["exposition", "nœud", "dénouement", "aparté"],
+          "expected": ["exposition", "nœud", "dénouement"],
+          "explanation": "Ces mots servent aussi à parler d’un film ou d’un roman."
+        }
+      ]
+    },
+    {
+      "id": "esther",
+      "title": "Esther : désobéir pour sauver",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-esther",
+          "type": "prose",
+          "text": "*Esther*, de Racine, 1689, reprend un récit de la Bible. Le ministre du roi de Perse a décidé la mort de tous les Juifs. Esther, la reine, est juive, et le roi l’ignore. Une loi punit de mort toute personne qui se présente devant le roi sans être appelée, même la reine. Mardochée, qui l’a élevée, la presse : « Songez-y bien : ce Dieu ne vous a pas choisie / Pour être un vain spectacle aux peuples de l’Asie… » Voici sa réponse."
+        },
+        {
+          "id": "scene-esther",
+          "type": "extract",
+          "layout": "verse",
+          "title": "J’irai",
+          "author": "Jean Racine",
+          "work": "Esther, acte I, scène 3",
+          "date": "1689",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Allez. Que tous les Juifs dans Suse répandus,"
+            },
+            {
+              "text": "À prier avec vous jour et nuit assidus,"
+            },
+            {
+              "text": "Me prêtent de leurs vœux le secours salutaire,"
+            },
+            {
+              "text": "Et pendant ces trois jours gardent un jeûne austère."
+            },
+            {
+              "text": "Déjà la sombre nuit a commencé son tour :"
+            },
+            {
+              "text": "Demain, quand le soleil rallumera le jour,"
+            },
+            {
+              "text": "Contente de périr, s’il faut que je périsse,"
+            },
+            {
+              "text": "J’irai pour mon pays m’offrir en sacrifice."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Contente de périr",
+              "definition": "au XVIIe siècle : acceptant de mourir"
+            },
+            {
+              "term": "Suse",
+              "definition": "ville où vit le roi de Perse"
+            },
+            {
+              "term": "assidus",
+              "definition": "sans relâche"
+            },
+            {
+              "term": "jeûne",
+              "definition": "privation de nourriture, souvent pour des raisons religieuses"
+            },
+            {
+              "term": "austère",
+              "definition": "sévère, dur"
+            }
+          ]
+        },
+        {
+          "id": "ex-valeurs-esther",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles valeurs s’opposent dans son choix ?",
+          "competencies": ["c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "obéir à la loi du roi, ou sauver son peuple",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "aimer le roi, ou aimer Mardochée",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "rester pauvre, ou devenir riche",
+              "correct": false
+            }
+          ],
+          "explanation": "Une loi injuste d’un côté, une vie de tout un peuple de l’autre.",
+          "about": {
+            "extract": "scene-esther",
+            "from": 1,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-difference",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui distingue Esther de Rodrigue ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme", "c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle hésite plus longtemps que lui.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle désobéit à une loi pour sauver des vies ; lui obéit à son père et tue.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle agit par vengeance.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux courages : l’un respecte la règle, l’autre la brise."
+        },
+        {
+          "id": "ex-contente",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Contente de périr, s’il faut que je périsse » : que montre ce vers ?",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle accepte le risque, sans l’ignorer.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle ne comprend pas le danger.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle veut mourir.",
+              "correct": false
+            }
+          ],
+          "explanation": "« s’il faut » pose une condition : elle espère vivre, mais son choix est fait.",
+          "about": {
+            "extract": "scene-esther",
+            "from": 6,
+            "to": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 30,
+      "blocks": [
+        {
+          "id": "tip-narrateur",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Et dans un roman ?",
+          "text": "L’**auteur** écrit le livre, le **narrateur** raconte l’histoire. Il peut tout savoir, même les pensées (narrateur **omniscient**), suivre un seul personnage, ou rester au-dehors."
+        },
+        {
+          "id": "ex-mot-roman",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un roman, qui raconte l’histoire ?",
+          "competencies": ["c4.voc.comprendre.nommer-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’auteur, toujours",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le lecteur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le narrateur",
+              "correct": true
+            }
+          ],
+          "explanation": "L’**auteur** écrit le livre ; le **narrateur** est la voix qui raconte. Ils peuvent être très différents."
+        },
+        {
+          "id": "ex-point-de-vue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Paul entra. Il avait peur, et personne ne le savait. » Que sait ce narrateur ?",
+          "competencies": ["c4.voc.comprendre.nommer-analyse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "même ce que Paul cache",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "seulement ce que l’on voit de l’extérieur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "moins que Paul",
+              "correct": false
+            }
+          ],
+          "explanation": "On dit que le narrateur est **omniscient** : il lit dans les pensées."
+        },
+        {
+          "id": "ex-structure-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que perdrait la pièce si les stances venaient **après** le duel ?",
+          "competencies": ["c4.lec.oeuvre.interpreter-structure"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les rimes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le personnage du roi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le suspense : on saurait déjà ce qu’il a choisi.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le débat doit précéder l’acte pour que le spectateur hésite avec lui."
+        },
+        {
+          "id": "ex-spectateur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert le débat d’un personnage devant le public ?",
+          "competencies": ["c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chacun apprend la bonne réponse par cœur.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Chacun se demande : et moi, qu’aurais-je fait ?",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le public se repose.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le théâtre fait délibérer la salle avec le personnage."
+        },
+        {
+          "id": "ex-dilemme",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Un personnage d’aujourd’hui affronte un dilemme. Écris son monologue en vingt-cinq lignes.",
+          "competencies": ["c4.cul.valeurs.analyser-dilemme", "c4.cul.valeurs.confronter-valeurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Invente la situation : que perd-il dans chaque cas ?",
+            "Donne une valeur à chaque côté (amitié, justice, vérité, famille…).",
+            "Fais-le pencher d’un côté, puis de l’autre.",
+            "Trouve l’argument qui décide.",
+            "Ajoute deux didascalies."
+          ],
+          "checklist": [
+            "Les deux choix coutent vraiment quelque chose.",
+            "Des phrases s’opposent (« L’un… l’autre »).",
+            "On entend l’hésitation : questions, phrases coupées.",
+            "La décision arrive à la fin, avec sa raison."
+          ],
+          "solution": "NOUR, *seule, un téléphone à la main.* — Si je me tais, Élias sera renvoyé pour une chose qu’il n’a pas faite. Si je parle, c’est mon frère qui paiera. Mon frère ! *(Elle fait quelques pas.)* Il m’a demandé une seule chose : le silence. Est-ce trop ? Oui. Non… Élias, lui, ne m’a rien demandé. Il ne sait même pas que je sais. Voilà le pire.\nD’un côté ma maison, de l’autre ma conscience. Si je protège l’un, je trahis l’autre. Mais mon frère peut encore dire la vérité lui-même. Élias, lui, ne peut rien. *(Elle compose un numéro.)* Allo ? C’est moi. Je te laisse jusqu’à demain matin."
+        }
+      ]
+    }
+  ]
+}

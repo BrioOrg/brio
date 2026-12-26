@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "id": "reseaux-de-mots",
+  "title": "Mettre les mots en réseau",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "bâtir un réseau de mots autour d’un thème ;",
+            "ranger des mots du plus faible au plus fort, du plus général au plus précis ;",
+            "éviter les répétitions ;",
+            "chercher vite et bien dans un dictionnaire."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **champ lexical** réunit les mots d’un texte qui se rapportent au même thème : *vague, écume, marée, large*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’appartient pas au champ lexical de la mer ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "écume",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "houle",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "clairière",
+              "correct": true
+            }
+          ],
+          "explanation": "Une clairière est un espace sans arbres dans une forêt."
+        }
+      ]
+    },
+    {
+      "id": "reseau",
+      "title": "Tisser un réseau",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-reseau",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le réseau de mots",
+          "text": "Autour d’un mot, on relie : ses **synonymes**, ses **antonymes**, sa **famille** (même radical), son **champ lexical**, ses **locutions**."
+        },
+        {
+          "id": "table-peur",
+          "type": "table",
+          "headers": ["Lien avec *peur*", "Mots"],
+          "rows": [
+            ["synonymes", "crainte, effroi, angoisse"],
+            ["antonymes", "courage, assurance"],
+            ["famille", "peureux, apeuré"],
+            ["champ lexical", "trembler, pâle, cri, ombre"],
+            ["locutions", "avoir une peur bleue"]
+          ]
+        },
+        {
+          "id": "ex-ranger",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel lien chaque mot a-t-il avec *colère* ?",
+          "competencies": ["c4.voc.relations.mettre-en-reseau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "fureur : {}. coléreux : {}. calme : {}.",
+          "bank": ["famille", "synonyme", "antonyme"],
+          "expected": ["synonyme", "famille", "antonyme"],
+          "explanation": "*coléreux* contient le radical de *colère*."
+        },
+        {
+          "id": "ex-theme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*obscurité, silence, étoile, sommeil* : quel mot peut réunir ce champ lexical ?",
+          "competencies": ["c4.voc.relations.mettre-en-reseau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "voyage",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "nuit",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "colère",
+              "correct": false
+            }
+          ],
+          "explanation": "Tous ces mots se rapportent à la nuit."
+        },
+        {
+          "id": "ex-famille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’appartient pas à la famille de *terre* ?",
+          "competencies": ["c4.voc.relations.mettre-en-reseau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "terrible",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "enterrer",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "terrasse",
+              "correct": false
+            }
+          ],
+          "explanation": "*terrible* vient du latin *terrere*, « effrayer » : aucun lien avec la terre."
+        }
+      ]
+    },
+    {
+      "id": "degres",
+      "title": "Du faible au fort, du général au précis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-intensite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le degré d’intensité",
+          "text": "Des mots de sens proche n’ont pas la même **force** : *peur < effroi < terreur*."
+        },
+        {
+          "id": "def-generalite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le degré de généralité",
+          "text": "Un mot **générique** englobe des mots **spécifiques** : *oiseau* englobe *mésange, héron, buse*."
+        },
+        {
+          "id": "tip-choisir",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le bon niveau",
+          "text": "Le mot précis fait voir : *un héron* plutôt qu’*un oiseau*. Le mot général sert à reprendre sans répéter : « Un héron se posa. **L’oiseau** nous regardait. »"
+        },
+        {
+          "id": "ex-froid",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Du moins froid au plus froid.",
+          "competencies": ["c4.voc.relations.classer-degres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "{} < {} < {}",
+          "bank": ["glacial", "frais", "froid"],
+          "expected": ["frais", "froid", "glacial"],
+          "explanation": "Trois degrés d’une même sensation."
+        },
+        {
+          "id": "ex-plus-fort",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est le plus fort ?",
+          "competencies": ["c4.voc.relations.classer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "inquiétude",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "terreur",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "crainte",
+              "correct": false
+            }
+          ],
+          "explanation": "inquiétude < crainte < terreur."
+        },
+        {
+          "id": "ex-generique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot englobe *flute, tambour, harpe* ?",
+          "competencies": ["c4.voc.relations.classer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "instrument",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "orchestre",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "musique",
+              "correct": false
+            }
+          ],
+          "explanation": "Une flute **est un** instrument. L’orchestre est un groupe de musiciens."
+        },
+        {
+          "id": "ex-doser",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il avait perdu un bouton. Il était… » Quel mot serait **exagéré** ?",
+          "competencies": ["c4.voc.relations.classer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "contrarié",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "ennuyé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "désespéré",
+              "correct": true
+            }
+          ],
+          "explanation": "Un mot trop fort peut faire rire : c’est parfois le but."
+        }
+      ]
+    },
+    {
+      "id": "reprendre",
+      "title": "Reprendre et développer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-reprise",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La reprise",
+          "text": "Pour ne pas répéter un nom, on le reprend par un **pronom**, un **synonyme**, un **mot générique** ou une **périphrase** (plusieurs mots pour un seul : *le roi des animaux* pour *le lion*)."
+        },
+        {
+          "id": "def-expansion",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’expansion",
+          "text": "On développe un nom par un adjectif, un complément du nom, une relative : une lampe → une lampe rouillée → une lampe rouillée **qui sentait l’huile**."
+        },
+        {
+          "id": "ex-periphrase",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que désigne la périphrase « la Ville Lumière » ?",
+          "competencies": ["c4.voc.employer.reprendre-developper"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Paris",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Lyon",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un phare",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un surnom courant de Paris. (Lyon est connue pour sa fête des lumières.)"
+        },
+        {
+          "id": "ex-reprise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Une renarde traversa la cour. … s’arrêta net. » Quelle reprise convient ?",
+          "competencies": ["c4.voc.employer.reprendre-developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une renarde",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le poulailler",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’animal roux",
+              "correct": true
+            }
+          ],
+          "explanation": "« L’animal roux » désigne la même bête et ajoute un détail. « Une renarde » en ferait une autre."
+        },
+        {
+          "id": "ex-expansion",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle expansion rend *une porte* inquiétante ?",
+          "competencies": ["c4.voc.employer.reprendre-developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une porte de bois",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une porte noire qui respirait",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une porte de placard",
+              "correct": false
+            }
+          ],
+          "explanation": "La relative attribue la vie à la porte."
+        }
+      ]
+    },
+    {
+      "id": "comparer",
+      "title": "Comparer et consulter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-enigmes",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Deux débuts",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "A. Le détective releva l’empreinte, vérifia l’alibi du suspect et rouvrit l’enquête."
+            },
+            {
+              "text": "B. Une ombre glissa derrière le miroir. Un souffle glacé éteignit la bougie, et l’horloge sonna treize coups."
+            }
+          ]
+        },
+        {
+          "id": "ex-genres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quels genres appartiennent ces deux débuts ?",
+          "competencies": ["c4.voc.employer.comparer-vocabulaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "A : conte ; B : récit policier",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "A : fable ; B : poème",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "A : récit policier ; B : récit fantastique",
+              "correct": true
+            }
+          ],
+          "explanation": "A : *empreinte, alibi, suspect*. B : *ombre, souffle glacé, treize coups*.",
+          "about": {
+            "extract": "texte-enigmes",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-policier",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois noms du vocabulaire policier.",
+          "competencies": ["c4.voc.employer.comparer-vocabulaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Sous la pluie, un témoin désigna le coupable et ramassa la preuve dans le caniveau.",
+          "expected": [4, 7, 11],
+          "explanation": "*témoin, coupable, preuve* : trois mots attendus dans une enquête."
+        },
+        {
+          "id": "ex-epoque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux récits de voyage : l’un parle de *diligence, auberge, lieue* ; l’autre de *quai, correspondance, rame*. Que révèle ce vocabulaire ?",
+          "competencies": ["c4.voc.employer.comparer-vocabulaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les voyageurs ne vont pas au même endroit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les voyages n’ont pas lieu à la même époque.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les récits ne sont pas du même genre.",
+              "correct": false
+            }
+          ],
+          "explanation": "La diligence et la lieue renvoient au temps d’avant le train."
+        },
+        {
+          "id": "table-ouvrages",
+          "type": "table",
+          "headers": ["Je cherche…", "Je consulte…"],
+          "rows": [
+            ["un sens, une orthographe, un registre", "un dictionnaire de langue"],
+            ["un mot de sens proche", "un dictionnaire de synonymes"],
+            ["un personnage, un pays, une bataille", "une encyclopédie"],
+            ["l’origine d’un mot", "un dictionnaire étymologique"]
+          ]
+        },
+        {
+          "id": "tip-deduire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "D’abord le contexte",
+          "text": "Essaie de deviner avec la phrase et la famille du mot. Consulte **ensuite**, pour vérifier. Lis tous les sens, puis choisis celui qui va dans la phrase."
+        },
+        {
+          "id": "ex-encyclopedie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu veux savoir quand vécut Olympe de Gouges. Que consultes-tu ?",
+          "competencies": ["c4.voc.comprendre.consulter-ouvrages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une encyclopédie",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un dictionnaire de synonymes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un dictionnaire de langue",
+              "correct": false
+            }
+          ],
+          "explanation": "On cherche des faits, pas le sens d’un mot."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-article",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« **Essuyer**, v. tr. 1. Sécher en frottant. 2. *Fig.* Subir. » Quel sens convient dans « Le navire essuya une tempête » ?",
+          "competencies": ["c4.voc.comprendre.consulter-ouvrages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le sens 1",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le sens 2",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "aucun des deux",
+              "correct": false
+            }
+          ],
+          "explanation": "*Fig.* = au sens figuré : le navire a subi la tempête."
+        },
+        {
+          "id": "ex-entree",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sous quelle entrée cherches-tu *assaillirent* ?",
+          "competencies": ["c4.voc.comprendre.consulter-ouvrages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "assaillir",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "assaillirent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "assaut",
+              "correct": false
+            }
+          ],
+          "explanation": "Un dictionnaire range les verbes à l’infinitif."
+        },
+        {
+          "id": "ex-intensite-rire",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Du plus discret au plus fort.",
+          "competencies": ["c4.voc.relations.classer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} < {} < {}",
+          "bank": ["s’esclaffer", "rire", "sourire"],
+          "expected": ["sourire", "rire", "s’esclaffer"],
+          "explanation": "*s’esclaffer* : éclater d’un rire bruyant."
+        },
+        {
+          "id": "ex-generique-repere",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Écris le nom qui reprend *la jument* sans la répéter : « La jument refusa d’avancer. La bête avait flairé le danger. »",
+          "competencies": ["c4.voc.employer.reprendre-developper"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["bête", "la bête", "La bête"],
+          "explanation": "Un mot générique : *bête* englobe *jument*."
+        },
+        {
+          "id": "ex-reseau-locution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle locution entre dans le réseau du mot *peur* ?",
+          "competencies": ["c4.voc.relations.mettre-en-reseau"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "avoir le bras long",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "avoir la main verte",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "avoir la chair de poule",
+              "correct": true
+            }
+          ],
+          "explanation": "La peau se hérisse de froid ou de peur. *Avoir le bras long* : avoir de l’influence."
+        },
+        {
+          "id": "ex-toile",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Choisis un mot : *orage*, *fête* ou *solitude*. Dessine sa toile : deux synonymes ou mots proches, un antonyme, deux mots de la famille, cinq mots du champ lexical, une locution. Puis écris quatre phrases avec six de ces mots.",
+          "competencies": [
+            "c4.voc.relations.mettre-en-reseau",
+            "c4.voc.employer.reprendre-developper"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple pour *orage* : tempête, tourmente ; accalmie ; orageux, orageusement ; éclair, tonnerre, grêle, foudre, noir ; « il y a de l’orage dans l’air »."
+        }
+      ]
+    }
+  ]
+}

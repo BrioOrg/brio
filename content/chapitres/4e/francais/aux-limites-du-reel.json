@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "id": "aux-limites-du-reel",
+  "title": "Aux limites du réel",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 60,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Où s’arrête le réel ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "voir comment un récit fait douter du réel ;",
+            "lire entre les lignes ;",
+            "reconnaitre le fantastique et l’anticipation ;",
+            "comprendre ce qu’un monde inventé dit du nôtre."
+          ]
+        },
+        {
+          "id": "p-intro",
+          "type": "prose",
+          "text": "Un miroir qui ne reflète plus, un écran qui abolit les distances, une planète sans eau : trois récits déplacent la limite du réel. À chaque fois, demande-toi : **qu’est-ce qui change dans ce monde, et qu’est-ce que cela me dit du mien ?**"
+        },
+        {
+          "id": "table-genres",
+          "type": "table",
+          "headers": ["Genre", "Ce qui le caractérise"],
+          "rows": [
+            [
+              "fantastique",
+              "Un évènement inexplicable surgit dans un monde ordinaire. On **hésite** : folie ou surnaturel ?"
+            ],
+            ["merveilleux", "La magie est normale : personne ne s’étonne (contes)."],
+            [
+              "anticipation",
+              "L’action se passe dans un **futur** imaginé à partir de la science et de la société de l’auteur."
+            ],
+            ["policier", "Une énigme, des indices, une **explication** rationnelle à la fin."]
+          ]
+        },
+        {
+          "id": "ex-genre-conte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La citrouille devint un carrosse, et Cendrillon y monta. » Quel est ce genre ?",
+          "competencies": ["c4.lec.oeuvre.caracteriser-genres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le fantastique",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le merveilleux",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "l’anticipation",
+              "correct": false
+            }
+          ],
+          "explanation": "Personne ne doute ni ne s’étonne : dans ce monde, la magie existe."
+        }
+      ]
+    },
+    {
+      "id": "la-rose",
+      "title": "Une rose dans le vide",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-horla",
+          "type": "prose",
+          "text": "Le narrateur du *Horla* tient un journal. Depuis des semaines, il dort mal. L’eau de sa carafe disparait la nuit. Le 6 aout, en plein soleil, il se promène dans son jardin."
+        },
+        {
+          "id": "texte-rose",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La rose",
+          "author": "Guy de Maupassant",
+          "work": "Le Horla",
+          "date": "1887",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Comme je m’arrêtais à regarder un géant des batailles, qui portait trois fleurs magnifiques, je vis, je vis distinctement, tout près de moi, la tige d’une de ces roses se plier, comme si une main invisible l’eût tordue, puis se casser comme si cette main l’eût cueillie ! Puis la fleur s’éleva, suivant la courbe qu’aurait décrite un bras en la portant vers une bouche, et elle resta suspendue dans l’air transparent, toute seule, immobile, effrayante tache rouge à trois pas de mes yeux."
+            },
+            {
+              "text": "Éperdu, je me jetai sur elle pour la saisir ! Je ne trouvai rien ; elle avait disparu. Alors je fus pris d’une colère furieuse contre moi-même ; car il n’est pas permis à un homme raisonnable et sérieux d’avoir de pareilles hallucinations."
+            },
+            {
+              "text": "Mais était-ce bien une hallucination ? Je me retournai pour chercher la tige, et je la retrouvai immédiatement sur l’arbuste, fraîchement brisée, entre les deux autres roses demeurées à la branche."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "géant des batailles",
+              "definition": "variété de rosier à fleurs rouges"
+            },
+            {
+              "term": "Éperdu",
+              "definition": "affolé"
+            },
+            {
+              "term": "hallucinations",
+              "definition": "choses que l’on croit voir et qui n’existent pas"
+            }
+          ]
+        },
+        {
+          "id": "ex-impossible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel fait est impossible à expliquer ?",
+          "competencies": ["c4.cul.fiction.brouiller-frontieres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une rose cueillie flotte seule en l’air.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Un rosier porte trois fleurs.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le narrateur se promène au soleil.",
+              "correct": false
+            }
+          ],
+          "explanation": "« elle resta suspendue dans l’air transparent, toute seule ».",
+          "about": {
+            "extract": "texte-rose",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-comme-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« **comme si** une main invisible l’eût tordue » : quel effet produit « comme si » ?",
+          "competencies": ["c4.cul.fiction.brouiller-frontieres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il décrit la main de quelqu’un qu’il voit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il se moque du lecteur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le narrateur suggère une présence sans pouvoir l’affirmer.",
+              "correct": true
+            }
+          ],
+          "explanation": "La comparaison laisse planer le doute : c’est le cœur du fantastique.",
+          "about": {
+            "extract": "texte-rose",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-indice-tige",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la tige « fraîchement brisée » est-elle importante ?",
+          "competencies": ["c4.lec.comprendre.saisir-implicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle fait pencher vers un évènement réel, et non un rêve.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle prouve que le narrateur a coupé la fleur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle montre que le jardin est mal entretenu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il pensait à une hallucination. Mais il reste une trace matérielle : à toi de faire le lien.",
+          "about": {
+            "extract": "texte-rose",
+            "from": 2,
+            "to": 3
+          }
+        },
+        {
+          "id": "def-fantastique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’hésitation fantastique",
+          "text": "Le texte donne **des raisons de croire** (la tige) et **des raisons de douter** (la peur, les nuits sans sommeil). Il ne tranche pas."
+        }
+      ]
+    },
+    {
+      "id": "le-miroir",
+      "title": "Le miroir vide",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-miroir",
+          "type": "prose",
+          "text": "Près de deux semaines plus tard, dans sa chambre bien éclairée, le narrateur tend un piège. Il fait semblant d’écrire, dos à une grande armoire à glace. Soudain, il sent une présence derrière son épaule."
+        },
+        {
+          "id": "texte-miroir",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le reflet dévoré",
+          "author": "Guy de Maupassant",
+          "work": "Le Horla",
+          "date": "1887",
+          "edition": "Texte du projet Gutenberg.",
+          "passages": [
+            {
+              "text": "Je me dressai, les mains tendues, en me tournant si vite que je faillis tomber. Eh ! bien ?… on y voyait comme en plein jour, et je ne me vis pas dans ma glace !… Elle était vide, claire, profonde, pleine de lumière ! Mon image n’était pas dedans… et j’étais en face, moi ! Je voyais le grand verre limpide du haut en bas. Et je regardais cela avec des yeux affolés ; et je n’osais plus avancer, je n’osais plus faire un mouvement, sentant bien pourtant qu’il était là, mais qu’il m’échapperait encore, lui dont le corps imperceptible avait dévoré mon reflet."
+            },
+            {
+              "text": "Comme j’eus peur ! Puis voilà que tout à coup je commençai à m’apercevoir dans une brume, au fond du miroir, dans une brume comme à travers une nappe d’eau ; et il me semblait que cette eau glissait de gauche à droite, lentement, rendant plus précise mon image, de seconde en seconde. C’était comme la fin d’une éclipse. Ce qui me cachait ne paraissait point posséder de contours nettement arrêtés, mais une sorte de transparence opaque, s’éclaircissant peu à peu."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "limpide",
+              "definition": "parfaitement clair"
+            },
+            {
+              "term": "imperceptible",
+              "definition": "que les sens ne peuvent pas saisir"
+            },
+            {
+              "term": "opaque",
+              "definition": "qui ne laisse pas passer la lumière"
+            }
+          ]
+        },
+        {
+          "id": "ex-implicite-miroir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le narrateur ne se voit-il pas dans la glace ? Relie les indices.",
+          "competencies": ["c4.lec.comprendre.saisir-implicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La pièce est trop sombre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La glace est cassée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un être invisible se tient entre le miroir et lui.",
+              "correct": true
+            }
+          ],
+          "explanation": "« on y voyait comme en plein jour » écarte l’obscurité. « Ce qui me cachait » désigne quelqu’un, sans le nommer.",
+          "about": {
+            "extract": "texte-miroir",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-devorer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« avait **dévoré** mon reflet » : que suggère ce verbe ?",
+          "competencies": [
+            "c4.cul.fiction.brouiller-frontieres",
+            "c4.lec.comprendre.saisir-implicite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une simple distraction",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une créature menaçante, qui se nourrit de lui",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un jeu d’enfant",
+              "correct": false
+            }
+          ],
+          "explanation": "Le verbe donne une bouche à l’invisible.",
+          "about": {
+            "extract": "texte-miroir",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-je",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le récit à la première personne renforce-t-il le doute ?",
+          "competencies": [
+            "c4.lec.oeuvre.caracteriser-genres",
+            "c4.cul.fiction.brouiller-frontieres"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le narrateur connait toute la vérité.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le narrateur n’est pas un personnage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Nous n’avons que son témoignage : il peut se tromper.",
+              "correct": true
+            }
+          ],
+          "explanation": "Fou ou lucide ? Personne d’autre ne raconte."
+        },
+        {
+          "id": "piege-trancher",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne réponds pas trop vite",
+          "text": "« Il est fou » ou « Le monstre existe » : le texte permet les deux lectures. Une bonne interprétation montre **les deux**, puis dit laquelle elle préfère, et pourquoi."
+        }
+      ]
+    },
+    {
+      "id": "voir-de-loin",
+      "title": "Des écrans imaginés vers 1890",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "p-robida",
+          "type": "prose",
+          "text": "Changement de genre. Vers 1890, Albert Robida écrit et dessine un roman situé dans les années **1950**. Un père et son fils se parlent. Le père est à plus de mille kilomètres."
+        },
+        {
+          "id": "texte-tele",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le téléphonoscope",
+          "author": "Albert Robida",
+          "work": "La Vie électrique",
+          "date": "vers 1890",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Celui-ci n’est pas là de sa personne, il est bien loin, à trois cents lieues, dans la maison de l’ingénieur chef de ses Mines de vanadium des montagnes de la Catalogne, mais il apparaît dans la plaque de cristal du téléphonoscope, cette admirable invention, amélioration capitale du simple téléphonographe, portée récemment au dernier degré de perfection par Philoxène Lorris lui-même."
+            },
+            {
+              "text": "Cette invention permet non seulement de converser à de longues distances, avec toute personne reliée électriquement au réseau de fils courant le monde, mais encore de voir cet interlocuteur dans son cadre particulier, dans son home lointain. Heureuse suppression de l’absence, qui fait le bonheur des familles souvent éparpillées par le monde, à notre époque affairée, et cependant toujours réunies le soir au centre commun, si elles veulent, — dînant ensemble à des tables différentes, bien espacées, mais formant cependant presque une table de famille."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "lieues",
+              "definition": "une lieue fait environ quatre kilomètres"
+            },
+            {
+              "term": "vanadium",
+              "definition": "un métal"
+            },
+            {
+              "term": "interlocuteur",
+              "definition": "personne à qui l’on parle"
+            },
+            {
+              "term": "affairée",
+              "definition": "très occupée"
+            },
+            {
+              "term": "home",
+              "definition": "mot anglais : chez-soi"
+            }
+          ]
+        },
+        {
+          "id": "ex-objet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quel usage d’aujourd’hui le téléphonoscope te fait-il penser ?",
+          "competencies": ["c4.cul.fiction.questionner-present"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à la photographie",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à l’appel en vidéo",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "au courrier",
+              "correct": false
+            }
+          ],
+          "explanation": "« converser à de longues distances » et « voir cet interlocuteur ».",
+          "about": {
+            "extract": "texte-tele",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-ironie-famille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« formant cependant **presque** une table de famille » : que laisse entendre « presque » ?",
+          "competencies": [
+            "c4.lec.comprendre.saisir-implicite",
+            "c4.cul.fiction.questionner-present"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un repas par écran ne remplace pas tout à fait une présence.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il manque des chaises.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La famille est au complet dans la même pièce.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’auteur loue l’invention, puis glisse un doute en un mot.",
+          "about": {
+            "extract": "texte-tele",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-anticipation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ce texte relève-t-il de l’anticipation ?",
+          "competencies": ["c4.lec.oeuvre.caracteriser-genres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un fait surnaturel y fait hésiter.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il imagine un futur à partir des inventions de son temps.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un détective y résout une énigme.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le téléphone vient d’être inventé (1876). Robida le prolonge."
+        },
+        {
+          "id": "image-emplettes",
+          "type": "image",
+          "asset": "images/aux-limites-du-reel/emplettes-robida.webp",
+          "alt": "Dessin en noir et blanc. À gauche, une femme de dos, en robe et chignon, tient un lorgnon devant ses yeux. Face à elle, un grand écran ovale est posé sur une table. À l’image, un vendeur moustachu en costume déploie des tissus à fleurs qui remplissent l’écran. On lit dans l’écran : « Rayon soieries ». Sous l’écran, un petit cornet acoustique et des appareils.",
+          "caption": "*Emplettes par Télé*",
+          "credit": "Albert Robida, La Vie électrique, vers 1890. Projet Gutenberg. Domaine public.",
+          "width": 900,
+          "height": 830
+        },
+        {
+          "id": "p-regarder",
+          "type": "prose",
+          "text": "Robida a dessiné lui-même les images de son livre. Observe avant de répondre : qui regarde ? Que voit-on dans l’ovale ? Quelle place prennent les tissus ?"
+        },
+        {
+          "id": "ex-image-scene",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait la femme ?",
+          "competencies": ["c4.lec.oeuvre.comparer-oeuvres-arts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle fait des achats à distance.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle regarde un spectacle de théâtre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle peint un portrait.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Emplettes » veut dire « achats », et l’écran indique « Rayon soieries »."
+        },
+        {
+          "id": "ex-image-composition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quel moyen le dessinateur rend-il l’écran **vivant** ?",
+          "competencies": ["c4.lec.oeuvre.comparer-oeuvres-arts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’écran est placé tout au fond, minuscule.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le vendeur tourne le dos.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le vendeur, très grand, fait face à la cliente et ses tissus remplissent l’ovale.",
+              "correct": true
+            }
+          ],
+          "explanation": "La **composition** rapproche les deux mondes : on dirait que vendeur et cliente sont dans la même pièce."
+        },
+        {
+          "id": "ex-image-texte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le dessin que le texte ne disait pas ?",
+          "competencies": ["c4.lec.oeuvre.comparer-oeuvres-arts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’invention sert aussi à vendre.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’invention permet de voir la personne à qui l’on parle.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’invention fonctionne à longue distance.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte parle des familles, l’image du commerce. Les deux se **complètent**."
+        },
+        {
+          "id": "table-vocabulaire-image",
+          "type": "table",
+          "headers": ["Pour parler d’une image", "Sens"],
+          "rows": [
+            ["composition", "la façon de placer les éléments"],
+            ["premier plan, arrière-plan", "ce qui est proche, ce qui est loin"],
+            ["cadre", "les limites de l’image"],
+            ["contraste", "l’opposition du clair et du sombre"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-derniere-oasis",
+      "title": "La dernière oasis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-rosny",
+          "type": "prose",
+          "text": "1910. J.-H. Rosny ainé imagine la Terre dans des centaines de siècles. Les océans ont disparu. Targ est veilleur dans l’une des dernières oasis habitées. Un habitant et une jeune femme discutent devant lui de l’avenir."
+        },
+        {
+          "id": "texte-oasis",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La mort lente",
+          "author": "J.-H. Rosny aîné",
+          "work": "La Mort de la Terre, chapitre I",
+          "date": "1910",
+          "edition": "Paris, Plon-Nourrit, 1912",
+          "passages": [
+            {
+              "text": "Targ leva les yeux vers le ciel où plus jamais ne paraîtraient des nuages. La matinée était fraîche encore, mais, à midi, l’oasis serait torride."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Targ pouvait apercevoir un sinistre paysage de granits, de silices et de métaux, une plaine de désolation étendue jusqu’aux contreforts des montagnes nues, sans glaciers, sans sources, sans un brin d’herbe ni une plaque de lichen. Dans ce désert de mort, l’oasis, avec ses plantations rectilignes et ses villages métalliques, était une tache misérable."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "— Nous verrons la fin du monde ! grogna-t-il… Nous serons la dernière génération des hommes."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "— Non, nous ne la verrons pas, affirma-t-elle. La mort des hommes sera lente… L’eau décroîtra jusqu’à ce qu’il n’y ait plus que quelques familles autour d’un puits. Et ce sera plus terrible."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "torride",
+              "definition": "extrêmement chaude"
+            },
+            {
+              "term": "silices",
+              "definition": "ici, roches dures, comme le sable"
+            },
+            {
+              "term": "contreforts",
+              "definition": "premières pentes d’une montagne"
+            },
+            {
+              "term": "lichen",
+              "definition": "végétal très résistant qui pousse sur la pierre"
+            }
+          ]
+        },
+        {
+          "id": "ex-oasis-sans",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Dans cette phrase du texte, touche le mot répété trois fois qui dit le manque.",
+          "competencies": ["c4.lec.comprendre.saisir-implicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "des montagnes nues, sans glaciers, sans sources, sans un brin d’herbe",
+          "expected": [3, 5, 7],
+          "explanation": "L’accumulation de « sans » fait sentir la mort du paysage."
+        },
+        {
+          "id": "ex-plus-terrible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une fin **lente** serait-elle « plus terrible » ?",
+          "competencies": ["c4.lec.comprendre.saisir-implicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fin du monde serait plus bruyante.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les familles deviendraient trop nombreuses.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les derniers humains verraient l’eau manquer peu à peu.",
+              "correct": true
+            }
+          ],
+          "explanation": "« quelques familles autour d’un puits » : l’attente et la lutte pour l’eau.",
+          "about": {
+            "extract": "texte-oasis",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-present",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle question ce récit de 1910 pose-t-il encore aujourd’hui ?",
+          "competencies": ["c4.cul.fiction.questionner-present"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Comment construire des villages en bois ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Que devient l’humanité quand l’eau se fait rare ?",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Qui a découvert les oasis ?",
+              "correct": false
+            }
+          ],
+          "explanation": "Une fiction très lointaine peut éclairer un problème présent."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 28,
+      "blocks": [
+        {
+          "id": "ex-trois-genres",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque début à son genre.",
+          "competencies": ["c4.lec.oeuvre.caracteriser-genres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le portrait avait tourné la tête, ou bien je rêvais. » : {}\n« En 2190, on louait l’ombre à l’heure. » : {}\n« L’empreinte ne correspondait à aucun suspect. » : {}",
+          "bank": ["policier", "anticipation", "fantastique", "merveilleux"],
+          "expected": ["fantastique", "anticipation", "policier"],
+          "explanation": "Doute, futur, enquête."
+        },
+        {
+          "id": "ex-peurs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que Robida et Rosny ont en commun ?",
+          "competencies": ["c4.cul.fiction.questionner-present"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils racontent un évènement surnaturel dans une maison.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ils décrivent un futur sans aucun danger ni défaut.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ils partent des progrès ou des craintes de leur époque pour imaginer l’avenir.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’anticipation parle toujours un peu du présent de l’auteur."
+        },
+        {
+          "id": "ex-frontiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel début le réel **bascule**-t-il sans explication ?",
+          "competencies": ["c4.cul.fiction.brouiller-frontieres"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chaque matin, le facteur montait l’escalier.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Chaque matin, une marche de plus s’ajoutait à l’escalier.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Chaque matin, la fée agrandissait son château.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un lieu ordinaire, un détail impossible. Dans le conte, la fée ne surprend personne."
+        },
+        {
+          "id": "ex-bascule",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris en vingt-cinq lignes la page de journal d’une personne pour qui un objet familier cesse d’obéir au réel.",
+          "competencies": ["c4.cul.fiction.brouiller-frontieres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis l’objet et le détail impossible.",
+            "Prépare un indice pour y croire et un indice pour en douter.",
+            "Écris à la première personne, avec une date.",
+            "Termine sans donner l’explication."
+          ],
+          "checklist": [
+            "Le décor de départ est ordinaire.",
+            "Le lecteur hésite entre deux explications.",
+            "La peur se voit dans les gestes.",
+            "La fin reste ouverte."
+          ],
+          "solution": "*3 mars.* La pendule du couloir retarde. Rien d’étrange : elle est vieille.\n*4 mars.* Je l’ai remise à l’heure hier soir. Ce matin, elle indique la même heure que la veille : quatre heures dix. Je dors mal en ce moment, j’ai peut-être oublié de tourner la clé.\n*5 mars.* J’ai ouvert le boitier. Il n’y a pas de mécanisme. Il n’y en a, je crois, jamais eu. Pourtant, je l’entends battre.\nJ’écris vite. Il est quatre heures neuf."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "id": "accorder-avec-plusieurs-personnes",
+  "title": "Accorder avec plusieurs personnes et avec qui",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "accorder un verbe avec *toi et moi*, *lui et toi*… ;",
+            "accorder un verbe après *qui* ;",
+            "ne pas te laisser piéger par *un de ceux qui*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Pour accorder le verbe, remplace le sujet par **un seul pronom de conjugaison** : *je, tu, il, elle, nous, vous, ils, elles*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les acteurs de la troupe (entrer) {} en scène.",
+          "expected": [["entrent"]],
+          "explanation": "« Les acteurs » = *ils*."
+        }
+      ]
+    },
+    {
+      "id": "personnes",
+      "title": "Toi, moi, lui : qui l’emporte ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "def-priorite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La règle des personnes",
+          "text": "Quand le sujet réunit plusieurs personnes, la **1re** l’emporte sur la 2e, et la **2e** sur la 3e."
+        },
+        {
+          "id": "table-personnes",
+          "type": "table",
+          "headers": ["Sujet", "Pronom", "Accord"],
+          "rows": [
+            ["toi et moi", "nous", "Toi et moi **jouons** ce soir."],
+            ["ma sœur et moi", "nous", "Ma sœur et moi **répétons**."],
+            ["toi et lui", "vous", "Toi et lui **entrez** à gauche."],
+            ["tes amis et toi", "vous", "Tes amis et toi **applaudissez**."],
+            ["lui et elle", "ils", "Lui et elle **saluent**."]
+          ]
+        },
+        {
+          "id": "tip-nous-vous",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Ajoute le pronom",
+          "text": "On peut le dire à voix haute : « Toi et moi, **nous** jouons ». Si le pronom sonne juste, l’accord est bon."
+        },
+        {
+          "id": "piege-ni-ou",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*ni* et *ou*",
+          "text": "Avec *ni… ni* ou *ou*, des sujets de personnes différentes suivent la même règle : « Ni toi ni moi ne **savons** le texte. » « Toi ou moi **ouvrirons** le bal. »"
+        },
+        {
+          "id": "ex-toi-moi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ton frère et moi … le décor. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "peignons",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "peignent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "peignez",
+              "correct": false
+            }
+          ],
+          "explanation": "« Ton frère et moi » = *nous*."
+        },
+        {
+          "id": "ex-toi-lui",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ton cousin et toi (finir) {} la scène.",
+          "expected": [["finissez"]],
+          "explanation": "« Ton cousin et toi » = *vous*."
+        },
+        {
+          "id": "ex-futur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur.",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Inès, Malo et moi (porter) {} les masques.",
+          "expected": [["porterons"]],
+          "explanation": "Dès qu’il y a *moi*, on accorde avec *nous*."
+        },
+        {
+          "id": "ex-ni",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ni lui ni toi … le trac. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "n’ont",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "n’as",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "n’avez",
+              "correct": true
+            }
+          ],
+          "explanation": "« lui et toi » = *vous*."
+        },
+        {
+          "id": "ex-changer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Paul et Nina » par « Paul et toi ».",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Paul et Nina connaissent leur rôle et attendent.",
+          "expected": [
+            "Paul et toi connaissez votre rôle et attendez.",
+            "Paul et toi connaissez vos rôles et attendez."
+          ],
+          "explanation": "*vous* : les deux verbes et le possessif changent."
+        }
+      ]
+    },
+    {
+      "id": "qui",
+      "title": "qui n’a pas de personne à lui",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-qui",
+          "type": "prose",
+          "text": "Le pronom *qui* est sujet, mais il **emprunte** la personne et le nombre de son antécédent."
+        },
+        {
+          "id": "table-qui",
+          "type": "table",
+          "headers": ["Antécédent", "Accord"],
+          "rows": [
+            ["moi", "C’est moi qui **ouvre** le rideau. / qui **suis** en retard."],
+            ["toi", "C’est toi qui **as** la clé."],
+            ["nous", "C’est nous qui **jouons**."],
+            ["toi et moi", "C’est toi et moi qui **commençons**."],
+            ["les spectateurs", "Les spectateurs qui **rient**…"]
+          ]
+        },
+        {
+          "id": "piege-oreille",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’oreille se trompe",
+          "text": "On entend souvent « c’est moi qui **a** gagné ». C’est une erreur : *moi* = *je*, donc « c’est moi qui **ai** gagné »."
+        },
+        {
+          "id": "def-un-de-ceux",
+          "type": "callout",
+          "variant": "definition",
+          "title": "*un de ceux qui*",
+          "text": "Dans « Elle est **une de celles qui osent** », l’antécédent est *celles* : pluriel. Elle fait partie de **celles** qui osent."
+        },
+        {
+          "id": "ex-moi-qui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est moi qui … le premier rôle. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ai",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "a",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "as",
+              "correct": false
+            }
+          ],
+          "explanation": "*moi* = *je* : « j’ai »."
+        },
+        {
+          "id": "ex-toi-qui",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est toi qui (être) {} le plus drôle.",
+          "expected": [["es"]],
+          "explanation": "*toi* = *tu* : « tu es »."
+        },
+        {
+          "id": "ex-nous-qui",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est nous qui (faire) {} les costumes.",
+          "expected": [["faisons"]],
+          "explanation": "*nous* faisons."
+        },
+        {
+          "id": "ex-ceux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Tu es un de ceux qui … toujours. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "répètes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "répète",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "répètent",
+              "correct": true
+            }
+          ],
+          "explanation": "L’antécédent est « ceux » : « ils répètent »."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-c-est-moi",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Commence par « C’est moi qui ». Garde un seul sujet : « qui ».",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je tire le rideau et je suis fière.",
+          "expected": [
+            "C’est moi qui tire le rideau et qui suis fière.",
+            "C’est moi qui tire le rideau et suis fière."
+          ],
+          "explanation": "Les verbes restent à la 1re personne."
+        },
+        {
+          "id": "ex-double",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": [
+            "c4.gra.accords.accorder-plusieurs-personnes",
+            "c4.gra.accords.accorder-relatif-sujet"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Lina et toi (partir) {} ; c’est moi qui (fermer) {} la salle.",
+          "expected": [["partez"], ["ferme"]],
+          "explanation": "« Lina et toi » = *vous*. *moi* = *je*."
+        },
+        {
+          "id": "ex-faute",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Toi qui connait la pièce, aide-moi.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Toi qui connais la pièce, aide-moi.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Toi qui connaissez la pièce, aide-moi.",
+              "correct": false
+            }
+          ],
+          "explanation": "*toi* = *tu* : « tu connais »."
+        },
+        {
+          "id": "ex-distance",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les projecteurs de la grande scène, qui (chauffer) {}, éblouissent les acteurs.",
+          "expected": [["chauffent"]],
+          "explanation": "L’antécédent est « Les projecteurs », pas « la grande scène » : ce sont les projecteurs qui chauffent et éblouissent."
+        },
+        {
+          "id": "ex-vous-ou-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Vous et vos amis … le silence. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-plusieurs-personnes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "gardent",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "gardons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "gardez",
+              "correct": true
+            }
+          ],
+          "explanation": "2e personne + 3e personne = *vous*."
+        },
+        {
+          "id": "ex-subtil",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur.",
+          "competencies": ["c4.gra.accords.accorder-relatif-sujet"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est toi et moi qui (saluer) {} les premiers.",
+          "expected": [["saluerons"]],
+          "explanation": "« toi et moi » = *nous*."
+        },
+        {
+          "id": "ex-troupe",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Tu répartis les rôles dans une troupe. Écris cinq phrases : *X et moi*, *Y et toi*, *c’est moi qui*, *c’est toi qui*, *c’est nous qui*.",
+          "competencies": [
+            "c4.gra.accords.accorder-plusieurs-personnes",
+            "c4.gra.accords.accorder-relatif-sujet"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Sacha et moi **montons** le décor. Ambre et toi **cousez** les costumes. C’est moi qui **choisis** la musique. C’est toi qui **as** le texte. C’est nous qui **ouvrirons** le spectacle."
+        }
+      ]
+    }
+  ]
+}

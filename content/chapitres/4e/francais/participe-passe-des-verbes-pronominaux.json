@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "id": "participe-passe-des-verbes-pronominaux",
+  "title": "Le participe passé des verbes pronominaux",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre un verbe pronominal ;",
+            "accorder son participe passé dans les cas les plus courants ;",
+            "repérer le COD qui change tout."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Avec *avoir*, le participe passé s’accorde avec le **COD placé avant** le verbe. Garde cette règle en tête : elle va resservir."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La lettre, elle l’a … ce matin. » Quelle forme convient ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "écrit",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "écrite",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "écrites",
+              "correct": false
+            }
+          ],
+          "explanation": "« l’ » remplace « La lettre » : COD féminin singulier, avant le verbe."
+        }
+      ]
+    },
+    {
+      "id": "pronominal",
+      "title": "Qu’est-ce qu’un verbe pronominal ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "def-pronominal",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Se + verbe",
+          "text": "Un verbe **pronominal** se conjugue avec un pronom de la même personne que le sujet : je **me** lève, tu **te** lèves, elle **se** lève, nous **nous** levons. Aux temps composés, il prend toujours l’auxiliaire **être** : elle s’**est** levée."
+        },
+        {
+          "id": "piege-faux",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ce *me* n’en est pas un",
+          "text": "« Il **me** regarde » n’est pas pronominal : *il* et *me* sont deux personnes différentes. « Je **me** regarde » l’est."
+        },
+        {
+          "id": "ex-identifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient un verbe pronominal ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous nous entrainons le mardi.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il nous entraine le mardi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’entraineur vous attend.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Nous **nous** » : le sujet et le pronom désignent les mêmes personnes."
+        }
+      ]
+    },
+    {
+      "id": "cas-simple",
+      "title": "Le cas le plus courant : on accorde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Elles se sont **levées**. » « Ils se sont **enfuis**. » Le participe s’accorde avec *se*, qui désigne la même personne que le sujet. Résultat : on accorde comme avec le sujet."
+        },
+        {
+          "id": "tip-essai",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test du COD",
+          "text": "Remplace *être* par *avoir* et pose la question : « Elles se sont lavées » = « Elles ont lavé **qui ?** — *se*, elles-mêmes ». *se* est COD, placé avant : on accorde."
+        },
+        {
+          "id": "def-toujours",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Des verbes qui n’existent qu’avec *se*",
+          "text": "*s’enfuir, s’évanouir, s’envoler, se souvenir* : pas de question à poser, on accorde avec le sujet. « La nageuse s’est évanoui**e**. »"
+        },
+        {
+          "id": "ex-lever",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les nageuses se sont (lever) {} à l’aube.",
+          "expected": [["levées"]],
+          "explanation": "*se* (= les nageuses) est COD : féminin pluriel."
+        },
+        {
+          "id": "ex-enfuir",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’otarie s’est (enfuir) {} du bassin.",
+          "expected": [["enfuie"]],
+          "explanation": "*s’enfuir* n’existe qu’avec *se* : accord avec « L’otarie »."
+        },
+        {
+          "id": "ex-blesser",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les deux plongeurs se sont (blesser) {} légèrement.",
+          "expected": [["blessés"]],
+          "explanation": "Ils ont blessé qui ? *se* : masculin pluriel."
+        }
+      ]
+    },
+    {
+      "id": "cod-apres",
+      "title": "Le piège : un COD après le verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-compare",
+          "type": "prose",
+          "text": "Compare : « Elle s’est **lavée**. » et « Elle s’est **lavé** les mains. » Dans la seconde phrase, elle a lavé quoi ? **Les mains** : le COD est après le verbe. Pas d’accord."
+        },
+        {
+          "id": "table-trois-cas",
+          "type": "table",
+          "headers": ["Phrase", "Le COD", "Accord"],
+          "rows": [
+            ["Elle s’est coupée.", "*s’*, avant", "oui"],
+            ["Elle s’est coupé **le doigt**.", "*le doigt*, après", "non"],
+            [
+              "Les cheveux **qu’**elle s’est coupés",
+              "*qu’* (= les cheveux), avant",
+              "oui, avec *cheveux*"
+            ]
+          ]
+        },
+        {
+          "id": "def-coi",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Quand *se* veut dire « à soi »",
+          "text": "*se parler, se plaire, se sourire, se téléphoner, se succéder* : on parle **à** quelqu’un. *se* est COI. Le participe reste **invariable** : « Elles se sont **parlé**. »"
+        },
+        {
+          "id": "piege-parler",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *s* à « ils se sont parlé »",
+          "text": "Ils ont parlé **à** qui ? à eux. Aucun COD : pas d’accord, même avec un sujet pluriel."
+        },
+        {
+          "id": "ex-mains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les joueuses se sont … les mains. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "serrées",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "serrés",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "serré",
+              "correct": true
+            }
+          ],
+          "explanation": "Elles ont serré quoi ? « les mains », COD placé après : pas d’accord."
+        },
+        {
+          "id": "ex-parler",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les deux capitaines se sont … après le match. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parlé",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parlés",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parlées",
+              "correct": false
+            }
+          ],
+          "explanation": "On parle **à** quelqu’un : « se » est COI, le participe est invariable."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Accord ou pas d’accord ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Elles se sont téléphoné » : se est {}, donc {}.\n« Elles se sont croisées » : se est {}, donc {}.",
+          "bank": ["COD", "COI", "on accorde", "pas d’accord"],
+          "expected": ["COI", "pas d’accord", "COD", "on accorde"],
+          "explanation": "Téléphoner **à** quelqu’un, croiser **quelqu’un**."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-brosser",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Lucie s’est (brosser) {} les dents.",
+          "expected": [["brossé"]],
+          "explanation": "Elle a brossé quoi ? « les dents », après le verbe."
+        },
+        {
+          "id": "ex-reposer",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Épuisées, elles se sont (assoir) {} sur le banc.",
+          "expected": [["assises"]],
+          "explanation": "*se* est COD : féminin pluriel. Pense au féminin pour entendre le *s*."
+        },
+        {
+          "id": "ex-feminin",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le gardien » par « Les gardiennes ».",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le gardien s’est réveillé et s’est préparé.",
+          "expected": ["Les gardiennes se sont réveillées et se sont préparées."],
+          "explanation": "Deux accords au féminin pluriel, et l’auxiliaire change aussi."
+        },
+        {
+          "id": "ex-justifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi écrit-on « Elles se sont souri » sans *-es* ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le verbe *sourire* n’a pas de participe passé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le COD est placé après le verbe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On sourit **à** quelqu’un : « se » est COI.",
+              "correct": true
+            }
+          ],
+          "explanation": "Aucun COD dans cette phrase : le participe reste invariable."
+        },
+        {
+          "id": "ex-avant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Voici les médailles qu’elle s’est … » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "offerte",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "offertes",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "offert",
+              "correct": false
+            }
+          ],
+          "explanation": "« qu’ » remplace « les médailles » : COD placé avant. Elle a offert les médailles **à** elle-même."
+        },
+        {
+          "id": "ex-match",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte la fin d’un match en cinq phrases au passé composé, avec *se lever, se serrer la main, se parler, s’enfuir, se tromper*. Justifie chaque accord.",
+          "competencies": ["c4.gra.accords.accorder-participe-pronominal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Les spectatrices se sont **levées** (*se* COD). Les joueuses se sont **serré** la main (COD « la main » après). Les entraineuses se sont **parlé** (parler à). Une pie s’est **enfuie** (accord avec le sujet). L’arbitre s’est **trompée** (*s’* COD : elle a trompé elle-même)."
+        }
+      ]
+    }
+  ]
+}

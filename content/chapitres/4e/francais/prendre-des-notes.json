@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "prendre-des-notes",
+  "title": "Prendre des notes et réfléchir par écrit",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 41,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "noter l’essentiel sans tout recopier ;",
+            "montrer comment les idées s’enchainent ;",
+            "choisir entre liste, tableau, schéma, carte ;",
+            "écrire pour réfléchir."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Prendre des notes, ce n’est pas recopier. C’est **choisir**, **abréger** et **organiser**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent tes notes, deux semaines plus tard ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à retrouver les idées et leurs liens",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "à retrouver chaque mot du professeur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à remplir le cahier",
+              "correct": false
+            }
+          ],
+          "explanation": "Si l’organisation est claire, la mémoire suit."
+        }
+      ]
+    },
+    {
+      "id": "essentiel",
+      "title": "Attraper l’essentiel",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-expose",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Un exposé sur les phares",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Avant l’électricité, les phares brulaient du bois, puis de l’huile. Leur lumière portait donc peu loin."
+            },
+            {
+              "text": "En 1822, le physicien Augustin Fresnel invente une lentille à échelons. Grâce à elle, la lumière est concentrée et se voit à des dizaines de kilomètres."
+            },
+            {
+              "text": "Cependant, il fallait toujours un gardien pour entretenir la lampe. Aujourd’hui, en France, presque tous les phares sont automatisés."
+            }
+          ]
+        },
+        {
+          "id": "tip-trier",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Ce qu’on note, ce qu’on laisse",
+          "text": "On note : les **mots-clés**, les **dates**, les **noms**, les **liens** (*donc, cependant*). On laisse : les répétitions, les détails, les petits mots."
+        },
+        {
+          "id": "table-abreger",
+          "type": "table",
+          "headers": ["Mot ou lien", "On peut écrire"],
+          "rows": [
+            ["donc, entraine", "→"],
+            ["est différent de, s’oppose à", "≠"],
+            ["augmente, diminue", "↗, ↘"],
+            ["aujourd’hui, avant", "auj., av."],
+            ["beaucoup, toujours", "bcp, tjs"],
+            ["un mot long : *électricité*", "élec."]
+          ]
+        },
+        {
+          "id": "piege-illisible",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une abréviation doit se relire",
+          "text": "N’invente pas un code différent chaque jour. Garde les mêmes signes toute l’année, et note-les à la fin de ton cahier."
+        },
+        {
+          "id": "ex-resume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle prise de notes résume le mieux la **première** phrase et sa conséquence ?",
+          "competencies": ["c4.ecr.reflechir.prendre-notes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avant l’électricité, les phares brulaient du bois, puis de l’huile.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "phares, bois",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "av. élec. : bois, huile → lumière porte peu loin",
+              "correct": true
+            }
+          ],
+          "explanation": "Les idées et leur lien (→) sont là. La deuxième recopie, la troisième en dit trop peu.",
+          "about": {
+            "extract": "texte-expose",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-lien",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lien le mot « Cependant » exprime-t-il ?",
+          "competencies": ["c4.ecr.reflechir.prendre-notes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une cause : le gardien invente la lentille",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une opposition : la lentille progresse, mais le gardien reste nécessaire",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une suite dans le temps, sans opposition",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce mot de liaison doit apparaitre dans tes notes, sous forme d’un signe.",
+          "about": {
+            "extract": "texte-expose",
+            "from": 2,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-garder",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle information faut-il **absolument** noter dans le deuxième paragraphe ?",
+          "competencies": ["c4.ecr.reflechir.prendre-notes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un physicien",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des dizaines de kilomètres",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "1822, Fresnel : lentille → lumière + loin",
+              "correct": true
+            }
+          ],
+          "explanation": "Date, nom, invention, effet : l’essentiel tient en une ligne.",
+          "about": {
+            "extract": "texte-expose",
+            "from": 2,
+            "to": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Le bon support pour le bon but",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-supports",
+          "type": "table",
+          "headers": ["Je veux…", "Je choisis…"],
+          "rows": [
+            ["comparer deux ou trois choses", "un **tableau**"],
+            ["suivre des étapes dans le temps", "une **frise** ou une liste numérotée"],
+            ["relier des idées autour d’un thème", "une **carte mentale**"],
+            ["expliquer un fonctionnement", "un **schéma** légendé"],
+            ["préparer un texte", "un **plan** en mots-clés"]
+          ]
+        },
+        {
+          "id": "ex-tableau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu dois comparer deux romans : époque, héros, fin. Que choisis-tu ?",
+          "competencies": ["c4.ecr.reflechir.choisir-support"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une frise",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un tableau",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une liste numérotée",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux colonnes, trois lignes : les différences sautent aux yeux."
+        },
+        {
+          "id": "ex-frise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu veux retenir l’ordre des évènements d’un roman. Que choisis-tu ?",
+          "competencies": ["c4.ecr.reflechir.choisir-support"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une frise",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une carte mentale",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un schéma légendé",
+              "correct": false
+            }
+          ],
+          "explanation": "La frise montre l’ordre et les écarts de temps."
+        },
+        {
+          "id": "ex-carte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu cherches des idées sur « la peur », dans tous les sens. Que choisis-tu ?",
+          "competencies": ["c4.ecr.reflechir.choisir-support"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un tableau à deux colonnes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une carte mentale",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une frise",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot au centre, les idées autour : on peut en ajouter sans ordre."
+        }
+      ]
+    },
+    {
+      "id": "reflexif",
+      "title": "Écrire pour réfléchir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-reflexif",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’écrit réflexif",
+          "text": "C’est un texte **pour soi**, où l’on pense en écrivant : ce que j’ai compris, ce qui me gêne, ce qui m’a fait changer d’avis. On a le droit d’hésiter."
+        },
+        {
+          "id": "tip-amorces",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Des débuts pour démarrer",
+          "text": "« Au début, je pensais que… » « Ce qui m’étonne, c’est… » « Je ne comprends pas encore pourquoi… » « Maintenant, je dirais plutôt que… »"
+        },
+        {
+          "id": "ex-reflexif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase vient d’un écrit réflexif ?",
+          "competencies": ["c4.ecr.reflechir.ecrire-reflexif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Au début, je trouvais ce personnage lâche ; maintenant, je crois qu’il protège sa sœur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le roman compte douze chapitres.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le personnage part à minuit.",
+              "correct": false
+            }
+          ],
+          "explanation": "On y voit une pensée qui **change**."
+        },
+        {
+          "id": "ex-utilite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert un écrit réflexif ?",
+          "competencies": ["c4.ecr.reflechir.ecrire-reflexif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à obtenir un texte sans faute",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à recopier la leçon",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à comprendre ce que l’on pense en l’écrivant",
+              "correct": true
+            }
+          ],
+          "explanation": "Il prépare un exposé, un débat, une rédaction."
+        },
+        {
+          "id": "ex-approfondir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ai aimé la fin. » Quelle suite fait avancer la réflexion ?",
+          "competencies": ["c4.ecr.reflechir.ecrire-reflexif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle m’a gênée, pourtant : le coupable reste libre. Est-ce que l’auteur l’approuve ?",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Je l’ai beaucoup aimée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La fin est à la page 210.",
+              "correct": false
+            }
+          ],
+          "explanation": "On creuse : une gêne, une raison, une question."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "ex-signes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Traduis les notes en mots.",
+          "competencies": ["c4.ecr.reflechir.prendre-notes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« pluie ↗ → récolte ↘ » : la pluie {}, {} la récolte {}.",
+          "bank": ["augmente", "diminue", "donc", "mais"],
+          "expected": ["augmente", "donc", "diminue"],
+          "explanation": "Chaque signe a un sens fixe."
+        },
+        {
+          "id": "ex-mauvais-support",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève recopie toute la leçon mot à mot. Que lui conseilles-tu ?",
+          "competencies": ["c4.ecr.reflechir.choisir-support"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Écrire plus petit.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Écrire deux fois plus vite.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Garder les mots-clés et montrer les liens.",
+              "correct": true
+            }
+          ],
+          "explanation": "Recopier occupe la main, pas la pensée."
+        },
+        {
+          "id": "ex-notes",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écoute ou lis un documentaire de cinq minutes. Prends des notes sur une demi-page, puis choisis un autre support (tableau, frise, carte) pour les réorganiser. Termine par trois phrases réflexives.",
+          "competencies": [
+            "c4.ecr.reflechir.prendre-notes",
+            "c4.ecr.reflechir.choisir-support",
+            "c4.ecr.reflechir.ecrire-reflexif"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "solution": "Un exemple sur les phares. Notes : av. élec. : bois, huile → peu loin ; 1822 Fresnel, lentille → + loin ; ≠ gardien nécessaire ; auj. automatisés. Frise : feu de bois → huile → 1822 → automatisation. Réflexion : « Je croyais que l’électricité avait tout changé. En fait, c’est surtout la lentille. Je me demande ce que sont devenus les gardiens. »"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "conjonctions-et-homophones",
+  "title": "Les conjonctions et leurs homophones",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une conjonction derrière son homophone ;",
+            "prendre des réflexes : remplacer, séparer, vérifier."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Des **homophones** se prononcent pareil et s’écrivent autrement. Un bon réflexe vaut mieux qu’une longue règle : **remplace** le mot par un autre."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il … faim. » Quelle forme convient ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "as",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "a",
+              "correct": true
+            }
+          ],
+          "explanation": "On peut dire « il **avait** faim »."
+        }
+      ]
+    },
+    {
+      "id": "coordination",
+      "title": "et, ou, or, ni",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-coordination",
+          "type": "table",
+          "headers": ["Conjonction", "Je remplace par", "Ses homophones"],
+          "rows": [
+            ["**et**", "et puis", "**est** (était), **ai**, **es**"],
+            ["**ou**", "ou bien", "**où** (lieu, temps)"],
+            ["**or**", "et pourtant, cependant", "**hors** (en dehors), **or** (métal)"],
+            ["**ni**", "et ne… pas non plus", "**n’y** (ne + y), **nie** (nier)"],
+            ["**mais**", "cependant", "**mes** (les miens), **mets**, **met**"]
+          ]
+        },
+        {
+          "id": "piege-ou",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’accent montre l’endroit",
+          "text": "**où** avec accent indique le lieu ou le temps : « le jour **où** tu viens ». Sans accent : « thé **ou** café ? », *ou bien*."
+        },
+        {
+          "id": "ex-ou",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le port {} on l’attend est loin : à pied {} en barque, il arrivera en retard.",
+          "bank": ["où", "ou", "houx"],
+          "expected": ["où", "ou"],
+          "explanation": "Lieu, puis *ou bien*."
+        },
+        {
+          "id": "ex-or",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il promet de venir. … il ne vient jamais. » Quel mot convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hors",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Or",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Ors",
+              "correct": false
+            }
+          ],
+          "explanation": "« Et pourtant » : c’est la conjonction de coordination."
+        },
+        {
+          "id": "ex-ni",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il … a rien dans ce coffre. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ni",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "nie",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "n’y",
+              "correct": true
+            }
+          ],
+          "explanation": "« Il **y** a » à la forme négative : *ne + y*."
+        }
+      ]
+    },
+    {
+      "id": "cause",
+      "title": "quand, quant, qu’en",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-quand",
+          "type": "table",
+          "headers": ["Forme", "Je remplace par", "Exemple"],
+          "rows": [
+            ["**quand**", "lorsque", "**Quand** il neige, tout se tait."],
+            ["**quant** (à)", "en ce qui concerne", "**Quant** à moi, je reste."],
+            ["**qu’en**", "que + en", "Il ne vient **qu’en** été. **Qu’en** dis-tu ?"]
+          ]
+        },
+        {
+          "id": "tip-t-de-quant",
+          "type": "callout",
+          "variant": "tip",
+          "title": "*quant* aime *à*",
+          "text": "*quant* avec un *t* est toujours suivi de **à, au, aux**."
+        },
+        {
+          "id": "ex-quand",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *quand, quant* ou *qu’en*.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "{} à la chouette, elle ne chasse {} pleine nuit.",
+          "expected": [["Quant"], ["qu’en"]],
+          "explanation": "« En ce qui concerne la chouette » ; « ne… **que en** »."
+        },
+        {
+          "id": "ex-quand-suite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« … le rideau se lève, le silence se fait. » Quel mot convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quant",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Quand",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Qu’en",
+              "correct": false
+            }
+          ],
+          "explanation": "*Lorsque* le rideau se lève."
+        }
+      ]
+    },
+    {
+      "id": "subordination",
+      "title": "parce que, quoique, puisque",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-subordination",
+          "type": "table",
+          "headers": ["Forme", "Je remplace par", "Exemple"],
+          "rows": [
+            ["**parce que**", "car", "Il rit **parce qu’**il a gagné."],
+            ["**par ce que**", "par la chose que", "Je suis touché **par ce que** tu dis."],
+            ["**quoique**", "bien que", "**Quoique** la nuit tombe, il marche."],
+            ["**quoi que**", "peu importe ce que", "**Quoi que** tu dises, je pars."],
+            ["**si**", "à condition que ; tellement", "**Si** tu veux. Il est **si** tard."],
+            ["**s’y**", "se + à cela, là", "Il **s’y** rend."]
+          ]
+        },
+        {
+          "id": "piege-subjonctif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*quoique* et *quoi que* : subjonctif",
+          "text": "Les deux demandent le subjonctif. Essaie *bien que* : si la phrase garde son sens, écris **quoique** en un mot."
+        },
+        {
+          "id": "ex-quoique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« … il soit tard, le musée est ouvert. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quoiqu’",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Quoi qu’",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Quoi que",
+              "correct": false
+            }
+          ],
+          "explanation": "*Bien qu’*il soit tard."
+        },
+        {
+          "id": "ex-quoi-que",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« … tu fasses, je te soutiendrai. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quoique",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Quoi que",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Quoiqu’",
+              "correct": false
+            }
+          ],
+          "explanation": "*Peu importe ce que* tu fais. « Bien que tu fasses » n’aurait pas de sens complet."
+        },
+        {
+          "id": "ex-parce-que",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle fut blessée … tu avais fait. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "par ce que",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce que",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce ce que",
+              "correct": false
+            }
+          ],
+          "explanation": "*par la chose que* tu avais faite. « car tu avais fait » ne veut rien dire."
+        },
+        {
+          "id": "ex-si",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} le sentier est fermé, comment {} rendre ?",
+          "bank": ["Si", "s’y", "ci"],
+          "expected": ["Si", "s’y"],
+          "explanation": "*à condition que*… puis *se rendre là*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-et-est",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *et* ou *est*.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le vent {} tombé {} la mer {} calme.",
+          "expected": [["est"], ["et"], ["est"]],
+          "explanation": "*était* tombé ; *et puis* ; *était* calme."
+        },
+        {
+          "id": "ex-mais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il cherche … lunettes, … elles sont sur son nez. » Quelle suite convient ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ces, mets",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "c’est, mes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ses, mais",
+              "correct": true
+            }
+          ],
+          "explanation": "*les siennes* ; *cependant*."
+        },
+        {
+          "id": "ex-quoique-ecrire",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Bien que » par « Quoique ».",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Bien que le chemin soit long, elle avance.",
+          "expected": ["Quoique le chemin soit long, elle avance."],
+          "explanation": "Même sens, même mode : le subjonctif."
+        },
+        {
+          "id": "ex-chasse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je ne sais ni où il est, ni quand il reviendra.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Je ne sais n’y ou il est, n’y quand il reviendra.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je ne sais ni ou il est, ni quant il reviendra.",
+              "correct": false
+            }
+          ],
+          "explanation": "*ni* (négation), *où* (lieu), *quand* (moment)."
+        },
+        {
+          "id": "ex-melange",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *or, ou, où, quand, quant*.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Dis-moi {} tu vas et {} tu rentres ; {} à ton frère, il reste ici.",
+          "expected": [["où"], ["quand"], ["quant"]],
+          "explanation": "Lieu ; moment ; *en ce qui concerne*."
+        },
+        {
+          "id": "ex-dictee",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Invente une dictée-piège de cinq phrases avec *quoique, quoi que, quant à, qu’en, or, hors, s’y*. Écris à côté de chaque mot le remplacement qui le prouve.",
+          "competencies": ["c4.voc.orthographe.distinguer-homophones"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : **Quoique** (bien que) fatigué, il chante. **Quoi que** (peu importe ce que) tu décides, préviens-moi. **Quant à** (en ce qui concerne) Zoé, elle ne vient **qu’en** (que + en) train. Il le savait ; **or** (et pourtant) il n’a rien dit. **Hors** (en dehors) de la ville, il **s’y** (se + là) perd."
+        }
+      ]
+    }
+  ]
+}

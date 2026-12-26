@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "id": "habiter-la-terre-en-poete",
+  "title": "Habiter la terre en poète",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 51,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Un regard qui veille",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comparer les regards de deux poètes sur le monde ;",
+            "comprendre comment un poème dénonce ;",
+            "employer *personnification, antithèse, anaphore, accumulation* ;",
+            "reconnaitre la manière d’un auteur."
+          ]
+        },
+        {
+          "id": "p-intro",
+          "type": "prose",
+          "text": "Habiter la Terre en poète, ce n’est pas seulement la trouver belle. C’est la **regarder longtemps**, jusqu’à voir ce que d’autres ne voient plus : une ortie, un enfant fatigué, un champ qui disparait."
+        },
+        {
+          "id": "table-outils",
+          "type": "table",
+          "headers": ["Notion", "Ce que c’est"],
+          "rows": [
+            ["anaphore", "Répéter le même mot ou groupe **en début** de vers ou de phrase."],
+            ["accumulation", "Aligner plusieurs éléments à la suite."],
+            ["antithèse", "Opposer deux mots ou deux idées de sens contraire."],
+            [
+              "personnification",
+              "Donner des actions ou des sentiments humains à une chose, un animal."
+            ],
+            ["champ lexical", "Des mots du texte réunis par un même thème."]
+          ]
+        },
+        {
+          "id": "ex-notion-antithese",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Petits comme nous sommes, […] voyez ce que nous font les **hommes** ! » Quelle notion décrit l’opposition des petits et des hommes ?",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’anaphore",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la comparaison",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’antithèse",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux mondes s’opposent : les faibles et les puissants."
+        }
+      ]
+    },
+    {
+      "id": "saluer",
+      "title": "Le salut des arbres",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-hugo1",
+          "type": "prose",
+          "text": "Victor Hugo, *Les Contemplations*. Le poète se promène, et la nature le reconnait."
+        },
+        {
+          "id": "poeme-reveur",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Le poète s’en va dans les champs",
+          "author": "Victor Hugo",
+          "work": "Les Contemplations, livre premier, II",
+          "date": "1856",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Le poète s’en va dans les champs ; il admire,"
+            },
+            {
+              "text": "Il adore, il écoute en lui-même une lyre ;"
+            },
+            {
+              "text": "Et, le voyant venir, les fleurs, toutes les fleurs,"
+            },
+            {
+              "text": "Celles qui des rubis font pâlir les couleurs,"
+            },
+            {
+              "text": "Celles qui des paons même éclipseraient les queues,"
+            },
+            {
+              "text": "Les petites fleurs d’or, les petites fleurs bleues,"
+            },
+            {
+              "text": "Prennent, pour l’accueillir agitant leurs bouquets,"
+            },
+            {
+              "text": "De petits airs penchés ou de grands airs coquets,"
+            },
+            {
+              "text": "Et, familièrement, car cela sied aux belles :"
+            },
+            {
+              "text": "« Tiens ! c’est notre amoureux qui passe ! » disent-elles."
+            },
+            {
+              "text": "Et, pleins de jour et d’ombre et de confuses voix,"
+            },
+            {
+              "text": "Les grands arbres profonds qui vivent dans les bois,"
+            },
+            {
+              "text": "Tous ces vieillards, les ifs, les tilleuls, les érables,"
+            },
+            {
+              "text": "Les saules tout ridés, les chênes vénérables,"
+            },
+            {
+              "text": "L’orme au branchage noir, de mousse appesanti,"
+            },
+            {
+              "text": "Comme les ulémas quand paraît le muphti,"
+            },
+            {
+              "text": "Lui font de grands saluts et courbent jusqu’à terre"
+            },
+            {
+              "text": "Leurs têtes de feuillée et leurs barbes de lierre,"
+            },
+            {
+              "text": "Contemplent de son front la sereine lueur,"
+            },
+            {
+              "text": "Et murmurent tout bas : C’est lui ! c’est le rêveur !"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "lyre",
+              "definition": "instrument à cordes des poètes de l’Antiquité ; ici, l’inspiration"
+            },
+            {
+              "term": "sied",
+              "definition": "va bien, convient"
+            },
+            {
+              "term": "ifs",
+              "definition": "arbres aux feuilles sombres, qui vivent très longtemps"
+            },
+            {
+              "term": "ulémas",
+              "definition": "savants de la religion musulmane"
+            },
+            {
+              "term": "muphti",
+              "definition": "haut responsable religieux musulman"
+            },
+            {
+              "term": "sereine",
+              "definition": "calme, paisible"
+            }
+          ]
+        },
+        {
+          "id": "ex-personnification",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Lui font de grands saluts » : quelle figure rend les arbres vivants ?",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’anaphore",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la personnification",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "l’antithèse",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils saluent, se courbent, murmurent : ce sont des gestes humains.",
+          "about": {
+            "extract": "poeme-reveur",
+            "from": 12,
+            "to": 20
+          }
+        },
+        {
+          "id": "ex-fleurs-arbres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi les fleurs et les arbres accueillent-ils le poète différemment ?",
+          "competencies": ["c4.cul.terre.celebrer-monde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les fleurs sont familières et coquettes, les arbres respectueux.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les fleurs ont peur, les arbres se fâchent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les fleurs se taisent, les arbres crient.",
+              "correct": false
+            }
+          ],
+          "explanation": "« notre amoureux » d’un côté, « grands saluts » de l’autre.",
+          "about": {
+            "extract": "poeme-reveur",
+            "from": 3,
+            "to": 20
+          }
+        },
+        {
+          "id": "ex-relation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lien entre l’humain et la nature ce poème montre-t-il ?",
+          "competencies": ["c4.cul.terre.celebrer-monde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une lutte pour dominer",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une amitié : ils se connaissent et se parlent",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une indifférence",
+              "correct": false
+            }
+          ],
+          "explanation": "Le poète « écoute », la nature répond : « C’est lui ! c’est le rêveur ! »",
+          "about": {
+            "extract": "poeme-reveur",
+            "from": 1,
+            "to": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "mal-aimes",
+      "title": "Aimer les mal-aimés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-hugo2",
+          "type": "prose",
+          "text": "Dans le même livre, Hugo regarde ce que tout le monde écrase."
+        },
+        {
+          "id": "poeme-araignee",
+          "type": "extract",
+          "layout": "verse",
+          "title": "J’aime l’araignée et j’aime l’ortie",
+          "author": "Victor Hugo",
+          "work": "Les Contemplations, livre troisième, XXVII",
+          "date": "1856",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "J’aime l’araignée et j’aime l’ortie,"
+            },
+            {
+              "text": "Parce qu’on les hait ;"
+            },
+            {
+              "text": "Et que rien n’exauce et que tout châtie"
+            },
+            {
+              "text": "Leur morne souhait ;"
+            },
+            {
+              "text": "Parce qu’elles sont maudites, chétives,",
+              "stanza": true
+            },
+            {
+              "text": "Noirs êtres rampants ;"
+            },
+            {
+              "text": "Parce qu’elles sont les tristes captives"
+            },
+            {
+              "text": "De leur guet-apens ;"
+            },
+            {
+              "text": "Parce qu’elles sont prises dans leur œuvre ;",
+              "stanza": true
+            },
+            {
+              "text": "O sort ! fatals nœuds !"
+            },
+            {
+              "text": "Parce que l’ortie est une couleuvre,"
+            },
+            {
+              "text": "L’araignée un gueux ;"
+            },
+            {
+              "text": "Parce qu’elles ont l’ombre des abîmes,",
+              "stanza": true
+            },
+            {
+              "text": "Parce qu’on les fuit,"
+            },
+            {
+              "text": "Parce qu’elles sont toutes deux victimes"
+            },
+            {
+              "text": "De la sombre nuit."
+            },
+            {
+              "text": "Passants, faites grâce à la plante obscure,",
+              "stanza": true
+            },
+            {
+              "text": "Au pauvre animal."
+            },
+            {
+              "text": "Plaignez la laideur, plaignez la piqûre,"
+            },
+            {
+              "text": "Oh ! plaignez le mal !"
+            },
+            {
+              "text": "Il n’est rien qui n’ait sa mélancolie ;",
+              "stanza": true
+            },
+            {
+              "text": "Tout veut un baiser."
+            },
+            {
+              "text": "Dans leur fauve horreur, pour peu qu’on oublie"
+            },
+            {
+              "text": "De les écraser,"
+            },
+            {
+              "text": "Pour peu qu’on leur jette un œil moins superbe,",
+              "stanza": true
+            },
+            {
+              "text": "Tout bas, loin du jour,"
+            },
+            {
+              "text": "La vilaine bête et la mauvaise herbe"
+            },
+            {
+              "text": "Murmurent : Amour !"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "exauce",
+              "definition": "accorde ce que l’on demande"
+            },
+            {
+              "term": "châtie",
+              "definition": "punit"
+            },
+            {
+              "term": "chétives",
+              "definition": "faibles et maigres"
+            },
+            {
+              "term": "gueux",
+              "definition": "mendiant, misérable"
+            },
+            {
+              "term": "superbe",
+              "definition": "ici, orgueilleux"
+            }
+          ]
+        },
+        {
+          "id": "ex-anaphore",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel groupe de deux mots est répété au début de nombreux vers ?",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["parce que", "parce qu’"],
+          "explanation": "C’est une **anaphore**. Elle fait du poème un raisonnement : Hugo donne ses raisons, une par une.",
+          "about": {
+            "extract": "poeme-araignee",
+            "from": 1,
+            "to": 16
+          }
+        },
+        {
+          "id": "ex-raison",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le poète aime-t-il l’araignée et l’ortie ?",
+          "competencies": ["c4.cul.terre.celebrer-monde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce que tout le monde les rejette",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce qu’elles sont utiles au jardin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce qu’elles sont belles",
+              "correct": false
+            }
+          ],
+          "explanation": "« Parce qu’on les hait » : l’amour nait de l’injustice.",
+          "about": {
+            "extract": "poeme-araignee",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-antithese-fin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels mots s’opposent dans la dernière strophe ?",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« jour » et « bas »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« œil » et « herbe »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« vilaine », « mauvaise » et « Amour »",
+              "correct": true
+            }
+          ],
+          "explanation": "L’antithèse surprend : ce qu’on trouve laid demande à être aimé.",
+          "about": {
+            "extract": "poeme-araignee",
+            "from": 25,
+            "to": 28
+          }
+        },
+        {
+          "id": "ex-elargir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À qui peut-on penser, au-delà de l’araignée ?",
+          "competencies": ["c4.cul.terre.denoncer-injustices"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à toutes les personnes que l’on rejette",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "aux seuls insectes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "aux jardiniers",
+              "correct": false
+            }
+          ],
+          "explanation": "« un gueux », « captives », « victimes » : Hugo emploie des mots d’êtres humains.",
+          "about": {
+            "extract": "poeme-araignee",
+            "from": 5,
+            "to": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "denoncer",
+      "title": "Dire l’injustice",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-hugo3",
+          "type": "prose",
+          "text": "Au XIXe siècle, de très jeunes enfants travaillent dans les fabriques. En France, une loi de 1841 fixe un âge minimal : huit ans, dans certaines usines. Hugo, lui, ne fait pas un discours : il **montre**."
+        },
+        {
+          "id": "poeme-enfants",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Melancholia (extrait)",
+          "author": "Victor Hugo",
+          "work": "Les Contemplations, livre troisième, II",
+          "date": "1856",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Où vont tous ces enfants dont pas un seul ne rit ?"
+            },
+            {
+              "text": "Ces doux êtres pensifs, que la fièvre maigrit ?"
+            },
+            {
+              "text": "Ces filles de huit ans qu’on voit cheminer seules ?"
+            },
+            {
+              "text": "Ils s’en vont travailler quinze heures sous des meules ;"
+            },
+            {
+              "text": "Ils vont, de l’aube au soir, faire éternellement"
+            },
+            {
+              "text": "Dans la même prison le même mouvement."
+            },
+            {
+              "text": "Accroupis sous les dents d’une machine sombre,"
+            },
+            {
+              "text": "Monstre hideux qui mâche on ne sait quoi dans l’ombre,"
+            },
+            {
+              "text": "Innocents dans un bagne, anges dans un enfer,"
+            },
+            {
+              "text": "Ils travaillent. Tout est d’airain, tout est de fer."
+            },
+            {
+              "text": "Jamais on ne s’arrête et jamais on ne joue."
+            },
+            {
+              "text": "Aussi quelle pâleur ! la cendre est sur leur joue."
+            },
+            {
+              "text": "Il fait à peine jour, ils sont déjà bien las."
+            },
+            {
+              "text": "Ils ne comprennent rien à leur destin, hélas !"
+            },
+            {
+              "text": "Ils semblent dire à Dieu : « Petits comme nous sommes,"
+            },
+            {
+              "text": "Notre père, voyez ce que nous font les hommes ! »"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "meules",
+              "definition": "grosses roues qui écrasent ou polissent"
+            },
+            {
+              "term": "bagne",
+              "definition": "prison où l’on est condamné aux travaux forcés"
+            },
+            {
+              "term": "airain",
+              "definition": "bronze ; ici, matière dure et froide"
+            }
+          ]
+        },
+        {
+          "id": "ex-questions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’effet des trois questions du début ?",
+          "competencies": ["c4.cul.terre.denoncer-injustices"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles demandent un renseignement.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elles font rire.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elles obligent le lecteur à regarder ces enfants.",
+              "correct": true
+            }
+          ],
+          "explanation": "On n’a pas encore la réponse, et déjà on s’inquiète.",
+          "about": {
+            "extract": "poeme-enfants",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-monstre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Monstre hideux qui mâche on ne sait quoi » : à quoi la machine ressemble-t-elle ?",
+          "competencies": [
+            "c4.lec.comprendre.mobiliser-notions",
+            "c4.cul.terre.denoncer-injustices"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à un jouet cassé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à une bête qui dévore",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "à un animal endormi",
+              "correct": false
+            }
+          ],
+          "explanation": "« dents », « mâche » : une image prolongée. L’usine mange les enfants.",
+          "about": {
+            "extract": "poeme-enfants",
+            "from": 7,
+            "to": 8
+          }
+        },
+        {
+          "id": "ex-anges",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Innocents dans un bagne, anges dans un enfer » : pourquoi ces antithèses ?",
+          "competencies": [
+            "c4.cul.terre.denoncer-injustices",
+            "c4.lec.comprendre.mobiliser-notions"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles montrent que les enfants sont coupables.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elles décrivent un tableau religieux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elles rendent l’injustice insupportable : ces enfants n’ont rien fait.",
+              "correct": true
+            }
+          ],
+          "explanation": "Chaque moitié de vers place l’innocence dans un lieu de punition.",
+          "about": {
+            "extract": "poeme-enfants",
+            "from": 9,
+            "to": 9
+          }
+        },
+        {
+          "id": "def-style",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le style de Hugo",
+          "text": "Trois poèmes, une même manière : des **oppositions** fortes (ange / enfer), des **accumulations**, des choses qui deviennent des **êtres vivants**, et de la tendresse pour les plus faibles."
+        }
+      ]
+    },
+    {
+      "id": "la-plaine",
+      "title": "La plaine et la ville",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-verhaeren",
+          "type": "prose",
+          "text": "1895. Le poète belge Émile Verhaeren voit la campagne reculer devant les usines. Son vers est **libre** : la longueur change d’une ligne à l’autre, sans modèle régulier."
+        },
+        {
+          "id": "poeme-plaine",
+          "type": "extract",
+          "layout": "verse",
+          "title": "La Plaine (extraits)",
+          "author": "Émile Verhaeren",
+          "work": "Les Villes tentaculaires",
+          "date": "1895",
+          "edition": "Texte du projet Gutenberg. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "La plaine est morne et ses chaumes et granges"
+            },
+            {
+              "text": "Et ses fermes dont les pignons sont vermoulus,"
+            },
+            {
+              "text": "La plaine est morne et lasse et ne se défend plus,"
+            },
+            {
+              "text": "La plaine est morne et morte — et la ville la mange."
+            },
+            {
+              "text": "Formidables et criminels,",
+              "stanza": true
+            },
+            {
+              "text": "Les bras des machines hyperboliques,"
+            },
+            {
+              "text": "Fauchant les blés évangéliques,"
+            },
+            {
+              "text": "Ont effrayé le vieux semeur mélancolique"
+            },
+            {
+              "text": "Dont le geste semblait d’accord avec le ciel."
+            },
+            {
+              "text": "L’orde fumée et ses haillons de suie",
+              "stanza": true
+            },
+            {
+              "text": "Ont traversé le vent et l’ont sali :"
+            },
+            {
+              "text": "Un soleil pauvre et avili"
+            },
+            {
+              "text": "S’est comme usé en de la pluie."
+            },
+            {
+              "text": "Et maintenant, où s’étageaient les maisons claires",
+              "stanza": true
+            },
+            {
+              "text": "Et les vergers et les arbres allumés d’or,"
+            },
+            {
+              "text": "On aperçoit, à l’infini, du sud au nord,"
+            },
+            {
+              "text": "La noire immensité des usines rectangulaires."
+            },
+            {
+              "text": "[…]",
+              "stanza": true
+            },
+            {
+              "text": "Mais aujourd’hui, la plaine, elle, est finie ;"
+            },
+            {
+              "text": "La plaine est morne et ne se défend plus :"
+            },
+            {
+              "text": "Le flux des ruines et leurs reflux"
+            },
+            {
+              "text": "L’ont submergée, avec monotonie."
+            },
+            {
+              "text": "On ne rencontre, au loin, qu’enclos rapiécés",
+              "stanza": true
+            },
+            {
+              "text": "Et chemins noirs de houille et de scories"
+            },
+            {
+              "text": "Et squelettes de métairies"
+            },
+            {
+              "text": "Et trains coupant soudain des villages en deux."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "morne",
+              "definition": "triste et sans vie"
+            },
+            {
+              "term": "houille",
+              "definition": "charbon"
+            },
+            {
+              "term": "chaumes",
+              "definition": "tiges qui restent après la moisson"
+            },
+            {
+              "term": "vermoulus",
+              "definition": "rongés par les vers"
+            },
+            {
+              "term": "hyperboliques",
+              "definition": "ici, démesurées"
+            },
+            {
+              "term": "évangéliques",
+              "definition": "qui rappellent l’Évangile ; ici, purs et sacrés"
+            },
+            {
+              "term": "orde",
+              "definition": "sale (mot ancien)"
+            },
+            {
+              "term": "scories",
+              "definition": "déchets de métal fondu"
+            },
+            {
+              "term": "métairies",
+              "definition": "fermes"
+            }
+          ]
+        },
+        {
+          "id": "ex-repetition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot revient trois fois dans la première strophe et donne le ton ?",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ville",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "morne",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "grange",
+              "correct": false
+            }
+          ],
+          "explanation": "« La plaine est morne », en tête de trois vers : l’**anaphore** pèse comme le paysage.",
+          "about": {
+            "extract": "poeme-plaine",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-mange",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« la ville la **mange** » : quelle idée cette personnification fait-elle passer ?",
+          "competencies": ["c4.cul.terre.denoncer-injustices"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La ville grandit en détruisant la campagne.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La ville nourrit la campagne.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les habitants ont faim.",
+              "correct": false
+            }
+          ],
+          "explanation": "La plaine « ne se défend plus » : c’est un combat perdu.",
+          "about": {
+            "extract": "poeme-plaine",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-contraste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel contraste de couleurs oppose autrefois et maintenant ?",
+          "competencies": ["c4.cul.terre.celebrer-monde", "c4.cul.terre.denoncer-injustices"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le bleu / le vert",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’or et la clarté / le noir",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le rouge / le blanc",
+              "correct": false
+            }
+          ],
+          "explanation": "« maisons claires », « arbres allumés d’or » contre « noire immensité ».",
+          "about": {
+            "extract": "poeme-plaine",
+            "from": 14,
+            "to": 17
+          }
+        },
+        {
+          "id": "ex-style-verhaeren",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui distingue le style de Verhaeren de celui de Hugo ici ?",
+          "competencies": ["c4.lec.culture.identifier-style"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des vers dont la longueur change sans modèle régulier",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’absence d’images",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un ton comique",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans « La Plaine », le vers libre avance par secousses. Chez Hugo, les vers suivent un modèle régulier."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 24,
+      "blocks": [
+        {
+          "id": "ex-reconnaitre-hugo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le caillou dit : j’ai froid. L’étoile dit : j’écoute. / Le plus humble a son mot sur la plus grande route. » (vers inventés) Qu’est-ce qui imite le style de Hugo ?",
+          "competencies": ["c4.lec.culture.identifier-style"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les vers n’ont pas de rimes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le poète décrit une machine sans émotion.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les choses parlent, et le petit côtoie l’immense.",
+              "correct": true
+            }
+          ],
+          "explanation": "Personnification et antithèse, au service des humbles."
+        },
+        {
+          "id": "ex-meme-regard",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun unit « J’aime l’araignée » et « Melancholia » ?",
+          "competencies": ["c4.lec.culture.identifier-style", "c4.cul.terre.denoncer-injustices"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hugo défend ceux que personne ne défend.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Hugo décrit des insectes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Hugo raconte un souvenir de vacances.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’araignée, l’ortie, les enfants ouvriers : le même élan vers les faibles."
+        },
+        {
+          "id": "ex-nommer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque procédé.",
+          "competencies": ["c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Tout est d’airain, tout est de fer » (« tout » en tête) : {}.\n« les ifs, les tilleuls, les érables » : {}.\n« La lune veille » : {}.",
+          "bank": ["personnification", "accumulation", "anaphore", "antithèse"],
+          "expected": ["anaphore", "accumulation", "personnification"],
+          "explanation": "Nommer ne suffit pas : dis ensuite **l’effet** produit."
+        },
+        {
+          "id": "ex-celebrer-ou",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel poème **célèbre** avant tout, sans dénoncer ?",
+          "competencies": ["c4.cul.terre.celebrer-monde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« La Plaine »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« Melancholia »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Le poète s’en va dans les champs »",
+              "correct": true
+            }
+          ],
+          "explanation": "Il chante l’entente du poète et de la nature."
+        },
+        {
+          "id": "ex-oublie",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris un poème de quinze vers sur un être ou un lieu que personne ne regarde.",
+          "competencies": ["c4.cul.terre.celebrer-monde", "c4.lec.comprendre.mobiliser-notions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Choisis : un trottoir, une mauvaise herbe, un arrêt de bus, un pigeon…",
+            "Observe et note dix détails vrais.",
+            "Construis une anaphore (« Parce que… », « Je te vois… »).",
+            "Ajoute une personnification et une antithèse.",
+            "Coupe tes vers là où la voix respire."
+          ],
+          "checklist": [
+            "Le lecteur voit le détail que j’ai choisi.",
+            "L’anaphore donne un rythme.",
+            "Il y a une antithèse et une personnification.",
+            "La fin ouvre sur plus grand que le sujet."
+          ],
+          "solution": "Je te vois, pissenlit du parking,\nJe te vois quand les moteurs t’oublient.\nTu tiens dans une fente\nPlus étroite que mon doigt.\nTu n’as pas demandé la place,\nTu l’as prise, sans bruit.\nLes roues sont lourdes, tu es léger.\nElles passeront. Tu reviendras."
+        }
+      ]
+    }
+  ]
+}

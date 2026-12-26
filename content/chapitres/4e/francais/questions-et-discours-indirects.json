@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "questions-et-discours-indirects",
+  "title": "Interroger et rapporter au discours indirect",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 43,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une question indirecte ;",
+            "passer du discours direct au discours indirect ;",
+            "alterner les deux dans un récit."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Au **discours direct**, on cite les paroles exactes : *Il dit : « Je pars. »* Au **discours indirect**, on les intègre dans la phrase : *Il dit qu’il part.*"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est au discours indirect ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle répond qu’elle a froid.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle répond : « J’ai froid. »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« J’ai froid », répond-elle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Pas de guillemets, et une subordonnée en *que*."
+        }
+      ]
+    },
+    {
+      "id": "question-indirecte",
+      "title": "Questionner sans point d’interrogation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Le bateau est-il parti ? » devient « Je me demande **si le bateau est parti**. » La question est entrée dans une phrase déclarative."
+        },
+        {
+          "id": "def-interro",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La subordonnée interrogative indirecte",
+          "text": "Elle complète un verbe comme *demander, ignorer, savoir, chercher*. Elle est **COD** de ce verbe. La phrase se termine par un **point**, et le pronom sujet reste **avant** le verbe."
+        },
+        {
+          "id": "table-totale",
+          "type": "table",
+          "headers": ["Question", "Réponse", "Mot introducteur"],
+          "rows": [
+            ["totale : « Vient-il ? »", "oui ou non", "**si** : Je demande **s’**il vient."],
+            [
+              "partielle : « Quand vient-il ? »",
+              "une information",
+              "le mot interrogatif : Je demande **quand** il vient."
+            ],
+            [
+              "« Que fait-il ? », « Qu’est-ce qu’il fait ? »",
+              "une information",
+              "**ce que** : Je demande **ce qu’**il fait."
+            ],
+            [
+              "« Qu’est-ce qui brille ? »",
+              "une information",
+              "**ce qui** : Je demande **ce qui** brille."
+            ]
+          ]
+        },
+        {
+          "id": "piege-est-ce-que",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *est-ce que*, pas d’inversion",
+          "text": "On écrit « Je me demande **où il est** », et non « où est-ce qu’il est » ni « où est-il ? »."
+        },
+        {
+          "id": "ex-totale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Sais-tu si le train est à l’heure ? » Quelle question est cachée dans la subordonnée ?",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une question partielle",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aucune question",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une question totale",
+              "correct": true
+            }
+          ],
+          "explanation": "« Le train est-il à l’heure ? » : on répond par oui ou par non. « si » l’annonce."
+        },
+        {
+          "id": "ex-partielle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une interrogative indirecte **partielle** ?",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’ignore où il a caché la lettre.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "J’ignore s’il a caché la lettre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La rue où il habite est loin.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Où a-t-il caché la lettre ? » demande une information. Dans la dernière phrase, « où » a un antécédent : c’est une relative."
+        },
+        {
+          "id": "ex-si-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « si » introduit-il une question indirecte ?",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle marchera si la gare est loin.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La gare est si loin !",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle demande si la gare est loin.",
+              "correct": true
+            }
+          ],
+          "explanation": "« La gare est-elle loin ? » Dans la deuxième phrase, « si » exprime une condition."
+        },
+        {
+          "id": "ex-transformer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme la question. Commence par « Je me demande ».",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Qu’est-ce qu’elle attend ?",
+          "expected": ["Je me demande ce qu’elle attend."],
+          "explanation": "« Qu’est-ce que » devient « ce que ». Un point termine la phrase."
+        }
+      ]
+    },
+    {
+      "id": "passer",
+      "title": "Passer au discours indirect",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-changer",
+          "type": "prose",
+          "text": "En changeant de discours, **quatre choses** peuvent bouger : les personnes, le temps des verbes, les mots de temps et de lieu, la ponctuation."
+        },
+        {
+          "id": "table-temps",
+          "type": "table",
+          "headers": ["Paroles directes", "Indirect après un verbe au passé"],
+          "rows": [
+            ["présent : « Je **pars** »", "imparfait : il dit qu’il **partait**"],
+            ["passé composé : « J’**ai fini** »", "plus-que-parfait : il dit qu’il **avait fini**"],
+            ["futur : « Je **reviendrai** »", "conditionnel : il dit qu’il **reviendrait**"],
+            ["« demain », « hier », « ici »", "« le lendemain », « la veille », « là »"]
+          ]
+        },
+        {
+          "id": "tip-present",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Si le verbe de parole est au présent",
+          "text": "Les temps ne changent pas : « Je partirai » → « Il dit qu’il partira. »"
+        },
+        {
+          "id": "def-ordre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Rapporter un ordre",
+          "text": "L’impératif devient *de* + infinitif : « Dépêche-toi ! » → « Il lui dit **de se dépêcher**. »"
+        },
+        {
+          "id": "ex-personne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je perds mon temps », pense Hugo. Quelle est la version indirecte ?",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hugo pense que je perds mon temps.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Hugo pense qu’il perd son temps.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Hugo pense : il perd son temps.",
+              "correct": false
+            }
+          ],
+          "explanation": "*je* devient *il*, *mon* devient *son*."
+        },
+        {
+          "id": "ex-temps",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets le verbe au temps qui convient.",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Lou annonça : « Je partirai. » → Lou annonça qu’elle (partir) {}.",
+          "expected": [["partirait"]],
+          "explanation": "Après un verbe au passé, le futur devient un conditionnel."
+        },
+        {
+          "id": "ex-ordre",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect. Commence par « Le contrôleur lui demande ».",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le contrôleur lui demande : « Montrez votre billet. »",
+          "expected": ["Le contrôleur lui demande de montrer son billet."],
+          "explanation": "Impératif → *de* + infinitif. « votre » devient « son »."
+        },
+        {
+          "id": "ex-lendemain",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Elle promit : « Je t’écrirai demain. » Quelle est la version indirecte ?",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle promit qu’elle lui écrira demain.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle promit que je t’écrirais demain.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle promit qu’elle lui écrirait le lendemain.",
+              "correct": true
+            }
+          ],
+          "explanation": "La personne, le temps et le mot « demain » changent. (« lui » désigne la personne à qui elle parlait.)"
+        }
+      ]
+    },
+    {
+      "id": "alterner",
+      "title": "Alterner dans un récit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-quai",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Quai numéro trois",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Sur le quai, Samir demanda au chef de gare si le dernier train était passé."
+            },
+            {
+              "text": "Le vieil homme hocha la tête et expliqua qu’il avait vingt minutes de retard."
+            },
+            {
+              "text": "« Vingt minutes ! répéta Samir. Alors il me reste une chance. »"
+            }
+          ]
+        },
+        {
+          "id": "tip-alterner",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pourquoi alterner ?",
+          "text": "L’**indirect** résume et fait avancer le récit. Le **direct** met en valeur une réplique forte : on entend la voix, l’émotion. Garde le direct pour ce qui compte."
+        },
+        {
+          "id": "ex-effet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la dernière réplique est-elle au discours direct ?",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce que le chef de gare répète la phrase",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour faire entendre l’espoir de Samir",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "parce qu’on ne peut pas la rapporter autrement",
+              "correct": false
+            }
+          ],
+          "explanation": "L’exclamation et « Alors » donnent sa voix au personnage.",
+          "about": {
+            "extract": "texte-quai",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-retrouver",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles paroles exactes Samir a-t-il pu prononcer au début ?",
+          "competencies": [
+            "c4.gra.phrase.identifier-interrogative-indirecte",
+            "c4.gra.paroles.alterner-discours"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Est-ce que le dernier train est passé ? »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« Quand passe le dernier train ? »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Le dernier train passera. »",
+              "correct": false
+            }
+          ],
+          "explanation": "« si » annonce une question totale ; l’imparfait « était passé » vient d’un passé composé.",
+          "about": {
+            "extract": "texte-quai",
+            "from": 1,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "ex-totale-ecrire",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme la question. Commence par « Il ignore ».",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La porte est-elle fermée ?",
+          "expected": ["Il ignore si la porte est fermée."],
+          "explanation": "Question totale : « si », sujet avant le verbe, point final."
+        },
+        {
+          "id": "ex-faute",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte à l’écrit ?",
+          "competencies": ["c4.gra.phrase.identifier-interrogative-indirecte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je ne sais pas comment s’appelle-t-il ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je ne sais pas comment il s’appelle.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je ne sais pas comment est-ce qu’il s’appelle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ni inversion, ni « est-ce que », ni point d’interrogation."
+        },
+        {
+          "id": "ex-revenir-direct",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Reviens au discours direct. Commence par « Elle dit : ».",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle dit qu’elle a oublié sa valise.",
+          "expected": ["Elle dit : « J’ai oublié ma valise. »"],
+          "explanation": "*elle* redevient *je*, *sa* redevient *ma*. On ajoute deux-points et guillemets."
+        },
+        {
+          "id": "ex-verbes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Choisis le verbe de parole juste.",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il {} s’il restait des places. L’employée {} que tout était complet et lui {} d’attendre.",
+          "bank": ["répondit", "demanda", "conseilla"],
+          "expected": ["demanda", "répondit", "conseilla"],
+          "explanation": "« s’il » suit une question, « que » une affirmation, « de » + infinitif un conseil."
+        },
+        {
+          "id": "ex-quai",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte une rencontre dans une gare en quinze lignes, en alternant discours direct et indirect.",
+          "competencies": ["c4.gra.paroles.alterner-discours"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Décide qui parle, et de quoi.",
+            "Résume le début de la conversation au discours indirect.",
+            "Garde deux répliques fortes au discours direct.",
+            "Relis les temps, les personnes, les guillemets."
+          ],
+          "checklist": [
+            "Il y a au moins une question indirecte.",
+            "Le discours direct met en valeur une émotion.",
+            "Les verbes de parole varient.",
+            "Les temps sont cohérents."
+          ],
+          "solution": "Une dame me demanda si la place était libre. Je répondis que oui, et elle s’assit en soupirant. Elle m’expliqua qu’elle allait revoir son frère, qu’elle n’avait pas vu depuis trente ans.\n« Trente ans ! m’écriai-je. Vous le reconnaitrez ?\n— À son rire », dit-elle.\nPuis elle voulut savoir où j’allais. Je lui avouai que je n’en savais rien."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "id": "meler-recit-description-paroles",
+  "title": "Mêler récit, description et paroles",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 50,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "faire avancer un récit tout en décrivant ;",
+            "insérer des paroles au bon moment ;",
+            "dire un sentiment sans le nommer ;",
+            "relier tes phrases avec des subordonnées."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le récit dit ce qui **arrive**. La description dit **comment c’est**. Le dialogue fait **entendre** les personnages."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La cave sentait le sel et la rouille. » Que fait cette phrase ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle raconte une action.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle décrit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle rapporte des paroles.",
+              "correct": false
+            }
+          ],
+          "explanation": "Imparfait, sensation : c’est une description."
+        }
+      ]
+    },
+    {
+      "id": "meler",
+      "title": "Trois fils dans un même tissu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-phare",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La lampe du phare",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "L’escalier tournait dans le noir, si étroit que mes épaules frôlaient la pierre. Je montai quand même."
+            },
+            {
+              "text": "En haut, la grande lampe était froide. Quelqu’un avait posé dessus une main de suie."
+            },
+            {
+              "text": "« Tu n’aurais pas dû venir », dit une voix derrière moi."
+            },
+            {
+              "text": "Je ne me retournai pas. Mes doigts cherchaient la rampe, qui n’était plus là."
+            }
+          ]
+        },
+        {
+          "id": "ex-passage-recit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase fait **avancer l’action** ?",
+          "competencies": ["c4.ecr.produire.meler-types"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Je montai quand même. »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« L’escalier tournait dans le noir »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« la grande lampe était froide »",
+              "correct": false
+            }
+          ],
+          "explanation": "Passé simple, action bornée. Les deux autres décrivent.",
+          "about": {
+            "extract": "texte-phare",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-role-parole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la voix parle-t-elle **avant** qu’on sache qui parle ?",
+          "competencies": ["c4.ecr.produire.meler-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour décrire le phare",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour créer du suspense",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "pour résumer l’histoire",
+              "correct": false
+            }
+          ],
+          "explanation": "La réplique surprend le narrateur et le lecteur en même temps.",
+          "about": {
+            "extract": "texte-phare",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "tip-codes",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Chaque genre a ses codes",
+          "text": "**Fantastique** : un détail impossible, un narrateur qui doute. **Policier** : des indices, une question sans réponse. **Anticipation** : des objets nouveaux, présentés comme ordinaires."
+        },
+        {
+          "id": "piege-bloc",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de description en bloc",
+          "text": "Dix lignes de décor arrêtent le lecteur. Glisse un détail **dans** l’action : « Il poussa la grille **rouillée** »."
+        },
+        {
+          "id": "ex-code-genre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel détail suffit à faire basculer ce début dans le fantastique ?",
+          "competencies": ["c4.ecr.produire.meler-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la rampe « qui n’était plus là »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’escalier étroit",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la lampe froide",
+              "correct": false
+            }
+          ],
+          "explanation": "Une rampe ne disparait pas : le réel se dérègle.",
+          "about": {
+            "extract": "texte-phare",
+            "from": 4,
+            "to": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentiments",
+      "title": "Montrer plutôt que nommer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-montrer",
+          "type": "prose",
+          "text": "« J’avais peur » informe. « Mes doigts cherchaient la rampe » **fait ressentir**. Passe par le corps, les gestes, le regard."
+        },
+        {
+          "id": "table-montrer",
+          "type": "table",
+          "headers": ["Sentiment", "On peut montrer"],
+          "rows": [
+            ["la peur", "la gorge sèche, un bruit qu’on guette"],
+            ["la joie", "un pas plus léger, une couleur remarquée"],
+            ["la honte", "les yeux au sol, une phrase inachevée"],
+            ["la colère", "une porte qui claque, des mots courts"]
+          ]
+        },
+        {
+          "id": "ex-montrer-peur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase exprime la tristesse **sans la nommer** ?",
+          "competencies": ["c4.ecr.produire.exprimer-sentiments"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle était très triste ce soir-là.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La tristesse est un sentiment courant.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle rangea deux assiettes, puis en remit une dans le placard.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le geste dit l’absence : elle avait mis le couvert pour deux."
+        },
+        {
+          "id": "ex-honte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le professeur l’interrogea. Il relut trois fois l’étiquette de son sac. » Quel sentiment devine-t-on ?",
+          "competencies": ["c4.ecr.produire.exprimer-sentiments"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la gêne",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’enthousiasme",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la faim",
+              "correct": false
+            }
+          ],
+          "explanation": "Il évite les regards."
+        },
+        {
+          "id": "ex-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase mêle un sentiment **et** une idée ?",
+          "competencies": ["c4.ecr.produire.exprimer-sentiments"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je refermai la porte à dix heures.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La porte était en bois.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "En refermant la porte, je compris qu’on peut quitter un lieu sans l’oublier.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une expérience personnelle conduit à une réflexion générale."
+        }
+      ]
+    },
+    {
+      "id": "relier",
+      "title": "Relier avec des subordonnées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-relier",
+          "type": "prose",
+          "text": "Une suite de phrases courtes hache le récit : « Il entra. Il vit la lettre. Elle était ouverte. » Une subordonnée crée du lien : « **Quand** il entra, il vit la lettre **qui** était ouverte. »"
+        },
+        {
+          "id": "table-liens",
+          "type": "table",
+          "headers": ["Pour…", "Mots utiles"],
+          "rows": [
+            ["situer dans le temps", "quand, dès que, tandis que"],
+            ["expliquer", "parce que, comme, puisque"],
+            ["surprendre", "bien que, alors que"],
+            ["préciser", "qui, que, dont, où"]
+          ]
+        },
+        {
+          "id": "piege-trop",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trop de *qui* tue le *qui*",
+          "text": "« L’homme **qui** avait un chien **qui** aboyait et **qui**… » : coupe la phrase, ou remplace une relative par un adjectif."
+        },
+        {
+          "id": "ex-quand",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis ces deux phrases avec « Dès que », placé en tête.",
+          "competencies": ["c4.gra.phrase.organiser-subordonnees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "source": "L’horloge sonna. La lumière s’éteignit.",
+          "expected": ["Dès que l’horloge sonna, la lumière s’éteignit."],
+          "explanation": "La subordonnée ordonne les deux faits."
+        },
+        {
+          "id": "ex-liens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète pour que le texte soit cohérent.",
+          "competencies": ["c4.gra.phrase.organiser-subordonnees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} la maison fût vide, j’entendais marcher. Je montai au grenier, {} venait le bruit, {} je voulais comprendre.",
+          "bank": ["Bien que", "d’où", "parce que", "quand"],
+          "expected": ["Bien que", "d’où", "parce que"],
+          "explanation": "Opposition, lieu, cause."
+        },
+        {
+          "id": "ex-progression",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La vieille malle grinça. … » Quelle suite enchaine le mieux ?",
+          "competencies": ["c4.gra.phrase.organiser-subordonnees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les malles sont des objets pratiques.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "À l’intérieur dormait un manteau que personne n’avait porté depuis des années.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Mon frère a deux ans de plus que moi.",
+              "correct": false
+            }
+          ],
+          "explanation": "« À l’intérieur » repart de la malle ; la relative ajoute un mystère."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 29,
+      "blocks": [
+        {
+          "id": "ex-equilibre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un récit ne contient que du dialogue. Que manque-t-il au lecteur ?",
+          "competencies": ["c4.ecr.produire.meler-types"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les guillemets",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un titre plus long",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "les lieux, les gestes et ce que ressentent les personnages",
+              "correct": true
+            }
+          ],
+          "explanation": "Le récit et la description donnent un corps aux voix."
+        },
+        {
+          "id": "ex-verbe-parole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je sais tout », … -t-elle en refermant le dossier. Quel verbe montre qu’elle parle bas ?",
+          "competencies": ["c4.ecr.produire.exprimer-sentiments"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "cria",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "murmura",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "répéta",
+              "correct": false
+            }
+          ],
+          "explanation": "Le verbe de parole porte lui aussi l’émotion."
+        },
+        {
+          "id": "ex-relative",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis les deux phrases avec « que ». Commence par « Il ouvrit ».",
+          "competencies": ["c4.gra.phrase.organiser-subordonnees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il ouvrit la lettre. Il redoutait cette lettre.",
+          "expected": ["Il ouvrit la lettre qu’il redoutait."],
+          "explanation": "Plus de répétition, et l’émotion entre dans l’action."
+        },
+        {
+          "id": "ex-lampe",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Tu entres dans un lieu qui devrait être vide. Raconte en vingt-cinq lignes.",
+          "competencies": ["c4.ecr.produire.meler-types", "c4.ecr.produire.exprimer-sentiments"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis un genre : fantastique, policier ou anticipation.",
+            "Note cinq sensations (ce que tu vois, entends, sens, touches).",
+            "Prévois **une** réplique qui fait basculer la scène.",
+            "Écris, puis remplace un sentiment nommé par un geste.",
+            "Vérifie les liens entre tes phrases."
+          ],
+          "checklist": [
+            "Le récit avance dès les premières lignes.",
+            "La description est glissée dans l’action.",
+            "Au moins une réplique compte vraiment.",
+            "Un sentiment est montré, pas nommé.",
+            "J’ai utilisé trois subordonnées différentes."
+          ],
+          "solution": "La serre était fermée depuis l’automne. Pourtant, quand je poussai la porte, une buée tiède me couvrit le visage.\nDes pots vides s’alignaient sur les tables. Je passai le doigt sur la terre : elle était humide.\n« Ne touchez pas à celle-là », dit quelqu’un.\nJe retirai ma main si vite que le pot vacilla. Entre les feuilles, il n’y avait personne. Seule une tige, que je n’avais pas vue en entrant, se tournait lentement vers moi."
+        }
+      ]
+    }
+  ]
+}

@@ -25,6 +25,7 @@ from accidentally mixing entries from two programme generations.
 |---|---|
 | 6e (Arrêté du 10 avril 2025) | `cycle3-2025` |
 | 5e (Arrêté du 18 février 2026, annexe 1), 64 entries | `cycle4-2026` |
+| 4e (same arrêté; in force in September 2027), 75 entries | `cycle4-2026` |
 
 Skills Brio cannot practise or correct (speaking, reading aloud, reciting) get no code (ADR 0058).
 

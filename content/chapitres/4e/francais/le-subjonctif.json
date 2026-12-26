@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "le-subjonctif",
+  "title": "Le subjonctif",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "conjuguer au subjonctif présent ;",
+            "le distinguer de l’indicatif ;",
+            "reconnaitre un souhait, un ordre, un doute, un but."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "L’**indicatif** présente un fait comme réel : « Il **vient**. » Le **subjonctif** présente un fait comme **voulu, craint, douteux** : « Je veux qu’il **vienne**. »"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le fait est-il présenté comme réel ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je veux qu’il réussisse.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je sais qu’il réussit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je doute qu’il réussisse.",
+              "correct": false
+            }
+          ],
+          "explanation": "« savoir » affirme : on emploie l’indicatif."
+        }
+      ]
+    },
+    {
+      "id": "former",
+      "title": "Former le subjonctif présent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-former",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La recette",
+          "text": "Prends le radical de **ils** au présent, puis ajoute *-e, -es, -e, -ions, -iez, -ent* : *ils prenn-ent* → que je **prenn**e, que tu **prenn**es, qu’il **prenn**e, qu’ils **prenn**ent. Avec *nous* et *vous*, le radical est celui de l’imparfait : que nous **pren**ions, que vous **pren**iez."
+        },
+        {
+          "id": "table-irreguliers",
+          "type": "table",
+          "headers": ["Verbe", "que je", "que nous"],
+          "rows": [
+            ["être", "sois", "soyons"],
+            ["avoir", "aie", "ayons"],
+            ["faire", "fasse", "fassions"],
+            ["aller", "aille", "allions"],
+            ["pouvoir", "puisse", "puissions"],
+            ["savoir", "sache", "sachions"],
+            ["vouloir", "veuille", "voulions"]
+          ]
+        },
+        {
+          "id": "piege-ait-soit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux verbes à part",
+          "text": "*être* et *avoir* : « qu’il **soit** », « qu’il **ait** », avec un *t*. Tous les autres se terminent par *-e* : « qu’il **voie** », « qu’il **coure** »."
+        },
+        {
+          "id": "tip-entendre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pour l’entendre",
+          "text": "Avec *-er*, on n’entend pas la différence (« il chante » / « qu’il chante »). Remplace par *faire* : « Je veux qu’il **fasse** » → subjonctif."
+        },
+        {
+          "id": "ex-prendre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Il faut que tu (prendre) {} une lampe.",
+          "expected": [["prennes"]],
+          "explanation": "*ils prennent* → *que tu prennes*."
+        },
+        {
+          "id": "ex-finir",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il faut que nous (finir) {} avant la nuit.",
+          "expected": [["finissions"]],
+          "explanation": "*nous finissions* : même forme que l’imparfait."
+        },
+        {
+          "id": "ex-aller-faire",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je veux qu’il (aller) {} au moulin et qu’il (faire) {} vite.",
+          "expected": [["aille"], ["fasse"]],
+          "explanation": "Deux irréguliers à savoir par cœur."
+        },
+        {
+          "id": "ex-voir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il faut qu’elle … la carte. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "voie",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "voit",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "voye",
+              "correct": false
+            }
+          ],
+          "explanation": "« voit » est l’indicatif. Au subjonctif : *-e*."
+        }
+      ]
+    },
+    {
+      "id": "valeurs",
+      "title": "Ce que le subjonctif exprime",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-valeurs",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un fait voulu, ressenti ou mis en doute",
+          "text": "Le subjonctif s’emploie surtout dans une subordonnée, après un mot qui exprime une volonté, un sentiment ou un doute."
+        },
+        {
+          "id": "table-valeurs",
+          "type": "table",
+          "headers": ["Valeur", "Exemple"],
+          "rows": [
+            ["volonté, ordre, nécessité", "Je veux que tu **partes**. Il faut qu’il **vienne**."],
+            ["souhait", "Pourvu qu’elle **guérisse** !"],
+            ["sentiment", "J’ai peur qu’il **soit** trop tard."],
+            ["doute", "Je ne crois pas qu’il **dise** vrai."],
+            ["but", "Elle crie pour qu’on l’**entende**."],
+            ["opposition", "Bien qu’il **fasse** nuit, il sort."]
+          ]
+        },
+        {
+          "id": "piege-esperer",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*espérer* fait exception",
+          "text": "On dit « je souhaite qu’il **vienne** », mais « j’espère qu’il **viendra** » : *espérer que* est suivi de l’indicatif."
+        },
+        {
+          "id": "piege-apres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*avant que*, *après que*",
+          "text": "« avant qu’il **parte** » : subjonctif, le fait n’a pas encore eu lieu. « après qu’il **est parti** » : indicatif, le fait est accompli."
+        },
+        {
+          "id": "ex-crainte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le roi craint que la sorcière ne revienne. » Que montre le subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-subjonctif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un ordre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un fait certain",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une crainte",
+              "correct": true
+            }
+          ],
+          "explanation": "« craint » est un verbe de sentiment. Ce petit « ne » n’est pas une négation : on peut l’enlever."
+        },
+        {
+          "id": "ex-but",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il laisse la porte ouverte pour que le chat puisse entrer. » Quelle est la valeur du subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le but",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le doute",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le souhait",
+              "correct": false
+            }
+          ],
+          "explanation": "« pour que » introduit ce que l’on veut obtenir."
+        },
+        {
+          "id": "ex-valeurs",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle est la valeur de chaque subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« J’exige que vous parliez. » : {}\n« Je doute qu’elle mente. » : {}\n« Vive la reine ! » : {}",
+          "bank": ["souhait", "ordre", "doute"],
+          "expected": ["ordre", "doute", "souhait"],
+          "explanation": "Dans une phrase indépendante, « Vive… » est un subjonctif figé : on souhaite longue vie à la reine."
+        },
+        {
+          "id": "ex-esperer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’espère qu’il … bientôt. » Quelle forme convient ?",
+          "competencies": [
+            "c4.gra.conjugaison.former-subjonctif",
+            "c4.gra.conjugaison.interpreter-subjonctif"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "revienne",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "reviennes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "reviendra",
+              "correct": true
+            }
+          ],
+          "explanation": "*espérer que* + indicatif."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-il-faut",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Commence par « Il faut que ».",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu dis la vérité.",
+          "expected": ["Il faut que tu dises la vérité."],
+          "explanation": "*ils disent* → *que tu dises*."
+        },
+        {
+          "id": "ex-il-faut-vous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Commence par « Il faut que ».",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Vous avez confiance et vous êtes prêts.",
+          "expected": [
+            "Il faut que vous ayez confiance et que vous soyez prêts.",
+            "Il faut que vous ayez confiance et soyez prêts.",
+            "Il faut que vous ayez confiance et vous soyez prêts."
+          ],
+          "explanation": "« ayez » et « soyez » : pas de *i* après le *y*."
+        },
+        {
+          "id": "ex-mode",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe en fin de phrase est-il au subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je vois qu’il part.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je regrette qu’il parte.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je crois qu’il partira.",
+              "correct": false
+            }
+          ],
+          "explanation": "« regretter » exprime un sentiment ; « voir » et « croire » présentent le fait comme réel ou probable."
+        },
+        {
+          "id": "ex-pouvoir",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.former-subjonctif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle parle lentement afin que nous (pouvoir) {} noter.",
+          "expected": [["puissions"]],
+          "explanation": "*afin que* exprime le but et demande le subjonctif."
+        },
+        {
+          "id": "ex-nuance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je cherche un chemin qui conduit au lac. » / « Je cherche un chemin qui conduise au lac. » Que change le subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-subjonctif"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le chemin est plus long.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "J’ai déjà pris ce chemin.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je ne suis pas sûr que ce chemin existe.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’indicatif parle d’un chemin réel, que je connais. Le subjonctif, d’un chemin espéré."
+        },
+        {
+          "id": "ex-formules",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris les cinq recommandations d’une vieille magicienne à son apprentie. Emploie *il faut que, je veux que, pourvu que, bien que* et *pour que*.",
+          "competencies": [
+            "c4.gra.conjugaison.former-subjonctif",
+            "c4.gra.conjugaison.interpreter-subjonctif"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Il faut que tu **apprennes** le nom des plantes. Je veux que tu **saches** te taire. Bien que la forêt **soit** sombre, avance. Laisse une lampe pour que je te **retrouve**. Pourvu que la lune **paraisse** !"
+        }
+      ]
+    }
+  ]
+}

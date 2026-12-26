@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "id": "groupe-nominal-et-apposition",
+  "title": "Le groupe nominal, ses fonctions et l’apposition",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "analyser un long groupe nominal et trouver sa fonction ;",
+            "reconnaitre une apposition ;",
+            "accorder après *chaque, plusieurs, aucun, tout*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le **nom noyau** commande le groupe nominal. Autour de lui : le déterminant, les adjectifs, les compléments du nom, les relatives."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom noyau du groupe nominal.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "un vieux violon de bois sombre",
+          "expected": [2],
+          "explanation": "Les autres mots le complètent."
+        }
+      ]
+    },
+    {
+      "id": "fonctions",
+      "title": "Un groupe, bien des fonctions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-fonctions",
+          "type": "prose",
+          "text": "Le même groupe change de fonction selon sa place et le verbe : « **Le vieux luthier** travaille » (sujet), « J’admire **le vieux luthier** » (COD), « Je parle **au vieux luthier** » (COI)."
+        },
+        {
+          "id": "table-fonctions",
+          "type": "table",
+          "headers": ["Fonction", "Exemple"],
+          "rows": [
+            ["sujet", "**Le violon de Mia** sonne juste."],
+            ["COD", "Elle accorde **le violon de Mia**."],
+            ["COI", "Il tient **à ce violon**."],
+            ["attribut du sujet", "Ce violon est **un chef-d’œuvre**."],
+            ["complément du nom", "les cordes **du violon**"],
+            ["complément circonstanciel", "Elle joue **chaque soir**."]
+          ]
+        },
+        {
+          "id": "tip-methode",
+          "type": "callout",
+          "variant": "tip",
+          "title": "D’abord les bornes",
+          "text": "1. Trouve le noyau. 2. Prends **tout** ce qui le complète, relative comprise. 3. Remplace le groupe entier par un seul pronom. 4. Cherche la fonction de ce pronom."
+        },
+        {
+          "id": "ex-bornes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La fille du luthier qui jouait hier a gagné un prix. » Quel est le groupe sujet complet de « a gagné » ?",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fille du luthier qui jouait hier",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La fille",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "du luthier qui jouait hier",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Elle** a gagné un prix » : le pronom remplace tout le groupe."
+        },
+        {
+          "id": "ex-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Cette partition devint le trésor de la famille. » Quelle est la fonction de « le trésor de la famille » ?",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément circonstanciel",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "attribut du sujet",
+              "correct": true
+            }
+          ],
+          "explanation": "« devenir » est un verbe attributif : le groupe dit ce que devient la partition."
+        },
+        {
+          "id": "ex-cdn",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’archet du violon ancien est cassé. » Quelle est la fonction de « du violon ancien » ?",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI de « est cassé »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément du nom « archet »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "sujet de « est cassé »",
+              "correct": false
+            }
+          ],
+          "explanation": "Le groupe est à l’intérieur du groupe sujet : il précise de quel archet on parle."
+        },
+        {
+          "id": "ex-circonstance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Toute la nuit, les musiciens répétèrent. » Quelle est la fonction de « Toute la nuit » ?",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sujet",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément circonstanciel de temps",
+              "correct": true
+            }
+          ],
+          "explanation": "On peut le déplacer : « Les musiciens répétèrent toute la nuit ». Il répond à « combien de temps ? »."
+        }
+      ]
+    },
+    {
+      "id": "apposition",
+      "title": "L’apposition",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Stradivarius, **luthier de Crémone**, fabriqua des centaines de violons. » Entre les virgules, un groupe désigne **la même personne** que « Stradivarius »."
+        },
+        {
+          "id": "def-apposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La fonction apposition",
+          "text": "Un mot ou un groupe **apposé** est séparé par une virgule du nom qu’il complète. Il désigne ou qualifie la même personne, la même chose. On peut intercaler *qui est* : « Stradivarius, (qui est) luthier de Crémone »."
+        },
+        {
+          "id": "piege-pas-apposition",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Toutes les virgules ne se valent pas",
+          "text": "« **Mia**, joue plus fort ! » : on appelle quelqu’un, c’est une **apostrophe**. « **Ce soir**, Mia joue » : complément circonstanciel. Aucun des deux ne dit qui est Mia."
+        },
+        {
+          "id": "ex-reperer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mia, élève de quatrième, joue en public. » Quel groupe est en apposition ?",
+          "competencies": ["c4.gra.constituants.identifier-apposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mia",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "élève de quatrième",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "en public",
+              "correct": false
+            }
+          ],
+          "explanation": "« Mia, qui est élève de quatrième »."
+        },
+        {
+          "id": "ex-adjectif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Tremblante, la jeune fille leva son archet. » Quel mot est apposé ?",
+          "competencies": ["c4.gra.constituants.identifier-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tremblante",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "jeune",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "son archet",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est détaché par une virgule et qualifie « la jeune fille ». « jeune » est collé au nom : il est épithète."
+        },
+        {
+          "id": "ex-apostrophe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une apposition ?",
+          "competencies": ["c4.gra.constituants.identifier-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Musiciens, prenez place !",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le violoncelle, instrument grave, accompagne le chant.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Demain, nous jouerons dehors.",
+              "correct": false
+            }
+          ],
+          "explanation": "« instrument grave » désigne le violoncelle. Les autres sont une apostrophe et un complément circonstanciel."
+        },
+        {
+          "id": "ex-fusion",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis les deux phrases grâce à une apposition.",
+          "competencies": ["c4.gra.constituants.identifier-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Clara dirige l’orchestre. Clara est une pianiste célèbre.",
+          "expected": [
+            "Clara, une pianiste célèbre, dirige l’orchestre.",
+            "Clara, pianiste célèbre, dirige l’orchestre.",
+            "Pianiste célèbre, Clara dirige l’orchestre.",
+            "Une pianiste célèbre, Clara, dirige l’orchestre."
+          ],
+          "explanation": "Le groupe apposé est encadré de virgules."
+        }
+      ]
+    },
+    {
+      "id": "indefinis",
+      "title": "Accorder après un déterminant indéfini",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-indefinis",
+          "type": "table",
+          "headers": ["Déterminant", "Nombre", "Exemple"],
+          "rows": [
+            [
+              "chaque, aucun(e), nul(le)",
+              "singulier",
+              "**chaque** corde tendue ; **aucune** note fausse"
+            ],
+            [
+              "plusieurs, quelques, certain(e)s, différent(e)s",
+              "pluriel",
+              "**plusieurs** notes fausses"
+            ],
+            ["tout, toute", "singulier (= chaque)", "**toute** erreur ; **tout** musicien"],
+            ["tous les, toutes les", "pluriel", "**toutes les** cordes"]
+          ]
+        },
+        {
+          "id": "piege-chaque",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*chaque* : beaucoup de choses, une à une",
+          "text": "On pense à plusieurs objets, mais on les regarde **un par un** : « chaque musicien concentré ». Pas de *s*. De même, *aucun* veut dire « pas un seul »."
+        },
+        {
+          "id": "ex-chaque",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.accords.accorder-determinant-indefini"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Chaque {} attend son tour ; plusieurs {} ont le trac.",
+          "bank": ["musiciens", "musicien"],
+          "expected": ["musicien", "musiciens"],
+          "explanation": "*chaque* : singulier. *plusieurs* : pluriel."
+        },
+        {
+          "id": "ex-aucun",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif.",
+          "competencies": ["c4.gra.accords.accorder-determinant-indefini"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Aucune note (faux) {} ne lui échappe.",
+          "expected": [["fausse"]],
+          "explanation": "*aucune* : féminin singulier."
+        },
+        {
+          "id": "ex-certaines",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde les mots entre parenthèses.",
+          "competencies": ["c4.gra.accords.accorder-determinant-indefini"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Certaines (mélodie) {} (ancien) {} reviennent à la mode.",
+          "expected": [["mélodies"], ["anciennes"]],
+          "explanation": "*certaines* : féminin pluriel, pour le nom comme pour l’adjectif."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-chaque-tous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Tous les » par « Chaque » et fais les accords.",
+          "competencies": ["c4.gra.accords.accorder-determinant-indefini"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tous les violons anciens ont une voix.",
+          "expected": ["Chaque violon ancien a une voix."],
+          "explanation": "Le nom, l’adjectif et le verbe passent au singulier."
+        },
+        {
+          "id": "ex-noyau-long",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom noyau du groupe COD.",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le jury écoute les premières notes du concerto que joue Mia.",
+          "expected": [5],
+          "explanation": "Le jury **les** écoute : « les premières notes du concerto que joue Mia ». « notes » commande le groupe."
+        },
+        {
+          "id": "ex-effet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le vieux maitre, sévère mais juste, l’écoutait. » Qu’apporte l’apposition ?",
+          "competencies": ["c4.gra.constituants.identifier-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle dresse un portrait rapide sans faire une nouvelle phrase.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle indique le lieu de la scène.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle annonce les paroles du maitre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux adjectifs apposés suffisent à donner un caractère au personnage."
+        },
+        {
+          "id": "ex-meme-groupe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « le violon » est-il complément du nom ?",
+          "competencies": ["c4.gra.constituants.analyser-fonctions-nominales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le violon emplit la salle de son.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle range le violon dans la salle.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le son du violon emplit la salle.",
+              "correct": true
+            }
+          ],
+          "explanation": "« du » = *de + le* : « du violon » complète « son »."
+        },
+        {
+          "id": "ex-tout",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde les mots entre parenthèses.",
+          "competencies": ["c4.gra.accords.accorder-determinant-indefini"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Toute (répétition) {} (manqué) {} se rattrape ; quelques (heure) {} suffisent.",
+          "expected": [["répétition"], ["manquée"], ["heures"]],
+          "explanation": "*toute* = *chaque* : singulier. *quelques* : pluriel."
+        },
+        {
+          "id": "ex-portrait",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Présente un musicien ou une musicienne en quatre phrases. Utilise deux appositions, un groupe nominal étendu avec une relative, et les déterminants *chaque* et *plusieurs*.",
+          "competencies": [
+            "c4.gra.constituants.identifier-apposition",
+            "c4.gra.accords.accorder-determinant-indefini"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Inès, **harpiste de l’orchestre**, arrive la première. **Patiente**, elle accorde **chaque corde**. L’instrument **doré qui la dépasse** brille sous les lampes. **Plusieurs enfants curieux** s’approchent."
+        }
+      ]
+    }
+  ]
+}
