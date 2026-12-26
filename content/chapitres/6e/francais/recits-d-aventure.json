@@ -159,7 +159,7 @@
           "competencies": ["c3.lec.comprendre.reperer-explicite"],
           "difficulty": "introduction",
           "estimatedDurationMinutes": 1,
-          "acceptedAnswers": ["un ballon", "ballon", "le ballon", "en ballon", "dans un ballon"],
+          "acceptedAnswers": ["un ballon", "ballon", "le ballon", "en ballon", "dans un ballon", "un aérostat", "aérostat", "dans la nacelle d’un ballon"],
           "explanation": "Au paragraphe 6 : « Le **ballon** se relève-t-il ? » La « nacelle » du paragraphe 9 le confirme.",
           "about": {
             "extract": "texte-ciel",
@@ -660,7 +660,7 @@
           "id": "ex-ordre",
           "type": "exercise",
           "exerciseType": "fill-blank",
-          "prompt": "Remets les événements dans l’ordre.",
+          "prompt": "Remets dans l’ordre ces événements des deux derniers textes.",
           "competencies": ["c3.lec.comprendre.reperer-explicite"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 1,

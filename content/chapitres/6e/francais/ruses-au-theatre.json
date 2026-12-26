@@ -129,6 +129,10 @@
           ],
           "glossary": [
             {
+              "term": "fantasque",
+              "definition": "aux idées étranges"
+            },
+            {
               "term": "simples",
               "definition": "plantes qui servent à soigner"
             },
@@ -279,7 +283,7 @@
         {
           "id": "situer-sganarelle",
           "type": "prose",
-          "text": "Battu, Sganarelle a fini par « avouer » qu’il était médecin. Le voici, en robe de médecin, devant Lucinde, la malade. Il ne sait rien. Géronte, le père, l’écoute avec respect."
+          "text": "Battu, Sganarelle a fini par « avouer » qu’il était médecin. Le voici, en robe de médecin, devant Lucinde, la malade. Il ne sait rien. Géronte, le père, l’écoute avec respect. Jacqueline, la nourrice de la maison, est là aussi."
         },
         {
           "id": "texte-diagnostic",
@@ -502,7 +506,7 @@
           "passages": [
             {
               "speaker": "Géronte",
-              "text": "Voilà ma fille qui parle ! O grande vertu du remède ! ô admirable médecin ! Que je vous suis obligé, Monsieur, de cette guérison merveilleuse ! Et que puis-je faire pour vous après un tel service ?"
+              "text": "Voilà ma fille qui parle ! Ô grande vertu du remède ! ô admirable médecin ! Que je vous suis obligé, Monsieur, de cette guérison merveilleuse ! Et que puis-je faire pour vous après un tel service ?"
             },
             {
               "speaker": "Sganarelle",
@@ -594,6 +598,10 @@
             }
           ],
           "glossary": [
+            {
+              "term": "vertu",
+              "definition": "ici, pouvoir, efficacité"
+            },
             {
               "term": "obligé",
               "definition": "ici, reconnaissant"
@@ -711,13 +719,13 @@
           "id": "ex-didascalie-ton",
           "type": "exercise",
           "exerciseType": "pick-words",
-          "prompt": "Dans cette didascalie, touche le nom qui dit ce que l’actrice doit changer.",
+          "prompt": "Dans cette didascalie, touche le verbe à l’infinitif qui montre que Lucinde parle très fort.",
           "competencies": ["c3.lec.comprendre.rattacher-genre"],
           "difficulty": "standard",
           "estimatedDurationMinutes": 1,
           "passage": "parlant d’un ton de voix à étourdir",
-          "expected": [5],
-          "explanation": "L’actrice doit parler très fort et très vite. Ces mots ne sont pas prononcés : ils indiquent comment jouer.",
+          "expected": [7],
+          "explanation": "« à étourdir » : si fort que la tête en tourne. Ces mots ne sont pas prononcés : ils indiquent comment jouer.",
           "about": {
             "extract": "texte-lucinde",
             "from": 21

@@ -116,7 +116,7 @@
               "le contraire",
               "invisible, impossible, irréel, illisible"
             ],
-            ["*dé-*, *dés-*", "l’action contraire", "démonter, désordre"],
+            ["*dé-*, *dés-*", "l’action contraire", "démonter, désobéir"],
             ["*pré-*", "avant", "prévoir, préhistoire"],
             ["*sur-*", "au-dessus, trop", "survoler, surcharger"]
           ]
@@ -232,11 +232,11 @@
           "type": "table",
           "headers": ["Sorte de mot", "Comment il est fait", "Exemples"],
           "rows": [
-            ["**Simple**", "On ne peut pas le découper", "roue, table, vert"],
+            ["**Simple**", "On ne peut pas le découper", "dent, table, vert"],
             [
               "**Dérivé**",
               "Un radical et un préfixe, un suffixe, ou les deux",
-              "rouler, tablette, verdure"
+              "dentiste, tablette, verdure"
             ],
             ["**Composé**", "Plusieurs mots réunis", "tire-bouchon, pomme de terre, portemanteau"]
           ]

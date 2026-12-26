@@ -117,7 +117,7 @@
           "type": "callout",
           "variant": "tip",
           "title": "Des pronoms raccourcis",
-          "text": "Devant une voyelle, *je*, *me*, *te*, *se*, *le* et *la* perdent leur dernière lettre : « **j’**arrive », « Samir **m’**aide », « Jade **l’**appelle »."
+          "text": "Devant une voyelle ou un *h* muet, *je*, *me*, *te*, *se*, *le* et *la* perdent leur dernière lettre : « **j’**arrive », « Samir **m’**aide », « Jade **l’**appelle »."
         },
         {
           "id": "ex-trouver-pronoms",

@@ -108,7 +108,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Pas de *-s* pour les verbes en -er",
-          "text": "Au présent : « tu chante**s** ». À l’impératif : « **chante** ! », sans *-s*. C’est pareil pour *aller* : « tu vas », mais « **va** ! » Les autres verbes gardent leur *-s* : « fini**s** ! », « prend**s** ! »"
+          "text": "Au présent : « tu chante**s** ». À l’impératif : « **chante** ! », sans *-s*. C’est pareil pour *aller* : « tu vas », mais « **va** ! » La plupart des autres verbes gardent leur *-s* : « fini**s** ! », « prend**s** ! »"
         },
         {
           "id": "tip-y-en",
@@ -470,7 +470,7 @@
           "id": "ex-si-complet",
           "type": "exercise",
           "exerciseType": "typed-blank",
-          "prompt": "Écris chaque verbe au bon temps.",
+          "prompt": "Écris chaque verbe au bon temps. Le second est au conditionnel.",
           "competencies": ["c3.gra.conjugaison.conjuguer-conditionnel"],
           "difficulty": "approfondissement",
           "estimatedDurationMinutes": 2,

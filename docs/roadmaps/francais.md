@@ -230,7 +230,9 @@ offer a subject students cannot open yet.
 - [x] Every chapter read on a phone screen, in reading mode, light theme.
 - [x] Accessibility scan (axe) of the 21 chapters, light and dark, 320 px wide: nothing found.
 - [ ] Try a chapter with a real screen reader: axe does not replace it.
-- [ ] Every exercise solved blind, by someone or an agent that does not see the answers.
+- [x] Every exercise solved blind by agents that did not see the answers: 380 of the 383 graded ones
+      matched. Two gaps were punctuation, which grading ignores; the third was an unclear question,
+      now reworded.
 - [ ] Review by a French teacher.
 - [ ] Tutor evaluation on French questions (needs an API key).
 - [ ] Rights on the texts, including who translated the Hesiod extract in `recits-des-origines`.

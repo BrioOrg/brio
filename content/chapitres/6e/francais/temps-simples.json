@@ -95,7 +95,7 @@
         {
           "id": "observer",
           "type": "prose",
-          "text": "Nina passe l’été près d’un phare. Lis ces quatre phrases : seule la terminaison du verbe change, et l’époque change avec elle."
+          "text": "Nina passe l’été près d’un phare. Lis ces quatre phrases : seule la terminaison du verbe change, et le temps change avec elle."
         },
         {
           "id": "table-observer",
@@ -126,7 +126,7 @@
           "type": "callout",
           "variant": "definition",
           "title": "Deux temps faciles à reconnaître",
-          "text": "À l’**imparfait** et au **futur**, les terminaisons sont les mêmes pour **tous** les verbes. Au futur, on entend toujours un **r** juste avant la fin : « je fini**rai** », « nous se**rons** »."
+          "text": "À l’**imparfait** et au **futur**, les terminaisons sont les mêmes pour **tous** les verbes. Au futur, on entend toujours un **r** juste avant la fin : « je fini**rai** », « nous se**rons** ». Quelques verbes changent de radical au futur : « j’**i**rai » (*aller*), « tu **viend**ras » (*venir*), « elle **fe**ra » (*faire*)."
         },
         {
           "id": "table-present-passe",
@@ -213,7 +213,7 @@
           "type": "callout",
           "variant": "warning",
           "title": "Le *e* qu’on n’entend pas",
-          "text": "Le futur des verbes en -er garde le *e* de l’infinitif : « il cri**e**ra », « nous jou**e**rons ». Pense à l’infinitif *crier*, puis ajoute la terminaison."
+          "text": "Le futur des verbes en -er garde le *e* de l’infinitif : « il cri**e**ra », « nous jou**e**rons ». Pense à l’infinitif *crier* : le futur garde son *e*, même muet."
         },
         {
           "id": "ex-passe-simple",
