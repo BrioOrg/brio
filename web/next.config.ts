@@ -15,6 +15,23 @@ const nextConfig: NextConfig = {
     const backend = process.env.API_INTERNAL_URL ?? 'http://localhost:8080'
     return [{ source: '/api/:path*', destination: `${backend}/api/:path*` }]
   },
+  // The app only: since Next 16 the build also type-checks the test files, which Next 15 skipped.
+  typescript: { tsconfigPath: 'tsconfig.build.json' },
+  // `next dev` would write an AGENTS.md here; the repo's own rules live in .claude/.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
+  // The sign-in pages change with the session (ADR 0036 §5), so the browser must ask again on every
+  // visit, the Back button's included. `force-dynamic` covers the pages themselves; this covers the
+  // redirect Next answers to its own background requests, which Back would otherwise replay.
+  async headers() {
+    return [
+      {
+        source:
+          '/:page(connexion|inscription|commencer|rejoindre|mot-de-passe-oublie|changer-mot-de-passe)',
+        headers: [{ key: 'Cache-Control', value: 'no-store' }],
+      },
+    ]
+  },
   webpack: (config) => {
     config.resolve.extensionAlias = {
       '.js': ['.ts', '.tsx', '.js'],

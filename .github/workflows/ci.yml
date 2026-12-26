@@ -61,14 +61,15 @@ jobs:
       - name: Contrast check
         run: node scripts/check-contrast.mjs
 
-  # E2E against a fake backend that reads content/ (web/e2e/fake-backend.mjs, #259).
-  # Split over four machines, apart from the web job: this was CI's longest step by far.
+  # E2E on the production build, against a fake backend that reads content/
+  # (web/e2e/fake-backend.mjs, #259). Split over three machines, apart from the web job: this was
+  # CI's longest step by far.
   e2e:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -94,7 +95,7 @@ jobs:
       - name: Install Chromium system dependencies
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: pnpm --filter web exec playwright install-deps chromium
-      - run: pnpm test:e2e -- --shard=${{ matrix.shard }}/4
+      - run: pnpm test:e2e -- --shard=${{ matrix.shard }}/3
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v4

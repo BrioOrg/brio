@@ -1,8 +1,8 @@
 /**
  * Fake backend for the Playwright e2e tests (#259).
  *
- * Plain Node `http`, no dependency. Next (`next dev`, API_INTERNAL_URL) calls it from the
- * server, and the dev-only `/api` rewrite sends the browser's calls here too.
+ * Plain Node `http`, no dependency. Next (API_INTERNAL_URL) calls it from the
+ * server, and the e2e proxy (edge.mjs) sends the browser's `/api` calls here too.
  *
  * Chapters are read from `content/` on each request, so a fixture never drifts from the
  * catalogue. They are served the way the backend serves them after ingestion
