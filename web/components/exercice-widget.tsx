@@ -572,7 +572,9 @@ export function ExerciceWidget({
                         {bank[filledBlanks[i] as number]}
                       </button>
                     ) : (
+                      // A plain span may not carry a name (ARIA): `img` makes the empty blank announced.
                       <span
+                        role="img"
                         aria-label={`Trou ${i + 1} à remplir`}
                         className="mx-1 inline-block min-w-14 rounded-t-md border-b-2 border-ink-muted px-2 py-0.5 align-middle"
                       >

@@ -232,7 +232,14 @@ function TableBlock({ id, block }: { id: string; block: Block }) {
   if (rows.length === 0) return null
 
   return (
-    <div id={id} className="overflow-x-auto">
+    // Focusable so a wide table can be scrolled with the keyboard in every browser (WCAG 2.1.1).
+    <div
+      id={id}
+      role="group"
+      aria-label="Tableau"
+      tabIndex={0}
+      className="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >
       <table className="w-full border-collapse font-prose text-base text-ink">
         {caption && (
           <caption className="mb-1.5 text-left font-prose text-xs text-ink-muted">
