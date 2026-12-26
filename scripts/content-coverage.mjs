@@ -20,7 +20,15 @@ import { fileURLToPath } from 'node:url'
 
 const LEVELS = ['6e', '5e', '4e', '3e']
 /** Same list as backend TypesCorrigeables: the types a submission can grade. */
-const GRADABLE = new Set(['multiple-choice', 'short-answer', 'numeric', 'fill-blank', 'pick-words'])
+const GRADABLE = new Set([
+  'multiple-choice',
+  'short-answer',
+  'numeric',
+  'fill-blank',
+  'pick-words',
+  'typed-blank',
+  'rewrite',
+])
 /** AUTHORING.md, « Volume minimum d'exercices ». */
 const MIN_EXERCISES = 3
 const MAX_PAPER = 2

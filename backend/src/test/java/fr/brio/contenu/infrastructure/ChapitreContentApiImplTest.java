@@ -4,6 +4,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 /** What the tutor reads of a worked calculation (ADR 0042) and of a course calculator (ADR 0049). */
 class ChapitreContentApiImplTest {
@@ -44,6 +46,21 @@ class ChapitreContentApiImplTest {
                 """);
         assertThat(ChapitreContentApiImpl.extractText(block))
                 .isEqualTo("Texte : A, O, 1700\n[1] UN : Oui.\n[2] Il sort.\nLexique — sort : part");
+    }
+
+    @ParameterizedTest
+    @CsvSource(delimiter = '|', value = {
+            "pick-words | passage | Il court. | Fais-le.\\n« Il court. »",
+            "typed-blank | template | Nous {} tard. | Fais-le.\\n« Nous ___ tard. »",
+            "rewrite | source | Il court. | Fais-le.\\n« Il court. »",
+            "fill-blank | template | Nous {} tard. | Fais-le."
+    })
+    void shouldGiveTheTutorTheSentenceOfAFrenchExercise(
+            String type, String field, String sentence, String expected) {
+        var exercise = objectMapper.createObjectNode()
+                .put("exerciseType", type).put("prompt", "Fais-le.").put(field, sentence);
+        assertThat(ChapitreContentApiImpl.promptWithSentence(exercise))
+                .isEqualTo(expected.replace("\\n", "\n"));
     }
 
     @Test

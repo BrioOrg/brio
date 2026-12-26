@@ -87,7 +87,7 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
         String type = b.path("type").asText();
 
         if ("exercise".equals(type)) {
-            String prompt = b.path("prompt").asText("");
+            String prompt = promptWithSentence(b);
             UUID exerciceId = UUID.fromString(b.path("exerciceId").asText());
             return new ExerciseBlock(id, type, prompt, exerciceId);
         }
@@ -104,12 +104,28 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, extractText(b));
         }
 
+        if ("sentence".equals(type)) {
+            return new TextBlock(id, type, SentenceText.forTutor(b));
+        }
+
         // prose/callout: "text"; formula: "latex"; reference/steps/objectives: "title"; image: "alt"
         String text = b.has("text") ? b.path("text").asText("")
                 : b.has("latex") ? b.path("latex").asText("")
                 : b.has("title") ? b.path("title").asText("")
                 : b.path("alt").asText("");
         return new TextBlock(id, type, text);
+    }
+
+    /** The French exercises are about a sentence that is not in their prompt: the tutor reads both. */
+    static String promptWithSentence(JsonNode exercise) {
+        String prompt = exercise.path("prompt").asText("");
+        String sentence = switch (exercise.path("exerciseType").asText()) {
+            case "pick-words" -> exercise.path("passage").asText("");
+            case "typed-blank" -> exercise.path("template").asText("").replace("{}", "___");
+            case "rewrite" -> exercise.path("source").asText("");
+            default -> "";
+        };
+        return sentence.isBlank() ? prompt : prompt + "\n« " + sentence.strip() + " »";
     }
 
     /**

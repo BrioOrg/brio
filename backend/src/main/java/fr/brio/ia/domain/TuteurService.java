@@ -192,6 +192,18 @@ public class TuteurService {
                         text.length() <= SHORT_WORD ? asserts(reponse, text) : containsWord(reponse, text));
             }
 
+            // A blank holds a list of accepted spellings; a sentence is quoted with or without its full stop.
+            if ("typed-blank".equals(type) || "rewrite".equals(type)) {
+                List<String> answers = new ArrayList<>();
+                eval.path("expected").forEach(node ->
+                        answers.addAll(node.isArray() ? textsOf(node) : List.of(node.asText().strip())));
+                return answers.stream()
+                        .map(text -> text.replaceAll("[\\s.!?;]+$", ""))
+                        .filter(text -> !text.isEmpty())
+                        .anyMatch(text ->
+                                text.length() <= SHORT_WORD ? asserts(reponse, text) : containsWord(reponse, text));
+            }
+
             // A tile is often an ordinary word (« et », « verbe »): only its being given as the answer counts.
             if ("fill-blank".equals(type)) {
                 return textsOf(eval.path("expected")).stream().anyMatch(text -> asserts(reponse, text));

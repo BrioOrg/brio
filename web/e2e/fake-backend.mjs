@@ -1414,6 +1414,38 @@ function evaluer(block, answer) {
       )
       return { correct, choiceFeedback: [], expectedValue: null }
     }
+    case 'typed-blank': {
+      const blanks = answer?.blanks
+      if (!Array.isArray(blanks) || blanks.length !== block.expected.length) return null
+      const n = (t) => normalise(String(t), caseSensitive, true)
+      const right = blanks.map((b, i) => block.expected[i].some((e) => n(e) === n(b)))
+      return {
+        correct: right.every(Boolean),
+        choiceFeedback: right.map((r, i) => ({ choiceId: String(i), correct: r })),
+        expectedValue: null,
+      }
+    }
+    case 'rewrite': {
+      if (typeof answer?.text !== 'string' || answer.text.trim() === '') return null
+      // Simpler than RewriteEvaluator, which aligns the sentences: here each word is looked up.
+      const words = (t) =>
+        t
+          .trim()
+          .split(/\s+/)
+          .map((w) =>
+            normalise(w, caseSensitive, true).replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')
+          )
+      const written = words(answer.text)
+      const targets = block.expected.map((e) => words(e).filter(Boolean))
+      const known = new Set(targets.flat())
+      return {
+        correct: targets.some((t) => t.join(' ') === written.filter(Boolean).join(' ')),
+        choiceFeedback: written.flatMap((w, i) =>
+          w ? [{ choiceId: String(i), correct: known.has(w) }] : []
+        ),
+        expectedValue: null,
+      }
+    }
     case 'pick-words': {
       const words = answer?.words
       if (!Array.isArray(words) || words.length === 0 || !words.every(Number.isInteger)) return null

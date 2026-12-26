@@ -5,6 +5,7 @@ import {
   type CalculSpec,
   type ExtractLink,
   type ExtractSpec,
+  type SentenceSpec,
   type SolidSpec,
   type TreeSpec,
 } from '@brio/content'
@@ -21,6 +22,7 @@ import { FigureParametree } from '@/components/figure-parametree'
 import { CitationChip } from '@/components/ui/chat/citation-chip'
 import { Icon } from '@/components/ui/icon'
 import { Extrait } from '@/components/extrait'
+import { PhraseAnalysee } from '@/components/phrase-analysee'
 import { TexteLie } from '@/components/texte-lie'
 import { Etapes } from '@/components/chapitre-interactif/etapes'
 import { RichTextRenderer } from '@/components/blocs/rich-text'
@@ -48,6 +50,7 @@ export type Block = {
   template?: string
   bank?: string[]
   passage?: string
+  source?: string
   // other block fields
   [key: string]: unknown
 }
@@ -122,6 +125,9 @@ export function BlockRenderer({
 
     case 'extract':
       return <Extrait id={block.id} spec={block as unknown as ExtractSpec} />
+
+    case 'sentence':
+      return <PhraseAnalysee id={block.id} spec={block as unknown as SentenceSpec} />
 
     case 'chart':
       return (
@@ -399,6 +405,8 @@ export const CORRIGES_AUTOMATIQUEMENT = new Set([
   'short-answer',
   'fill-blank',
   'pick-words',
+  'typed-blank',
+  'rewrite',
 ])
 
 function ExerciseBlock({
@@ -425,6 +433,7 @@ function ExerciseBlock({
     template,
     bank,
     passage,
+    source,
   } = block
 
   if (
@@ -447,6 +456,7 @@ function ExerciseBlock({
         template={template}
         bank={bank}
         passage={passage}
+        source={source}
       />
     )
   }

@@ -10,7 +10,9 @@ import { CalculatriceEditeur } from '@/components/prof/calculatrice-editeur'
 import { CodeEditeur } from '@/components/prof/code-editeur'
 import { CompetencesPicker } from '@/components/prof/competences-picker'
 import { ExtraitEditeur } from '@/components/prof/extrait-editeur'
+import { PhraseEditeur } from '@/components/prof/phrase-editeur'
 import { LienTexteEditeur } from '@/components/prof/lien-texte-editeur'
+import { MotsAEcrireEditeur, TransformerEditeur } from '@/components/prof/reponse-ecrite-editeur'
 import { RepererMotsEditeur } from '@/components/prof/reperer-mots-editeur'
 import { FigureEditeur } from '@/components/prof/figure-editeur'
 import { SolideEditeur } from '@/components/prof/solide-editeur'
@@ -388,6 +390,9 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences, extrai
 
     case 'extract':
       return <ExtraitEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+
+    case 'sentence':
+      return <PhraseEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
     case 'reference':
       return <ReferenceEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
@@ -797,6 +802,8 @@ const EXERCICE_LABELS: Record<string, string> = {
   'short-answer': 'Réponse courte',
   numeric: 'Numérique',
   'fill-blank': 'Texte à trous',
+  'typed-blank': 'Mots à écrire',
+  rewrite: 'Phrase à transformer',
   'pick-words': 'Repérer des mots',
   paper: 'Exercice sur feuille',
 }
@@ -884,6 +891,12 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc, extraits = [] }: Props
         )}
         {exerciseType === 'numeric' && (
           <NumeriqueEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+        )}
+        {exerciseType === 'typed-blank' && (
+          <MotsAEcrireEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+        )}
+        {exerciseType === 'rewrite' && (
+          <TransformerEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
         )}
         {exerciseType === 'pick-words' && (
           <RepererMotsEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />

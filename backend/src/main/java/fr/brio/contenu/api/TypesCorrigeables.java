@@ -11,7 +11,8 @@ import java.util.Set;
  */
 public final class TypesCorrigeables {
 
-    public static final Set<String> TYPES = Set.of("multiple-choice", "short-answer", "numeric", "fill-blank", "pick-words");
+    public static final Set<String> TYPES = Set.of(
+            "multiple-choice", "short-answer", "numeric", "fill-blank", "pick-words", "typed-blank", "rewrite");
 
     private TypesCorrigeables() {}
 }

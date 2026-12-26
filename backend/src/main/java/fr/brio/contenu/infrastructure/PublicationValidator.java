@@ -56,9 +56,14 @@ public class PublicationValidator {
                         || "tree".equals(type)
                         || "solid".equals(type)) {
                     assertAltPresent(sectionId, block);
+                } else if ("sentence".equals(type)) {
+                    assertSentenceConsistent(sectionId, block);
                 } else if ("exercise".equals(type)
                         && "fill-blank".equals(block.path("exerciseType").asText())) {
                     assertFillBlankConsistent(sectionId, block);
+                } else if ("exercise".equals(type)
+                        && "typed-blank".equals(block.path("exerciseType").asText())) {
+                    assertOneAnswerPerBlank(sectionId, block);
                 }
             }
         }
@@ -124,6 +129,31 @@ public class PublicationValidator {
                 violation(ContentViolation.EXTRACT_NOT_FOUND, sectionId, block, "about"));
     }
 
+    /** Same rule as {@code checkSentence} in packages/content/src/sentence.ts (ADR 0061). */
+    private static void assertSentenceConsistent(String sectionId, JsonNode block) {
+        String text = block.path("text").asText("");
+        int groups = SentenceText.groupCount(text);
+        String field = null;
+        if (groups < 0) {
+            field = "text";
+        } else if (groups == 0 || groups != block.path("groups").size()) {
+            field = "groups";
+        } else {
+            for (JsonNode agreement : block.path("agreements")) {
+                int group = agreement.path("group").asInt();
+                int with = agreement.path("with").asInt();
+                if (group < 1 || with < 1 || group > groups || with > groups || group == with) {
+                    field = "agreements";
+                }
+            }
+        }
+        if (field != null) {
+            throw new InvalidContentException(
+                    "Sentence '" + block.path("id").asText() + "' has inconsistent " + field,
+                    violation(ContentViolation.SENTENCE_INVALID, sectionId, block, field));
+        }
+    }
+
     private void assertAltPresent(String sectionId, JsonNode block) {
         if (block.path("alt").asText("").isBlank()) {
             throw new InvalidContentException(
@@ -141,15 +171,8 @@ public class PublicationValidator {
      */
     private void assertFillBlankConsistent(String sectionId, JsonNode block) {
         String id = block.path("id").asText();
-        String template = block.path("template").asText("");
-        int blanks = template.split("\\{}", -1).length - 1;
+        assertOneAnswerPerBlank(sectionId, block);
         JsonNode expected = block.path("expected");
-        if (expected.size() != blanks) {
-            throw new InvalidContentException(
-                    "Fill-blank exercise '" + id + "' has " + blanks + " blank(s) but "
-                    + expected.size() + " expected answer(s)",
-                    violation(ContentViolation.BLANK_COUNT_MISMATCH, sectionId, block, "expected"));
-        }
 
         Map<String, Integer> tiles = new HashMap<>();
         for (JsonNode tile : block.path("bank")) {
@@ -163,6 +186,17 @@ public class PublicationValidator {
                         + "' is not available in the bank",
                         violation(ContentViolation.ANSWER_NOT_IN_BANK, sectionId, block, "bank"));
             }
+        }
+    }
+
+    private static void assertOneAnswerPerBlank(String sectionId, JsonNode block) {
+        int blanks = block.path("template").asText("").split("\\{}", -1).length - 1;
+        int answers = block.path("expected").size();
+        if (answers != blanks) {
+            throw new InvalidContentException(
+                    "Fill-blank exercise '" + block.path("id").asText() + "' has " + blanks + " blank(s) but "
+                    + answers + " expected answer(s)",
+                    violation(ContentViolation.BLANK_COUNT_MISMATCH, sectionId, block, "expected"));
         }
     }
 

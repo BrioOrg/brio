@@ -210,6 +210,17 @@ class TuteurServiceTest {
     }
 
     @Test
+    void disclosureFilter_detectsATypedBlankAndARewrittenSentence() {
+        String blanks = "{\"expected\": [[\"a\"], [\"clé\", \"clef\"]]}";
+        assertThat(discloses("typed-blank", blanks, "On écrit aussi « clef ».")).isTrue();
+        assertThat(discloses("typed-blank", blanks, "Il faut écrire « a ».")).isTrue();
+        assertThat(discloses("typed-blank", blanks, "Elle a deux orthographes : lesquelles ?")).isFalse();
+        String sentence = "{\"expected\": [\"Les chevaux galopent.\"]}";
+        assertThat(discloses("rewrite", sentence, "Cela donne : les chevaux galopent !")).isTrue();
+        assertThat(discloses("rewrite", sentence, "Comment écrit-on « cheval » au pluriel ?")).isFalse();
+    }
+
+    @Test
     void shouldReturnGenericHintAfterTwoDisclosures() {
         UUID exerciceId = UUID.randomUUID();
         // note: we register a fresh chapter stub here (not the default one)

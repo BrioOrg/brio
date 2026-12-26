@@ -12,12 +12,16 @@ import {
   checkExtract,
   checkExtractLink,
   checkPickWords,
+  checkRewrite,
+  checkSentence,
+  checkTypedBlank,
   checkSolid,
   checkTones,
   checkFunctionPlot,
   type FigureSpec,
   formatNumber,
   parseScratch,
+  plainSentence,
   maxCategories,
   checkTree,
   findPath,
@@ -51,6 +55,7 @@ export type BlocType =
   | 'simulateur-probabilites'
   | 'table'
   | 'extract'
+  | 'sentence'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -100,7 +105,14 @@ export type Brouillon = {
 // exercices). « paper » (sur feuille, `$defs/paperFields`) est auto-évalué côté élève. Les champs
 // de correction sont retirés à la publication par l'ExerciceExtractor (ADR 0019 §4).
 export type ExerciceType =
-  'multiple-choice' | 'short-answer' | 'numeric' | 'fill-blank' | 'pick-words' | 'paper'
+  | 'multiple-choice'
+  | 'short-answer'
+  | 'numeric'
+  | 'fill-blank'
+  | 'typed-blank'
+  | 'rewrite'
+  | 'pick-words'
+  | 'paper'
 
 // Un « préréglage » d'exercice : même `exerciseType` côté schéma, mais pré-rempli pour un usage
 // courant. `true-false` = un QCM à deux propositions « Vrai » / « Faux » — aucun changement de
@@ -126,6 +138,12 @@ export const BLOCS: {
     label: 'Texte à étudier',
     description: 'Un extrait numéroté, avec sa source et ses mots expliqués',
     icone: '«',
+  },
+  {
+    type: 'sentence',
+    label: 'Phrase analysée',
+    description: 'Une phrase dont les groupes sont nommés : sujet, verbe, COD…',
+    icone: 'S',
   },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
@@ -228,6 +246,20 @@ export const BLOCS: {
   },
   {
     type: 'exercise',
+    exerciseType: 'typed-blank',
+    label: 'Mots à écrire',
+    description: 'Une phrase à trous où l’élève écrit les mots, sans étiquettes',
+    icone: '✏',
+  },
+  {
+    type: 'exercise',
+    exerciseType: 'rewrite',
+    label: 'Phrase à transformer',
+    description: 'Mettre au pluriel, changer de temps… corrigé mot par mot',
+    icone: '⇄',
+  },
+  {
+    type: 'exercise',
     exerciseType: 'pick-words',
     label: 'Repérer des mots',
     description: 'Des mots à toucher dans une phrase ou un texte, corrigé automatiquement',
@@ -284,6 +316,7 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   calculatrice: 'Calculatrice',
   'simulateur-probabilites': 'Simulateur de probabilités',
   extract: 'Texte à étudier',
+  sentence: 'Phrase analysée',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -394,6 +427,8 @@ export function nouveauBloc(
       return { id: genId(), type, headers: ['', ''], rows: [['', '']] }
     case 'extract':
       return { id: genId(), type, layout: 'prose', author: '', work: '', passages: [] }
+    case 'sentence':
+      return { id: genId(), type, text: '', groups: [] }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -476,6 +511,10 @@ function nouvelExercice(exerciseType: ExerciceType, preset?: ExercicePreset): Bl
     case 'fill-blank':
       // Pas de trou au départ : `expected` et `bank` suivent la phrase (voir synchroniserTrous).
       return { ...base, template: '', bank: [], expected: [], caseSensitive: false }
+    case 'typed-blank':
+      return { ...base, template: '', expected: [] }
+    case 'rewrite':
+      return { ...base, source: '', expected: [] }
     case 'pick-words':
       return { ...base, passage: '', expected: [] }
     case 'paper':
@@ -627,6 +666,7 @@ export function blocServi(bloc: Bloc): Bloc {
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'extract':
+    case 'sentence':
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'exercise':
@@ -763,6 +803,8 @@ export function libelleProbleme(code: string, champ?: string, niveau?: 'cours' |
       return 'Cette partie n’existe pas dans le chapitre cité.'
     case REFERENCE_NON_VERIFIEE:
       return 'Impossible de vérifier cette référence pour l’instant.'
+    case 'SENTENCE_INVALID':
+      return 'Un groupe ou un accord de la phrase est à revoir.'
     case 'EXTRACT_NOT_FOUND':
       return 'Cette question est liée à un texte ou à un passage qui n’existe plus.'
     case 'UNKNOWN_COMPETENCY':
@@ -904,6 +946,11 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
         p.push({ code: 'EXTRACT_INVALID', champ: i.path, message: i.message })
       }
       break
+    case 'sentence':
+      for (const i of checkSentence(b)) {
+        p.push({ code: 'SENTENCE_INVALID', champ: i.path, message: i.message })
+      }
+      break
     case 'tree':
       p.push(...problemesArbre(b))
       break
@@ -993,6 +1040,12 @@ function problemesExercice(b: Bloc): ProblemeBrut[] {
     case 'numeric':
       if (typeof b.answer !== 'number' || !Number.isFinite(b.answer)) {
         p.push({ code: 'REQUIRED', champ: 'answer' })
+      }
+      break
+    case 'typed-blank':
+    case 'rewrite':
+      for (const i of b.exerciseType === 'rewrite' ? checkRewrite(b) : checkTypedBlank(b)) {
+        p.push({ code: 'TYPED_ANSWER_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'pick-words':
@@ -1833,7 +1886,8 @@ export function apercuBloc(bloc: Bloc): string {
       ? ((bloc.rows[0] as unknown[])[0] as string)
       : ''
   const brut =
-    (typeof bloc.text === 'string' && bloc.text) ||
+    (typeof bloc.text === 'string' &&
+      (bloc.type === 'sentence' ? plainSentence(bloc.text) : bloc.text)) ||
     (typeof bloc.prompt === 'string' && bloc.prompt) ||
     (typeof bloc.title === 'string' && bloc.title) ||
     (typeof bloc.latex === 'string' && bloc.latex) ||

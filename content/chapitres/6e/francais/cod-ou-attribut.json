@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "id": "cod-ou-attribut",
+  "title": "COD ou attribut du sujet ?",
+  "subject": "francais",
+  "level": "6e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 55,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître un attribut du sujet et un COD ;",
+            "utiliser deux tests pour ne plus hésiter ;",
+            "accorder l’attribut avec le sujet."
+          ]
+        },
+        {
+          "id": "rappel-sujet-verbe",
+          "type": "prose",
+          "text": "Dans une phrase, on repère d’abord le **verbe conjugué**, puis son **sujet** : c’est lui qui commande l’accord du verbe."
+        },
+        {
+          "id": "ex-rappel-verbe",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe conjugué.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La Belle arrive au château le soir.",
+          "expected": [2],
+          "explanation": "« arrive » change avec le temps : la Belle **arrivait**, la Belle **arrivera**. C’est le verbe *arriver*."
+        },
+        {
+          "id": "ex-rappel-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le soir, la Bête entre dans la salle. » Quel est le sujet du verbe « entre » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le soir",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la salle",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la Bête",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la Bête qui entre. « Le soir » dit quand, et « dans la salle » dit où."
+        }
+      ]
+    },
+    {
+      "id": "un-ou-deux-personnages",
+      "title": "Un ou deux personnages ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Ces deux phrases se ressemblent : un sujet, un verbe, puis « un prince ». Pourtant, « un prince » n’y joue pas le même rôle. **Combien y a-t-il de personnages** dans chacune ?"
+        },
+        {
+          "id": "phrase-cod",
+          "type": "sentence",
+          "text": "[Le marchand] [rencontre] [un prince].",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "Deux personnages : le marchand, et un prince."
+        },
+        {
+          "id": "phrase-attribut",
+          "type": "sentence",
+          "text": "[La Bête] [est] [un prince].",
+          "groups": ["subject", "verb", "attribute"],
+          "caption": "Un seul personnage : la Bête et le prince ne font qu’un."
+        },
+        {
+          "id": "def-attribut",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Attribut du sujet",
+          "text": "L’attribut du sujet dit **ce qu’est** le sujet ou **comment il est**. Il suit un **verbe d’état**. C’est souvent un adjectif ou un groupe nominal."
+        },
+        {
+          "id": "def-cod",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Complément d’objet direct (COD)",
+          "text": "Le COD complète un verbe qui n’est pas un verbe d’état. Il désigne le plus souvent **un autre être ou une autre chose** que le sujet. Aucune préposition ne le relie au verbe."
+        },
+        {
+          "id": "verbes-etat",
+          "type": "callout",
+          "variant": "note",
+          "title": "Les verbes d’état",
+          "text": "*être*, *sembler*, *paraître*, *devenir*, *rester*, *demeurer*, *avoir l’air*, *passer pour*."
+        },
+        {
+          "id": "ex-verbe-etat",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe d’état.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le château paraît vide, mais la Belle entend une voix.",
+          "expected": [2],
+          "explanation": "« paraît » dit comment est le château. « entend » n’est pas un verbe d’état : la Belle entend une voix."
+        },
+        {
+          "id": "ex-meme-personnage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase les mots en gras sont-ils l’attribut du sujet ?",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La Belle salue **une princesse**.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La Belle devient **une princesse**.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La Belle attend **une princesse**.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Belle et la princesse sont la même personne : *devenir* est un verbe d’état. Dans les deux autres phrases, il y a deux personnes, et « une princesse » est COD."
+        },
+        {
+          "id": "ex-fonctions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Donne la fonction de chaque groupe.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Dans « Les sœurs semblent jalouses », « jalouses » est {}. Dans « Les sœurs cachent leurs larmes », « leurs larmes » est {}.",
+          "bank": ["COD", "sujet", "attribut du sujet"],
+          "expected": ["attribut du sujet", "COD"],
+          "explanation": "« jalouses » dit comment sont les sœurs, après le verbe d’état *sembler*. « leurs larmes » complète le verbe *cacher* : les sœurs ne sont pas des larmes."
+        }
+      ]
+    },
+    {
+      "id": "deux-tests",
+      "title": "Deux tests pour ne plus hésiter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "intro-tests",
+          "type": "prose",
+          "text": "Tu hésites ? **Transforme la phrase** et observe ce qui se passe."
+        },
+        {
+          "id": "table-tests",
+          "type": "table",
+          "headers": ["Test", "Si c’est un COD", "Si c’est un attribut"],
+          "rows": [
+            [
+              "Je remplace le verbe par *être*",
+              "Le sens change : « Il cueille une rose » ne veut pas dire « Il est une rose »",
+              "Le sens reste proche : « Elle devient triste » → « Elle est triste »"
+            ],
+            [
+              "Je remplace le groupe par un pronom",
+              "Le pronom change avec le groupe : « Il cueille les roses » → « Il **les** cueille »",
+              "Le pronom est toujours *le* : « Elles sont jalouses » → « Elles **le** sont »"
+            ]
+          ]
+        },
+        {
+          "id": "tip-deplacer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Et si je déplace le groupe ?",
+          "text": "Un complément circonstanciel se déplace souvent : « Elle lit le soir » → « Le soir, elle lit ». Un groupe nominal COD ou un attribut, lui, reste après son verbe : on ne dit pas « Une rose il cueille »."
+        },
+        {
+          "id": "ex-test-etre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Remplace chaque verbe par *être*. Dans quelle phrase le sens reste-t-il proche ?",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La Bête paraît triste.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La Bête cache un miroir.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La Bête appelle un serviteur.",
+              "correct": false
+            }
+          ],
+          "explanation": "« La Bête est triste » garde presque le même sens : « triste » est attribut. « La Bête est un miroir » ou « est un serviteur » ne veulent plus dire la même chose."
+        },
+        {
+          "id": "ex-pronom-cod",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Remplace « les roses » par un pronom.",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le marchand regarde les roses. → Il {} regarde.",
+          "expected": [["les"]],
+          "explanation": "« Il **les** regarde. » Le pronom est au pluriel, comme « les roses » : c’est un COD."
+        },
+        {
+          "id": "ex-pronom-attribut",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Remplace « jalouses » par un pronom.",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les sœurs sont jalouses. → Elles {} sont.",
+          "expected": [["le"]],
+          "explanation": "« Elles **le** sont. » Le pronom reste *le*, même si « jalouses » est au féminin pluriel : c’est un attribut."
+        },
+        {
+          "id": "ex-conclure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La Belle ouvre les portes » devient « La Belle les ouvre ». Que peux-tu en conclure ?",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« les portes » est attribut, car on peut le remplacer par un pronom.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« les portes » est le sujet, car le pronom est placé avant le verbe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« les portes » est COD, car le pronom a changé avec le groupe.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pronom est au pluriel comme « les portes » : c’est un COD. Un attribut se remplace aussi par un pronom, mais toujours par *le*. Le sujet, lui, est resté « La Belle »."
+        }
+      ]
+    },
+    {
+      "id": "accorder-l-attribut",
+      "title": "Accorder l’attribut",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-accord",
+          "type": "prose",
+          "text": "Savoir reconnaître l’attribut sert à **bien écrire** : quand c’est un adjectif, il s’accorde avec le sujet. Le COD, lui, ne s’occupe pas du sujet."
+        },
+        {
+          "id": "phrase-accord",
+          "type": "sentence",
+          "text": "[Les deux sœurs] [sont] [jalouses].",
+          "groups": ["subject", "verb", "attribute"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            },
+            {
+              "group": 3,
+              "with": 1
+            }
+          ],
+          "caption": "L’adjectif prend le féminin et le pluriel de « sœurs »."
+        },
+        {
+          "id": "phrase-sans-accord",
+          "type": "sentence",
+          "text": "[Les deux sœurs] [portent] [une robe].",
+          "groups": ["subject", "verb", "direct-object"],
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ],
+          "caption": "Seul le verbe s’accorde avec le sujet. « une robe » reste au singulier."
+        },
+        {
+          "id": "ex-accord-adjectifs",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris les adjectifs entre parenthèses et accorde-les.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les roses paraissent (fragile) {}.\nLa neige semble (léger) {}.",
+          "expected": [["fragiles"], ["légère"]],
+          "explanation": "« fragiles » s’accorde avec « Les roses », au pluriel. « légère » s’accorde avec « La neige », au féminin singulier."
+        },
+        {
+          "id": "ex-remplacer-sujet",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « La sœur » par « Les sœurs ». Change seulement ce qui s’accorde avec le sujet.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La sœur est jalouse et cache un miroir.",
+          "expected": ["Les sœurs sont jalouses et cachent un miroir."],
+          "explanation": "Les deux verbes et l’attribut « jalouses » s’accordent avec « Les sœurs ». « un miroir » est COD : il ne change pas."
+        }
+      ]
+    },
+    {
+      "id": "deux-pieges",
+      "title": "Deux pièges",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "piege-etre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Après *être*, ce n’est pas toujours un attribut",
+          "text": "« La rose est **dans le jardin** » dit **où** est la rose, pas ce qu’elle est. On peut dire « Elle **y** est ». Ce n’est donc ni un attribut, ni un COD."
+        },
+        {
+          "id": "ex-etre-lieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le verbe *être* est-il suivi d’un attribut du sujet ?",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La Belle est dans la bibliothèque.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le miroir est sur la table.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La Belle est curieuse.",
+              "correct": true
+            }
+          ],
+          "explanation": "« curieuse » dit comment est la Belle. « dans la bibliothèque » et « sur la table » disent où : on peut les remplacer par *y*."
+        },
+        {
+          "id": "piege-adjectif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un adjectif n’est pas toujours un attribut",
+          "text": "« La Bête offre **une rose rouge**. » L’adjectif « rouge » fait partie du groupe nominal « une rose rouge ». C’est la rose qui est rouge, pas la Bête : tout le groupe est COD."
+        },
+        {
+          "id": "ex-rose-blanche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le marchand cueille une rose blanche. » Quelle est la fonction de « une rose blanche » ?",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Attribut du sujet, car « blanche » est un adjectif.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD, car le groupe complète le verbe *cueillir*.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Sujet, car c’est la rose qui est blanche.",
+              "correct": false
+            }
+          ],
+          "explanation": "*cueillir* n’est pas un verbe d’état, et le marchand n’est pas une rose. On peut dire « Il **la** cueille » : c’est un COD. « blanche » appartient au groupe nominal."
+        }
+      ]
+    },
+    {
+      "id": "exercices-cod-attribut",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "ex-trouver-attribut",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots de l’attribut du sujet.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "À la fin du conte, la Bête redevient un prince.",
+          "expected": [8, 9],
+          "explanation": "La Bête et le prince sont le même personnage. *redevenir* est un verbe d’état, comme *devenir*."
+        },
+        {
+          "id": "ex-trouver-cod",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots du COD.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Chaque soir, la Bête attend la Belle dans la salle.",
+          "expected": [5, 6],
+          "explanation": "« la Belle » complète le verbe *attendre* : la Bête **l’**attend. « Chaque soir » dit quand, « dans la salle » dit où."
+        },
+        {
+          "id": "ex-preuve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le prince était un monstre. » Nino pense que « un monstre » est COD. Quelle remarque montre qu’il se trompe ?",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« un monstre » est placé après le verbe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« un monstre » désigne le même personnage que le sujet.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« un monstre » est un groupe nominal.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le prince et le monstre ne font qu’un, et *être* est un verbe d’état : « un monstre » est attribut. Un COD aussi peut être un groupe nominal placé après le verbe : ces deux remarques ne prouvent rien."
+        },
+        {
+          "id": "ex-pronominaliser",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « le miroir » par un pronom.",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La Belle regarde le miroir.",
+          "expected": ["La Belle le regarde.", "Elle le regarde."],
+          "explanation": "« La Belle **le** regarde. » Le pronom se place avant le verbe. Avec « les miroirs », on dirait « les » : c’est un COD."
+        },
+        {
+          "id": "ex-que-remplace-le",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les sœurs sont-elles jalouses ? Oui, elles le sont. » Que remplace le pronom « le » ?",
+          "competencies": ["c3.gra.phrase.manipuler-constituants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« jalouses », attribut du sujet",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« les sœurs », sujet",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un nom masculin singulier, COD",
+              "correct": false
+            }
+          ],
+          "explanation": "« elles **le** sont » veut dire « elles sont jalouses ». Le pronom qui remplace un attribut est toujours *le*. « les sœurs » est remplacé par « elles »."
+        },
+        {
+          "id": "ex-rester",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le verbe *rester* n’est pas toujours un verbe d’état. Dans quelle phrase est-il suivi d’un attribut du sujet ?",
+          "competencies": [
+            "c3.gra.phrase.distinguer-attribut-cod",
+            "c3.gra.phrase.manipuler-constituants"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La Belle reste au château.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La Belle reste calme.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La Belle reste trois mois.",
+              "correct": false
+            }
+          ],
+          "explanation": "« La Belle est calme » garde un sens proche : « calme » dit comment elle est. « au château » dit où, et « trois mois » dit combien de temps."
+        },
+        {
+          "id": "ex-freres",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le frère » par « Les frères ». Change seulement ce qui s’accorde avec le sujet.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Le frère semble prêt et attend un signal.",
+          "expected": ["Les frères semblent prêts et attendent un signal."],
+          "explanation": "« prêts » est attribut : il s’accorde avec « Les frères », comme les deux verbes. « un signal » est COD : il ne change pas."
+        },
+        {
+          "id": "ex-portrait",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Fais le portrait d’un personnage de conte en quatre phrases : deux avec un attribut du sujet, deux avec un COD. Souligne les attributs en bleu et les COD en vert.",
+          "competencies": ["c3.gra.phrase.distinguer-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : L’ogre est **énorme**. Il paraît **féroce**. Il possède **un château**. Il garde **ses trésors**.\nLes attributs sont « énorme » et « féroce » : ils suivent un verbe d’état et disent comment est l’ogre. Les COD sont « un château » et « ses trésors » : on peut dire « Il **le** possède », « Il **les** garde ».\nDans ta copie, vérifie chaque verbe : est-ce un verbe d’état ? Puis accorde les attributs avec le sujet."
+        }
+      ]
+    }
+  ]
+}

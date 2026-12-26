@@ -65,6 +65,17 @@ si un code est ainsi partagé pour en garder une trace lisible.
   La réponse doit être indiscutable, et le nombre de mots annoncé s'il y en a plusieurs.
   Un article élidé (« l’ ») et un pronom inversé (« dit-elle ») comptent comme des mots.
 
+- **`typed-blank`** quand l'élève doit **écrire** un mot dans une phrase (ADR 0062) : conjugaison,
+  accord, homophones. `template` avec `{}`, le verbe à conjuguer entre parenthèses juste avant ;
+  `expected` = pour chaque trou, la liste de ses orthographes acceptées (`[["finissons"], ["clé", "clef"]]`).
+
+- **`rewrite`** pour transformer une phrase entière (« mets la phrase au pluriel ») : `source`, puis
+  dans `expected` **toutes** les phrases correctes. Corrigé mot par mot ; la ponctuation ne compte pas,
+  donc ne pas faire porter l'exercice sur elle.
+
+  Dans ces deux types, les accents comptent. Une seule difficulté par phrase, sinon le résultat ne dit
+  pas ce qui n'est pas su.
+
 - **`free-text`**, **`ordering`** ne sont pas encore utilisables (pas d'évaluateur ou de
   rendu) — ne pas les introduire.
 
@@ -134,7 +145,7 @@ sans attestation devra alors passer la checklist ci-dessous.
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
 2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
-   `numeric`, `short-answer`, `fill-blank` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `numeric`, `short-answer`, `fill-blank`, `typed-blank`, `rewrite` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
    - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :
@@ -727,6 +738,21 @@ de mémoire : il est copié d'une édition identifiée, puis comparé mot à mot
 - `glossary` : les mots expliqués au toucher, écrits exactement comme dans le texte.
 - Une question sur le texte porte `"about": { "extract": "<id>", "from": 2, "to": 3 }` : l'élève rouvre
   le texte depuis la question, passages surlignés. Sans `from`, tout le texte est lié.
+
+### Phrase analysée (ADR 0061)
+
+Un bloc `sentence` nomme les groupes d'une phrase, entre crochets et dans l'ordre :
+
+```json
+{ "id": "phrase-1", "type": "sentence", "text": "[Léa] [semble] [fatiguée].",
+  "groups": ["subject", "verb", "attribute"], "agreements": [{ "group": 3, "with": 1 }] }
+```
+
+- Fonctions : `subject`, `verb`, `direct-object`, `indirect-object`, `attribute`, `adverbial`. Natures :
+  `noun`, `determiner`, `adjective`, `pronoun`, `adverb`, `preposition`, `conjunction`. Ne pas mêler les
+  deux dans une même phrase : c'est la confusion la plus fréquente des élèves.
+- La ponctuation reste hors des crochets. Les groupes ne s'emboîtent pas.
+- `agreements` se compte à partir de 1 : ici le groupe 3 s'accorde avec le groupe 1.
 
 ### Callouts
 
