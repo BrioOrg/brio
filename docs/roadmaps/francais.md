@@ -220,9 +220,20 @@ losing their place, and a teacher can build the same chapter in the editor.
 | 4.4 | French in the community (G11)                                      | S     | —           |
 | 4.5 | Opening check: phone, screen reader, tutor evaluation, text rights | M     | all         |
 
-**Progress**: 4.1 (#541) and 4.3 (#540) built. Three chapters written, all drafts: `monstres`,
-`cod-ou-attribut`, `raconter`. 4.4 waits for 4.5: the community must not offer a subject students
-cannot open yet.
+**Progress**: 4.1 (#541) and 4.3 (#540) built. 4.2: 21 chapters written, all drafts. They cover 53 of
+the 57 French skills for 6e, with at least 3 exercises each. The other 4 (`c3.lec.documents.*`) belong
+to _Lire un document et une image_, which waits for images. 4.4 waits for 4.5: the community must not
+offer a subject students cannot open yet.
+
+**4.5, state of the opening check**:
+
+- [x] Every chapter read on a phone screen, in reading mode, light theme.
+- [x] Accessibility scan (axe) of the 21 chapters, light and dark, 320 px wide: nothing found.
+- [ ] Try a chapter with a real screen reader: axe does not replace it.
+- [ ] Every exercise solved blind, by someone or an agent that does not see the answers.
+- [ ] Review by a French teacher.
+- [ ] Tutor evaluation on French questions (needs an API key).
+- [ ] Rights on the texts, including who translated the Hesiod extract in `recits-des-origines`.
 
 French appears to students as soon as **one** chapter is published. Pilots therefore stay in draft
 until 4.5, or until you decide to open earlier.
