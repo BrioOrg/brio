@@ -18,7 +18,15 @@ import {
   type Section,
 } from '@/lib/cours-editeur'
 
-export type ModeleId = 'cours-complet' | 'fiche-methode' | 'serie-exercices' | 'page-blanche'
+export type ModeleId =
+  | 'cours-complet'
+  | 'fiche-methode'
+  | 'serie-exercices'
+  | 'langue'
+  | 'texte'
+  | 'ecriture'
+  | 'serie-francais'
+  | 'page-blanche'
 
 export type Modele = {
   id: ModeleId
@@ -27,6 +35,12 @@ export type Modele = {
 }
 
 // Ordre du choix dans la fenêtre de création. Le premier est le choix par défaut.
+const PAGE_BLANCHE: Modele = {
+  id: 'page-blanche',
+  libelle: 'Page blanche',
+  description: 'Partir de zéro, avec une partie vide.',
+}
+
 export const MODELES: Modele[] = [
   {
     id: 'cours-complet',
@@ -43,18 +57,48 @@ export const MODELES: Modele[] = [
     libelle: 'Série d’exercices',
     description: 'Une consigne et cinq exercices, pour s’entraîner.',
   },
+  PAGE_BLANCHE,
+]
+
+/** Un cours de français suit l'une de trois démarches (docs/roadmaps/francais.md §4). */
+const MODELES_FRANCAIS: Modele[] = [
   {
-    id: 'page-blanche',
-    libelle: 'Page blanche',
-    description: 'Partir de zéro, avec une partie vide.',
+    id: 'langue',
+    libelle: 'Leçon de langue',
+    description: 'Observer une phrase, poser la règle, s’entraîner, réemployer.',
   },
+  {
+    id: 'texte',
+    libelle: 'Étude d’un texte',
+    description: 'Lire un extrait, le comprendre, l’analyser, puis écrire.',
+  },
+  {
+    id: 'ecriture',
+    libelle: 'Atelier d’écriture',
+    description: 'Un modèle à observer, une méthode, puis un texte à écrire.',
+  },
+  {
+    id: 'serie-francais',
+    libelle: 'Série d’exercices',
+    description: 'Une consigne et cinq exercices, pour s’entraîner.',
+  },
+  PAGE_BLANCHE,
 ]
 
 export const MODELE_DEFAUT: ModeleId = 'cours-complet'
 
+/** Les modèles proposés pour une matière ; le premier est le choix par défaut. */
+export function modelesDeMatiere(matiere?: string): Modele[] {
+  return matiere === 'francais' ? MODELES_FRANCAIS : MODELES
+}
+
 // Un titre posé sur un bloc « heading » / « steps » : c'est un libellé de structure, pas du contenu.
 function avecTitre(bloc: Bloc, titre: string): Bloc {
   return { ...bloc, ...(bloc.type === 'heading' ? { text: titre } : { title: titre }) }
+}
+
+function partie(titre: string, kind: 'lesson' | 'exercises', blocks: Bloc[]): Section {
+  return { ...nouvelleSection(kind), title: titre, blocks }
 }
 
 function sectionsModele(id: ModeleId): Section[] {
@@ -93,6 +137,61 @@ function sectionsModele(id: ModeleId): Section[] {
       ]
       return [section]
     }
+    case 'langue':
+      return [
+        partie('Observer', 'lesson', [
+          nouveauBloc('objectives'),
+          nouveauBloc('sentence'),
+          nouveauBloc('exercise', 'pick-words'),
+        ]),
+        partie('La règle', 'lesson', [
+          nouveauBloc('callout'),
+          nouveauBloc('exercise', 'typed-blank'),
+        ]),
+        partie('S’entraîner', 'exercises', [
+          nouveauBloc('exercise', 'multiple-choice'),
+          nouveauBloc('exercise', 'rewrite'),
+          nouveauBloc('exercise', 'writing'),
+        ]),
+      ]
+    case 'texte':
+      return [
+        partie('Lire le texte', 'lesson', [
+          nouveauBloc('objectives'),
+          nouveauBloc('prose'),
+          nouveauBloc('extract'),
+        ]),
+        partie('Comprendre', 'lesson', [
+          nouveauBloc('exercise', 'multiple-choice'),
+          nouveauBloc('exercise', 'pick-words'),
+        ]),
+        partie('Analyser', 'lesson', [
+          nouveauBloc('callout'),
+          nouveauBloc('exercise', 'multiple-choice'),
+        ]),
+        partie('Écrire', 'exercises', [nouveauBloc('exercise', 'writing')]),
+      ]
+    case 'ecriture':
+      return [
+        partie('Observer un modèle', 'lesson', [
+          nouveauBloc('objectives'),
+          nouveauBloc('extract'),
+          nouveauBloc('exercise', 'multiple-choice'),
+        ]),
+        partie('La méthode', 'lesson', [nouveauBloc('steps')]),
+        partie('À toi d’écrire', 'exercises', [nouveauBloc('exercise', 'writing')]),
+      ]
+    case 'serie-francais':
+      return [
+        partie('', 'exercises', [
+          nouveauBloc('prose'),
+          nouveauBloc('exercise', 'multiple-choice'),
+          nouveauBloc('exercise', 'pick-words'),
+          nouveauBloc('exercise', 'fill-blank'),
+          nouveauBloc('exercise', 'typed-blank'),
+          nouveauBloc('exercise', 'rewrite'),
+        ]),
+      ]
     case 'page-blanche':
       return [nouvelleSection('lesson')]
   }

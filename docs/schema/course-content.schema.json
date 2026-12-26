@@ -330,6 +330,10 @@
         {
           "if": { "properties": { "exerciseType": { "const": "paper" } } },
           "then": { "$ref": "#/$defs/paperFields" }
+        },
+        {
+          "if": { "properties": { "exerciseType": { "const": "writing" } } },
+          "then": { "$ref": "#/$defs/writingFields" }
         }
       ]
     },
@@ -521,6 +525,36 @@
         },
         "solution": {
           "description": "Model solution, shown to the student on request for self-comparison.",
+          "$ref": "#/$defs/richText"
+        }
+      }
+    },
+
+    "writingFields": {
+      "description": "Extra fields required when exerciseType = 'writing' (ADR 0063). The student writes a text in the page, rereads it with 'checklist', then may open 'solution', an example. No submission, no grading: like 'paper', every field is meant for the student and none is a correction field.",
+      "type": "object",
+      "required": ["checklist", "solution"],
+      "properties": {
+        "statement": {
+          "description": "Optional details completing the prompt (constraints, context).",
+          "$ref": "#/$defs/richText"
+        },
+        "steps": {
+          "description": "Optional steps guiding the writing, in order.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": { "$ref": "#/$defs/richText" }
+        },
+        "checklist": {
+          "description": "What the student checks when rereading. Each point can be verified by looking at the text.",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": { "$ref": "#/$defs/richText" }
+        },
+        "solution": {
+          "description": "An example text, shown on request once the student has written theirs.",
           "$ref": "#/$defs/richText"
         }
       }

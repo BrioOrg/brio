@@ -18,6 +18,7 @@ import { FigureEditeur } from '@/components/prof/figure-editeur'
 import { SolideEditeur } from '@/components/prof/solide-editeur'
 import { GraphiqueEditeur } from '@/components/prof/graphique-editeur'
 import { ArbreEditeur } from '@/components/prof/arbre-editeur'
+import { EcrireTexteEditeur } from '@/components/prof/ecrire-texte-editeur'
 import {
   marqueChamp,
   marqueGroupe,
@@ -805,6 +806,7 @@ const EXERCICE_LABELS: Record<string, string> = {
   'typed-blank': 'Mots à écrire',
   rewrite: 'Phrase à transformer',
   'pick-words': 'Repérer des mots',
+  writing: 'Texte à écrire',
   paper: 'Exercice sur feuille',
 }
 
@@ -861,6 +863,26 @@ function ExerciceEditeur({ bloc, onModifier, onFocusBloc, extraits = [] }: Props
             className="font-prose text-base leading-relaxed text-ink"
           />
         </div>
+      </div>
+    )
+  }
+
+  // « Texte à écrire » : relu par l'élève seul ; tout ce qui est saisi lui est montré.
+  if (exerciseType === 'writing') {
+    return (
+      <div className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-panel p-4">
+        <p className="font-display text-lg font-extrabold text-ink-muted">
+          {EXERCICE_LABELS.writing}
+        </p>
+        <ZoneAuto
+          value={(bloc.prompt as string) ?? ''}
+          onChange={(v) => onModifier({ prompt: v })}
+          onFocus={onFocusBloc}
+          champ={champ('prompt')}
+          placeholder="Ce que l’élève doit écrire…"
+          className="font-prose text-base leading-relaxed text-ink"
+        />
+        <EcrireTexteEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
       </div>
     )
   }

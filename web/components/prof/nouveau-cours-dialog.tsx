@@ -7,7 +7,7 @@ import { listerMesEtablissements, type EtablissementPublic } from '@brio/api-cli
 import type { Catalogue } from '@/lib/api'
 import { getTeacherCatalogue } from '@/lib/teacher-subjects'
 import { apiBaseUrl } from '@/lib/api-base-url'
-import { MODELES, MODELE_DEFAUT, type ModeleId } from '@/lib/cours-modeles'
+import { modelesDeMatiere, type ModeleId } from '@/lib/cours-modeles'
 
 // Petite fenêtre de création d'un cours : titre + niveau + matière. Le niveau et la matière sont
 // exigés par le serveur (ils déterminent la colonne du cours) mais ne se règlent pas dans
@@ -57,7 +57,7 @@ export function NouveauCoursDialog({
   const [titre, setTitre] = useState(titreInitial)
   const [niveauCode, setNiveauCode] = useState('')
   const [chosenSubject, setMatiereCode] = useState<string>()
-  const [modele, setModele] = useState<ModeleId>(MODELE_DEFAUT)
+  const [modeleChoisi, setModele] = useState<ModeleId>()
   const [etablissements, setEtablissements] = useState<EtablissementPublic[]>([])
   const [etablissementId, setEtablissementId] = useState('')
 
@@ -101,6 +101,10 @@ export function NouveauCoursDialog({
 
   const matiereCode =
     chosenSubject ?? matieres.find((m) => m.matiereCode === defaultSubject)?.matiereCode ?? ''
+
+  // Les modèles suivent la matière : un choix absent de la nouvelle liste revient au premier.
+  const modeles = modelesDeMatiere(matiereCode)
+  const modele = (modeles.find((m) => m.id === modeleChoisi) ?? modeles[0]).id
 
   const pretAValider =
     titre.trim().length > 0 &&
@@ -232,7 +236,7 @@ export function NouveauCoursDialog({
                 Le cours s’ouvrira déjà structuré — tu n’auras plus qu’à remplir.
               </p>
               <div className="mt-1 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {MODELES.map((m) => {
+                {modeles.map((m) => {
                   const actif = modele === m.id
                   return (
                     <label

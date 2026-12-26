@@ -47,12 +47,18 @@ const CONTENU = {
     {
       id: 's1',
       title: 'La leçon',
-      blocks: [{ type: 'exercise', exerciceId: 'ex1', prompt: 'Calcule BC' }],
+      blocks: [
+        { type: 'exercise', exerciseType: 'numeric', exerciceId: 'ex1', prompt: 'Calcule BC' },
+        // Never submitted: a homework counting it could not be finished, so it is not offered.
+        { type: 'exercise', exerciseType: 'paper', exerciceId: 'ex3', prompt: 'Sur feuille' },
+      ],
     },
     {
       id: 's2',
       title: 'Pour aller plus loin',
-      blocks: [{ type: 'exercise', exerciceId: 'ex2', prompt: 'Démontre' }],
+      blocks: [
+        { type: 'exercise', exerciseType: 'short-answer', exerciceId: 'ex2', prompt: 'Démontre' },
+      ],
     },
   ],
 }

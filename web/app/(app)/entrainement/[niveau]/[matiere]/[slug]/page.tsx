@@ -27,6 +27,7 @@ const TYPES: Record<string, string> = {
   'pick-words': 'À repérer',
   'typed-blank': 'À écrire',
   rewrite: 'À transformer',
+  writing: 'À écrire',
   paper: 'Sur feuille',
 }
 const ETATS = {

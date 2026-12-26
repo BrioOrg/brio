@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "id": "raconter",
+  "title": "Raconter une aventure",
+  "subject": "francais",
+  "level": "6e",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 68,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "construire un récit d’aventure, du début à la fin ;",
+            "préparer tes idées au brouillon ;",
+            "rendre ton récit vivant."
+          ]
+        },
+        {
+          "id": "rappel-temps",
+          "type": "prose",
+          "text": "Pour raconter au passé, on utilise surtout deux temps : l’**imparfait** (« la mer était calme ») et le **passé simple** (« une porte apparut »)."
+        },
+        {
+          "id": "ex-rappel-passe-simple",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe au passé simple.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La mer était calme quand une porte apparut.",
+          "expected": [7],
+          "explanation": "« apparut » est au passé simple : c’est l’action soudaine. « était » est à l’imparfait."
+        },
+        {
+          "id": "ex-rappel-imparfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est à l’imparfait ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nour ramassa un coquillage.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Nour ramasse un coquillage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Nour ramassait un coquillage.",
+              "correct": true
+            }
+          ],
+          "explanation": "La terminaison -ait est celle de l’imparfait. « ramassa » est au passé simple et « ramasse » est au présent."
+        }
+      ]
+    },
+    {
+      "id": "observer-un-recit",
+      "title": "Observer un récit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "lire-recit",
+          "type": "prose",
+          "text": "Voici un court récit d’aventure. Lis-le une première fois pour le plaisir."
+        },
+        {
+          "id": "recit-debut",
+          "type": "prose",
+          "text": "Ce matin-là, Nour ramassait des coquillages sur la plage de l’île. La mer était calme et le port dormait encore."
+        },
+        {
+          "id": "recit-porte",
+          "type": "prose",
+          "text": "Soudain, la mer recula. Au milieu du sable mouillé apparut une porte de bois."
+        },
+        {
+          "id": "recit-suite",
+          "type": "prose",
+          "text": "Nour s’approcha, hésita, puis tira sur l’anneau de fer. Un escalier s’enfonçait dans le noir. Elle descendit vingt marches. Au fond, une lampe brillait sur un vieux coffre. Mais derrière elle, l’eau commençait à couler."
+        },
+        {
+          "id": "recit-fin",
+          "type": "prose",
+          "text": "Elle saisit la lampe, remonta en courant et referma la porte juste avant la vague. Le soir, sur le port, la petite lampe brillait encore."
+        },
+        {
+          "id": "table-etapes",
+          "type": "table",
+          "headers": ["Étape", "Ce qu’elle raconte", "Dans l’histoire de Nour"],
+          "rows": [
+            ["Le début", "Qui, où, quand : tout est normal", "Nour ramasse des coquillages"],
+            ["L’élément perturbateur", "Un événement change tout", "Une porte apparaît"],
+            [
+              "Les péripéties",
+              "Les actions et les obstacles",
+              "L’escalier, la lampe, l’eau qui coule"
+            ],
+            ["Le dénouement", "Le problème se règle", "Nour s’échappe"],
+            ["La fin", "Ce qui a changé", "La lampe brille encore"]
+          ]
+        },
+        {
+          "id": "ex-mot-qui-change-tout",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui prévient le lecteur que quelque chose va changer.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "La mer était calme. Soudain, une porte apparut dans le sable.",
+          "expected": [4],
+          "explanation": "« Soudain » coupe le calme du début : il annonce l’élément perturbateur."
+        },
+        {
+          "id": "ex-quelle-etape",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nour remonta en courant et referma la porte juste avant la vague. » À quelle étape du récit se trouve cette phrase ?",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élément perturbateur : un danger apparaît.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le dénouement : l’héroïne se tire du danger.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le début : on découvre l’héroïne.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le danger, c’était l’eau. En refermant la porte, Nour s’en sort : c’est le dénouement. L’élément perturbateur était l’apparition de la porte."
+        },
+        {
+          "id": "ex-mots-de-liaison",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les mots qui font avancer le récit.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{}, Malo pêchait sur le quai. {}, la corde de sa barque se rompit. {}, un pêcheur le ramena au port.",
+          "bank": ["Soudain", "Demain", "Enfin", "Ce jour-là"],
+          "expected": ["Ce jour-là", "Soudain", "Enfin"],
+          "explanation": "« Ce jour-là » installe le début, « Soudain » annonce le problème, « Enfin » amène le dénouement. « Demain » parle du futur : il ne va pas dans un récit au passé."
+        }
+      ]
+    },
+    {
+      "id": "preparer-au-brouillon",
+      "title": "Préparer au brouillon",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "def-brouillon",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le brouillon",
+          "text": "Le brouillon sert à **chercher et à ranger ses idées** avant d’écrire. On y note des mots, pas des phrases. On peut barrer, déplacer, ajouter."
+        },
+        {
+          "id": "table-brouillon",
+          "type": "table",
+          "headers": ["Question", "Notes pour l’histoire de Nour"],
+          "rows": [
+            ["Qui ? Où ? Quand ?", "Nour – plage d’une île – un matin"],
+            ["Qu’est-ce qui change tout ?", "mer qui recule – porte dans le sable"],
+            ["Que fait le héros ? Quels obstacles ?", "escalier – noir – lampe – eau qui coule"],
+            ["Comment s’en sort-il ?", "remonte en courant – ferme la porte"],
+            ["Qu’est-ce qui a changé ?", "garde la lampe"]
+          ]
+        },
+        {
+          "id": "ex-bon-brouillon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel brouillon prépare le mieux un récit d’aventure ?",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une fille – la mer – une aventure",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Soudain, Lina vit une grotte immense. Elle entra sans faire de bruit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Lina – falaise – orage, grotte – perdue dans le noir – suit une chauve-souris – sort",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces notes répondent à toutes les questions, du début à la fin. Le premier brouillon est trop vague. Le deuxième est déjà rédigé : on ne sait pas où va l’histoire."
+        },
+        {
+          "id": "ex-brouillon-incomplet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Voici un brouillon : « Malo, onze ans – forêt, le soir – entend un cri – rentre chez lui, soulagé ». Quelle étape manque ?",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le début : on ne sait pas où est Malo.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les péripéties : on ne sait pas ce que fait Malo après le cri.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "L’élément perturbateur : rien ne vient troubler Malo.",
+              "correct": false
+            }
+          ],
+          "explanation": "Entre le cri et le retour, il n’y a rien : il faut inventer ce que Malo fait et les obstacles qu’il rencontre. Le lieu (la forêt) et l’élément perturbateur (le cri) sont notés."
+        },
+        {
+          "id": "piege-idees",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trop d’idées, c’est aussi un problème",
+          "text": "Une idée qui ne fait pas avancer l’histoire ralentit le lecteur. Au brouillon, **barre** ce qui ne sert ni au héros, ni au danger, ni à la fin."
+        },
+        {
+          "id": "ex-idee-a-barrer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu racontes comment Lina, perdue dans une grotte, retrouve la sortie. Quelle idée vas-tu barrer ?",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le cousin de Lina collectionne les timbres.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La lampe de Lina s’éteint.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Lina sent un courant d’air.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le cousin et ses timbres ne changent rien à l’histoire. La lampe qui s’éteint est un obstacle, et le courant d’air peut mener à la sortie."
+        },
+        {
+          "id": "ex-ecrire-brouillon",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Prépare le brouillon d’un récit : ton héros découvre un passage secret. Écris des notes, pas des phrases.",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Note qui est ton héros, où il est et à quel moment.",
+            "Note comment il découvre le passage.",
+            "Note deux obstacles qu’il rencontre.",
+            "Note comment il s’en sort et ce qui a changé."
+          ],
+          "checklist": [
+            "J’ai noté des mots, pas des phrases entières.",
+            "Chaque étape a au moins une idée.",
+            "Mes deux obstacles sont différents.",
+            "J’ai barré ou effacé les idées inutiles."
+          ],
+          "solution": "Qui, où, quand : Sami, douze ans – grenier de sa grand-mère – un jour de pluie\nDécouverte : s’appuie contre une armoire – le fond s’ouvre\nObstacles : couloir trop bas, il rampe – porte fermée à clé\nS’en sort : trouve la clé cachée sous une pierre\nCe qui a changé : arrive dans le jardin – connaît le secret de sa grand-mère"
+        }
+      ]
+    },
+    {
+      "id": "rendre-le-recit-vivant",
+      "title": "Rendre le récit vivant",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "regle-temps",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Imparfait ou passé simple ?",
+          "text": "L’**imparfait** peint le décor et ce qui dure : « L’eau **coulait**. »\nLe **passé simple** fait avancer l’action : « Nour **saisit** la lampe. »"
+        },
+        {
+          "id": "ex-decor-action",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue les verbes entre parenthèses : le premier à l’imparfait, pour le décor, le second au passé simple, pour l’action.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La nuit (tomber) {}.\nTout à coup, Lina (crier) {}.",
+          "expected": [["tombait"], ["cria"]],
+          "explanation": "« La nuit **tombait** » : c’est le décor, à l’imparfait. « Lina **cria** » : c’est l’action soudaine, au passé simple."
+        },
+        {
+          "id": "ex-passe-simple",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase au passé simple.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Malo pousse la porte et descend l’escalier.",
+          "expected": ["Malo poussa la porte et descendit l’escalier."],
+          "explanation": "« Malo **poussa** la porte et **descendit** l’escalier. » Deux actions se suivent : les deux verbes sont au passé simple."
+        },
+        {
+          "id": "tip-repetitions",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Éviter les répétitions",
+          "text": "Remplace un nom déjà cité par un **pronom** (elle, le, la) ou par un **autre groupe nominal** (la jeune fille). Vérifie qu’on sait toujours de qui tu parles."
+        },
+        {
+          "id": "ex-repetition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nour prit la lampe. Nour regarda la lampe. » Quelle réécriture évite les répétitions et garde le même sens ?",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nour prit la lampe et la regarda.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Nour prit la lampe. Puis Nour regarda la lampe.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle prit la lampe. La lampe la regarda.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pronom « la » remplace « la lampe », et « Nour » n’est dit qu’une fois. Dans la dernière phrase, c’est la lampe qui regarde Nour : le sens a changé."
+        }
+      ]
+    },
+    {
+      "id": "exercices-raconter",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-verbes-action",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes qui font avancer l’action.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le vent soufflait. Lina entra dans la grotte et poussa un cri.",
+          "expected": [4, 9],
+          "explanation": "« entra » et « poussa » sont au passé simple : l’action avance. « soufflait » est à l’imparfait : c’est le décor."
+        },
+        {
+          "id": "ex-element-perturbateur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lina se promène au pied d’une falaise. Quelle phrase peut servir d’élément perturbateur ?",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Depuis ce jour, Lina garde la carte dans sa chambre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Lina marchait tranquillement en regardant les mouettes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Tout à coup, le sol s’ouvrit sous ses pieds.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le sol qui s’ouvre change tout et lance l’aventure. « Depuis ce jour » annonce la fin du récit, et la promenade tranquille appartient au début."
+        },
+        {
+          "id": "ex-apres-les-notes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu as noté toutes tes idées au brouillon, en vrac. Que fais-tu ensuite ?",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je recopie mes notes au propre, telles quelles.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je range mes idées dans l’ordre du récit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je corrige l’orthographe de chaque note.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut d’abord savoir dans quel ordre raconter. Des notes recopiées ne font pas un récit. L’orthographe compte surtout dans le texte que tu écris ensuite."
+        },
+        {
+          "id": "ex-des-notes-au-texte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Notes du brouillon : « grotte – noir – bruit d’ailes – Lina a peur ». Quel passage développe toutes ces notes ?",
+          "competencies": ["c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il faisait noir dans la grotte. Un bruit d’ailes résonna et Lina frissonna de peur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Grotte, noir, bruit d’ailes, peur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Lina visita la grotte, puis elle rentra chez elle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce passage utilise les quatre idées dans de vraies phrases. Le deuxième recopie les notes. Le troisième oublie le noir, le bruit et la peur."
+        },
+        {
+          "id": "ex-recit-au-passe",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase au passé : le premier verbe à l’imparfait, le second au passé simple.",
+          "competencies": ["c3.ecr.produire.raconter"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Le coffre est lourd, mais Lina le soulève.",
+          "expected": ["Le coffre était lourd, mais Lina le souleva."],
+          "explanation": "« Le coffre **était** lourd » décrit : imparfait. « Lina le **souleva** » raconte une action : passé simple."
+        },
+        {
+          "id": "ex-raconter",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte au passé, en une centaine de mots, l’aventure d’un héros qui découvre un passage secret.",
+          "competencies": ["c3.ecr.produire.raconter", "c3.ecr.reviser.utiliser-brouillon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 15,
+          "steps": [
+            "Relis ton brouillon, ou note vite tes idées.",
+            "Présente ton héros, le lieu et le moment.",
+            "Fais apparaître le passage secret avec un mot comme « Soudain ».",
+            "Raconte deux obstacles, l’un après l’autre.",
+            "Termine : comment ton héros s’en sort et ce qui a changé."
+          ],
+          "checklist": [
+            "On sait qui est le héros, où il est et à quel moment.",
+            "Un événement vient tout changer.",
+            "Mon héros rencontre deux obstacles et s’en sort.",
+            "Le décor est à l’imparfait, les actions sont au passé simple.",
+            "Je ne répète pas le même nom dans deux phrases qui se suivent.",
+            "Chaque phrase commence par une majuscule et se termine par un point."
+          ],
+          "solution": "Il pleuvait depuis le matin. Dans le grenier de sa grand-mère, Sami cherchait un vieux jeu.\n\nSoudain, il s’appuya contre une armoire et le fond s’ouvrit. Un couloir sombre s’étirait devant lui. Le plafond était si bas que le garçon dut ramper. Il avança longtemps, les mains dans la poussière. Au bout, une porte lui barra la route. Elle était fermée à clé.\n\nSami chercha partout. Enfin, il souleva une pierre qui bougeait : la clé brillait dessous ! Il ouvrit et sortit au milieu des rosiers du jardin.\n\nSa grand-mère l’attendait en souriant. Désormais, ils étaient deux à connaître le secret."
+        }
+      ]
+    }
+  ]
+}

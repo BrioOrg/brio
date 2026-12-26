@@ -264,3 +264,34 @@ describe('duplicate accepted answers', () => {
     expect(doublon('a.b', 'ab')).toBe(false)
   })
 })
+
+describe('texte à écrire (ADR 0063)', () => {
+  const bloc = (champs: Record<string, unknown>) => ({
+    ...nouveauBloc('exercise', 'writing'),
+    prompt: 'Raconte.',
+    checklist: ['Un', 'Deux'],
+    solution: 'Un exemple.',
+    ...champs,
+  })
+
+  it('retire les lignes vides et les étapes absentes de ce qui est servi', () => {
+    const servi = blocServi(bloc({ checklist: [' Un ', '', 'Deux'], steps: ['', ' '] }))
+    expect(servi.checklist).toEqual(['Un', 'Deux'])
+    expect(servi).not.toHaveProperty('steps')
+    expect(blocServi(bloc({ steps: ['A', ''] })).steps).toEqual(['A'])
+  })
+
+  it.each([
+    [{ checklist: ['Un', ' '] }, 'checklist', 'Donne au moins deux points à vérifier.'],
+    [{ solution: ' ' }, 'solution', 'Écris un exemple de texte.'],
+    [{ steps: Array(9).fill('A') }, 'steps', 'Garde huit lignes au plus.'],
+  ])('signale %o', (champs, champ, message) => {
+    expect(problemesBloc(bloc(champs), 's')).toMatchObject([
+      { gravite: 'bloquant', champ, message },
+    ])
+  })
+
+  it('n’a rien à signaler quand tout est rempli', () => {
+    expect(problemesBloc(bloc({ steps: Array(8).fill('A') }), 's')).toEqual([])
+  })
+})

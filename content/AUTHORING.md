@@ -145,7 +145,7 @@ sans attestation devra alors passer la checklist ci-dessous.
    les `intitule` correspondants depuis `content/referentiel/mathematiques-college.json`.
 
 2. **Les types d'exercices disponibles** — corrigés automatiquement : `multiple-choice`,
-   `numeric`, `short-answer`, `fill-blank`, `typed-blank`, `rewrite` et `pick-words` ; auto-évalué : `paper` (deux au plus par chapitre).
+   `numeric`, `short-answer`, `fill-blank`, `typed-blank`, `rewrite` et `pick-words` ; auto-évalués : `paper` et `writing` (deux au plus par chapitre, les deux types confondus).
    `free-text` et `ordering` existent dans le schéma mais ne sont pas corrigés : ils comptent
    quand même dans le total, et empêchent de terminer le chapitre (seuil de 80 %, ADR 0022).
    - **Chaque énoncé se suffit à lui-même.** En mode interactif, un exercice a sa propre diapo :
@@ -753,6 +753,17 @@ Un bloc `sentence` nomme les groupes d'une phrase, entre crochets et dans l'ordr
   deux dans une même phrase : c'est la confusion la plus fréquente des élèves.
 - La ponctuation reste hors des crochets. Les groupes ne s'emboîtent pas.
 - `agreements` se compte à partir de 1 : ici le groupe 3 s'accorde avec le groupe 1.
+
+### Texte à écrire (ADR 0063)
+
+`exerciseType: "writing"` : l'élève écrit dans la page, se relit avec une liste, puis ouvre un exemple.
+Rien n'est corrigé ni envoyé.
+
+- `steps` (facultatif, 8 au plus) : une action par étape, dans l'ordre où l'élève écrit.
+- `checklist` (2 à 8 points) : des points que l'élève peut **vérifier en regardant son texte**
+  (« Mes verbes sont au passé »), jamais un jugement (« Mon texte est bien écrit »).
+- `solution` : un exemple du niveau d'un bon élève de la classe, qui respecte lui-même chaque point de
+  la liste. L'écrire soi-même.
 
 ### Callouts
 

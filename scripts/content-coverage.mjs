@@ -29,6 +29,8 @@ const GRADABLE = new Set([
   'typed-blank',
   'rewrite',
 ])
+/** Types the student checks alone: known, but never graded. */
+const SELF_CHECKED = new Set(['paper', 'writing'])
 /** AUTHORING.md, « Volume minimum d'exercices ». */
 const MIN_EXERCISES = 3
 const MAX_PAPER = 2
@@ -52,11 +54,11 @@ export function chapterProblems(chapter, activeCodes) {
   const exercises = exercisesOf(chapter)
   const problems = []
 
-  const dead = exercises.filter((e) => !isGradable(e) && e.exerciseType !== 'paper')
+  const dead = exercises.filter((e) => !isGradable(e) && !SELF_CHECKED.has(e.exerciseType))
   for (const e of dead) problems.push(`${e.id} : type « ${e.exerciseType} » jamais corrigé`)
 
-  const paper = exercises.filter((e) => e.exerciseType === 'paper').length
-  if (paper > MAX_PAPER) problems.push(`${paper} exercices sur feuille (${MAX_PAPER} au plus)`)
+  const paper = exercises.filter((e) => SELF_CHECKED.has(e.exerciseType)).length
+  if (paper > MAX_PAPER) problems.push(`${paper} exercices sans correction (${MAX_PAPER} au plus)`)
 
   const share = exercises.length ? exercises.filter(isGradable).length / exercises.length : 0
   if (share < COMPLETION) {

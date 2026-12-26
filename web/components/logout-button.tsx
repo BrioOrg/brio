@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { logout } from '@/lib/session'
+import { oublierTextes } from '@/lib/texte-en-cours'
 import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 
@@ -26,6 +27,7 @@ export function LogoutButton({ labelFrom = 'sm' }: { labelFrom?: 'sm' | 'lg' | '
     setSubmitting(true)
     try {
       await logout()
+      oublierTextes()
       router.push('/connexion')
       // Drop everything rendered for the previous session (XP, streak, class courses).
       router.refresh()
