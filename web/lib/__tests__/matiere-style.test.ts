@@ -1,10 +1,22 @@
 import { describe, expect, it } from 'vitest'
-import { matieresDesSources, styleMatiere } from '../matiere-style'
+import { matieresDesSources, styleMatiere, subjectCharacter, subjectOfPath } from '../matiere-style'
 
 describe('subject identity', () => {
   it('uses the same color and icon for every item in one subject', () => {
     expect(styleMatiere('mathematiques').tint).not.toBe(styleMatiere('francais').tint)
     expect(styleMatiere('mathematiques').icon).not.toBe(styleMatiere('francais').icon)
+  })
+
+  it('gives each subject its character, and the book to the others', () => {
+    expect(subjectCharacter('mathematiques')).toBe('calc')
+    expect(subjectCharacter('francais')).toBe('plume')
+    expect(subjectCharacter('anglais')).toBe('book')
+    expect(subjectCharacter()).toBe('book')
+  })
+
+  it('reads the subject of a catalogue chapter, never of a teacher course', () => {
+    expect(subjectOfPath('/6e/francais/monstres')).toBe('francais')
+    expect(subjectOfPath('/cours/1234')).toBeUndefined()
   })
 
   it('resolves both kinds of source without guessing from a title', () => {

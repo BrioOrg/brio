@@ -8,7 +8,7 @@ import { Icon } from '@/components/ui/icon'
 import { PageMain, PageTitle } from '@/components/ui/page'
 import { getCatalogue, getNiveauDeLEleve, type Catalogue } from '@/lib/api'
 import { avancement, getParcoursServeur } from '@/lib/entrainement'
-import { styleMatiere } from '@/lib/matiere-style'
+import { styleMatiere, subjectCharacter } from '@/lib/matiere-style'
 
 export const metadata: Metadata = { title: 'S’entraîner — Brio' }
 export const dynamic = 'force-dynamic'
@@ -68,7 +68,7 @@ export default async function EntrainementPage() {
                     href={`/entrainement/${propose?.niveauCode}/${code}`}
                     title={libelle}
                     tint={styleMatiere(code).tint}
-                    character={code === 'mathematiques' ? 'calc' : 'book'}
+                    character={subjectCharacter(code)}
                   >
                     Exercices du cours et exercices Brio, chapitre par chapitre
                   </Porte>

@@ -1,6 +1,6 @@
 # French on Brio: report and roadmap
 
-- **Status**: proposal, nothing built yet
+- **Status**: accepted, in progress ([epic #515](https://github.com/BrioOrg/brio/issues/515))
 - **Date**: 2026-12-26
 - **Scope**: the subject _français_ for collège, from the referential to the student screens and the
   teacher editor
@@ -239,18 +239,22 @@ Candidate texts, all by long-dead authors: Leprince de Beaumont, Perrault, Moli�
 Scapin_), Jules Verne, Marceline Desbordes-Valmore, Verlaine, the _Odyssée_ in Leconte de Lisle's
 translation. Each edition still needs a rights check.
 
-## 9. Decisions needed
+## 9. Decisions
 
-| #   | Question                                             | Recommendation                                                          |
-| --- | ---------------------------------------------------- | ----------------------------------------------------------------------- |
-| D1  | Which level first?                                   | 6e                                                                      |
-| D2  | Which character?                                     | Inkwell with a quill                                                    |
-| D3  | Which texts in the catalogue?                        | Public domain only, translation included, source recorded               |
-| D4  | May teachers paste protected texts in their courses? | **Take legal advice.** Until then, require a source and show a reminder |
-| D5  | Writing without a teacher?                           | Self-check, no grade                                                    |
-| D6  | When do students see French?                         | When 6e is complete, not after the first pilot                          |
+Taken on 2026-12-26:
 
-Only D1, D2 and D3 are needed to start. D4 is needed before 1.3 ships, D5 before 3.1.
+- **Level**: 6e first.
+- **Character**: an inkwell with a quill.
+- **Texts**: no restriction to the public domain for now. Every text still records its author, work and
+  edition, so that rights can be reviewed before Brio opens to real students.
+
+Still open:
+
+| Question                                                 | Recommendation                                 | Needed before            |
+| -------------------------------------------------------- | ---------------------------------------------- | ------------------------ |
+| Writing without a teacher                                | Self-check, no grade                           | 3.1                      |
+| When students see French                                 | When 6e is complete, not after the first pilot | 1.6 is published         |
+| Rights on protected texts, catalogue and teacher courses | Take legal advice                              | Opening to real students |
 
 ## 10. Risks and safeguards
 

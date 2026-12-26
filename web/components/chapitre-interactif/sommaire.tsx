@@ -4,6 +4,7 @@ import { formatLectureDuration } from '@/lib/lecture-duration'
 import Link from 'next/link'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
 import { Icon } from '@/components/ui/icon'
+import { subjectCharacter, subjectOfPath } from '@/lib/matiere-style'
 import { useModeChapitre } from './mode-context'
 
 const covers = new Map<string, BipCharacter>([
@@ -30,6 +31,7 @@ export function ChapterCover({
 }) {
   const ctx = useModeChapitre()
   const interactive = ctx?.mode === 'interactif'
+  const subject = subjectOfPath(ctx?.chemin)
   const parts = sections.flatMap((section) => {
     const index = ctx?.deck.findIndex((d) => 'sectionId' in d && d.sectionId === section.id) ?? -1
     return index > 0 ? [{ ...section, index }] : []
@@ -64,7 +66,12 @@ export function ChapterCover({
             )}
           </p>
         </div>
-        <BipArt name={covers.get(slug) ?? 'book'} className="w-20 shrink-0 sm:w-44" />
+        <BipArt
+          name={
+            covers.get(slug) ?? (subject === 'mathematiques' ? 'book' : subjectCharacter(subject))
+          }
+          className="w-20 shrink-0 sm:w-44"
+        />
       </div>
       {interactive && parts.length > 0 && (
         <section aria-label="Sommaire" className="mt-6">

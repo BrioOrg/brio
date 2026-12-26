@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { getParcours } from '@/lib/progression'
 import { Icon } from '@/components/ui/icon'
 import { BipArt, BipLevel } from '@/components/ui/bip'
+import { subjectCharacter } from '@/lib/matiere-style'
 import { EmptyState } from '@/components/ui/empty-state'
 
 /** A chapter as it comes from the public catalogue (no per-student state). */
@@ -117,7 +118,7 @@ export function ChapterAtlas({
             {finished ? 'Parcours terminé' : started ? 'Chapitre en cours' : 'Chapitre à découvrir'}
           </div>
           <BipArt
-            name={matiere === 'mathematiques' ? 'calc' : 'book'}
+            name={subjectCharacter(matiere)}
             className="w-24 col-start-2 row-start-2 sm:row-start-1 sm:row-span-3 sm:w-56 lg:w-80"
           />
           <div className="col-start-1 row-start-2">

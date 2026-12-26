@@ -14,6 +14,7 @@ import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { ResultSheetSurface, resultSheetText } from '@/components/ui/result-sheet'
 import { BipArt, type BipCharacter } from '@/components/ui/bip'
+import { subjectCharacter, subjectOfPath } from '@/lib/matiere-style'
 import { TicketTaxi, taxiStatement } from '@/components/chapitre-interactif/ticket-taxi'
 import { useSerie } from '@/components/entrainement/serie-context'
 import { useModeChapitre } from '@/components/chapitre-interactif/mode-context'
@@ -148,8 +149,12 @@ export function PaperExercise({ id, prompt, statement, solution }: PaperExercise
 
 const MARKERS = ['A', 'B', 'C', 'D', 'E', 'F']
 
-/** The character printed beside a statement: the one its words call for, the calculator otherwise. */
-function illustration(prompt: string): BipCharacter {
+/**
+ * The character printed beside a statement. In maths, the one its words call for, the calculator
+ * otherwise. Elsewhere, the subject's own: « il a marché » is a verb, not a tomato stall.
+ */
+function illustration(prompt: string, subject?: string): BipCharacter {
+  if (subject && subject !== 'mathematiques') return subjectCharacter(subject)
   if (/crêpe|recette|farine/i.test(prompt)) return 'pancakes'
   if (/tomate|marché/i.test(prompt)) return 'tomato'
   if (/taxi|course|vitesse|km/i.test(prompt)) return 'taxi'
@@ -427,7 +432,12 @@ export function ExerciceWidget({
             <RichTextRenderer text={prompt} />
           )}
         </p>
-        {!taxi && <BipArt name={illustration(prompt)} className="bip-enonce-art hidden" />}
+        {!taxi && (
+          <BipArt
+            name={illustration(prompt, subjectOfPath(ctx?.chemin))}
+            className="bip-enonce-art hidden"
+          />
+        )}
       </div>
       {taxi && <TicketTaxi />}
       <form id={formId} ref={formRef} onSubmit={handleSubmit} noValidate>
