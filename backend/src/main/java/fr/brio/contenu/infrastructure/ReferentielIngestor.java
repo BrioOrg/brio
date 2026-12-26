@@ -9,6 +9,7 @@ import com.networknt.schema.ValidationMessage;
 import fr.brio.contenu.domain.Competence;
 import java.io.InputStream;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
@@ -17,6 +18,8 @@ import org.slf4j.LoggerFactory;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.core.annotation.Order;
+import org.springframework.core.io.Resource;
+import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -30,7 +33,8 @@ class ReferentielIngestor implements ApplicationRunner {
 
     private static final Logger log = LoggerFactory.getLogger(ReferentielIngestor.class);
     private static final String SCHEMA_FILE = "/contenu/referentiel/competency.schema.json";
-    private static final String REFERENTIEL_FILE = "/contenu/referentiel/mathematiques-college.json";
+    /** One file per subject: a new subject is a new file, no code. */
+    private static final String REFERENTIEL_FILES = "classpath:/contenu/referentiel/*-college.json";
 
     private final CompetenceRepository competenceRepository;
     private final ObjectMapper objectMapper;
@@ -43,7 +47,22 @@ class ReferentielIngestor implements ApplicationRunner {
     @Override
     @Transactional
     public void run(ApplicationArguments args) throws Exception {
-        JsonNode referentiel = readClasspathJson(REFERENTIEL_FILE);
+        Resource[] files = new PathMatchingResourcePatternResolver().getResources(REFERENTIEL_FILES);
+        if (files.length == 0) {
+            throw new IllegalStateException(REFERENTIEL_FILES + " not found on classpath — "
+                    + "the Maven build copies them from content/referentiel/");
+        }
+        Set<String> seen = new HashSet<>();
+        for (Resource file : files) {
+            ingest(file, seen);
+        }
+    }
+
+    private void ingest(Resource file, Set<String> seen) throws Exception {
+        JsonNode referentiel;
+        try (InputStream is = file.getInputStream()) {
+            referentiel = objectMapper.readTree(is);
+        }
         validateAgainstSchema(referentiel);
 
         int created = 0;
@@ -51,6 +70,10 @@ class ReferentielIngestor implements ApplicationRunner {
         List<Competence> toSave = new ArrayList<>();
         for (JsonNode entry : referentiel.get("competences")) {
             String code = entry.get("code").asText();
+            if (!seen.add(code)) {
+                throw new IllegalStateException(
+                        "Duplicate competency code " + code + " in " + file.getFilename());
+            }
             String intitule = entry.get("intitule").asText();
             int cycle = entry.get("cycle").asInt();
             String domaine = entry.get("domaine").asText();
@@ -78,17 +101,8 @@ class ReferentielIngestor implements ApplicationRunner {
             toSave.add(competence);
         }
         competenceRepository.saveAll(toSave);
-        log.info("Competency referential ingested: {} created, {} updated", created, updated);
-    }
-
-    private JsonNode readClasspathJson(String path) throws Exception {
-        try (InputStream is = getClass().getResourceAsStream(path)) {
-            if (is == null) {
-                throw new IllegalStateException(path + " not found on classpath — "
-                        + "the Maven build copies it from content/referentiel/ and docs/schema/");
-            }
-            return objectMapper.readTree(is);
-        }
+        log.info("Competency referential {} ingested: {} created, {} updated",
+                file.getFilename(), created, updated);
     }
 
     private void validateAgainstSchema(JsonNode referentiel) throws Exception {

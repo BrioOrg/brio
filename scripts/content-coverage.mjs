@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * How far the maths chapters cover the official programme, and what a finished chapter must
+ * How far a subject's chapters cover the official programme, and what a finished chapter must
  * still fix. Complements check-content (is a file valid?) and check-competencies (do the codes
  * exist?): this one asks whether the catalogue teaches everything, with enough graded practice.
  *
@@ -10,6 +10,8 @@
  *   node scripts/content-coverage.mjs --chapitre <slug>   one chapter; exit 1 on a problem
  *   node scripts/content-coverage.mjs --aveugle <slug>    its exercises as a student receives them,
  *                                                     to solve again without seeing the answers
+ *
+ * Maths by default; add `--matiere francais` for another subject.
  *
  * Zero dependencies.
  */
@@ -109,13 +111,26 @@ export function blind(exercise) {
 function main(args) {
   const root = new URL('../content/', import.meta.url)
   const read = (path) => JSON.parse(readFileSync(new URL(path, root), 'utf8'))
+  const usage = (message) => {
+    console.error(`✗ ${message}`)
+    return 2
+  }
+  let subject = 'mathematiques'
+  const subjectAt = args.indexOf('--matiere')
+  if (subjectAt !== -1) {
+    subject = args[subjectAt + 1]
+    args = args.toSpliced(subjectAt, 2)
+  }
+  if (!subject || !existsSync(new URL(`referentiel/${subject}-college.json`, root))) {
+    return usage(`Matière inconnue : ${subject}`)
+  }
   const active = new Map(
-    read('referentiel/mathematiques-college.json')
+    read(`referentiel/${subject}-college.json`)
       .competences.filter((c) => !c.deprecatedSince)
       .map((c) => [c.code, c]),
   )
   const chaptersOf = (level) => {
-    const dir = `chapitres/${level}/mathematiques/`
+    const dir = `chapitres/${level}/${subject}/`
     if (!existsSync(new URL(dir, root))) return []
     return readdirSync(new URL(dir, root))
       .filter((f) => f.endsWith('.json') && f !== '_index.json')
@@ -123,10 +138,6 @@ function main(args) {
   }
   const codesOf = (level) =>
     [...active.values()].filter((c) => c.niveaux.includes(level)).map((c) => c.code)
-  const usage = (message) => {
-    console.error(`✗ ${message}`)
-    return 2
-  }
 
   for (const flag of ['--chapitre', '--aveugle']) {
     const at = args.indexOf(flag)

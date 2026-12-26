@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "matiere": "francais",
+  "competences": [
+    {
+      "code": "c3.lec.comprendre.degager-sens-global",
+      "intitule": "Dégager le sens global d'un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.rattacher-genre",
+      "intitule": "Dégager les principales caractéristiques d'un texte et le rattacher à un genre",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.reperer-explicite",
+      "intitule": "Repérer les informations explicites d'un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.inferer-implicite",
+      "intitule": "Trouver une information implicite en faisant une inférence",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.reperer-liens-logiques",
+      "intitule": "Repérer les liens logiques dans un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.suivre-reprises",
+      "intitule": "Repérer les reprises nominales dans un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.comprendre.justifier-reponse",
+      "intitule": "Justifier une réponse ou une interprétation en s'appuyant sur le texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.documents.identifier-source",
+      "intitule": "Identifier la nature et la source d'un document",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.documents.comparer",
+      "intitule": "Comparer des documents de genres différents",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.documents.relier-informations",
+      "intitule": "Mettre en relation les informations d'un document composite",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.documents.interpreter-image",
+      "intitule": "S'appuyer sur les éléments essentiels d'une image fixe et les interpréter",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.lec.oeuvre.relier-references",
+      "intitule": "Mettre en relation un texte lu avec d'autres références",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Lecture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.origines.comparer-recits",
+      "intitule": "Découvrir et comparer des récits des origines",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.origines.interpreter-symboles",
+      "intitule": "Comprendre les symboles et les métaphores d'un récit des origines",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.poesie.reconnaitre-formes",
+      "intitule": "Reconnaître les aspects formels d'un poème : vers, rimes",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.poesie.apprecier-images",
+      "intitule": "Apprécier les images d'un poème et leur pouvoir d'évocation",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.theatre.comprendre-ruse",
+      "intitule": "Comprendre le ressort dramatique et comique de la ruse au théâtre",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.aventure.analyser-elan",
+      "intitule": "Comprendre ce qui fait l'élan d'un récit d'aventure",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.monstres.caracteriser",
+      "intitule": "Identifier les principales caractéristiques d'une figure de monstre",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.monstres.percevoir-humanite",
+      "intitule": "Découvrir la part d'humanité d'un personnage monstrueux",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.cul.monstres.degager-visee",
+      "intitule": "Dégager la visée éducative d'un conte ou d'un récit",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Culture littéraire et artistique, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.produire.raconter",
+      "intitule": "Produire un écrit narratif",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.produire.donner-avis",
+      "intitule": "Donner un avis personnel en le justifiant",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.produire.resumer",
+      "intitule": "Écrire pour résumer ou synthétiser",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.reviser.utiliser-brouillon",
+      "intitule": "Utiliser le brouillon pour préparer son texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.reviser.assurer-coherence",
+      "intitule": "Veiller à la cohérence d'un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.ecr.reviser.appliquer-normes",
+      "intitule": "Prendre en compte les normes de l'écrit pour réviser un texte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Écriture, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.comprendre.elucider-mot",
+      "intitule": "Choisir une stratégie pour comprendre un mot inconnu",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.relations.decomposer-mot",
+      "intitule": "Composer et décomposer des mots pour les analyser et en créer de nouveaux",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.relations.distinguer-formation",
+      "intitule": "Différencier les mots simples, dérivés et composés",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.relations.trouver-synonymes-antonymes",
+      "intitule": "Donner des synonymes et des antonymes de la même classe grammaticale",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.relations.decouvrir-etymologie",
+      "intitule": "Se sensibiliser à l'étymologie et à l'évolution du sens des mots",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.employer.respecter-registre",
+      "intitule": "Employer un vocabulaire précis en respectant le registre de langue",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.employer.utiliser-polysemie",
+      "intitule": "Utiliser à bon escient les mots polysémiques",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.voc.orthographe.ecrire-mots-frequents",
+      "intitule": "Écrire correctement les mots fréquents",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Vocabulaire, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase.identifier-constituants",
+      "intitule": "Identifier tous les constituants syntaxiques de la phrase simple",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase.distinguer-attribut-cod",
+      "intitule": "Distinguer l'attribut du sujet et le complément d'objet direct",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase.manipuler-constituants",
+      "intitule": "Utiliser les manipulations syntaxiques pour reconnaître les constituants d'une phrase",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.classes.reconnaitre-variables",
+      "intitule": "Identifier les classes de mots subissant des variations",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.classes.identifier-pronoms",
+      "intitule": "Identifier les pronoms personnels et préciser leur fonction",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.classes.trouver-antecedent",
+      "intitule": "Mettre en relation un pronom personnel avec son antécédent",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.classes.identifier-groupe-nominal",
+      "intitule": "Identifier le groupe nominal, quelle que soit sa fonction dans la phrase",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.groupe-nominal.distinguer-expansions",
+      "intitule": "Différencier l'épithète et le complément du nom",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase-complexe.reconnaitre-proposition",
+      "intitule": "Comprendre la notion de proposition",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase-complexe.distinguer-simple-complexe",
+      "intitule": "Distinguer phrase simple et phrase complexe",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase-complexe.reconnaitre-articulations",
+      "intitule": "Reconnaître la juxtaposition, la coordination et la subordination",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.phrase-complexe.distinguer-conjonctions",
+      "intitule": "Distinguer conjonction de coordination et conjonction de subordination",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.accords.accorder-groupe-nominal",
+      "intitule": "Maîtriser la chaîne d'accords dans le groupe nominal",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.accords.accorder-sujet-verbe",
+      "intitule": "Identifier le groupe sujet et accorder le verbe",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.accords.accorder-participe-etre",
+      "intitule": "Accorder le participe passé employé avec l'auxiliaire être",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.accords.accorder-participe-avoir",
+      "intitule": "Accorder le participe passé avec un pronom personnel COD placé avant l'auxiliaire avoir",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.reconnaitre-marques",
+      "intitule": "Connaître les marques des temps étudiés au CM1 et au CM2",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.conjuguer-imperatif",
+      "intitule": "Conjuguer les verbes au programme à l'impératif présent",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.conjuguer-conditionnel",
+      "intitule": "Conjuguer les verbes au programme au conditionnel présent",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.former-temps-composes",
+      "intitule": "Conjuguer au passé composé et au plus-que-parfait",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.varier-radical",
+      "intitule": "Maîtriser les variations du radical de certains verbes du premier groupe",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    },
+    {
+      "code": "c3.gra.conjugaison.reconnaitre-valeurs",
+      "intitule": "Identifier quelques valeurs des temps du discours et du récit",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BO n°16 du 17 avril 2025, programme de français du cycle 3, Grammaire et orthographe grammaticale, Sixième",
+      "programme": "cycle3-2025"
+    }
+  ]
+}

@@ -37,6 +37,11 @@ class CompetenceIntegrationTest {
                 "SELECT intitule FROM contenu.competences WHERE code = ?",
                 String.class, "c4.geo.pythagore.calculer");
         assertThat(intitule).contains("Pythagore");
+
+        String francais = jdbcTemplate.queryForObject(
+                "SELECT domaine FROM contenu.competences WHERE code = ?",
+                String.class, "c3.gra.phrase.distinguer-attribut-cod");
+        assertThat(francais).isEqualTo("grammaire-et-orthographe");
     }
 
     @Test
