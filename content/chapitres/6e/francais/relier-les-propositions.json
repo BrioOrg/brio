@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "relier-les-propositions",
+  "title": "Juxtaposer, coordonner, subordonner",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître trois façons de relier des propositions ;",
+            "distinguer une conjonction de coordination et une conjonction de subordination ;",
+            "choisir le mot de liaison qui a le bon sens."
+          ]
+        },
+        {
+          "id": "rappel-propositions",
+          "type": "prose",
+          "text": "Une phrase **complexe** contient au moins deux propositions, une pour chaque verbe conjugué : « [Le four **chauffe**] et [la pâte **repose**]. »"
+        },
+        {
+          "id": "ex-rappel-verbes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux verbes conjugués.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Noé casse les œufs et Zoé pèse la farine.",
+          "expected": [1, 6],
+          "explanation": "Au passé, on dirait « Noé **cassait** les œufs et Zoé **pesait** la farine » : deux propositions."
+        },
+        {
+          "id": "ex-rappel-complexe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est complexe ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le gâteau cuit pendant une demi-heure dans le four.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Zoé beurre le moule avec un pinceau.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le chocolat fond et Noé remue.",
+              "correct": true
+            }
+          ],
+          "explanation": "« fond » et « remue » sont deux verbes conjugués. Les autres phrases n’en ont qu’un."
+        }
+      ]
+    },
+    {
+      "id": "trois-liens",
+      "title": "Trois façons de relier",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Ces trois phrases disent presque la même chose. Qu’est-ce qui relie les deux propositions dans chacune ?"
+        },
+        {
+          "id": "table-observer",
+          "type": "table",
+          "headers": ["La phrase", "Ce qui relie"],
+          "rows": [
+            ["Le minuteur sonne, Noé ouvre le four.", "Une virgule"],
+            ["Le minuteur sonne **et** Noé ouvre le four.", "*et*"],
+            ["**Quand** le minuteur sonne, Noé ouvre le four.", "*quand*"]
+          ]
+        },
+        {
+          "id": "def-juxtaposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Juxtaposition",
+          "text": "Les propositions sont **posées côte à côte**, séparées par une virgule, un point-virgule ou deux-points. Aucun mot ne les relie."
+        },
+        {
+          "id": "def-coordination",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Coordination",
+          "text": "Les propositions sont reliées par une **conjonction de coordination**, comme *et* ou *mais*. Chacune pourrait former une phrase seule."
+        },
+        {
+          "id": "def-subordination",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Subordination",
+          "text": "Une proposition **dépend** de l’autre. Elle commence par un mot comme *quand* ou *parce que* et ne peut pas rester seule : on n’écrit pas « Quand le minuteur sonne. »"
+        },
+        {
+          "id": "ex-lien-virgule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Zoé goûte la crème, elle ajoute du sucre. » Comment les propositions sont-elles reliées ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Par juxtaposition",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Par coordination",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Par subordination",
+              "correct": false
+            }
+          ],
+          "explanation": "Seule une virgule les sépare : aucun mot ne les relie."
+        },
+        {
+          "id": "ex-nommer-liens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme le lien entre les propositions.",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« La pâte colle, mais Noé insiste. » : {}. « Comme la pâte colle, Noé ajoute de la farine. » : {}.",
+          "bank": ["juxtaposition", "subordination", "coordination"],
+          "expected": ["coordination", "subordination"],
+          "explanation": "*mais* est une conjonction de coordination. « Comme la pâte colle » dépend de l’autre proposition : on ne peut pas l’écrire seule."
+        },
+        {
+          "id": "tip-seule",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test de la phrase seule",
+          "text": "Sépare les propositions et lis-les une par une. Si l’une d’elles semble **attendre une suite**, c’est une subordonnée."
+        },
+        {
+          "id": "ex-test-seule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle proposition ne peut pas former une phrase seule ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le gâteau refroidit",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les invités arrivent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que les invités arrivent",
+              "correct": true
+            }
+          ],
+          "explanation": "« Parce que les invités arrivent. » : on attend la suite. Cette proposition est subordonnée. Les deux autres se suffisent à elles-mêmes."
+        }
+      ]
+    },
+    {
+      "id": "deux-conjonctions",
+      "title": "Deux familles de conjonctions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "table-conjonctions",
+          "type": "table",
+          "headers": ["Coordination", "Subordination"],
+          "rows": [
+            [
+              "*mais, ou, et, donc, or, ni, car*",
+              "*quand, lorsque, comme, si, que, parce que, puisque, pour que…*"
+            ],
+            [
+              "Sept mots, à connaître par cœur",
+              "Une longue liste, avec beaucoup de mots terminés par *que*"
+            ],
+            ["Reste **entre** les deux propositions", "Peut se trouver au **début** de la phrase"]
+          ]
+        },
+        {
+          "id": "tip-deplacer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test du déplacement",
+          "text": "Une proposition qui commence par *quand* ou *parce que* se déplace avec sa conjonction : « Noé rit **parce que la crème déborde** » → « **Parce que la crème déborde**, Noé rit ». Avec *car*, c’est impossible."
+        },
+        {
+          "id": "ex-trouver-coordination",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche la conjonction de coordination.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le four est chaud donc Zoé enfile des gants.",
+          "expected": [4],
+          "explanation": "*donc* fait partie des sept conjonctions de coordination. Il annonce une conséquence."
+        },
+        {
+          "id": "ex-trouver-subordination",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche la conjonction de subordination.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Noé attend lorsque le caramel durcit.",
+          "expected": [2],
+          "explanation": "« **Lorsque** le caramel durcit, Noé attend » : la proposition se déplace avec sa conjonction."
+        },
+        {
+          "id": "piege-car",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*car* et *parce que*",
+          "text": "Ils ont presque le même sens, mais pas la même classe. *car* est une conjonction de **coordination**, *parce que* une conjonction de **subordination**. Essaie de les mettre au début de la phrase : seul *parce que* convient."
+        },
+        {
+          "id": "ex-car",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est reliée par une conjonction de **subordination** ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Zoé souffle car la soupe brûle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Zoé souffle parce que la soupe brûle.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La soupe brûle, donc Zoé souffle.",
+              "correct": false
+            }
+          ],
+          "explanation": "*parce que* est une conjonction de subordination. *car* et *donc* sont des conjonctions de coordination."
+        },
+        {
+          "id": "piege-et",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*et* ne relie pas toujours des propositions",
+          "text": "« Noé prépare une tarte **et** un sirop. » Ici, *et* relie deux groupes nominaux. Il y a un seul verbe conjugué : la phrase est simple."
+        },
+        {
+          "id": "ex-et",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « et » relie-t-il deux propositions ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Zoé lave les pommes et les poires.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La tarte est belle et dorée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Zoé lave les pommes et Noé les coupe.",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux verbes conjugués : « lave » et « coupe ». Dans les autres phrases, *et* relie deux groupes nominaux, puis deux adjectifs."
+        }
+      ]
+    },
+    {
+      "id": "choisir-le-lien",
+      "title": "Choisir le bon lien",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "intro-sens",
+          "type": "prose",
+          "text": "Le mot de liaison donne un **sens** : le temps, la cause, la conséquence, l’opposition. Change le mot, et l’histoire change."
+        },
+        {
+          "id": "table-sens",
+          "type": "table",
+          "headers": ["Sens", "Mots", "Exemple"],
+          "rows": [
+            ["Addition", "et", "Noé mélange **et** Zoé verse."],
+            ["Opposition", "mais", "La tarte est cuite, **mais** elle est pâle."],
+            ["Cause", "car, parce que", "Zoé rit **parce que** Noé a de la farine sur le nez."],
+            ["Conséquence", "donc", "Le sel manque, **donc** Noé sort."],
+            ["Temps", "quand, lorsque", "**Quand** l’eau bout, Zoé baisse le feu."],
+            ["Condition", "si", "**Si** la crème est froide, elle monte mieux."]
+          ]
+        },
+        {
+          "id": "ex-choisir",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le mot qui a le bon sens.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le gâteau est tombé, {} il reste délicieux. Noé recommence {} il a oublié la levure.",
+          "bank": ["donc", "mais", "car", "ou"],
+          "expected": ["mais", "car"],
+          "explanation": "Un gâteau tombé **mais** délicieux : c’est une opposition. L’oubli de la levure est la **cause** du nouvel essai."
+        },
+        {
+          "id": "ex-coordonner",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie les deux phrases avec « donc ».",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le lait a tourné. Zoé change de recette.",
+          "expected": [
+            "Le lait a tourné, donc Zoé change de recette.",
+            "Le lait a tourné donc Zoé change de recette."
+          ],
+          "explanation": "« Le lait a tourné, **donc** Zoé change de recette. » Les propositions sont coordonnées, et la seconde est la conséquence de la première."
+        }
+      ]
+    },
+    {
+      "id": "exercices-liens",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-quel-lien",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si la pâte repose, elle devient plus souple. » Comment les propositions sont-elles reliées ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Par juxtaposition, à cause de la virgule.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Par subordination, avec « si ».",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Par coordination, avec « plus ».",
+              "correct": false
+            }
+          ],
+          "explanation": "« Si la pâte repose » ne peut pas rester seule : elle est subordonnée. La virgule est là parce que la subordonnée est placée au début."
+        },
+        {
+          "id": "ex-classer-conjonctions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Coordination ou subordination ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« puisque » : {}. « or » : {}.",
+          "bank": ["coordination", "subordination", "juxtaposition"],
+          "expected": ["subordination", "coordination"],
+          "explanation": "*or* fait partie des sept conjonctions de coordination. *puisque*, comme *lorsque*, est une conjonction de subordination : « **Puisque** tu as faim, goûte. »"
+        },
+        {
+          "id": "ex-juxtaposer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase les propositions sont-elles juxtaposées ?",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le couteau glisse et la pomme roule.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La pomme roule parce que le couteau glisse.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le couteau glisse, la pomme roule.",
+              "correct": true
+            }
+          ],
+          "explanation": "Seule une virgule sépare les propositions. *et* les coordonne ; *parce que* introduit une subordonnée."
+        },
+        {
+          "id": "ex-deux-conjonctions",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux conjonctions qui relient des propositions.",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Quand Zoé goûte la soupe, elle grimace mais Noé la trouve parfaite.",
+          "expected": [0, 7],
+          "explanation": "*Quand* est une conjonction de subordination, *mais* une conjonction de coordination. La phrase a trois verbes conjugués : « goûte », « grimace », « trouve »."
+        },
+        {
+          "id": "ex-transformer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Noé met un tablier **car** la sauce éclabousse. » Quelle phrase garde le même sens avec une subordination ?",
+          "competencies": ["c3.gra.phrase-complexe.distinguer-conjonctions"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Noé met un tablier, donc la sauce éclabousse.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Noé met un tablier quand la sauce est froide.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Noé met un tablier parce que la sauce éclabousse.",
+              "correct": true
+            }
+          ],
+          "explanation": "*parce que* exprime la cause, comme *car*, mais c’est une conjonction de subordination. *donc* est une coordination et renverse le sens."
+        },
+        {
+          "id": "ex-deplacer",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase en plaçant la proposition subordonnée au début.",
+          "competencies": ["c3.gra.phrase-complexe.reconnaitre-articulations"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Les invités applaudissent quand le gâteau arrive.",
+          "expected": [
+            "Quand le gâteau arrive, les invités applaudissent.",
+            "Quand le gâteau arrive les invités applaudissent."
+          ],
+          "explanation": "« **Quand le gâteau arrive**, les invités applaudissent. » La subordonnée se déplace avec sa conjonction, et une virgule la sépare du reste."
+        }
+      ]
+    }
+  ]
+}
