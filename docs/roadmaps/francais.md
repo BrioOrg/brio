@@ -153,6 +153,10 @@ A theatre mask or a magnifying glass could follow, only if a screen needs one.
 
 Each line is one issue and one pull request, unless marked otherwise. Size: S, M or L.
 
+**Progress (2026-12-26).** Phase 0 and lots 1.1 to 1.4 are built. The pilot chapter (1.6) is written, in
+draft, and awaits a teacher's review. Lot 1.5 is partial: the leak filter covers typed and tile answers;
+picked words and the French evaluation set remain, the latter needing an API key to run.
+
 ### Phase 0 — Foundations
 
 | Lot | Content                                                                                                      | Size | Needs                        |
