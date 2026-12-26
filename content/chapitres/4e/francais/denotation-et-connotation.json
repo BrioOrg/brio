@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "id": "denotation-et-connotation",
+  "title": "Ce que les mots disent et suggèrent",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le sens d’un mot dans son contexte ;",
+            "distinguer ce qu’un mot désigne et ce qu’il évoque ;",
+            "comprendre des locutions et des choix de traduction."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un mot **polysémique** a plusieurs sens liés entre eux. Des **homonymes** se prononcent de la même façon, mais n’ont rien à voir : *mer, mère, maire*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « la tête du clou », le mot *tête* désigne…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le visage",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la partie du haut",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le chef",
+              "correct": false
+            }
+          ],
+          "explanation": "Le contexte choisit parmi les sens du mot."
+        }
+      ]
+    },
+    {
+      "id": "contexte",
+      "title": "Le contexte décide",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-relations",
+          "type": "table",
+          "headers": ["Relation", "Définition", "Exemple"],
+          "rows": [
+            ["synonymes", "sens proches", "bruit / vacarme"],
+            ["antonymes", "sens contraires", "avare / généreux"],
+            ["homonymes", "même son, sens sans rapport", "le **sceau**, le **seau**, le **saut**"],
+            ["polysémie", "un mot, plusieurs sens liés", "une **feuille** d’arbre, de papier"]
+          ]
+        },
+        {
+          "id": "tip-remplacer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Essaie un synonyme",
+          "text": "Pour cerner un sens, remplace le mot dans **cette** phrase : « un air **grave** » → *sérieux* ; « une voix **grave** » → *basse* ; « un accident **grave** » → *sérieux par ses conséquences*."
+        },
+        {
+          "id": "ex-grave",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle chantait d’une voix grave. » Quel est l’antonyme de *grave* ici ?",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "aigüe",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "légère",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "joyeuse",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour une voix, *grave* s’oppose à *aigu*. L’antonyme dépend du contexte."
+        },
+        {
+          "id": "ex-monter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase *monter* veut-il dire « assembler » ?",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle monte un escalier.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle monte à cheval.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle monte une étagère.",
+              "correct": true
+            }
+          ],
+          "explanation": "Même verbe, trois sens : assembler, gravir, chevaucher."
+        },
+        {
+          "id": "ex-homonymes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel couple est formé d’homonymes ?",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un comte, un conte",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un comte, un duc",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un conte, un récit",
+              "correct": false
+            }
+          ],
+          "explanation": "Même prononciation, aucun lien de sens."
+        }
+      ]
+    },
+    {
+      "id": "connotation",
+      "title": "Désigner et évoquer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "*Un vieil homme*, *un vieillard*, *un ancien* : les trois mots désignent à peu près la même personne. Mais *vieillard* évoque la faiblesse, *ancien* le respect."
+        },
+        {
+          "id": "def-denotation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Dénotation",
+          "text": "C’est le sens **objectif** du mot, celui du dictionnaire : *le renard* est un mammifère carnivore à queue touffue."
+        },
+        {
+          "id": "def-connotation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Connotation",
+          "text": "C’est tout ce que le mot **évoque en plus** : *renard* fait penser à la ruse. Elle peut être **valorisante** (méliorative) ou **dévalorisante** (péjorative)."
+        },
+        {
+          "id": "piege-culture",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La connotation dépend de la culture",
+          "text": "Le blanc évoque souvent le mariage en France, et le deuil dans certaines régions d’Asie. Une connotation se partage dans un groupe, elle n’est pas universelle."
+        },
+        {
+          "id": "ex-pejoratif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est péjoratif ?",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une maison",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une demeure",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une bicoque",
+              "correct": true
+            }
+          ],
+          "explanation": "*bicoque* évoque une maison petite et mal construite ; *demeure*, une belle maison."
+        },
+        {
+          "id": "ex-nuit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La nuit étendait sur la ville ses ailes de corbeau. » Que suggère le mot *corbeau* ici ?",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la légèreté",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une menace, un mauvais présage",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la joie du matin",
+              "correct": false
+            }
+          ],
+          "explanation": "Il dénote un oiseau noir. Il connote le malheur, dans la littérature occidentale."
+        },
+        {
+          "id": "ex-nuancer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Choisis le mot qui convient à chaque jugement.",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Compliment : « Elle est {}, elle ne gaspille rien. »\nReproche : « Elle est {}, elle ne donne jamais rien. »",
+          "bank": ["avare", "économe", "riche"],
+          "expected": ["économe", "avare"],
+          "explanation": "Deux mots proches par la dénotation, opposés par la connotation."
+        }
+      ]
+    },
+    {
+      "id": "glissements",
+      "title": "Sens figuré et locutions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-figure",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le glissement de sens",
+          "text": "Un mot passe du **sens propre** au **sens figuré** par ressemblance (une **métaphore** : *un torrent d’injures*) ou par voisinage (une **métonymie** : *boire un verre*, c’est-à-dire son contenu)."
+        },
+        {
+          "id": "def-locution",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La locution",
+          "text": "C’est un groupe de mots **figé** qui a un sens d’ensemble : *avoir le cœur sur la main* = être généreux. On ne peut pas changer un mot : *avoir le cœur sur la paume* ne veut rien dire."
+        },
+        {
+          "id": "ex-metonymie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Toute la salle applaudit. » Que désigne *la salle* ?",
+          "competencies": ["c4.voc.relations.consolider-sens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les murs",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la scène",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "les spectateurs",
+              "correct": true
+            }
+          ],
+          "explanation": "Le contenant pour le contenu : c’est une **métonymie**."
+        },
+        {
+          "id": "ex-locution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a pris ses jambes à son cou. » Que veut dire la locution ?",
+          "competencies": ["c4.voc.relations.consolider-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il s’est blessé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il s’est enfui.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il a fait de la gymnastique.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sens ne s’obtient pas mot à mot."
+        },
+        {
+          "id": "ex-glissement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Un bras de mer* : pourquoi emploie-t-on *bras* ?",
+          "competencies": ["c4.voc.relations.consolider-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "par ressemblance de forme",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "par erreur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que des hommes l’ont creusé",
+              "correct": false
+            }
+          ],
+          "explanation": "Une étendue d’eau longue et étroite ressemble à un bras : c’est une métaphore entrée dans la langue."
+        }
+      ]
+    },
+    {
+      "id": "traduire",
+      "title": "Traduire, c’est choisir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-traduire",
+          "type": "prose",
+          "text": "Une locution se traduit rarement mot à mot. L’anglais dit *It’s raining cats and dogs* : « Il pleut des chats et des chiens ». Mot à mot, un lecteur français ne comprendrait pas : il faut chercher une locution qui existe chez nous."
+        },
+        {
+          "id": "table-versions",
+          "type": "table",
+          "headers": ["Version", "La même phrase d’un conte"],
+          "rows": [
+            ["A", "La maison était petite et vieille."],
+            ["B", "La masure tenait debout par miracle."],
+            ["C", "La maisonnette avait l’âge des chênes."]
+          ]
+        },
+        {
+          "id": "ex-version-peur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces trois traductions rend la maison **misérable** ?",
+          "competencies": ["c4.voc.employer.explorer-traductions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la version A",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la version B",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la version C",
+              "correct": false
+            }
+          ],
+          "explanation": "*masure* est péjoratif et « par miracle » insiste. *maisonnette* est affectueux, la version A est neutre."
+        },
+        {
+          "id": "ex-mot-a-mot",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment traduire *It’s raining cats and dogs* dans un roman ?",
+          "competencies": ["c4.voc.employer.explorer-traductions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Il pleuvait des cordes. »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« Il pleuvait des chats et des chiens. »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Il aimait les chats et les chiens. »",
+              "correct": false
+            }
+          ],
+          "explanation": "On cherche une locution de même sens et de même registre."
+        },
+        {
+          "id": "ex-adaptation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On adapte un conte ancien pour des enfants de cinq ans. « Il ouït un gémissement » (*ouïr* : entendre) devient…",
+          "competencies": ["c4.voc.employer.explorer-traductions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Il ouït un gémissement plaintif. »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« Il dit oui en gémissant. »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Il entendit quelqu’un pleurer. »",
+              "correct": true
+            }
+          ],
+          "explanation": "Adapter, c’est changer les mots en gardant l’action. Le mot ancien disparait, le sens reste."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-connotation-or",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il avait un cœur d’or. » Qu’évoque *or* ?",
+          "competencies": [
+            "c4.voc.relations.consolider-sens",
+            "c4.voc.employer.analyser-sens-contexte"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une grande valeur, la bonté",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "la froideur du métal",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la richesse en argent",
+              "correct": false
+            }
+          ],
+          "explanation": "Locution : être généreux."
+        },
+        {
+          "id": "ex-synonyme",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel nom de cette phrase est un synonyme péjoratif de *voiture* ? « Son tacot toussait dans la côte. »",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["tacot", "un tacot", "le tacot", "son tacot"],
+          "explanation": "*tacot* désigne une vieille voiture en mauvais état."
+        },
+        {
+          "id": "ex-locution-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase emploie *perdre le fil* au sens figuré ?",
+          "competencies": ["c4.voc.relations.consolider-sens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La couturière a perdu le fil bleu.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le pêcheur a perdu son fil et l’hameçon.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’orateur a perdu le fil de son discours.",
+              "correct": true
+            }
+          ],
+          "explanation": "Au figuré : ne plus savoir où l’on en est."
+        },
+        {
+          "id": "ex-traducteurs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux traducteurs proposent « Elle ricana » et « Elle rit doucement ». Que change ce choix ?",
+          "competencies": [
+            "c4.voc.employer.explorer-traductions",
+            "c4.voc.employer.analyser-sens-contexte"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’époque du récit",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le caractère du personnage",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le lieu de la scène",
+              "correct": false
+            }
+          ],
+          "explanation": "*ricaner* connote la moquerie. Le traducteur interprète."
+        },
+        {
+          "id": "ex-deux-portraits",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris deux fois la même maison, sans changer un seul fait. La première fois, elle est accueillante ; la seconde, inquiétante. Souligne les mots dont la connotation change.",
+          "competencies": ["c4.voc.employer.analyser-sens-contexte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : La maisonnette **se blottit** au bout du chemin, sous un **manteau** de lierre ; une lampe **veille** à la fenêtre. / La bicoque **se terre** au bout du chemin, **étouffée** de lierre ; une lampe **épie** à la fenêtre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "id": "formation-et-evolution-des-mots",
+  "title": "Formation et évolution des mots",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "démonter un mot pour comprendre comment il est fait ;",
+            "analyser un mot composé ;",
+            "voir comment un sens ou une orthographe change avec le temps ;",
+            "t’appuyer sur la famille d’un mot pour l’écrire."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un **préfixe** se place devant le radical, un **suffixe** derrière : **in**-*cass*-**able**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le préfixe de *surcharger* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "-er",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "charg-",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "sur-",
+              "correct": true
+            }
+          ],
+          "explanation": "*sur-* ajoute l’idée d’excès."
+        }
+      ]
+    },
+    {
+      "id": "affixes",
+      "title": "Des affixes et leur raison d’être",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-affixes",
+          "type": "table",
+          "headers": ["Affixe", "Sens", "Exemples"],
+          "rows": [
+            ["in-, im-, il-, ir-", "contraire", "injuste, impossible, illisible, irréel"],
+            ["dé-, dés-", "action inverse", "défaire, désobéir"],
+            ["re-, ré-", "à nouveau, en retour", "relire, réagir"],
+            ["-eur, -euse", "celui, celle qui fait", "danseur, danseuse"],
+            ["-ité, -esse", "qualité", "rapidité, justesse"],
+            ["-âtre", "proche de, péjoratif", "verdâtre"],
+            ["-ment", "action (nom) ou manière (adverbe)", "un lancement ; vivement"]
+          ]
+        },
+        {
+          "id": "def-classe",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le suffixe change souvent la classe",
+          "text": "*nation* (nom) → *national* (adjectif) → *nationaliser* (verbe) → *nationalisation* (nom). Le préfixe, lui, change le sens, presque jamais la classe."
+        },
+        {
+          "id": "ex-justifier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi *bleuâtre* est-il moins flatteur que *bleuté* ?",
+          "competencies": ["c4.voc.formation.justifier-affixes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le suffixe *-âtre* marque un excès.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le suffixe *-âtre* est souvent péjoratif.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le radical n’est pas le même.",
+              "correct": false
+            }
+          ],
+          "explanation": "*bleuâtre* : d’un bleu peu net, peu agréable."
+        },
+        {
+          "id": "ex-contraire",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Forme le contraire avec *in-, im-, il-* ou *ir-*.",
+          "competencies": ["c4.voc.formation.justifier-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "patient → {} ; lisible → {} ; régulier → {}",
+          "bank": ["irrégulier", "impatient", "illisible", "inlisible"],
+          "expected": ["impatient", "illisible", "irrégulier"],
+          "explanation": "*im-* devant *m, b, p* ; *il-* devant *l* ; *ir-* devant *r*."
+        },
+        {
+          "id": "ex-ment",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot *-ment* forme-t-il un **adverbe** ?",
+          "competencies": ["c4.voc.formation.justifier-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "changement",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aboiement",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "doucement",
+              "correct": true
+            }
+          ],
+          "explanation": "*doucement* = d’une manière douce. Les deux autres sont des noms d’action."
+        }
+      ]
+    },
+    {
+      "id": "regles",
+      "title": "Régularités et exceptions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-regularite",
+          "type": "prose",
+          "text": "Des modèles se répètent : *froid → froidement*, *doux → doucement* : **féminin + -ment**. D’autres modèles existent, et quelques mots n’en suivent aucun : *gentil → gentiment*."
+        },
+        {
+          "id": "table-adverbes",
+          "type": "table",
+          "headers": ["Adjectif", "Adverbe", "Règle"],
+          "rows": [
+            ["vif, vive", "vivement", "féminin + -ment"],
+            ["prudent", "prud**emment**", "-ent → -emment (sauf *lent → lentement*)"],
+            ["courant", "cour**amment**", "-ant → -amment"],
+            ["poli", "poliment", "voyelle finale : masculin + -ment"]
+          ]
+        },
+        {
+          "id": "piege-emment",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*-emment* se dit [amã]",
+          "text": "*prudemment, violemment* s’écrivent avec **e**, parce qu’ils viennent de *prudent, violent*. *couramment, bruyamment* s’écrivent avec **a**."
+        },
+        {
+          "id": "ex-evident",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris l’adverbe.",
+          "competencies": ["c4.voc.formation.distinguer-regularites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est évident : (évident) {}, elle a raison.",
+          "expected": [["évidemment"]],
+          "explanation": "Adjectif en *-ent* → *-emment*."
+        },
+        {
+          "id": "ex-brillant",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris l’adverbe.",
+          "competencies": ["c4.voc.formation.distinguer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle a (brillant) {} réussi.",
+          "expected": [["brillamment"]],
+          "explanation": "Adjectif en *-ant* → *-amment*."
+        },
+        {
+          "id": "ex-exception",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel adverbe ne suit pas la règle « féminin + *-ment* » ?",
+          "competencies": ["c4.voc.formation.distinguer-regularites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "froidement",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "gentiment",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "heureusement",
+              "correct": false
+            }
+          ],
+          "explanation": "Le féminin est *gentille* : on attendrait « gentillement », qui n’existe pas."
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "Les mots composés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-composition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Souder deux mots",
+          "text": "Un mot **composé** réunit au moins deux mots qui existent seuls : *porte-clé, chou-fleur, pomme de terre*. Il peut aussi réunir deux éléments grecs ou latins : *biblio-thèque* (livre + coffre), *chrono-mètre* (temps + mesure)."
+        },
+        {
+          "id": "tip-analyse",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Quel rapport entre les deux ?",
+          "text": "*un ouvre-boite* **ouvre les boites** (verbe + COD). *un timbre-poste* : timbre **pour la poste**. *un oiseau-mouche* : oiseau **petit comme une mouche**."
+        },
+        {
+          "id": "ex-verbe-cod",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot composé le second élément est-il COD du premier ?",
+          "competencies": ["c4.voc.relations.analyser-composition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un tire-bouchon",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un chou-fleur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un rouge-gorge",
+              "correct": false
+            }
+          ],
+          "explanation": "Il **tire le bouchon**. Un rouge-gorge a la gorge rouge."
+        },
+        {
+          "id": "ex-grec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*-phage* veut dire « qui mange », *xylo-* « bois ». Que fait un insecte xylophage ?",
+          "competencies": ["c4.voc.relations.analyser-composition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il vit sous le bois.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il mange du bois.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il chante en frappant du bois.",
+              "correct": false
+            }
+          ],
+          "explanation": "Pense à *xylophone* : « son du bois »."
+        },
+        {
+          "id": "ex-elements",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon élément.",
+          "competencies": ["c4.voc.relations.analyser-composition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Qui se déplace par soi-même : (…mobile) {}. Instrument qui mesure le temps : (chrono…) {}.",
+          "bank": ["automobile", "chronomètre", "chronophage", "immobile"],
+          "expected": ["automobile", "chronomètre"],
+          "explanation": "*auto-* : soi-même ; *-mètre* : mesure. *chronophage* : qui « mange » le temps."
+        }
+      ]
+    },
+    {
+      "id": "evolution",
+      "title": "Les mots changent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-evolution",
+          "type": "table",
+          "headers": ["Mot", "Autrefois", "Aujourd’hui"],
+          "rows": [
+            ["étonner", "frapper d’un choc, comme le tonnerre", "surprendre"],
+            ["viande", "toute nourriture", "la chair des animaux"],
+            ["travail", "grande souffrance", "activité, métier"],
+            ["hôpital", "s’écrivait *hospital*", "a perdu son *s*"],
+            ["forêt", "s’écrivait *forest*", "a perdu son *s*"]
+          ]
+        },
+        {
+          "id": "tip-circonflexe",
+          "type": "callout",
+          "variant": "tip",
+          "title": "L’accent se souvient",
+          "text": "Le circonflexe marque souvent un ancien *s*, encore visible dans la famille : forêt / fore**s**tier, hôpital / ho**s**pitalier, fête / fe**s**tif."
+        },
+        {
+          "id": "def-sens",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trois mouvements",
+          "text": "Un sens peut **se réduire** (*viande*), **s’élargir** (*panier* : d’abord une corbeille à pain), **s’affaiblir** (*étonner*)."
+        },
+        {
+          "id": "ex-affaibli",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Étonner* voulait dire « ébranler comme par le tonnerre ». Comment son sens a-t-il évolué ?",
+          "competencies": ["c4.voc.formation.observer-evolution"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il s’est affaibli.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il s’est renforcé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’a pas changé.",
+              "correct": false
+            }
+          ],
+          "explanation": "De l’ébranlement à la simple surprise."
+        },
+        {
+          "id": "ex-circonflexe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot de la même famille explique l’accent de *bête* ?",
+          "competencies": ["c4.voc.formation.observer-evolution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "bétail",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "embêter",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "bestial",
+              "correct": true
+            }
+          ],
+          "explanation": "Le *s* ancien est resté dans *bestial*."
+        },
+        {
+          "id": "ex-graphie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un livre de 1650, tu lis *teste*. Quel mot moderne reconnais-tu ?",
+          "competencies": ["c4.voc.formation.observer-evolution"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tête",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "texte",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "test",
+              "correct": false
+            }
+          ],
+          "explanation": "Le *s* a disparu, l’accent circonflexe a pris sa place."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-lettre-muette",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot en entier. Pense à sa famille.",
+          "competencies": ["c4.voc.orthographe.deduire-morphologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Pense à sanguin : le (san_) {}.\nPense à longueur : un chemin (lon_) {}.",
+          "expected": [["sang"], ["long"]],
+          "explanation": "Le dérivé fait entendre le *g* final."
+        },
+        {
+          "id": "ex-sson",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot en entier. Pense à sa famille.",
+          "competencies": ["c4.voc.orthographe.deduire-morphologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Pense à plomberie : du (plom_) {}.\nPense à galoper : au (galo_) {}.",
+          "expected": [["plomb"], ["galop"]],
+          "explanation": "La consonne muette s’entend dans la famille."
+        },
+        {
+          "id": "ex-an-en",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Un comportement (enfant) … » Quel mot est bien écrit ?",
+          "competencies": ["c4.voc.orthographe.deduire-morphologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "enfentin",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "anfantin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "enfantin",
+              "correct": true
+            }
+          ],
+          "explanation": "On garde le radical *enfant* tel quel."
+        },
+        {
+          "id": "ex-verbe-suffixe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire le suffixe *-ifier* dans *simplifier, clarifier* ?",
+          "competencies": ["c4.voc.formation.justifier-affixes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "cesser de",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "rendre",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "recommencer à",
+              "correct": false
+            }
+          ],
+          "explanation": "*simplifier* : rendre simple."
+        },
+        {
+          "id": "ex-famille-exception",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*honneur* prend deux *n*, *honorer* un seul. Que montre ce couple ?",
+          "competencies": ["c4.voc.formation.distinguer-regularites"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux mots ne sont pas de la même famille.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’un des deux est mal écrit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Une famille peut avoir des irrégularités.",
+              "correct": true
+            }
+          ],
+          "explanation": "Même radical latin, deux histoires. Ce cas se retient, ou se vérifie."
+        },
+        {
+          "id": "ex-demontage",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Démonte cinq mots : *inoubliable, désobéissance, tournevis, géographie, longuement*. Donne le radical, les affixes ou les éléments, le sens de chacun, puis la classe du mot.",
+          "competencies": [
+            "c4.voc.formation.justifier-affixes",
+            "c4.voc.relations.analyser-composition"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "*in-oubli-able* : qu’on ne peut pas oublier, adjectif. *dés-obéiss-ance* : fait de ne pas obéir, nom. *tourne-vis* : verbe + COD, nom. *géo-graphie* : terre + écriture, nom. *longue-ment* : adjectif féminin + suffixe, adverbe."
+        }
+      ]
+    }
+  ]
+}

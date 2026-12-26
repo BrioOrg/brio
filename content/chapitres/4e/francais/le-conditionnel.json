@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "le-conditionnel",
+  "title": "Le conditionnel",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "former le conditionnel présent sans le confondre avec le futur ;",
+            "reconnaitre un futur vu du passé ;",
+            "reconnaitre un souhait, une hypothèse, une information incertaine, une demande polie."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le **futur** se forme avec *-ai, -as, -a, -ons, -ez, -ont* : *je partirai*. L’**imparfait** se termine par *-ais, -ais, -ait, -ions, -iez, -aient*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Demain, tu (voir) {} la maquette.",
+          "expected": [["verras"]],
+          "explanation": "Le radical du futur de *voir* est *verr-*."
+        }
+      ]
+    },
+    {
+      "id": "former",
+      "title": "Un radical de futur, des terminaisons d’imparfait",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-former",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La recette",
+          "text": "**Radical du futur** + **terminaisons de l’imparfait** : je pourr**ais**, tu pourr**ais**, il pourr**ait**, nous pourr**ions**, vous pourr**iez**, ils pourr**aient**."
+        },
+        {
+          "id": "table-irreguliers",
+          "type": "table",
+          "headers": ["Infinitif", "Futur", "Conditionnel"],
+          "rows": [
+            ["être", "je serai", "je ser**ais**"],
+            ["avoir", "j’aurai", "j’aur**ais**"],
+            ["aller", "j’irai", "j’ir**ais**"],
+            ["faire", "je ferai", "je fer**ais**"],
+            ["venir", "je viendrai", "je viendr**ais**"],
+            ["courir", "je courrai", "je courr**ais**"]
+          ]
+        },
+        {
+          "id": "piege-rai-rais",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*-rai* ou *-rais* ?",
+          "text": "Change de personne : « je **viendrai** » → « nous **viendrons** » (futur) ; « je **viendrais** » → « nous **viendrions** » (conditionnel)."
+        },
+        {
+          "id": "ex-nous",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel présent.",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous (vivre) {} dans des villes flottantes.",
+          "expected": [["vivrions"]],
+          "explanation": "*vivr-* + *-ions*."
+        },
+        {
+          "id": "ex-aller",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel présent.",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ils (aller) {} à l’école en ballon.",
+          "expected": [["iraient"]],
+          "explanation": "*ir-* + *-aient*."
+        },
+        {
+          "id": "ex-rai",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si j’avais une fusée, je t’… avec moi. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "emmènerais",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "emmènerai",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "emmenais",
+              "correct": false
+            }
+          ],
+          "explanation": "« nous t’emmènerions » : c’est un conditionnel. La condition est à l’imparfait."
+        },
+        {
+          "id": "ex-reperer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle forme est au conditionnel présent ?",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "vous ferez",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "vous faisiez",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "vous feriez",
+              "correct": true
+            }
+          ],
+          "explanation": "*fer-* (radical du futur) + *-iez* (terminaison de l’imparfait)."
+        }
+      ]
+    },
+    {
+      "id": "futur-du-passe",
+      "title": "Un futur vu du passé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Il pense qu’elle **réussira**. » Mets la phrase au passé : « Il pensait qu’elle **réussirait**. » Le futur est devenu un conditionnel."
+        },
+        {
+          "id": "def-temporelle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La valeur temporelle",
+          "text": "Le conditionnel exprime ici un **futur dans le passé** : un fait qui vient **après** un moment passé. Aucun doute, aucune condition : seulement du temps."
+        },
+        {
+          "id": "tip-test",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test",
+          "text": "Remets le verbe principal au **présent**. Si le conditionnel redevient un **futur**, sa valeur est temporelle."
+        },
+        {
+          "id": "ex-temporelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’ingénieure savait que la machine fonctionnerait. » Quelle est la valeur du conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un souhait",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un futur dans le passé",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une demande polie",
+              "correct": false
+            }
+          ],
+          "explanation": "« L’ingénieure **sait** que la machine **fonctionnera** »."
+        },
+        {
+          "id": "ex-au-passe",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le premier verbe à l’imparfait et fais les changements nécessaires.",
+          "competencies": [
+            "c4.gra.conjugaison.interpreter-conditionnel",
+            "c4.gra.conjugaison.former-conditionnel"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je crois que tu inventeras un robot.",
+          "expected": ["Je croyais que tu inventerais un robot."],
+          "explanation": "Futur → conditionnel, à cause du verbe au passé."
+        }
+      ]
+    },
+    {
+      "id": "valeurs-modales",
+      "title": "Imaginer, souhaiter, douter, demander",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-modales",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les valeurs modales",
+          "text": "Le conditionnel montre aussi que le fait est **imaginé** ou **pas certain**."
+        },
+        {
+          "id": "table-modales",
+          "type": "table",
+          "headers": ["Valeur", "Exemple"],
+          "rows": [
+            [
+              "hypothèse soumise à une condition",
+              "Si j’avais des ailes, je **survolerais** la ville."
+            ],
+            ["souhait, rêve", "J’**aimerais** visiter Mars."],
+            ["information non confirmée", "Un robot **aurait** gagné la course."],
+            ["demande polie", "**Pourriez**-vous m’aider ?"],
+            ["conseil", "Tu **devrais** dormir."]
+          ]
+        },
+        {
+          "id": "piege-si",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de conditionnel après le *si* de condition",
+          "text": "« Si j’**avais** le temps, je lirais » : imparfait après *si*, conditionnel ensuite."
+        },
+        {
+          "id": "ex-presse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Selon un journal, une ville sous-marine existerait. » Que montre le conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le journaliste fait un souhait.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La ville existera bientôt, c’est sûr.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’information n’est pas confirmée.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Selon un journal » le confirme : l’auteur prend ses distances."
+        },
+        {
+          "id": "ex-poli",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je voudrais deux billets. » Pourquoi le conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour parler du passé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour adoucir la demande",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "pour exprimer un doute",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je veux deux billets » sonnerait comme un ordre."
+        },
+        {
+          "id": "ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle est la valeur de chaque conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Si le moteur tenait, nous irions plus loin. » : {}\n« Il annonça qu’il reviendrait. » : {}\n« J’adorerais voir ça ! » : {}",
+          "bank": ["souhait", "futur dans le passé", "hypothèse"],
+          "expected": ["hypothèse", "futur dans le passé", "souhait"],
+          "explanation": "Cherche d’abord un « si », puis un verbe principal au passé."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-hypotheses",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel présent.",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Si l’eau manquait, les hommes (devoir) {} la partager et (prendre) {} soin des sources.",
+          "expected": [["devraient"], ["prendraient"]],
+          "explanation": "*devr-* et *prendr-* + *-aient*."
+        },
+        {
+          "id": "ex-deux-valeurs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le conditionnel a-t-il une valeur **temporelle** ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle était certaine que son frère comprendrait.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Avec du temps, elle comprendrait.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Comprendrais-tu mieux avec un dessin ?",
+              "correct": false
+            }
+          ],
+          "explanation": "« Elle **est** certaine que son frère **comprendra** »."
+        },
+        {
+          "id": "ex-condition",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le premier verbe à l’imparfait et le second au conditionnel.",
+          "competencies": [
+            "c4.gra.conjugaison.former-conditionnel",
+            "c4.gra.conjugaison.interpreter-conditionnel"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Si les voitures volent, les rues deviendront des jardins.",
+          "expected": ["Si les voitures volaient, les rues deviendraient des jardins."],
+          "explanation": "L’hypothèse devient plus lointaine, plus imaginaire."
+        },
+        {
+          "id": "ex-courir",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel présent.",
+          "competencies": ["c4.gra.conjugaison.former-conditionnel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le robot (courir) {} plus vite que toi.",
+          "expected": [["courrait"]],
+          "explanation": "Deux *r* : *courr-* au futur et au conditionnel. « courait » serait un imparfait."
+        },
+        {
+          "id": "ex-nuance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le maire quitterait la ville » et « Le maire quitte la ville » : quelle différence ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-conditionnel"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La première parle du passé, la seconde du futur.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La première phrase rapporte une rumeur, la seconde affirme.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Aucune.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le conditionnel évite d’affirmer ce qu’on n’a pas vérifié."
+        },
+        {
+          "id": "ex-ville",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris la ville où tu aimerais vivre dans cent ans, en cinq phrases. Emploie le conditionnel pour un souhait, une hypothèse avec *si* et une information incertaine.",
+          "competencies": [
+            "c4.gra.conjugaison.former-conditionnel",
+            "c4.gra.conjugaison.interpreter-conditionnel"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : J’**aimerais** une ville sans bruit. Si les toits étaient plantés d’arbres, les oiseaux **reviendraient**. On **traverserait** les places à l’ombre. Selon certains architectes, ces villes **existeraient** déjà en projet. Mes voisins **seraient** jardiniers."
+        }
+      ]
+    }
+  ]
+}

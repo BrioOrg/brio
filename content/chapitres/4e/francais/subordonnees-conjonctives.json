@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "id": "subordonnees-conjonctives",
+  "title": "Les propositions subordonnées conjonctives",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une conjonctive COD ou sujet ;",
+            "reconnaitre une conjonctive complément circonstanciel ;",
+            "exprimer l’opposition et la condition."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une **subordonnée conjonctive** commence par une **conjonction de subordination** (*que, quand, parce que, si…*). La conjonction ne remplace aucun mot."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle proposition est une conjonctive ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je sais **que tu mens**.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’homme **que tu vois** ment.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le livre **dont tu parles** est perdu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans les deux autres phrases, « que » et « dont » ont un antécédent : ce sont des relatives."
+        }
+      ]
+    },
+    {
+      "id": "completive",
+      "title": "La conjonctive en que : elle complète le verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« L’inspectrice remarque **la trace**. » « L’inspectrice remarque **que la vitre est brisée**. » La subordonnée occupe la même place que le groupe nominal."
+        },
+        {
+          "id": "def-completive",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Une conjonctive essentielle",
+          "text": "Introduite par *que*, elle est le plus souvent **COD** : on peut la remplacer par *cela* ou par un pronom, « Elle **le** remarque ». On l’appelle aussi **complétive**. On ne peut pas la supprimer."
+        },
+        {
+          "id": "piege-sujet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Elle peut être sujet",
+          "text": "« **Que la porte soit ouverte** m’étonne. » = « **Cela** m’étonne. » Placée en tête, devant le verbe, la conjonctive est **sujet**."
+        },
+        {
+          "id": "ex-cod",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le témoin affirme que la rue était déserte. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "complément circonstanciel de temps",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément de l’antécédent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "COD de « affirme »",
+              "correct": true
+            }
+          ],
+          "explanation": "« Le témoin affirme **cela** »."
+        },
+        {
+          "id": "ex-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Que le voleur connaisse la maison semble évident. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sujet de « semble »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "COD de « semble »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément circonstanciel de cause",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Cela** semble évident. »"
+        },
+        {
+          "id": "ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase la subordonnée est-elle COD ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle sort dès qu’on l’appelle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La lampe qu’on allume vacille.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle devine qu’on la surveille.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Elle **le** devine ». « dès que » exprime le temps ; dans la dernière, « qu’ » remplace « La lampe »."
+        }
+      ]
+    },
+    {
+      "id": "circonstancielles",
+      "title": "La conjonctive circonstancielle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-circonstance",
+          "type": "prose",
+          "text": "Les autres conjonctives répondent à *quand ? pourquoi ? dans quel but ?…* On peut souvent les **déplacer** ou les **supprimer** : elles sont **compléments circonstanciels**."
+        },
+        {
+          "id": "table-sens",
+          "type": "table",
+          "headers": ["Sens", "Conjonctions"],
+          "rows": [
+            ["temps", "quand, lorsque, dès que, pendant que, avant que"],
+            ["cause", "parce que, puisque, comme"],
+            ["conséquence", "si bien que, de sorte que"],
+            ["but", "pour que, afin que"],
+            ["opposition", "alors que, tandis que, bien que, même si"],
+            ["condition", "si, à condition que, à moins que"]
+          ]
+        },
+        {
+          "id": "tip-comme",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un mot, plusieurs sens",
+          "text": "« **Comme** il pleuvait, il est resté » : cause. « **Comme** il sortait, l’alarme sonna » : temps. Remplace par *parce que* ou *au moment où* pour savoir."
+        },
+        {
+          "id": "ex-sens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel est le sens de chaque subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Il chuchote pour que personne n’entende. » : {}.\n« Il chuchote parce que le gardien dort. » : {}.",
+          "bank": ["but", "cause", "temps"],
+          "expected": ["but", "cause"],
+          "explanation": "*pour que* vise un résultat voulu, *parce que* donne une raison."
+        },
+        {
+          "id": "ex-comme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Comme le couloir était sombre, elle alluma sa lampe. » Quel est le sens de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le temps",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la cause",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la comparaison",
+              "correct": false
+            }
+          ],
+          "explanation": "« **Parce que** le couloir était sombre »."
+        }
+      ]
+    },
+    {
+      "id": "opposition-condition",
+      "title": "Opposition et condition",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-opposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’opposition",
+          "text": "Elle rapproche deux faits **qui se contredisent** ou qu’on n’attendait pas ensemble : « **Bien qu’**il soit coupable, il sourit. » Elle peut aussi mettre deux faits en contraste : « L’un avoue **tandis que** l’autre nie. »"
+        },
+        {
+          "id": "def-condition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La condition",
+          "text": "Elle dit **à quelle condition** le fait principal se réalise : « **Si** tu parles, je t’aide. » « Je parlerai **à condition que** tu m’écoutes. »"
+        },
+        {
+          "id": "piege-si",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*si* n’aime pas les *-rais*",
+          "text": "Dans une subordonnée de condition, on n’écrit pas « si j’**aurais** su » mais « si j’**avais** su ». Le conditionnel va dans la principale : « si j’avais su, je serais venu »."
+        },
+        {
+          "id": "piege-bien-que",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*bien que* + subjonctif",
+          "text": "On écrit « bien qu’il **soit** tard », pas « bien qu’il est tard ». *même si*, lui, demande l’indicatif : « même s’il **est** tard »."
+        },
+        {
+          "id": "ex-opposition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Bien que l’alibi paraisse solide, l’inspectrice doute. » Que montre la subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une condition",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une cause",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une opposition",
+              "correct": true
+            }
+          ],
+          "explanation": "Un alibi solide devrait rassurer. Pourtant, elle doute."
+        },
+        {
+          "id": "ex-condition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Vous sortirez à condition que vous disiez la vérité. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément circonstanciel de condition",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "complément circonstanciel de but",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans la vérité, pas de sortie : c’est la condition."
+        },
+        {
+          "id": "ex-conjonctions",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec la conjonction qui convient.",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} la pluie efface les traces, l’enquête sera difficile.\n{} la pluie ait effacé les traces, l’enquête avance.",
+          "bank": ["Bien que", "Si", "Pour que"],
+          "expected": ["Si", "Bien que"],
+          "explanation": "La première est une condition. La seconde oppose deux faits et demande le subjonctif (« ait »)."
+        },
+        {
+          "id": "ex-si-rais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Si j’avais une loupe, je verrais mieux.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Si j’aurais une loupe, je verrais mieux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Si j’avais une loupe, je voyais mieux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Imparfait après « si », conditionnel dans la principale."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-conj",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche la conjonction qui exprime l’opposition. Elle s’écrit en deux mots.",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le voisin dormait alors que la fenêtre du salon volait en éclats.",
+          "expected": [3, 4],
+          "explanation": "« alors que » est une locution : deux mots pour une seule conjonction. On s’attendrait à ce que le bruit le réveille."
+        },
+        {
+          "id": "ex-opposition-suite",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie ces phrases avec « même si », placé en tête.",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il nie. Les preuves sont là.",
+          "expected": ["Même si les preuves sont là, il nie."],
+          "explanation": "« même si » est suivi de l’indicatif."
+        },
+        {
+          "id": "ex-que-que",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je crains que l’indice que tu cherches soit perdu. » Quelle est la fonction de « que l’indice […] soit perdu » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "complément de l’antécédent « indice »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD de « crains »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "sujet de « cherches »",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je crains **cela** ». La relative « que tu cherches » est emboitée dedans."
+        },
+        {
+          "id": "ex-changer-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il se tait … il a peur. » Quelle conjonction exprime la cause ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-conjonctive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce qu’",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "bien qu’",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour qu’",
+              "correct": false
+            }
+          ],
+          "explanation": "La peur est la raison du silence."
+        },
+        {
+          "id": "ex-si-interro",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « si » exprime-t-il une condition ?",
+          "competencies": ["c4.gra.constituants.identifier-opposition-condition"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je me demande si tu as la clé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il est si fatigué !",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Si tu trouves la clé, appelle-moi.",
+              "correct": true
+            }
+          ],
+          "explanation": "La deuxième phrase contient une question indirecte ; dans la troisième, « si » est un adverbe d’intensité."
+        },
+        {
+          "id": "ex-enquete",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte une découverte pendant une enquête en quatre phrases. Emploie une conjonctive COD, une de cause, une d’opposition et une de condition.",
+          "competencies": [
+            "c4.gra.constituants.identifier-fonction-conjonctive",
+            "c4.gra.constituants.identifier-opposition-condition"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Léa remarque **que la serrure est intacte** (COD). Elle s’arrête **parce qu’un détail la gêne** (cause). **Bien que la pièce soit rangée**, une chaise est renversée (opposition). **Si le chat a fait tomber la chaise**, il doit y avoir des poils (condition)."
+        }
+      ]
+    }
+  ]
+}

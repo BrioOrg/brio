@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "id": "lumieres-en-heritage",
+  "title": "Les Lumières en héritage",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 62,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Oser penser",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer les armes de la critique : regard étranger, ironie, interpellation ;",
+            "situer une œuvre au moment où elle parait ;",
+            "défendre ton point de vue avec le texte, et savoir en changer ;",
+            "voir ce qui reste vivant de ces combats."
+          ]
+        },
+        {
+          "id": "p-lumieres",
+          "type": "prose",
+          "text": "Au XVIIIe siècle, des écrivaines et des écrivains veulent « éclairer » les esprits par la raison. Ils critiquent les préjugés, l’injustice, l’intolérance. On appelle ce mouvement les **Lumières**."
+        },
+        {
+          "id": "table-frise",
+          "type": "table",
+          "headers": ["Date", "Évènement"],
+          "rows": [
+            ["1721", "Montesquieu publie les *Lettres persanes*, sans signer."],
+            ["1759", "Voltaire publie *Candide*, sous un faux nom."],
+            ["1763", "Voltaire publie le *Traité sur la tolérance*, après l’affaire Calas."],
+            ["1789", "Révolution française. Déclaration des droits de l’homme et du citoyen."],
+            [
+              "1791",
+              "Olympe de Gouges écrit la Déclaration des droits de la femme et de la citoyenne."
+            ]
+          ]
+        },
+        {
+          "id": "ex-sans-signer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Montesquieu ne signe-t-il pas les *Lettres persanes* ?",
+          "competencies": ["c4.lec.oeuvre.situer-publication"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Critiquer le roi et la société était risqué.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il n’en était pas l’auteur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les livres n’avaient jamais de nom d’auteur.",
+              "correct": false
+            }
+          ],
+          "explanation": "La **censure** surveille les livres : un auteur peut être puni."
+        }
+      ]
+    },
+    {
+      "id": "regard-etranger",
+      "title": "Le regard de l’étranger",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-persan",
+          "type": "prose",
+          "text": "Rica, un voyageur persan imaginaire, écrit à un ami. Il vient d’arriver à Paris. (La Perse est l’Iran actuel.)"
+        },
+        {
+          "id": "texte-persan",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Comment peut-on être Persan ?",
+          "author": "Montesquieu",
+          "work": "Lettres persanes, lettre XXX",
+          "date": "1721",
+          "edition": "Texte du projet Gutenberg, orthographe modernisée",
+          "passages": [
+            {
+              "text": "Les habitants de Paris sont d’une curiosité qui va jusqu’à l’extravagance. Lorsque j’arrivai, je fus regardé comme si j’avais été envoyé du ciel : vieillards, hommes, femmes, enfants, tous voulaient me voir. Si je sortais, tout le monde se mettait aux fenêtres ; si j’étais aux Tuileries, je voyais aussitôt un cercle se former autour de moi ; les femmes mêmes faisaient un arc-en-ciel nuancé de mille couleurs, qui m’entourait. Si j’étais aux spectacles, je voyais aussitôt cent lorgnettes dressées contre ma figure : enfin jamais homme n’a tant été vu que moi. Je souriais quelquefois d’entendre des gens qui n’étaient presque jamais sortis de leur chambre, qui disaient entre eux : Il faut avouer qu’il a l’air bien persan. Chose admirable ! Je trouvais de mes portraits partout ; je me voyais multiplié dans toutes les boutiques, sur toutes les cheminées, tant on craignait de ne m’avoir pas assez vu."
+            },
+            {
+              "text": "Tant d’honneurs ne laissent pas d’être à charge : je ne me croyais pas un homme si curieux et si rare ; et, quoique j’aie très bonne opinion de moi, je ne me serais jamais imaginé que je dusse troubler le repos d’une grande ville où je n’étais point connu. Cela me fit résoudre à quitter l’habit persan, et à en endosser un à l’européenne, pour voir s’il resterait encore dans ma physionomie quelque chose d’admirable. Cet essai me fit connaître ce que je valais réellement. Libre de tous les ornements étrangers, je me vis apprécié au plus juste. J’eus sujet de me plaindre de mon tailleur, qui m’avait fait perdre en un instant l’attention et l’estime publique ; car j’entrai tout à coup dans un néant affreux."
+            },
+            {
+              "text": "Je demeurais quelquefois une heure dans une compagnie sans qu’on m’eût regardé, et qu’on m’eût mis en occasion d’ouvrir la bouche ; mais, si quelqu’un, par hasard, apprenait à la compagnie que j’étais Persan, j’entendais aussitôt autour de moi un bourdonnement : Ah ! ah ! Monsieur est Persan ? C’est une chose bien extraordinaire ! Comment peut-on être Persan ?"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "extravagance",
+              "definition": "folie, excès"
+            },
+            {
+              "term": "lorgnettes",
+              "definition": "petites jumelles de théâtre"
+            },
+            {
+              "term": "être à charge",
+              "definition": "être pesant, gênant"
+            },
+            {
+              "term": "physionomie",
+              "definition": "aspect du visage"
+            },
+            {
+              "term": "compagnie",
+              "definition": "ici, groupe de personnes réunies"
+            }
+          ]
+        },
+        {
+          "id": "ex-habit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il quand Rica change d’habit ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On l’admire encore plus.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On le chasse de Paris.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Plus personne ne le remarque.",
+              "correct": true
+            }
+          ],
+          "explanation": "« j’entrai tout à coup dans un néant affreux » : on ne s’intéressait qu’à son costume.",
+          "about": {
+            "extract": "texte-persan",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-cible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De qui Montesquieu se moque-t-il ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des Parisiens, curieux et superficiels",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "des Persans, mal habillés",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des tailleurs, trop chers",
+              "correct": false
+            }
+          ],
+          "explanation": "Le regard de l’étranger **inverse** les rôles : c’est nous qui devenons étranges.",
+          "about": {
+            "extract": "texte-persan",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-question",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Comment peut-on être Persan ? » Que révèle cette question ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On veut vraiment apprendre l’histoire de la Perse.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On admire les savants.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On croit que sa propre façon de vivre est la seule normale.",
+              "correct": true
+            }
+          ],
+          "explanation": "La question est absurde : on est Persan comme on est Français, par naissance. Elle montre un **préjugé**.",
+          "about": {
+            "extract": "texte-persan",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "def-ironie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’ironie",
+          "text": "Dire autre chose que ce qu’on pense, en laissant des indices pour que le lecteur comprenne. « Chose admirable ! » écrit Rica, amusé : ce n’est pas admirable du tout."
+        }
+      ]
+    },
+    {
+      "id": "le-prix-du-sucre",
+      "title": "Le prix du sucre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-candide",
+          "type": "prose",
+          "text": "*Candide* raconte le voyage d’un jeune homme naïf. Son maitre Pangloss lui a appris que « tout est bien ». Près de Surinam, en Amérique du Sud, il rencontre un homme noir réduit en esclavage, couché par terre. Il lui manque une jambe et une main. Candide lui demande qui l’a traité ainsi. L’homme répond : « C’est l’usage. » Cacambo, le valet de Candide, assiste à la scène."
+        },
+        {
+          "id": "texte-sucre",
+          "type": "extract",
+          "layout": "prose",
+          "title": "C’est à ce prix",
+          "author": "Voltaire",
+          "work": "Candide, chapitre XIX",
+          "date": "1759",
+          "edition": "Texte du projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "On nous donne un caleçon de toile pour tout vêtement deux fois l’année. Quand nous travaillons aux sucreries, et que la meule nous attrape le doigt, on nous coupe la main : quand nous voulons nous enfuir, on nous coupe la jambe : je me suis trouvé dans les deux cas. C’est à ce prix que vous mangez du sucre en Europe."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Les chiens, les singes, et les perroquets, sont mille fois moins malheureux que nous : les fétiches hollandais qui m’ont converti me disent tous les dimanches que nous sommes tous enfants d’Adam, blancs et noirs. […]"
+            },
+            {
+              "text": "[…] si ces prêcheurs disent vrai, nous sommes tous cousins issus de germain. Or vous m’avouerez qu’on ne peut pas en user avec ses parents d’une manière plus horrible."
+            },
+            {
+              "text": "O Pangloss ! s’écria Candide, tu n’avais pas deviné cette abomination ; c’en est fait, il faudra qu’à la fin je renonce à ton optimisme. Qu’est-ce qu’optimisme ? disait Cacambo. Hélas ! dit Candide, c’est la rage de soutenir que tout est bien quand on est mal […]"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "sucreries",
+              "definition": "ici, ateliers où l’on fabrique le sucre"
+            },
+            {
+              "term": "meule",
+              "definition": "lourde roue qui écrase la canne à sucre"
+            },
+            {
+              "term": "fétiches",
+              "definition": "objets sacrés ; ici, l’homme appelle ainsi, avec ironie, les religieux hollandais"
+            },
+            {
+              "term": "prêcheurs",
+              "definition": "religieux qui enseignent la foi"
+            },
+            {
+              "term": "issus de germain",
+              "definition": "enfants de cousins germains"
+            },
+            {
+              "term": "abomination",
+              "definition": "chose horrible"
+            },
+            {
+              "term": "Pangloss",
+              "definition": "le maitre de Candide, qui enseigne que « tout est bien »"
+            }
+          ]
+        },
+        {
+          "id": "p-esclavage",
+          "type": "prose",
+          "text": "Au XVIIIe siècle, la France, comme d’autres pays d’Europe, déporte des Africains et les réduit en esclavage : plus d’un million de personnes en un siècle, pour la France seule. Elle abolit l’esclavage en 1794, Bonaparte le rétablit en 1802, et l’abolition définitive date de 1848."
+        },
+        {
+          "id": "ex-vous",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est à ce prix que **vous** mangez du sucre en Europe. » À qui s’adresse aussi ce « vous » ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "aux seuls marchands de Surinam",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aux lecteurs européens",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "aux autres esclaves",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une **interpellation** : le lecteur découvre qu’il profite du crime.",
+          "about": {
+            "extract": "texte-sucre",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ton",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’homme raconte l’horreur sur un ton calme. Quel est l’effet ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le lecteur croit que ce n’est pas grave.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le passage devient comique.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’injustice parait encore plus révoltante.",
+              "correct": true
+            }
+          ],
+          "explanation": "« C’est l’usage » : que cela soit devenu **normal** est le vrai scandale.",
+          "about": {
+            "extract": "texte-sucre",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-cousins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« nous sommes tous cousins issus de germain » : que prouve ce raisonnement ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’homme connait toute la famille de Candide.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ceux qui parlent de fraternité font le contraire.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les prêcheurs disent la vérité et l’appliquent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il prend leurs paroles au sérieux et montre leur contradiction.",
+          "about": {
+            "extract": "texte-sucre",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-optimisme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Candide veut-il renoncer à l’« optimisme » de Pangloss ?",
+          "competencies": ["c4.lec.comprendre.justifier-reviser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a vu de ses yeux que tout n’est pas bien.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il s’est disputé avec Cacambo.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il a perdu son argent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Candide **révise** son jugement devant un fait : c’est exactement ce que veulent les Lumières.",
+          "about": {
+            "extract": "texte-sucre",
+            "from": 5,
+            "to": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "droits",
+      "title": "Une femme prend la parole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-gouges",
+          "type": "prose",
+          "text": "1791. La Déclaration de 1789 parle des « droits de l’homme ». Mais les femmes ne votent pas et ne peuvent pas être élues. Olympe de Gouges en récrit chaque article. Elle est guillotinée en 1793, pour ses écrits politiques."
+        },
+        {
+          "id": "texte-gouges",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Homme, es-tu capable d’être juste ?",
+          "author": "Olympe de Gouges",
+          "work": "Déclaration des droits de la femme et de la citoyenne",
+          "date": "1791",
+          "edition": "Texte du projet Gutenberg, orthographe modernisée. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "HOMME, es-tu capable d’être juste ? C’est une femme qui t’en fait la question ; tu ne lui ôteras pas du moins ce droit. Dis-moi ? qui t’a donné le souverain empire d’opprimer mon sexe ?"
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "La Femme naît libre et demeure égale à l’homme en droits. Les distinctions sociales ne peuvent être fondées que sur l’utilité commune."
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Nul ne doit être inquiété pour ses opinions mêmes fondamentales, la femme a le droit de monter sur l’échafaud ; elle doit avoir également celui de monter à la tribune ; pourvu que ses manifestations ne troublent pas l’ordre public établi par la Loi."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "souverain empire",
+              "definition": "pouvoir suprême"
+            },
+            {
+              "term": "utilité commune",
+              "definition": "intérêt de tous"
+            },
+            {
+              "term": "échafaud",
+              "definition": "estrade où l’on exécute les condamnés"
+            },
+            {
+              "term": "tribune",
+              "definition": "lieu d’où parlent les orateurs, à l’assemblée"
+            }
+          ]
+        },
+        {
+          "id": "ex-gouges-interpelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quel moyen Olympe de Gouges ouvre-t-elle son texte ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle raconte un souvenir d’enfance.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle interpelle directement les hommes par des questions.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle remercie le roi.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Homme, es-tu capable d’être juste ? » : le lecteur doit se justifier.",
+          "about": {
+            "extract": "texte-gouges",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-echafaud-tribune",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« la femme a le droit de monter sur l’échafaud ; elle doit avoir également celui de monter à la tribune ». Quel est l’argument ?",
+          "competencies": ["c4.lec.comprendre.justifier-reviser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Si la loi peut la punir comme un homme, elle doit la laisser parler comme un homme.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les femmes ne devraient jamais être jugées.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La tribune est un endroit dangereux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le même verbe, « monter », rend l’inégalité évidente.",
+          "about": {
+            "extract": "texte-gouges",
+            "from": 5,
+            "to": 5
+          }
+        },
+        {
+          "id": "ex-publication",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi reprendre la **forme** de la Déclaration de 1789 ?",
+          "competencies": ["c4.lec.oeuvre.situer-publication"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce qu’elle n’avait pas d’idées",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce que le roi l’avait demandé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour montrer, article par article, ce que ce texte a oublié",
+              "correct": true
+            }
+          ],
+          "explanation": "Seulement deux ans séparent les deux textes. Tout le monde reconnait le modèle."
+        }
+      ]
+    },
+    {
+      "id": "tolerance",
+      "title": "Plaider pour la tolérance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-calas",
+          "type": "prose",
+          "text": "1762. À Toulouse, Jean Calas, un commerçant protestant, est condamné et exécuté pour un crime qu’il n’a pas commis. La haine religieuse a pesé sur le jugement. Voltaire enquête, publie, et obtient que Calas soit reconnu innocent en 1765. Vers la fin du *Traité*, il écrit une prière."
+        },
+        {
+          "id": "texte-priere",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Prière à Dieu",
+          "author": "Voltaire",
+          "work": "Traité sur la tolérance, chapitre XXIII",
+          "date": "1763",
+          "edition": "Texte du projet Gutenberg, orthographe modernisée. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "Tu ne nous as point donné un cœur pour nous haïr, et des mains pour nous égorger ; fais que nous nous aidions mutuellement à supporter le fardeau d’une vie pénible et passagère ! que les petites différences entre les vêtements qui couvrent nos débiles corps, entre tous nos langages insuffisants, entre tous nos usages ridicules, entre toutes nos lois imparfaites, entre toutes nos opinions insensées, entre toutes nos conditions si disproportionnées à nos yeux, et si égales devant toi ; que toutes ces petites nuances qui distinguent les atomes appelés hommes, ne soient pas des signaux de haine et de persécution !"
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Puissent tous les hommes se souvenir qu’ils sont frères ! qu’ils aient en horreur la tyrannie exercée sur les âmes, comme ils ont en exécration le brigandage, qui ravit par la force le fruit du travail et de l’industrie paisible !"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "débiles",
+              "definition": "ici, faibles"
+            },
+            {
+              "term": "conditions",
+              "definition": "ici, places dans la société"
+            },
+            {
+              "term": "disproportionnées",
+              "definition": "très inégales"
+            },
+            {
+              "term": "exécration",
+              "definition": "haine, horreur"
+            },
+            {
+              "term": "brigandage",
+              "definition": "vol commis avec violence"
+            },
+            {
+              "term": "industrie",
+              "definition": "ici, travail habile"
+            }
+          ]
+        },
+        {
+          "id": "ex-affaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi l’affaire Calas aide-t-elle à comprendre ce texte ?",
+          "competencies": ["c4.lec.oeuvre.situer-publication"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Voltaire réagit à une injustice réelle et récente.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Calas a écrit la prière.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’affaire a eu lieu un siècle plus tard.",
+              "correct": false
+            }
+          ],
+          "explanation": "« persécution », « tyrannie exercée sur les âmes » : les mots visent des faits précis.",
+          "about": {
+            "extract": "texte-priere",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-accumulation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi répéter « entre tous… entre toutes… » ?",
+          "competencies": ["c4.cul.lumieres.analyser-critique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour effrayer le lecteur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour décrire des vêtements avec précision",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour faire paraitre ces différences nombreuses et toutes petites",
+              "correct": true
+            }
+          ],
+          "explanation": "Vêtements, langues, lois : ce ne sont que de « petites nuances ».",
+          "about": {
+            "extract": "texte-priere",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-point-commun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lien unit Voltaire et Olympe de Gouges, par leur époque ?",
+          "competencies": ["c4.lec.culture.relier-contextes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous deux défendent le pouvoir absolu du roi.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tous deux jugent les lois et les usages au nom de la raison et de la justice.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Tous deux écrivent des contes pour enfants.",
+              "correct": false
+            }
+          ],
+          "explanation": "Même siècle, même geste : ne rien accepter seulement « parce que c’est l’usage »."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Et aujourd’hui ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-heritage",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un héritage à défendre",
+          "text": "Des idées des Lumières vivent dans nos lois : l’égalité, la liberté d’opinion, l’abolition de l’esclavage. Mais elles n’ont pas été données d’un coup : les Françaises n’ont obtenu le droit de vote qu’en **1944**."
+        },
+        {
+          "id": "tip-point-de-vue",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Défendre… et réviser",
+          "text": "Appuie-toi sur le texte : « Je pense que…, **car** le texte dit “…”. » Écoute l’autre lecture. Si elle s’appuie sur un meilleur indice, change d’avis : c’est une force."
+        },
+        {
+          "id": "ex-heritage-actuel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle action d’aujourd’hui prolonge le mieux le geste de Voltaire dans l’affaire Calas ?",
+          "competencies": ["c4.cul.lumieres.mesurer-heritage"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "collectionner des livres anciens",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "répéter une rumeur sur un accusé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "enquêter et écrire pour qu’une personne condamnée à tort soit rejugée",
+              "correct": true
+            }
+          ],
+          "explanation": "Examiner les faits, publier, défendre la justice."
+        },
+        {
+          "id": "ex-gouges-aujourdhui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La Femme naît libre et demeure égale à l’homme en droits. » Que peut-on dire de cette phrase aujourd’hui ?",
+          "competencies": ["c4.cul.lumieres.mesurer-heritage"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle est interdite.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle est devenue un principe de nos lois, qu’il faut encore faire respecter.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle était déjà appliquée partout en 1791.",
+              "correct": false
+            }
+          ],
+          "explanation": "Écrire un droit ne suffit pas : il faut qu’il soit réel dans la vie."
+        },
+        {
+          "id": "ex-reviser",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un camarade dit : « Montesquieu se moque des Persans. » Que lui réponds-tu pour l’aider à réviser son avis ?",
+          "competencies": ["c4.lec.comprendre.justifier-reviser"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Relis : c’est Rica qui raconte, et les Parisiens posent la question absurde.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Tu as raison, le titre parle de la Perse.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ton avis ne vaut rien.",
+              "correct": false
+            }
+          ],
+          "explanation": "On répond avec un indice du texte, pas avec un jugement sur la personne."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 30,
+      "blocks": [
+        {
+          "id": "ex-exemple-esclavage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu défends : « La littérature peut nous ouvrir les yeux sur une injustice. » Quel exemple choisis-tu ?",
+          "competencies": ["c4.lec.culture.argumenter-exemples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "*Candide* compte trente chapitres.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Dans *Candide*, le lecteur européen découvre ce que coute son sucre.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Voltaire a beaucoup voyagé.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’exemple montre l’effet du texte sur celui qui lit."
+        },
+        {
+          "id": "ex-exemple-prejuge",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu défends : « On juge souvent les gens sur l’apparence. » Quel exemple littéraire convient ?",
+          "competencies": ["c4.lec.culture.argumenter-exemples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rica devient invisible dès qu’il quitte son habit persan.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Olympe de Gouges écrit en 1791.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Voltaire défend Calas.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le changement d’habit prouve exactement l’argument."
+        },
+        {
+          "id": "ex-exemple-rediger",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le paragraphe.",
+          "competencies": ["c4.lec.culture.argumenter-exemples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un texte peut faire avancer les droits. {}, il oblige à voir ce que l’on préférait ignorer. {}, Olympe de Gouges reprend les mots de 1789 pour montrer que les femmes en sont exclues. {}, écrire est déjà agir.",
+          "bank": ["Ainsi", "Par exemple", "En effet"],
+          "expected": ["En effet", "Par exemple", "Ainsi"],
+          "explanation": "Explication, exemple littéraire, bilan."
+        },
+        {
+          "id": "ex-relier-hugo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XIXe siècle, Hugo dénonce le travail des enfants dans « Melancholia ». Quel lien avec les Lumières ?",
+          "competencies": ["c4.lec.culture.relier-contextes", "c4.cul.lumieres.mesurer-heritage"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il vit à la même époque que Montesquieu.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il s’oppose à leurs idées.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il continue leur combat contre l’injustice, dans la société des usines.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le contexte change (l’industrie), l’exigence de justice demeure."
+        },
+        {
+          "id": "ex-relier-dates",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Candide* (1759) et le *Traité sur la tolérance* (1763) : quel point commun de contexte ?",
+          "competencies": ["c4.lec.culture.relier-contextes", "c4.lec.oeuvre.situer-publication"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le même auteur combat, à quatre ans d’écart, des violences que son époque trouve normales.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les deux textes paraissent après la Révolution.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les deux textes sont écrits par deux auteurs ennemis.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’un passe par la fiction et l’ironie, l’autre par l’argumentation directe."
+        },
+        {
+          "id": "ex-lettre-persane",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "À la manière de Montesquieu : une voyageuse venue de très loin découvre une habitude de ton collège ou de ta ville. Elle la raconte à une amie, en vingt-cinq lignes.",
+          "competencies": ["c4.cul.lumieres.analyser-critique", "c4.cul.lumieres.mesurer-heritage"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis une habitude que plus personne ne remarque.",
+            "Décris-la comme si tu la voyais pour la première fois, sans la nommer.",
+            "Glisse une ironie (« Chose admirable ! »).",
+            "Termine par une question qui fait réfléchir."
+          ],
+          "checklist": [
+            "La voyageuse s’étonne d’une chose ordinaire.",
+            "Le lecteur reconnait l’habitude avant la fin.",
+            "On sourit, puis on réfléchit.",
+            "Je ne me moque d’aucune personne en particulier."
+          ],
+          "solution": "Chère Aïda,\nLes habitants de cette ville portent dans la main une petite vitre noire. Ils la consultent en marchant, en mangeant, et même en parlant à leurs amis. J’ai d’abord cru à une religion : ils baissent la tête devant elle avec un respect admirable.\nHier, une vitre s’est brisée. Son propriétaire a poussé un tel cri que j’ai couru chercher un médecin.\nJ’ai demandé à une enfant ce qu’on y voyait. « Les autres », m’a-t-elle répondu. Or les autres étaient assis à côté d’elle.\nDis-moi, chère Aïda : comment peut-on être si nombreux, et si seuls ?"
+        }
+      ]
+    }
+  ]
+}

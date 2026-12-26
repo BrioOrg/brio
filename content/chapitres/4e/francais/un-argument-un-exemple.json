@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "id": "un-argument-un-exemple",
+  "title": "Un argument, un exemple",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 41,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "construire un paragraphe avec un argument et un exemple ;",
+            "choisir un exemple qui prouve vraiment ;",
+            "préparer seul ton plan."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "La **thèse** est l’avis que tu défends. L’**argument** est une raison valable pour les autres. L’**exemple** est un fait précis qui l’illustre."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Lire rend plus attentif aux autres. » Qu’est-ce que c’est ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un argument",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un exemple",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une question",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une raison générale, qui sert à défendre la lecture."
+        }
+      ]
+    },
+    {
+      "id": "paragraphe",
+      "title": "Le paragraphe argumenté",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-paragraphe",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Pour les bancs publics",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Il faut garder des bancs dans les rues, d’abord parce qu’ils permettent à chacun de sortir."
+            },
+            {
+              "text": "En effet, une personne âgée ou fatiguée hésite à marcher si elle ne peut pas se reposer en route."
+            },
+            {
+              "text": "Ma voisine, par exemple, allait au marché tous les jeudis. Depuis que le banc de la place a disparu, elle ne va plus que jusqu’à la boulangerie."
+            },
+            {
+              "text": "Un simple banc rend donc la ville plus juste."
+            }
+          ]
+        },
+        {
+          "id": "table-ordre",
+          "type": "table",
+          "headers": ["Phrase", "Rôle", "Mots utiles"],
+          "rows": [
+            ["1", "la thèse et l’argument", "d’abord, parce que"],
+            ["2", "l’explication", "en effet, car"],
+            ["3", "l’exemple précis", "par exemple, c’est le cas de"],
+            ["4", "le bilan", "ainsi, donc, c’est pourquoi"]
+          ]
+        },
+        {
+          "id": "ex-argument",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’argument de ce paragraphe ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le banc de la place a disparu.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les bancs permettent à chacun de sortir.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le marché a lieu le jeudi.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux autres réponses sont des faits qui illustrent l’argument.",
+          "about": {
+            "extract": "texte-paragraphe",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-role-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’apporte l’histoire de la voisine ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle montre l’argument dans un cas réel et précis.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle donne un second argument.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle change de sujet.",
+              "correct": false
+            }
+          ],
+          "explanation": "« par exemple » l’annonce. On voit la conséquence du banc supprimé.",
+          "about": {
+            "extract": "texte-paragraphe",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "def-bon-exemple",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un bon exemple",
+          "text": "Il est **précis** (qui, quoi, où), **vrai ou vraisemblable**, et il illustre **exactement** l’argument. Il peut venir de ta vie, de l’actualité, de l’histoire ou d’un livre."
+        },
+        {
+          "id": "piege-generaliser",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un exemple ne suffit pas",
+          "text": "« Mon frère apprend l’anglais avec des jeux, **donc** les jeux apprennent l’anglais à tout le monde. » Un seul cas ne prouve pas une règle. L’argument explique, l’exemple illustre."
+        }
+      ]
+    },
+    {
+      "id": "choisir",
+      "title": "Choisir l’exemple juste",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "ex-exemple-juste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Argument : « Les animaux de compagnie apprennent la responsabilité. » Quel exemple convient ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le chien de Malik est un labrador noir.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Malik a vu un documentaire sur les loups.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Chaque matin avant les cours, Malik sort son chien, même sous la pluie.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il montre un effort régulier : c’est la responsabilité."
+        },
+        {
+          "id": "ex-faux-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi « Beaucoup de gens le disent » n’est-il pas un bon exemple ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il est vague : on ne sait ni qui, ni quand, ni quoi.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il est trop long.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il contient un verbe au présent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un fait précis se vérifie, « beaucoup de gens » non."
+        },
+        {
+          "id": "ex-litteraire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Argument : « La littérature nous met à la place des autres. » Quel exemple tiré d’un livre convient ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’*Iliade* compte vingt-quatre chants.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "J’ai lu l’*Iliade* pendant les vacances.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans l’*Iliade*, on souffre avec Andromaque, qui craint de perdre Hector.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le passage montre ce que le lecteur ressent."
+        }
+      ]
+    },
+    {
+      "id": "planifier",
+      "title": "Planifier seul",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "tip-quinze",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Cinq minutes qui en font gagner vingt",
+          "text": "1. Je reformule le sujet avec mes mots. 2. Je note **toutes** mes idées, sans trier. 3. Je garde les deux meilleures. 4. Je trouve un exemple pour chacune. 5. Je les range, la plus forte à la fin."
+        },
+        {
+          "id": "table-plan",
+          "type": "table",
+          "headers": ["Partie", "Mon plan au brouillon (mots-clés)"],
+          "rows": [
+            ["Introduction", "bancs publics : faut-il les garder ? oui"],
+            ["Argument 1 + exemple", "sortir → la voisine"],
+            ["Argument 2 + exemple", "se rencontrer → les joueurs d’échecs"],
+            ["Conclusion", "oui + proposition : un banc tous les 200 mètres"]
+          ]
+        },
+        {
+          "id": "ex-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sujet : « Faut-il interdire les écrans à table ? » Que fais-tu **en premier** ?",
+          "competencies": ["c4.ecr.produire.planifier-seul"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’écris la conclusion au propre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je reformule la question et je note mes idées.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Je cherche des synonymes de *table*.",
+              "correct": false
+            }
+          ],
+          "explanation": "Comprendre le sujet, puis chercher large."
+        },
+        {
+          "id": "ex-etapes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets les étapes dans l’ordre.",
+          "competencies": ["c4.ecr.produire.planifier-seul"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "1. {} 2. {} 3. {}",
+          "bank": ["trier et choisir", "rédiger", "noter toutes ses idées"],
+          "expected": ["noter toutes ses idées", "trier et choisir", "rédiger"],
+          "explanation": "On cherche, on trie, on écrit."
+        },
+        {
+          "id": "ex-mots-cles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi écrire son plan avec des mots-clés plutôt qu’avec des phrases ?",
+          "competencies": ["c4.ecr.produire.planifier-seul"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce que les phrases sont interdites au brouillon",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour impressionner le lecteur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour pouvoir déplacer les idées facilement et vite",
+              "correct": true
+            }
+          ],
+          "explanation": "Un plan est un outil : on doit pouvoir le changer."
+        },
+        {
+          "id": "ex-hors-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sujet : « Faut-il garder les petites gares ? » Quelle idée **écartes-tu** du plan ?",
+          "competencies": ["c4.ecr.produire.planifier-seul"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sans gare, des habitants ne peuvent plus aller travailler.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le premier train français transportait du charbon.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le train pollue moins que la voiture.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un fait historique : il ne dit pas s’il faut garder les gares aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 23,
+      "blocks": [
+        {
+          "id": "ex-assembler",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le paragraphe.",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le sport en équipe apprend à perdre. {}, chacun partage la défaite avec les autres. {}, après notre dernier match, c’est la gardienne qui a consolé tout le monde. {}, on ressort plus solide.",
+          "bank": ["Ainsi", "En effet", "Par exemple"],
+          "expected": ["En effet", "Par exemple", "Ainsi"],
+          "explanation": "Explication, exemple, bilan."
+        },
+        {
+          "id": "ex-ordre-arguments",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où places-tu ton argument le plus fort ?",
+          "competencies": ["c4.ecr.produire.planifier-seul"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à la fin",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "au milieu",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dans le titre",
+              "correct": false
+            }
+          ],
+          "explanation": "Le lecteur garde surtout en tête ce qu’il lit en dernier."
+        },
+        {
+          "id": "ex-ameliorer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La musique rend heureux, par exemple moi. » Comment améliorer cet exemple ?",
+          "competencies": ["c4.ecr.produire.argumenter-avec-exemple"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ajouter « vraiment » devant « heureux ».",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Raconter un moment précis où la musique a changé ton humeur.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Supprimer l’argument.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un exemple se raconte : un lieu, un moment, un effet."
+        },
+        {
+          "id": "ex-debat",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "« Faut-il éteindre l’éclairage des villes la nuit ? » Donne ton avis en vingt lignes, avec deux arguments et un exemple pour chacun.",
+          "competencies": [
+            "c4.ecr.produire.argumenter-avec-exemple",
+            "c4.ecr.produire.planifier-seul"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Note toutes tes idées, pour et contre, pendant cinq minutes.",
+            "Choisis ta thèse et tes deux meilleurs arguments.",
+            "Trouve un exemple précis pour chacun.",
+            "Rédige : introduction, deux paragraphes, conclusion."
+          ],
+          "checklist": [
+            "Ma thèse apparait dès l’introduction.",
+            "Chaque paragraphe contient un argument, une explication, un exemple.",
+            "Mes exemples sont précis.",
+            "Des mots de liaison relient mes phrases.",
+            "Ma conclusion propose quelque chose."
+          ],
+          "solution": "Faut-il laisser les rues éclairées toute la nuit ? Je pense qu’on peut éteindre une partie des lampes.\nD’abord, l’obscurité protège les animaux. En effet, beaucoup d’insectes tournent autour des lampadaires jusqu’à l’épuisement. Devant chez moi, par exemple, on trouve chaque matin des papillons morts sous le réverbère.\nEnsuite, la nuit appartient aussi à ceux qui la regardent. Pendant une panne, l’été dernier, toute ma rue est sortie : des enfants voyaient la Voie lactée pour la première fois.\nOn pourrait donc éteindre après minuit, sauf aux carrefours, pour que chacun rentre en sécurité."
+        }
+      ]
+    }
+  ]
+}

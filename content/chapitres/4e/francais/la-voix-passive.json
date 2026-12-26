@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "la-voix-passive",
+  "title": "La voix passive",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une phrase à la voix passive ;",
+            "passer de l’actif au passif, et retour ;",
+            "comprendre ce que le passif met en valeur."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Pour passer à la voix passive, il faut savoir trouver le **COD**. Pose la question *qui ?* ou *quoi ?* après le verbe."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le COD de « Les ouvriers restaurent la statue » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la statue",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les ouvriers",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’y en a pas.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils restaurent quoi ? « la statue »."
+        }
+      ]
+    },
+    {
+      "id": "retourner",
+      "title": "Retourner la phrase",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Un artisan **restaure** la fresque. » / « La fresque **est restaurée** par un artisan. » Le fait est le même. Mais le point de départ a changé : on parle d’abord de la fresque."
+        },
+        {
+          "id": "def-passif",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La voix passive",
+          "text": "Le **COD** de la phrase active devient **sujet**. Le verbe se met à la forme *être* + participe passé. L’ancien sujet devient **complément d’agent**, introduit par *par* (parfois *de*)."
+        },
+        {
+          "id": "table-retourner",
+          "type": "table",
+          "headers": ["Voix active", "Voix passive"],
+          "rows": [
+            [
+              "**Un orage** (sujet) abime **le toit** (COD).",
+              "**Le toit** (sujet) est abimé **par un orage** (complément d’agent)."
+            ]
+          ]
+        },
+        {
+          "id": "piege-cod",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Sans COD, pas de passif",
+          "text": "« Le public applaudit » n’a pas de COD : on ne peut pas la retourner. « Il ressemble à son père » non plus : *à son père* est un COI."
+        },
+        {
+          "id": "ex-reconnaitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est à la voix passive ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Deux chiens gardent le musée.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Deux chiens sont devant le musée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le musée est gardé par deux chiens.",
+              "correct": true
+            }
+          ],
+          "explanation": "« est gardé » : *être* + participe passé, et un complément d’agent."
+        },
+        {
+          "id": "ex-possible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase peut-on mettre à la voix passive ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La foudre a frappé le clocher.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le clocher brille au soleil.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le guide parle aux visiteurs.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle seule a un COD : « le clocher »."
+        },
+        {
+          "id": "ex-agent",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du complément d’agent.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le portrait fut volé par un collectionneur pendant la nuit.",
+          "expected": [4, 5, 6],
+          "explanation": "« par un collectionneur » : c’est lui qui fait l’action. « pendant la nuit » indique le temps."
+        }
+      ]
+    },
+    {
+      "id": "temps",
+      "title": "Garder le temps du verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "tip-etre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "*être* porte le temps",
+          "text": "Mets *être* au **même temps** que le verbe actif, puis ajoute le participe passé **accordé avec le sujet**."
+        },
+        {
+          "id": "table-temps",
+          "type": "table",
+          "headers": ["Actif", "Passif"],
+          "rows": [
+            ["On **ouvre** la salle. (présent)", "La salle **est** ouverte."],
+            ["On **ouvrait** la salle. (imparfait)", "La salle **était** ouverte."],
+            ["On **ouvrira** la salle. (futur)", "La salle **sera** ouverte."],
+            ["On **ouvrit** la salle. (passé simple)", "La salle **fut** ouverte."],
+            ["On **a ouvert** la salle. (passé composé)", "La salle **a été** ouverte."]
+          ]
+        },
+        {
+          "id": "piege-passe-compose",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*est* + participe : deux temps possibles",
+          "text": "« Elle **est partie** » est un passé composé actif : c’est **elle** qui part. « Elle **est peinte** par un élève » est un présent passif : **quelqu’un** la peint. Question à poser : le sujet fait-il l’action, ou la subit-il ?"
+        },
+        {
+          "id": "ex-present",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets le verbe à la voix passive, au présent.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les tableaux (nettoyer) {} par une spécialiste.",
+          "expected": [["sont nettoyés"]],
+          "explanation": "*être* au présent + participe accordé avec « Les tableaux »."
+        },
+        {
+          "id": "ex-futur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets le verbe à la voix passive, au futur.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La grotte (fermer) {} au public.",
+          "expected": [["sera fermée"]],
+          "explanation": "*sera* + participe au féminin singulier. L’agent n’est pas dit."
+        },
+        {
+          "id": "ex-faux-passif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est à la voix **active** ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les visiteurs sont accueillis par un guide.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les visiteurs sont surpris par l’alarme.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les visiteurs sont entrés par la grande porte.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont eux qui entrent : passé composé avec *être*. « par la grande porte » est un lieu, pas un agent."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi",
+      "title": "Pourquoi choisir le passif ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "def-effets",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trois bonnes raisons",
+          "text": "**Mettre en avant** ce qui subit l’action : « Le roi est assassiné ! » **Taire** celui qui agit, inconnu ou sans importance : « Le tableau a été volé. » **Garder le même sujet** d’une phrase à l’autre."
+        },
+        {
+          "id": "ex-taire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La vitre a été brisée », dit un élève à son professeur. Que cache cette phrase ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ce qui a été brisé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "qui a brisé la vitre",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le moment où il parle",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans complément d’agent, on ne sait pas qui est responsable."
+        },
+        {
+          "id": "ex-effet-titre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un journal titre-t-il « Un trésor découvert par des écoliers » ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour cacher qui a découvert le trésor",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce que « découvrir » n’a pas de COD",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour mettre le trésor en avant",
+              "correct": true
+            }
+          ],
+          "explanation": "Le nom important est placé en tête. (Dans un titre, *être* est souvent supprimé.)"
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-passif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la voix passive.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Un voleur ouvre la vitrine.",
+          "expected": ["La vitrine est ouverte par un voleur."],
+          "explanation": "« la vitrine » devient sujet, *être* au présent, participe au féminin."
+        },
+        {
+          "id": "ex-actif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la voix active.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "La statue fut découverte par un berger.",
+          "expected": ["Un berger découvrit la statue."],
+          "explanation": "« fut » est au passé simple : « découvrit » aussi."
+        },
+        {
+          "id": "ex-passe-compose",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la voix passive.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Une élève a trouvé les clés.",
+          "expected": ["Les clés ont été trouvées par une élève."],
+          "explanation": "Passé composé d’*être* : « ont été ». Le participe s’accorde avec « Les clés »."
+        },
+        {
+          "id": "ex-temps",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les salles étaient éclairées par des bougies. » À quel temps est le verbe ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "plus-que-parfait actif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "imparfait passif",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "présent passif",
+              "correct": false
+            }
+          ],
+          "explanation": "« étaient » est à l’imparfait : des bougies **éclairaient** les salles."
+        },
+        {
+          "id": "ex-de",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La directrice est respectée de tous. » Quelle est la fonction de « de tous » ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "complément d’agent",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "complément du nom",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "COD",
+              "correct": false
+            }
+          ],
+          "explanation": "« Tous respectent la directrice. » Avec les verbes de sentiment, l’agent est souvent introduit par *de*."
+        },
+        {
+          "id": "ex-retour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le château est entouré par une forêt que hantent des loups. » Quelle est la version active ?",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des loups entourent le château de forêts.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une forêt que hantent des loups entoure le château.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le château entoure une forêt que hantent des loups.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’agent est tout le groupe « une forêt que hantent des loups »."
+        },
+        {
+          "id": "ex-fait-divers",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris un fait divers de cinq phrases sur un vol au musée. Emploie trois phrases passives, dont une sans complément d’agent. Explique ton choix pour chacune.",
+          "competencies": ["c4.gra.conjugaison.construire-voix-passive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Un masque ancien **a été volé** cette nuit (agent inconnu). La porte **a été forcée par un professionnel** (la porte d’abord). Le gardien n’a rien entendu. Les empreintes **seront étudiées par un laboratoire** (les empreintes comptent plus que le laboratoire). La salle reste fermée."
+        }
+      ]
+    }
+  ]
+}

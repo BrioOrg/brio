@@ -243,10 +243,13 @@ development exception of `content/AUTHORING.md` (rule 3). They remain due before
 
 **5e is complete**: 64 skills, 23 chapters, year plan in
 [`content/chapitres/5e/francais/README.md`](../../content/chapitres/5e/francais/README.md) (#579).
-Like 6e, it is published under the development exception and still needs a French teacher's review
+**4e is complete**: 75 skills, 26 chapters, year plan in
+[`content/chapitres/4e/francais/README.md`](../../content/chapitres/4e/francais/README.md) (#581).
+It follows the 2026 programme, in force in 4e in September 2027, as maths already does.
+Like 6e, both are published under the development exception and still need a French teacher's review
 before real students join.
 
-5e first (its programme is in force), then 4e. Sort into groups, dictation, read-aloud and artwork
+Sort into groups, dictation, read-aloud and artwork
 (G9) come here. 3e and French brevet papers come last: the 3e programme changes in 2028.
 
 ### Order of work

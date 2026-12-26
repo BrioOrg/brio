@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "id": "radicaux-et-terminaisons",
+  "title": "Radicaux et terminaisons : les verbes difficiles",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "prévoir comment le radical d’un verbe change ;",
+            "écrire sans erreur *je jette, il peint, nous mangeons* ;",
+            "réussir l’impératif."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une forme verbale = un **radical** (le sens) + une **terminaison** (la personne et le temps) : *nous chant-ons*."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « vous finissez », quelle est la terminaison ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "-ez",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "-issez",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "-ssez",
+              "correct": false
+            }
+          ],
+          "explanation": "Le radical est *finiss-*."
+        }
+      ]
+    },
+    {
+      "id": "plusieurs-radicaux",
+      "title": "Un verbe, plusieurs radicaux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "je **boi**s, nous **buv**ons, ils **boiv**ent : trois radicaux pour un seul verbe. Pour bien conjuguer au présent, il suffit souvent de connaitre ces **trois formes**."
+        },
+        {
+          "id": "table-radicaux",
+          "type": "table",
+          "headers": ["Infinitif", "je / tu / il", "nous / vous", "ils"],
+          "rows": [
+            ["boire", "je bois", "nous **buv**ons", "ils **boiv**ent"],
+            ["recevoir", "je reçois", "nous **recev**ons", "ils **reçoiv**ent"],
+            ["venir", "je viens", "nous **ven**ons", "ils **vienn**ent"],
+            ["devoir", "je dois", "nous **dev**ons", "ils **doiv**ent"],
+            ["craindre", "je crains", "nous **craign**ons", "ils **craign**ent"],
+            ["résoudre", "je résous", "nous **résolv**ons", "ils **résolv**ent"]
+          ]
+        },
+        {
+          "id": "tip-imparfait",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le radical de *nous* sert deux fois",
+          "text": "Le radical de *nous* au présent donne tout l’imparfait (sauf pour *être* : j’**ét**ais) : nous **craign**ons → je **craign**ais ; nous **résolv**ons → il **résolv**ait."
+        },
+        {
+          "id": "piege-dites",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois intrus à *vous*",
+          "text": "vous **êtes**, vous **faites**, vous **dites** : pas de *-ez*. Mais on écrit « vous **contredisez** », « vous **interdisez** »."
+        },
+        {
+          "id": "ex-boire",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les chevaux (boire) {} à la fontaine.",
+          "expected": [["boivent"]],
+          "explanation": "*ils* : radical *boiv-*."
+        },
+        {
+          "id": "ex-craindre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Autrefois, on (craindre) {} les loups.",
+          "expected": [["craignait"]],
+          "explanation": "*nous craignons* → *craign-* + *-ait*."
+        },
+        {
+          "id": "ex-dire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Vous … toujours la même chose. » Quelle forme convient ?",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "disez",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "diser",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dites",
+              "correct": true
+            }
+          ],
+          "explanation": "*vous dites*, comme *vous faites*."
+        },
+        {
+          "id": "ex-resoudre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous (résoudre) {} l’énigme.",
+          "expected": [["résolvons"]],
+          "explanation": "Le *d* disparait et un *v* apparait."
+        }
+      ]
+    },
+    {
+      "id": "dre-tre",
+      "title": "Les verbes en -dre et -tre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-dre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Garder ou perdre le *d*",
+          "text": "Les verbes en *-dre* **gardent le d** : *je prends, tu perds, il répond*. **Sauf** ceux en *-indre* et *-soudre* : je pein**s**, il pein**t**, je résou**s**, il résou**t**."
+        },
+        {
+          "id": "def-tre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les verbes en *-ttre* et *-aitre*",
+          "text": "*mettre, battre* : un seul *t* au singulier (*je mets, il met*), deux au pluriel (*nous mettons*). *connaitre* : *je connais, il connait*."
+        },
+        {
+          "id": "ex-peindre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le décorateur … le mur. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "peint",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "peind",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "peins",
+              "correct": false
+            }
+          ],
+          "explanation": "*peindre* est en *-indre* : pas de *d*."
+        },
+        {
+          "id": "ex-repondre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’écho nous (répondre) {}.",
+          "expected": [["répond"]],
+          "explanation": "*répondre* n’est pas en *-indre* : il garde son *d*, sans *t*."
+        },
+        {
+          "id": "ex-battre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Son cœur (battre) {} et ses mains (battre) {} la mesure.",
+          "expected": [["bat"], ["battent"]],
+          "explanation": "Un *t* au singulier, deux au pluriel."
+        }
+      ]
+    },
+    {
+      "id": "er",
+      "title": "Les verbes en -er qui bougent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-er",
+          "type": "table",
+          "headers": ["Verbes en…", "Règle", "Exemples"],
+          "rows": [
+            ["-ger", "un *e* devant *a* et *o*", "nous man**ge**ons, il man**ge**ait"],
+            ["-cer", "un *ç* devant *a* et *o*", "nous lan**ç**ons, il lan**ç**ait"],
+            [
+              "-yer",
+              "*y* → *i* devant un *e* muet (au choix pour *-ayer* : *je paie, je paye*)",
+              "je netto**i**e, nous nettoyons"
+            ],
+            [
+              "-eler, -eter",
+              "accent grave ou consonne double",
+              "je p**è**le, j’ach**è**te ; mais j’appe**ll**e, je je**tt**e"
+            ],
+            ["-é.er", "*é* → *è* devant une finale muette", "je c**è**de, nous cédons"]
+          ]
+        },
+        {
+          "id": "tip-oreille",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pense au son",
+          "text": "*g* et *c* sont durs devant *a* et *o*. Le *e* et la cédille gardent le son doux : « nous man**ge**ons », « il pla**ç**ait »."
+        },
+        {
+          "id": "ex-ger-cer",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il (plonger) {} la main dans le sac et (commencer) {} à rire.",
+          "expected": [["plongeait"], ["commençait"]],
+          "explanation": "Devant *a* : *ge* et *ç*."
+        },
+        {
+          "id": "ex-jeter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Tu … un œil par la fenêtre. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "jetes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "jète",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "jettes",
+              "correct": true
+            }
+          ],
+          "explanation": "*jeter* et *appeler* doublent la consonne devant un *e* muet."
+        }
+      ]
+    },
+    {
+      "id": "imperatif",
+      "title": "L’impératif : un s ou pas ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-imperatif",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La 2e personne du singulier",
+          "text": "Pas de *s* aux verbes en *-er* : « Chante ! », « Va ! ». Pas de *s* non plus à « Ouvre ! », « Cueille ! », « Aie ! », « Sache ! ». Les autres verbes prennent un *s* : « Finis ! », « Prends ! »."
+        },
+        {
+          "id": "piege-manges-en",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le *s* de liaison",
+          "text": "Devant *en* et *y*, le *s* revient pour l’oreille : « Mange**s**-en ! », « Va**s**-y ! »."
+        },
+        {
+          "id": "ex-imperatif-er",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ranges tes affaires !",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Range tes affaires !",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Rangent tes affaires !",
+              "correct": false
+            }
+          ],
+          "explanation": "Verbe en *-er* : pas de *s* à l’impératif singulier."
+        },
+        {
+          "id": "ex-imperatif",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’impératif, 2e personne du singulier.",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Paul, (prendre) {} ton sac et (venir) {} vite !",
+          "expected": [["prends"], ["viens"]],
+          "explanation": "Ces deux verbes ne sont pas en *-er* : *s* final."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le sorcier » par « Les sorciers ».",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le sorcier reçoit une lettre et tient sa promesse.",
+          "expected": [
+            "Les sorciers reçoivent une lettre et tiennent leur promesse.",
+            "Les sorciers reçoivent une lettre et tiennent leurs promesses."
+          ],
+          "explanation": "*reçoiv-*, *tienn-* : les radicaux de *ils*."
+        },
+        {
+          "id": "ex-nous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Je » par « Nous ».",
+          "competencies": [
+            "c4.gra.conjugaison.maitriser-radicaux",
+            "c4.voc.orthographe.raisonner-radicaux-verbaux"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je nettoie la cage et je nourris l’oiseau.",
+          "expected": [
+            "Nous nettoyons la cage et nous nourrissons l’oiseau.",
+            "Nous nettoyons la cage et nourrissons l’oiseau."
+          ],
+          "explanation": "Le *y* revient devant *-ons* ; *nourrir* prend *-iss-*."
+        },
+        {
+          "id": "ex-eteindre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il … la lampe. » Quelle forme convient ?",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "éteind",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "éteins",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "éteint",
+              "correct": true
+            }
+          ],
+          "explanation": "*éteindre* : verbe en *-indre*, le *d* disparait."
+        },
+        {
+          "id": "ex-contredire",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.conjugaison.maitriser-radicaux"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "template": "Vous me (contredire) {} sans cesse et vous (faire) {} la moue.",
+          "expected": [["contredisez"], ["faites"]],
+          "explanation": "Attention : *vous dites*, mais *vous contredisez*."
+        },
+        {
+          "id": "ex-vas-y",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c4.voc.orthographe.raisonner-radicaux-verbaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Va-y et rapporte du pain.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Vas-y et rapporte du pain.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Vas-y et rapportes du pain.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le *s* de liaison devant *y* ; pas de *s* à « rapporte »."
+        },
+        {
+          "id": "ex-recette",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris une recette de potion en six étapes à l’impératif singulier. Emploie *prendre, éteindre, mélanger, jeter, mettre, aller* (avec *y*).",
+          "competencies": [
+            "c4.voc.orthographe.raisonner-radicaux-verbaux",
+            "c4.gra.conjugaison.maitriser-radicaux"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : **Prends** trois orties. **Mets**-les dans un chaudron. **Mélange** pendant une heure. **Jette** une plume de corbeau. **Éteins** le feu. La forêt t’attend : **vas-y** sans lampe."
+        }
+      ]
+    }
+  ]
+}

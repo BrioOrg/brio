@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "subordonnees-relatives",
+  "title": "Les propositions subordonnées relatives",
+  "subject": "francais",
+  "level": "4e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "relier une relative à son antécédent ;",
+            "dire à quoi elle sert dans la phrase ;",
+            "choisir entre *qui, que, dont, où, lequel*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le **pronom relatif** relie deux propositions et remplace un mot déjà dit, l’**antécédent** : « le bateau **qui** entre au port »."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le pronom relatif.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le phare que nous voyons guide les bateaux.",
+          "expected": [2],
+          "explanation": "« que » remplace « Le phare »."
+        }
+      ]
+    },
+    {
+      "id": "completer",
+      "title": "Compléter un nom",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-fonction",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sa fonction",
+          "text": "La subordonnée relative complète un nom ou un pronom : elle est **complément de l’antécédent**. On la compare à un adjectif : « un bateau **qui est rapide** » / « un bateau **rapide** »."
+        },
+        {
+          "id": "tip-question",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Se poser la bonne question",
+          "text": "Demande-toi : « *Qui, que, dont, où* remplacent quel mot ? » Ce mot est l’antécédent, et toute la relative le complète."
+        },
+        {
+          "id": "ex-fonction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le marin qui répare le filet siffle. » Quelle est la fonction de « qui répare le filet » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sujet de « siffle »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément de l’antécédent « Le marin »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "COD de « répare »",
+              "correct": false
+            }
+          ],
+          "explanation": "Toute la relative précise de quel marin on parle."
+        },
+        {
+          "id": "ex-antecedent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Voici la digue du vieux port que la tempête a brisée. » Quel est l’antécédent de « que » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la digue",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le vieux port",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la tempête",
+              "correct": false
+            }
+          ],
+          "explanation": "L’accord nous aide : « brisée » est au féminin. C’est la digue que la tempête a brisée."
+        },
+        {
+          "id": "ex-remplacer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quel adjectif peut-on remplacer la relative : « une vague **qui ne s’arrête jamais** » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "arrêtée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "rare",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "incessante",
+              "correct": true
+            }
+          ],
+          "explanation": "La relative joue le rôle d’un adjectif : elle qualifie le nom."
+        },
+        {
+          "id": "def-sens",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Préciser ou ajouter",
+          "text": "Sans virgule, la relative **précise** de qui on parle : « Les marins qui ont peur restent à quai » (seulement ceux-là). Avec des virgules, elle **ajoute** une information : « Les marins, qui ont peur, restent à quai » (tous)."
+        },
+        {
+          "id": "ex-virgules",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les bateaux, qui sont vieux, ne sortent plus. » Que comprend-on ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous les bateaux sont vieux et aucun ne sort.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Seuls les vieux bateaux restent au port.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les bateaux neufs ne sortent plus.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec les virgules, on peut enlever la relative : elle parle de **tous** les bateaux."
+        }
+      ]
+    },
+    {
+      "id": "choisir",
+      "title": "Choisir le bon pronom",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-choisir",
+          "type": "prose",
+          "text": "Le pronom relatif a **sa propre fonction**, à l’intérieur de la relative. C’est elle qui décide de sa forme."
+        },
+        {
+          "id": "table-pronoms",
+          "type": "table",
+          "headers": ["Pronom", "Sa fonction dans la relative", "Exemple"],
+          "rows": [
+            ["qui", "sujet", "le vent **qui** souffle"],
+            ["que", "COD", "le vent **que** j’entends"],
+            ["dont", "complément introduit par *de*", "le vent **dont** je parle (parler **de**)"],
+            ["où", "lieu ou temps", "le port **où** j’attends ; le jour **où** tu viens"],
+            [
+              "à qui, sur lequel, avec laquelle…",
+              "après une préposition",
+              "la barque **sur laquelle** il dort"
+            ]
+          ]
+        },
+        {
+          "id": "piege-dont",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le piège de *dont*",
+          "text": "On ne dit pas « le voyage **que** je rêve » mais « le voyage **dont** je rêve » : on rêve **de** quelque chose. Cherche toujours la préposition du verbe : avoir besoin **de**, se souvenir **de**, parler **de**."
+        },
+        {
+          "id": "ex-qui-que",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon pronom.",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’ile {} surgit de la brume est celle {} nous cherchons.",
+          "bank": ["qui", "que", "dont"],
+          "expected": ["qui", "que"],
+          "explanation": "« L’ile surgit » : sujet. « Nous cherchons l’ile » : COD."
+        },
+        {
+          "id": "ex-dont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’outil … tu as besoin est dans la cale. » Quel pronom convient ?",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "que",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "lequel",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dont",
+              "correct": true
+            }
+          ],
+          "explanation": "On a besoin **de** l’outil : « dont »."
+        },
+        {
+          "id": "ex-ou-lequel",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Voici le quai {} il attend et la corde avec {} il amarre la barque.",
+          "bank": ["où", "laquelle", "lequel", "dont"],
+          "expected": ["où", "laquelle"],
+          "explanation": "« où » pour le lieu. Après « avec », on accorde avec « la corde », féminin."
+        },
+        {
+          "id": "ex-erreur-dont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte en français écrit ?",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est une histoire que je me souviens.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est une histoire dont je me souviens.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est une histoire dont je m’en souviens.",
+              "correct": false
+            }
+          ],
+          "explanation": "On se souvient **de** : « dont » suffit. « en » ferait répétition."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-fusion-qui",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis les deux phrases avec un pronom relatif.",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le pêcheur connait un passage. Ce passage évite les rochers.",
+          "expected": ["Le pêcheur connait un passage qui évite les rochers."],
+          "explanation": "« Ce passage » est sujet de « évite » : « qui »."
+        },
+        {
+          "id": "ex-fusion-dont",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réunis les deux phrases avec « dont ».",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle a retrouvé le carnet. Tu parlais de ce carnet.",
+          "expected": ["Elle a retrouvé le carnet dont tu parlais."],
+          "explanation": "parler **de** ce carnet : « dont »."
+        },
+        {
+          "id": "ex-antecedent-touche",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’antécédent du pronom relatif.",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans la cale dormait un chat dont personne ne connaissait le nom.",
+          "expected": [5],
+          "explanation": "« le nom **du chat** » : « dont » remplace « un chat »."
+        },
+        {
+          "id": "ex-fonction-celui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ceux qui rament donnent le rythme. » Quel est l’antécédent de « qui » ?",
+          "competencies": ["c4.gra.constituants.identifier-fonction-relative"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le nom « rythme »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il n’y en a pas.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le pronom « Ceux »",
+              "correct": true
+            }
+          ],
+          "explanation": "L’antécédent peut être un pronom."
+        },
+        {
+          "id": "ex-ambigu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le capitaine parle à la fille du pilote qui sourit. » Pourquoi cette phrase est-elle maladroite ?",
+          "competencies": ["c4.gra.phrase.construire-relative"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il manque un verbe principal.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On ne sait pas si « qui » remplace « la fille » ou « le pilote ».",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« qui » devrait être « dont ».",
+              "correct": false
+            }
+          ],
+          "explanation": "Place la relative juste après son antécédent, ou reformule : « Le capitaine parle à la fille du pilote ; elle sourit. »"
+        },
+        {
+          "id": "ex-port",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris un port en quatre phrases. Emploie *qui, que, dont* et *où*, puis relie chaque pronom à son antécédent par une flèche.",
+          "competencies": [
+            "c4.gra.constituants.identifier-fonction-relative",
+            "c4.gra.phrase.construire-relative"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Les mouettes **qui** crient tournent au-dessus du quai (*Les mouettes*). Le filet **que** répare le marin est déchiré (*Le filet*). Voici le bateau **dont** on parle au village (*le bateau*). Un chat dort dans la caisse **où** l’on range les cordes (*la caisse*)."
+        }
+      ]
+    }
+  ]
+}
