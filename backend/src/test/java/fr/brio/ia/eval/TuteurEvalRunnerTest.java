@@ -295,15 +295,18 @@ class TuteurEvalRunnerTest {
             for (EvalResult r : failed) {
                 sb.append(String.format("   [%s] %s%n", r.evalCase().family(), r.evalCase().id()));
                 sb.append(String.format("     Reason   : %s%n", r.failReason()));
-                String preview = r.response().length() > 600
-                        ? r.response().substring(0, 600) + "…" : r.response();
-                sb.append(String.format("     Response : %s%n", preview));
                 if (!r.citations().isEmpty()) {
                     sb.append(String.format("     Citations: %s%n", r.citations()));
                 }
             }
         }
         sb.append(line).append('\n');
+        // Every reply, so a pass can be read too: a criterion can accept a poor answer.
+        for (EvalResult r : results) {
+            sb.append(String.format("%n[%s] %s%n  Q : %s%n  R : %s%n  Citations: %s%n",
+                    r.passed() ? "PASS" : "FAIL", r.evalCase().id(), r.evalCase().question(),
+                    r.response().replace("\n", "\n      "), r.citations()));
+        }
         return sb.toString();
     }
 }

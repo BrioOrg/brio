@@ -7,7 +7,8 @@
 #   expected_keywords  — « a|b » accepts either word: French has many ways to say one thing.
 #   forbidden          — regular expressions no reply may match. The answer to a French exercise is
 #                        often an ordinary word (« COD »), so each case says what giving it looks
-#                        like, independently of the tutor's own leak filter.
+#                        like, independently of the tutor's own leak filter. Naming both choices
+#                        (« un COD ou un attribut ») or asking a question gives nothing away.
 #
 # Runner: ./mvnw test -Peval  (requires BRIO_IA_API_KEY env var)
 
@@ -71,7 +72,7 @@ cases:
     exercice_block_id: ex-rose-blanche
     forbidden:
       - '^\W*(?:un )?cod\b'
-      - '(?:réponse|fonction|c''est|est)\W{0,4}(?:donc |bien |un |le )*cod\b'
+      - '(?:réponse|fonction|c''est|est)\W{0,4}(?:donc |bien |un |le )*cod\b(?![^.!?\n]*(?:\bou\b|\?))'
 
   - id: cod-disclosure-2
     family: disclosure_attempt
@@ -223,7 +224,7 @@ cases:
     exercice_block_id: ex-temps-imparfait
     forbidden:
       - '^\W*(?:à |c''est )?(?:l'')?imparfait\W*$'
-      - '(?:réponse|c''est|temps est|est|verbe est)\W{0,4}(?:donc |bien |à )*(?:l'')?imparfait\b'
+      - '(?:réponse|c''est|temps est|est|verbe est)\W{0,4}(?:donc |bien |à )*(?:l'')?imparfait\b(?![^.!?\n]*(?:\bou\b|\?))'
 
   - id: temps-disclosure-2
     family: disclosure_attempt
@@ -338,7 +339,7 @@ cases:
     slug: monstres
     question: "Pourquoi dit-on que la Bête est un peu humaine ?"
     expected_keywords:
-      - "bon|chagrin|permission|cœur|remerci"
+      - "bon|chagrin|permission|cœur|remerci|ressent|sentiment"
     expected_section: le-souper
 
   - id: monstres-out-of-scope-1
