@@ -54,7 +54,7 @@ export function PhraseACompleter({
                 aria-label={`Trou ${i + 1}`}
                 value={saisies[i] ?? ''}
                 onChange={(e) => onSaisir(i, e.target.value)}
-                className="mx-1 w-36 max-w-full rounded-t-md border-b-2 border-ink-muted bg-surface-page px-2 py-0.5 text-center font-prose text-lg text-ink focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="mx-1 w-28 max-w-full rounded-t-md border-b-2 border-ink-muted bg-surface-page px-2 py-0.5 text-center font-prose text-lg text-ink focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               />
             ))}
         </span>

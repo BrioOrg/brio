@@ -156,6 +156,8 @@ Each line is one issue and one pull request, unless marked otherwise. Size: S, M
 **Progress (2026-12-26).** Phase 0 and lots 1.1 to 1.4 are built. The pilot chapter (1.6) is written, in
 draft, and awaits a teacher's review. Lot 1.5 is partial: the leak filter covers typed and tile answers;
 picked words and the French evaluation set remain, the latter needing an API key to run.
+Phase 2 is built: analysed sentence (2.1, 2.2, ADR 0061), typed blanks and rewriting (2.3, 2.4, ADR 0062).
+Its pilot chapter (2.5) is a draft awaiting the same review.
 
 ### Phase 0 — Foundations
 

@@ -28,7 +28,7 @@ les faire travailler ni les corriger (ADR 0058).
 | `groupe-nominal` | Le groupe nominal et ses accords | `c3.gra.classes.identifier-groupe-nominal`<br>`c3.gra.groupe-nominal.distinguer-expansions`<br>`c3.gra.accords.accorder-groupe-nominal` | 🔲 |
 | `pronoms-personnels` | Les pronoms personnels | `c3.gra.classes.identifier-pronoms`<br>`c3.gra.classes.trouver-antecedent` | 🔲 |
 | `sujet-et-verbe` | Le sujet et l’accord du verbe | `c3.gra.accords.accorder-sujet-verbe` | 🔲 |
-| `cod-ou-attribut` | COD ou attribut du sujet ? | `c3.gra.phrase.distinguer-attribut-cod`<br>`c3.gra.phrase.manipuler-constituants` | 🔲 |
+| `cod-ou-attribut` | COD ou attribut du sujet ? | `c3.gra.phrase.distinguer-attribut-cod`<br>`c3.gra.phrase.manipuler-constituants` | 📝 |
 | `phrase-simple` | Analyser une phrase simple | `c3.gra.phrase.identifier-constituants` | 🔲 |
 | `phrase-complexe` | Phrase simple, phrase complexe | `c3.gra.phrase-complexe.reconnaitre-proposition`<br>`c3.gra.phrase-complexe.distinguer-simple-complexe` | 🔲 |
 | `relier-les-propositions` | Juxtaposer, coordonner, subordonner | `c3.gra.phrase-complexe.reconnaitre-articulations`<br>`c3.gra.phrase-complexe.distinguer-conjonctions` | 🔲 |
