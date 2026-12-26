@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: 'Commencer — brio',
 }
 
+// Never kept by the browser: the middleware must see every visit, the Back button's included, to
+// send a student who has a password to choose back to it (ADR 0036 §5).
+export const dynamic = 'force-dynamic'
+
 type Door = {
   href: string
   icon: string

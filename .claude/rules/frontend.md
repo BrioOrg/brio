@@ -64,8 +64,11 @@ Once they appear in the spec, replace the manual wrapper with a generated typed 
   project and a `mobile` one (Pixel 7, touch).
 - They run against `web/e2e/fake-backend.mjs`, not the real backend. It serves chapters straight
   from `content/`, stripped the way ingestion strips them, so fixtures never drift.
-- Playwright starts the fake backend (port 8099) and `next dev` (port 3100) itself. It must be
-  `next dev`: the `/api` rewrite the browser relies on exists only in development.
-- CI splits them over four machines (job `e2e`); one part locally: `pnpm test:e2e -- --shard=1/4`.
+- They run on the **production build**, like a deployed environment: `web/e2e/edge.mjs` plays
+  Caddy's part on port 3100, sending `/api` to the fake backend (8099) and the rest to the built
+  server (3101). Playwright starts all of it.
+- `pnpm test:e2e` builds first. `playwright test` alone runs on the last build: rebuild after
+  changing the app.
+- CI splits them over three machines (job `e2e`); one part locally: `pnpm test:e2e -- --shard=1/3`.
 - A test that needs another endpoint adds a route to the fake backend, returning only what the
   real backend would return.
