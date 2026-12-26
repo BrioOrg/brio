@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "id": "formation-des-mots",
+  "title": "La formation des mots",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "découper un mot en préfixe, radical et suffixe ;",
+            "distinguer les mots simples, dérivés et composés ;",
+            "deviner le sens d’un mot grâce à son origine ;",
+            "écrire sans erreur des mots très fréquents."
+          ]
+        },
+        {
+          "id": "rappel-famille",
+          "type": "prose",
+          "text": "Des mots qui partagent une même partie et un sens proche forment une **famille** : **dent**, **dent**iste, **dent**aire, é**dent**é."
+        },
+        {
+          "id": "ex-rappel-famille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’est **pas** de la famille de *terre* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "terrain",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "terrible",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "enterrer",
+              "correct": false
+            }
+          ],
+          "explanation": "*terrible* vient d’un mot qui veut dire « effrayer ». *terrain* et *enterrer* parlent bien de la terre. Il faut que le **sens** soit proche, pas seulement les lettres."
+        },
+        {
+          "id": "ex-rappel-classe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la classe du mot « lentement » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un adjectif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un nom",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un adverbe",
+              "correct": true
+            }
+          ],
+          "explanation": "« Il marche lentement » : le mot est invariable et précise le verbe. C’est un adverbe, formé sur l’adjectif *lent*."
+        }
+      ]
+    },
+    {
+      "id": "decouper-un-mot",
+      "title": "Découper un mot",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Dans un atelier d’inventeurs, un panneau dit : « Objets **indémontables** ». Tu n’as peut-être jamais lu ce mot. Pourtant, tu peux le comprendre en le découpant : *in-dé-mont-able-s*."
+        },
+        {
+          "id": "def-parties",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Préfixe, radical, suffixe",
+          "text": "Le **radical** porte le sens principal du mot. Le **préfixe** s’ajoute **avant** le radical, le **suffixe** s’ajoute **après** : *re-* + *coll-* + *-age* → **recollage**."
+        },
+        {
+          "id": "table-prefixes",
+          "type": "table",
+          "headers": ["Préfixe", "Sens", "Exemples"],
+          "rows": [
+            ["*re-*, *ré-*", "de nouveau", "refaire, réécrire"],
+            [
+              "*in-*, *im-*, *ir-*, *il-*",
+              "le contraire",
+              "invisible, impossible, irréel, illisible"
+            ],
+            ["*dé-*, *dés-*", "l’action contraire", "démonter, désordre"],
+            ["*pré-*", "avant", "prévoir, préhistoire"],
+            ["*sur-*", "au-dessus, trop", "survoler, surcharger"]
+          ]
+        },
+        {
+          "id": "table-suffixes",
+          "type": "table",
+          "headers": ["Suffixe", "Ce qu’il forme", "Exemples"],
+          "rows": [
+            ["*-eur*, *-euse*", "celui ou celle qui fait", "danseur, coiffeuse"],
+            ["*-able*, *-ible*", "ce qu’on peut faire", "lavable, lisible"],
+            ["*-ette*", "quelque chose de petit", "maisonnette, fourchette"],
+            ["*-ment*", "un adverbe, ou le nom d’une action", "doucement, rangement"],
+            ["*-té*, *-esse*", "une qualité", "bonté, souplesse"]
+          ]
+        },
+        {
+          "id": "tip-radical",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le radical peut changer un peu",
+          "text": "*fleur* → **flor**al ; *lent* → **lent**eur ; *voix* → **voc**al. Le sens, lui, reste proche."
+        },
+        {
+          "id": "ex-decouper",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque partie du mot « replantable ».",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "« re » est le {}, « plant » est le {}, « able » est le {}.",
+          "bank": ["suffixe", "préfixe", "radical"],
+          "expected": ["préfixe", "radical", "suffixe"],
+          "explanation": "*re-* veut dire « de nouveau », *plant-* porte le sens, *-able* veut dire « qu’on peut ». Replantable : qu’on peut planter de nouveau."
+        },
+        {
+          "id": "ex-sens-prefixe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « surchauffer un moteur » ?",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le chauffer de nouveau.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’empêcher de chauffer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le chauffer trop.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le préfixe *sur-* veut dire « trop » ou « au-dessus ». « De nouveau » se dirait avec *re-*."
+        },
+        {
+          "id": "ex-contraires",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Ajoute un préfixe pour écrire le contraire.",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Une vis visible ou une vis {}. Un plan lisible ou un plan {}. Un rêve possible ou un rêve {}.",
+          "expected": [["invisible"], ["illisible"], ["impossible"]],
+          "explanation": "Le même préfixe change de forme : *in-* devient *il-* devant *l*, et *im-* devant *p*."
+        },
+        {
+          "id": "ex-faux-prefixe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel mot « re » est-il un préfixe ?",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "requin",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "renard",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "redire",
+              "correct": true
+            }
+          ],
+          "explanation": "Redire, c’est **dire de nouveau**. *requin* et *renard* ne se découpent pas."
+        }
+      ]
+    },
+    {
+      "id": "simple-derive-compose",
+      "title": "Mots simples, dérivés, composés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-formation",
+          "type": "table",
+          "headers": ["Sorte de mot", "Comment il est fait", "Exemples"],
+          "rows": [
+            ["**Simple**", "On ne peut pas le découper", "roue, table, vert"],
+            [
+              "**Dérivé**",
+              "Un radical et un préfixe, un suffixe, ou les deux",
+              "rouler, tablette, verdure"
+            ],
+            ["**Composé**", "Plusieurs mots réunis", "tire-bouchon, pomme de terre, portemanteau"]
+          ]
+        },
+        {
+          "id": "piege-compose",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un mot composé n’a pas toujours de trait d’union",
+          "text": "*porte-clés* a un trait d’union, *chemin de fer* n’en a pas et *passeport* s’écrit en un seul mot. Tous les trois sont composés."
+        },
+        {
+          "id": "ex-compose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces mots est composé ?",
+          "competencies": ["c3.voc.relations.distinguer-formation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "chou-fleur",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "fleuriste",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "fleur",
+              "correct": false
+            }
+          ],
+          "explanation": "*chou* + *fleur* : deux mots réunis pour nommer un légume. *fleuriste* est dérivé, avec le suffixe *-iste*. *fleur* est un mot simple."
+        },
+        {
+          "id": "ex-classer-mots",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Mot simple, dérivé ou composé ?",
+          "competencies": ["c3.voc.relations.distinguer-formation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« ouvre-boîte » est {}. « clou » est {}. « bricolage » est {}.",
+          "bank": ["dérivé", "composé", "simple"],
+          "expected": ["composé", "simple", "dérivé"],
+          "explanation": "« ouvre-boîte » réunit *ouvre* et *boîte*. « clou » ne se découpe pas. « bricolage » ajoute le suffixe *-age* au radical de *bricoler*."
+        },
+        {
+          "id": "ex-deriver",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le nom de la personne qui fait ce métier ou cette action (au masculin).",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il invente : c’est un {}. Il danse : c’est un {}. Il sculpte : c’est un {}.",
+          "expected": [["inventeur"], ["danseur"], ["sculpteur"]],
+          "explanation": "Le suffixe *-eur* forme le nom de celui qui fait l’action. Dans *sculpteur*, on n’entend pas le *p*, comme dans *sculpture*."
+        }
+      ]
+    },
+    {
+      "id": "origine",
+      "title": "D’où viennent les mots ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "intro-etymologie",
+          "type": "prose",
+          "text": "La plupart des mots français viennent du **latin**. Beaucoup de mots savants viennent du **grec**. L’histoire d’un mot s’appelle son **étymologie**."
+        },
+        {
+          "id": "table-racines",
+          "type": "table",
+          "headers": ["Racine", "Sens", "Mots"],
+          "rows": [
+            ["*aqua* (latin)", "eau", "aquarium, aquatique"],
+            ["*bi-* (latin)", "deux", "bicyclette, bicolore"],
+            ["*télé* (grec)", "loin", "téléphone, télescope"],
+            ["*phone* (grec)", "son, voix", "téléphone, microphone"],
+            ["*bio* (grec)", "vie", "biologie, biographie"],
+            ["*graph* (grec)", "écrire", "graphique, orthographe"]
+          ]
+        },
+        {
+          "id": "sens-change",
+          "type": "prose",
+          "text": "Le sens d’un mot peut aussi **changer** au fil des siècles. Le mot *bureau* a d’abord désigné une étoffe de laine, puis la table qu’on recouvrait de cette étoffe, puis la pièce où se trouve la table."
+        },
+        {
+          "id": "ex-racine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait un animal « aquatique » ?",
+          "competencies": ["c3.voc.relations.decouvrir-etymologie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il vit dans l’eau.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il vole très loin.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il vit deux fois.",
+              "correct": false
+            }
+          ],
+          "explanation": "La racine latine *aqua* veut dire « eau »."
+        },
+        {
+          "id": "ex-assembler",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Aide-toi du sens des racines.",
+          "competencies": ["c3.voc.relations.decouvrir-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un appareil qui porte la voix au loin est un {}. Le récit écrit d’une vie est une {}.",
+          "bank": ["microscope", "téléphone", "biographie", "bicyclette"],
+          "expected": ["téléphone", "biographie"],
+          "explanation": "*télé* (loin) + *phone* (voix). *bio* (vie) + *graph* (écrire)."
+        },
+        {
+          "id": "ex-bureau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’histoire du mot *bureau*, quel était son premier sens ?",
+          "competencies": ["c3.voc.relations.decouvrir-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une pièce",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une table",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Une étoffe",
+              "correct": true
+            }
+          ],
+          "explanation": "Le mot est passé de l’étoffe à la table qu’elle recouvrait, puis à la pièce."
+        }
+      ]
+    },
+    {
+      "id": "mots-frequents",
+      "title": "Des mots à savoir écrire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "intro-frequents",
+          "type": "prose",
+          "text": "Certains petits mots reviennent dans presque tous tes textes. Ils sont **invariables** : une fois appris, ils s’écrivent toujours de la même façon."
+        },
+        {
+          "id": "table-frequents",
+          "type": "table",
+          "headers": ["Idée", "Mots à retenir"],
+          "rows": [
+            ["Le temps", "aujourd’hui, longtemps, toujours, bientôt, maintenant, d’abord"],
+            ["Le lieu", "dehors, ailleurs, devant, au-dessus, vers"],
+            ["La quantité", "beaucoup, plusieurs, assez, trop, moins"],
+            ["Le lien", "parce que, pourtant, malgré, cependant, quand"]
+          ]
+        },
+        {
+          "id": "tip-famille",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un truc pour certains mots",
+          "text": "Découpe-les : *long* + *temps* → **longtemps** ; *tous* + *jours* → **toujours** ; *mal* + *gré* → **malgré**. Pour les autres, copie-les, cache-les et réécris-les."
+        },
+        {
+          "id": "ex-freq-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien écrite ?",
+          "competencies": ["c3.voc.orthographe.ecrire-mots-frequents"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y a beaucoups de vis.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il y a beaucoup de vis.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il y a boucoup de vis.",
+              "correct": false
+            }
+          ],
+          "explanation": "*beaucoup* se termine par un *p* muet et ne prend jamais de *-s*."
+        },
+        {
+          "id": "ex-freq-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot invariable qui convient.",
+          "competencies": ["c3.voc.orthographe.ecrire-mots-frequents"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le contraire de « jamais » : {}. Le contraire de « dedans » : {}. Pendant une longue durée : {}.",
+          "expected": [["toujours"], ["dehors"], ["longtemps"]],
+          "explanation": "**toujours**, **dehors**, **longtemps** : les trois se terminent par un *-s* muet."
+        },
+        {
+          "id": "ex-freq-3",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Corrige le mot entre parenthèses.",
+          "competencies": ["c3.voc.orthographe.ecrire-mots-frequents"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’inventrice travaille (enkor) {}. Elle a (plusieur) {} idées, mais (moin) {} de temps qu’hier.",
+          "expected": [["encore"], ["plusieurs"], ["moins"]],
+          "explanation": "**encore**, avec *en* et un *c*. **plusieurs** et **moins** se terminent par un *-s* muet."
+        }
+      ]
+    },
+    {
+      "id": "exercices-mots",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-ex-radical",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot simple caché dans chaque mot dérivé.",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« jardinage » vient de {}. « enneigé » vient de {}. « tristesse » vient de {}.",
+          "expected": [["jardin"], ["neige"], ["triste"]],
+          "explanation": "jardin + *-age* ; *en-* + neige + *-é* ; triste + *-esse*."
+        },
+        {
+          "id": "ex-ex-inventer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un inventeur crée une machine qu’on peut « déplier ». Quel mot est bien formé pour dire « qu’on peut déplier » ?",
+          "competencies": ["c3.voc.relations.decomposer-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "redéplier",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "dépliage",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dépliable",
+              "correct": true
+            }
+          ],
+          "explanation": "Le suffixe *-able* veut dire « qu’on peut ». *dépliage* serait le nom de l’action."
+        },
+        {
+          "id": "ex-ex-intrus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’est **pas** composé ?",
+          "competencies": ["c3.voc.relations.distinguer-formation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un arc-en-ciel",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une coiffeuse",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un porte-avions",
+              "correct": false
+            }
+          ],
+          "explanation": "*coiffeuse* est dérivé : *coiff-* + *-euse*. Les deux autres réunissent plusieurs mots."
+        },
+        {
+          "id": "ex-ex-classer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Mot simple, dérivé ou composé ?",
+          "competencies": ["c3.voc.relations.distinguer-formation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« déboucher » est {}. « lampe » est {}. « machine à laver » est {}.",
+          "bank": ["simple", "composé", "dérivé"],
+          "expected": ["dérivé", "simple", "composé"],
+          "explanation": "*dé-* + *bouch-* + *-er* : dérivé. « lampe » ne se découpe pas. « machine à laver » réunit plusieurs mots pour nommer un seul objet."
+        },
+        {
+          "id": "ex-ex-racine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« bi- » veut dire « deux ». Qu’est-ce qu’une affiche **bilingue** ?",
+          "competencies": ["c3.voc.relations.decouvrir-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une affiche qu’on voit de loin.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une affiche écrite en deux langues.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Une affiche collée deux fois.",
+              "correct": false
+            }
+          ],
+          "explanation": "*bi-* + *lingue*, qui vient du latin *lingua*, « langue »."
+        },
+        {
+          "id": "ex-ex-freq",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Corrige les mots entre parenthèses.",
+          "competencies": ["c3.voc.orthographe.ecrire-mots-frequents"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "template": "(Ojourdui) {}, l’atelier est fermé. (Malgrer) {} la pluie, les curieux attendent (devan) {} la porte.",
+          "expected": [["Aujourd’hui", "Aujourd'hui"], ["Malgré"], ["devant"]],
+          "explanation": "**Aujourd’hui** a une apostrophe et un *h*. **Malgré** n’a pas de *-r*. **devant** a un *-t* muet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "id": "recits-des-origines",
+  "title": "Récits des origines",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 54,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "raconter-le-debut",
+      "title": "Raconter le début",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre à quoi sert un récit des origines ;",
+            "dégager le sens d’un texte ancien ;",
+            "interpréter un symbole ;",
+            "comparer deux récits."
+          ]
+        },
+        {
+          "id": "intro-origines",
+          "type": "prose",
+          "text": "D’où vient le monde ? Pourquoi faut-il travailler, souffrir, mourir ? Depuis très longtemps, partout sur la Terre, des peuples racontent des histoires pour répondre à ces questions."
+        },
+        {
+          "id": "def-origines",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un récit des origines",
+          "text": "Un **récit des origines** raconte comment le monde, les êtres humains ou les choses qui nous entourent ont commencé. Il met souvent en scène un dieu, ou plusieurs."
+        },
+        {
+          "id": "table-sources",
+          "type": "table",
+          "headers": ["Texte", "Origine", "Ce que c’est"],
+          "rows": [
+            [
+              "*La Genèse*",
+              "premier livre de la Bible",
+              "un texte sacré pour les juifs et les chrétiens"
+            ],
+            [
+              "*Les Travaux et les Jours*",
+              "Hésiode, poète grec, il y a environ 2 700 ans",
+              "un poème qui raconte des mythes"
+            ]
+          ]
+        },
+        {
+          "id": "note-lire",
+          "type": "callout",
+          "variant": "note",
+          "title": "Comment les lire en classe ?",
+          "text": "Certaines personnes **croient** à ces récits, d’autres non. En cours de français, on les étudie comme des **textes** : on cherche ce qu’ils racontent, et comment. La science, elle, cherche à expliquer le monde par des observations et des preuves."
+        },
+        {
+          "id": "ex-quelle-question",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Autrefois, la mer était douce. Un jour, un moulin magique tomba au fond de l’eau ; depuis, il moud du sel sans s’arrêter. » À quelle question ce récit répond-il ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pourquoi la mer est-elle salée ?",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Comment fabrique-t-on un moulin ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Où peut-on se baigner ?",
+              "correct": false
+            }
+          ],
+          "explanation": "Le récit part d’un temps ancien (« Autrefois ») et explique une chose que l’on constate encore (« depuis ») : le sel de la mer."
+        }
+      ]
+    },
+    {
+      "id": "la-genese",
+      "title": "Un monde créé par la parole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "situer-genese",
+          "type": "prose",
+          "text": "Voici les toutes premières phrases de la Genèse."
+        },
+        {
+          "id": "texte-genese-1",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le premier jour",
+          "author": "La Bible",
+          "work": "La Genèse, chapitre 1, versets 1 à 5",
+          "edition": "Traduction Louis Segond, 1910 (eBible.org).",
+          "passages": [
+            {
+              "text": "Au commencement, Dieu créa les cieux et la terre."
+            },
+            {
+              "text": "La terre était informe et vide : il y avait des ténèbres à la surface de l’abîme, et l’esprit de Dieu se mouvait au-dessus des eaux."
+            },
+            {
+              "text": "Dieu dit : Que la lumière soit ! Et la lumière fut."
+            },
+            {
+              "text": "Dieu vit que la lumière était bonne ; et Dieu sépara la lumière d’avec les ténèbres."
+            },
+            {
+              "text": "Dieu appela la lumière jour, et il appela les ténèbres nuit. Ainsi, il y eut un soir, et il y eut un matin : ce fut le premier jour."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "informe",
+              "definition": "sans forme"
+            },
+            {
+              "term": "abîme",
+              "definition": "gouffre très profond"
+            },
+            {
+              "term": "se mouvait",
+              "definition": "bougeait"
+            }
+          ]
+        },
+        {
+          "id": "ex-avant-lumiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment est la terre avant que Dieu ne parle ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Couverte de forêts",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Vide et dans le noir",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Peuplée d’animaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle est « informe et vide », et il y a « des ténèbres », c’est-à-dire une obscurité profonde.",
+          "about": {
+            "extract": "texte-genese-1",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-comment-cree",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quel moyen Dieu crée-t-il la lumière ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il allume un feu.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il demande de l’aide à d’autres dieux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il parle.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Dieu dit : Que la lumière soit ! Et la lumière fut. » La parole suffit : ce qui est dit existe aussitôt.",
+          "about": {
+            "extract": "texte-genese-1",
+            "from": 3
+          }
+        },
+        {
+          "id": "ex-verbe-separer",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Pour mettre de l’ordre, Dieu range deux choses chacune de leur côté. Touche le verbe qui le dit.",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dieu vit que la lumière était bonne ; et Dieu sépara la lumière d’avec les ténèbres.",
+          "expected": [9],
+          "explanation": "Créer, dans ce récit, c’est aussi mettre de l’ordre : séparer, puis nommer le jour et la nuit.",
+          "about": {
+            "extract": "texte-genese-1",
+            "from": 4
+          }
+        },
+        {
+          "id": "situer-eden",
+          "type": "prose",
+          "text": "Un peu plus loin, le texte raconte la naissance du premier homme."
+        },
+        {
+          "id": "texte-genese-2",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le jardin d’Éden",
+          "author": "La Bible",
+          "work": "La Genèse, chapitre 2, versets 7 à 8 et 16 à 17",
+          "edition": "Traduction Louis Segond, 1910 (eBible.org).",
+          "passages": [
+            {
+              "text": "L’Éternel Dieu forma l’homme de la poussière de la terre, il souffla dans ses narines un souffle de vie et l’homme devint un être vivant."
+            },
+            {
+              "text": "Puis l’Éternel Dieu planta un jardin en Éden, du côté de l’orient, et il y mit l’homme qu’il avait formé."
+            },
+            {
+              "text": "[…] L’Éternel Dieu donna cet ordre à l’homme : Tu pourras manger de tous les arbres du jardin ;"
+            },
+            {
+              "text": "mais tu ne mangeras pas de l’arbre de la connaissance du bien et du mal, car le jour où tu en mangeras, tu mourras."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "L’Éternel Dieu",
+              "definition": "l’un des noms de Dieu dans la Bible"
+            },
+            {
+              "term": "narines",
+              "definition": "trous du nez"
+            },
+            {
+              "term": "orient",
+              "definition": "est, côté où le soleil se lève"
+            }
+          ]
+        },
+        {
+          "id": "ex-interdit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’interdit donné à l’homme ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ne pas manger du fruit d’un arbre précis",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ne pas sortir la nuit",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ne pas parler aux animaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Il peut manger « de tous les arbres du jardin », sauf d’un seul : « l’arbre de la connaissance du bien et du mal ».",
+          "about": {
+            "extract": "texte-genese-2",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "suite-eden",
+          "type": "prose",
+          "text": "Un serpent pousse la femme à goûter le fruit défendu ; elle en donne à l’homme. Dieu les chasse du jardin. Désormais, il leur faudra travailler dur pour se nourrir, et mourir un jour."
+        }
+      ]
+    },
+    {
+      "id": "les-symboles",
+      "title": "Comprendre un symbole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "observer-symbole",
+          "type": "prose",
+          "text": "Le premier homme est formé « de la poussière de la terre ». Est-ce seulement un détail ? La poussière est légère, fragile, elle vient du sol. Elle nous dit aussi quelque chose sur les humains."
+        },
+        {
+          "id": "def-symbole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le symbole",
+          "text": "Un **symbole** est une chose concrète (un objet, un animal, un geste) qui représente une **idée**. Exemple : la colombe représente la paix."
+        },
+        {
+          "id": "tip-symbole",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Interpréter un symbole",
+          "text": "1) Repère l’élément concret. 2) Demande-toi à quoi il fait penser : comment est-il ? à quoi sert-il ? 3) Relie cette idée au reste du récit. Plusieurs réponses sont parfois possibles, si le texte les justifie."
+        },
+        {
+          "id": "ex-symbole-souffle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’homme devient vivant grâce à « un souffle de vie ». Que peut représenter ce souffle ?",
+          "competencies": ["c3.cul.origines.interpreter-symboles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le froid de l’hiver",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La vie, donnée par Dieu",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La colère de Dieu",
+              "correct": false
+            }
+          ],
+          "explanation": "Respirer, c’est vivre. Avant le souffle, il n’y a que de la poussière ; après, « l’homme devint un être vivant ».",
+          "about": {
+            "extract": "texte-genese-2",
+            "from": 1
+          }
+        },
+        {
+          "id": "ex-symbole-jardin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut représenter le jardin d’Éden ?",
+          "competencies": ["c3.cul.origines.interpreter-symboles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un danger caché",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le travail difficile",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un bonheur parfait, que l’on peut perdre",
+              "correct": true
+            }
+          ],
+          "explanation": "On y trouve sans effort de quoi manger. Quand l’homme et la femme en sont chassés, ils perdent cette vie facile.",
+          "about": {
+            "extract": "texte-genese-2",
+            "from": 2,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-symboles-associer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle idée chaque symbole représente-t-il d’habitude ?",
+          "competencies": ["c3.cul.origines.interpreter-symboles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La balance représente la {}. Le cœur représente l’{}. La couronne représente le {}.",
+          "bank": ["amour", "pouvoir", "justice", "sommeil"],
+          "expected": ["justice", "amour", "pouvoir"],
+          "explanation": "La balance pèse sans favoriser personne, le cœur est lié aux sentiments, la couronne est portée par les rois et les reines."
+        }
+      ]
+    },
+    {
+      "id": "pandore",
+      "title": "Le vase de Pandore",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "situer-pandore",
+          "type": "prose",
+          "text": "Chez les Grecs, Prométhée a volé le feu aux dieux pour le donner aux hommes. Pour se venger, Jupiter (Zeus, pour les Grecs) fait fabriquer la première femme, Pandore, avec de la terre et de l’eau. Il l’envoie à Épiméthée, le frère de Prométhée. Épiméthée l’accueille : il a oublié qu’il ne devait accepter aucun cadeau de Jupiter."
+        },
+        {
+          "id": "texte-pandore",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Les maux s’échappent",
+          "author": "Hésiode",
+          "work": "Les Travaux et les Jours",
+          "edition": "Traduction du XIXe siècle, texte publié en ligne par Ernest et Paul Fièvre (Théâtre classique, 2017).",
+          "passages": [
+            {
+              "text": "Auparavant, les tribus des hommes vivaient sur la terre, exemptes des tristes souffrances, du pénible travail et de ces cruelles maladies qui amènent la vieillesse, car les hommes qui souffrent vieillissent promptement."
+            },
+            {
+              "text": "Pandore, tenant dans ses mains un grand vase, en souleva le couvercle, et les maux terribles qu’il renfermait se répandirent au loin. L’Espérance seule resta. Arrêtée sur les bords du vase, elle ne s’envola point, Pandore ayant remis le couvercle, par l’ordre de Jupiter qui porte l’égide et rassemble les nuages. Depuis ce jour, mille calamités entourent les hommes de toutes parts : la terre est remplie de maux, la mer en est remplie, les maladies se plaisent à tourmenter les mortels nuit et jour et leur apportent en silence toutes les douleurs, car le prudent Jupiter les a privées de la voix."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "exemptes",
+              "definition": "à l’abri, débarrassées"
+            },
+            {
+              "term": "maux",
+              "definition": "pluriel de *mal* : malheurs, souffrances"
+            },
+            {
+              "term": "égide",
+              "definition": "bouclier de Jupiter"
+            },
+            {
+              "term": "calamités",
+              "definition": "grands malheurs"
+            },
+            {
+              "term": "mortels",
+              "definition": "êtres humains"
+            }
+          ]
+        },
+        {
+          "id": "ex-avant-pandore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment vivaient les hommes avant l’ouverture du vase ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sans maladie ni travail pénible",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Dans la peur des dieux",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans des grottes, sans feu",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils étaient à l’abri des souffrances, du « pénible travail » et des maladies.",
+          "about": {
+            "extract": "texte-pandore",
+            "from": 1
+          }
+        },
+        {
+          "id": "ex-idee-pandore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase résume le mieux ce récit ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une femme casse un vase et le répare.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un vase ouvert libère tous les malheurs, et le monde change pour toujours.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Jupiter guérit les hommes de leurs maladies.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un bon résumé garde l’événement principal (le vase ouvert) et sa conséquence (« Depuis ce jour, mille calamités entourent les hommes »).",
+          "about": {
+            "extract": "texte-pandore",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-symbole-esperance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’Espérance reste dans le vase, avec le couvercle remis. Comment peut-on le comprendre ?",
+          "competencies": ["c3.cul.origines.interpreter-symboles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le vase est trop petit pour elle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’Espérance est la plus terrible des maladies.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Malgré tous les malheurs, les hommes gardent l’espoir.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est l’explication la plus courante : l’espoir n’est pas parti au loin, il reste près des hommes. Mais on en discute encore : on peut aussi penser que l’espoir reste enfermé.",
+          "about": {
+            "extract": "texte-pandore",
+            "from": 2
+          }
+        },
+        {
+          "id": "note-boite",
+          "type": "callout",
+          "variant": "note",
+          "title": "« Ouvrir la boîte de Pandore »",
+          "text": "Cette expression veut dire : faire une chose qui va causer beaucoup de problèmes. Le vase est devenu une *boîte* dans l’expression."
+        }
+      ]
+    },
+    {
+      "id": "comparer",
+      "title": "Comparer deux récits",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "intro-comparer",
+          "type": "prose",
+          "text": "Pour **comparer**, on cherche ce qui se ressemble **et** ce qui est différent, en posant la même question aux deux textes."
+        },
+        {
+          "id": "table-comparer",
+          "type": "table",
+          "headers": ["Question", "La Genèse", "Pandore"],
+          "rows": [
+            ["Qui agit ?", "un seul dieu", "plusieurs dieux"],
+            [
+              "De quoi l’être humain est-il fait ?",
+              "de poussière de la terre",
+              "de terre et d’eau"
+            ],
+            [
+              "Comment vit-on au début ?",
+              "dans un jardin, sans peine",
+              "sans souffrance ni maladie"
+            ],
+            ["Qu’est-ce qui change tout ?", "un fruit défendu est mangé", "un vase est ouvert"]
+          ]
+        },
+        {
+          "id": "ex-point-commun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le point commun entre les deux récits ?",
+          "competencies": ["c3.cul.origines.comparer-recits"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les hommes perdent une vie heureuse.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il y a un déluge.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un serpent parle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans les deux cas, il y a un « avant » heureux et un « après » difficile. Le serpent n’apparaît que dans la Genèse."
+        },
+        {
+          "id": "ex-difference",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est une vraie différence entre les deux récits ?",
+          "competencies": ["c3.cul.origines.comparer-recits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans l’un, la vie est facile au début ; dans l’autre, elle est difficile.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Dans l’un, un seul dieu agit ; dans l’autre, il y en a plusieurs.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Dans l’un, il y a des humains ; dans l’autre, non.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Genèse parle d’un dieu unique. Chez Hésiode, Jupiter est le chef de nombreux dieux."
+        },
+        {
+          "id": "note-explication",
+          "type": "callout",
+          "variant": "note",
+          "title": "Ce que ces récits expliquent",
+          "text": "Les deux récits répondent à une même question : **pourquoi la vie est-elle difficile ?** Ils la font venir d’une faute ou d’une imprudence, commise au commencement."
+        }
+      ]
+    },
+    {
+      "id": "exercices-origines",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 22,
+      "blocks": [
+        {
+          "id": "situer-corbeau",
+          "type": "prose",
+          "text": "Lis ce petit récit, inventé pour ce cours."
+        },
+        {
+          "id": "recit-corbeau",
+          "type": "prose",
+          "text": "« Au commencement, le Corbeau était blanc, et le Soleil dormait dans un coffre. Le Corbeau, qui avait froid, brisa la serrure. Le Soleil jaillit et monta dans le ciel. Le monde eut enfin le jour, mais les plumes du Corbeau avaient brûlé. Voilà pourquoi il est noir. »"
+        },
+        {
+          "id": "ex-corbeau-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les deux choses que ce récit explique ?",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pourquoi il pleut et pourquoi il vente",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Pourquoi les coffres ont une serrure et pourquoi on dort",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Pourquoi il fait jour et pourquoi le corbeau est noir",
+              "correct": true
+            }
+          ],
+          "explanation": "La fin donne les deux réponses : « Le monde eut enfin le jour » et « Voilà pourquoi il est noir »."
+        },
+        {
+          "id": "ex-corbeau-comparer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun ce récit a-t-il avec celui de Pandore ?",
+          "competencies": ["c3.cul.origines.comparer-recits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quelque chose d’enfermé est libéré, et le monde change.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Un dieu se venge des hommes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Une maladie se répand.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le coffre du Soleil et le vase de Pandore jouent le même rôle. Mais ici, c’est un bienfait qui sort, pas des malheurs."
+        },
+        {
+          "id": "ex-corbeau-difference",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Et quelle est la grande différence avec la Genèse, au sujet de la lumière ?",
+          "competencies": ["c3.cul.origines.comparer-recits"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans la Genèse, il n’y a pas de lumière.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Dans la Genèse, la lumière naît d’une parole ; ici, elle était enfermée.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Dans la Genèse, c’est un oiseau qui l’apporte.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Dieu dit : Que la lumière soit ! » : elle est créée par la parole. Dans l’autre récit, le Soleil existe déjà, il faut le libérer."
+        },
+        {
+          "id": "ex-corbeau-symbole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peuvent représenter les plumes brûlées du Corbeau ?",
+          "competencies": ["c3.cul.origines.interpreter-symboles"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le froid de la nuit",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La beauté du Soleil",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le prix à payer pour avoir aidé le monde",
+              "correct": true
+            }
+          ],
+          "explanation": "Il apporte le jour, mais il y perd sa blancheur. Ses plumes noires rappellent ce sacrifice."
+        },
+        {
+          "id": "ex-ordre-origines",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le plan d’un récit des origines.",
+          "competencies": ["c3.lec.comprendre.degager-sens-global"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "D’abord, on décrit le monde {}. Ensuite, un {} change tout. Enfin, on explique le monde {}.",
+          "bank": ["d’aujourd’hui", "d’avant", "événement", "dessin"],
+          "expected": ["d’avant", "événement", "d’aujourd’hui"],
+          "explanation": "Avant, un événement, maintenant : tu retrouves ces trois temps dans le récit de Pandore et dans celui du Corbeau."
+        },
+        {
+          "id": "ex-ecrire-origines",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Invente un récit des origines qui explique une chose de la nature : pourquoi le zèbre est rayé, pourquoi la lune change de forme… Dix lignes environ.",
+          "competencies": [
+            "c3.cul.origines.comparer-recits",
+            "c3.cul.origines.interpreter-symboles"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 15,
+          "steps": [
+            "Choisis ce que tu vas expliquer.",
+            "Raconte comment c’était avant.",
+            "Imagine l’événement qui a tout changé.",
+            "Termine par « Voilà pourquoi… »."
+          ],
+          "checklist": [
+            "Le récit commence dans un temps très ancien.",
+            "Un événement change tout.",
+            "La fin explique une chose que l’on voit encore aujourd’hui.",
+            "Un objet ou un animal représente une idée.",
+            "Les verbes du récit sont au passé."
+          ],
+          "solution": "Au commencement, la Lune était toujours ronde. Elle brillait si fort que personne ne dormait, et elle en était fière.\n\nUne nuit, une petite chouette vint la voir. « Mes petits ont peur, dit-elle, car le renard les voit aussi bien qu’en plein jour. Prête-moi un peu de ton ombre. »\n\nLa Lune hésita. Puis elle prit un grand manteau noir et le tira sur elle, un peu plus chaque soir, jusqu’à disparaître. Les petits de la chouette s’endormirent enfin, à l’abri.\n\nMais la Lune s’ennuyait du monde. Alors, soir après soir, elle retira son manteau. Elle décida de recommencer toujours, pour être juste avec tous.\n\nVoilà pourquoi la Lune change de forme : c’est son manteau que l’on voit glisser sur elle."
+        }
+      ]
+    }
+  ]
+}

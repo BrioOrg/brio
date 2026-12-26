@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "id": "ruses-au-theatre",
+  "title": "Ruses au théâtre",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 46,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "au-theatre",
+      "title": "Au théâtre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaître un texte de théâtre et une comédie ;",
+            "comprendre qui trompe qui, et pourquoi ;",
+            "expliquer ce qui fait rire dans une ruse."
+          ]
+        },
+        {
+          "id": "intro-ruse",
+          "type": "prose",
+          "text": "Au théâtre, les plus faibles gagnent souvent grâce à leur **ruse** : ils mentent, se déguisent, jouent un rôle. Tu vas lire trois scènes d’une pièce de Molière, *Le Médecin malgré lui*."
+        },
+        {
+          "id": "table-theatre",
+          "type": "table",
+          "headers": ["Mot", "Ce qu’il désigne"],
+          "rows": [
+            ["une réplique", "ce que dit un personnage quand il prend la parole"],
+            ["une didascalie", "une indication pour les acteurs, qui n’est pas prononcée"],
+            ["une scène", "une partie de la pièce ; elle change quand un personnage entre ou sort"],
+            ["un acte", "un ensemble de scènes"]
+          ]
+        },
+        {
+          "id": "def-comedie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La comédie",
+          "text": "Une **comédie** est une pièce de théâtre qui veut **faire rire**. Elle montre souvent des gens ordinaires et se moque de leurs défauts. En général, elle finit bien."
+        },
+        {
+          "id": "ex-didascalie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« LÉO, *en cachant la lettre*. – Quelle lettre ? » Quels mots l’acteur ne prononce-t-il pas ?",
+          "competencies": ["c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quelle lettre ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Seulement « Léo »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Léo, en cachant la lettre",
+              "correct": true
+            }
+          ],
+          "explanation": "Le nom indique qui parle, et la didascalie « en cachant la lettre » donne un geste à faire. L’acteur dit seulement « Quelle lettre ? »."
+        }
+      ]
+    },
+    {
+      "id": "la-ruse-de-martine",
+      "title": "La ruse de Martine",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "situer-martine",
+          "type": "prose",
+          "text": "Sganarelle est un bûcheron. Il vient de battre sa femme, Martine, qui veut se venger. Elle rencontre Valère et Lucas : ils cherchent un médecin pour la fille de leur maître, devenue muette. Martine leur parle de son mari."
+        },
+        {
+          "id": "texte-martine",
+          "type": "extract",
+          "layout": "theatre",
+          "title": "Un drôle de médecin",
+          "author": "Molière",
+          "work": "Le Médecin malgré lui, acte I, scène 4",
+          "date": "1666",
+          "edition": "Texte de l’édition G. Monval, Librairie des Bibliophiles, Flammarion successeur (Projet Gutenberg, livre n° 20498). Orthographe modernisée.",
+          "passages": [
+            {
+              "speaker": "Martine",
+              "text": "Vous le trouverez maintenant vers ce petit lieu que voilà, qui s’amuse à couper du bois."
+            },
+            {
+              "speaker": "Lucas",
+              "text": "Un médecin qui coupe du bois ?"
+            },
+            {
+              "speaker": "Valère",
+              "text": "Qui s’amuse à cueillir des simples, voulez-vous dire ?"
+            },
+            {
+              "speaker": "Martine",
+              "text": "Non, c’est un homme extraordinaire, qui se plaît à cela, fantasque, bizarre, quinteux, et que vous ne prendriez jamais pour ce qu’il est. Il va vêtu d’une façon extravagante, affecte quelquefois de paraître ignorant, tient sa science renfermée, et ne fuit rien tant tous les jours que d’exercer les merveilleux talents qu’il a eus du Ciel pour la médecine."
+            },
+            {
+              "speaker": "Valère",
+              "text": "C’est une chose admirable, que tous les grands hommes ont toujours du caprice, quelque petit grain de folie mêlé à leur science."
+            },
+            {
+              "speaker": "Martine",
+              "text": "La folie de celui-ci est plus grande qu’on ne peut croire, car elle va parfois jusqu’à vouloir être battu pour demeurer d’accord de sa capacité ; et je vous donne avis que vous n’en viendrez point à bout, qu’il n’avouera jamais qu’il est médecin, s’il se le met en fantaisie, que vous ne preniez chacun un bâton, et ne le réduisiez, à force de coups, à vous confesser à la fin ce qu’il vous cachera d’abord. C’est ainsi que nous en usons quand nous avons besoin de lui."
+            },
+            {
+              "speaker": "Valère",
+              "text": "Voilà une étrange folie !"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "simples",
+              "definition": "plantes qui servent à soigner"
+            },
+            {
+              "term": "quinteux",
+              "definition": "qui change d’humeur sans raison"
+            },
+            {
+              "term": "affecte",
+              "definition": "ici, fait semblant"
+            },
+            {
+              "term": "capacité",
+              "definition": "ici, savoir, talent"
+            },
+            {
+              "term": "s’il se le met en fantaisie",
+              "definition": "si l’envie lui en prend"
+            }
+          ]
+        },
+        {
+          "id": "ex-mensonge",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le mensonge de Martine ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle dit que son mari est un grand médecin.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Elle dit que son mari coupe du bois.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle dit que son mari est parti.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est vraiment en train de couper du bois ! Mais il n’a pas de « merveilleux talents […] pour la médecine ».",
+          "about": {
+            "extract": "texte-martine",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-vengeance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À la réplique 6, que veut obtenir Martine en parlant de bâton ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Que Valère et Lucas aient peur et s’en aillent.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Que son mari soit battu à son tour.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Que son mari devienne riche.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle leur fait croire qu’il faut le frapper pour qu’il avoue. C’est sa vengeance : il recevra les coups qu’il a donnés.",
+          "about": {
+            "extract": "texte-martine",
+            "from": 6
+          }
+        },
+        {
+          "id": "ex-piege-parfait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le piège est-il si bien trouvé ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que Sganarelle sait vraiment soigner.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que Valère connaît déjà Sganarelle.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que plus Sganarelle dira la vérité, moins on le croira.",
+              "correct": true
+            }
+          ],
+          "explanation": "Martine a prévenu : « il n’avouera jamais qu’il est médecin ». S’il répond « je ne suis pas médecin », Valère y verra une preuve !",
+          "about": {
+            "extract": "texte-martine",
+            "from": 4,
+            "to": 6
+          }
+        },
+        {
+          "id": "tip-spectateur",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le spectateur est complice",
+          "text": "Nous savons que Martine ment, mais Valère et Lucas l’ignorent. En savoir **plus que les personnages** nous fait rire et attendre la suite."
+        },
+        {
+          "id": "ex-indice-valere",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le nom qui montre que Valère croit tout ce que dit Martine, même le plus bizarre.",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Voilà une étrange folie !",
+          "expected": [3],
+          "explanation": "Au lieu de se méfier, il prend l’histoire du bâton pour une « folie » du médecin : la ruse a marché.",
+          "about": {
+            "extract": "texte-martine",
+            "from": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-ruse-de-sganarelle",
+      "title": "Le faux médecin",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "situer-sganarelle",
+          "type": "prose",
+          "text": "Battu, Sganarelle a fini par « avouer » qu’il était médecin. Le voici, en robe de médecin, devant Lucinde, la malade. Il ne sait rien. Géronte, le père, l’écoute avec respect."
+        },
+        {
+          "id": "texte-diagnostic",
+          "type": "extract",
+          "layout": "theatre",
+          "title": "Le diagnostic",
+          "author": "Molière",
+          "work": "Le Médecin malgré lui, acte II, scène 4",
+          "date": "1666",
+          "edition": "Texte de l’édition G. Monval, Librairie des Bibliophiles, Flammarion successeur (Projet Gutenberg, livre n° 20498). Orthographe modernisée.",
+          "passages": [
+            {
+              "speaker": "Sganarelle",
+              "text": "*(se tournant vers la malade)* Donnez-moi votre bras. Voilà un pouls qui marque que votre fille est muette."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Eh ! oui, Monsieur, c’est là son mal ; vous l’avez trouvé tout du premier coup."
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "Ah ! ah !"
+            },
+            {
+              "speaker": "Jacqueline",
+              "text": "Voyez comme il a deviné sa maladie !"
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "Nous autres grands médecins, nous connaissons d’abord les choses. Un ignorant aurait été embarrassé, et vous eût été dire : c’est ceci, c’est cela ; mais, moi, je touche au but du premier coup, et je vous apprends que votre fille est muette."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Oui ; mais je voudrais bien que vous me pussiez dire d’où cela vient ?"
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "Il n’est rien de plus aisé. Cela vient de ce qu’elle a perdu la parole."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "pouls",
+              "definition": "battement du sang, que l’on sent au poignet"
+            },
+            {
+              "term": "d’abord",
+              "definition": "ici, tout de suite"
+            },
+            {
+              "term": "aisé",
+              "definition": "facile"
+            }
+          ]
+        },
+        {
+          "id": "ex-diagnostic",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que Sganarelle apprend de nouveau à Géronte ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Que sa fille a de la fièvre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Rien : Géronte savait déjà que sa fille était muette.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Que sa fille est guérie.",
+              "correct": false
+            }
+          ],
+          "explanation": "« C’est là son mal », répond Géronte. Sganarelle répète ce que tout le monde sait, mais avec beaucoup d’assurance.",
+          "about": {
+            "extract": "texte-diagnostic",
+            "from": 1,
+            "to": 5
+          }
+        },
+        {
+          "id": "ex-tourne-en-rond",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À la réplique 7, pourquoi l’explication de Sganarelle est-elle drôle ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce qu’il emploie un mot trop savant.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce qu’il se trompe de malade.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’être muet et avoir perdu la parole, c’est la même chose.",
+              "correct": true
+            }
+          ],
+          "explanation": "Géronte demande la cause. Sganarelle répète le problème avec d’autres mots : il n’explique rien.",
+          "about": {
+            "extract": "texte-diagnostic",
+            "from": 6,
+            "to": 7
+          }
+        },
+        {
+          "id": "situer-coeur",
+          "type": "prose",
+          "text": "Sganarelle continue par un long discours, plein de mots inventés. Il place le foie à gauche et le cœur à droite. Géronte s’étonne."
+        },
+        {
+          "id": "texte-coeur",
+          "type": "extract",
+          "layout": "theatre",
+          "title": "Le cœur à droite",
+          "author": "Molière",
+          "work": "Le Médecin malgré lui, acte II, scène 4",
+          "date": "1666",
+          "edition": "Texte de l’édition G. Monval, Librairie des Bibliophiles, Flammarion successeur (Projet Gutenberg, livre n° 20498). Orthographe modernisée.",
+          "passages": [
+            {
+              "speaker": "Géronte",
+              "text": "On ne peut pas mieux raisonner, sans doute. Il n’y a qu’une seule chose qui m’a choqué, c’est l’endroit du foie et du cœur. Il me semble que vous les placez autrement qu’ils ne sont ; que le cœur est du côté gauche, et le foie du côté droit."
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "Oui, cela était autrefois ainsi ; mais nous avons changé tout cela, et nous faisons maintenant la médecine d’une méthode toute nouvelle."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "C’est ce que je ne savais pas, et je vous demande pardon de mon ignorance."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "choqué",
+              "definition": "ici, étonné, gêné"
+            }
+          ]
+        },
+        {
+          "id": "ex-qui-a-raison",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui a raison sur la place du cœur ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Géronte, mais il finit par croire Sganarelle.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Sganarelle, qui connaît une nouvelle méthode.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Personne : le cœur change de place.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le cœur se trouve bien un peu à gauche. Pourtant, Géronte « demande pardon » de son « ignorance » ! Molière se moque de ceux qui croient quelqu’un sur son costume et ses grands mots.",
+          "about": {
+            "extract": "texte-coeur",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "table-comique",
+          "type": "table",
+          "headers": ["Le comique…", "On rit…", "Exemple"],
+          "rows": [
+            ["de mots", "de ce qui est dit", "un latin inventé"],
+            ["de gestes", "de ce qui est fait", "des coups de bâton, une chute"],
+            ["de situation", "de ce qui arrive", "un bûcheron pris pour un médecin"],
+            ["de caractère", "d’un défaut", "un père trop crédule"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-ruse-de-lucinde",
+      "title": "Lucinde retrouve la parole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "situer-lucinde",
+          "type": "prose",
+          "text": "Lucinde n’a jamais été malade. Elle fait **semblant** d’être muette pour ne pas épouser Horace, le mari choisi par son père. Elle aime Léandre. Sganarelle, qui le sait maintenant, l’aide. Soudain, elle parle."
+        },
+        {
+          "id": "texte-lucinde",
+          "type": "extract",
+          "layout": "theatre",
+          "title": "La malade guérie",
+          "author": "Molière",
+          "work": "Le Médecin malgré lui, acte III, scène 6",
+          "date": "1666",
+          "edition": "Texte de l’édition G. Monval, Librairie des Bibliophiles, Flammarion successeur (Projet Gutenberg, livre n° 20498). Orthographe modernisée.",
+          "passages": [
+            {
+              "speaker": "Géronte",
+              "text": "Voilà ma fille qui parle ! O grande vertu du remède ! ô admirable médecin ! Que je vous suis obligé, Monsieur, de cette guérison merveilleuse ! Et que puis-je faire pour vous après un tel service ?"
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "*(se promenant sur le théâtre et s’essuyant le front)* Voilà une maladie qui m’a bien donné de la peine !"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Oui, mon père, j’ai recouvré la parole ; mais je l’ai recouvrée pour vous dire que je n’aurai jamais d’autre époux que Léandre, et que c’est inutilement que vous voulez me donner Horace."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Mais…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Rien n’est capable d’ébranler la résolution que j’ai prise."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Quoi… ?"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Vous m’opposerez en vain de belles raisons."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Si…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Tous vos discours ne serviront de rien."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Je…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "C’est une chose où je suis déterminée."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Mais…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Il n’est puissance paternelle qui me puisse obliger à me marier malgré moi."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "J’ai…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Vous avez beau faire tous vos efforts."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Il…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Mon cœur ne saurait se soumettre à cette tyrannie."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Là…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "Et je me jetterai plutôt dans un couvent que d’épouser un homme que je n’aime point."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Mais…"
+            },
+            {
+              "speaker": "Lucinde",
+              "text": "*(parlant d’un ton de voix à étourdir)* Non. En aucune façon. Point d’affaire. Vous perdez le temps. Je n’en ferai rien. Cela est résolu."
+            },
+            {
+              "speaker": "Géronte",
+              "text": "Ah ! quelle impétuosité de paroles ! Il n’y a pas moyen d’y résister. Monsieur, je vous prie de la faire redevenir muette."
+            },
+            {
+              "speaker": "Sganarelle",
+              "text": "C’est une chose qui m’est impossible. Tout ce que je puis faire pour votre service est de vous rendre sourd, si vous voulez."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "obligé",
+              "definition": "ici, reconnaissant"
+            },
+            {
+              "term": "recouvré",
+              "definition": "retrouvé"
+            },
+            {
+              "term": "époux",
+              "definition": "mari"
+            },
+            {
+              "term": "impétuosité",
+              "definition": "force et rapidité"
+            }
+          ]
+        },
+        {
+          "id": "ex-but-lucinde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel but Lucinde a-t-elle fait semblant d’être muette ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour devenir médecin.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Pour échapper à un mariage dont elle ne veut pas.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Pour faire rire son père.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je n’aurai jamais d’autre époux que Léandre » : sa maladie retardait le mariage avec Horace.",
+          "about": {
+            "extract": "texte-lucinde",
+            "from": 3
+          }
+        },
+        {
+          "id": "ex-coupe-parole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Observe les répliques de Géronte, de la 4 à la 20. Qu’est-ce qui fait rire ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il parle beaucoup plus que sa fille.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il s’endort peu à peu.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’arrive jamais à finir une phrase.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Mais… », « Si… », « Je… » : Lucinde lui coupe toujours la parole. Celle qu’on croyait muette ne laisse plus parler personne !",
+          "about": {
+            "extract": "texte-lucinde",
+            "from": 4,
+            "to": 20
+          }
+        },
+        {
+          "id": "ex-retournement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À la réplique 22, que demande Géronte ? Pourquoi est-ce comique ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Que sa fille redevienne muette, alors qu’il voulait tant la guérir.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Que sa fille chante, alors qu’elle a mal à la gorge.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Que Sganarelle parte, alors qu’il vient d’arriver.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il souhaite maintenant le contraire de ce qu’il voulait. La situation s’est retournée : c’est un comique de situation.",
+          "about": {
+            "extract": "texte-lucinde",
+            "from": 22,
+            "to": 23
+          }
+        },
+        {
+          "id": "ex-didascalie-ton",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Dans cette didascalie, touche le nom qui dit ce que l’actrice doit changer.",
+          "competencies": ["c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "parlant d’un ton de voix à étourdir",
+          "expected": [5],
+          "explanation": "L’actrice doit parler très fort et très vite. Ces mots ne sont pas prononcés : ils indiquent comment jouer.",
+          "about": {
+            "extract": "texte-lucinde",
+            "from": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices-theatre",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 20,
+      "blocks": [
+        {
+          "id": "ex-reconnaitre-theatre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel indice prouve que ces textes sont du théâtre ?",
+          "competencies": ["c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y a des rimes à la fin des lignes.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le nom de chaque personnage est écrit avant ses paroles.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un narrateur raconte ce qui se passe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Au théâtre, il n’y a pas de narrateur : on lit directement les paroles, précédées du nom de celui qui parle."
+        },
+        {
+          "id": "ex-qui-trompe-qui",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Qui trompe qui ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} trompe Valère et Lucas pour se venger. {} trompe Géronte en jouant au médecin. {} trompe son père en faisant semblant d’être muette.",
+          "bank": ["Lucinde", "Sganarelle", "Géronte", "Martine"],
+          "expected": ["Martine", "Sganarelle", "Lucinde"],
+          "explanation": "Chaque personnage en position de faiblesse invente un rôle ou un mensonge pour obtenir ce qu’il veut."
+        },
+        {
+          "id": "ex-types-comique",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "De quel comique s’agit-il ?",
+          "competencies": ["c3.cul.theatre.comprendre-ruse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un valet glisse sur une peau de banane : comique de {}. Un avare compte ses pièces toutes les heures : comique de {}. Un cuisinier dit « saperlipoulette de carottinette » : comique de {}.",
+          "bank": ["caractère", "mots", "gestes", "situation"],
+          "expected": ["gestes", "caractère", "mots"],
+          "explanation": "La chute se voit, l’avarice est un défaut, les mots inventés s’entendent."
+        },
+        {
+          "id": "ex-genre-comedie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi peut-on dire que *Le Médecin malgré lui* est une comédie ?",
+          "competencies": ["c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce que les personnages sont des rois et des dieux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce que l’histoire est très triste.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que la pièce fait rire et se moque des défauts des gens.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un bûcheron, un père crédule, un faux savant : des gens ordinaires, dont les défauts font rire."
+        },
+        {
+          "id": "ex-genres-autres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il était une fois une princesse qui vivait dans une tour. Un matin, elle entendit frapper. » De quel genre vient ce passage ?",
+          "competencies": ["c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le conte",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le théâtre",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La lettre",
+              "correct": false
+            }
+          ],
+          "explanation": "« Il était une fois » et un narrateur qui raconte au passé : c’est un conte. Il n’y a ni répliques, ni didascalies."
+        },
+        {
+          "id": "ex-ecrire-scene",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris une courte scène : un personnage invente un mensonge pour ne pas faire quelque chose, et l’autre le croit. Dix répliques environ.",
+          "competencies": ["c3.cul.theatre.comprendre-ruse", "c3.lec.comprendre.rattacher-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 15,
+          "steps": [
+            "Choisis tes deux personnages et ce que l’un veut éviter.",
+            "Invente un mensonge de plus en plus énorme.",
+            "Écris les répliques, avec le nom de celui qui parle.",
+            "Ajoute deux didascalies."
+          ],
+          "checklist": [
+            "Le nom du personnage est écrit avant chaque réplique.",
+            "Il y a au moins deux didascalies.",
+            "Le spectateur sait que c’est un mensonge.",
+            "Il n’y a pas de narrateur.",
+            "Il y a au moins un effet comique."
+          ],
+          "solution": "TOM, *à part*. – Si je range le grenier, je rate le match. *(Haut, en boitant.)* Aïe !\n\nMAMIE. – Qu’as-tu donc ?\n\nTOM. – C’est mon genou. Il refuse de monter les escaliers.\n\nMAMIE. – Ton genou refuse ?\n\nTOM. – Il est très têtu. Le docteur dit qu’il ne supporte que les canapés.\n\nMAMIE. – Mon pauvre petit ! Et combien de temps cela dure-t-il ?\n\nTOM, *regardant l’heure*. – Quatre-vingt-dix minutes. Plus les arrêts de jeu.\n\nMAMIE. – C’est très précis, pour un genou !\n\nTOM. – C’est un genou sportif, Mamie.\n\nMAMIE, *s’asseyant à côté de lui*. – Alors je le surveille. Pousse-toi, et allume la télévision."
+        }
+      ]
+    }
+  ]
+}

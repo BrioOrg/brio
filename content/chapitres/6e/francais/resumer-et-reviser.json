@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "id": "resumer-et-reviser",
+  "title": "Résumer et réviser son texte",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 43,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "garder l’essentiel d’un texte ;",
+            "le redire avec tes propres mots ;",
+            "corriger un texte en plusieurs relectures."
+          ]
+        },
+        {
+          "id": "rappel-accords",
+          "type": "prose",
+          "text": "Pour corriger un texte, tu auras besoin de deux accords : le **verbe** avec son sujet (« les pandas mang**ent** ») et l’**adjectif** avec son nom (« des feuilles vert**es** »)."
+        },
+        {
+          "id": "ex-rappel-accord",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le verbe au présent et accorde l’adjectif.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les fourmis (transporter) {} des graines (lourd) {}.",
+          "expected": [["transportent"], ["lourdes"]],
+          "explanation": "« Les fourmis » : transport**ent**. « des graines » : féminin pluriel, lourd**es**."
+        },
+        {
+          "id": "ex-rappel-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le hérisson dort tout l’hiver. Il s’installe sous un tas de feuilles, dans un coin tranquille. » De quoi parlent ces phrases ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des feuilles d’automne",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Du sommeil du hérisson en hiver",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Des jardins tranquilles",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux phrases parlent du hérisson : il dort, puis on dit où."
+        }
+      ]
+    },
+    {
+      "id": "trouver-l-essentiel",
+      "title": "Trouver l’essentiel",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "lire-texte",
+          "type": "prose",
+          "text": "Lis ce texte documentaire, écrit pour ce chapitre."
+        },
+        {
+          "id": "texte-1",
+          "type": "prose",
+          "text": "Les fourmis vivent en groupe, dans une fourmilière. Certaines fourmilières abritent quelques dizaines d’insectes, d’autres des centaines de milliers."
+        },
+        {
+          "id": "texte-2",
+          "type": "prose",
+          "text": "Chacune y a son rôle. La reine pond les œufs. Les ouvrières font tout le reste : elles nourrissent les larves, creusent des galeries, cherchent à manger et défendent le nid."
+        },
+        {
+          "id": "texte-3",
+          "type": "prose",
+          "text": "Pour s’entendre, les fourmis utilisent des odeurs. Une ouvrière qui a trouvé de la nourriture, par exemple un morceau de fruit tombé d’un pique-nique, laisse une trace odorante sur le chemin du retour. Les autres n’ont plus qu’à la suivre."
+        },
+        {
+          "id": "def-resume",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Résumer",
+          "text": "Résumer, c’est redire **l’essentiel** d’un texte, en **plus court**, avec **ses propres mots**, sans donner son avis et sans rien inventer."
+        },
+        {
+          "id": "table-garder",
+          "type": "table",
+          "headers": ["Je garde", "Je laisse"],
+          "rows": [
+            ["le sujet du texte", "les exemples"],
+            ["l’idée principale de chaque paragraphe", "les détails et les répétitions"],
+            ["l’ordre des idées", "mon avis"]
+          ]
+        },
+        {
+          "id": "ex-idee-principale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est l’idée principale du dernier paragraphe ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les fourmis communiquent grâce à des odeurs.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Un fruit est tombé pendant un pique-nique.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les ouvrières rentrent au nid.",
+              "correct": false
+            }
+          ],
+          "explanation": "Tout le paragraphe explique comment les odeurs les aident à s’entendre. Le fruit n’est qu’un exemple."
+        },
+        {
+          "id": "ex-detail",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle information peut-on laisser de côté dans un résumé ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les fourmis vivent en groupe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La reine pond les œufs.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le morceau de fruit vient d’un pique-nique.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est un détail dans un exemple. Le lecteur comprend tout sans lui."
+        }
+      ]
+    },
+    {
+      "id": "ecrire-le-resume",
+      "title": "Écrire le résumé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "methode",
+          "type": "prose",
+          "text": "Voici une méthode en trois temps. **Un :** note l’idée principale de chaque paragraphe, en quelques mots. **Deux :** cache le texte et écris une phrase par idée. **Trois :** compare avec le texte pour vérifier que tu n’as rien oublié, ni rien ajouté."
+        },
+        {
+          "id": "table-notes",
+          "type": "table",
+          "headers": ["Paragraphe", "Mes notes", "Ma phrase"],
+          "rows": [
+            [
+              "1",
+              "vie en groupe, fourmilière",
+              "Les fourmis vivent en groupe dans une fourmilière."
+            ],
+            ["2", "rôles : reine, ouvrières", "La reine pond, les ouvrières s’occupent du nid."],
+            ["3", "odeurs pour communiquer", "Elles communiquent grâce à des odeurs."]
+          ]
+        },
+        {
+          "id": "tip-mot-general",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Un mot pour plusieurs",
+          "text": "Remplace une liste par un mot plus **général** : « des pommes, des poires et des prunes » → « des fruits »."
+        },
+        {
+          "id": "ex-mot-general",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Trouve le mot général qui remplace chaque liste.",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "des marteaux, des scies et des pinces : des {}. des merles, des mésanges et des pies : des {}. des violons, des flûtes et des tambours : des {}.",
+          "bank": ["oiseaux", "animaux marins", "outils", "instruments"],
+          "expected": ["outils", "oiseaux", "instruments"],
+          "explanation": "Un seul mot dit l’essentiel de toute la liste : c’est très utile pour faire court."
+        },
+        {
+          "id": "ex-bon-resume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le meilleur résumé du deuxième paragraphe ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La reine pond les œufs, et les ouvrières nourrissent les larves, creusent des galeries, cherchent à manger et défendent le nid.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je trouve que les ouvrières travaillent beaucoup trop.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans le nid, chacune a sa tâche : la reine pond, les ouvrières font le reste.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il garde l’idée principale en peu de mots. La première phrase recopie tous les détails, la deuxième donne un avis."
+        },
+        {
+          "id": "ex-invente",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les fourmis vivent en groupe. Elles se guident avec des odeurs **et avec des sons**. » Quel est le défaut de ce résumé ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il ajoute une information qui n’est pas dans le texte.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il est trop court.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il ne respecte pas l’ordre des idées.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte ne parle pas de sons. Même si l’information était vraie, un résumé dit seulement ce que dit le texte."
+        }
+      ]
+    },
+    {
+      "id": "reviser",
+      "title": "Réviser : plusieurs relectures",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "intro-reviser",
+          "type": "prose",
+          "text": "On ne voit pas toutes les erreurs d’un seul coup d’œil. Relis ton texte **plusieurs fois**, en cherchant **une seule chose** à chaque passage."
+        },
+        {
+          "id": "table-relectures",
+          "type": "table",
+          "headers": ["Relecture", "Ce que je vérifie"],
+          "rows": [
+            ["1. Le sens", "Mes phrases se comprennent, aucun mot ne manque."],
+            ["2. La ponctuation", "Majuscule au début, point à la fin."],
+            ["3. Les verbes", "Je cherche chaque verbe, puis son sujet."],
+            ["4. Les groupes nominaux", "Je cherche chaque nom, puis ce qui s’accorde avec lui."],
+            ["5. Les homophones", "a / à, et / est, son / sont, ces / ses…"]
+          ]
+        },
+        {
+          "id": "table-homophones",
+          "type": "table",
+          "headers": ["Mot", "Je peux le remplacer par"],
+          "rows": [
+            ["a", "*avait*"],
+            ["à", "rien : *avait* ne convient pas"],
+            ["est", "*était*"],
+            ["et", "*et puis*"],
+            ["sont", "*étaient*"],
+            ["son", "*mon*, *ton*"]
+          ]
+        },
+        {
+          "id": "ex-homophones-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *a* ou *à*.",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’abeille {} trouvé une fleur. Elle retourne {} la ruche.",
+          "expected": [["a"], ["à"]],
+          "explanation": "« L’abeille **avait** trouvé » : *a*, sans accent. « Elle retourne avait la ruche » ne se dit pas : *à*, avec un accent."
+        },
+        {
+          "id": "ex-homophones-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *son*, *sont*, *et* ou *est*.",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le castor {} dans l’eau. Il répare {} barrage. Ses pattes {} palmées.",
+          "expected": [["est"], ["son"], ["sont"]],
+          "explanation": "« Le castor **était** dans l’eau » : *est*. « **mon** barrage » : *son*. « Ses pattes **étaient** palmées » : *sont*."
+        },
+        {
+          "id": "ex-trouver-erreur",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Un seul mot est mal accordé. Touche-le.",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Les jeunes chouettes attend leur repas sur une branche.",
+          "expected": [3],
+          "explanation": "Le sujet est « Les jeunes chouettes », au pluriel : il faut écrire « attend**ent** »."
+        },
+        {
+          "id": "ex-ponctuation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle version est bien ponctuée ?",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la loutre plonge elle attrape un poisson",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La loutre plonge. Elle attrape un poisson.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La loutre plonge elle. Attrape un poisson.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux phrases, deux majuscules, deux points. Chaque phrase garde son sujet avec son verbe."
+        }
+      ]
+    },
+    {
+      "id": "exercices-resumer",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 18,
+      "blocks": [
+        {
+          "id": "texte-exercice",
+          "type": "prose",
+          "text": "**Le texte.** Le castor est un grand bâtisseur. Avec ses dents, il coupe des branches et de petits arbres. Il les entasse en travers de la rivière, puis bouche les trous avec de la boue. Derrière ce barrage, l’eau monte et forme un étang. Le castor peut alors y construire sa hutte, dont l’entrée se trouve sous l’eau : ses ennemis ont du mal à y pénétrer."
+        },
+        {
+          "id": "ex-sujet-castor",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel titre résume le mieux ce texte ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les arbres de la rivière",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le castor, bâtisseur de barrages",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les dents du castor",
+              "correct": false
+            }
+          ],
+          "explanation": "Tout le texte raconte ce que le castor construit et pourquoi. Les dents et les arbres ne sont que des détails."
+        },
+        {
+          "id": "ex-resume-castor",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel résumé convient ?",
+          "competencies": ["c3.ecr.produire.resumer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le castor coupe des arbres et des branches avec ses dents.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le castor construit un barrage de branches et de boue qui forme un étang ; il y bâtit une hutte difficile à attaquer.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le castor est un animal très malin que tout le monde devrait protéger.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce résumé garde le barrage, l’étang et la hutte. Le premier oublie la suite, le troisième donne un avis."
+        },
+        {
+          "id": "ex-reviser-phrase",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Cette phrase contient deux erreurs d’accord. Réécris-la correctement.",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Deux petits castor nage près de la hutte.",
+          "expected": ["Deux petits castors nagent près de la hutte."],
+          "explanation": "« Deux petits **castors** » : le nom est au pluriel, il prend un *-s*. Le verbe suit : ils nag**ent**."
+        },
+        {
+          "id": "ex-deux-erreurs",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Deux mots sont mal écrits. Touche-les.",
+          "competencies": ["c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "passage": "La marmotte à mangé des plantes frais avant de dormir.",
+          "expected": [2, 6],
+          "explanation": "« La marmotte **avait** mangé » : il faut écrire *a*. « des plantes » est au féminin pluriel : *fraîches*."
+        },
+        {
+          "id": "ex-ecrire-resume",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Résume en trois phrases le texte sur les fourmis (partie « Trouver l’essentiel »).",
+          "competencies": ["c3.ecr.produire.resumer", "c3.ecr.reviser.appliquer-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Relis le texte et note l’idée principale de chaque paragraphe.",
+            "Cache le texte et écris une phrase par idée.",
+            "Compare avec le texte.",
+            "Relis-toi plusieurs fois, une chose à la fois."
+          ],
+          "checklist": [
+            "J’ai écrit trois phrases.",
+            "Chaque paragraphe du texte est représenté.",
+            "Je n’ai recopié aucune phrase entière.",
+            "Je n’ai pas donné mon avis.",
+            "Chaque phrase commence par une majuscule et finit par un point.",
+            "J’ai vérifié chaque verbe avec son sujet."
+          ],
+          "solution": "Les fourmis habitent ensemble dans un nid, la fourmilière. La reine s’occupe de pondre, tandis que les ouvrières se partagent tous les autres travaux. Pour se guider vers la nourriture, elles suivent des odeurs laissées sur le sol."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "id": "recits-d-aventure",
+  "title": "Récits d’aventure",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 41,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "partir-a-l-aventure",
+      "title": "Partir à l’aventure",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "comprendre ce qui donne envie de tourner la page ;",
+            "retrouver une information écrite dans le texte ;",
+            "repérer les mots qui relient les idées."
+          ]
+        },
+        {
+          "id": "intro-aventure",
+          "type": "prose",
+          "text": "Dans un récit d’aventure, des personnages quittent leur vie habituelle et affrontent des **dangers** dans un lieu **inconnu**. Le lecteur se demande sans cesse : vont-ils s’en sortir ?"
+        },
+        {
+          "id": "table-aventure",
+          "type": "table",
+          "headers": ["Ingrédient", "Ce qu’il apporte"],
+          "rows": [
+            ["Un lieu lointain ou hostile", "l’inconnu"],
+            ["Un danger", "la peur"],
+            ["Un but à atteindre", "l’espoir"],
+            ["Le temps qui presse", "l’urgence"],
+            ["Des héros qui agissent", "l’admiration"]
+          ]
+        },
+        {
+          "id": "ex-aventure-debut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle première phrase annonce un récit d’aventure ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La recette demande trois œufs et du sucre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "À l’aube, la tempête jeta leur canot sur une côte qui ne figurait sur aucune carte.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La réunion commencera à neuf heures.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une tempête, une côte inconnue : il y a un danger et un lieu à découvrir."
+        }
+      ]
+    },
+    {
+      "id": "en-plein-ciel",
+      "title": "En plein ciel",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "situer-ciel",
+          "type": "prose",
+          "text": "Ce sont les premières lignes d’un roman de Jules Verne. On ne sait encore rien : ni qui parle, ni où l’on est."
+        },
+        {
+          "id": "texte-ciel",
+          "type": "extract",
+          "layout": "prose",
+          "title": "« Remontons-nous ? »",
+          "author": "Jules Verne",
+          "work": "L’Île mystérieuse, première partie, chapitre I",
+          "date": "1874-1875",
+          "edition": "Texte du Projet Gutenberg, livre n° 14287.",
+          "passages": [
+            {
+              "text": "« Remontons-nous ?"
+            },
+            {
+              "text": "— Non ! Au contraire ! Nous descendons !"
+            },
+            {
+              "text": "— Pis que cela, monsieur Cyrus ! Nous tombons !"
+            },
+            {
+              "text": "— Pour Dieu ! Jetez du lest !"
+            },
+            {
+              "text": "— Voilà le dernier sac vidé !"
+            },
+            {
+              "text": "— Le ballon se relève-t-il ?"
+            },
+            {
+              "text": "— Non !"
+            },
+            {
+              "text": "— J’entends comme un clapotement de vagues !"
+            },
+            {
+              "text": "— La mer est sous la nacelle !"
+            },
+            {
+              "text": "— Elle ne doit pas être à cinq cents pieds de nous ! »"
+            },
+            {
+              "text": "Alors une voix puissante déchira l’air, et ces mots retentirent :"
+            },
+            {
+              "text": "« Dehors tout ce qui pèse !… tout ! et à la grâce de Dieu ! »"
+            },
+            {
+              "text": "Telles sont les paroles qui éclataient en l’air, au-dessus de ce vaste désert d’eau du Pacifique, vers quatre heures du soir, dans la journée du 23 mars 1865."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Pis",
+              "definition": "plus mal, pire"
+            },
+            {
+              "term": "lest",
+              "definition": "poids emporté dans un ballon, que l’on jette pour monter"
+            },
+            {
+              "term": "nacelle",
+              "definition": "grand panier suspendu sous un ballon"
+            },
+            {
+              "term": "pieds",
+              "definition": "un pied mesure environ 30 centimètres"
+            }
+          ]
+        },
+        {
+          "id": "ex-ou",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Dans quel appareil les personnages voyagent-ils ?",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["un ballon", "ballon", "le ballon", "en ballon", "dans un ballon"],
+          "explanation": "Au paragraphe 6 : « Le **ballon** se relève-t-il ? » La « nacelle » du paragraphe 9 le confirme.",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 1,
+            "to": 10
+          }
+        },
+        {
+          "id": "ex-ocean",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au-dessus de quel océan la scène se passe-t-elle ?",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’Atlantique",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’océan Indien",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le Pacifique",
+              "correct": true
+            }
+          ],
+          "explanation": "Le paragraphe 13 le dit : « ce vaste désert d’eau du **Pacifique** ».",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 13
+          }
+        },
+        {
+          "id": "ex-debut-dialogue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ce début donne-t-il envie de lire la suite ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce qu’il nous jette en pleine action, au moment du danger.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce qu’il présente longuement chaque personnage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’il raconte la fin de l’histoire.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dès la première réplique, le ballon tombe. Qui sont ces gens ? On ne le sait pas encore, et on veut l’apprendre.",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 1,
+            "to": 12
+          }
+        },
+        {
+          "id": "ex-rythme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les répliques 1 à 9 sont très courtes et pleines de points d’exclamation. Quel est l’effet ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On a l’impression que tout est calme.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On ressent l’urgence et la panique.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "On comprend que les personnages plaisantent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les personnages n’ont pas le temps de faire de longues phrases : chaque seconde compte.",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 1,
+            "to": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-derniere-chance",
+      "title": "La dernière chance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "situer-chance",
+          "type": "prose",
+          "text": "Le lendemain, le ballon perd toujours son gaz par une déchirure. Les cinq passagers ont déjà jeté leurs armes, leurs provisions et le contenu de leurs poches."
+        },
+        {
+          "id": "texte-chance",
+          "type": "extract",
+          "layout": "prose",
+          "title": "À la mer, la nacelle !",
+          "author": "Jules Verne",
+          "work": "L’Île mystérieuse, première partie, chapitre I",
+          "date": "1874-1875",
+          "edition": "Texte du Projet Gutenberg, livre n° 14287.",
+          "passages": [
+            {
+              "text": "À deux heures, l’aérostat était à peine à quatre cents pieds au-dessus des flots. En ce moment, une voix mâle — la voix d’un homme dont le cœur était inaccessible à la crainte — se fit entendre. À cette voix répondirent des voix non moins énergiques."
+            },
+            {
+              "text": "« Tout est-il jeté ?"
+            },
+            {
+              "text": "— Non ! Il y a encore dix mille francs d’or ! »"
+            },
+            {
+              "text": "Un sac pesant tomba aussitôt à la mer."
+            },
+            {
+              "text": "« Le ballon se relève-t-il ?"
+            },
+            {
+              "text": "— Un peu, mais il ne tardera pas à retomber !"
+            },
+            {
+              "text": "— Que reste-t-il à jeter au dehors ?"
+            },
+            {
+              "text": "— Rien !"
+            },
+            {
+              "text": "— Si !… La nacelle !"
+            },
+            {
+              "text": "— Accrochons-nous au filet ! et à la mer la nacelle ! »"
+            },
+            {
+              "text": "C’était, en effet, le seul et dernier moyen d’alléger l’aérostat. Les cordes qui rattachaient la nacelle au cercle furent coupées, et l’aérostat, après sa chute, remonta de deux mille pieds."
+            },
+            {
+              "text": "Les cinq passagers s’étaient hissés dans le filet, au-dessus du cercle, et se tenaient dans le réseau des mailles, regardant l’abîme."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "aérostat",
+              "definition": "appareil plus léger que l’air, comme un ballon"
+            },
+            {
+              "term": "inaccessible à la crainte",
+              "definition": "qui n’a jamais peur"
+            },
+            {
+              "term": "abîme",
+              "definition": "trou immense, vide sans fond"
+            }
+          ]
+        },
+        {
+          "id": "ex-objet-jete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’y a-t-il dans le « sac pesant » du paragraphe 4 ?",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des provisions",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "De l’or",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Des armes",
+              "correct": false
+            }
+          ],
+          "explanation": "Le paragraphe 3 le dit juste avant : « Il y a encore dix mille francs **d’or** ! »",
+          "about": {
+            "extract": "texte-chance",
+            "from": 2,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-combien",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Combien y a-t-il de passagers ?",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["5", "cinq", "cinq passagers", "5 passagers", "ils sont cinq"],
+          "explanation": "Paragraphe 12 : « Les **cinq** passagers s’étaient hissés dans le filet ».",
+          "about": {
+            "extract": "texte-chance",
+            "from": 12
+          }
+        },
+        {
+          "id": "ex-or",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend le geste de jeter l’or, sans hésiter ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les passagers sont très riches et n’y tiennent pas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’or est faux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Pour survivre, la richesse ne compte plus.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le sac tombe « **aussitôt** ». Face au danger, les héros agissent vite et choisissent la vie.",
+          "about": {
+            "extract": "texte-chance",
+            "from": 2,
+            "to": 4
+          }
+        },
+        {
+          "id": "def-liens",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les liens logiques",
+          "text": "Certains mots montrent comment les idées sont reliées. *mais, pourtant* : **opposition**. *car, parce que* : **cause**. *donc, c’est pourquoi* : **conséquence**. *puis, aussitôt* : **ordre des actions**."
+        },
+        {
+          "id": "ex-mais",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui oppose une bonne et une mauvaise nouvelle.",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Un peu, mais il ne tardera pas à retomber !",
+          "expected": [2],
+          "explanation": "La bonne nouvelle : le ballon se relève un peu. La mauvaise : il va retomber. « mais » oppose les deux.",
+          "about": {
+            "extract": "texte-chance",
+            "from": 5,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-nacelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au paragraphe 11, pourquoi le ballon remonte-t-il ?",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce qu’il est plus léger sans la nacelle.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Parce que le vent change de direction.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Parce que la déchirure est réparée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Jeter la nacelle est « le seul et dernier moyen d’**alléger** l’aérostat ». Les cordes sont coupées, et le ballon remonte : c’est la conséquence.",
+          "about": {
+            "extract": "texte-chance",
+            "from": 9,
+            "to": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "title": "« Terre ! »",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "situer-terre",
+          "type": "prose",
+          "text": "Le ballon monte, puis redescend. Il n’y a plus rien à jeter."
+        },
+        {
+          "id": "texte-terre",
+          "type": "extract",
+          "layout": "prose",
+          "title": "« Terre ! terre ! »",
+          "author": "Jules Verne",
+          "work": "L’Île mystérieuse, première partie, chapitre I",
+          "date": "1874-1875",
+          "edition": "Texte du Projet Gutenberg, livre n° 14287.",
+          "passages": [
+            {
+              "text": "À quatre heures, le ballon n’était plus qu’à cinq cents pieds de la surface des eaux. Un aboiement sonore se fit entendre. Un chien accompagnait les passagers et se tenait accroché près de son maître dans les mailles du filet."
+            },
+            {
+              "text": "« Top a vu quelque chose ! » s’écria l’un des passagers."
+            },
+            {
+              "text": "Puis, aussitôt, une voix forte se fit entendre :"
+            },
+            {
+              "text": "« Terre ! terre ! »"
+            },
+            {
+              "text": "Le ballon, que le vent ne cessait d’entraîner vers le sud-ouest, avait, depuis l’aube, franchi une distance considérable, qui se chiffrait par centaines de milles, et une terre assez élevée venait, en effet, d’apparaître dans cette direction."
+            },
+            {
+              "text": "Mais cette terre se trouvait encore à trente milles sous le vent. Il ne fallait pas moins d’une grande heure pour l’atteindre, et encore à la condition de ne pas dériver. Une heure ! Le ballon ne se serait-il pas auparavant vidé de tout ce qu’il avait gardé de son fluide ?"
+            },
+            {
+              "text": "Telle était la terrible question ! Les passagers voyaient distinctement ce point solide, qu’il fallait atteindre à tout prix. Ils ignoraient ce qu’il était, île ou continent, car c’est à peine s’ils savaient vers quelle partie du monde l’ouragan les avait entraînés ! Mais cette terre, qu’elle fût habitée ou qu’elle ne le fût pas, qu’elle dût être hospitalière ou non, il fallait y arriver !"
+            },
+            {
+              "text": "Or, à quatre heures, il était visible que le ballon ne pouvait plus se soutenir."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "milles",
+              "definition": "un mille marin mesure 1 852 mètres"
+            },
+            {
+              "term": "dériver",
+              "definition": "être poussé hors de sa route"
+            },
+            {
+              "term": "fluide",
+              "definition": "ici, le gaz du ballon"
+            },
+            {
+              "term": "hospitalière",
+              "definition": "accueillante"
+            }
+          ]
+        },
+        {
+          "id": "ex-top",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Qui aperçoit la terre en premier ?",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "Top",
+            "le chien",
+            "un chien",
+            "le chien Top",
+            "Top le chien",
+            "c’est Top"
+          ],
+          "explanation": "Le chien aboie, et un passager s’écrie : « **Top** a vu quelque chose ! »",
+          "about": {
+            "extract": "texte-terre",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-car",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui annonce une cause.",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ils ignoraient ce qu’il était, île ou continent, car c’est à peine s’ils savaient vers quelle partie du monde l’ouragan les avait entraînés !",
+          "expected": [9],
+          "explanation": "Ils ne savent pas quelle est cette terre. La cause : ils savent à peine où l’ouragan les a menés.",
+          "about": {
+            "extract": "texte-terre",
+            "from": 7
+          }
+        },
+        {
+          "id": "ex-espoir-crainte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le paragraphe 6 commence par « Mais ». Que change ce mot ?",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il donne la cause de la tempête.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il oppose l’espoir de voir la terre à la crainte de ne pas l’atteindre.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il annonce que les passagers sont sauvés.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une terre apparaît : quel soulagement ! **Mais** elle est à trente milles, et le ballon se vide.",
+          "about": {
+            "extract": "texte-terre",
+            "from": 5,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-suspense",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment le dernier paragraphe entretient-il le suspense ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il révèle que l’île est habitée.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il raconte l’arrivée des passagers sur la plage.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il s’arrête au pire moment, sans dire s’ils atteindront la terre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le ballon « ne pouvait plus se soutenir », et le chapitre s’arrête là. Il faut tourner la page pour savoir.",
+          "about": {
+            "extract": "texte-terre",
+            "from": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices-aventure",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 17,
+      "blocks": [
+        {
+          "id": "retenir",
+          "type": "callout",
+          "variant": "tip",
+          "title": "L’essentiel",
+          "text": "Un récit d’aventure avance grâce au **danger**, à l’**espoir** et à l’**attente**. Dès qu’un problème est réglé, un autre arrive."
+        },
+        {
+          "id": "ex-ordre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets les événements dans l’ordre.",
+          "competencies": ["c3.lec.comprendre.reperer-explicite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "D’abord, {}. Ensuite, {}. Enfin, {}.",
+          "bank": ["le chien aboie", "on coupe les cordes de la nacelle", "on jette l’or"],
+          "expected": ["on jette l’or", "on coupe les cordes de la nacelle", "le chien aboie"],
+          "explanation": "L’or, puis la nacelle à deux heures. Le chien aboie à quatre heures.",
+          "about": {
+            "extract": "texte-chance"
+          }
+        },
+        {
+          "id": "ex-lien-consequence",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La corde était usée, … elle céda. » Quel mot de liaison convient ?",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pourtant",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aussi longtemps que",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "et donc",
+              "correct": true
+            }
+          ],
+          "explanation": "La corde cède **à cause** de l’usure : c’est une conséquence."
+        },
+        {
+          "id": "ex-classer-liens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel lien chaque mot exprime-t-il ?",
+          "competencies": ["c3.lec.comprendre.reperer-liens-logiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il avait peur, pourtant il avança : {}. Elle se tut car un pas approchait : {}.",
+          "bank": ["conséquence", "cause", "opposition"],
+          "expected": ["opposition", "cause"],
+          "explanation": "« pourtant » oppose la peur et le courage. « car » explique pourquoi elle se tait."
+        },
+        {
+          "id": "ex-relancer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Des explorateurs viennent de trouver l’entrée d’une grotte. Quelle phrase relance l’aventure ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils s’assirent et rentrèrent chez eux.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Derrière eux, un bloc de pierre se referma dans un grondement.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La grotte mesurait environ trois mètres de haut.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un nouveau danger surgit juste après une réussite : le lecteur veut savoir comment ils vont sortir."
+        },
+        {
+          "id": "ex-suite",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Imagine la suite en huit à dix phrases : les passagers atteignent-ils la terre ?",
+          "competencies": ["c3.cul.aventure.analyser-elan"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 12,
+          "steps": [
+            "Décide si le ballon atteint la terre ou tombe à l’eau.",
+            "Trouve un obstacle de plus.",
+            "Raconte au passé, avec des phrases courtes aux moments de danger.",
+            "Termine sur une question ou un nouveau mystère."
+          ],
+          "checklist": [
+            "Mon récit commence là où le texte s’arrête.",
+            "Il y a un nouvel obstacle.",
+            "Un personnage agit pour aider les autres.",
+            "J’ai utilisé au moins deux mots de liaison.",
+            "Mes verbes sont au passé.",
+            "La fin donne envie de lire la suite."
+          ],
+          "solution": "Le ballon descendait toujours. Déjà, l’écume mouillait les pieds des passagers. « Tenez bon ! » cria l’un d’eux. Mais une vague énorme frappa le filet et l’un des hommes lâcha prise. Aussitôt, le chien sauta à la mer et le rejoignit. Allégé, le ballon bondit et passa au-dessus des rochers. Puis il s’écrasa sur le sable. Les naufragés se relevèrent, trempés mais vivants. Ils appelèrent leur compagnon : personne ne répondit. Soudain, l’un d’eux montra le sol. Devant eux, des traces de pas s’éloignaient vers la forêt."
+        }
+      ]
+    }
+  ]
+}

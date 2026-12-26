@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "id": "sens-des-mots",
+  "title": "Le sens des mots",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "choisir le bon sens d’un mot grâce à la phrase ;",
+            "trouver des synonymes et des antonymes ;",
+            "adapter ton vocabulaire à la personne à qui tu parles."
+          ]
+        },
+        {
+          "id": "rappel-classes",
+          "type": "prose",
+          "text": "Les mots se rangent en classes : *rapide* est un **adjectif**, *vitesse* un **nom**, *courir* un **verbe**. Cela va te servir pour remplacer un mot par un autre."
+        },
+        {
+          "id": "ex-rappel-classe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la classe de « courageux » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un nom",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un adjectif",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un adverbe",
+              "correct": false
+            }
+          ],
+          "explanation": "On peut dire « un joueur courageux », « une joueuse courageuse » : le mot s’accorde avec le nom. C’est un adjectif."
+        },
+        {
+          "id": "ex-rappel-contexte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le gardien attrape le **ballon**. » De quoi parle-t-on ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "De sport",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "De cuisine",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "De musique",
+              "correct": false
+            }
+          ],
+          "explanation": "Les mots « gardien » et « attrape » t’aident à comprendre : ce sont des indices du **contexte**."
+        }
+      ]
+    },
+    {
+      "id": "plusieurs-sens",
+      "title": "Un mot, plusieurs sens",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "observer",
+          "type": "prose",
+          "text": "Au tournoi du collège, la commentatrice annonce : « Malia prend la **tête** de la course ! » Personne ne porte de tête dans les mains. Que veut dire ce mot, ici ?"
+        },
+        {
+          "id": "def-polysemie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Un mot polysémique",
+          "text": "Un mot est **polysémique** quand il a **plusieurs sens**. C’est le **contexte**, c’est-à-dire les mots autour, qui indique le bon."
+        },
+        {
+          "id": "table-tete",
+          "type": "table",
+          "headers": ["Phrase", "Sens de « tête »"],
+          "rows": [
+            ["Il a un bonnet sur la tête.", "une partie du corps"],
+            ["Elle est en tête du classement.", "la première place"],
+            ["Il fait la tête depuis hier.", "bouder"]
+          ]
+        },
+        {
+          "id": "tip-propre-figure",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Sens propre et sens figuré",
+          "text": "Le sens **propre** est le premier sens, souvent concret : « une **montagne** enneigée ». Le sens **figuré** fait naître une image : « une **montagne** de devoirs »."
+        },
+        {
+          "id": "ex-poly-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’arbitre sort une **carte** jaune. » Dans quelle phrase « carte » a-t-il le même sens ?",
+          "competencies": ["c3.voc.employer.utiliser-polysemie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous cherchons le stade sur la carte de la ville.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Deux cartes rouges ont été données pendant le match.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La serveuse apporte la carte des desserts.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans les deux cas, l’arbitre montre la carte pour punir une faute. Ailleurs, c’est un plan, puis une liste de plats."
+        },
+        {
+          "id": "ex-poly-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot convient dans les **deux** phrases ? « Les acteurs répètent une … de théâtre. » « Il manque une … de deux euros. »",
+          "competencies": ["c3.voc.employer.utiliser-polysemie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "scène",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pièce",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "monnaie",
+              "correct": false
+            }
+          ],
+          "explanation": "« une pièce de théâtre », « une pièce de deux euros » : le même mot a deux sens. On ne dit pas « une monnaie de deux euros », ni « une scène de deux euros »."
+        },
+        {
+          "id": "ex-figure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase le mot en gras a-t-il un sens **figuré** ?",
+          "competencies": ["c3.voc.employer.utiliser-polysemie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le vent **souffle** sur la piste.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Malia **dévore** un roman sur le sport.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le chien **mord** la balle.",
+              "correct": false
+            }
+          ],
+          "explanation": "On ne mange pas un roman : « dévorer » veut dire ici « lire très vite, avec passion ». C’est une image."
+        }
+      ]
+    },
+    {
+      "id": "synonymes-antonymes",
+      "title": "Synonymes et antonymes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-synonyme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Synonymes et antonymes",
+          "text": "Des **synonymes** ont un sens **proche** : *rapide* et *vif*. Des **antonymes** ont un sens **contraire** : *rapide* et *lent*. Ils appartiennent à la **même classe** de mots."
+        },
+        {
+          "id": "tip-remplacer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test du remplacement",
+          "text": "Pour vérifier un synonyme, mets-le à la place du mot dans la phrase. La phrase doit rester correcte **et** garder à peu près le même sens."
+        },
+        {
+          "id": "piege-contexte",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le bon synonyme dépend de la phrase",
+          "text": "« un repas **léger** » : le contraire est *copieux*. « un sac **léger** » : le contraire est *lourd*. Un mot qui a plusieurs sens a plusieurs synonymes et plusieurs antonymes."
+        },
+        {
+          "id": "ex-syn-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Malia est très **contente** de son score. » Quel mot est un synonyme de « contente » ?",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "satisfaite",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "joie",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "mécontente",
+              "correct": false
+            }
+          ],
+          "explanation": "« Malia est très **satisfaite** de son score » : le sens est proche. « joie » est un nom, pas un adjectif. « mécontente » est un antonyme."
+        },
+        {
+          "id": "ex-ant-1",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Trouve l’antonyme de l’adjectif dans chaque groupe.",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "un terrain sec, un terrain {} ; un ton sec, un ton {} ; une victoire facile, une victoire {}.",
+          "bank": ["difficile", "chaleureux", "humide", "rapide"],
+          "expected": ["humide", "chaleureux", "difficile"],
+          "explanation": "Un terrain sec est sans eau : le contraire est « humide ». Un ton sec est froid et brusque : le contraire est « chaleureux »."
+        },
+        {
+          "id": "ex-ant-classe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot est un antonyme de même classe que « commencer » ?",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la fin",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "final",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "terminer",
+              "correct": true
+            }
+          ],
+          "explanation": "*commencer* est un verbe, son antonyme aussi : *terminer*. « la fin » est un groupe nominal, « final » un adjectif."
+        },
+        {
+          "id": "ex-ant-prefixe",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris l’antonyme formé avec un préfixe.",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "prudent, {} ; heureux, {} ; habiller, {}.",
+          "expected": [["imprudent"], ["malheureux"], ["déshabiller"]],
+          "explanation": "Les préfixes *im-*, *mal-* et *dés-* expriment le contraire. L’antonyme garde la même classe que le mot de départ."
+        }
+      ]
+    },
+    {
+      "id": "registres",
+      "title": "Parler à qui, et comment ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "intro-registres",
+          "type": "prose",
+          "text": "Après le match, Malia écrit à sa cousine : « On s’est bien **marrées** ! » Puis elle écrit à la principale : « Nous nous sommes bien **amusées**. » Pourquoi change-t-elle de mot ?"
+        },
+        {
+          "id": "def-registre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les registres de langue",
+          "text": "On choisit ses mots selon la **situation** et la **personne** à qui l’on s’adresse. Le registre peut être **familier**, **courant** ou **soutenu**."
+        },
+        {
+          "id": "table-registres",
+          "type": "table",
+          "headers": ["Familier", "Courant", "Soutenu"],
+          "rows": [
+            ["un bouquin", "un livre", "un ouvrage"],
+            ["bosser", "travailler", "œuvrer"],
+            ["une bagnole", "une voiture", "une automobile"],
+            ["avoir la trouille", "avoir peur", "éprouver de la crainte"]
+          ]
+        },
+        {
+          "id": "table-situations",
+          "type": "table",
+          "headers": ["Registre", "Quand l’employer ?"],
+          "rows": [
+            ["Familier", "à l’oral, entre amis ou en famille"],
+            ["Courant", "presque partout : en classe, dans un article, avec un adulte"],
+            ["Soutenu", "surtout à l’écrit, dans une lettre officielle ou un texte littéraire"]
+          ]
+        },
+        {
+          "id": "ex-registre-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est en registre **courant** ?",
+          "competencies": ["c3.voc.employer.respecter-registre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’ai paumé mes baskets.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "J’ai égaré mes souliers.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "J’ai perdu mes chaussures.",
+              "correct": true
+            }
+          ],
+          "explanation": "« paumé » est familier. « égaré » et « souliers » sont plus soutenus."
+        },
+        {
+          "id": "ex-registre-2",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quel est le registre de chaque phrase ?",
+          "competencies": ["c3.voc.employer.respecter-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le vélo de mon frère est cassé. » : {}. « Mon frangin a bousillé son vélo. » : {}.",
+          "bank": ["soutenu", "familier", "courant"],
+          "expected": ["courant", "familier"],
+          "explanation": "« frangin » et « bousillé » s’emploient entre amis. « frère » et « cassé » conviennent partout."
+        },
+        {
+          "id": "ex-registre-lettre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Malia écrit à la mairie pour demander un terrain. Quelle phrase convient ?",
+          "competencies": ["c3.voc.employer.respecter-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Filez-nous un terrain, ce serait cool.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Nous aimerions disposer d’un terrain pour nous entraîner.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "On veut un truc pour jouer, merci.",
+              "correct": false
+            }
+          ],
+          "explanation": "On écrit à une personne qu’on ne connaît pas : il faut un registre courant ou soutenu. « Filez-nous », « cool » et « truc » sont familiers."
+        }
+      ]
+    },
+    {
+      "id": "exercices-sens",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-ex-poly",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le capitaine garde son **calme**. » Dans quelle phrase « garder » a-t-il un sens différent ?",
+          "competencies": ["c3.voc.employer.utiliser-polysemie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La joueuse garde le sourire.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’équipe garde l’espoir de gagner.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ma voisine garde deux enfants.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ici, « garder » veut dire « surveiller, s’occuper de ». Dans les autres phrases, il veut dire « conserver »."
+        },
+        {
+          "id": "ex-ex-faire",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remplace « faire » par un verbe plus précis.",
+          "competencies": ["c3.voc.employer.respecter-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "faire un gâteau : {} un gâteau ; faire du piano : {} du piano ; faire une maison : {} une maison.",
+          "bank": ["jouer", "construire", "préparer", "dire"],
+          "expected": ["préparer", "jouer", "construire"],
+          "explanation": "*faire* a beaucoup de sens. Un verbe précis dit tout de suite de quelle action il s’agit."
+        },
+        {
+          "id": "ex-ex-syn",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La gardienne **arrête** le ballon. » Quel verbe peut remplacer « arrête » ?",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "termine",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "bloque",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "quitte",
+              "correct": false
+            }
+          ],
+          "explanation": "« La gardienne **bloque** le ballon. » *arrêter* peut aussi vouloir dire « terminer » ou « quitter », mais pas dans cette phrase."
+        },
+        {
+          "id": "ex-ex-registre",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris la phrase en remplaçant « bouquin » par le mot du registre courant.",
+          "competencies": ["c3.voc.employer.respecter-registre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Malia lit un bouquin passionnant.",
+          "expected": ["Malia lit un livre passionnant."],
+          "explanation": "« bouquin » est familier, « livre » est courant."
+        },
+        {
+          "id": "ex-ex-figure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « brûler » est-il au sens **propre** ?",
+          "competencies": ["c3.voc.employer.utiliser-polysemie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les bûches brûlent dans la cheminée.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Malia brûle d’envie de jouer.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le cycliste a brûlé un feu rouge.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les bûches sont vraiment en feu. « brûler d’envie », c’est avoir très envie ; « brûler un feu rouge », c’est ne pas s’arrêter."
+        },
+        {
+          "id": "ex-ex-antonymes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase dit le **contraire** de « L’équipe accepte la proposition » ?",
+          "competencies": ["c3.voc.relations.trouver-synonymes-antonymes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’équipe approuve la proposition.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’équipe reçoit la proposition.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "L’équipe refuse la proposition.",
+              "correct": true
+            }
+          ],
+          "explanation": "*refuser* est l’antonyme d’*accepter*, et c’est aussi un verbe. *approuver* est un synonyme. *recevoir* ne dit pas si l’équipe est d’accord."
+        }
+      ]
+    }
+  ]
+}

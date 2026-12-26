@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "id": "poesie",
+  "title": "Dire le monde en poésie",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 40,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "entrer-en-poesie",
+      "title": "Entrer en poésie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire la forme d’un poème : vers, strophes, rimes ;",
+            "expliquer une image et ce qu’elle fait ressentir ;",
+            "comprendre un mot inconnu sans abandonner ta lecture."
+          ]
+        },
+        {
+          "id": "intro-poesie",
+          "type": "prose",
+          "text": "Un poète regarde les mêmes choses que nous : une feuille, la nuit, le vent. Mais il cherche des mots qui les font voir **autrement**. Tu vas lire deux poèmes de Paul Verlaine, publiés en 1866."
+        },
+        {
+          "id": "table-vocabulaire",
+          "type": "table",
+          "headers": ["Mot", "Ce qu’il désigne"],
+          "rows": [
+            ["un vers", "une ligne du poème"],
+            ["une strophe", "un groupe de vers, séparé par un blanc"],
+            ["un quatrain", "une strophe de quatre vers"],
+            ["une rime", "le même son à la fin de plusieurs vers"]
+          ]
+        },
+        {
+          "id": "ex-rappel-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le vent se lève, / La nuit descend, / Je fais un rêve / Couleur d’argent. » Combien y a-t-il de vers ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Deux",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Quatre",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Un",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque barre oblique sépare deux vers : il y en a quatre. Ils forment un quatrain."
+        }
+      ]
+    },
+    {
+      "id": "chanson-d-automne",
+      "title": "« Chanson d’automne »",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "conseil-lecture",
+          "type": "prose",
+          "text": "Lis ce poème **à voix haute**, lentement. Quels sons reviennent ?"
+        },
+        {
+          "id": "texte-chanson",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Chanson d’automne",
+          "author": "Paul Verlaine",
+          "work": "Poèmes saturniens",
+          "date": "1866",
+          "edition": "Texte de l’édition des Œuvres complètes, tome premier, troisième édition, 1902 (Projet Gutenberg, livre n° 15112).",
+          "passages": [
+            {
+              "text": "Les sanglots longs"
+            },
+            {
+              "text": "Des violons"
+            },
+            {
+              "text": "De l’automne"
+            },
+            {
+              "text": "Blessent mon cœur"
+            },
+            {
+              "text": "D’une langueur"
+            },
+            {
+              "text": "Monotone."
+            },
+            {
+              "text": "Tout suffocant",
+              "stanza": true
+            },
+            {
+              "text": "Et blême, quand"
+            },
+            {
+              "text": "Sonne l’heure,"
+            },
+            {
+              "text": "Je me souviens"
+            },
+            {
+              "text": "Des jours anciens"
+            },
+            {
+              "text": "Et je pleure ;"
+            },
+            {
+              "text": "Et je m’en vais",
+              "stanza": true
+            },
+            {
+              "text": "Au vent mauvais"
+            },
+            {
+              "text": "Qui m’emporte"
+            },
+            {
+              "text": "Deçà, delà,"
+            },
+            {
+              "text": "Pareil à la"
+            },
+            {
+              "text": "Feuille morte."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "langueur",
+              "definition": "fatigue triste, manque d’énergie"
+            },
+            {
+              "term": "blême",
+              "definition": "très pâle"
+            },
+            {
+              "term": "Deçà, delà",
+              "definition": "d’un côté, puis de l’autre"
+            }
+          ]
+        },
+        {
+          "id": "ex-strophes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment ce poème est-il construit ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "En trois strophes de six vers.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "En six strophes de trois vers.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "En une seule strophe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les blancs séparent trois groupes, et chaque groupe compte six vers.",
+          "about": {
+            "extract": "texte-chanson"
+          }
+        },
+        {
+          "id": "ex-rime",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel mot rime avec « langueur » (vers 5) ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["cœur", "coeur", "mon cœur", "mon coeur"],
+          "explanation": "« **cœur** » (vers 4) et « **langueur** » (vers 5) se terminent par le même son.",
+          "about": {
+            "extract": "texte-chanson",
+            "from": 4,
+            "to": 5
+          }
+        },
+        {
+          "id": "def-comparaison",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La comparaison",
+          "text": "Une **comparaison** rapproche deux choses qui se ressemblent, avec un **mot outil** : *comme, pareil à, semblable à, tel…*"
+        },
+        {
+          "id": "ex-feuille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À la fin, à quoi le poète se compare-t-il ?",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À un violon",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Au vent",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À une feuille morte",
+              "correct": true
+            }
+          ],
+          "explanation": "« Pareil à la / Feuille morte » : le mot outil est « Pareil à ».",
+          "about": {
+            "extract": "texte-chanson",
+            "from": 13,
+            "to": 18
+          }
+        },
+        {
+          "id": "ex-feuille-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait ressentir cette comparaison ?",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le poète se sent fort et décide où il va.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le poète se laisse emporter, sans force, sans but.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le poète s’amuse avec le vent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le vent est « mauvais », il « emporte » le poète « deçà, delà » : comme la feuille, il ne choisit pas sa direction.",
+          "about": {
+            "extract": "texte-chanson",
+            "from": 13,
+            "to": 18
+          }
+        },
+        {
+          "id": "question-ouverte-1",
+          "type": "prose",
+          "text": "**Et toi ?** Des vers très courts, des sons qui traînent : *longs, violons, automne, monotone*. À quelle musique ce poème te fait-il penser ? Il n’y a pas de mauvaise réponse."
+        }
+      ]
+    },
+    {
+      "id": "l-heure-du-berger",
+      "title": "« L’heure du berger »",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "situer-berger",
+          "type": "prose",
+          "text": "L’étoile du berger est le nom que l’on donne à la planète Vénus, très brillante au début de la nuit. Le poète regarde la nuit tomber."
+        },
+        {
+          "id": "texte-berger",
+          "type": "extract",
+          "layout": "verse",
+          "title": "L’heure du berger",
+          "author": "Paul Verlaine",
+          "work": "Poèmes saturniens",
+          "date": "1866",
+          "edition": "Texte de l’édition des Œuvres complètes, tome premier, troisième édition, 1902 (Projet Gutenberg, livre n° 15112).",
+          "passages": [
+            {
+              "text": "La lune est rouge au brumeux horizon ;"
+            },
+            {
+              "text": "Dans un brouillard qui danse, la prairie"
+            },
+            {
+              "text": "S’endort fumeuse, et la grenouille crie"
+            },
+            {
+              "text": "Par les joncs verts où circule un frisson ;"
+            },
+            {
+              "text": "Les fleurs des eaux referment leurs corolles,",
+              "stanza": true
+            },
+            {
+              "text": "Des peupliers profilent aux lointains,"
+            },
+            {
+              "text": "Droits et serrés, leurs spectres incertains ;"
+            },
+            {
+              "text": "Vers les buissons errent les lucioles ;"
+            },
+            {
+              "text": "Les chats-huants s’éveillent, et sans bruit",
+              "stanza": true
+            },
+            {
+              "text": "Rament l’air noir avec leurs ailes lourdes,"
+            },
+            {
+              "text": "Et le zénith s’emplit de lueurs sourdes."
+            },
+            {
+              "text": "Blanche, Vénus émerge, et c’est la Nuit."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "corolles",
+              "definition": "ensembles des pétales d’une fleur"
+            },
+            {
+              "term": "lueurs",
+              "definition": "lumières faibles"
+            },
+            {
+              "term": "lucioles",
+              "definition": "petits insectes qui brillent la nuit"
+            }
+          ]
+        },
+        {
+          "id": "table-rimes",
+          "type": "table",
+          "headers": ["Rimes", "Schéma", "Fins de vers"],
+          "rows": [
+            ["plates", "AABB", "nuit, bruit, vent, souvent"],
+            ["croisées", "ABAB", "nuit, vent, bruit, souvent"],
+            ["embrassées", "ABBA", "nuit, vent, souvent, bruit"]
+          ]
+        },
+        {
+          "id": "ex-rimes-embrassees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Observe la fin des vers 5 à 8. Comment les rimes sont-elles disposées ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles sont plates (AABB).",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elles sont croisées (ABAB).",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elles sont embrassées (ABBA).",
+              "correct": true
+            }
+          ],
+          "explanation": "corolles (A), lointains (B), incertains (B), lucioles (A) : la rime A entoure la rime B.",
+          "about": {
+            "extract": "texte-berger",
+            "from": 5,
+            "to": 8
+          }
+        },
+        {
+          "id": "def-metaphore",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Métaphore et personnification",
+          "text": "Une **métaphore** rapproche deux choses **sans mot outil** : « la lune, faucille d’or ». Une **personnification** prête à une chose ou à un animal les gestes d’un être humain : « le vent murmure »."
+        },
+        {
+          "id": "ex-personnification",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe qui fait du brouillard un être vivant.",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans un brouillard qui danse, la prairie s’endort fumeuse.",
+          "expected": [4],
+          "explanation": "Un brouillard ne danse pas : ce verbe lui prête un geste humain. C’est une personnification.",
+          "about": {
+            "extract": "texte-berger",
+            "from": 2,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-metaphore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les chats-huants […] / **Rament** l’air noir avec leurs ailes lourdes » : à quoi l’air de la nuit est-il comparé ?",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À de l’eau",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "À du feu",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À un arbre",
+              "correct": false
+            }
+          ],
+          "explanation": "On rame sur l’eau. Les ailes deviennent des rames, et le ciel noir, une eau sombre. Il n’y a pas de mot outil : c’est une métaphore.",
+          "about": {
+            "extract": "texte-berger",
+            "from": 9,
+            "to": 10
+          }
+        },
+        {
+          "id": "ex-atmosphere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle impression ce poème donne-t-il de la nuit ?",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle arrive d’un seul coup, avec fracas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle s’installe peu à peu, silencieuse et mystérieuse.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle est vide : rien n’y vit.",
+              "correct": false
+            }
+          ],
+          "explanation": "La prairie « s’endort », les fleurs « referment leurs corolles », les oiseaux volent « sans bruit », les peupliers sont des « spectres ». La Nuit n’arrive qu’au dernier vers.",
+          "about": {
+            "extract": "texte-berger"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comprendre-un-mot",
+      "title": "Comprendre un mot inconnu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-strategies",
+          "type": "table",
+          "headers": ["Stratégie", "Exemple"],
+          "rows": [
+            [
+              "Je regarde **autour** du mot",
+              "« Le fennec dresse ses longues oreilles » : c’est un animal."
+            ],
+            ["Je cherche un mot de la **même famille**", "« pluvieux » vient de *pluie*."],
+            ["J’ouvre un **dictionnaire**", "Je choisis le sens qui va avec la phrase."]
+          ]
+        },
+        {
+          "id": "tip-continuer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pas besoin de tout comprendre",
+          "text": "Lis d’abord la strophe en entier. Un mot inconnu n’empêche pas toujours de comprendre l’image."
+        },
+        {
+          "id": "ex-chats-huants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au vers 9, qu’est-ce que des « chats-huants » ?",
+          "competencies": ["c3.voc.comprendre.elucider-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des chats sauvages",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Des oiseaux de nuit",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Des papillons",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils « s’éveillent » quand la nuit tombe et ont des « ailes lourdes ». Le chat-huant est aussi appelé chouette hulotte.",
+          "about": {
+            "extract": "texte-berger",
+            "from": 9,
+            "to": 10
+          }
+        },
+        {
+          "id": "ex-zenith",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Et le zénith s’emplit de lueurs sourdes. » Aide-toi du poème : où est le zénith ?",
+          "competencies": ["c3.voc.comprendre.elucider-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Au fond de l’eau",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Sous les buissons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "En haut du ciel",
+              "correct": true
+            }
+          ],
+          "explanation": "Le vers 12 parle de Vénus qui apparaît, et le vers 1 de la lune : on regarde le ciel. Le zénith est son point le plus haut.",
+          "about": {
+            "extract": "texte-berger",
+            "from": 11,
+            "to": 12
+          }
+        },
+        {
+          "id": "ex-famille-brumeux",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel nom, de la même famille, t’aide à comprendre « brumeux » ?",
+          "competencies": ["c3.voc.comprendre.elucider-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["brume", "la brume", "une brume", "brumes"],
+          "explanation": "« brum**eux** » est formé sur **brume** : un horizon brumeux est couvert de brume."
+        }
+      ]
+    },
+    {
+      "id": "exercices-poesie",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "ex-poly-rimes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un quatrain se termine par les mots *matin, rose, chemin, pose*. Comment sont les rimes ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Embrassées",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Croisées",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Plates",
+              "correct": false
+            }
+          ],
+          "explanation": "matin (A), rose (B), chemin (A), pose (B) : les rimes alternent."
+        },
+        {
+          "id": "ex-figures",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Nomme chaque image.",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« La mer est comme un miroir. » : {}. « Les vagues chuchotent. » : {}. « Ce champ, un océan de blé. » : {}.",
+          "bank": ["métaphore", "personnification", "comparaison"],
+          "expected": ["comparaison", "personnification", "métaphore"],
+          "explanation": "« comme » annonce une comparaison. « chuchotent » prête une voix aux vagues. Le champ est appelé « océan » sans mot outil : c’est une métaphore."
+        },
+        {
+          "id": "ex-mot-outil",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot outil de la comparaison.",
+          "competencies": ["c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le soleil roule comme une orange derrière la colline.",
+          "expected": [3],
+          "explanation": "« comme » relie le soleil et l’orange, deux choses rondes et colorées."
+        },
+        {
+          "id": "ex-compter-vers",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Un sonnet compte deux quatrains, puis deux tercets (strophes de trois vers). Combien a-t-il de vers ?",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["14", "quatorze", "14 vers", "quatorze vers"],
+          "explanation": "Deux quatrains font huit vers, deux tercets font six vers : quatorze en tout."
+        },
+        {
+          "id": "ex-mot-crepuscule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Au **crépuscule**, l’ombre gagne les toits et les premières étoiles s’allument. » Que veut dire « crépuscule » ?",
+          "competencies": ["c3.voc.comprendre.elucider-mot"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le moment où la nuit tombe",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le milieu de la journée",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un quartier de la ville",
+              "correct": false
+            }
+          ],
+          "explanation": "L’ombre qui gagne et les premières étoiles sont les indices du contexte."
+        },
+        {
+          "id": "ex-ecrire-poeme",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris un quatrain sur la pluie, la neige ou le vent. Glisse une comparaison ou une personnification.",
+          "competencies": ["c3.cul.poesie.reconnaitre-formes", "c3.cul.poesie.apprecier-images"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Note cinq mots que ton sujet te fait voir, entendre ou sentir.",
+            "Cherche à quoi il ressemble, ou quel geste humain il pourrait faire.",
+            "Écris quatre vers courts.",
+            "Lis-les à voix haute et change ce qui accroche."
+          ],
+          "checklist": [
+            "J’ai écrit quatre vers.",
+            "Chaque vers commence sur une nouvelle ligne.",
+            "Il y a une comparaison ou une personnification.",
+            "Deux vers au moins riment."
+          ],
+          "solution": "La pluie pianote sur les toits,\nElle répète sa leçon.\nElle a mille petits doigts\nEt ne connaît qu’une chanson."
+        }
+      ]
+    }
+  ]
+}

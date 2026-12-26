@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "id": "donner-son-avis",
+  "title": "Donner son avis",
+  "subject": "francais",
+  "level": "6e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 45,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "donner ton avis clairement ;",
+            "le justifier avec des raisons et des exemples ;",
+            "relier tes idées pour qu’on te suive facilement."
+          ]
+        },
+        {
+          "id": "rappel-cause",
+          "type": "prose",
+          "text": "Tu connais déjà des mots qui relient deux idées : *parce que* et *car* donnent une **cause**, *donc* une **conséquence**, *mais* une **opposition**."
+        },
+        {
+          "id": "ex-rappel-lien",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’arrose les radis … la terre est sèche. » Quel mot convient ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "mais",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce que",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "donc",
+              "correct": false
+            }
+          ],
+          "explanation": "La terre sèche est la **cause** : elle explique pourquoi j’arrose."
+        },
+        {
+          "id": "ex-rappel-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les élèves plantent des fraisiers. **Ils** les arrosent. » Qui est désigné par « Ils » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les élèves",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les fraisiers",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les jardiniers",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont les élèves qui arrosent. Le pronom « les », lui, remplace « des fraisiers »."
+        }
+      ]
+    },
+    {
+      "id": "observer-un-avis",
+      "title": "Observer un avis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "lire-avis",
+          "type": "prose",
+          "text": "Le conseil des élèves se demande : « Faut-il créer un potager au collège ? » Voici la réponse de Yanis."
+        },
+        {
+          "id": "avis-1",
+          "type": "prose",
+          "text": "Je suis favorable à la création d’un potager au collège."
+        },
+        {
+          "id": "avis-2",
+          "type": "prose",
+          "text": "D’abord, un potager nous aiderait à comprendre ce que nous étudions. Par exemple, en sciences, nous pourrions suivre la pousse d’une graine, semaine après semaine."
+        },
+        {
+          "id": "avis-3",
+          "type": "prose",
+          "text": "Ensuite, il réunirait des élèves qui ne se connaissent pas. L’an dernier, le club de théâtre a rapproché des élèves de plusieurs classes : un club de jardinage pourrait faire de même."
+        },
+        {
+          "id": "avis-4",
+          "type": "prose",
+          "text": "Certains pensent que personne ne s’en occuperait pendant les vacances. C’est vrai, mais des familles volontaires pourraient l’arroser. Pour toutes ces raisons, je souhaite que ce projet voie le jour."
+        },
+        {
+          "id": "table-parties",
+          "type": "table",
+          "headers": ["Partie", "Son rôle", "Chez Yanis"],
+          "rows": [
+            ["L’avis", "Dire ce que je pense", "Je suis favorable à…"],
+            ["Les raisons", "Dire pourquoi", "comprendre, se réunir"],
+            ["Les exemples", "Montrer que c’est vrai", "la graine, le club de théâtre"],
+            ["La conclusion", "Redire mon avis", "Pour toutes ces raisons…"]
+          ]
+        },
+        {
+          "id": "ex-trouver-avis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase donne l’**avis** de Yanis ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il réunirait des élèves qui ne se connaissent pas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’an dernier, le club de théâtre a rapproché des élèves.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je suis favorable à la création d’un potager.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Je suis favorable » dit ce qu’il pense. La première phrase est une raison, la deuxième un exemple."
+        },
+        {
+          "id": "ex-role-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert la phrase sur la pousse d’une graine ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "À montrer, avec un cas précis, que le potager aide à comprendre.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "À annoncer un autre avis.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "À conclure le texte.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Par exemple » annonce un cas précis, qui rend la première raison plus convaincante."
+        }
+      ]
+    },
+    {
+      "id": "justifier",
+      "title": "Justifier son avis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-raison",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Une raison, un exemple",
+          "text": "Une **raison** explique **pourquoi** je pense cela. Un **exemple** montre un cas précis où ma raison est vraie. Un avis sans raison n’aide pas l’autre à comprendre."
+        },
+        {
+          "id": "piege-raison",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« C’est bien » n’est pas une raison",
+          "text": "« Je suis pour, parce que c’est bien » répète l’avis. Demande-toi : **pourquoi** est-ce bien ? Pour qui ? Qu’est-ce que cela change ?"
+        },
+        {
+          "id": "table-formules",
+          "type": "table",
+          "headers": ["Pour…", "Tu peux écrire"],
+          "rows": [
+            [
+              "donner ton avis",
+              "Je pense que… ; À mon avis… ; Je suis favorable à… ; Je suis opposé(e) à…"
+            ],
+            ["donner une raison", "parce que… ; car… ; en effet…"],
+            ["donner un exemple", "par exemple… ; ainsi…"],
+            ["répondre à un autre avis", "Certains pensent que… mais…"]
+          ]
+        },
+        {
+          "id": "ex-vraie-raison",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase justifie l’avis « Il faut plus de bancs dans la cour » ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il en faut plus, c’est mon avis.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les bancs, c’est vraiment bien.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Beaucoup d’élèves mangent leur goûter debout, faute de place.",
+              "correct": true
+            }
+          ],
+          "explanation": "On apprend **pourquoi** il faut des bancs. Les autres phrases répètent l’avis avec d’autres mots."
+        },
+        {
+          "id": "ex-classer-parties",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Avis, raison ou exemple ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Je suis opposée à la suppression du club d’échecs. » : {}. « Il apprend à réfléchir avant d’agir. » : {}. « Samedi, Inès a cherché son coup pendant cinq minutes. » : {}.",
+          "bank": ["un exemple", "un avis", "une raison"],
+          "expected": ["un avis", "une raison", "un exemple"],
+          "explanation": "« Je suis opposée » donne l’avis. « Il apprend à réfléchir » dit pourquoi. La partie d’Inès est un cas précis."
+        },
+        {
+          "id": "ex-bon-exemple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Lire le soir aide à s’endormir. » Quel exemple illustre cette raison ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quand je lis dix minutes au lit, mes yeux se ferment tout seuls.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La bibliothèque ouvre à neuf heures.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Mon livre préféré a trois cents pages.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un cas précis où lire aide à dormir. Les deux autres phrases parlent de livres, mais pas du sommeil."
+        }
+      ]
+    },
+    {
+      "id": "texte-coherent",
+      "title": "Un texte qui se tient",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "intro-coherence",
+          "type": "prose",
+          "text": "Un texte est **cohérent** quand ses idées se suivent, sont bien reliées et ne se contredisent pas."
+        },
+        {
+          "id": "table-ordre",
+          "type": "table",
+          "headers": ["Pour…", "Mots utiles"],
+          "rows": [
+            ["ranger les raisons", "d’abord, ensuite, enfin"],
+            ["ajouter", "de plus, aussi"],
+            ["opposer", "mais, cependant, pourtant"],
+            ["conclure", "pour conclure, c’est pourquoi, pour toutes ces raisons"]
+          ]
+        },
+        {
+          "id": "tip-relire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions pour me relire",
+          "text": "Est-ce que je parle toujours du **même sujet** ? Est-ce qu’on sait **de qui** parle chaque pronom ? Est-ce que deux phrases se **contredisent** ?"
+        },
+        {
+          "id": "ex-connecteurs",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place les mots qui rangent les idées.",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "{}, le vélo ne pollue pas. {}, il fait travailler les muscles. {}, je pense qu’il faut plus de pistes cyclables.",
+          "bank": ["Pour toutes ces raisons", "D’abord", "Ensuite"],
+          "expected": ["D’abord", "Ensuite", "Pour toutes ces raisons"],
+          "explanation": "Deux raisons, dans l’ordre, puis la conclusion qui redonne l’avis."
+        },
+        {
+          "id": "ex-intrus-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je suis pour un club de cuisine. On y apprendrait à préparer un repas équilibré. **Mon chat s’appelle Biscuit.** On partagerait ce qu’on a préparé. » Pourquoi faut-il enlever la phrase en gras ?",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parce qu’elle est trop courte.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Parce qu’elle n’a pas de rapport avec le sujet.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’elle n’a pas de verbe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte défend un club de cuisine. Le nom du chat n’est ni une raison, ni un exemple : le lecteur perd le fil."
+        },
+        {
+          "id": "ex-contradiction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel texte se contredit ?",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’aime la pluie, mais je préfère le soleil.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je suis contre ce projet, car il coûte cher. De plus, il prend du temps.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je suis pour ce projet. C’est pourquoi je voterai contre.",
+              "correct": true
+            }
+          ],
+          "explanation": "On ne vote pas contre un projet qu’on défend. Dans la première phrase, « mais » compare deux goûts qui vont très bien ensemble."
+        },
+        {
+          "id": "ex-reprise",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Réécris le texte en remplaçant le deuxième « le potager » par un pronom.",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le potager est petit, mais le potager nourrit des oiseaux.",
+          "expected": ["Le potager est petit, mais il nourrit des oiseaux."],
+          "explanation": "« **il** » remplace « le potager ». On évite la répétition et on sait toujours de quoi on parle."
+        }
+      ]
+    },
+    {
+      "id": "exercices-avis",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 19,
+      "blocks": [
+        {
+          "id": "ex-connecteur-oppose",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le voyage est long. …, il vaut la peine. » Quel mot convient ?",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Par exemple",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Cependant",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est pourquoi",
+              "correct": false
+            }
+          ],
+          "explanation": "La longueur du voyage pourrait décourager, et pourtant il vaut la peine : c’est une opposition."
+        },
+        {
+          "id": "ex-repondre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un camarade dit : « Un club de lecture, c’est inutile, on peut lire seul. » Quelle réponse tient compte de son avis ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est vrai, mais en parler à plusieurs fait découvrir d’autres livres.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Tu as tort et je ne veux pas en parler.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un club de lecture, c’est un club où on lit.",
+              "correct": false
+            }
+          ],
+          "explanation": "La réponse reconnaît ce qui est juste, puis donne une raison. On peut ne pas être d’accord et rester respectueux."
+        },
+        {
+          "id": "ex-remettre-ordre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Place chaque phrase au bon endroit.",
+          "competencies": ["c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "1. {} 2. {} 3. {}",
+          "bank": [
+            "Par exemple, le mois dernier, Nour y a retrouvé son écharpe.",
+            "À mon avis, il faut garder la boîte des objets trouvés.",
+            "En effet, elle évite de racheter ce qu’on a perdu."
+          ],
+          "expected": [
+            "À mon avis, il faut garder la boîte des objets trouvés.",
+            "En effet, elle évite de racheter ce qu’on a perdu.",
+            "Par exemple, le mois dernier, Nour y a retrouvé son écharpe."
+          ],
+          "explanation": "D’abord l’avis, puis la raison (« En effet »), puis l’exemple (« Par exemple »). « elle » et « y » ne se comprennent que si la boîte a déjà été citée."
+        },
+        {
+          "id": "ex-raison-faible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle raison est la plus utile pour défendre « Il faut une fontaine à eau dans la cour » ?",
+          "competencies": ["c3.ecr.produire.donner-avis"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une fontaine, c’est joli.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tout le monde sait que c’est mieux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les jours de chaleur, les élèves doivent boire sans quitter la cour.",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle dit à quoi sert la fontaine, pour qui et quand. « Tout le monde sait » n’explique rien, et la beauté n’est pas l’utilité principale."
+        },
+        {
+          "id": "ex-ecrire-avis",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Faut-il autoriser les élèves à choisir leur place en classe ? Donne ton avis en une dizaine de lignes.",
+          "competencies": ["c3.ecr.produire.donner-avis", "c3.ecr.reviser.assurer-coherence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 15,
+          "steps": [
+            "Choisis ton avis : pour, contre, ou pour à certaines conditions.",
+            "Note deux raisons, avec un exemple pour chacune.",
+            "Écris l’avis, puis les raisons, puis la conclusion.",
+            "Relis-toi avec la liste."
+          ],
+          "checklist": [
+            "Ma première phrase donne mon avis.",
+            "J’ai écrit au moins deux raisons.",
+            "Chaque raison a un exemple.",
+            "J’ai utilisé au moins trois mots de liaison.",
+            "Toutes mes phrases parlent du sujet.",
+            "Ma dernière phrase redonne mon avis."
+          ],
+          "solution": "Je pense que les élèves devraient pouvoir choisir leur place, à une condition : que le professeur puisse la changer.\n\nD’abord, on travaille mieux à côté d’une personne avec qui on s’entend. Par exemple, quand je ne comprends pas un exercice, j’ose demander de l’aide à mon voisin parce que je le connais bien.\n\nEnsuite, choisir sa place rend plus responsable. Ainsi, l’an dernier, notre classe avait promis de rester calme pour garder ses places, et elle a tenu parole.\n\nCertains pensent que les amis bavardent trop. C’est parfois vrai, mais le professeur peut alors les séparer.\n\nPour toutes ces raisons, je suis favorable au libre choix des places."
+        }
+      ]
+    }
+  ]
+}
