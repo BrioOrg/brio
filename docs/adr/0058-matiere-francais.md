@@ -23,7 +23,8 @@ around figures and calculations. The analysis is in `docs/roadmaps/francais.md`.
 5. **Correction is deterministic.** No AI grades a French answer, and no grade is shown for writing that
    nobody has read.
 6. **French chapters stay in draft** until the subject is ready to open: one published chapter is
-   enough to make the subject appear to every student of the level.
+   enough to make the subject appear to every student of the level. *Update: opened on 2026-12-26 by
+   the product owner; review by a teacher and text rights remain due before real students join.*
 
 ## Consequences
 
