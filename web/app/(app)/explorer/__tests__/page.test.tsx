@@ -116,6 +116,21 @@ describe('ExplorerPage', () => {
     expect(carte.closest('li')).toHaveClass('col-span-2', 'sm:col-span-1')
   })
 
+  it('propose les deux outils de français dans « Les outils » (ADR 0066)', async () => {
+    await renderPage(() => Promise.resolve('5e'))
+    const liste = within(screen.getByRole('region', { name: 'Les outils' })).getByRole('list', {
+      name: 'Français',
+    })
+    expect(within(liste).getByRole('link', { name: /Atelier de phrases/ })).toHaveAttribute(
+      'href',
+      '/explorer/phrases'
+    )
+    expect(within(liste).getByRole('link', { name: /Machine à conjuguer/ })).toHaveAttribute(
+      'href',
+      '/explorer/conjugaison'
+    )
+  })
+
   it('garde les annales et les outils accessibles si le catalogue est indisponible', async () => {
     const { getCatalogue, getNiveauDeLEleve } = await import('@/lib/api')
     vi.mocked(getCatalogue).mockRejectedValue(new Error('indisponible'))
