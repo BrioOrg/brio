@@ -39,7 +39,7 @@ const COMPLETION = 0.8
 /** Below this many single-answer QCMs, the position of the right choice says nothing. */
 const MIN_QCM_FOR_POSITION = 4
 /** What a student receives: never an answer, nor an explanation that states it. */
-const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'template', 'bank', 'passage', 'unit', 'statement', 'program']
+const SERVED_FIELDS = ['id', 'exerciseType', 'prompt', 'source', 'template', 'bank', 'passage', 'unit', 'statement', 'program']
 
 const pct = (n) => `${Math.round(n * 100)} %`
 
