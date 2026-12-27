@@ -74,11 +74,12 @@ jobs:
           fetch-depth: 0
       # L'aiguilleur P4 (#456) choisit les fichiers à muter : logique de web/lib et api-client,
       # sans les fichiers où seuls des libellés changent (muter un texte n'apprend rien).
+      # Pour un fichier modifié, seulement ses lignes changées (« fichier:début-fin »).
       - name: "Fichiers web à muter (aiguilleur)"
         id: scope
         run: |
           node scripts/mesh/aiguillage.mjs --base "origin/${{ inputs.base_ref }}" --json > aiguillage.json
-          files="$(node -e 'const c=JSON.parse(require("fs").readFileSync("aiguillage.json","utf8")).controles.find((x)=>x.id==="mutation-web");console.log(c.retenu?c.fichiers.join(","):"");console.error(c.raison)')"
+          files="$(node -e 'const c=JSON.parse(require("fs").readFileSync("aiguillage.json","utf8")).controles.find((x)=>x.id==="mutation-web");console.log(c.retenu?c.mutate.join(","):"");console.error(c.raison)')"
           rm aiguillage.json
           echo "files=$files" >> "$GITHUB_OUTPUT"
           if [ -n "$files" ]; then echo "ran=true" >> "$GITHUB_OUTPUT"; else echo "ran=false" >> "$GITHUB_OUTPUT"; fi

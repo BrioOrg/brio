@@ -107,7 +107,7 @@ code (`<` → `<=`, `return x` → `return 0`…) et vérifie que **au moins un 
 | Pile | Outil | Périmètre | Où |
 |---|---|---|---|
 | Backend | **PIT** 1.25.9 (+ `pitest-junit5-plugin`) | classes Java modifiées par la PR ; tests unitaires uniquement | profil Maven `mutation` |
-| Web | **Stryker** 9.4.0 (runner Vitest) | `web/lib/**` et `packages/api-client/src/**` modifiés ; pas les composants | `mesh/mutation/stryker.web.config.mjs` |
+| Web | **Stryker** 9.4.0 (runner Vitest) | lignes modifiées de `web/lib/**` et `packages/api-client/src/**` ; pas les composants | `mesh/mutation/stryker.web.config.mjs` |
 
 Exécution locale :
 
@@ -122,6 +122,12 @@ web/node_modules/.bin/stryker run mesh/mutation/stryker.web.config.mjs \
   --mutate "web/lib/progression.ts,packages/api-client/src/session.ts"
 # rapport : reports/mutation/index.html (+ mutation.json)
 ```
+
+**Lignes modifiées seulement (web).** L'aiguilleur passe à Stryker des plages `fichier:début-fin` : les
+lignes que la branche change, sans les commentaires ni les libellés seuls. Un fichier ajouté est muté
+en entier ; une suppression sans remplacement garde ses deux lignes voisines. Stryker ne mute qu'un
+morceau de code **entièrement** compris dans une plage : une condition écrite sur plusieurs lignes dont
+une seule change n'est donc pas mutée en entier.
 
 **Seuil et alerte « test affaibli »** (`mesh/verification/config.json › mutation`), jugés par
 `mutation-to-verdict.mjs` — jamais par PIT/Stryker eux-mêmes, pour que la politique reste humaine :
