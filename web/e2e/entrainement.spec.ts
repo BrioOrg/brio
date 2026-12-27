@@ -38,8 +38,11 @@ test('goes from the navigation to a chapter that mixes Brio and course exercises
 
 test('keeps what a series solved, and the next series leaves it out', async ({ page }) => {
   await page.goto(PYTHAGORE)
+  // By role: while the page streams in, React briefly keeps a hidden copy of it, which getByText
+  // would match too.
+  const serie = page.getByRole('complementary', { name: 'En série' })
   const total = Number(
-    (await page.getByText(/^\d+ exercices, l’un après l’autre$/).innerText()).match(/\d+/)?.[0]
+    (await serie.getByText(/^\d+ exercices, l’un après l’autre$/).innerText()).match(/\d+/)?.[0]
   )
   await page
     .getByRole('link', { name: /hypoténuse/ })
