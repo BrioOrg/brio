@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "id": "rendre-compte-d-une-lecture",
+  "title": "Rendre compte d’une lecture",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 62,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire ce qu’une œuvre t’a fait, et pourquoi ;",
+            "justifier une réponse en citant le texte ;",
+            "te servir du brouillon pour réfléchir."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "« J’ai bien aimé. » C’est un début, pas une réponse. **Qu’est-ce qui**, dans l’œuvre, t’a touché, agacé, surpris ? Voilà ce que ton lecteur veut savoir."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Résumer un livre et donner son avis sur un livre, est-ce la même chose ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui, ce sont deux mots pour la même chose.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Non : le résumé dit ce qui se passe, l’avis dit ce que j’en pense.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Non : le résumé est toujours plus long.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un compte rendu contient les deux, mais on ne les mélange pas."
+        }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Dire ce que l’on ressent, et pourquoi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "regle-reception",
+          "type": "list",
+          "items": [
+            "Je **nomme** l’effet : *inquiétant, drôle, révoltant, lent, lumineux…*",
+            "Je le relie à **un endroit précis** de l’œuvre.",
+            "J’explique **comment** l’œuvre produit cet effet."
+          ]
+        },
+        {
+          "id": "ex-modele",
+          "type": "callout",
+          "variant": "example",
+          "title": "De l’avis vague à l’avis précis",
+          "text": "Vague : « Ce poème est triste. »\n\nPrécis : « Ce poème m’a serré le cœur : à la fin, le mot *seul* est isolé sur un vers. On dirait que le personnage n’a vraiment plus personne autour de lui. »"
+        },
+        {
+          "id": "table-mots",
+          "type": "table",
+          "headers": ["Pour dire…", "je peux écrire"],
+          "rows": [
+            ["l’intérêt", "*captivant, haletant, instructif*"],
+            ["l’émotion", "*bouleversant, poignant, apaisant*"],
+            ["la gêne", "*dérangeant, froid, confus*"],
+            ["la surprise", "*inattendu, étrange, audacieux*"]
+          ]
+        },
+        {
+          "id": "piege-aimer",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On a le droit de ne pas aimer",
+          "text": "Mais on le **justifie** aussi : « L’histoire m’a semblé lente, **car** les trente premières pages décrivent la maison. Peut-être l’auteur veut-il nous faire partager l’ennui du héros. »"
+        },
+        {
+          "id": "ex-recep-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel avis est **justifié** ?",
+          "competencies": ["c4.ecr.reflechir.formuler-reception"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fin m’a surpris : le narrateur est le voleur.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La fin est vraiment nulle.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "J’ai adoré la fin, elle est super.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le premier donne l’effet **et** ce qui le provoque."
+        },
+        {
+          "id": "ex-recep-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ce tableau est *oppressant*, … » Quelle suite justifie cet adjectif ?",
+          "competencies": ["c4.ecr.reflechir.formuler-reception"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "car il a été peint au XIXe siècle",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "car il mesure un mètre",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "car les murs sombres occupent presque toute la toile",
+              "correct": true
+            }
+          ],
+          "explanation": "On relie l’effet à ce que l’on **voit**. La date et la taille ne l’expliquent pas."
+        }
+      ]
+    },
+    {
+      "id": "expliquer",
+      "title": "Répondre, citer, expliquer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "regle-reponse",
+          "type": "list",
+          "items": [
+            "**Je réponds** à la question, dans une phrase complète.",
+            "**Je cite** un passage court, entre guillemets.",
+            "**J’explique** : je nomme un procédé ou un mot, et je dis ce qu’il montre."
+          ]
+        },
+        {
+          "id": "ex-reponse",
+          "type": "callout",
+          "variant": "example",
+          "title": "Une réponse complète",
+          "text": "Question : *Le personnage est-il courageux ?*\n\n« Oui, le personnage est courageux. Il “avance dans le noir, les dents serrées”. Le détail des “dents serrées” montre qu’il a peur, mais qu’il se domine. »"
+        },
+        {
+          "id": "piege-citation",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une citation ne parle pas toute seule",
+          "text": "Recopier trois lignes n’explique rien. Choisis **quelques mots**, puis commente-les : *ce mot montre que…, cette image suggère…*"
+        },
+        {
+          "id": "piege-paraphrase",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Paraphraser n’est pas expliquer",
+          "text": "« Il avance dans le noir : cela veut dire qu’il marche et qu’il fait sombre » : tu répètes. Expliquer, c’est ajouter **ce que cela révèle**."
+        },
+        {
+          "id": "ex-expl-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le vent *griffait* les volets. » Quelle phrase **explique** au lieu de répéter ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il y a du vent sur les volets.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’auteur parle du vent et des volets.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« griffait » fait du vent une bête menaçante.",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle nomme l’image et ce qu’elle suggère. Les autres paraphrasent."
+        },
+        {
+          "id": "ex-expl-2",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Quelle est l’étape ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Oui, elle ment. » : {}. « Elle “baisse les yeux”. » : {}. « Ce geste trahit sa gêne. » : {}.",
+          "bank": ["réponse", "explication", "citation"],
+          "expected": ["réponse", "citation", "explication"],
+          "explanation": "Répondre, citer, expliquer : trois phrases peuvent suffire."
+        }
+      ]
+    },
+    {
+      "id": "brouillon",
+      "title": "Écrire pour réfléchir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-brouillon",
+          "type": "prose",
+          "text": "Le **carnet de lecture**, le brouillon, la carte d’idées ne sont pas notés : ils servent à **trouver**. On y écrit vite, avec des flèches, des questions, des « je ne comprends pas »."
+        },
+        {
+          "id": "table-carnet",
+          "type": "table",
+          "headers": ["Dans mon carnet, je note…", "Cela me servira à…"],
+          "rows": [
+            ["une phrase qui m’a arrêté, et la page", "citer"],
+            ["une question", "chercher, puis expliquer"],
+            ["ce à quoi cela me fait penser", "comparer deux œuvres"],
+            ["un mot pour l’effet ressenti", "donner mon avis"]
+          ]
+        },
+        {
+          "id": "tip-resumer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Résumer sans se perdre",
+          "text": "Trois phrases : la **situation** de départ, ce qui **bouleverse** tout, ce que le héros **cherche**. Ne raconte pas la fin à celui qui n’a pas lu !"
+        },
+        {
+          "id": "piege-brouillon",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un brouillon n’est pas un texte à recopier",
+          "text": "Si ton brouillon est déjà rédigé et tout propre, il n’a servi qu’à perdre du temps. Des **mots**, des **flèches**, un **plan**."
+        },
+        {
+          "id": "ex-brouil-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert de noter la **page** d’une phrase dans son carnet ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à montrer qu’on a lu vite",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à la retrouver pour la citer exactement",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "à éviter de mettre des guillemets",
+              "correct": false
+            }
+          ],
+          "explanation": "Une citation se copie **mot à mot** : il faut pouvoir y revenir."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 42,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La porte bleue",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Chaque soir, Anselme mettait deux assiettes. Il posait la seconde devant la chaise vide, bien droite, et la regardait refroidir."
+            },
+            {
+              "text": "« Elle a dû être retenue », disait-il au chat."
+            },
+            {
+              "text": "Au printemps, il repeignit la porte en bleu. C’était la couleur qu’elle aimait."
+            }
+          ]
+        },
+        {
+          "id": "ex-ex-t1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Anselme est-il seul ? Quelle citation le prouve le mieux ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« la chaise vide »",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« repeignit la porte »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Au printemps »",
+              "correct": false
+            }
+          ],
+          "explanation": "La chaise vide dit l’absence. Les deux autres ne disent rien de sa solitude.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ex-t2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« disait-il au chat ». Quelle est la meilleure explication ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il parle à son chat.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il n’a personne d’autre à qui parler, et il veut encore y croire.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le chat comprend le français.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Il parle à son chat » ne fait que répéter le texte. Expliquer, c’est dire ce que le détail **révèle**.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-ex-t3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une élève écrit : « Ce texte est *poignant*, … » Quelle suite justifie son avis ?",
+          "competencies": ["c4.ecr.reflechir.formuler-reception"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "car il est écrit au passé",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "car il compte trois paragraphes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "car Anselme continue d’attendre quelqu’un qui ne vient pas",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle relie l’émotion à une situation du texte.",
+          "about": {
+            "extract": "texte-brio"
+          }
+        },
+        {
+          "id": "ex-ex-t4",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel avis tient compte de **toute** l’histoire, porte bleue comprise ?",
+          "competencies": ["c4.ecr.reflechir.formuler-reception"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "triste, mais avec un espoir têtu",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "comique du début à la fin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ennuyeux, car rien n’est dit",
+              "correct": false
+            }
+          ],
+          "explanation": "La porte est peinte **pour elle** : il attend encore. Un avis nuancé garde les deux sentiments.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-resume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase **résume** le texte sans donner d’avis ?",
+          "competencies": ["c4.ecr.reflechir.expliquer-reponse"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un homme attend, soir après soir, une femme absente.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "C’est un texte magnifique sur l’attente.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Anselme est ridicule avec ses assiettes.",
+              "correct": false
+            }
+          ],
+          "explanation": "« magnifique » et « ridicule » sont des jugements.",
+          "about": {
+            "extract": "texte-brio"
+          }
+        },
+        {
+          "id": "ex-ex-avis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu n’as pas aimé un roman. Quelle phrase écrire dans ton compte rendu ?",
+          "competencies": ["c4.ecr.reflechir.formuler-reception"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce livre est nul, ne le lisez pas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je n’ai rien à dire.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le héros m’a paru froid, car il ne parle jamais de ce qu’il ressent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un avis négatif est permis, s’il est poli et **justifié**."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Rends compte d’un livre, d’un film ou d’un tableau qui t’a marqué, en quinze à vingt lignes.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 35,
+          "steps": [
+            "Présente l’œuvre : titre, auteur, genre.",
+            "Résume-la en trois phrases, sans dévoiler la fin.",
+            "Choisis un seul effet : amusant, inquiétant, poignant…",
+            "Appuie-toi sur un moment précis, et explique.",
+            "Dis à qui tu la conseillerais."
+          ],
+          "checklist": [
+            "Le résumé et l’avis sont séparés.",
+            "Mon avis est justifié par un détail de l’œuvre.",
+            "J’explique ce que ce détail montre.",
+            "Je n’ai pas dévoilé la fin."
+          ],
+          "solution": "*La Porte bleue* est une courte nouvelle de Brio. Un vieil homme, Anselme, met chaque soir deux assiettes sur la table. La seconde reste pleine : quelqu’un ne vient pas. Il attend pourtant, et prépare sa maison. Ce texte m’a ému, sans que je sache d’abord pourquoi : rien de grave n’y arrive. Puis j’ai relu une petite phrase, « disait-il au chat ». Anselme n’a personne d’autre à qui parler. L’auteur n’écrit jamais le mot *seul* ; il montre une chaise, une assiette, un animal. C’est à nous de comprendre, et cela rend la solitude plus forte. J’ai seulement regretté que l’histoire soit si courte : j’aurais voulu savoir qui était cette femme. Je conseille ce texte à ceux qui aiment les histoires où presque tout se cache entre les lignes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "argumenter-et-nuancer",
+  "title": "Argumenter et nuancer",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 63,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer les procédés d’un texte qui veut convaincre ;",
+            "construire un paragraphe argumentatif complet ;",
+            "nuancer ce que tu affirmes."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Au brevet, on peut te demander ton avis, et surtout tes **raisons**. Un avis sans raison ne convainc personne ; une raison sans exemple, à peine plus."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il faut planter des arbres dans la cour, car ils donnent de l’ombre. » Quel est l’argument ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "il faut planter des arbres dans la cour",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la cour",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "ils donnent de l’ombre",
+              "correct": true
+            }
+          ],
+          "explanation": "La première partie est la **thèse** : ce que l’on défend. L’argument dit **pourquoi**."
+        }
+      ]
+    },
+    {
+      "id": "procedes",
+      "title": "Les procédés de l’orateur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-procedes",
+          "type": "table",
+          "headers": ["Procédé", "Ce qu’il fait", "Exemple"],
+          "rows": [
+            [
+              "question rhétorique",
+              "elle n’attend pas de réponse",
+              "*Qui voudrait d’un tel monde ?*"
+            ],
+            [
+              "anaphore",
+              "elle répète un début de phrase",
+              "*Nous avons attendu. Nous avons espéré. Nous avons perdu.*"
+            ],
+            ["chiffre, fait", "il apporte une preuve", "*Deux élèves sur trois viennent à pied.*"],
+            [
+              "concession",
+              "elle accorde un point à l’adversaire",
+              "*Certes, cela coute cher, mais…*"
+            ],
+            ["apostrophe", "elle prend le public à témoin", "*Vous qui m’écoutez…*"]
+          ]
+        },
+        {
+          "id": "def-convaincre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Convaincre et persuader",
+          "text": "**Convaincre**, c’est s’adresser à la **raison** : arguments, faits, logique. **Persuader**, c’est toucher les **sentiments** : images, répétitions, appels au public. Un bon texte fait souvent les deux."
+        },
+        {
+          "id": "piege-effet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Nommer ne suffit pas",
+          "text": "« Il y a une anaphore » : et alors ? Dis son **effet** : « L’anaphore “Nous avons” martèle l’idée que l’effort est commun. »"
+        },
+        {
+          "id": "ex-proc-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Peut-on vraiment fermer les yeux ? » dit un orateur à la foule. Quel est ce procédé ?",
+          "competencies": ["c4.ecr.argumenter.identifier-procedes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une concession",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une question rhétorique",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un exemple chiffré",
+              "correct": false
+            }
+          ],
+          "explanation": "Il n’attend pas de réponse : elle va de soi, c’est « non »."
+        },
+        {
+          "id": "ex-proc-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Demain, nous planterons. Demain, nous récolterons. Demain, nous partagerons. » Quel est l’effet de l’anaphore ?",
+          "competencies": ["c4.ecr.argumenter.identifier-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle prouve par un chiffre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle donne de l’élan et de la confiance dans l’avenir.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle donne raison à l’adversaire.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Demain » revient comme un tambour."
+        }
+      ]
+    },
+    {
+      "id": "structurer",
+      "title": "Bâtir un paragraphe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "regle-paragraphe",
+          "type": "list",
+          "items": [
+            "**J’affirme** : l’argument, en une phrase.",
+            "**J’explique** : en quoi c’est vrai.",
+            "**J’illustre** : un exemple précis, tiré d’une lecture, de l’histoire ou de la vie.",
+            "**Je conclus** : le lien avec la thèse."
+          ]
+        },
+        {
+          "id": "p-modele",
+          "type": "prose",
+          "text": "« *La lecture nous apprend à comprendre les autres.* En suivant un personnage, on voit le monde par ses yeux. Dans *Les Misérables*, par exemple, Hugo nous fait suivre un ancien forçat, et l’on cesse de le juger. Lire rend donc moins sévère. »"
+        },
+        {
+          "id": "piege-exemple",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un exemple n’est pas un argument",
+          "text": "« Il faut lire, *par exemple* Victor Hugo » : on ne sait toujours pas **pourquoi**. L’exemple vient **après** la raison."
+        },
+        {
+          "id": "table-liens",
+          "type": "table",
+          "headers": ["Pour…", "j’emploie"],
+          "rows": [
+            ["ajouter", "*de plus, en outre, par ailleurs*"],
+            ["illustrer", "*par exemple, ainsi, comme le montre…*"],
+            ["m’opposer", "*cependant, en revanche, toutefois*"],
+            ["accorder un point", "*certes… mais, il est vrai que… pourtant*"],
+            ["conclure", "*donc, c’est pourquoi, en définitive*"]
+          ]
+        },
+        {
+          "id": "ex-struct-1",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets les étapes à leur place.",
+          "competencies": ["c4.ecr.argumenter.structurer-texte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le sport crée des liens » : {}. « Ainsi, mon club réunit des gens de six à soixante ans » : {}.",
+          "bank": ["thèse adverse", "argument", "exemple"],
+          "expected": ["argument", "exemple"],
+          "explanation": "« Ainsi » annonce ici l’exemple. L’argument est l’idée générale."
+        },
+        {
+          "id": "ex-struct-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Certes, le téléphone distrait, … il permet aussi d’appeler à l’aide. » Quel mot convient ?",
+          "competencies": ["c4.ecr.argumenter.structurer-texte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "mais",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "car",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "donc",
+              "correct": false
+            }
+          ],
+          "explanation": "« Certes » accorde un point ; « mais » reprend la main. C’est une **concession**."
+        }
+      ]
+    },
+    {
+      "id": "nuancer",
+      "title": "Nuancer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-modalisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La modalisation",
+          "text": "Modaliser, c’est montrer **à quel point on est sûr** de ce que l’on dit. « Il viendra » : certitude. « Il viendra **peut-être** », « il **devrait** venir », « **je crois qu’**il viendra » : doute."
+        },
+        {
+          "id": "table-modal",
+          "type": "table",
+          "headers": ["Outil", "Plus sûr", "Moins sûr"],
+          "rows": [
+            ["adverbe", "*assurément, évidemment*", "*peut-être, sans doute*"],
+            ["verbe", "*je sais, j’affirme*", "*il semble, je crois, on peut*"],
+            ["temps", "indicatif présent", "conditionnel"],
+            ["quantité", "*tous, toujours*", "*la plupart, souvent, parfois*"]
+          ]
+        },
+        {
+          "id": "piege-sans-doute",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Sans doute* veut dire *peut-être*",
+          "text": "« Il a **sans doute** raison » : c’est probable. Pour la certitude, on dit « **sans aucun doute** »."
+        },
+        {
+          "id": "piege-tous",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Gare à *tous* et à *jamais*",
+          "text": "« **Tous** les jeunes passent leur vie sur un écran » : **un seul** contrexemple suffit à te donner tort. « **Beaucoup de** jeunes » résiste mieux."
+        },
+        {
+          "id": "ex-modal-1",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **deux** mots qui montrent que l’auteur n’est pas sûr.",
+          "competencies": ["c4.ecr.argumenter.moduler-propos"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Cette mesure pourrait plaire aux habitants, et le maire va peut-être l’adopter.",
+          "expected": [2, 10],
+          "explanation": "Un conditionnel et un adverbe de doute."
+        },
+        {
+          "id": "ex-modal-2",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Nuance : remplace « tous les » par « la plupart des ».",
+          "competencies": ["c4.ecr.argumenter.moduler-propos"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tous les élèves aiment ce livre.",
+          "expected": ["La plupart des élèves aiment ce livre."],
+          "explanation": "L’affirmation est plus juste, et plus difficile à attaquer. Le verbe reste au pluriel."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 42,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Pour un banc",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Chers voisins, connaissez-vous une place sans banc ? C’est la nôtre."
+            },
+            {
+              "text": "Un banc, c’est peu de chose. Un banc, c’est pourtant là que l’on se parle. Mme Traoré, quatre-vingts ans, a renoncé à venir au marché : elle ne peut s’assoir nulle part."
+            },
+            {
+              "text": "Certes, un banc coute de l’argent. Mais une place vide coute sans doute plus cher encore."
+            }
+          ]
+        },
+        {
+          "id": "ex-ex-t1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« connaissez-vous une place sans banc ? C’est la nôtre. » À quoi sert cette question ?",
+          "competencies": ["c4.ecr.argumenter.identifier-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à demander une adresse",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à donner raison à l’adversaire",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à attirer l’attention avant de dévoiler le problème",
+              "correct": true
+            }
+          ],
+          "explanation": "L’auteur connait la réponse, et la donne aussitôt.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ex-t2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le rôle de Mme Traoré dans le texte ?",
+          "competencies": ["c4.ecr.argumenter.structurer-texte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la thèse défendue",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un argument contre le banc",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un exemple précis qui illustre l’argument",
+              "correct": true
+            }
+          ],
+          "explanation": "Une personne, un âge, une situation : l’idée générale prend un visage.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-ex-t3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Certes, un banc coute de l’argent. Mais… » Quel est ce procédé ?",
+          "competencies": ["c4.ecr.argumenter.identifier-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une anaphore",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une concession",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une apostrophe",
+              "correct": false
+            }
+          ],
+          "explanation": "L’auteur accorde un point pour mieux répondre.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-t4",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« une place vide coute **sans doute** plus cher encore » : quel est l’effet de « sans doute » ?",
+          "competencies": ["c4.ecr.argumenter.moduler-propos"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il nuance : l’auteur n’a pas de preuve chiffrée.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il exprime une certitude absolue.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il exprime un regret.",
+              "correct": false
+            }
+          ],
+          "explanation": "*sans doute* = probablement. *Sans aucun doute* serait une certitude.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel ordre donne un paragraphe clair ?",
+          "competencies": ["c4.ecr.argumenter.structurer-texte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "exemple, conclusion, thèse, argument",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "argument, explication, exemple, conclusion",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "conclusion, exemple, exemple, exemple",
+              "correct": false
+            }
+          ],
+          "explanation": "On annonce l’idée, on l’explique, on la montre, puis on la relie à la thèse."
+        },
+        {
+          "id": "ex-ex-nuance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est la plus difficile à contredire ?",
+          "competencies": ["c4.ecr.argumenter.moduler-propos"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les jeux vidéo développent toujours la mémoire.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les jeux vidéo sont toujours inutiles.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les jeux vidéo peuvent parfois développer la mémoire.",
+              "correct": true
+            }
+          ],
+          "explanation": "« peuvent » et « parfois » laissent la place aux exceptions. « toujours » tombe au premier contrexemple."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "« Faut-il supprimer les notes au collège ? » Défends ton avis en deux paragraphes et une phrase de conclusion.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 35,
+          "steps": [
+            "Écris ta thèse en une phrase.",
+            "Trouve deux arguments, et un exemple précis pour chacun.",
+            "Prévois une concession : *certes… mais*.",
+            "Rédige, un paragraphe par argument.",
+            "Relis en cherchant *tous, toujours, jamais*."
+          ],
+          "checklist": [
+            "Ma thèse est claire dès la première phrase.",
+            "Chaque paragraphe a un argument, une explication, un exemple.",
+            "On trouve une concession.",
+            "J’ai nuancé au moins une affirmation."
+          ],
+          "solution": "Je pense qu’il faut garder les notes, mais en donner moins. D’abord, une note donne un repère simple. Un élève voit tout de suite s’il progresse. Ainsi, quand je suis passé de huit à douze en anglais, j’ai compris que mes fiches servaient à quelque chose. Certes, une mauvaise note peut décourager, mais un commentaire qui l’accompagne change souvent tout. Par ailleurs, noter moins laisserait le droit de se tromper. On apprend en essayant, et l’on essaie mal quand tout compte. Au piano, par exemple, personne ne note les répétitions : seul le concert est jugé. C’est pourquoi quelques notes bien choisies vaudraient sans doute mieux qu’une note chaque semaine."
+        }
+      ]
+    }
+  ]
+}
