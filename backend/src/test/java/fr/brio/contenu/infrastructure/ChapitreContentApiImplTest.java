@@ -126,4 +126,20 @@ class ChapitreContentApiImplTest {
                 """);
         assertThat(ChapitreContentApiImpl.calculatriceText(block)).isEqualTo("y = x^2");
     }
+
+    @Test
+    void shouldTellTheTutorWhatAFrenchToolIsOpenedOn() throws Exception {
+        var machine = objectMapper.readTree(
+                """
+                { "id": "m", "type": "conjugaison", "verb": "venir", "tense": "futur",
+                  "compare": "conditionnel-present", "consigne": "Compare les **radicaux**." }
+                """);
+        assertThat(ChapitreContentApiImpl.frenchToolText(machine))
+                .isEqualTo("Machine à conjuguer : venir, futur et conditionnel present\nCompare les **radicaux**.");
+        var workshop = objectMapper.readTree(
+                """
+                { "id": "a", "type": "atelier-phrases", "sentence": "potier-four" }
+                """);
+        assertThat(ChapitreContentApiImpl.frenchToolText(workshop)).startsWith("Atelier de phrases : ");
+    }
 }

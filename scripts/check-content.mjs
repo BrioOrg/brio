@@ -128,6 +128,8 @@ let checkPicture
 let pictureUrl
 let checkPickWords
 let checkSentence
+let checkConjugation
+let checkWorkshop
 let checkTypedBlank
 let checkRewrite
 // packages/content imports its own modules without an extension, as the bundlers expect; Node's
@@ -165,6 +167,8 @@ try {
   ;({ checkExtract, checkExtractLink } = await import('../packages/content/src/extract.ts'))
   ;({ checkPickWords } = await import('../packages/content/src/words.ts'))
   ;({ checkSentence } = await import('../packages/content/src/sentence.ts'))
+  ;({ checkConjugation } = await import('../packages/content/src/conjugaison/spec.ts'))
+  ;({ checkWorkshop } = await import('../packages/content/src/atelier/spec.ts'))
   ;({ checkTypedBlank, checkRewrite } = await import('../packages/content/src/typed.ts'))
 } catch (e) {
   console.error(
@@ -1043,6 +1047,8 @@ function checkExtracts(doc, file) {
       if (block.exerciseType === 'typed-blank') issues.push(...checkTypedBlank(block))
       if (block.exerciseType === 'rewrite') issues.push(...checkRewrite(block))
       if (block.type === 'sentence') issues.push(...checkSentence(block))
+      if (block.type === 'conjugaison') issues.push(...checkConjugation(block))
+      if (block.type === 'atelier-phrases') issues.push(...checkWorkshop(block))
       for (const issue of issues) fail(file, `${path}.${issue.path}`, issue.message)
     }
   }

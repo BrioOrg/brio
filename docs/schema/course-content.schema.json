@@ -137,6 +137,8 @@
         { "$ref": "#/$defs/listBlock" },
         { "$ref": "#/$defs/extractBlock" },
         { "$ref": "#/$defs/sentenceBlock" },
+        { "$ref": "#/$defs/conjugationBlock" },
+        { "$ref": "#/$defs/workshopBlock" },
         { "$ref": "#/$defs/unknownBlock" }
       ]
     },
@@ -1700,6 +1702,52 @@
       }
     },
 
+    "conjugationBlock": {
+      "description": "The conjugation machine opened on a verb and a tense, with an optional second tense beside it (ADR 0066). Whether the machine knows the verb is checked in CI and in the teacher editor.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "verb", "tense"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nodeId" },
+        "type": { "const": "conjugaison" },
+        "verb": { "$ref": "#/$defs/plainText" },
+        "tense": { "$ref": "#/$defs/tense" },
+        "compare": { "$ref": "#/$defs/tense" },
+        "consigne": { "$ref": "#/$defs/richText" }
+      }
+    },
+
+    "tense": {
+      "enum": [
+        "present",
+        "imparfait",
+        "passe-simple",
+        "futur",
+        "passe-compose",
+        "plus-que-parfait",
+        "passe-anterieur",
+        "futur-anterieur",
+        "conditionnel-present",
+        "conditionnel-passe",
+        "subjonctif-present",
+        "subjonctif-passe",
+        "imperatif-present"
+      ]
+    },
+
+    "workshopBlock": {
+      "description": "The sentence workshop opened on a sentence of its bank (ADR 0066, packages/content/src/atelier/sentences.ts). That the sentence exists is checked in CI and in the teacher editor.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "sentence"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nodeId" },
+        "type": { "const": "atelier-phrases" },
+        "sentence": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "consigne": { "$ref": "#/$defs/richText" }
+      }
+    },
+
     "objectivesBlock": {
       "description": "Chapter objectives. Two independent facets: 'items' are the free-text objective sentences a teacher writes ('what you'll be able to do'); 'competencies' are coded references into the controlled referential (ADR 0009), a separate machine-readable facet. Either may be empty, but a block with neither carries no information.",
       "type": "object",
@@ -1761,6 +1809,8 @@
               "calcul",
               "calculatrice",
               "simulateur-probabilites",
+              "conjugaison",
+              "atelier-phrases",
               "objectives",
               "list",
               "extract",

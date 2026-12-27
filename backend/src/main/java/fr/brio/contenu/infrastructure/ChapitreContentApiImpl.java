@@ -100,6 +100,10 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, calculatriceText(b));
         }
 
+        if ("conjugaison".equals(type) || "atelier-phrases".equals(type)) {
+            return new TextBlock(id, type, frenchToolText(b));
+        }
+
         if ("extract".equals(type)) {
             return new TextBlock(id, type, extractText(b));
         }
@@ -130,6 +134,26 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
                 : b.has("title") ? b.path("title").asText("")
                 : b.path("alt").asText("");
         return new TextBlock(id, type, text);
+    }
+
+    /**
+     * A French tool as the tutor reads it (ADR 0066): what it is, what it is opened on, then its
+     * instruction. What the student does with it is not saved. The sentence of a workshop is known by
+     * its key only: the bank lives in the web content package.
+     */
+    static String frenchToolText(JsonNode b) {
+        String consigne = b.path("consigne").asText("").strip();
+        StringBuilder text = new StringBuilder();
+        if ("conjugaison".equals(b.path("type").asText())) {
+            text.append("Machine à conjuguer : ").append(b.path("verb").asText(""))
+                    .append(", ").append(b.path("tense").asText("").replace('-', ' '));
+            if (b.hasNonNull("compare")) {
+                text.append(" et ").append(b.path("compare").asText("").replace('-', ' '));
+            }
+        } else {
+            text.append("Atelier de phrases : supprimer, déplacer, remplacer et nommer les groupes d'une phrase");
+        }
+        return consigne.isEmpty() ? text.toString() : text.append("\n").append(consigne).toString();
     }
 
     /** A table as the tutor reads it: its caption, its headers, then one line per row. */

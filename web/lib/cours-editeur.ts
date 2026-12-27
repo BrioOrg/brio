@@ -9,6 +9,7 @@ import {
   checkCalcul,
   checkCalculatrice,
   checkChart,
+  checkConjugation,
   checkExtract,
   checkExtractLink,
   checkPickWords,
@@ -17,6 +18,7 @@ import {
   checkTypedBlank,
   checkSolid,
   checkTones,
+  checkWorkshop,
   checkFunctionPlot,
   type FigureSpec,
   formatNumber,
@@ -56,6 +58,8 @@ export type BlocType =
   | 'table'
   | 'extract'
   | 'sentence'
+  | 'conjugaison'
+  | 'atelier-phrases'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -145,6 +149,18 @@ export const BLOCS: {
     label: 'Phrase analysée',
     description: 'Une phrase dont les groupes sont nommés : sujet, verbe, COD…',
     icone: 'S',
+  },
+  {
+    type: 'atelier-phrases',
+    label: 'Atelier de phrases',
+    description: 'Une phrase dont l’élève déplace, supprime et remplace les groupes',
+    icone: '⇄',
+  },
+  {
+    type: 'conjugaison',
+    label: 'Machine à conjuguer',
+    description: 'Un verbe démonté en radical, marque de temps et marque de personne',
+    icone: '⚙',
   },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
@@ -325,6 +341,8 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   'simulateur-probabilites': 'Simulateur de probabilités',
   extract: 'Texte à étudier',
   sentence: 'Phrase analysée',
+  conjugaison: 'Machine à conjuguer',
+  'atelier-phrases': 'Atelier de phrases',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -437,6 +455,10 @@ export function nouveauBloc(
       return { id: genId(), type, layout: 'prose', author: '', work: '', passages: [] }
     case 'sentence':
       return { id: genId(), type, text: '', groups: [] }
+    case 'conjugaison':
+      return { id: genId(), type, verb: '', tense: 'imparfait' }
+    case 'atelier-phrases':
+      return { id: genId(), type, sentence: '' }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -660,7 +682,13 @@ export function blocServi(bloc: Bloc): Bloc {
       if (b.fenetre === undefined) delete b.fenetre
       return b
     case 'simulateur-probabilites':
+    case 'atelier-phrases':
       if (vide(b.consigne)) delete b.consigne
+      return b
+    case 'conjugaison':
+      if (vide(b.consigne)) delete b.consigne
+      if (vide(b.compare)) delete b.compare
+      if (typeof b.verb === 'string') b.verb = b.verb.trim()
       return b
     case 'chart':
       // Un circulaire n'a pas d'axes : le schéma refuse leurs champs. Ils restent dans l'éditeur
@@ -970,6 +998,16 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
     case 'sentence':
       for (const i of checkSentence(b)) {
         p.push({ code: 'SENTENCE_INVALID', champ: i.path, message: i.message })
+      }
+      break
+    case 'conjugaison':
+      for (const i of checkConjugation(b)) {
+        p.push({ code: 'CONJUGATION_INVALID', champ: i.path, message: i.message })
+      }
+      break
+    case 'atelier-phrases':
+      for (const i of checkWorkshop(b)) {
+        p.push({ code: 'WORKSHOP_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'tree':
@@ -1940,6 +1978,7 @@ export function apercuBloc(bloc: Bloc): string {
     // sa légende ou sa première cellule.
     (typeof bloc.alt === 'string' && bloc.alt) ||
     (typeof bloc.caption === 'string' && bloc.caption) ||
+    (bloc.type === 'conjugaison' && typeof bloc.verb === 'string' && bloc.verb) ||
     premiereEtape ||
     premierItem ||
     premiereCellule ||
