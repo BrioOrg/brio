@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { BlockRenderer } from '@/components/blocs/block-renderer'
 import { BlocEditeur } from '@/components/prof/bloc-editeur'
 import {
+  apercuBloc,
   blocsDeMatiere,
   brouillonVersApercu,
   contenuDepuisBrouillon,
@@ -77,6 +78,60 @@ describe('French tools in a course', () => {
     expect(problemesBloc(nouveauBloc('atelier-phrases'), 's')).toContainEqual(
       expect.objectContaining({ champ: 'sentence', gravite: 'bloquant' })
     )
+  })
+
+  it('starts empty, on the imparfait for the machine', () => {
+    expect(nouveauBloc('conjugaison')).toEqual({
+      id: expect.any(String),
+      type: 'conjugaison',
+      verb: '',
+      tense: 'imparfait',
+    })
+    expect(nouveauBloc('atelier-phrases')).toEqual({
+      id: expect.any(String),
+      type: 'atelier-phrases',
+      sentence: '',
+    })
+  })
+
+  it('keeps the second tense and the instruction when they are filled in', () => {
+    const verb = {
+      ...nouveauBloc('conjugaison'),
+      verb: 'venir',
+      compare: 'futur',
+      consigne: 'Compare.',
+    }
+    expect(published(verb)).toEqual(verb)
+    const workshop = { ...nouveauBloc('atelier-phrases'), sentence: 'potier-four' }
+    expect(published({ ...workshop, consigne: 'Teste.' })).toEqual({
+      ...workshop,
+      consigne: 'Teste.',
+    })
+    expect(published({ ...workshop, consigne: ' ' })).toEqual(workshop)
+    // A draft saved with something else than text is left for the checks to report.
+    expect(published({ ...verb, verb: 3 })).toMatchObject({ verb: 3 })
+  })
+
+  it('names each problem, and has none once the block is filled in', () => {
+    expect(problemesBloc(nouveauBloc('conjugaison'), 's')).toContainEqual(
+      expect.objectContaining({ code: 'CONJUGATION_INVALID', champ: 'verb' })
+    )
+    expect(problemesBloc(nouveauBloc('atelier-phrases'), 's')).toContainEqual(
+      expect.objectContaining({ code: 'WORKSHOP_INVALID', champ: 'sentence' })
+    )
+    expect(problemesBloc({ ...nouveauBloc('conjugaison'), verb: 'venir' }, 's')).toEqual([])
+    expect(
+      problemesBloc({ ...nouveauBloc('atelier-phrases'), sentence: 'potier-four' }, 's')
+    ).toEqual([])
+  })
+
+  it('sums up the machine by its verb in the plan of the course', () => {
+    const block = nouveauBloc('conjugaison')
+    expect(apercuBloc({ ...block, verb: 'venir' })).toBe('venir')
+    expect(apercuBloc({ ...block, verb: 3 })).toBe('Machine à conjuguer')
+    expect(apercuBloc(block)).toBe('Machine à conjuguer')
+    // Only the machine has a verb to show.
+    expect(apercuBloc({ ...nouveauBloc('prose'), verb: 'venir' })).toBe('Texte')
   })
 
   it('stands with the French blocks, not with the maths tools', () => {
