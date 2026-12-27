@@ -26,6 +26,10 @@ from accidentally mixing entries from two programme generations.
 | 6e (Arrêté du 10 avril 2025) | `cycle3-2025` |
 | 5e (Arrêté du 18 février 2026, annexe 1), 64 entries | `cycle4-2026` |
 | 4e (same arrêté; in force in September 2027), 75 entries | `cycle4-2026` |
+| 3e (BOEN n°31 du 30 juillet 2020, annexe 3; in force until September 2028), 65 entries | `cycle4-2020` |
+
+The 2020 cycle-4 programme sets end-of-cycle expectations, not yearly ones: which of them belong to 3e
+is Brio's choice, listed in `content/chapitres/3e/francais/README.md`.
 
 Skills Brio cannot practise or correct (speaking, reading aloud, reciting) get no code (ADR 0058).
 
