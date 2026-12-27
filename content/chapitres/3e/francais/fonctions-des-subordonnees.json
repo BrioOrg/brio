@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "fonctions-des-subordonnees",
+  "title": "Fonctions des subordonnées et du pronom relatif",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire quelle place une subordonnée occupe dans la phrase ;",
+            "trouver la fonction de *qui, que, dont, où, lequel* ;",
+            "corriger les relatives mal construites."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une subordonnée se comporte comme un **groupe de mots** : elle peut être sujet, COD, complément circonstanciel… Remplace-la par un mot simple, et sa fonction apparait."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je sais **la vérité**. » / « Je sais **que tu mens**. » Quelle est la fonction des deux groupes ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "sujet",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "COD",
+              "correct": true
+            }
+          ],
+          "explanation": "Je sais **quoi ?** Les deux répondent à la même question."
+        }
+      ]
+    },
+    {
+      "id": "fonctions",
+      "title": "La fonction de la subordonnée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-fonctions",
+          "type": "table",
+          "headers": ["Subordonnée", "Fonction", "Remplace-la par"],
+          "rows": [
+            ["Je crois **qu’il neige**. (conjonctive)", "COD", "*cela*"],
+            ["**Que tu viennes** me ferait plaisir. (conjonctive)", "sujet", "*cela*"],
+            ["L’essentiel est **que tu sois là**. (conjonctive)", "attribut du sujet", "*cela*"],
+            ["Je me demande **où elle est**. (interrogative indirecte)", "COD", "*cela*"],
+            [
+              "Il part **quand le jour se lève**. (conjonctive)",
+              "complément circonstanciel",
+              "*alors, à l’aube*"
+            ],
+            [
+              "La maison **qui penche** est vide. (relative)",
+              "complément de l’antécédent « maison »",
+              "*penchée*"
+            ]
+          ]
+        },
+        {
+          "id": "tip-cela",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test de *cela*",
+          "text": "Si *cela* remplace la subordonnée, elle complète le **verbe** (COD) ou elle est **sujet** ou **attribut**. Si elle se déplace ou se supprime, elle est souvent **circonstancielle**. Si elle suit un **nom** qu’elle précise, c’est une **relative**."
+        },
+        {
+          "id": "piege-que",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Deux *que* différents",
+          "text": "« Je crois **que** tu as raison » : conjonction, elle ne remplace rien. « Le livre **que** je lis » : pronom relatif, il remplace *livre*."
+        },
+        {
+          "id": "ex-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Qu’il ait menti me surprend. » Quelle est la fonction de « Qu’il ait menti » ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-subordonnee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD de « surprend »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément circonstanciel",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "sujet de « surprend »",
+              "correct": true
+            }
+          ],
+          "explanation": "*Cela* me surprend. **Qu’est-ce qui** me surprend ?"
+        },
+        {
+          "id": "ex-indirecte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ignore pourquoi la lampe clignote. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-subordonnee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "complément circonstanciel de cause",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD de « ignore »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "complément du nom",
+              "correct": false
+            }
+          ],
+          "explanation": "J’ignore **quoi ?** *cela*. « pourquoi » ne donne pas une cause : il pose une question."
+        },
+        {
+          "id": "ex-circ",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nous dinons dès que les invités arrivent. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-subordonnee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "complément circonstanciel de temps",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "COD de « dinons »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément de l’antécédent",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle dit **quand**. On peut la déplacer : « Dès que les invités arrivent, nous dinons. »"
+        }
+      ]
+    },
+    {
+      "id": "relatif",
+      "title": "La fonction du pronom relatif",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-relatif",
+          "type": "prose",
+          "text": "Dans une relative, le pronom relatif a **sa propre fonction**. Remplace-le par son antécédent : « le pont **que** nous traversons » → nous traversons *le pont* → *que* est **COD**."
+        },
+        {
+          "id": "table-relatifs",
+          "type": "table",
+          "headers": ["Pronom", "Fonction", "Exemple"],
+          "rows": [
+            ["*qui*", "sujet", "l’oiseau **qui** chante → *l’oiseau* chante"],
+            ["*que*", "COD", "l’oiseau **que** j’entends → j’entends *l’oiseau*"],
+            [
+              "*dont*",
+              "COI ou complément du nom",
+              "le film **dont** tu parles → tu parles *de ce film*"
+            ],
+            [
+              "*où*",
+              "complément circonstanciel de lieu ou de temps",
+              "la ville **où** je vis → je vis *dans cette ville*"
+            ],
+            [
+              "préposition + *qui, lequel…*",
+              "COI, complément circonstanciel",
+              "l’outil **avec lequel** il creuse → il creuse *avec cet outil*"
+            ]
+          ]
+        },
+        {
+          "id": "piege-dont",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne double pas *dont*",
+          "text": "« Le film **dont** j’**en** parle » : faux, *dont* contient déjà *de*. Écris « Le film dont je parle ». Et l’on ne dit pas « la chose **que** j’ai besoin » : avoir besoin **de** → « la chose **dont** j’ai besoin »."
+        },
+        {
+          "id": "ex-que-cod",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La pièce que nous répétons est drôle. » Quelle est la fonction de « que » ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sujet de « répétons »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD de « répétons »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "sujet de « est »",
+              "correct": false
+            }
+          ],
+          "explanation": "Nous répétons *la pièce* : COD."
+        },
+        {
+          "id": "ex-dont-nom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Un arbre dont les feuilles tombent. » Quelle est la fonction de « dont » ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI de « tombent »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "sujet de « tombent »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément du nom « feuilles »",
+              "correct": true
+            }
+          ],
+          "explanation": "Les feuilles **de l’arbre** tombent : « dont » complète « feuilles »."
+        },
+        {
+          "id": "ex-choisir",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon pronom relatif.",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le voyage {} je rêve. La gare {} je t’attends. Le train {} tu prends.",
+          "bank": ["où", "qui", "dont", "que"],
+          "expected": ["dont", "où", "que"],
+          "explanation": "Rêver **de** → *dont*. Attendre **dans** la gare → *où*. Prendre **le train** → *que*."
+        },
+        {
+          "id": "ex-auquel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Complète avec *auquel*, *à laquelle*, *auxquels* ou *auxquelles*.",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les questions {} je pense sont difficiles.",
+          "expected": [["auxquelles"]],
+          "explanation": "Penser **à** + « questions », féminin pluriel : *auxquelles*, en un mot."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-tri-que",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « que » introduit-il une subordonnée **COD** ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-subordonnee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "J’espère que le bus viendra.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le bus que j’espère ne vient pas.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le bus que tu prends est plein.",
+              "correct": false
+            }
+          ],
+          "explanation": "J’espère **quoi ?** Ailleurs, « que » a un antécédent : « le bus ». Ce sont des relatives."
+        },
+        {
+          "id": "ex-fusion-qui",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie les deux phrases avec « qui ». Commence par « Je connais ».",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je connais une boulangère. Cette boulangère fait du théâtre.",
+          "expected": ["Je connais une boulangère qui fait du théâtre."],
+          "explanation": "« Cette boulangère » est sujet : *qui*."
+        },
+        {
+          "id": "ex-fusion-dont",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Relie les deux phrases avec « dont ». Commence par « Voici ».",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Voici le carnet. J’ai besoin de ce carnet.",
+          "expected": ["Voici le carnet dont j’ai besoin."],
+          "explanation": "Avoir besoin **de** : *dont*."
+        },
+        {
+          "id": "ex-erreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-relatif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fille à qui je parle est ma cousine.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La fille que je parle est ma cousine.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La fille à qui je lui parle est ma cousine.",
+              "correct": false
+            }
+          ],
+          "explanation": "Parler **à** quelqu’un : *à qui*. Et l’on n’ajoute pas « lui » : « à qui » le dit déjà."
+        },
+        {
+          "id": "ex-attribut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mon souhait est que tout le monde joue. » Quelle est la fonction de la subordonnée ?",
+          "competencies": ["c4.gra.constituants.trouver-fonction-subordonnee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COD de « est »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "sujet de « est »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "attribut du sujet « Mon souhait »",
+              "correct": true
+            }
+          ],
+          "explanation": "*Mon souhait est cela.* Le verbe *être* n’a jamais de COD."
+        },
+        {
+          "id": "ex-imbrique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je pense que le chemin que tu proposes est trop long. » Quelle est la fonction du **second** « que » ?",
+          "competencies": [
+            "c4.gra.constituants.trouver-fonction-relatif",
+            "c4.gra.constituants.trouver-fonction-subordonnee"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "conjonction de subordination, sans fonction",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD de « proposes »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "sujet de « est »",
+              "correct": false
+            }
+          ],
+          "explanation": "Tu proposes *le chemin* : pronom relatif COD. Le premier « que » est une conjonction, il n’a pas de fonction."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris un objet mystérieux en six phrases, sans le nommer. Emploie *qui, que, dont, où* et *avec lequel* (ou *sur lequel, dans lequel…*). Indique la fonction de chaque pronom.",
+          "competencies": [
+            "c4.gra.constituants.trouver-fonction-relatif",
+            "c4.gra.constituants.trouver-fonction-subordonnee"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : C’est un objet **qui** tourne (sujet). Un objet **que** tout le monde regarde le matin (COD). Un objet **dont** les bras sont inégaux (complément du nom « bras »). Il vient d’une époque **où** l’on se levait avec le soleil (complément circonstanciel). C’est une machine **sans laquelle** on arrive en retard (complément circonstanciel). (Une horloge.)"
+        }
+      ]
+    }
+  ]
+}

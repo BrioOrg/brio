@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "temps-composes-et-modes",
+  "title": "Les temps composés de tous les modes",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "construire n’importe quel temps composé avec une seule règle ;",
+            "nommer un temps composé à partir de son auxiliaire ;",
+            "ne pas le confondre avec le passif."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Tu connais le passé composé. Bonne nouvelle : **tous** les temps composés se fabriquent de la même façon."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« j’ai compris » : de quoi cette forme est-elle faite ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "d’un auxiliaire et d’un participe passé",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "d’un radical et d’une terminaison",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "de deux infinitifs",
+              "correct": false
+            }
+          ],
+          "explanation": "« ai » : *avoir* au présent. « compris » : participe passé."
+        }
+      ]
+    },
+    {
+      "id": "regle",
+      "title": "Une règle pour tous",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-regle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fabriquer un temps composé",
+          "text": "**Auxiliaire** (*avoir* ou *être*) à un temps simple **+ participe passé**. Le temps de l’auxiliaire donne le nom du temps composé."
+        },
+        {
+          "id": "table-couples",
+          "type": "table",
+          "headers": ["Auxiliaire au…", "Temps composé", "Exemple"],
+          "rows": [
+            ["présent", "**passé composé**", "j’**ai** fini"],
+            ["imparfait", "**plus-que-parfait**", "j’**avais** fini"],
+            ["passé simple", "**passé antérieur**", "j’**eus** fini"],
+            ["futur", "**futur antérieur**", "j’**aurai** fini"],
+            ["conditionnel présent", "**conditionnel passé**", "j’**aurais** fini"],
+            ["subjonctif présent", "**subjonctif passé**", "que j’**aie** fini"]
+          ]
+        },
+        {
+          "id": "machine-partir",
+          "type": "conjugaison",
+          "verb": "partir",
+          "tense": "plus-que-parfait",
+          "compare": "futur-anterieur",
+          "consigne": "Regarde seulement l’auxiliaire : à quel temps est-il dans chaque colonne ?"
+        },
+        {
+          "id": "piege-plus",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le *plus-que-parfait* n’a pas *plus*",
+          "text": "Son nom trompe. Il faut simplement l’auxiliaire à l’**imparfait** : « j’avais vu », « elle était venue »."
+        },
+        {
+          "id": "ex-nommer-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ils auront compris. » Quel est ce temps ?",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le futur simple",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le conditionnel passé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le futur antérieur",
+              "correct": true
+            }
+          ],
+          "explanation": "« auront » : *avoir* au **futur**. « auraient compris » serait au conditionnel passé."
+        },
+        {
+          "id": "ex-pqp",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Nous (oublier) {} les tickets.",
+          "expected": [["avions oublié"]],
+          "explanation": "*avoir* à l’imparfait + *oublié*."
+        },
+        {
+          "id": "ex-condp",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel passé.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Sans toi, j’(perdre) {}.",
+          "expected": [["aurais perdu"]],
+          "explanation": "*avoir* au conditionnel présent + *perdu*."
+        },
+        {
+          "id": "ex-fa",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur antérieur.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand elle (rentrer) {}, nous mangerons.",
+          "expected": [["sera rentrée"]],
+          "explanation": "*être* au futur + *rentrée*, accordé avec « elle »."
+        }
+      ]
+    },
+    {
+      "id": "participes",
+      "title": "Le bon auxiliaire, le bon participe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-participes",
+          "type": "table",
+          "headers": ["Finale", "Exemples"],
+          "rows": [
+            ["*-é*", "allé, été, né"],
+            ["*-i*", "fini, dormi, cueilli"],
+            ["*-u*", "vu, su, voulu, tenu, valu, fallu"],
+            ["consonne muette", "pri**s**, mi**s**, di**t**, fai**t**, ouver**t**, pein**t**"]
+          ]
+        },
+        {
+          "id": "tip-feminin",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Entendre la lettre muette",
+          "text": "Mets le participe au féminin : *prise* → pris ; *ouverte* → ouvert ; *finie* → fini, sans *t* !"
+        },
+        {
+          "id": "table-auxiliaire",
+          "type": "table",
+          "headers": ["*être*", "*avoir*"],
+          "rows": [
+            ["verbes pronominaux : elle s’**est** levée", "presque tous les autres"],
+            [
+              "*aller, venir, partir, arriver, entrer, sortir, naitre, mourir, rester, tomber, devenir…*",
+              "même *être* et *avoir* : j’ai été, j’ai eu"
+            ]
+          ]
+        },
+        {
+          "id": "piege-transport",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le même verbe, deux auxiliaires",
+          "text": "« Elle **est** sortie. » Mais, avec un COD : « Elle **a** sorti le chien. » De même : *monter, descendre, rentrer, passer*."
+        },
+        {
+          "id": "ex-part-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le participe passé.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle a (peindre) {} la clôture en vert.",
+          "expected": [["peint"]],
+          "explanation": "Au féminin : *peinte*. Le *t* est muet."
+        },
+        {
+          "id": "ex-aux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il est descendu les valises.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il a descendu les valises.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il a descendu à la cave.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec un COD, « les valises » : *avoir*. Sans COD : « Il **est** descendu à la cave. »"
+        }
+      ]
+    },
+    {
+      "id": "passif",
+      "title": "Temps composé ou passif ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "piege-passif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Actif ou passif ?",
+          "text": "Au passif, on peut dire par qui ou par quoi. « Le pont **est tombé** » : *être* + participe, passé composé **actif**. « Le pont **est détruit** par la crue » : présent **passif**. « Le pont **a été détruit** » : trois mots, passé composé **passif**."
+        },
+        {
+          "id": "ex-passif-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La fenêtre avait été réparée. » Quel est ce temps ?",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "imparfait passif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "plus-que-parfait passif",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "plus-que-parfait actif",
+              "correct": false
+            }
+          ],
+          "explanation": "« avait été » : *être* au plus-que-parfait. Quelqu’un **avait réparé** la fenêtre."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-ex-noms",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque forme à son temps.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« ils avaient su » : {}. « ils auraient su » : {}. « qu’ils aient su » : {}.",
+          "bank": ["futur antérieur", "conditionnel passé", "subjonctif passé", "plus-que-parfait"],
+          "expected": ["plus-que-parfait", "conditionnel passé", "subjonctif passé"],
+          "explanation": "Regarde l’auxiliaire : *avaient* (imparfait), *auraient* (conditionnel), *aient* (subjonctif)."
+        },
+        {
+          "id": "ex-ex-subj",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif passé.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je suis contente que tu (réussir) {}.",
+          "expected": [["aies réussi"]],
+          "explanation": "*avoir* au subjonctif présent : *que tu aies* + *réussi*."
+        },
+        {
+          "id": "ex-ex-pa",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé antérieur.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Dès qu’il (finir) {}, il sortit.",
+          "expected": [["eut fini"]],
+          "explanation": "*avoir* au passé simple : *eut*, sans accent + *fini*."
+        },
+        {
+          "id": "ex-ex-rw",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le verbe au plus-que-parfait.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Les ouvriers partent.",
+          "expected": ["Les ouvriers étaient partis."],
+          "explanation": "*être* à l’imparfait + *partis*, accordé avec « Les ouvriers »."
+        },
+        {
+          "id": "ex-ex-anterieur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Quand tu … tes devoirs, tu joueras. » Quelle forme montre que les devoirs seront finis avant ?",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "auras terminé",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "terminais",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "terminas",
+              "correct": false
+            }
+          ],
+          "explanation": "Futur antérieur : l’action sera **achevée** avant l’autre, « joueras »."
+        },
+        {
+          "id": "ex-ex-regret",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’aurais dû t’écouter. » Que dit le conditionnel passé ?",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un ordre pour demain",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une action terminée hier",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un regret : je ne t’ai pas écouté",
+              "correct": true
+            }
+          ],
+          "explanation": "Il parle d’une action **qui n’a pas eu lieu**. Trop tard !"
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte une journée ratée en six phrases. Emploie un passé composé, deux plus-que-parfaits, un futur antérieur, deux conditionnels passés. Souligne chaque auxiliaire.",
+          "competencies": ["c4.gra.conjugaison.construire-formes-composees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Ce matin, j’**ai** raté le bus. J’**avais** mis mon réveil. Mais je l’**avais** réglé sur dimanche. J’**aurais** dû courir. J’**aurais** peut-être attrapé le suivant. Quand j’**aurai** compris comment marche ce réveil, je serai à la retraite."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "id": "mettre-en-relief",
+  "title": "Passif, impersonnel, emphase : mettre en relief",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 39,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "choisir le passif pour un effet précis ;",
+            "reconnaitre une forme impersonnelle et son sujet apparent ;",
+            "mettre un mot en relief sans faire de faute."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Un même fait peut se dire de plusieurs façons. « Un chien a mordu le facteur. » « Le facteur a été mordu. » « C’est le facteur que le chien a mordu ! » Le fait ne change pas : le **projecteur** se déplace."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le phare est réparé par deux techniciennes. » Qui fait l’action ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le phare",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "deux techniciennes",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "on ne sait pas",
+              "correct": false
+            }
+          ],
+          "explanation": "Voix passive : le sujet « Le phare » subit. L’agent est introduit par *par*."
+        }
+      ]
+    },
+    {
+      "id": "passif",
+      "title": "Le passif et ses effets",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-effets",
+          "type": "table",
+          "headers": ["Effet", "Exemple"],
+          "rows": [
+            ["mettre en avant ce qui subit", "**Le record** a été battu !"],
+            ["taire celui qui agit", "Des erreurs **ont été commises**."],
+            ["rester neutre, technique", "L’échantillon **est chauffé** à 80 degrés."]
+          ]
+        },
+        {
+          "id": "piege-taire",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un passif peut cacher un responsable",
+          "text": "« Des erreurs ont été commises. » Par **qui** ? Dans un discours, un article, une excuse, repose toujours la question."
+        },
+        {
+          "id": "piege-etat",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Être + participe n’est pas toujours un passif",
+          "text": "« Elle **est arrivée** » : passé composé, voix active. « La porte **est fermée** depuis hier » : on décrit un **état**. « La porte **est fermée** par le gardien à 18 heures » : passif, on peut dire *le gardien ferme la porte*."
+        },
+        {
+          "id": "ex-cacher",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Votre dossier a été perdu. » Qu’est-ce que cette phrase évite de dire ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-passif"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ce qui a été perdu",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "qui a perdu le dossier",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "quand la phrase est dite",
+              "correct": false
+            }
+          ],
+          "explanation": "Pas de complément d’agent : le responsable reste dans l’ombre."
+        },
+        {
+          "id": "ex-actif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la voix active.",
+          "competencies": ["c4.gra.conjugaison.interpreter-passif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le tunnel sera inauguré par la ministre.",
+          "expected": ["La ministre inaugurera le tunnel."],
+          "explanation": "L’agent redevient sujet. « sera inauguré » est au futur : « inaugurera »."
+        },
+        {
+          "id": "ex-vrai-passif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est à la voix passive ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-passif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les voleurs ont été filmés par une caméra.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les voleurs sont partis par le toit.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les voleurs étaient cachés depuis midi.",
+              "correct": false
+            }
+          ],
+          "explanation": "*Une caméra a filmé les voleurs* : la phrase se retourne. « sont partis » est un passé composé ; « étaient cachés » décrit un état."
+        }
+      ]
+    },
+    {
+      "id": "impersonnel",
+      "title": "« Il » ne désigne personne",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Il pleut. » Qui pleut ? Personne. « Il manque trois chaises. » Qui manque ? **trois chaises**. Ici, *il* ne remplace aucun nom : c’est un simple **sujet apparent**."
+        },
+        {
+          "id": "def-impersonnel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La forme impersonnelle",
+          "text": "Le sujet est un *il* qui ne désigne rien ni personne. Certains verbes n’existent qu’ainsi : *il pleut, il faut, il s’agit de*. D’autres peuvent prendre cette forme : « Des bruits circulent » → « **Il circule** des bruits. » Le verbe reste alors au **singulier**."
+        },
+        {
+          "id": "tip-il",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test",
+          "text": "Essaie de remplacer *il* par *elle* ou par un prénom. Impossible ? La forme est impersonnelle."
+        },
+        {
+          "id": "piege-accord",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le verbe s’accorde avec *il*",
+          "text": "« Il **manque** trois chaises », jamais « il manquent » : le verbe s’accorde avec *il*, pas avec « trois chaises »."
+        },
+        {
+          "id": "ex-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « il » est-il impersonnel ?",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il doit partir avant midi.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il veut partir avant midi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il faut partir avant midi.",
+              "correct": true
+            }
+          ],
+          "explanation": "*Elle faut partir* est impossible. *Elle doit*, *elle veut* sont possibles."
+        },
+        {
+          "id": "ex-accord-il",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il (rester) {} deux places au premier rang.",
+          "expected": [["reste"]],
+          "explanation": "Le sujet grammatical est *il*, impersonnel : singulier."
+        },
+        {
+          "id": "ex-impersonnel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en commençant par « Il ». Garde le même temps.",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Un accident est arrivé.",
+          "expected": ["Il est arrivé un accident."],
+          "explanation": "Le vrai sujet, « un accident », passe après le verbe. « Il » ne désigne rien."
+        },
+        {
+          "id": "ex-valeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il est interdit de fumer. » Quel est l’effet de cette forme ?",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On sait qui a écrit la règle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La phrase parle d’un homme précis.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La règle semble générale : personne ne donne l’ordre.",
+              "correct": true
+            }
+          ],
+          "explanation": "La forme impersonnelle efface l’auteur. « **Je** vous interdis de fumer » serait bien plus direct."
+        }
+      ]
+    },
+    {
+      "id": "emphase",
+      "title": "Allumer le projecteur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-emphase",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’emphase",
+          "text": "Mettre un groupe en relief. **Détacher** en tête et reprendre par un pronom : « **Ce film**, je l’adore. » **Encadrer** : « **C’est** ce film **que** j’adore. »"
+        },
+        {
+          "id": "def-presentatifs",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les présentatifs",
+          "text": "*C’est, voici, voilà, il y a* : ils introduisent ce que l’on montre. « **Voilà** l’orage. » « **Il y a** quelqu’un. »"
+        },
+        {
+          "id": "piege-redoublement",
+          "type": "callout",
+          "variant": "warning",
+          "title": "À l’oral, oui ; à l’écrit, avec mesure",
+          "text": "« Mon frère, il est en retard » : à l’oral, on détache souvent sans vouloir insister. Dans une rédaction, écris « Mon frère est en retard », sauf si tu veux vraiment un effet."
+        },
+        {
+          "id": "ex-encadre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est à Marseille que le bateau accoste. » Quel groupe est mis en relief ?",
+          "competencies": ["c4.gra.phrase.marquer-emphase"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le bateau",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à Marseille",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "accoste",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est encadré par « C’est… que » : à Marseille, et pas ailleurs."
+        },
+        {
+          "id": "ex-emphase-cod",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets « ce tableau » en relief avec « C’est… que ».",
+          "competencies": ["c4.gra.phrase.marquer-emphase"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le musée a vendu ce tableau.",
+          "expected": [
+            "C’est ce tableau que le musée a vendu.",
+            "C’est ce tableau qu’a vendu le musée."
+          ],
+          "explanation": "On encadre le COD, puis on garde le reste de la phrase dans l’ordre."
+        },
+        {
+          "id": "ex-presentatif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient un présentatif ?",
+          "competencies": ["c4.gra.phrase.marquer-emphase"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Voici les résultats.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les résultats arrivent.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je lis les résultats.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Voici » montre, sans verbe conjugué."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-journal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le journal veut parler d’abord de la victime. Quel titre choisir ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-passif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un camion renverse une cycliste",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une cycliste renversée par un camion",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le camion roulait trop vite",
+              "correct": false
+            }
+          ],
+          "explanation": "Titre au passif, sans *être* : la cycliste est en tête."
+        },
+        {
+          "id": "ex-passif",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets la phrase à la voix passive.",
+          "competencies": ["c4.gra.conjugaison.interpreter-passif"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Une archéologue découvrit ces statuettes.",
+          "expected": ["Ces statuettes furent découvertes par une archéologue."],
+          "explanation": "Passé simple d’*être* : « furent ». Le participe s’accorde avec « Ces statuettes »."
+        },
+        {
+          "id": "ex-manquer",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il (manquer) {} dix euros dans la caisse.",
+          "expected": [["manquait"]],
+          "explanation": "Forme impersonnelle : singulier, malgré « dix euros »."
+        },
+        {
+          "id": "ex-il-tri",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il est tard. Il est fatigué. » Que dire des deux « il » ?",
+          "competencies": ["c4.gra.phrase.analyser-impersonnelle"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux désignent quelqu’un.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Les deux sont impersonnels.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le premier est impersonnel, le second désigne quelqu’un.",
+              "correct": true
+            }
+          ],
+          "explanation": "*Elle est tard* est impossible ; *elle est fatiguée* est possible."
+        },
+        {
+          "id": "ex-relief-sujet",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le sujet en relief avec « C’est… qui ».",
+          "competencies": ["c4.gra.phrase.marquer-emphase"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Naïma a gagné.",
+          "expected": ["C’est Naïma qui a gagné."],
+          "explanation": "Pour le sujet, on encadre avec « C’est… **qui** »."
+        },
+        {
+          "id": "ex-discours",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La liberté, nous l’avons gagnée ; la paix, nous la construirons. » Quel est l’effet du détachement ?",
+          "competencies": ["c4.gra.phrase.marquer-emphase"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux mots-clés frappent l’oreille avant l’explication.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’orateur hésite et se corrige.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La phrase devient neutre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque nom est lancé en tête, puis repris par un pronom. Le **parallélisme** renforce l’effet."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris l’annonce d’un incident dans un collège, de trois façons : une excuse qui cache le responsable (passif sans agent), un panneau (forme impersonnelle), un cri de colère (emphase).",
+          "competencies": [
+            "c4.gra.conjugaison.interpreter-passif",
+            "c4.gra.phrase.analyser-impersonnelle",
+            "c4.gra.phrase.marquer-emphase"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : « Les ballons **ont été rangés** dans la mauvaise salle. » « **Il est demandé** à chacun de rapporter les ballons. » « **C’est toi qui** as pris les ballons ! »"
+        }
+      ]
+    }
+  ]
+}

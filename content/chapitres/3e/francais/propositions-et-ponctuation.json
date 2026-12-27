@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "propositions-et-ponctuation",
+  "title": "Découper et ponctuer la phrase complexe",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "compter les propositions d’une phrase ;",
+            "dire si elles sont juxtaposées, coordonnées ou subordonnées ;",
+            "ponctuer pour éclairer le sens."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Une **proposition** s’organise autour d’un verbe conjugué, avec son sujet et ses compléments. Un seul verbe conjugué : phrase **simple**. Plusieurs : phrase **complexe**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "« Le vent se lève, les volets claquent. » Combien y a-t-il de verbes conjugués ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["2", "deux", "2 verbes", "deux verbes"],
+          "explanation": "« se lève » et « claquent » : deux verbes, donc deux propositions."
+        }
+      ]
+    },
+    {
+      "id": "relier",
+      "title": "Trois façons de relier",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "table-liens",
+          "type": "table",
+          "headers": ["Lien", "Comment ?", "Exemple"],
+          "rows": [
+            [
+              "**Juxtaposition**",
+              "une virgule, un point-virgule, deux-points",
+              "Il pleut**,** le match est annulé."
+            ],
+            [
+              "**Coordination**",
+              "*mais, ou, et, donc, or, ni, car* ; *puis, alors…*",
+              "Il pleut, **donc** le match est annulé."
+            ],
+            [
+              "**Subordination**",
+              "un mot subordonnant : *que, quand, parce que, qui…*",
+              "Le match est annulé **parce qu’**il pleut."
+            ]
+          ]
+        },
+        {
+          "id": "tip-methode",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Découper en trois gestes",
+          "text": "**1.** Souligne les verbes conjugués. **2.** Entoure les mots qui relient. **3.** Mets chaque proposition entre crochets. Tu dois avoir **autant de crochets que de verbes conjugués**."
+        },
+        {
+          "id": "exemple-decoupe",
+          "type": "callout",
+          "variant": "example",
+          "title": "Exemple",
+          "text": "[La gardienne **ouvre** la grille] [**quand** le jour **se lève**], [**mais** personne n’**entre**]. Trois verbes, trois propositions : une principale, une subordonnée, une indépendante coordonnée."
+        },
+        {
+          "id": "piege-et",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Et* ne relie pas toujours deux propositions",
+          "text": "« Lina **et** Omar chantent » : *et* relie deux noms. Un seul verbe : phrase simple. Compte les verbes, pas les *et*."
+        },
+        {
+          "id": "piege-infinitif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’infinitif ne compte pas ici",
+          "text": "« Elle **veut partir** demain » : un seul verbe conjugué, « veut ». Phrase simple."
+        },
+        {
+          "id": "ex-lien-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le rideau tombe, le public se lève. » Comment les propositions sont-elles reliées ?",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "par coordination",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "par juxtaposition",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "par subordination",
+              "correct": false
+            }
+          ],
+          "explanation": "Une simple virgule, aucun mot de liaison."
+        },
+        {
+          "id": "ex-simple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est une phrase **simple** ?",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Après la pluie, les escargots et les limaces sortent de leurs cachettes.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les escargots sortent dès qu’il pleut.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il pleut et les escargots sortent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un seul verbe conjugué, « sortent ». Les deux autres phrases en ont deux."
+        },
+        {
+          "id": "ex-compter",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "« Quand la sirène retentit, chacun pose son outil et descend dans la cour. » Combien y a-t-il de propositions ? (Une par verbe conjugué.)",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["3", "trois", "3 propositions", "trois propositions"],
+          "explanation": "« retentit », « pose », « descend » : trois verbes conjugués. Le sujet « chacun » n’est pas répété devant « descend »."
+        },
+        {
+          "id": "ex-subordonnant",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le mot qui introduit la subordonnée.",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Je pense que la réponse se trouve dans ce carnet.",
+          "expected": [2],
+          "explanation": "« que » relie la subordonnée au verbe « pense »."
+        }
+      ]
+    },
+    {
+      "id": "principale",
+      "title": "Dépendante ou non ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "def-dependance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Principale, subordonnée, indépendante",
+          "text": "Une **subordonnée** ne peut pas vivre seule : elle dépend d’une **principale**. Une proposition **indépendante** ne dépend d’aucune autre, et aucune ne dépend d’elle."
+        },
+        {
+          "id": "p-place",
+          "type": "prose",
+          "text": "La subordonnée peut se trouver **après**, **avant** ou **au milieu** de la principale : « Le chien [**qui aboie**] garde la ferme. » La principale est alors coupée en deux : « Le chien… garde la ferme. »"
+        },
+        {
+          "id": "ex-principale-coupee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La lettre que j’attendais est enfin arrivée. » Quelle est la proposition principale ?",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "que j’attendais",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La lettre que j’attendais",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La lettre est enfin arrivée",
+              "correct": true
+            }
+          ],
+          "explanation": "La subordonnée « que j’attendais » est insérée au milieu."
+        }
+      ]
+    },
+    {
+      "id": "ponctuer",
+      "title": "Un signe, un sens",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-signes",
+          "type": "table",
+          "headers": ["Signe", "Rôle dans la phrase", "Exemple"],
+          "rows": [
+            ["virgule", "détacher, énumérer, juxtaposer", "Le soir**,** tout change."],
+            ["point-virgule", "séparer deux idées proches", "L’un rit **;** l’autre boude."],
+            [
+              "deux-points",
+              "annoncer une cause, une suite, une citation",
+              "Il a renoncé **:** il avait trop peur."
+            ],
+            [
+              "parenthèses, tirets",
+              "glisser un commentaire",
+              "Mon oncle (un ancien marin) sait tout faire."
+            ]
+          ]
+        },
+        {
+          "id": "piege-virgule",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de virgule entre le sujet et le verbe",
+          "text": "« Les élèves de troisième, préparent le brevet » : faux. On n’isole pas le sujet, même long. On écrit une virgule **de chaque côté** d’un groupe inséré : « Les élèves, **ce matin**, préparent… »"
+        },
+        {
+          "id": "p-relative",
+          "type": "prose",
+          "text": "Une virgule peut tout changer. « Les élèves **qui ont fini** sortent. » : seulement ceux-là. « Les élèves**,** qui ont fini**,** sortent. » : tous ont fini, tous sortent."
+        },
+        {
+          "id": "ex-sens-virgule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les passagers, qui dormaient, n’ont rien vu. » Qui dormait ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une partie des passagers",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "personne",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "tous les passagers",
+              "correct": true
+            }
+          ],
+          "explanation": "Entre virgules, la relative ajoute un détail sur **tous**. Sans virgules, elle trierait."
+        },
+        {
+          "id": "ex-deux-points",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle sourit : la lettre est arrivée. » Quel lien les deux-points expriment-ils ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une opposition : elle sourit bien que la lettre soit arrivée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une cause : elle sourit parce que la lettre est arrivée",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une condition : elle sourira si la lettre arrive",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce qui suit les deux-points **explique** ce qui précède."
+        },
+        {
+          "id": "ex-faute",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien ponctuée ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les bénévoles, épuisés, continuent à chercher.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les bénévoles épuisés, continuent à chercher.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les bénévoles, continuent à chercher.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot détaché est entouré de **deux** virgules. Ailleurs, une virgule sépare à tort le sujet du verbe."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-trois-liens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon lien.",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Il court car il est en retard » : {}. « Il court, il est en retard » : {}. « Il court puisqu’il est en retard » : {}.",
+          "bank": ["coordination", "subordination", "juxtaposition"],
+          "expected": ["coordination", "juxtaposition", "subordination"],
+          "explanation": "*car* coordonne, la virgule juxtapose, *puisque* subordonne. Le sens est presque le même, la construction non."
+        },
+        {
+          "id": "ex-compter-2",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "« Le guide affirme que la grotte est sans danger, mais il refuse d’y entrer. » Combien y a-t-il de propositions ?",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["3", "trois", "3 propositions", "trois propositions"],
+          "explanation": "« affirme », « est », « refuse ». « entrer » est un infinitif : il ne compte pas."
+        },
+        {
+          "id": "ex-sub",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans cette phrase, quelle proposition est subordonnée ? « Mes grands-parents se sont rencontrés pendant qu’on réparait le pont. »",
+          "competencies": ["c4.gra.phrase.decouper-propositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mes grands-parents se sont rencontrés",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pendant qu’on réparait le pont",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "on réparait",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle commence par « pendant que » et ne peut pas rester seule."
+        },
+        {
+          "id": "ex-tri-virgule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les champignons qui sont vénéneux doivent être jetés. » Pourquoi faut-il **éviter** les virgules ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avec des virgules, la phrase n’aurait plus de verbe.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Une relative ne prend jamais de virgule.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Avec des virgules, on dirait que tous les champignons sont vénéneux.",
+              "correct": true
+            }
+          ],
+          "explanation": "Sans virgules, la relative **sélectionne** : seulement les vénéneux."
+        },
+        {
+          "id": "ex-manger",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ponctuation montre qu’on **parle à** Louis ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Écoute, Louis.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Écoute Louis.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "J’écoute Louis.",
+              "correct": false
+            }
+          ],
+          "explanation": "La virgule isole le nom de celui à qui l’on parle : c’est une **apostrophe**. Sans elle, « Louis » est COD : on écoute Louis."
+        },
+        {
+          "id": "ex-rythme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il entra. Il vit la valise ouverte. Il comprit. » Pourquoi un point après chaque fait, plutôt que des virgules ?",
+          "competencies": ["c4.gra.phrase.utiliser-ponctuation"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chaque fait tombe seul : le rythme crée la tension.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les trois faits se passent à des années d’écart.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La phrase serait fausse avec des virgules.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des phrases courtes, séparées, ralentissent la lecture. Des virgules seraient correctes, mais plus rapides."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte un départ manqué en trois phrases complexes : une avec juxtaposition, une avec coordination, une avec subordination. Mets chaque proposition entre crochets.",
+          "competencies": [
+            "c4.gra.phrase.decouper-propositions",
+            "c4.gra.phrase.utiliser-ponctuation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : [Le quai était vide], [la pendule marquait huit heures]. [J’ai couru jusqu’au dernier wagon], [mais les portes se sont fermées]. [Le contrôleur m’a fait un signe] [quand le train a démarré]."
+        }
+      ]
+    }
+  ]
+}

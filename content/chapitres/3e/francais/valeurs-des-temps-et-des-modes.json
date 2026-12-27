@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "id": "valeurs-des-temps-et-des-modes",
+  "title": "Valeurs des temps et des modes",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi un auteur choisit un temps ;",
+            "distinguer les valeurs du présent ;",
+            "choisir entre indicatif, subjonctif, conditionnel et impératif."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Au brevet, on te demande souvent : « Quelle est la **valeur** de ce temps ? » Il ne suffit pas de le nommer : il faut dire **ce qu’il fait** dans la phrase."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il neigeait. Un loup traversa la route. » Quel verbe donne le décor ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "traversa",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "neigeait",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "les deux",
+              "correct": false
+            }
+          ],
+          "explanation": "L’imparfait peint l’arrière-plan ; le passé simple fait avancer l’action."
+        }
+      ]
+    },
+    {
+      "id": "present",
+      "title": "Un présent, plusieurs valeurs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-present",
+          "type": "table",
+          "headers": ["Valeur", "Ce que cela veut dire", "Exemple"],
+          "rows": [
+            ["**énonciation**", "au moment où l’on parle", "Tais-toi, j’**écoute**."],
+            ["**habitude**", "cela se répète", "Le jeudi, elle **nage**."],
+            ["**vérité générale**", "toujours vrai", "L’eau **bout** à cent degrés."],
+            [
+              "**narration**",
+              "un fait passé, rendu vivant",
+              "En 1815, Napoléon **perd** à Waterloo."
+            ],
+            [
+              "**passé ou futur proche**",
+              "juste avant, juste après",
+              "J’**arrive** dans deux minutes. Il **sort** à l’instant."
+            ]
+          ]
+        },
+        {
+          "id": "tip-narration",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Repérer le présent de narration",
+          "text": "Le texte est au passé… et soudain un verbe au présent. Remplace-le par un passé simple : si cela marche, c’est un présent de **narration**."
+        },
+        {
+          "id": "ex-pres-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Qui vole un œuf vole un bœuf. » Quelle est la valeur du présent ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "énonciation",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "vérité générale",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "narration",
+              "correct": false
+            }
+          ],
+          "explanation": "Un proverbe se veut vrai pour tous et toujours."
+        },
+        {
+          "id": "ex-pres-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il marchait depuis des heures. Soudain, une ombre apparait et l’attrape. » Quelle est la valeur de « attrape » ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "narration",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "habitude",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "vérité générale",
+              "correct": false
+            }
+          ],
+          "explanation": "On pourrait dire « l’attrapa ». Le présent fait surgir la scène sous nos yeux."
+        }
+      ]
+    },
+    {
+      "id": "passe",
+      "title": "Imparfait, passé simple, temps composés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-passe",
+          "type": "table",
+          "headers": ["Temps", "Valeurs"],
+          "rows": [
+            ["imparfait", "description, habitude passée, action en cours ; avec *si*, hypothèse"],
+            ["passé simple", "action vue en entier, premier plan, succession"],
+            ["plus-que-parfait", "action achevée avant une autre action passée"],
+            [
+              "conditionnel présent",
+              "futur vu du passé, hypothèse, politesse, information non confirmée"
+            ]
+          ]
+        },
+        {
+          "id": "piege-longueur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’imparfait ne veut pas dire « long »",
+          "text": "« Il **vécut** cent ans » : cent ans, et un passé simple ! On voit la vie **entière**. Ce n’est pas la durée qui compte, mais la façon de la **regarder**."
+        },
+        {
+          "id": "ex-imp-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Si j’**avais** le temps, je t’aiderais. » Quelle est la valeur de l’imparfait ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une habitude passée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une description",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une hypothèse sur le présent",
+              "correct": true
+            }
+          ],
+          "explanation": "Je n’ai pas le temps **maintenant**. Après *si*, cet imparfait ne parle pas du passé."
+        },
+        {
+          "id": "ex-cond-info",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le voleur **serait** en fuite vers la Belgique. » Pourquoi ce conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le voleur le souhaite.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est une demande polie.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le journaliste n’a pas pu vérifier.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le conditionnel présente l’information comme **incertaine**. « est en fuite » serait une affirmation."
+        },
+        {
+          "id": "ex-recit",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le récit.",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La salle {} vide. Un piano {} dans l’ombre. Tout à coup, une note {}.",
+          "bank": ["luisait", "luisit", "était", "résonna"],
+          "expected": ["était", "luisait", "résonna"],
+          "explanation": "Deux verbes de décor à l’imparfait, puis l’évènement au passé simple."
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "title": "Choisir le mode",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-modes",
+          "type": "table",
+          "headers": ["Mode", "Il présente l’action comme…", "Exemple"],
+          "rows": [
+            ["**indicatif**", "un fait, réel ou certain", "Je sais qu’il **vient**."],
+            [
+              "**subjonctif**",
+              "une idée : souhait, volonté, crainte, doute",
+              "Je veux qu’il **vienne**."
+            ],
+            [
+              "**conditionnel**",
+              "soumise à une condition, atténuée, incertaine",
+              "Il **viendrait** si tu l’invitais."
+            ],
+            ["**impératif**", "un ordre, un conseil, une prière", "**Viens** !"],
+            ["**infinitif**", "aussi une consigne pour tous", "Ne pas **ouvrir**."]
+          ]
+        },
+        {
+          "id": "note-conditionnel",
+          "type": "callout",
+          "variant": "note",
+          "title": "Le conditionnel, un mode ?",
+          "text": "Beaucoup de grammaires rangent aujourd’hui le conditionnel parmi les temps de l’**indicatif**. Ce qui compte ici, ce sont ses valeurs."
+        },
+        {
+          "id": "piege-apres-que",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*après que* et *espérer que*",
+          "text": "On écrit « après qu’il **est** parti » et « j’espère qu’il **viendra** » : **indicatif**. Mais « avant qu’il **parte** », « je souhaite qu’il **vienne** » : subjonctif."
+        },
+        {
+          "id": "piege-si",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *-rait* après le *si* de condition",
+          "text": "« Si j’**avais** su, je serais venu », jamais « si j’aurais su ». Mais « Je me demande s’il viend**rait** » est correct : ce *si* introduit une question, pas une condition."
+        },
+        {
+          "id": "ex-mode-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pourvu qu’il fasse beau ! » Quelle est la valeur du subjonctif ?",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un ordre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un souhait",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une vérité générale",
+              "correct": false
+            }
+          ],
+          "explanation": "*Pourvu que* exprime ce que l’on espère, sans en être sûr."
+        },
+        {
+          "id": "ex-mode-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au mode qui convient.",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je crains qu’elle ne (être) {} déçue.",
+          "expected": [["soit"]],
+          "explanation": "*craindre que* : subjonctif présent."
+        },
+        {
+          "id": "ex-mode-3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Si tu m’avais prévenu, je t’aurais attendu.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Si tu m’aurais prévenu, je t’aurais attendu.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Si tu m’avais prévenu, je t’avais attendu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Après *si* : plus-que-parfait. Dans l’autre proposition : conditionnel passé."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La gare",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "La gare dormait. Depuis dix ans, aucun train ne s’y arrêtait."
+            },
+            {
+              "text": "Ce soir-là, un sifflet déchira le silence. Les rails tremblèrent."
+            },
+            {
+              "text": "Je m’approche. La porte du wagon s’ouvre. Personne."
+            },
+            {
+              "text": "On dit que les trains ne reviennent jamais."
+            }
+          ]
+        },
+        {
+          "id": "ex-ex-t1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la valeur de l’imparfait dans « La gare dormait » ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une action soudaine",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la description d’un décor",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une hypothèse",
+              "correct": false
+            }
+          ],
+          "explanation": "Le lieu est posé avant que l’action commence.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ex-t2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je m’approche. La porte du wagon s’ouvre. » Pourquoi ce passage au présent ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce que la scène se répète chaque soir",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce que c’est toujours vrai",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour nous faire vivre l’instant avec le narrateur",
+              "correct": true
+            }
+          ],
+          "explanation": "Présent de **narration** : le récit était au passé, il devient tout proche.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-t3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« les trains ne **reviennent** jamais » : quelle est la valeur de ce présent ?",
+          "competencies": ["c4.gra.conjugaison.interpreter-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une vérité présentée comme générale",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une action en train de se faire",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un futur proche",
+              "correct": false
+            }
+          ],
+          "explanation": "« On dit que… jamais » : cela se veut vrai en tout temps. L’histoire, justement, en fait douter.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 4,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-ex-m1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au mode qui convient.",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il faut que nous (savoir) {} la vérité.",
+          "expected": [["sachions"]],
+          "explanation": "*il faut que* : subjonctif."
+        },
+        {
+          "id": "ex-ex-m2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Vous pourriez fermer la fenêtre ? » Quelle est la valeur du conditionnel ?",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une demande polie",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une information non confirmée",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un regret",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus doux que « Fermez la fenêtre ! »."
+        },
+        {
+          "id": "ex-ex-m3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je cherche un guide qui **connait** la grotte. » / « Je cherche un guide qui **connaisse** la grotte. » Quelle différence ?",
+          "competencies": ["c4.gra.conjugaison.choisir-mode"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans la première, le guide est mort.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Aucune : ce sont deux fautes.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans la première, ce guide existe ; dans la seconde, je ne sais pas s’il existe.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’indicatif pose un **fait** ; le subjonctif, une **idée**, un souhait."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris un court récit de six phrases avec : deux imparfaits de description, deux passés simples, un présent de vérité générale, un subjonctif de souhait. Écris la valeur dans la marge.",
+          "competencies": [
+            "c4.gra.conjugaison.interpreter-temps",
+            "c4.gra.conjugaison.choisir-mode"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Le marché **sentait** la menthe (description). Des voix **montaient** (description). Un singe **bondit** sur l’étal (premier plan). Il **vola** une figue (premier plan). Un voleur **a** toujours faim (vérité générale). « Pourvu qu’il **revienne** ! » (souhait)"
+        }
+      ]
+    }
+  ]
+}

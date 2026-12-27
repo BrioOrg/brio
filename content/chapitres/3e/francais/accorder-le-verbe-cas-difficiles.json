@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "id": "accorder-le-verbe-cas-difficiles",
+  "title": "Accorder le verbe : les cas difficiles",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "ne plus te laisser tromper par le mot placé juste avant le verbe ;",
+            "accorder après *la plupart, chacun, beaucoup, un groupe de…* ;",
+            "accorder avec plusieurs sujets et avec *qui*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le verbe s’accorde avec son **sujet**, pas avec son voisin. Avant chaque accord, pose la question : **qui est-ce qui ?**"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les portes du château (grincer) {}.",
+          "expected": [["grincent"]],
+          "explanation": "Ce sont **les portes** qui grincent, pas « le château »."
+        }
+      ]
+    },
+    {
+      "id": "intrus",
+      "title": "Un intrus devant le verbe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Je **les** vois. » Le verbe est à la première personne : son sujet est « je ». « les » est un **COD** glissé entre les deux. Il ne commande rien."
+        },
+        {
+          "id": "tip-barre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Barre l’intrus",
+          "text": "Mets entre parenthèses ce qui sépare le sujet et le verbe : pronoms *le, la, les, leur, nous, vous*, compléments du nom, relatives. « Le bruit (des vagues) (nous) **berce**. »"
+        },
+        {
+          "id": "piege-nous",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*nous* et *vous* ne sont pas toujours sujets",
+          "text": "« Il **nous** attend », « Elles **vous** écoutent » : *nous* et *vous* sont ici compléments. On n’écrit pas « il nous attendons »."
+        },
+        {
+          "id": "ex-intrus-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le chien des voisins nous (réveiller) {} chaque nuit.",
+          "expected": [["réveille"]],
+          "explanation": "Qui réveille ? **Le chien**. « voisins » et « nous » sont des intrus."
+        },
+        {
+          "id": "ex-intrus-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Tes remarques, je les (noter) {} dans un carnet.",
+          "expected": [["note"]],
+          "explanation": "Sujet : « je ». « les » est COD."
+        },
+        {
+          "id": "ex-inverse",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Derrière la grille (attendre) {} deux gardiens.",
+          "expected": [["attendaient"]],
+          "explanation": "Ce sont **deux gardiens** qui attendaient : sujet inversé, pluriel."
+        }
+      ]
+    },
+    {
+      "id": "quantite",
+      "title": "Combien sont-ils ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-quantite",
+          "type": "table",
+          "headers": ["Sujet", "Accord", "Exemple"],
+          "rows": [
+            [
+              "*la plupart, beaucoup, peu, trop, combien (de…)*",
+              "comme le nom, exprimé ou sous-entendu : le plus souvent **pluriel**",
+              "La plupart **arrivent** tôt. Mais : beaucoup de neige **tombe**."
+            ],
+            [
+              "*chacun, aucun, personne, tout le monde, on*",
+              "**singulier**",
+              "Tout le monde **rit**."
+            ],
+            [
+              "*un groupe de, une foule de…*",
+              "singulier **ou** pluriel, selon ce qu’on met en avant",
+              "Une foule de curieux **se presse** / **se pressent**."
+            ],
+            ["*plus d’un*", "singulier", "Plus d’un élève **hésite**."],
+            ["*moins de deux*", "pluriel", "Moins de deux heures **suffisent**."]
+          ]
+        },
+        {
+          "id": "piege-monde",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Tout le monde est au singulier",
+          "text": "On pense à beaucoup de gens, mais « tout le monde » est un groupe **singulier** : « Tout le monde **est** là », jamais « sont »."
+        },
+        {
+          "id": "ex-plupart",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La plupart des joueurs (savoir) {} la règle.",
+          "expected": [["savent"]],
+          "explanation": "« La plupart des » + nom pluriel : pluriel."
+        },
+        {
+          "id": "ex-monde",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Tout le monde (vouloir) {} essayer.",
+          "expected": [["veut"]],
+          "explanation": "« Tout le monde » : singulier."
+        },
+        {
+          "id": "ex-foule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Une nuée d’oiseaux … le toit. » Quelle réponse est juste ?",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Seul « couvre » est possible.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Seul « couvrent » est possible.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« couvre » et « couvrent » sont tous deux possibles.",
+              "correct": true
+            }
+          ],
+          "explanation": "On voit la nuée (singulier) ou les oiseaux (pluriel). Avec *une nuée de*, les deux accords sont admis."
+        }
+      ]
+    },
+    {
+      "id": "plusieurs",
+      "title": "Plusieurs sujets, ou *qui*",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-plusieurs",
+          "type": "table",
+          "headers": ["Sujet", "Accord", "Exemple"],
+          "rows": [
+            ["*A et B*", "pluriel", "Le chat et la souris **dorment**."],
+            ["*moi et…*", "nous", "Toi et moi **savons**."],
+            ["*toi et…*", "vous", "Ton frère et toi **savez**."],
+            [
+              "*ni… ni…, ou*",
+              "pluriel, sauf si un seul est possible",
+              "Ni l’un ni l’autre ne **viendront** (on trouve aussi *ne viendra*). / Léa ou Tom **sera** délégué."
+            ],
+            ["*qui*", "la personne de l’antécédent", "C’est moi qui **ai** raison."]
+          ]
+        },
+        {
+          "id": "piege-qui",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*qui* n’est pas toujours « il »",
+          "text": "« C’est moi qui **ai** gagné », et non « qui a gagné ». Remonte à l’antécédent : *moi* → **j’ai**."
+        },
+        {
+          "id": "ex-qui",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "C’est toi qui (être) {} responsable.",
+          "expected": [["es"]],
+          "explanation": "Antécédent « toi » : *tu es*."
+        },
+        {
+          "id": "ex-toi",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ta sœur et toi (faire) {} les courses.",
+          "expected": [["ferez"]],
+          "explanation": "« Ta sœur et toi » = **vous**."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-choisir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le prix des billets augmentent.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le prix des billets augmente.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Les prix du billet augmente.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le noyau du sujet est « prix », au singulier. Dans la troisième phrase, « Les prix » demanderait « augmentent »."
+        },
+        {
+          "id": "ex-relative",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les photos que ma tante nous (envoyer) {} sont floues.",
+          "expected": [["envoie"]],
+          "explanation": "Qui envoie ? **ma tante**. Ni « les photos », ni « nous »."
+        },
+        {
+          "id": "ex-chacun",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Chacun des invités (recevoir) {} une carte.",
+          "expected": [["reçoit"]],
+          "explanation": "« Chacun » commande le singulier."
+        },
+        {
+          "id": "ex-beaucoup",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Beaucoup (croire) {} encore cette légende.",
+          "expected": [["croient"]],
+          "explanation": "« Beaucoup » = *beaucoup de gens* : pluriel."
+        },
+        {
+          "id": "ex-pluriel",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le voisin » par « Les voisins ». Garde le même temps.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le voisin nous prête son échelle.",
+          "expected": [
+            "Les voisins nous prêtent leur échelle.",
+            "Les voisins nous prêtent leurs échelles."
+          ],
+          "explanation": "Le verbe suit le nouveau sujet. « son » devient « leur » : l’échelle appartient aux voisins."
+        },
+        {
+          "id": "ex-ou",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Un seul poste est libre : Malik ou Jeanne l’… » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "obtiendra",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "obtiendront",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "obtiendrons",
+              "correct": false
+            }
+          ],
+          "explanation": "Un seul l’aura : *ou* exclut l’autre. Singulier."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris un petit reportage sur un marché, en huit phrases. Emploie : *la plupart*, *tout le monde*, *chacun*, un sujet inversé, *c’est… qui*. Relis en posant « qui est-ce qui ? » devant chaque verbe.",
+          "competencies": ["c4.gra.accords.accorder-verbe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : La plupart des étals **ouvrent** à sept heures. Tout le monde **parle** en même temps. Chacun des marchands **a** sa chanson. Sur la glace **brillent** des sardines. C’est moi qui **tiens** le panier. Ma mère les **choisit** une à une. Beaucoup **repartent** les bras chargés. Mon frère et moi **rentrons** les derniers."
+        }
+      ]
+    }
+  ]
+}

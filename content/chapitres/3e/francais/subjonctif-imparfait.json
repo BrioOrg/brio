@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "id": "subjonctif-imparfait",
+  "title": "Subjonctif imparfait et plus-que-parfait",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 23,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre ces deux temps dans un texte littéraire ;",
+            "les former à la troisième personne ;",
+            "les traduire en français courant."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "« je ne me serais jamais imaginé que je **dusse** troubler le repos d’une grande ville », écrit Montesquieu. Tu n’emploieras presque jamais cette forme. Mais tu la **liras** : au brevet, au lycée, dans les romans."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Il (vouloir) {} partir.",
+          "expected": [["voulut"]],
+          "explanation": "Retiens cette forme : elle va servir de base."
+        }
+      ]
+    },
+    {
+      "id": "former",
+      "title": "Il part du passé simple",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "il parl**a** → qu’il parl**ât**. il pr**it** → qu’il pr**ît**. il voul**ut** → qu’il voul**ût**. il v**int** → qu’il v**înt**."
+        },
+        {
+          "id": "def-imparfait",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le subjonctif imparfait",
+          "text": "Base du **passé simple** + *-sse, -sses, -t, -ssions, -ssiez, -ssent*. La troisième personne du singulier se reconnait à son **accent circonflexe** et à son *t* : *qu’il chantât, qu’elle fût, qu’il eût*."
+        },
+        {
+          "id": "table-imparfait",
+          "type": "table",
+          "headers": ["Verbe", "Passé simple", "Subjonctif imparfait (3e personnes)"],
+          "rows": [
+            ["chanter", "il chanta", "qu’il chant**ât**, qu’ils chant**assent**"],
+            ["finir", "il finit", "qu’il fin**ît**, qu’ils fin**issent**"],
+            ["être", "il fut", "qu’il **fût**, qu’ils **fussent**"],
+            ["avoir", "il eut", "qu’il **eût**, qu’ils **eussent**"],
+            ["venir", "il vint", "qu’il **vînt**, qu’ils **vinssent**"]
+          ]
+        },
+        {
+          "id": "piege-accent",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*fut* ou *fût* ? *eut* ou *eût* ?",
+          "text": "« Il **fut** roi » : passé simple, on peut dire *il était*. « Bien qu’il **fût** roi » : subjonctif, on peut dire *bien qu’il soit*. L’accent change tout."
+        },
+        {
+          "id": "ex-reconnaitre-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient un subjonctif imparfait ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il partit sans moi.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je crois qu’il partait sans moi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je craignais qu’il ne partît sans moi.",
+              "correct": true
+            }
+          ],
+          "explanation": "« partît », avec un accent circonflexe, après « craignais que »."
+        },
+        {
+          "id": "ex-toucher",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le verbe au subjonctif imparfait.",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Il fallut attendre qu’elle fût prête, puis on ferma la maison.",
+          "expected": [5],
+          "explanation": "« qu’elle **fût** » = *qu’elle soit*. « fallut » et « ferma » sont des passés simples."
+        },
+        {
+          "id": "ex-former-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le verbe au subjonctif imparfait.",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il voulait que tout le monde (chanter) {}.",
+          "expected": [["chantât"]],
+          "explanation": "*il chanta* → *qu’il chantât*."
+        }
+      ]
+    },
+    {
+      "id": "pqp",
+      "title": "Le plus-que-parfait du subjonctif",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-pqp",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La même recette que toujours",
+          "text": "Auxiliaire au subjonctif **imparfait** + participe passé : qu’il **eût** compris, qu’elle **fût** partie. Dans la langue soutenue, il remplace souvent un **conditionnel passé** : « Il **eût** préféré se taire » = « Il **aurait** préféré se taire »."
+        },
+        {
+          "id": "piege-eut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*eut compris* ou *eût compris* ?",
+          "text": "« Dès qu’il **eut** compris » : passé antérieur, après *dès que, quand, après que*. « Bien qu’il **eût** compris » : subjonctif, après *bien que, avant que, pour que*."
+        },
+        {
+          "id": "ex-traduire-pqp",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle eût aimé vivre à une autre époque. » Comment le dire en français courant ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle a aimé vivre à une autre époque.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle aurait aimé vivre à une autre époque.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle aimera vivre à une autre époque.",
+              "correct": false
+            }
+          ],
+          "explanation": "« eût aimé » a ici le sens d’un conditionnel passé : un souhait, un regret."
+        },
+        {
+          "id": "ex-eut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Dès qu’il … fini, il partit. » Que faut-il écrire ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "eût",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "eut",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "aurait",
+              "correct": false
+            }
+          ],
+          "explanation": "Après *dès que*, l’**indicatif** : passé antérieur, sans accent."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi",
+      "title": "Pourquoi le trouve-t-on ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "p-concordance",
+          "type": "prose",
+          "text": "Quand le verbe principal est au passé, la langue classique met aussi le subjonctif au passé : « Je **veux** qu’il **vienne** » → « Je **voulais** qu’il **vînt** ». Aujourd’hui, on dit et on écrit « Je voulais qu’il **vienne** ». Les deux sont corrects."
+        },
+        {
+          "id": "piege-ridicule",
+          "type": "callout",
+          "variant": "warning",
+          "title": "À employer avec mesure",
+          "text": "« J’aurais voulu que vous m’écoutassiez » fait sourire. Dans ta rédaction, le subjonctif **présent** suffit. La forme *il fût*, *il eût*, bien placée, peut donner un ton soutenu."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-ex-valjean",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il attendait que la nuit tombât. » Quelle phrase dit la même chose en français courant ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il attendait que la nuit tombe.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il attendait depuis que la nuit était tombée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il attendit, puis la nuit tomba.",
+              "correct": false
+            }
+          ],
+          "explanation": "« tombât » : subjonctif imparfait. On le remplace par le subjonctif présent."
+        },
+        {
+          "id": "ex-ex-courant",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris en français courant : remplace le subjonctif imparfait par un subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je voulais qu’elle vînt.",
+          "expected": ["Je voulais qu’elle vienne."],
+          "explanation": "« vînt » → « vienne ». Le verbe principal ne change pas."
+        },
+        {
+          "id": "ex-ex-etre",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le verbe au subjonctif imparfait.",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Bien qu’il (être) {} tard, la fête continuait.",
+          "expected": [["fût"]],
+          "explanation": "*il fut* → *qu’il fût*, avec un accent."
+        },
+        {
+          "id": "ex-ex-accent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase manque-t-il un accent circonflexe ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quand il eut parlé, tous se levèrent.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il eut peur et se leva.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Avant qu’il eut parlé, tous se levèrent.",
+              "correct": true
+            }
+          ],
+          "explanation": "« avant que » demande le **subjonctif** : avant qu’il **eût** parlé. « quand » et « Il eut peur » : indicatif."
+        },
+        {
+          "id": "ex-ex-tri",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le nom du temps.",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« il vint » : {}. « qu’il vînt » : {}. « qu’il vienne » : {}.",
+          "bank": ["subjonctif présent", "passé simple", "subjonctif imparfait"],
+          "expected": ["passé simple", "subjonctif imparfait", "subjonctif présent"],
+          "explanation": "L’accent circonflexe distingue *vint* et *vînt*."
+        },
+        {
+          "id": "ex-ex-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« S’il eût plu ce jour-là, la récolte eût été sauvée. » Que comprend-on ?",
+          "competencies": ["c4.gra.conjugaison.reconnaitre-subjonctifs-passes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a plu, et la récolte a été sauvée.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il pleuvra, et la récolte sera sauvée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il n’a pas plu, et la récolte a été perdue.",
+              "correct": true
+            }
+          ],
+          "explanation": "= « S’il **avait** plu, la récolte **aurait** été sauvée ». Une hypothèse sur le passé, qui ne s’est pas réalisée."
+        }
+      ]
+    }
+  ]
+}

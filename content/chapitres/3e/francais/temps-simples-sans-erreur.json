@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "id": "temps-simples-sans-erreur",
+  "title": "Les temps simples sans erreur",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décomposer un verbe : radical, marque de temps, marque de personne ;",
+            "fabriquer chaque temps simple à partir d’une base ;",
+            "conjuguer les verbes irréguliers les plus fréquents."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Apprendre des centaines de tableaux par cœur ? Inutile. Un verbe se **construit** : quelques bases, quelques terminaisons, toujours les mêmes."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« nous chant-i-ons » : que marque le *-i-* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le futur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’imparfait",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la première personne du pluriel",
+              "correct": false
+            }
+          ],
+          "explanation": "Radical *chant-*, marque de temps *-i-*, marque de personne *-ons*."
+        }
+      ]
+    },
+    {
+      "id": "bases",
+      "title": "Une base pour chaque temps",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "table-bases",
+          "type": "table",
+          "headers": ["Temps", "Je pars de…", "J’ajoute", "Exemple : *boire*"],
+          "rows": [
+            [
+              "imparfait",
+              "*nous* au présent, sans *-ons* (sauf *être* : j’étais)",
+              "*-ais, -ais, -ait, -ions, -iez, -aient*",
+              "nous **buv**ons → je buvais"
+            ],
+            [
+              "futur",
+              "la base du futur : souvent l’infinitif sans *-r* ni *-re* (*fini-, boi-*), parfois une base spéciale (*ver-, fe-*)",
+              "*-rai, -ras, -ra, -rons, -rez, -ront*",
+              "je **boi**rai"
+            ],
+            [
+              "conditionnel présent",
+              "la même base que le futur",
+              "*-rais, -rais, -rait, -rions, -riez, -raient*",
+              "je **boi**rais"
+            ],
+            [
+              "subjonctif présent",
+              "*ils* au présent, sans *-ent* ; pour *nous* et *vous*, la base de l’imparfait",
+              "*-e, -es, -e, -ions, -iez, -ent*",
+              "ils **boiv**ent → que je boive ; nous **buv**ons → que nous buvions"
+            ]
+          ]
+        },
+        {
+          "id": "note-exceptions",
+          "type": "callout",
+          "variant": "note",
+          "title": "Les bases à apprendre",
+          "text": "Au subjonctif, huit verbes très courants ne suivent pas la règle : *être, avoir, aller, faire, pouvoir, savoir, vouloir, valoir*. Exemples : que je **sois**, que j’**aie**, que j’**aille**, que je **fasse**."
+        },
+        {
+          "id": "machine-venir",
+          "type": "conjugaison",
+          "verb": "venir",
+          "tense": "futur",
+          "compare": "conditionnel-present",
+          "consigne": "Qu’est-ce qui est pareil dans les deux colonnes ? Qu’est-ce qui change ?"
+        },
+        {
+          "id": "piege-rai",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*-rai* ou *-rais* ?",
+          "text": "Remplace *je* par *nous*. « Demain, nous viend**rons** » → futur → *je viendrai*. « nous viend**rions** si… » → conditionnel → *je viendrais*."
+        },
+        {
+          "id": "piege-i",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le *-i-* de *nous* et *vous* s’entend mal",
+          "text": "À l’imparfait et au subjonctif, il est là même après *i, y, ill, gn* : « hier, nous cri**ions** », « nous pay**ions** », « que vous gagn**iez** »."
+        },
+        {
+          "id": "ex-imp",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Autrefois, vous (prendre) {} le train de nuit.",
+          "expected": [["preniez"]],
+          "explanation": "nous **pren**ons → vous *pren-i-ez*."
+        },
+        {
+          "id": "ex-fut",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au futur.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Demain, elles (voir) {} la mer.",
+          "expected": [["verront"]],
+          "explanation": "Base du futur : *ver-*. *ver-r-ont*, deux *r*."
+        },
+        {
+          "id": "ex-subj",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il faut que je (venir) {} seul.",
+          "expected": [["vienne"]],
+          "explanation": "ils **vienn**ent → que je *vienne*."
+        },
+        {
+          "id": "ex-i-double",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’imparfait.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Petits, nous (étudier) {} dans la cuisine.",
+          "expected": [["étudiions"]],
+          "explanation": "Radical *étudi-* + *-ions* : deux *i*."
+        }
+      ]
+    },
+    {
+      "id": "present",
+      "title": "Le présent et l’impératif",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-present",
+          "type": "table",
+          "headers": ["Verbes", "Terminaisons", "Attention"],
+          "rows": [
+            [
+              "en *-er* (sauf *aller*)",
+              "*-e, -es, -e, -ons, -ez, -ent*",
+              "je cri**e**, tu jou**es**"
+            ],
+            [
+              "les autres",
+              "*-s, -s, -t (ou -d), -ons, -ez, -ent*",
+              "je fini**s**, il pren**d** ; mais *ouvrir, offrir, cueillir* font comme les verbes en *-er* : j’ouvr**e**"
+            ],
+            ["*pouvoir, vouloir, valoir*", "*-x, -x, -t*", "je peu**x**, tu veu**x**"],
+            [
+              "très irréguliers",
+              "à savoir",
+              "vous **êtes**, vous **dites**, vous **faites** ; ils **ont**, **sont**, **vont**, **font**"
+            ]
+          ]
+        },
+        {
+          "id": "piege-disez",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Vous disez*, *vous faisez* n’existent pas",
+          "text": "On dit **vous dites**, **vous faites**."
+        },
+        {
+          "id": "piege-imperatif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *s* à l’impératif des verbes en *-er*",
+          "text": "« Range ta chambre ! » « Va voir ! » Mais on ajoute un *s* devant *en* et *y* : « Va**s**-y ! » « Mange**s**-en ! »"
+        },
+        {
+          "id": "ex-pres-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au présent.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Vous (dire) {} toujours la vérité.",
+          "expected": [["dites"]],
+          "explanation": "*vous dites*, comme *vous faites* et *vous êtes*."
+        },
+        {
+          "id": "ex-imper",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue à l’impératif, deuxième personne du singulier.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(écouter) {} bien cette histoire.",
+          "expected": [["Écoute", "Ecoute"]],
+          "explanation": "Verbe en *-er* : pas de *s*."
+        }
+      ]
+    },
+    {
+      "id": "passe-simple",
+      "title": "Le passé simple",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-ps",
+          "type": "table",
+          "headers": ["Type", "Terminaisons", "Exemples"],
+          "rows": [
+            [
+              "en *a*",
+              "*-ai, -as, -a, -âmes, -âtes, -èrent*",
+              "il parl**a**, ils parl**èrent** (et *aller*)"
+            ],
+            [
+              "en *i*",
+              "*-is, -is, -it, -îmes, -îtes, -irent*",
+              "elle fin**it**, il pr**it**, ils v**irent** (*voir*)"
+            ],
+            [
+              "en *u*",
+              "*-us, -us, -ut, -ûmes, -ûtes, -urent*",
+              "il cour**ut**, elle v**oulut**, ils f**urent** (*être*)"
+            ],
+            [
+              "en *in*",
+              "*-ins, -ins, -int, -înmes, -întes, -inrent*",
+              "il v**int**, ils t**inrent**"
+            ]
+          ]
+        },
+        {
+          "id": "tip-troisieme",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Retiens la troisième personne",
+          "text": "Dans les récits, tu écris surtout *il/elle* et *ils/elles*. Apprends ces deux formes : le reste suit."
+        },
+        {
+          "id": "piege-ps",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *a* partout",
+          "text": "« il **prena** », « il **couru** », « ils **alla** » n’existent pas. On dit *il prit*, *il courut*, *ils allèrent*."
+        },
+        {
+          "id": "ex-ps-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Soudain, le rideau se (déchirer) {}.",
+          "expected": [["déchira"]],
+          "explanation": "Verbe en *-er* : passé simple en *a*."
+        },
+        {
+          "id": "ex-ps-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les deux sœurs (tenir) {} leur promesse.",
+          "expected": [["tinrent"]],
+          "explanation": "*tenir*, comme *venir* : *-inrent*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-ex-temps",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "À quel temps ?",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« nous savions » : {}. « nous saurions » : {}. « nous sachions » : {}. « nous saurons » : {}.",
+          "bank": ["imparfait", "conditionnel", "subjonctif", "futur"],
+          "expected": ["imparfait", "conditionnel", "subjonctif", "futur"],
+          "explanation": "*sav-* à l’imparfait, *sau-* au futur et au conditionnel, *sach-* au subjonctif."
+        },
+        {
+          "id": "ex-ex-cond",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au conditionnel présent.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "À ta place, je (faire) {} une pause.",
+          "expected": [["ferais"]],
+          "explanation": "Base *fe-* + *-rais*. *À ta place* : une hypothèse."
+        },
+        {
+          "id": "ex-ex-ps",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au passé simple.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ils (vouloir) {} fuir, mais le pont céda.",
+          "expected": [["voulurent"]],
+          "explanation": "*vouloir* : passé simple en *u*."
+        },
+        {
+          "id": "ex-ex-valoir",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Conjugue au subjonctif présent.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je ne crois pas que cela (valoir) {} la peine.",
+          "expected": [["vaille"]],
+          "explanation": "*valoir* : *que cela vaille*. La base change, il faut la connaitre."
+        },
+        {
+          "id": "ex-ex-recit",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets les deux verbes au passé simple.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il prend la lampe et descend.",
+          "expected": ["Il prit la lampe et descendit."],
+          "explanation": "Deux verbes en *i* : *prit*, *descendit*."
+        },
+        {
+          "id": "ex-ex-radical",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi peut-on former « que nous buvions » mais pas « que nous boivions » ?",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« boire » n’a pas de subjonctif.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« que nous buvions » est au passé simple.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Avec *nous* et *vous*, le subjonctif reprend la base de l’imparfait, *buv-*.",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux bases : *boiv-* (que je boive, qu’ils boivent) et *buv-* (que nous buvions, que vous buviez). Comme au présent : *ils boivent, nous buvons*."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris la même scène, une rencontre, en trois versions de trois phrases : au présent, au passé simple et à l’imparfait, au futur. Vérifie chaque verbe avec la machine à conjuguer.",
+          "competencies": ["c4.gra.conjugaison.systematiser-temps-simples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Elle **pousse** la porte. Un vieil homme **lit**. Il **lève** les yeux. / Elle **poussa** la porte. Un vieil homme **lisait**. Il **leva** les yeux. / Elle **poussera** la porte. Un vieil homme **lira**. Il **lèvera** les yeux."
+        }
+      ]
+    }
+  ]
+}
