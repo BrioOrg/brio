@@ -3,6 +3,7 @@ package fr.brio.contenu.infrastructure;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import fr.brio.contenu.api.TextBlock;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -125,5 +126,38 @@ class ChapitreContentApiImplTest {
                 { "id": "c", "type": "calculatrice", "expressions": ["y = x^2"] }
                 """);
         assertThat(ChapitreContentApiImpl.calculatriceText(block)).isEqualTo("y = x^2");
+    }
+
+    @Test
+    void shouldTellTheTutorWhatAFrenchToolIsOpenedOn() throws Exception {
+        var machine = objectMapper.readTree(
+                """
+                { "id": "m", "type": "conjugaison", "verb": "venir", "tense": "futur",
+                  "compare": "conditionnel-present", "consigne": "Compare les **radicaux**." }
+                """);
+        assertThat(ChapitreContentApiImpl.frenchToolText(machine))
+                .isEqualTo("Machine à conjuguer : venir, futur et conditionnel present\nCompare les **radicaux**.");
+        var workshop = objectMapper.readTree(
+                """
+                { "id": "a", "type": "atelier-phrases", "sentence": "potier-four" }
+                """);
+        assertThat(ChapitreContentApiImpl.frenchToolText(workshop)).startsWith("Atelier de phrases : ");
+    }
+
+    @Test
+    void shouldPutTheFrenchToolsOfAChapterInTheDocumentTheTutorReads() {
+        var api = new ChapitreContentApiImpl(null, null, null, objectMapper);
+        var document = api.parseDocument(
+                """
+                { "id": "c", "sections": [ { "id": "s", "blocks": [
+                  { "id": "m", "type": "conjugaison", "verb": "venir", "tense": "imparfait" },
+                  { "id": "a", "type": "atelier-phrases", "sentence": "potier-four", "consigne": "Teste." },
+                  { "id": "p", "type": "prose", "text": "Un texte." } ] } ] }
+                """, "test");
+        assertThat(document.sections().getFirst().blocks()).containsExactly(
+                new TextBlock("m", "conjugaison", "Machine à conjuguer : venir, imparfait"),
+                new TextBlock("a", "atelier-phrases",
+                        "Atelier de phrases : supprimer, déplacer, remplacer et nommer les groupes d'une phrase\nTeste."),
+                new TextBlock("p", "prose", "Un texte."));
     }
 }

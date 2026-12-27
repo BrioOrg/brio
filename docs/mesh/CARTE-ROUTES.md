@@ -17,16 +17,18 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | Lire un cours publié par mon prof (sans devoir) | eleve | 🔥 | 2 | 2 | 2 | `/` → `/ma-classe` → `/cours/[coursId]` |
 | Ouvrir le cours de mon devoir | eleve | 🔥 | 1 | 1 | 1 | `/` → `/cours/[coursId]` |
 | Ouvrir le chapitre de mon devoir | eleve | 🔥 | 1 | 1 | 1 | `/` → `/[niveau]/[matiere]/[slug]` |
-| Écrire dans le salon de ma classe | eleve | 🔥 | 2 | 2 | 2 | `/` → `/ma-classe` → `/ma-classe/salon` |
+| Écrire dans le salon de ma classe | eleve | 🔥 | 1 | 2 | 1 | `/` → `/ma-classe` |
 | Lire les questions de la Communauté | eleve |  | 1 | 1 | 1 | `/` → `/communaute` |
 | Poser une question à la Communauté | eleve |  | 2 | 2 | 2 | `/` → `/communaute` → `/communaute/nouvelle` |
-| S'entraîner sur une annale | eleve |  | 1 | 1 | 1 | `/` → `/annales` |
+| S'entraîner sur une annale | eleve |  | 1 | 2 | 2 | `/` → `/annales` |
 | Voir mon profil | eleve |  | 1 | 1 | 1 | `/` → `/profil` |
 | Ouvrir mes paramètres | eleve |  | 1 | 1 | 1 | `/` → `/parametres` |
 | Ouvrir la calculatrice graphique | eleve |  | 1 | 2 | 2 | `/` → `/explorer/calculatrice` |
 | Ouvrir le simulateur de probabilités | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/probabilites` |
+| Ouvrir l'atelier de phrases | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/phrases` |
+| Ouvrir la machine à conjuguer | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/conjugaison` |
 | Rejoindre une classe avec un code | eleve |  | 2 | 2 | 2 | `/` → `/ma-classe` → `/rejoindre` |
-| Créer un devoir | enseignant | 🔥 | 2 | 2 | 2 | `/prof` → `/prof/devoirs` → `/prof/devoirs/nouveau` |
+| Créer un devoir | enseignant | 🔥 | 1 | 2 | 2 | `/prof` → `/prof/devoirs/nouveau` |
 | Suivre et corriger un devoir | enseignant | 🔥 | 2 | 2 | 2 | `/prof` → `/prof/devoirs` → `/prof/devoirs/[id]` |
 | Voir mes classes | enseignant | 🔥 | 1 | 1 | 1 | `/prof` → `/prof/classes` |
 | Traiter un signalement | enseignant |  | 1 | 1 | 1 | `/prof` → `/prof/signalements` |
@@ -37,6 +39,8 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | Créer un compte élève | visiteur | 🔥 | 1 | 1 | 1 | `/commencer` → `/inscription` |
 | Rejoindre une classe avec un code | visiteur | 🔥 | 1 | 1 | 1 | `/commencer` → `/rejoindre` |
 | Créer un compte enseignant | visiteur |  | 1 | 1 | 1 | `/commencer` → `/inscription/enseignant` |
+| Choisir la matière pour s'entraîner | eleve |  | 1 | 1 | 1 | `/` → `/entrainement` |
+| Choisir la matière des exercices de ma classe | eleve |  | 2 | 2 | 2 | `/` → `/ma-classe` → `/ma-classe/exercices` |
 
 ## Profondeur de chaque route — entrée « eleve » (`/`)
 
@@ -49,6 +53,8 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 1 | `/communaute` |
 | 1 | `/cours/[coursId]` |
 | 1 | `/devoirs` |
+| 1 | `/entrainement` |
+| 1 | `/exercices-rediges/[id]` |
 | 1 | `/explorer` |
 | 1 | `/explorer/calculatrice` |
 | 1 | `/ma-classe` |
@@ -57,11 +63,15 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 2 | `/[niveau]` |
 | 2 | `/communaute/[questionId]` |
 | 2 | `/communaute/nouvelle` |
-| 2 | `/exercices-rediges/[id]` |
+| 2 | `/entrainement/[niveau]/[matiere]` |
+| 2 | `/entrainement/[niveau]/[matiere]/[slug]` |
+| 2 | `/explorer/conjugaison` |
+| 2 | `/explorer/phrases` |
 | 2 | `/explorer/probabilites` |
 | 2 | `/ma-classe/cours` |
-| 2 | `/ma-classe/salon` |
+| 2 | `/ma-classe/exercices` |
 | 2 | `/rejoindre` |
+| 3 | `/entrainement/[niveau]/[matiere]/[slug]/serie` |
 
 ## Profondeur de chaque route — entrée « enseignant » (`/prof`)
 
@@ -72,12 +82,13 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 1 | `/prof/classes` |
 | 1 | `/prof/cours/[coursId]` |
 | 1 | `/prof/devoirs` |
+| 1 | `/prof/devoirs/nouveau` |
 | 1 | `/prof/exercices-rediges` |
+| 1 | `/prof/profil` |
 | 1 | `/prof/signalements` |
 | 1 | `/prof/signalements-salon` |
 | 2 | `/prof/classes/[id]` |
 | 2 | `/prof/devoirs/[id]` |
-| 2 | `/prof/devoirs/nouveau` |
 
 ## Profondeur de chaque route — entrée « admin » (`/explorer`)
 
@@ -86,6 +97,8 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 0 | `/explorer` |
 | 1 | `/admin/communaute` |
 | 1 | `/explorer/calculatrice` |
+| 1 | `/explorer/conjugaison` |
+| 1 | `/explorer/phrases` |
 | 1 | `/explorer/probabilites` |
 
 ## Profondeur de chaque route — entrée « visiteur » (`/commencer`)
@@ -101,7 +114,7 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 
 ## Impasses connues
 
-Routes qu'aucune entrée n'atteint par un lien : `/changer-mot-de-passe`, `/consentement/[token]`, `/consentement/revocation/[token]`, `/consentement/succes`, `/design`. Déclarées « hors navigation » dans `tasks.json` (`attendus.horsNavigation`) quand elles sont atteintes autrement (lien de courriel, page de développement).
+Routes qu'aucune entrée n'atteint par un lien : `/explorer/exercices`, `/ma-classe/salon`, `/changer-mot-de-passe`, `/consentement/[token]`, `/consentement/revocation/[token]`, `/consentement/succes`, `/design`. Déclarées « hors navigation » dans `tasks.json` (`attendus.horsNavigation`) quand elles sont atteintes autrement (lien de courriel, page de développement).
 
 Aucun lien mort.
 

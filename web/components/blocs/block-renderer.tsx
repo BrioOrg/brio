@@ -1,5 +1,9 @@
 import { Fragment, type ReactNode } from 'react'
 import {
+  checkConjugation,
+  checkWorkshop,
+  type ConjugationSpec,
+  type WorkshopSpec,
   type FigureSpec,
   type ChartSpec,
   type CalculSpec,
@@ -15,6 +19,8 @@ import {
 import { ExerciceWidget, PaperExercise, type CourseSection } from '@/components/exercice-widget'
 import { CalculRenderer } from '@/components/calcul-renderer'
 import { CalculatriceBloc } from '@/components/calculatrice/calculatrice-bloc'
+import { ConjugationMachine } from '@/components/outils-francais/conjugation-machine'
+import { SentenceWorkshop } from '@/components/outils-francais/sentence-workshop'
 import { ProbabilitySimulator } from '@/components/probabilites/probability-simulator'
 import { ChartRenderer } from '@/components/chart-renderer'
 import { FigureRenderer } from '@/components/figure-renderer'
@@ -191,16 +197,36 @@ export function BlockRenderer({
       if (!result.success) return null
       const { consigne, experiment } = result.data
       return (
-        <div id={block.id} className="my-1 flex flex-col gap-3">
-          {consigne?.trim() && (
-            <p className="font-prose text-base leading-relaxed text-ink">
-              <RichTextRenderer text={consigne} />
-            </p>
-          )}
-          <div className="print:hidden">
-            <ProbabilitySimulator initialExperiment={experiment} />
-          </div>
-        </div>
+        <Outil id={block.id} consigne={consigne}>
+          <ProbabilitySimulator initialExperiment={experiment} />
+        </Outil>
+      )
+    }
+
+    case 'conjugaison': {
+      // A block written before a verb left the list, or by hand, shows nothing rather than a guess.
+      if (checkConjugation(block).length > 0) return null
+      const { verb, tense, compare, consigne } = block as unknown as ConjugationSpec
+      return (
+        <Outil id={block.id} consigne={consigne}>
+          <ConjugationMachine
+            key={`${verb}-${tense}-${compare}`}
+            initialVerb={verb}
+            initialTense={tense}
+            initialCompare={compare}
+            presentation="course"
+          />
+        </Outil>
+      )
+    }
+
+    case 'atelier-phrases': {
+      if (checkWorkshop(block).length > 0) return null
+      const { sentence, consigne } = block as unknown as WorkshopSpec
+      return (
+        <Outil id={block.id} consigne={consigne}>
+          <SentenceWorkshop key={sentence} initialSentence={sentence} presentation="course" />
+        </Outil>
       )
     }
 
@@ -507,6 +533,20 @@ function ExerciseBlock({
           </p>
         </details>
       )}
+    </div>
+  )
+}
+
+/** A tool in a course: the teacher's instruction above it. The tool itself is not printed. */
+function Outil({ id, consigne, children }: { id: string; consigne?: string; children: ReactNode }) {
+  return (
+    <div id={id} className="my-1 flex flex-col gap-3">
+      {consigne?.trim() && (
+        <p className="font-prose text-base leading-relaxed text-ink">
+          <RichTextRenderer text={consigne} />
+        </p>
+      )}
+      <div className="print:hidden">{children}</div>
     </div>
   )
 }

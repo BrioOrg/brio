@@ -422,3 +422,55 @@ export {
 // Typed answers: blanks and rewritten sentences (ADR 0062)
 export type { TypedIssue } from './typed'
 export { checkRewrite, checkTypedBlank, typedWords } from './typed'
+// French tools: the conjugation machine and the sentence workshop (ADR 0066)
+export type { Verb } from './conjugaison/verbs'
+export { findVerb, foldVerb, suggestVerbs, VERBS } from './conjugaison/verbs'
+export type { Mood, Person, Piece, PieceKind, TenseId, VerbForm } from './conjugaison/conjugate'
+export {
+  conjugate,
+  conjugateTense,
+  hasTense,
+  personsOf,
+  PERSONS,
+  radicalsIn,
+  TENSE_IDS,
+  TENSES,
+} from './conjugaison/conjugate'
+export { compareForms, radicalsNote, recipe, verbNotes } from './conjugaison/explain'
+export type { Challenge, HiddenPart } from './conjugaison/challenge'
+export { checkChallenge, hide, hideable, makeChallenge } from './conjugaison/challenge'
+export type { ConjugationIssue, ConjugationSpec } from './conjugaison/spec'
+export { checkConjugation, isTense } from './conjugaison/spec'
+export type {
+  Bench,
+  FrameResult,
+  Place,
+  Removal,
+  Transform,
+  Verdict,
+  WorkshopGroup,
+  WorkshopRole,
+  WorkshopSentence,
+} from './atelier/workshop'
+export {
+  changedWords,
+  frameGroup,
+  judge,
+  moveTile,
+  namingHint,
+  observeMove,
+  plainText,
+  removeTile,
+  replaceTile,
+  restoreTile,
+  startBench,
+  tileText,
+  transformSentence,
+  TRANSFORMS,
+  visibleTiles,
+  WORKSHOP_ROLES,
+  writeSentence,
+} from './atelier/workshop'
+export { findSentence, WORKSHOP_SENTENCES } from './atelier/sentences'
+export type { WorkshopIssue, WorkshopSpec } from './atelier/spec'
+export { checkWorkshop } from './atelier/spec'

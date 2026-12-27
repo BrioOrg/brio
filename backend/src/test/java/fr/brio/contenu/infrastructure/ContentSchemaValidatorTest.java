@@ -672,6 +672,26 @@ class ContentSchemaValidatorTest {
     }
 
     @Test
+    void shouldAcceptTheFrenchToolsAndRejectAnUnknownTenseOrAMissingField() {
+        for (String block : List.of(
+                "{\"id\":\"m\",\"type\":\"conjugaison\",\"verb\":\"venir\",\"tense\":\"futur\"}",
+                """
+                { "id": "m", "type": "conjugaison", "verb": "être", "tense": "futur",
+                  "compare": "conditionnel-present", "consigne": "Compare les **radicaux**." }
+                """,
+                "{\"id\":\"a\",\"type\":\"atelier-phrases\",\"sentence\":\"potier-four\"}")) {
+            assertThatCode(() -> validator.validate(chapterWith(block))).doesNotThrowAnyException();
+        }
+        for (String block : List.of(
+                "{\"id\":\"m\",\"type\":\"conjugaison\",\"verb\":\"venir\",\"tense\":\"passe\"}",
+                "{\"id\":\"m\",\"type\":\"conjugaison\",\"tense\":\"futur\"}",
+                "{\"id\":\"a\",\"type\":\"atelier-phrases\"}")) {
+            assertThatThrownBy(() -> validator.validate(chapterWith(block)))
+                    .isInstanceOf(InvalidContentException.class);
+        }
+    }
+
+    @Test
     void shouldAcceptATreeOfPossiblesAndAWeightedTree() {
         String possibles =
                 """

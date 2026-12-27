@@ -560,6 +560,35 @@ enrichi. Les résultats restent dans le simulateur ouvert par l’élève.
   "consigne": "Compare les fréquences après **100**, puis **1 000** tirages." }
 ```
 
+### Machine à conjuguer
+
+Le bloc `conjugaison` ouvre la machine à conjuguer (ADR 0066) sur un verbe et un temps : la forme
+apparait en morceaux (radical, marque de temps, marque de personne). `compare` place un second
+temps à côté. Le verbe s'écrit à l'infinitif et doit être connu de la machine
+(`packages/content/src/conjugaison/verbs.ts`) ; les verbes pronominaux ne le sont pas.
+
+```json
+{ "id": "futur-ou-conditionnel", "type": "conjugaison", "verb": "venir", "tense": "futur",
+  "compare": "conditionnel-present",
+  "consigne": "Qu'est-ce qui est pareil dans les deux colonnes ? Qu'est-ce qui change ?" }
+```
+
+`tense` et `compare` : `present`, `imparfait`, `passe-simple`, `futur`, `passe-compose`,
+`plus-que-parfait`, `passe-anterieur`, `futur-anterieur`, `conditionnel-present`,
+`conditionnel-passe`, `subjonctif-present`, `subjonctif-passe`, `imperatif-present`.
+
+### Atelier de phrases
+
+Le bloc `atelier-phrases` ouvre l'atelier (ADR 0066) sur une phrase de sa banque : l'élève supprime,
+déplace, remplace et encadre les groupes, puis les nomme. `sentence` est la clé d'une phrase de
+`packages/content/src/atelier/sentences.ts`. Pour en ajouter une, suis la recette en tête de ce
+fichier et relis chaque résultat à voix haute.
+
+```json
+{ "id": "tester-les-groupes", "type": "atelier-phrases", "sentence": "potier-four",
+  "consigne": "Quel groupe peut se supprimer **et** se déplacer ?" }
+```
+
 ### Solides à faire tourner
 
 Un solide que l'élève fait tourner (glisser, flèches du clavier) est un bloc `solid`, pas une

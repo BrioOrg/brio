@@ -118,6 +118,19 @@ export default async function ExplorerPage() {
             </Resource>
           </li>
         </ul>
+        <h3 className="bip-label mt-5 mb-2">Français</h3>
+        <ul aria-label="Français" className="grid grid-cols-2 gap-3 sm:gap-6">
+          <li className="col-span-2 sm:col-span-1">
+            <Resource href="/explorer/phrases" icon="puzzle-piece" title="Atelier de phrases">
+              Déplace, supprime et remplace les groupes d’une phrase pour trouver leur fonction.
+            </Resource>
+          </li>
+          <li className="col-span-2 sm:col-span-1">
+            <Resource href="/explorer/conjugaison" icon="gear-six" title="Machine à conjuguer">
+              Choisis un verbe et un temps, et regarde comment la forme se construit.
+            </Resource>
+          </li>
+        </ul>
       </section>
     </main>
   )
