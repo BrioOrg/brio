@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "id": "se-raconter",
+  "title": "Se raconter, se représenter",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 61,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Dire « je »",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une autobiographie, un essai, un roman autobiographique, un autoportrait ;",
+            "distinguer celui qui raconte et l’enfant qu’il a été ;",
+            "comprendre pourquoi on se raconte, et comment on compose son portrait."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Un selfie, un journal intime, un carnet de voyage : tu te racontes, toi aussi. Les écrivains le font depuis longtemps. Mais que cherchent-ils ? À plaire, à se souvenir, à se comprendre ?"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je m’appelle Zélie, j’ai cent douze ans et je vis sur la Lune. » Un roman commence ainsi. Qui est « je » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un personnage inventé, qui raconte",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’autrice du roman",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la lectrice",
+              "correct": false
+            }
+          ],
+          "explanation": "Dire « je » ne suffit pas pour raconter sa propre vie : ici, « je » est un **personnage**."
+        }
+      ]
+    },
+    {
+      "id": "mode-d-emploi",
+      "title": "Un mode d’emploi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-montaigne",
+          "type": "prose",
+          "text": "Vers 1580, Michel de Montaigne publie un livre étonnant : il y parle de tout, à partir de lui-même. Il l’appelle *Essais*. Voici comment il prévient son lecteur."
+        },
+        {
+          "id": "texte-montaigne",
+          "type": "extract",
+          "layout": "prose",
+          "title": "L’auteur au lecteur",
+          "author": "Michel de Montaigne",
+          "work": "Essais",
+          "date": "1580",
+          "edition": "Traduction en français moderne du général Michaud, projet Gutenberg. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "Ce livre, lecteur, est un livre de bonne foi. […]"
+            },
+            {
+              "text": "Je le destine particulièrement à mes parents et à mes amis, afin que lorsque je ne serai plus, ce qui ne peut tarder, ils y retrouvent quelques traces de mon caractère et de mes idées et, par là, conservent encore plus entière et plus vive la connaissance qu’ils ont de moi. Si je m’étais proposé de rechercher la faveur du public, je me serais mieux attifé et me présenterais sous une forme étudiée pour produire meilleur effet ; je tiens, au contraire, à ce qu’on m’y voie en toute simplicité, tel que je suis d’habitude, au naturel, sans que mon maintien soit composé ou que j’use d’artifice, car c’est moi que je dépeins. Mes défauts s’y montreront au vif et l’on m’y verra dans toute mon ingénuité, tant au physique qu’au moral, autant du moins que les convenances le permettent. […]"
+            },
+            {
+              "text": "Ainsi, lecteur, c’est moi-même qui fais l’objet de mon livre ; peut-être n’est-ce pas là une raison suffisante pour que tu emploies tes loisirs à un sujet aussi peu sérieux et de si minime importance."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "de bonne foi",
+              "definition": "sincère, qui ne cherche pas à tromper"
+            },
+            {
+              "term": "attifé",
+              "definition": "habillé et arrangé avec soin"
+            },
+            {
+              "term": "maintien",
+              "definition": "façon de se tenir"
+            },
+            {
+              "term": "artifice",
+              "definition": "ruse pour paraitre mieux"
+            },
+            {
+              "term": "ingénuité",
+              "definition": "ici, sincérité, naturel"
+            },
+            {
+              "term": "convenances",
+              "definition": "règles de la politesse et de la pudeur"
+            }
+          ]
+        },
+        {
+          "id": "ex-pour-qui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour qui Montaigne dit-il avoir écrit son livre ?",
+          "competencies": ["c4.lec.comprendre.verifier-comprehension"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour devenir célèbre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour le roi",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour ses parents et ses amis",
+              "correct": true
+            }
+          ],
+          "explanation": "« Je le destine particulièrement à mes parents et à mes amis ». Il dit justement **ne pas** rechercher « la faveur du public ».",
+          "about": {
+            "extract": "texte-montaigne",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-matiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« c’est moi-même qui fais l’objet de mon livre » : que veut dire Montaigne ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a fabriqué le livre de ses mains.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le sujet du livre, c’est lui.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il se prend pour un objet.",
+              "correct": false
+            }
+          ],
+          "explanation": "« L’objet » d’un livre est ce dont il parle, son **sujet**. Montaigne se dépeint lui-même.",
+          "about": {
+            "extract": "texte-montaigne",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-promesse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle promesse fait-il au lecteur ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ne raconter que ses exploits",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "se montrer tel qu’il est, avec ses défauts",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "cacher ce qui pourrait déplaire",
+              "correct": false
+            }
+          ],
+          "explanation": "« Mes défauts s’y montreront au vif ». Une seule limite : « les convenances ».",
+          "about": {
+            "extract": "texte-montaigne",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "def-pacte",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La promesse de sincérité",
+          "text": "Celui qui se raconte promet souvent de dire **vrai**. Le lecteur accepte de le croire. Cette promesse sépare l’autobiographie du roman."
+        }
+      ]
+    },
+    {
+      "id": "enfance-dure",
+      "title": "Une enfance difficile",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-valles",
+          "type": "prose",
+          "text": "1879. Jules Vallès publie *L’Enfant*. Son personnage s’appelle Jacques Vingtras. Mais il a les mêmes initiales que lui, et presque la même enfance. C’est un **roman autobiographique**."
+        },
+        {
+          "id": "texte-valles",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le chariot",
+          "author": "Jules Vallès",
+          "work": "L’Enfant, chapitre 1",
+          "date": "1879",
+          "edition": "Texte du projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Mon père a un couteau à la main et taille un morceau de sapin ; les copeaux tombent jaunes et soyeux comme des brins de rubans. Il me fait un chariot avec des languettes de bois frais. Les roues sont déjà taillées ; ce sont des ronds de pommes de terre avec leur cercle de peau brune qui imite le fer… Le chariot va être fini ; j’attends tout ému et les yeux grands ouverts, quand mon père pousse un cri et lève sa main pleine de sang. Il s’est enfoncé le couteau dans le doigt. Je deviens tout pâle et je m’avance vers lui ; un coup violent m’arrête ; c’est ma mère qui me l’a donné, l’écume aux lèvres, les poings crispés."
+            },
+            {
+              "text": "« C’est ta faute si ton père s’est fait mal ! »"
+            },
+            {
+              "text": "Et elle me chasse sur l’escalier noir, en me cognant encore le front contre la porte."
+            },
+            {
+              "text": "Je crie, je demande grâce, et j’appelle mon père : je vois, avec ma terreur d’enfant, sa main qui pend toute hachée ; c’est moi qui en suis cause ! […]"
+            },
+            {
+              "text": "Je puis avoir cinq ans et me crois un parricide."
+            },
+            {
+              "text": "Ce n’est pas ma faute, pourtant !"
+            },
+            {
+              "text": "Est-ce que j’ai forcé mon père à faire ce chariot ? Est-ce que je n’aurais pas mieux aimé saigner, moi, et qu’il n’eût point mal ?"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "languettes",
+              "definition": "petites bandes fines"
+            },
+            {
+              "term": "soyeux",
+              "definition": "doux et brillants comme la soie"
+            },
+            {
+              "term": "l’écume aux lèvres",
+              "definition": "avec une grande colère"
+            },
+            {
+              "term": "parricide",
+              "definition": "personne qui a tué son père ou sa mère"
+            }
+          ]
+        },
+        {
+          "id": "note-119",
+          "type": "callout",
+          "variant": "note",
+          "title": "Si cela t’arrive",
+          "text": "Aujourd’hui, en France, la loi interdit de frapper un enfant. Si toi ou quelqu’un que tu connais est en danger, tu peux appeler le **119**, à toute heure. L’appel est gratuit et confidentiel."
+        },
+        {
+          "id": "ex-accident",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le père saigne-t-il ?",
+          "competencies": ["c4.lec.comprendre.verifier-comprehension"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il s’est coupé en fabriquant un jouet.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’enfant l’a blessé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La mère l’a frappé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il « taille un morceau de sapin » pour faire un chariot, et s’enfonce le couteau dans le doigt. L’enfant attendait, c’est tout.",
+          "about": {
+            "extract": "texte-valles",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-present",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le narrateur raconte-t-il au **présent** (« je crie », « je demande grâce ») ?",
+          "competencies": ["c4.lec.oeuvre.reconnaitre-esthetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "parce que la scène se passe le jour où il écrit",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "parce que l’action se répète chaque année",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour nous faire revivre la scène avec l’enfant",
+              "correct": true
+            }
+          ],
+          "explanation": "La scène est ancienne. Le présent de narration l’amène sous nos yeux, comme si l’enfant la vivait.",
+          "about": {
+            "extract": "texte-valles",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-deux-je",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je puis avoir cinq ans et me crois un parricide. » Pourquoi ce mot frappe-t-il ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le père est mort de sa blessure.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’enfant voulait tuer son père.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "C’est un mot d’adulte, posé sur la terreur d’un petit enfant.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’adulte qui écrit prête son mot à l’enfant : on entend **deux voix**. Le père, lui, n’est blessé qu’au doigt.",
+          "about": {
+            "extract": "texte-valles",
+            "from": 5,
+            "to": 5
+          }
+        },
+        {
+          "id": "def-deux-je",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux « je » en un",
+          "text": "Dans un récit de soi, « je » désigne à la fois **l’adulte qui écrit** (le narrateur) et **l’enfant qui vit la scène** (le personnage). Entre les deux, il y a le temps, et le jugement."
+        },
+        {
+          "id": "piege-auteur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Je » n’est pas toujours l’auteur",
+          "text": "Dans *L’Enfant*, « je » est Jacques Vingtras, un personnage. Vallès s’inspire de sa vie, mais il écrit un roman : il peut inventer. Regarde toujours le **nom** du personnage et celui de l’auteur."
+        }
+      ]
+    },
+    {
+      "id": "paradis-perdu",
+      "title": "Une enfance regrettée",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-colette",
+          "type": "prose",
+          "text": "1922. Colette a près de cinquante ans. Elle se souvient de la maison de son enfance, et de sa mère qui appelait ses quatre enfants, cachés partout."
+        },
+        {
+          "id": "texte-colette",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Où sont les enfants ?",
+          "author": "Colette",
+          "work": "La Maison de Claudine",
+          "date": "1922",
+          "edition": "Texte du projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Au cri traditionnel s’ajoutait, sur le même ton d’urgence et de supplication, le rappel de l’heure : « Quatre heures ! ils ne sont pas venus goûter ! Où sont les enfants ?… » — « Six heures et demie ! Rentreront-ils dîner ? Où sont les enfants ?… » La jolie voix, et comme je pleurerais de plaisir à l’entendre… Notre seul péché, notre méfait unique était le silence, et une sorte d’évanouissement miraculeux. […]"
+            },
+            {
+              "text": "— Demain, je vous enferme ! Tous, vous entendez, tous ! […]"
+            },
+            {
+              "text": "— Où sont les enfants ?"
+            },
+            {
+              "text": "Deux reposent. Les autres, jour par jour, vieillissent. S’il est un lieu où l’on attend après la vie, celle qui nous attendit tremble encore, à cause des deux vivants."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "méfait",
+              "definition": "mauvaise action"
+            },
+            {
+              "term": "évanouissement",
+              "definition": "ici, disparition"
+            },
+            {
+              "term": "reposent",
+              "definition": "ici, sont morts"
+            }
+          ]
+        },
+        {
+          "id": "ex-plaisir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« comme je pleurerais de plaisir à l’entendre… » Que comprend-on ?",
+          "competencies": ["c4.lec.comprendre.verifier-comprehension"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La mère crie trop fort.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La mère est morte : cette voix ne reviendra pas.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La fille est punie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le conditionnel « pleurerais » dit un souhait impossible. « celle qui nous attendit » est au passé.",
+          "about": {
+            "extract": "texte-colette",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-repetition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La question « Où sont les enfants ? » revient à la fin. Son sens a-t-il changé ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : elle ne parle plus d’un jeu, mais de la mort et de la vieillesse.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Non : les enfants sont encore cachés dans le jardin.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Oui : la mère a retrouvé ses enfants.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Deux reposent. Les autres […] vieillissent. » La même phrase, reprise à la fin, fait sentir le temps passé.",
+          "about": {
+            "extract": "texte-colette",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-valles-colette",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’ont en commun ces textes de Vallès et de Colette ?",
+          "competencies": ["c4.cul.soi.decouvrir-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous deux dénoncent une mère violente.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un adulte y fait revivre un souvenir d’enfance.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Tous deux racontent une enfance entièrement inventée.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’un dit la violence, l’autre la tendresse : le même geste, deux regards. Chacun part de sa propre vie."
+        }
+      ]
+    },
+    {
+      "id": "peindre",
+      "title": "Se peindre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "image-van-gogh",
+          "type": "image",
+          "asset": "images/se-raconter/autoportrait-van-gogh.webp",
+          "alt": "Peinture. Le visage et les épaules d’un homme, tourné de trois quarts vers la gauche. Barbe et cheveux roux, yeux verts qui regardent vers nous, sourcils froncés. Il porte une veste brune et une chemise claire. Tout est fait de petites touches de couleur séparées. Autour de lui, un fond bleu et vert semé de points orange et rouges.",
+          "caption": "*Autoportrait*",
+          "credit": "Vincent van Gogh, 1887. The Art Institute of Chicago. Domaine public (CC0).",
+          "width": 1000,
+          "height": 1275
+        },
+        {
+          "id": "def-autoportrait",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’autoportrait",
+          "text": "L’artiste est à la fois **le peintre et le modèle**. Il choisit tout : la pose, le regard, les couleurs, ce qu’il montre et ce qu’il laisse dans l’ombre. Un autoportrait est **composé**, comme un récit de soi."
+        },
+        {
+          "id": "ex-regard",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans ce tableau, qu’est-ce qui attire surtout notre attention sur la personne ?",
+          "competencies": ["c4.cul.soi.decouvrir-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les bijoux et les médailles",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la pièce et les meubles autour de lui",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le visage éclairé et le regard tourné vers nous",
+              "correct": true
+            }
+          ],
+          "explanation": "Ni objet ni décor : le fond est fait de touches de couleur. Il reste un visage qui nous regarde.",
+          "about": {
+            "image": "image-van-gogh"
+          }
+        },
+        {
+          "id": "ex-fond",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le fond n’est pas un vrai lieu : ce sont des touches bleues, vertes et orange. Quel effet cela produit-il ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le tableau montre une manière de voir, pas seulement une ressemblance.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "On reconnait la ville où il habite.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le tableau ressemble à une photographie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Se représenter, c’est aussi montrer son **style**. Une photographie n’aurait pas ces touches séparées.",
+          "about": {
+            "image": "image-van-gogh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "retenir",
+      "title": "L’essentiel",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "table-formes",
+          "type": "table",
+          "headers": ["Forme", "Ce qui la définit", "Exemple"],
+          "rows": [
+            [
+              "**Autobiographie**",
+              "L’auteur raconte sa propre vie, en son nom, et promet la vérité.",
+              "Rousseau, *Les Confessions*"
+            ],
+            [
+              "**Roman autobiographique**",
+              "L’auteur s’inspire de sa vie, mais le personnage porte un autre nom.",
+              "Vallès, *L’Enfant*"
+            ],
+            [
+              "**Mémoires**",
+              "L’auteur raconte sa vie mêlée à la grande Histoire.",
+              "Chateaubriand, *Mémoires d’outre-tombe*"
+            ],
+            [
+              "**Journal intime**",
+              "L’auteur écrit au jour le jour, sans connaitre la suite.",
+              "un carnet daté"
+            ],
+            [
+              "**Essai**",
+              "L’auteur réfléchit librement, à partir de son expérience.",
+              "Montaigne, *Essais*"
+            ]
+          ]
+        },
+        {
+          "id": "tip-questions",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois questions à poser",
+          "text": "**Qui** dit « je » ? **Quand** écrit-il : sur le moment, ou longtemps après ? **Pourquoi** : se souvenir, se justifier, se comprendre, témoigner ?"
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 33,
+      "blocks": [
+        {
+          "id": "ex-journal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mardi 4 mars. Encore la pluie. Demain, l’opération : j’ai peur, je ne sais pas ce qui va se passer. » Quelle forme reconnais-tu ?",
+          "competencies": ["c4.cul.soi.decouvrir-formes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un journal intime",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "des mémoires",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un essai",
+              "correct": false
+            }
+          ],
+          "explanation": "Une date, le moment présent, une suite **inconnue** : on écrit au jour le jour. Des mémoires seraient écrits longtemps après."
+        },
+        {
+          "id": "ex-memoires",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ministre raconte sa vie et les évènements politiques qu’elle a connus. Que publie-t-elle ?",
+          "competencies": ["c4.cul.soi.decouvrir-formes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un journal intime",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un roman autobiographique",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des mémoires",
+              "correct": true
+            }
+          ],
+          "explanation": "Sa vie se mêle à l’Histoire. Elle ne change pas son nom, et elle écrit après coup."
+        },
+        {
+          "id": "ex-noms",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un roman raconte l’enfance de Pierre Nozière. L’auteur, Anatole France, s’inspire de la sienne. Quel est le genre ?",
+          "competencies": ["c4.lec.oeuvre.reconnaitre-esthetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une autobiographie",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un roman autobiographique",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "des mémoires",
+              "correct": false
+            }
+          ],
+          "explanation": "Le personnage et l’auteur ne portent pas le même nom : l’auteur garde le droit d’inventer."
+        },
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le bassin",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "J’avais sept ans et je ne savais pas nager. Mon frère m’a crié : « Saute ! » J’ai sauté."
+            },
+            {
+              "text": "Aujourd’hui, j’entends l’eau se refermer. Je croyais être courageuse. En vérité, j’avais surtout peur qu’on rie de moi."
+            }
+          ]
+        },
+        {
+          "id": "ex-adulte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase vient de l’adulte qui juge l’enfant qu’elle était ?",
+          "competencies": ["c4.lec.oeuvre.reconnaitre-esthetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Mon frère m’a crié : “Saute !” »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« En vérité, j’avais surtout peur qu’on rie de moi. »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« J’ai sauté. »",
+              "correct": false
+            }
+          ],
+          "explanation": "« En vérité » corrige ce que l’enfant croyait. Les deux autres phrases racontent la scène.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-raison",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la narratrice raconte-t-elle ce souvenir ?",
+          "competencies": ["c4.cul.soi.comprendre-entreprise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour comprendre pourquoi elle a sauté",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour apprendre à nager au lecteur",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour accuser son frère",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle passe de « je croyais » à « en vérité » : se raconter lui sert à voir clair en elle.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-mots-present",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’adverbe de temps et le verbe conjugué qui renvoient au moment où elle écrit.",
+          "competencies": ["c4.lec.oeuvre.reconnaitre-esthetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Aujourd’hui, j’entends l’eau se refermer.",
+          "expected": [0, 2],
+          "explanation": "« Aujourd’hui » et le présent « entends » : c’est l’adulte qui parle."
+        },
+        {
+          "id": "ex-vrai",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mes défauts s’y montreront au vif et l’on m’y verra dans toute mon ingénuité, […] autant du moins que les convenances le permettent. » Montaigne promet-il de **tout** dire ?",
+          "competencies": ["c4.lec.comprendre.verifier-comprehension"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : il ne cachera absolument rien.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Non : il annonce qu’il va mentir.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Non : il fixe lui-même une limite.",
+              "correct": true
+            }
+          ],
+          "explanation": "« autant du moins que… » introduit une réserve. Il sera sincère, mais dans les bornes de la politesse.",
+          "about": {
+            "extract": "texte-montaigne",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en quinze lignes un moment où tu as eu peur, honte ou très envie de rire. Fais entendre deux « je » : celui qui vivait la scène, et celui que tu es aujourd’hui. Tu peux inventer.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis un seul moment, très court.",
+            "Note ce que tu voyais, entendais, sentais.",
+            "Raconte la scène.",
+            "Termine par ce que tu en penses maintenant."
+          ],
+          "checklist": [
+            "Je raconte un seul moment.",
+            "On trouve au moins deux sensations.",
+            "Une phrase commence par « Aujourd’hui » ou « Maintenant ».",
+            "Mon texte dit « je » du début à la fin."
+          ],
+          "solution": "J’avais huit ans et je récitais un poème devant toute l’école. Le micro sifflait. Je sentais le bois tiède de l’estrade sous mes sandales. Au troisième vers, plus rien : un trou blanc. Quelqu’un a toussé. J’ai regardé mes pieds, puis j’ai inventé la fin. J’ai dit que la mer avait « rangé ses vagues ». Personne n’a rien remarqué, sauf ma maitresse, qui a souri. J’ai cru que j’allais mourir de honte. Aujourd’hui, je ne me rappelle plus le vrai poème. Mais je sais encore ma fin par cœur. Je crois que c’est ce jour-là que j’ai commencé à écrire."
+        }
+      ]
+    }
+  ]
+}

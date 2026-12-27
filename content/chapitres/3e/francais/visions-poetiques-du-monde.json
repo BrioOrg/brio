@@ -1,0 +1,1083 @@
+{
+  "schemaVersion": 1,
+  "id": "visions-poetiques-du-monde",
+  "title": "Visions poétiques du monde",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 56,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Regarder autrement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "écouter comment un poème fait voir et sentir le monde ;",
+            "nommer les moyens employés : images, rythme, sonorités ;",
+            "comparer des regards de poètes, du romantisme au XXe siècle ;",
+            "relier un poème et un tableau."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Un champ, une aube, des feuilles qui tombent : tu passes devant chaque jour. La poésie s’arrête, et regarde. Elle ne décrit pas le monde comme une photo d’identité : elle dit **ce que cela fait d’être là**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "« Le vent siffle une chanson » : le vent agit comme un humain, c’est une {}. « Un ciel gris comme l’ardoise » : c’est une {}.",
+          "bank": ["personnification", "comparaison", "rime"],
+          "expected": ["personnification", "comparaison"],
+          "explanation": "La personnification prête un geste humain ; la comparaison emploie un outil : *comme*."
+        }
+      ]
+    },
+    {
+      "id": "hugo",
+      "title": "Marcher les yeux fermés au monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-hugo",
+          "type": "prose",
+          "text": "Léopoldine, la fille de Victor Hugo, s’est noyée en 1843, à dix-neuf ans. Il écrit ce poème pour elle. Hugo est la grande voix du **romantisme**, un mouvement du XIXe siècle qui met les sentiments au premier plan. Lis d’abord le poème jusqu’au bout, sans t’arrêter."
+        },
+        {
+          "id": "texte-hugo",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Demain, dès l’aube…",
+          "author": "Victor Hugo",
+          "work": "Les Contemplations, livre quatrième, XIV",
+          "date": "1856",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Demain, dès l’aube, à l’heure où blanchit la campagne,"
+            },
+            {
+              "text": "Je partirai. Vois-tu, je sais que tu m’attends."
+            },
+            {
+              "text": "J’irai par la forêt, j’irai par la montagne."
+            },
+            {
+              "text": "Je ne puis demeurer loin de toi plus longtemps."
+            },
+            {
+              "text": "Je marcherai les yeux fixés sur mes pensées,",
+              "stanza": true
+            },
+            {
+              "text": "Sans rien voir au dehors, sans entendre aucun bruit,"
+            },
+            {
+              "text": "Seul, inconnu, le dos courbé, les mains croisées,"
+            },
+            {
+              "text": "Triste, et le jour pour moi sera comme la nuit."
+            },
+            {
+              "text": "Je ne regarderai ni l’or du soir qui tombe,",
+              "stanza": true
+            },
+            {
+              "text": "Ni les voiles au loin descendant vers Harfleur,"
+            },
+            {
+              "text": "Et, quand j’arriverai, je mettrai sur ta tombe"
+            },
+            {
+              "text": "Un bouquet de houx vert et de bruyère en fleur."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Harfleur",
+              "definition": "port de Normandie"
+            },
+            {
+              "term": "houx",
+              "definition": "arbuste aux feuilles piquantes, toujours vert"
+            },
+            {
+              "term": "bruyère",
+              "definition": "petite plante à fleurs roses ou mauves"
+            }
+          ]
+        },
+        {
+          "id": "ex-surprise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quel moment le lecteur comprend-il que la personne appelée « tu » est morte ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "dès le premier vers",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aux deux derniers vers",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "au vers 5",
+              "correct": false
+            }
+          ],
+          "explanation": "« je mettrai sur ta tombe » : le mot arrive tout à la fin. On croyait suivre un amoureux ou un ami.",
+          "about": {
+            "extract": "texte-hugo"
+          }
+        },
+        {
+          "id": "ex-refus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait le marcheur devant « l’or du soir qui tombe » ?",
+          "competencies": ["c4.cul.visions.celebrer-presence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il s’arrête pour l’admirer.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il ne le regarde pas : son chagrin occupe tout.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il le compare au lever du soleil.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je ne regarderai **ni** l’or du soir […] **Ni** les voiles ». Le poète nous montre une beauté… qu’il refuse de voir.",
+          "about": {
+            "extract": "texte-hugo",
+            "from": 5,
+            "to": 10
+          }
+        },
+        {
+          "id": "ex-rythme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Seul, inconnu, le dos courbé, les mains croisées, / Triste » : pourquoi tant de virgules ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le rythme haché fait sentir la marche lourde et la peine.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le poète énumère ce qu’il emporte.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le rythme rapide montre la joie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des groupes courts, des arrêts. Et « Triste » est **rejeté** au début du vers suivant : on bute dessus.",
+          "about": {
+            "extract": "texte-hugo",
+            "from": 7,
+            "to": 8
+          }
+        },
+        {
+          "id": "def-rejet",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le rejet",
+          "text": "Un mot de la phrase est reporté au début du vers suivant, et la voix s’y arrête : « les mains croisées, / **Triste**, ». Le mot est mis en lumière."
+        }
+      ]
+    },
+    {
+      "id": "rimbaud",
+      "title": "Courir après le jour",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-rimbaud",
+          "type": "prose",
+          "text": "Arthur Rimbaud a une vingtaine d’années quand il écrit *Illuminations*, vers 1873-1875. Plus de vers, plus de rimes : c’est un **poème en prose**. Un enfant poursuit une déesse. Laquelle ?"
+        },
+        {
+          "id": "texte-aube",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Aube",
+          "author": "Arthur Rimbaud",
+          "work": "Illuminations",
+          "date": "1886",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "J’ai embrassé l’aube d’été."
+            },
+            {
+              "text": "Rien ne bougeait encore au front des palais. L’eau était morte. Les camps d’ombres ne quittaient pas la route du bois. J’ai marché, réveillant les haleines vives et tièdes ; et les pierreries regardèrent, et les ailes se levèrent sans bruit."
+            },
+            {
+              "text": "La première entreprise fut, dans le sentier déjà empli de frais et blêmes éclats, une fleur qui me dit son nom."
+            },
+            {
+              "text": "Je ris au wasserfall qui s’échevela à travers les sapins : à la cime argentée je reconnus la déesse."
+            },
+            {
+              "text": "Alors je levai un à un les voiles. Dans l’allée, en agitant les bras. Par la plaine, où je l’ai dénoncée au coq. À la grand’ville, elle fuyait parmi les clochers et les dômes ; et, courant comme un mendiant sur les quais de marbre, je la chassais."
+            },
+            {
+              "text": "En haut de la route, près d’un bois de lauriers, je l’ai entourée avec ses voiles amassés, et j’ai senti un peu son immense corps. L’aube et l’enfant tombèrent au bas du bois."
+            },
+            {
+              "text": "Au réveil, il était midi."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "haleines",
+              "definition": "souffles"
+            },
+            {
+              "term": "blêmes",
+              "definition": "très pâles"
+            },
+            {
+              "term": "wasserfall",
+              "definition": "« chute d’eau », en allemand"
+            },
+            {
+              "term": "cime",
+              "definition": "sommet"
+            },
+            {
+              "term": "dénoncée",
+              "definition": "ici, signalée"
+            },
+            {
+              "term": "chassais",
+              "definition": "ici, poursuivais"
+            }
+          ]
+        },
+        {
+          "id": "ex-deesse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui est « la déesse » que l’enfant poursuit ?",
+          "competencies": ["c4.cul.visions.celebrer-presence"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une fleur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "sa mère",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’aube elle-même",
+              "correct": true
+            }
+          ],
+          "explanation": "« J’ai embrassé l’**aube** d’été », annonce la première phrase. Ses « voiles » sont les ombres et les brumes qui s’en vont.",
+          "about": {
+            "extract": "texte-aube",
+            "from": 1,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-monde-vivant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« les pierreries **regardèrent** », « une fleur qui me **dit** son nom » : quel est le procédé, et son effet ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des comparaisons : l’enfant ressemble à une pierre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de l’ironie : le poète se moque de la nature",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des personnifications : le monde entier s’éveille et répond à l’enfant",
+              "correct": true
+            }
+          ],
+          "explanation": "Aucun « comme » ici : les choses agissent comme des êtres. La promenade devient une rencontre.",
+          "about": {
+            "extract": "texte-aube",
+            "from": 2,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-midi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Au réveil, il était midi. » Que change cette phrase ?",
+          "competencies": ["c4.cul.visions.celebrer-presence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle prouve que l’aube n’existe pas.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle laisse un doute : était-ce un rêve ?",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle annonce la nuit.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une phrase sèche, après tant d’images. Le rêve est fini… mais le poème, lui, a gardé l’aube.",
+          "about": {
+            "extract": "texte-aube",
+            "from": 7,
+            "to": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "apollinaire",
+      "title": "Aimer ce qui s’en va",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-apollinaire",
+          "type": "prose",
+          "text": "1913. Guillaume Apollinaire publie *Alcools*. Il a supprimé **toute la ponctuation**, et il mélange légendes anciennes et monde moderne. Dans ce poème, il parle à l’automne."
+        },
+        {
+          "id": "texte-automne",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Automne malade",
+          "author": "Guillaume Apollinaire",
+          "work": "Alcools",
+          "date": "1913",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "Automne malade et adoré"
+            },
+            {
+              "text": "Tu mourras quand l’ouragan soufflera dans les roseraies"
+            },
+            {
+              "text": "Quand il aura neigé"
+            },
+            {
+              "text": "Dans les vergers"
+            },
+            {
+              "text": "Pauvre automne",
+              "stanza": true
+            },
+            {
+              "text": "Meurs en blancheur et en richesse"
+            },
+            {
+              "text": "De neige et de fruits mûrs"
+            },
+            {
+              "text": "Au fond du ciel"
+            },
+            {
+              "text": "Des éperviers planent"
+            },
+            {
+              "text": "Sur les nixes nicettes aux cheveux verts et naines"
+            },
+            {
+              "text": "Qui n’ont jamais aimé"
+            },
+            {
+              "text": "Aux lisières lointaines",
+              "stanza": true
+            },
+            {
+              "text": "Les cerfs ont bramé"
+            },
+            {
+              "text": "Et que j’aime ô saison que j’aime tes rumeurs",
+              "stanza": true
+            },
+            {
+              "text": "Les fruits tombant sans qu’on les cueille"
+            },
+            {
+              "text": "Le vent et la forêt qui pleurent"
+            },
+            {
+              "text": "Toutes leurs larmes en automne feuille à feuille"
+            },
+            {
+              "text": "Les feuilles"
+            },
+            {
+              "text": "Qu’on foule"
+            },
+            {
+              "text": "Un train"
+            },
+            {
+              "text": "Qui roule"
+            },
+            {
+              "text": "La vie"
+            },
+            {
+              "text": "S’écoule"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "roseraies",
+              "definition": "jardins de roses"
+            },
+            {
+              "term": "éperviers",
+              "definition": "oiseaux de proie"
+            },
+            {
+              "term": "nixes",
+              "definition": "dans les légendes germaniques, esprits des eaux"
+            },
+            {
+              "term": "nicettes",
+              "definition": "naïves, simples (mot ancien)"
+            },
+            {
+              "term": "bramé",
+              "definition": "crié, en parlant du cerf"
+            }
+          ]
+        },
+        {
+          "id": "ex-tu-automne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À qui s’adresse « Tu mourras » ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à l’automne",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "aux cerfs",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "au lecteur",
+              "correct": false
+            }
+          ],
+          "explanation": "« Automne malade et adoré / Tu mourras ». La saison est traitée comme une personne aimée et condamnée.",
+          "about": {
+            "extract": "texte-automne",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-vers-courts",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font entendre les derniers vers, très courts : « Les feuilles / Qu’on foule / Un train / Qui roule / La vie / S’écoule » ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une dispute entre plusieurs voix",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un rythme régulier, comme des pas, un train, le temps qui passe",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le silence complet de la forêt",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux syllabes à chaque vers, et le même son : *foule*, *roule*, *s’écoule*. Les feuilles, le train, la vie : tout s’en va du même pas.",
+          "about": {
+            "extract": "texte-automne",
+            "from": 18,
+            "to": 23
+          }
+        },
+        {
+          "id": "ex-contraire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Meurs en blancheur et en richesse » : comment le poète voit-il la fin de l’automne ?",
+          "competencies": ["c4.cul.visions.celebrer-presence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "comme une punition méritée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "comme un évènement sans importance",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "comme une perte et une splendeur à la fois",
+              "correct": true
+            }
+          ],
+          "explanation": "« malade et **adoré** », « neige et […] fruits mûrs » : ce qui meurt est beau parce que cela meurt.",
+          "about": {
+            "extract": "texte-automne",
+            "from": 1,
+            "to": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "reperes",
+      "title": "Des poètes, des époques",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-mouvements",
+          "type": "table",
+          "headers": ["Mouvement", "Quand", "Ce que l’on cherche", "Dans ce chapitre"],
+          "rows": [
+            [
+              "**Romantisme**",
+              "surtout la première moitié du XIXe siècle ; Hugo le prolonge",
+              "dire le moi, ses sentiments, la nature",
+              "Hugo"
+            ],
+            [
+              "**Vers la poésie moderne**",
+              "seconde moitié du XIXe siècle",
+              "inventer des images, libérer la forme",
+              "Rimbaud"
+            ],
+            [
+              "**Modernité**",
+              "début du XXe siècle",
+              "la ville, les machines, le vers libre",
+              "Apollinaire"
+            ]
+          ]
+        },
+        {
+          "id": "piege-mouvement",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un mouvement n’est pas une case",
+          "text": "Un poète n’obéit pas à une étiquette. Hugo a écrit pendant plus de soixante ans, et changé souvent. Un mouvement t’aide à **comparer**, pas à juger un poème sans le lire."
+        },
+        {
+          "id": "ex-hugo-romantique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel trait rattache « Demain, dès l’aube… » au romantisme ?",
+          "competencies": ["c4.lec.culture.situer-mouvements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le poète y exprime un sentiment personnel, la douleur d’un père",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le poème supprime la ponctuation",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le poème parle des machines et des trains",
+              "correct": false
+            }
+          ],
+          "explanation": "Le « moi » et l’émotion sont au centre. Supprimer la ponctuation et faire passer un train, c’est Apollinaire."
+        },
+        {
+          "id": "ex-moderne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui est **moderne** dans « Automne malade » ?",
+          "competencies": ["c4.lec.culture.situer-mouvements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des vers de longueurs très différentes, sans ponctuation, et un train qui passe",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "des alexandrins qui riment deux à deux",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un héros qui meurt en scène",
+              "correct": false
+            }
+          ],
+          "explanation": "Un vers libre n’a pas de longueur fixe. Et la locomotive entre dans un poème sur la forêt.",
+          "about": {
+            "extract": "texte-automne"
+          }
+        }
+      ]
+    },
+    {
+      "id": "peindre",
+      "title": "Le même champ, une autre lumière",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-meules",
+          "type": "image",
+          "asset": "images/visions-poetiques-du-monde/meules-monet.webp",
+          "alt": "Peinture. Dans un champ, deux meules de blé coniques : une grande à droite, une plus petite à gauche. Leurs contours sont bordés d’orange. Leurs ombres bleues et violettes s’étirent sur le sol rose et vert. Au fond, des arbres, des toits et une colline mauve, sous un ciel pâle et jaune.",
+          "caption": "*Meules, fin de l’été*",
+          "credit": "Claude Monet, 1890-1891. The Art Institute of Chicago. Domaine public (CC0).",
+          "width": 1400,
+          "height": 827
+        },
+        {
+          "id": "p-monet",
+          "type": "prose",
+          "text": "Monet a peint les mêmes meules environ vingt-cinq fois, à différentes heures, de la fin de l’été à l’hiver. Il change de toile quand la lumière change. Son vrai sujet, ce n’est pas le blé : c’est l’**instant**."
+        },
+        {
+          "id": "ex-ombres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De quelle couleur sont les ombres dans ce tableau ?",
+          "competencies": ["c4.lec.oeuvre.relier-oeuvre-art"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "noires",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "grises",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "bleues et violettes",
+              "correct": true
+            }
+          ],
+          "explanation": "Monet peint la lumière **telle qu’il la voit**, pas telle qu’on croit la connaitre. C’est l’un des secrets de l’**impressionnisme**.",
+          "about": {
+            "image": "image-meules"
+          }
+        },
+        {
+          "id": "ex-monet-rimbaud",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun relie ce tableau et « Aube » de Rimbaud ?",
+          "competencies": ["c4.lec.oeuvre.relier-oeuvre-art"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tous deux racontent la mort d’un proche.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tous deux saisissent un moment de lumière qui ne dure pas.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Tous deux décrivent une grande ville.",
+              "correct": false
+            }
+          ],
+          "explanation": "Rimbaud poursuit l’aube, Monet poursuit une lumière rasante. Ce qui passe devient le sujet même de l’œuvre.",
+          "about": {
+            "image": "image-meules"
+          }
+        },
+        {
+          "id": "ex-monet-hugo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Hugo écrit qu’il ne regardera pas « l’or du soir ». Que fait Monet, au contraire ?",
+          "competencies": ["c4.lec.oeuvre.relier-oeuvre-art"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il peint la tombe d’une enfant.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il fait de cette lumière le sujet de son tableau.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il refuse de peindre la nature.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le bord orange des meules, le ciel jaune : la lumière est partout. Une lumière dorée, deux regards opposés.",
+          "about": {
+            "image": "image-meules"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 28,
+      "blocks": [
+        {
+          "id": "ex-trois-regards",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une même matière, la nature : quel résumé convient ?",
+          "competencies": ["c4.cul.visions.comparer-regards"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hugo la traverse sans la voir, Rimbaud la poursuit, Apollinaire la pleure.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Hugo la peint, Rimbaud la fuit, Apollinaire s’en moque.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Hugo, Rimbaud et Apollinaire la décrivent de la même façon.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Sans rien voir au dehors » ; « je la chassais » ; « toutes leurs larmes ». Trois poètes, trois mondes."
+        },
+        {
+          "id": "ex-formes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Alexandrins rimés, poème en prose, vers libres sans ponctuation : dans quel ordre as-tu lu ces trois formes ?",
+          "competencies": ["c4.cul.visions.comparer-regards"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Apollinaire, Hugo, Rimbaud",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Rimbaud, Apollinaire, Hugo",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Hugo, Rimbaud, Apollinaire",
+              "correct": true
+            }
+          ],
+          "explanation": "En moins de soixante ans, la forme s’est libérée peu à peu. La vision change, et la manière d’écrire aussi."
+        },
+        {
+          "id": "ex-sans-ponctuation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Apollinaire supprime la ponctuation. Qu’est-ce que cela change pour le lecteur ?",
+          "competencies": ["c4.cul.visions.comparer-regards"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il ne peut plus comprendre aucune phrase.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il doit compter douze syllabes par vers.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il choisit lui-même où respirer, et les vers glissent l’un dans l’autre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Sans virgule ni point, tout **coule**, comme le temps dont parle le poème. Le vers suffit à marquer la pause."
+        },
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Sept heures",
+          "author": "Brio",
+          "work": "Poème écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "La ville bâille au bord du quai"
+            },
+            {
+              "text": "Un bus s’ébroue dans la buée"
+            },
+            {
+              "text": "Sur la vitre"
+            },
+            {
+              "text": "Froide"
+            },
+            {
+              "text": "Je dessine un soleil"
+            },
+            {
+              "text": "Et le vrai se lève"
+            }
+          ]
+        },
+        {
+          "id": "ex-brio-perso",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La ville bâille » : quel est le procédé ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la comparaison avec *comme*",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la personnification",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la rime intérieure",
+              "correct": false
+            }
+          ],
+          "explanation": "La ville bâille comme quelqu’un qui s’éveille, mais le mot *comme* n’est pas dans le poème. Le bus, lui, « s’ébroue » : cette fois, c’est un geste de cheval.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-brio-mot-seul",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le mot « Froide » est-il seul sur son vers ?",
+          "competencies": ["c4.lec.culture.percevoir-effets"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour qu’on s’y arrête et qu’on sente le froid",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour rimer avec « vitre »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que la phrase est terminée",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot, isolé, prend toute la place. C’est un **rejet**.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-brio-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait sentir la fin du poème ?",
+          "competencies": ["c4.cul.visions.celebrer-presence"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le voyageur a peur du soleil",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un petit geste et le lever du jour se rejoignent",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le bus est arrivé trop tard",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je dessine un soleil / Et le vrai se lève » : comme si le dessin l’avait appelé. Un matin ordinaire devient un évènement.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 5,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-epoque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un poète d’aujourd’hui écrit sans rimes ni ponctuation. De qui est-il l’héritier le plus direct ?",
+          "competencies": ["c4.lec.culture.situer-mouvements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de La Fontaine",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de Victor Hugo",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "d’Apollinaire",
+              "correct": true
+            }
+          ],
+          "explanation": "*Alcools* parait sans ponctuation en 1913, avec des vers libres. Hugo et La Fontaine riment et ponctuent."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris un poème de huit à douze vers sur un moment ordinaire : attendre un bus, ouvrir une fenêtre, rentrer sous la pluie. Vers libres ou rimés.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Note ce que tu vois, entends, sens.",
+            "Donne vie à une chose : une rue, un objet, la lumière.",
+            "Coupe tes vers là où tu veux que l’on respire.",
+            "Isole un mot important sur un vers."
+          ],
+          "checklist": [
+            "Mon poème compte de huit à douze vers.",
+            "Une chose y agit comme un être vivant.",
+            "Un mot est seul sur son vers.",
+            "On peut dire de quel moment je parle."
+          ],
+          "solution": "La fenêtre a toussé\nQuand je l’ai ouverte\nLa cour dormait encore\nSous sa couverture d’ombre\nUn merle\nA posé une note\nSur le fil du téléphone\nPuis une autre\nLentement\nLe jour a répondu"
+        }
+      ]
+    }
+  ]
+}
