@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { addedLines, aiguiller, removedLines, routeOf } from '../lib/aiguillage.mjs'
+import {
+  addedLines,
+  aiguiller,
+  changedLines,
+  plagesAMuter,
+  removedLines,
+  routeOf,
+} from '../lib/aiguillage.mjs'
 
 const TASKS = {
   taches: [
@@ -286,4 +293,87 @@ test('a one-word label is text, a lowercase key is not', () => {
   const same = (a, b) => runDiff([f], { [f]: [a] }, { [f]: [b] }).texteSeul.length === 1
   assert.equal(same("    label: 'Signalements d’entraide',", "    label: 'Signalements',"), true)
   assert.equal(same("    id: 'entraide',", "    id: 'signalements',"), false)
+})
+
+const mutation = (path, status, patch) =>
+  aiguiller(
+    [{ path, status }],
+    addedLines(patch),
+    TASKS,
+    removedLines(patch),
+    changedLines(patch)
+  ).controles.find((c) => c.id === 'mutation-web')
+
+test('changedLines numbers added lines in the new file, with or without context', () => {
+  const head = 'diff --git a/x b/x\n--- a/x\n+++ b/x\n'
+  const lines = (patch) => changedLines(head + patch).get('x')
+  assert.deepEqual(lines('@@ -2 +2,2 @@\n-old\n+a\n+b\n'), [
+    { n: 2, texte: 'a' },
+    { n: 3, texte: 'b' },
+  ])
+  assert.deepEqual(lines('@@ -1,3 +1,3 @@\n same\n-old\n+new\n same\n'), [{ n: 2, texte: 'new' }])
+})
+
+test('changedLines keeps the neighbours of a bare removal', () => {
+  const lines = (patch) =>
+    changedLines('--- a/x\n+++ b/x\n' + patch)
+      .get('x')
+      .map((l) => l.n)
+  // Git writes « +4,0 »: what was removed stood after line 4.
+  assert.deepEqual(lines('@@ -5,2 +4,0 @@\n-if (x) return\n-y()\n'), [4, 5])
+  assert.deepEqual(lines('@@ -4,3 +4,2 @@\n a\n-b\n c\n'), [4, 5])
+  assert.deepEqual(lines('@@ -1 +0,0 @@\n-a\n'), [1])
+})
+
+test('changedLines does not take a removed or added line for a file header', () => {
+  const m = changedLines(
+    '--- a/x\n+++ b/x\n@@ -3 +3 @@\n--- i\n+++ i\n@@ -9 +9 @@\n-a\n+b\n--- a/y\n+++ b/y\n@@ -1 +1 @@\n-a\n+b\n'
+  )
+  assert.deepEqual([...m.keys()], ['x', 'y'])
+  assert.deepEqual(
+    m.get('x').map((l) => l.n),
+    [3, 9]
+  )
+})
+
+test('plagesAMuter joins neighbours and leaves labels and comments out', () => {
+  const rows = [
+    '  {',
+    "    type: 'conjugaison',",
+    "    label: 'Machine à conjuguer',",
+    '    // un commentaire',
+    "  'atelier-phrases': 'Atelier de phrases',",
+    "    return x ? 'Un verbe' : null",
+    "    icone: '',",
+  ]
+  assert.deepEqual(plagesAMuter(rows.map((texte, i) => ({ n: i + 10, texte }))), [
+    [10, 11],
+    [15, 16],
+  ])
+})
+
+test('a modified file is mutated on its changed lines only, an added one whole', () => {
+  const f = 'web/lib/progression.ts'
+  const patch = `--- a/${f}\n+++ b/${f}\n@@ -7 +7 @@\n-  return n\n+  return n + 1\n@@ -20,0 +21,2 @@\n+  if (a) b()\n+  c()\n`
+  const m = mutation(f, 'M', patch)
+  assert.deepEqual(m.mutate, [`${f}:7-7`, `${f}:21-22`])
+  assert.deepEqual(m.fichiers, [f])
+  assert.ok(m.cmd.endsWith(`--mutate "${f}:7-7,${f}:21-22"`))
+  assert.deepEqual(mutation(f, 'A', patch).mutate, [f])
+})
+
+test('new labels beside no logic start no mutation run', () => {
+  const f = 'web/lib/libelles.ts'
+  const m = mutation(
+    f,
+    'M',
+    `--- a/${f}\n+++ b/${f}\n@@ -3,0 +4 @@\n+  note: 'Ta première note',\n`
+  )
+  assert.equal(m.retenu, false)
+  assert.deepEqual(m.mutate, [])
+})
+
+test('without line numbers, the whole file is mutated', () => {
+  const m = run(['web/lib/progression.ts']).controles.find((c) => c.id === 'mutation-web')
+  assert.deepEqual(m.mutate, ['web/lib/progression.ts'])
 })

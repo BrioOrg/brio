@@ -106,6 +106,27 @@ export function texteSeul(path, added = [], removed = []) {
   return added.map(squelette).join('') === removed.map(squelette).join('')
 }
 
+// Squelette d'une ligne qui ne porte qu'un libellé : « label:'', », « '', », « '…'+ ».
+const LIGNE_LIBELLE = /^([\w$]+:|'[^']*':)?(''|``)[,;]?$/
+
+/**
+ * Lignes d'un fichier modifié que Stryker doit muter (#372) : celles que la branche change, moins
+ * les commentaires et les libellés seuls (#456). Une suppression nue n'a plus de ligne : on garde
+ * ses deux voisines. Retourne des plages `[début, fin]`, bornes comprises.
+ */
+export function plagesAMuter(lignes = []) {
+  const plages = []
+  for (const { n, texte } of lignes) {
+    const s = texte === null ? null : squelette(texte)
+    if (s === '' || (s !== null && LIGNE_LIBELLE.test(s) && s !== texte.replace(/\s+/g, '')))
+      continue
+    const last = plages.at(-1)
+    if (last && n <= last[1] + 1) last[1] = Math.max(last[1], n)
+    else plages.push([n, n])
+  }
+  return plages
+}
+
 /** Route Next.js d'un fichier `web/app/**` (« /[niveau]/[matiere] »), groupes retirés. */
 export function routeOf(path) {
   const m = /^web\/app\/(.*)$/.exec(path)
@@ -150,8 +171,15 @@ export function tasksTouched(routes, def) {
  * @param {Map<string, string[]>} added                lignes ajoutées, par fichier
  * @param {object} tasksDef                            contenu de mesh/routes/tasks.json
  * @param {Map<string, string[]>} removed              lignes retirées, par fichier (texte seul)
+ * @param {Map<string, {n: number, texte: string|null}[]>} lignes  lignes changées et leur numéro
  */
-export function aiguiller(files, added = new Map(), tasksDef = {}, removed = new Map()) {
+export function aiguiller(
+  files,
+  added = new Map(),
+  tasksDef = {},
+  removed = new Map(),
+  lignes = new Map()
+) {
   const agents = new Map()
   const want = (id, raison) => {
     const a = agents.get(id) ?? []
@@ -309,7 +337,7 @@ export function aiguiller(files, added = new Map(), tasksDef = {}, removed = new
       retenu: agents.has(id),
       raisons: agents.get(id) ?? [PERIMETRE[id]],
     })),
-    controles: controles(files, routes, texte),
+    controles: controles(files, routes, texte, lignes),
     taches: taches.map((t) => t.id),
     nonClasses: nonClasses.map((f) => f.path),
     texteSeul: [...texte],
@@ -337,7 +365,7 @@ const PERIMETRE = {
  * Contrôles locaux de la porte 4. Les garde-fous du mesh (quelques secondes) tournent
  * toujours ; les contrôles lourds seulement si leur périmètre bouge.
  */
-export function controles(files, routes = [], texte = new Set()) {
+export function controles(files, routes = [], texte = new Set(), lignes = new Map()) {
   const any = (re) => files.some((f) => re.test(f.path))
   const anyLogique = (re) => files.some((f) => !texte.has(f.path) && re.test(f.path))
   const out = [
@@ -417,7 +445,9 @@ export function controles(files, routes = [], texte = new Set()) {
   })
   // Mutation web (Stryker, CI) : logique pure de web/lib et api-client, hors tests et hors
   // fichiers « texte seul » (muter un libellé n'apprend rien et coûte des heures, #456).
-  const aMuter = files
+  // Un fichier ajouté est muté en entier ; un fichier modifié, sur ses seules lignes changées : muter
+  // tout `cours-editeur.ts` (2 535 mutants) pour quelques lignes dépassait les 30 min du job (#583).
+  const candidats = files
     .filter(
       (f) =>
         !f.status?.startsWith('D') &&
@@ -425,17 +455,27 @@ export function controles(files, routes = [], texte = new Set()) {
         /^(web\/lib|packages\/api-client\/src)\/.*\.ts$/.test(f.path) &&
         !/(__tests__\/|\.test\.ts$|\/generated\/)/.test(f.path)
     )
-    .map((f) => f.path)
+    .map((f) => ({
+      path: f.path,
+      plages:
+        f.status?.startsWith('A') || !lignes.has(f.path) ? null : plagesAMuter(lignes.get(f.path)),
+    }))
+  const aMuter = candidats.filter((c) => c.plages === null || c.plages.length > 0)
+  const mutate = aMuter.flatMap((c) =>
+    c.plages === null ? [c.path] : c.plages.map(([a, b]) => `${c.path}:${a}-${b}`)
+  )
+  const fichiers = aMuter.map((c) => c.path)
   out.push({
     id: 'mutation-web',
-    cmd: `web/node_modules/.bin/stryker run mesh/mutation/stryker.web.config.mjs --mutate "${aMuter.join(',')}"`,
+    cmd: `web/node_modules/.bin/stryker run mesh/mutation/stryker.web.config.mjs --mutate "${mutate.join(',')}"`,
     retenu: aMuter.length > 0,
     raison: aMuter.length
-      ? `logique web modifiée : ${aMuter.join(', ')}`
-      : texte.size
+      ? `logique web modifiée : ${fichiers.join(', ')}`
+      : texte.size || candidats.length
         ? 'seuls des textes changent dans web/lib : rien à muter'
         : 'aucune logique web/lib ni api-client',
-    fichiers: aMuter,
+    fichiers,
+    mutate,
   })
   return out
 }
@@ -470,6 +510,62 @@ export function addedLines(patch) {
     }
     if (cur && line.startsWith('+') && !line.startsWith('+++')) map.get(cur).push(line.slice(1))
   }
+  return map
+}
+
+/**
+ * Lignes changées par fichier, numérotées dans la nouvelle version, depuis un diff unifié (avec ou
+ * sans contexte). `texte: null` marque les voisines d'une suppression sans remplacement.
+ */
+export function changedLines(patch) {
+  const map = new Map()
+  let cur = null
+  let n = 0
+  let retire = false
+  // Dans un bloc, une ligne retirée « -- x » s'écrit « --- x » : seul le compte du bloc les sépare
+  // d'un en-tête de fichier.
+  let resteAvant = 0
+  let resteApres = 0
+  const finSuppression = () => {
+    if (cur && retire) {
+      if (n > 1) cur.push({ n: n - 1, texte: null })
+      cur.push({ n: Math.max(n, 1), texte: null })
+    }
+    retire = false
+  }
+  for (const line of patch.split('\n')) {
+    if (resteAvant > 0 || resteApres > 0) {
+      if (line.startsWith('\\')) continue
+      if (line.startsWith('-')) {
+        retire = true
+        resteAvant--
+      } else if (line.startsWith('+')) {
+        retire = false
+        cur?.push({ n, texte: line.slice(1) })
+        n++
+        resteApres--
+      } else {
+        finSuppression()
+        n++
+        resteAvant--
+        resteApres--
+      }
+      continue
+    }
+    finSuppression()
+    const file = /^\+\+\+ (?:b\/)?(.+)$/.exec(line)
+    const hunk = /^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@/.exec(line)
+    if (file) {
+      cur = file[1] === '/dev/null' ? null : (map.get(file[1]) ?? [])
+      if (cur) map.set(file[1], cur)
+    } else if (hunk) {
+      resteAvant = Number(hunk[1] ?? 1)
+      resteApres = Number(hunk[3] ?? 1)
+      // « +12,0 » : la suppression suit la ligne 12, la suivante est donc la 13.
+      n = Number(hunk[2]) + (resteApres === 0 ? 1 : 0)
+    }
+  }
+  finSuppression()
   return map
 }
 
