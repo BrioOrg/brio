@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "discours-indirect-libre",
+  "title": "Paroles rapportées et discours indirect libre",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "passer du discours direct au discours indirect ;",
+            "reconnaitre une voix cachée dans le récit : l’indirect libre ;",
+            "choisir la forme qui convient à ton texte."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Rapporter des paroles, c’est faire entrer une autre voix dans son texte. On peut la **citer**, la **résumer**, ou la **mêler** au récit."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« “Je reviendrai”, promit-elle. » Quel est ce discours ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le discours indirect",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le discours direct",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un récit sans paroles",
+              "correct": false
+            }
+          ],
+          "explanation": "Les mots exacts sont cités, entre guillemets."
+        }
+      ]
+    },
+    {
+      "id": "direct-indirect",
+      "title": "Du direct à l’indirect",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "table-passage",
+          "type": "table",
+          "headers": ["Au discours direct", "Au discours indirect", "Ce qui change"],
+          "rows": [
+            ["Il dit : « **Je** suis prêt. »", "Il dit qu’**il** est prêt.", "la personne"],
+            [
+              "Il a dit : « Je **suis** prêt. »",
+              "Il a dit qu’il **était** prêt.",
+              "présent → imparfait"
+            ],
+            [
+              "Il a dit : « Je **viendrai**. »",
+              "Il a dit qu’il **viendrait**.",
+              "futur → conditionnel"
+            ],
+            [
+              "Il a dit : « J’**ai fini**. »",
+              "Il a dit qu’il **avait fini**.",
+              "passé composé → plus-que-parfait"
+            ],
+            [
+              "Il a demandé : « **Est-ce que** tu viens ? »",
+              "Il a demandé **si** je venais.",
+              "*est-ce que* → *si*"
+            ],
+            [
+              "Il a dit : « **Pars** ! »",
+              "Il m’a dit **de partir**.",
+              "impératif → *de* + infinitif"
+            ]
+          ]
+        },
+        {
+          "id": "table-temps",
+          "type": "table",
+          "headers": ["Direct", "Indirect, dans un récit au passé"],
+          "rows": [
+            ["aujourd’hui", "ce jour-là"],
+            ["demain", "le lendemain"],
+            ["hier", "la veille"],
+            ["ici", "là"]
+          ]
+        },
+        {
+          "id": "piege-quest-ce",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de *est-ce que* à l’indirect",
+          "text": "« Il demande **qu’est-ce que** tu fais » : non. « Il demande **ce que** tu fais. » Et pas de point d’interrogation à la fin."
+        },
+        {
+          "id": "ex-ind-1",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect. Attention au temps du verbe.",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle a dit : « Je suis fatiguée. »",
+          "expected": ["Elle a dit qu’elle était fatiguée."],
+          "explanation": "*Je* devient *elle* ; après « a dit », le présent devient un imparfait."
+        },
+        {
+          "id": "ex-ind-2",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect.",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il demande : « Est-ce que le bus est passé ? »",
+          "expected": ["Il demande si le bus est passé."],
+          "explanation": "Question totale : *si*. « demande » est au présent, donc le temps ne change pas."
+        },
+        {
+          "id": "ex-demain",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nous partirons demain », annonça-t-il. Quelle phrase rapporte ces mots dans un récit au passé ?",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il annonça qu’ils partiraient le lendemain.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Il annonça qu’ils partiront demain.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il annonça qu’ils partaient la veille.",
+              "correct": false
+            }
+          ],
+          "explanation": "futur → conditionnel ; *demain* → *le lendemain*."
+        }
+      ]
+    },
+    {
+      "id": "libre",
+      "title": "Une voix dans le récit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Nour relut la lettre. **Non, ce n’était pas possible ! Elle ne partirait pas. Et qui nourrirait le chat ?** Elle plia la feuille. » Personne n’écrit « pensa-t-elle ». Pourtant, on **entend** Nour."
+        },
+        {
+          "id": "def-libre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le discours indirect libre",
+          "text": "Il rapporte des paroles ou des pensées **sans guillemets** et **sans verbe de parole** (*dire que, penser que*). Il garde les personnes et les temps de l’indirect (*elle*, imparfait, conditionnel), mais aussi le ton de l’oral : exclamations, questions, mots familiers."
+        },
+        {
+          "id": "table-trois",
+          "type": "table",
+          "headers": ["Forme", "Exemple"],
+          "rows": [
+            ["direct", "Il pensa : « Je ne tiendrai jamais ! »"],
+            ["indirect", "Il pensa qu’il ne tiendrait jamais."],
+            ["indirect libre", "Il s’arrêta. **Jamais il ne tiendrait !**"]
+          ]
+        },
+        {
+          "id": "tip-reperer",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Trois indices",
+          "text": "**1.** Une question ou une exclamation dans le récit. **2.** *Il/elle* avec un imparfait ou un conditionnel. **3.** En ajoutant « pensa-t-il », la phrase a du sens."
+        },
+        {
+          "id": "piege-narrateur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Qui pense cela ?",
+          "text": "« Ce gamin était un idiot » : est-ce le narrateur, ou un personnage ? À l’indirect libre, c’est le **personnage** qui juge. Cherche dans la phrase d’avant qui regarde, qui s’inquiète, qui se fâche."
+        },
+        {
+          "id": "ex-libre-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Malo fixa le tableau. Encore une faute ! Il n’y arriverait jamais. » Qui pense « Il n’y arriverait jamais » ?",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le professeur",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "personne : c’est une description",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Malo",
+              "correct": true
+            }
+          ],
+          "explanation": "On peut ajouter « pensait-il ». L’exclamation garde le ton de sa colère."
+        },
+        {
+          "id": "ex-libre-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est au discours indirect libre ?",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle se demanda s’il fallait répondre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle se demanda : « Faut-il répondre ? »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Elle hésita. Fallait-il répondre ?",
+              "correct": true
+            }
+          ],
+          "explanation": "Ni « se demanda », ni guillemets : la question entre directement dans le récit."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 16,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le premier jour",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Idriss poussa la porte de l’atelier. Quel bruit ! Jamais il ne s’y habituerait."
+            },
+            {
+              "text": "« Tu es le nouveau ? » demanda une femme en bleu de travail."
+            },
+            {
+              "text": "Il répondit qu’il s’appelait Idriss. Elle hocha la tête. Bon, il avait l’air solide, ce petit. On verrait bien."
+            }
+          ]
+        },
+        {
+          "id": "ex-ex-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Quel bruit ! Jamais il ne s’y habituerait. » De quoi s’agit-il ?",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des paroles de la femme, au discours direct",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des pensées d’Idriss, au discours indirect libre",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "d’un conseil au lecteur",
+              "correct": false
+            }
+          ],
+          "explanation": "Pas de guillemets, une exclamation, « il » et un conditionnel.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ex-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Bon, il avait l’air solide, ce petit. » Qui pense cela ?",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la femme en bleu de travail",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Idriss",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un autre ouvrier",
+              "correct": false
+            }
+          ],
+          "explanation": "« Elle hocha la tête » vient juste avant ; « Bon » et « ce petit » gardent sa façon de parler.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il répondit qu’il s’appelait Idriss. » Qu’avait-il dit exactement ?",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Il s’appelle Idriss. »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« Je m’appelle Idriss. »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« Je m’appelais Idriss. »",
+              "correct": false
+            }
+          ],
+          "explanation": "On remonte de l’indirect au direct : *il* → *je*, imparfait → présent.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-ex-4",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect, avec *que*.",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il a promis : « Je reviendrai. »",
+          "expected": ["Il a promis qu’il reviendrait."],
+          "explanation": "futur → conditionnel présent."
+        },
+        {
+          "id": "ex-ex-5",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect, avec *de* et l’infinitif.",
+          "competencies": ["c4.gra.paroles.inserer-paroles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle dit à Paul : « Attends ! »",
+          "expected": ["Elle dit à Paul d’attendre."],
+          "explanation": "Un ordre devient *de* + infinitif : *d’attendre*."
+        },
+        {
+          "id": "ex-ex-6",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Passe au discours indirect libre : supprime « Il pensa que » et mets un point d’exclamation.",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il pensa que tout était perdu.",
+          "expected": ["Tout était perdu !", "Tout était perdu."],
+          "explanation": "Il reste la pensée nue, dans le récit. L’imparfait est gardé."
+        },
+        {
+          "id": "ex-ex-7",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un romancier choisit-il l’indirect libre ?",
+          "competencies": ["c4.gra.paroles.reconnaitre-indirect-libre"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour prouver que les paroles sont exactes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pour résumer un long discours en un mot",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour nous glisser dans la tête du personnage sans arrêter le récit",
+              "correct": true
+            }
+          ],
+          "explanation": "Les mots exacts : c’est le **direct**. L’indirect libre mêle les deux voix, parfois avec ironie."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Quelqu’un attend une réponse importante. Raconte en huit lignes. Emploie une phrase au discours direct, une au discours indirect, et deux à l’indirect libre.",
+          "competencies": [
+            "c4.gra.paroles.inserer-paroles",
+            "c4.gra.paroles.reconnaitre-indirect-libre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Sana regardait le téléphone. Allait-il enfin sonner ? (indirect libre) Son frère demanda **si elle avait faim** (indirect). « **Non** », dit-elle (direct). Faim ! Il avait de ces idées, lui (indirect libre). La sonnerie éclata. C’était une erreur."
+        }
+      ]
+    }
+  ]
+}

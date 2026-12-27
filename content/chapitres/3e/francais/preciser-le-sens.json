@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "id": "preciser-le-sens",
+  "title": "Le mot juste : champs, nuances, constructions",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer champ lexical, champ sémantique et famille de mots ;",
+            "choisir entre des mots de sens voisin ;",
+            "voir qu’un verbe change de sens avec sa construction."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "« Ce film est bien. » Bien **comment** ? Émouvant, haletant, drôle, soigné ? Trouver le mot juste, c’est faire voir ce que l’on pense."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« briller » et « étinceler » sont…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des antonymes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des homonymes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des synonymes",
+              "correct": true
+            }
+          ],
+          "explanation": "Leurs sens sont voisins. Des antonymes seraient contraires."
+        }
+      ]
+    },
+    {
+      "id": "champs",
+      "title": "Trois façons de grouper les mots",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-champs",
+          "type": "table",
+          "headers": ["Groupe", "Définition", "Exemple"],
+          "rows": [
+            [
+              "**champ lexical**",
+              "des mots sur un même **thème**",
+              "*vague, marée, voile, écume* : la mer"
+            ],
+            [
+              "**famille de mots**",
+              "des mots de même **radical**",
+              "*mer, marin, maritime, amerrir*"
+            ],
+            [
+              "**champ sémantique**",
+              "tous les **sens** d’un même mot",
+              "*pièce* : de monnaie, de théâtre, d’une maison"
+            ]
+          ]
+        },
+        {
+          "id": "piege-champ",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne confonds pas les deux *champs*",
+          "text": "Champ **lexical** : plusieurs mots, un thème. Champ **sémantique** : un seul mot, plusieurs sens."
+        },
+        {
+          "id": "tip-effet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "À quoi sert un champ lexical ?",
+          "text": "Il crée une atmosphère. Relève au moins **trois** mots, nomme le thème, puis dis l’**effet** : « Le champ lexical du froid (*givre, glacé, frissonner*) rend l’attente inquiétante. »"
+        },
+        {
+          "id": "ex-intrus-mer",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **trois** noms du champ lexical du feu.",
+          "competencies": ["c4.voc.relations.grouper-champs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Une flamme monta, les braises tombèrent, puis la cendre recouvrit la pierre.",
+          "expected": [1, 4, 8],
+          "explanation": "« flamme », « braises », « cendre ». Une pierre n’évoque pas le feu à elle seule."
+        },
+        {
+          "id": "ex-famille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot n’est **pas** de la famille de *terre* ?",
+          "competencies": ["c4.voc.relations.grouper-champs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "enterrer",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "terrible",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "terrain",
+              "correct": false
+            }
+          ],
+          "explanation": "*terrible* est de la famille de *terreur*, la peur. Le radical de *terre* porte l’idée de sol."
+        },
+        {
+          "id": "ex-degre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Du plus général au plus précis.",
+          "competencies": ["c4.voc.relations.grouper-champs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} > {} > {}",
+          "bank": ["chêne", "arbre", "végétal"],
+          "expected": ["végétal", "arbre", "chêne"],
+          "explanation": "Un chêne est un arbre, un arbre est un végétal. Le mot le plus général est l’**hyperonyme**."
+        }
+      ]
+    },
+    {
+      "id": "nuances",
+      "title": "Voisins, mais pas jumeaux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-nuances",
+          "type": "prose",
+          "text": "Deux synonymes diffèrent presque toujours : par l’**intensité** (*content < heureux < euphorique*), par le **niveau de langue** (*bouquin / livre*), ou par la **connotation**, ce que le mot suggère (*une vieille maison / une ancienne demeure*)."
+        },
+        {
+          "id": "table-relations",
+          "type": "table",
+          "headers": ["Relation", "Exemple"],
+          "rows": [
+            ["synonymes : sens voisin", "*peur, crainte, effroi*"],
+            ["antonymes : sens contraire", "*accepter, refuser*"],
+            ["homonymes : même son ou même forme", "*verre, vert, vers, ver*"],
+            ["polysémie : un mot, plusieurs sens liés", "la *tête* du chat, la *tête* du train"],
+            ["locution : un groupe figé", "*jeter l’éponge* = abandonner"]
+          ]
+        },
+        {
+          "id": "piege-poly",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Polysémie ou homonymie ?",
+          "text": "La *feuille* de l’arbre et la *feuille* de papier : un seul mot, deux sens liés (mince et plat). L’*avocat* du tribunal et l’*avocat* que l’on mange : deux mots d’origines différentes, **homonymes**."
+        },
+        {
+          "id": "ex-connotation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une publicité écrit « une demeure de caractère », et non « une vieille maison ». Pourquoi ?",
+          "competencies": ["c4.voc.relations.distinguer-nuances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« demeure » suggère l’élégance et l’histoire.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les deux expressions n’ont aucun rapport.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« demeure » est un mot familier.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le bâtiment est le même. La **connotation** change : « demeure de caractère » fait rêver, « vieille maison » beaucoup moins."
+        },
+        {
+          "id": "ex-locution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle a mis les pieds dans le plat. » Que veut dire cette locution ?",
+          "competencies": ["c4.voc.relations.distinguer-nuances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle a marché dans son assiette.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle a parlé d’un sujet gênant, sans délicatesse.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle a refusé de manger.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une locution se comprend **en bloc**, pas mot à mot."
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "title": "Un verbe, plusieurs constructions",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-verbes",
+          "type": "table",
+          "headers": ["Construction", "Sens"],
+          "rows": [
+            ["*tenir* un objet", "avoir en main"],
+            ["*tenir à* quelqu’un", "l’aimer, y être attaché"],
+            ["*tenir de* quelqu’un", "lui ressembler"],
+            ["*se tenir* bien", "se comporter"],
+            ["*jouer* / *jouer à* / *jouer de*", "s’amuser / un jeu, un sport / un instrument"]
+          ]
+        },
+        {
+          "id": "piege-prep",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La préposition fait partie du sens",
+          "text": "« Il manque **son train** » (il le rate). « Il manque **à sa mère** » (elle est triste sans lui). « Il manque **de temps** » (il n’en a pas assez)."
+        },
+        {
+          "id": "ex-tenir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il tient de son grand-père. » Que comprend-on ?",
+          "competencies": ["c4.voc.relations.interpreter-construction"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il lui donne la main.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il l’aime beaucoup.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il lui ressemble.",
+              "correct": true
+            }
+          ],
+          "explanation": "« tenir de » = ressembler. Aimer beaucoup serait « tenir à »."
+        },
+        {
+          "id": "ex-jouer",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec *du*, *au* ou *sur*.",
+          "competencies": ["c4.voc.relations.interpreter-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle joue {} violoncelle et {} handball.",
+          "bank": ["du", "sur", "au"],
+          "expected": ["du", "au"],
+          "explanation": "Jouer **de** + instrument ; jouer **à** + sport."
+        },
+        {
+          "id": "ex-laver",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le témoin s’est trompé. » / « Le témoin a trompé la police. » Quelle est la différence ?",
+          "competencies": ["c4.voc.relations.interpreter-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans la première, il fait une erreur ; dans la seconde, il ment.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Aucune : le sens est le même.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Dans la première, il ment ; dans la seconde, il fait une erreur.",
+              "correct": false
+            }
+          ],
+          "explanation": "Forme pronominale, *se tromper* : faire erreur. Avec un COD, *tromper quelqu’un* : l’induire en erreur volontairement."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-ex-lex",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **trois** mots du champ lexical du silence.",
+          "competencies": ["c4.voc.relations.grouper-champs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La maison muette attendait, le jardin s’était tu, et même le vent se taisait.",
+          "expected": [2, 8, 14],
+          "explanation": "« muette », « tu » (participe de *se taire*) et « taisait » disent l’absence de bruit."
+        },
+        {
+          "id": "ex-ex-sem",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« une clé de voiture », « la clé de l’énigme », « une clé de sol ». Que forment ces emplois ?",
+          "competencies": ["c4.voc.relations.grouper-champs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le champ sémantique de *clé*",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le champ lexical de la musique",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la famille du mot *clé*",
+              "correct": false
+            }
+          ],
+          "explanation": "Un seul mot, plusieurs sens."
+        },
+        {
+          "id": "ex-ex-intensite",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Du moins fort au plus fort.",
+          "competencies": ["c4.voc.relations.distinguer-nuances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} < {} < {}",
+          "bank": ["peur", "terreur", "inquiétude"],
+          "expected": ["inquiétude", "peur", "terreur"],
+          "explanation": "Trois synonymes, trois intensités."
+        },
+        {
+          "id": "ex-ex-homo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a pris un **bain** de soleil » et « Il range le **pain** » : *bain* et *pain* sont-ils homonymes ?",
+          "competencies": ["c4.voc.relations.distinguer-nuances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : ils s’écrivent presque pareil.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Oui : ils ont le même sens.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Non : ils ne se prononcent pas pareil.",
+              "correct": true
+            }
+          ],
+          "explanation": "Des homonymes ont la **même** prononciation, comme *pain* et *pin*. *Bain* et *pain* se ressemblent seulement."
+        },
+        {
+          "id": "ex-ex-antonyme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« une soupe **douce** », « une pente **douce** ». Quels sont les antonymes, dans l’ordre ?",
+          "competencies": ["c4.voc.relations.distinguer-nuances"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "raide, épicée",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "épicée, raide",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "dure, bruyante",
+              "correct": false
+            }
+          ],
+          "explanation": "Un mot polysémique a un contraire **différent** pour chaque sens."
+        },
+        {
+          "id": "ex-ex-manquer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Tu manques à tes amis. » Qui est triste ?",
+          "competencies": ["c4.voc.relations.interpreter-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "toi",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "tes amis",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "personne",
+              "correct": false
+            }
+          ],
+          "explanation": "*manquer à quelqu’un* : c’est l’autre qui ressent l’absence."
+        },
+        {
+          "id": "ex-ex-servir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Cette boite **sert à** ranger les vis. » « Elle **se sert de** cette boite. » Quel sens a « se servir de » ?",
+          "competencies": ["c4.voc.relations.interpreter-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "utiliser",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "être utile à",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "offrir à manger",
+              "correct": false
+            }
+          ],
+          "explanation": "*servir à* : être utile pour. *se servir de* : utiliser."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris un orage en six phrases. Emploie : quatre mots du champ lexical de la violence, deux synonymes d’intensité croissante, une locution, un verbe suivi de *à* ou *de*.",
+          "competencies": [
+            "c4.voc.relations.grouper-champs",
+            "c4.voc.relations.distinguer-nuances",
+            "c4.voc.relations.interpreter-construction"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Le ciel **gronde**, puis **rugit**. Une rafale **gifle** les volets. La grêle **mitraille** les tôles. Ma petite sœur est **inquiète**, bientôt **terrifiée**. Moi, je n’en **mène pas large** (locution). Je **tiens à** ma lampe comme à une amie."
+        }
+      ]
+    }
+  ]
+}

@@ -2157,6 +2157,721 @@
       "domaine": "grammaire-et-orthographe",
       "referenceOfficielle": "Arrêté du 18 février 2026, BO n°10 du 5 mars 2026, programme de français du cycle 4, Grammaire et orthographe grammaticale, Quatrième",
       "programme": "cycle4-2026"
+    },
+    {
+      "code": "c4.lec.comprendre.verifier-comprehension",
+      "intitule": "Vérifier sa compréhension de l'écrit de façon autonome",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.oeuvre.reconnaitre-esthetique",
+      "intitule": "Connaitre les caractéristiques majeures de l'esthétique des genres",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.soi.decouvrir-formes",
+      "intitule": "Découvrir différentes formes de l'écriture de soi et de l'autoportrait",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.soi.comprendre-entreprise",
+      "intitule": "Comprendre les raisons, le sens et la composition du récit de soi ou du portrait de soi",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.documents.analyser-image",
+      "intitule": "Décrire et analyser l'image fixe",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.satire.analyser-procedes",
+      "intitule": "Comprendre les modalités de la satire : ironie, grossissement, rabaissement, déplacement",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.satire.saisir-portee",
+      "intitule": "Saisir la portée et les limites de la satire, sa dimension morale et sociale",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.oeuvre.relier-oeuvre-art",
+      "intitule": "Relier une œuvre littéraire et une œuvre artistique",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.culture.situer-mouvements",
+      "intitule": "Avoir des repères d'histoire littéraire et culturelle",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.culture.percevoir-effets",
+      "intitule": "Percevoir les effets esthétiques de la langue littéraire et en analyser les sources",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.visions.celebrer-presence",
+      "intitule": "Comprendre que la poésie joue des ressources de la langue pour célébrer et interroger notre présence au monde",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.visions.comparer-regards",
+      "intitule": "Comprendre la diversité des visions poétiques du monde, du romantisme à nos jours",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.oeuvre.situer-epoque",
+      "intitule": "Situer les œuvres lues dans leur époque et leur contexte de création",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.comprendre.justifier-interpretation",
+      "intitule": "Justifier son interprétation en s'appuyant précisément sur le texte",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.cite.depasser-document",
+      "intitule": "Comprendre en quoi un texte littéraire dépasse le statut de document historique",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.cite.questionner-engagement",
+      "intitule": "S'interroger sur les notions d'engagement et de résistance",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.lec.documents.identifier-nature",
+      "intitule": "Connaitre les caractéristiques des documents non littéraires et composites",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "lecture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Lecture et compréhension de l'écrit et de l'image",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.progres.interroger-progres",
+      "intitule": "S'interroger sur l'idée de progrès scientifique, tantôt exalté, tantôt redouté",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.cul.progres.analyser-savant",
+      "intitule": "Analyser la figure du savant et les récits d'anticipation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "culture-litteraire-et-artistique",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Culture littéraire et artistique, Troisième",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.produire.inventer-selon-genre",
+      "intitule": "Rédiger un écrit d'invention qui s'inscrit dans un genre littéraire du programme, en assurant sa cohérence",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.produire.reemployer-lectures",
+      "intitule": "Transférer dans ses propres écrits le lexique et les tournures découverts en lecture",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.argumenter.identifier-procedes",
+      "intitule": "Repérer et identifier des procédés destinés à étayer une argumentation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.argumenter.structurer-texte",
+      "intitule": "Structurer clairement un texte argumentatif et l'illustrer",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.argumenter.moduler-propos",
+      "intitule": "Savoir recourir à la modalisation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.reviser.reperer-erreurs",
+      "intitule": "Identifier des zones d'erreurs possibles de manière autonome",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.reviser.controler-normes",
+      "intitule": "Prendre en compte les normes de l'écrit pour réviser et réécrire un texte",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.reflechir.formuler-reception",
+      "intitule": "Formuler par écrit sa réception d'une œuvre littéraire ou artistique",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.ecr.reflechir.expliquer-reponse",
+      "intitule": "Recourir aux écrits de travail et aux écrits réflexifs pour résumer, expliquer et justifier",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "ecriture",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Écriture",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.formation.connaitre-racines",
+      "intitule": "Connaitre le sens des préfixes et suffixes les plus fréquents et de certaines racines latines et grecques",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.formation.changer-classe",
+      "intitule": "Mettre en évidence les changements de catégorie syntaxique induits par la dérivation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.formation.expliquer-neologie",
+      "intitule": "Observer la néologie, les emprunts et l'évolution du sens des mots",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.orthographe.exploiter-etymologie",
+      "intitule": "Utiliser l'étymologie et les affixes pour orthographier les mots",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.relations.grouper-champs",
+      "intitule": "Grouper les mots par champ lexical, famille et champ sémantique, et les classer par degré",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.relations.distinguer-nuances",
+      "intitule": "Analyser le sens des mots : polysémie, synonymie, antonymie, homonymie, nuances et locutions",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.voc.relations.interpreter-construction",
+      "intitule": "Analyser la construction des verbes et les variations de sens",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "vocabulaire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Enrichir et structurer le lexique",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.constituants.approfondir-complements",
+      "intitule": "Reconnaitre le sujet dans les cas complexes et approfondir la connaissance du COD et du COI",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.constituants.identifier-attribut-cod",
+      "intitule": "Identifier l'attribut du COD",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.classes.differencier-determinants",
+      "intitule": "Différencier les déterminants, les pronoms et l'adjectif",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.classes.analyser-pronoms",
+      "intitule": "Identifier les pronoms, dont les pronoms adverbiaux, et ce qu'ils remplacent",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.classes.employer-degres",
+      "intitule": "Identifier l'adjectif et ses degrés : comparatif et superlatif",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.analyser-impersonnelle",
+      "intitule": "Analyser la phrase à la forme impersonnelle et sa valeur",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.marquer-emphase",
+      "intitule": "Marquer l'insistance ou l'emphase, recourir aux présentatifs",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.interpreter-passif",
+      "intitule": "Construire le passif et analyser ses effets de sens",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.decouper-propositions",
+      "intitule": "Distinguer phrase simple et phrase complexe, juxtaposition, coordination et subordination",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.utiliser-ponctuation",
+      "intitule": "Analyser le rôle syntaxique des signes de ponctuation et les utiliser à bon escient",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.identifier-infinitive",
+      "intitule": "Identifier la proposition subordonnée infinitive",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.phrase.identifier-participiale",
+      "intitule": "Identifier la proposition subordonnée participiale",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.constituants.trouver-fonction-relatif",
+      "intitule": "Identifier la fonction du pronom relatif dans la subordonnée",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.constituants.trouver-fonction-subordonnee",
+      "intitule": "Comprendre la fonction grammaticale des propositions subordonnées dans la phrase",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Analyser le fonctionnement de la phrase simple et de la phrase complexe",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.accords.accorder-verbe-complexe",
+      "intitule": "Maitriser l'accord du verbe dans les cas complexes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.accords.accorder-groupe-complexe",
+      "intitule": "Maitriser l'accord dans le groupe nominal complexe",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.accords.accorder-mis-en-apposition",
+      "intitule": "Maitriser l'accord de l'adjectif et du participe passé mis en apposition",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.accords.accorder-participe-auxiliaire",
+      "intitule": "Maitriser l'accord du participe passé avec être et avec avoir, cas simples",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.systematiser-temps-simples",
+      "intitule": "Systématiser la construction des temps simples à partir des bases verbales",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.construire-formes-composees",
+      "intitule": "Construire les temps composés de l'indicatif, du conditionnel et du subjonctif",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.reconnaitre-subjonctifs-passes",
+      "intitule": "Connaitre l'imparfait et le plus-que-parfait du subjonctif",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.interpreter-temps",
+      "intitule": "Mettre en évidence le lien entre le temps employé et le sens",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.conjugaison.choisir-mode",
+      "intitule": "Connaitre les principaux emplois des différents modes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Consolider l'orthographe lexicale et grammaticale",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.paroles.inserer-paroles",
+      "intitule": "Insérer dans un texte des paroles rapportées au discours direct et indirect",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Connaitre les différences entre l'oral et l'écrit",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.paroles.reconnaitre-indirect-libre",
+      "intitule": "Reconnaitre et employer le discours indirect libre",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Connaitre les différences entre l'oral et l'écrit",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.textes.interpreter-enonciation",
+      "intitule": "Identifier et interpréter les éléments de la situation d'énonciation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Construire les notions permettant l'analyse et l'élaboration des textes et des discours",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.textes.adapter-enonciation",
+      "intitule": "Prendre en compte la situation d'énonciation et ses accords dans l'écriture",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Construire les notions permettant l'analyse et l'élaboration des textes et des discours",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.textes.marquer-organisation",
+      "intitule": "Identifier et utiliser des marques d'organisation du texte",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Construire les notions permettant l'analyse et l'élaboration des textes et des discours",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.registres.determiner-niveau",
+      "intitule": "Repérer ce qui détermine et caractérise un niveau de langue",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Connaitre les différences entre l'oral et l'écrit",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gra.registres.transposer-oral",
+      "intitule": "Transposer des énoncés oraux à l'écrit et inversement",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "grammaire-et-orthographe",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, annexe 3, programme du cycle 4, Français, Étude de la langue, Connaitre les différences entre l'oral et l'écrit",
+      "programme": "cycle4-2020"
     }
   ]
 }

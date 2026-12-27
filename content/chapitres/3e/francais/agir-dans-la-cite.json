@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "id": "agir-dans-la-cite",
+  "title": "Agir dans la cité : individu et pouvoir",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 58,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Écrire dans la tourmente",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer un texte dans le siècle des guerres et des dictatures ;",
+            "prouver ton interprétation avec les mots du texte ;",
+            "dire ce que la littérature apporte de plus qu’un document ;",
+            "réfléchir à ce que veut dire s’engager, résister."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Le XXe siècle a connu deux guerres mondiales et des dictatures qui voulaient tout contrôler. Des écrivains ont pris la plume pour témoigner, alerter, résister. On dit qu’ils se sont **engagés**."
+        },
+        {
+          "id": "table-frise",
+          "type": "table",
+          "headers": ["Date", "Évènement"],
+          "rows": [
+            [
+              "1914",
+              "Début de la Première Guerre mondiale. Mobilisation générale en France, le 1er aout."
+            ],
+            ["1916", "Bataille de Verdun. Henri Barbusse, soldat, publie *Le Feu*."],
+            ["1918", "Armistice, le 11 novembre. Apollinaire publie *Calligrammes*."],
+            ["1922-1933", "Mussolini, puis Hitler arrivent au pouvoir. Staline dirige l’URSS."],
+            [
+              "1939-1945",
+              "Seconde Guerre mondiale. Résistance en France occupée. Génocide des Juifs et des Tsiganes."
+            ]
+          ]
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Le Feu* parait en 1916. Que peut-on en déduire ?",
+          "competencies": ["c4.lec.oeuvre.situer-epoque"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’auteur raconte une guerre finie depuis longtemps.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’auteur écrit pendant la guerre, sans savoir qui va gagner.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "L’auteur prédit la guerre.",
+              "correct": false
+            }
+          ],
+          "explanation": "La guerre finit en 1918. En 1916, publier ce livre est un acte, pas un souvenir."
+        }
+      ]
+    },
+    {
+      "id": "basculer",
+      "title": "Le jour où tout bascule",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-auto",
+          "type": "prose",
+          "text": "Fin juillet 1914. La guerre est toute proche. Apollinaire rentre de Deauville à Paris en voiture, avec son ami Rouveyre et un chauffeur."
+        },
+        {
+          "id": "texte-auto",
+          "type": "extract",
+          "layout": "verse",
+          "title": "La petite auto (extraits)",
+          "author": "Guillaume Apollinaire",
+          "work": "Calligrammes",
+          "date": "1918",
+          "edition": "Texte du projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Le 31 du mois d’Août 1914"
+            },
+            {
+              "text": "Je partis de Deauville un peu avant minuit"
+            },
+            {
+              "text": "Dans la petite auto de Rouveyre"
+            },
+            {
+              "text": "Avec son chauffeur nous étions trois",
+              "stanza": true
+            },
+            {
+              "text": "Nous dîmes adieu à toute une époque",
+              "stanza": true
+            },
+            {
+              "text": "Des géants furieux se dressaient sur l’Europe"
+            },
+            {
+              "text": "Les aigles quittaient leur aire attendant le soleil"
+            },
+            {
+              "text": "Les poissons voraces montaient des abîmes"
+            },
+            {
+              "text": "Les peuples accouraient pour se connaître à fond"
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "Nous arrivâmes à Paris",
+              "stanza": true
+            },
+            {
+              "text": "Au moment où l’on affichait la mobilisation"
+            },
+            {
+              "text": "Nous comprîmes mon camarade et moi"
+            },
+            {
+              "text": "Que la petite auto nous avait conduits dans une époque"
+            },
+            {
+              "text": "Nouvelle"
+            },
+            {
+              "text": "Et bien qu’étant déjà tous deux des hommes mûrs"
+            },
+            {
+              "text": "Nous venions cependant de naître"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "aire",
+              "definition": "nid des grands oiseaux de proie"
+            },
+            {
+              "term": "voraces",
+              "definition": "qui dévorent tout"
+            },
+            {
+              "term": "abîmes",
+              "definition": "très grandes profondeurs"
+            },
+            {
+              "term": "mobilisation",
+              "definition": "appel de tous les hommes en âge de combattre"
+            }
+          ]
+        },
+        {
+          "id": "ex-geants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Des géants furieux se dressaient sur l’Europe » : que représentent ces géants ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les pays qui entrent en guerre",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "de vrais monstres aperçus sur la route",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "les arbres de la forêt",
+              "correct": false
+            }
+          ],
+          "explanation": "« sur l’Europe », « furieux », puis « l’on affichait la **mobilisation** » : l’image donne un corps à la guerre.",
+          "about": {
+            "extract": "texte-auto",
+            "from": 5,
+            "to": 12
+          }
+        },
+        {
+          "id": "ex-se-connaitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les peuples accouraient pour se connaître à fond » : quel ton entends-tu ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une vraie joie de voyager",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une publicité pour l’automobile",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une ironie amère : ils accourent pour se battre",
+              "correct": true
+            }
+          ],
+          "explanation": "« accouraient » et « se connaître » évoquent une fête. Juste à côté, des géants, des poissons « voraces » : on comprend que la rencontre sera la guerre.",
+          "about": {
+            "extract": "texte-auto",
+            "from": 5,
+            "to": 9
+          }
+        },
+        {
+          "id": "ex-naitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nous venions cependant de naître » : que veut dire le poète ?",
+          "competencies": ["c4.cul.cite.depasser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils sont tous deux des nouveau-nés.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ils ont oublié leur passé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Un monde nouveau commence, et eux avec lui.",
+              "correct": true
+            }
+          ],
+          "explanation": "« des hommes mûrs » : ils sont adultes. Ils « naissent » à une « époque / Nouvelle ». Un livre d’histoire donne la date ; le poème donne le **vertige**.",
+          "about": {
+            "extract": "texte-auto",
+            "from": 11,
+            "to": 17
+          }
+        },
+        {
+          "id": "note-date",
+          "type": "callout",
+          "variant": "note",
+          "title": "Un poème n’est pas un registre",
+          "text": "Apollinaire date son départ du 31 aout. Mais la mobilisation a été affichée le 1er aout : le voyage a donc eu lieu un mois plus tôt. Pour un historien, c’est une erreur à corriger. Pour un poème, ce n’est pas le plus important. Voilà pourquoi on **croise** toujours les sources."
+        }
+      ]
+    },
+    {
+      "id": "soldats",
+      "title": "La voix des soldats",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-barbusse",
+          "type": "prose",
+          "text": "Henri Barbusse s’est engagé à quarante-et-un ans. Il a connu les tranchées. *Le Feu* a pour sous-titre *Journal d’une escouade* : un petit groupe de soldats. À la fin du livre, après une nuit de déluge et de combats, les survivants parlent."
+        },
+        {
+          "id": "texte-feu",
+          "type": "extract",
+          "layout": "prose",
+          "title": "C’est nous la matière de la guerre",
+          "author": "Henri Barbusse",
+          "work": "Le Feu, chapitre XXIV, « L’aube »",
+          "date": "1916",
+          "edition": "Texte du projet Gutenberg. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "— Après tout, qu’est-ce qui fait la grandeur et l’horreur de la guerre ?"
+            },
+            {
+              "text": "— C’est la grandeur des peuples."
+            },
+            {
+              "text": "— Mais les peuples, c’est nous !"
+            },
+            {
+              "text": "Celui qui avait dit cela me regardait, m’interrogeait."
+            },
+            {
+              "text": "— Oui, lui dis-je, oui, mon vieux frère, c’est vrai ! C’est avec nous seulement qu’on fait les batailles. C’est nous la matière de la guerre. La guerre n’est composée que de la chair et des âmes des simples soldats. C’est nous qui formons les plaines de morts et les fleuves de sang, nous tous — dont chacun est invisible et silencieux à cause de l’immensité de notre nombre. Les villes vidées, les villages détruits, c’est le désert de nous. Oui, c’est nous tous et c’est nous tout entiers."
+            },
+            {
+              "text": "— Oui, c’est vrai. C’est les peuples qui sont la guerre ; sans eux, il n’y aurait rien, rien, que quelques criailleries, de loin. Mais c’est pas eux qui la décident. C’est les maîtres qui les dirigent. […]"
+            },
+            {
+              "text": "Et tandis que nous nous apprêtons à rejoindre les autres, pour recommencer la guerre, le ciel noir, bouché d’orage, s’ouvre doucement au-dessus de nos têtes. Entre deux masses de nuées ténébreuses, un éclair tranquille en sort, et cette ligne de lumière, si resserrée, si endeuillée, si pauvre, qu’elle a l’air pensante, apporte tout de même la preuve que le soleil existe."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "chair",
+              "definition": "ici, les corps"
+            },
+            {
+              "term": "criailleries",
+              "definition": "cris et disputes sans importance"
+            },
+            {
+              "term": "nuées",
+              "definition": "gros nuages"
+            },
+            {
+              "term": "ténébreuses",
+              "definition": "très sombres"
+            },
+            {
+              "term": "endeuillée",
+              "definition": "qui porte le deuil"
+            }
+          ]
+        },
+        {
+          "id": "ex-nous",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Relis le paragraphe 5. Quel mot le narrateur répète-t-il pour parler des soldats ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« eux »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« nous »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« les Prussiens »",
+              "correct": false
+            }
+          ],
+          "explanation": "« C’est nous la matière », « c’est nous tous », « le désert de nous ». Il parle **parmi** eux, pas au-dessus d’eux.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 5,
+            "to": 5
+          }
+        },
+        {
+          "id": "ex-desert",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les villes vidées, les villages détruits, c’est le désert de nous. » Quelle interprétation le texte permet-il ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les lieux sont vides parce que ceux qui y vivaient sont partis ou morts.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Les soldats combattent dans le Sahara.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Les soldats n’aiment pas les villages.",
+              "correct": false
+            }
+          ],
+          "explanation": "« villes **vidées** », « plaines de morts » : le « désert », c’est l’absence des hommes. Appuie-toi toujours sur les mots voisins.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 5,
+            "to": 5
+          }
+        },
+        {
+          "id": "ex-responsables",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Selon le soldat du paragraphe 6, qui décide la guerre ?",
+          "competencies": ["c4.cul.cite.questionner-engagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les simples soldats",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« les maîtres qui les dirigent »",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "personne",
+              "correct": false
+            }
+          ],
+          "explanation": "Il accuse les dirigeants : « c’est pas eux [les peuples] qui la décident ». En pleine guerre, le dire était courageux.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 6,
+            "to": 6
+          }
+        },
+        {
+          "id": "ex-lumiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le livre s’achève sur une « ligne de lumière ». Un rapport militaire l’aurait-il notée ?",
+          "competencies": ["c4.cul.cite.depasser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : la météo est la seule information du passage.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Oui : elle indique l’heure de l’attaque.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Non : cette image donne un sens, un espoir fragile.",
+              "correct": true
+            }
+          ],
+          "explanation": "« si endeuillée, si pauvre » : on ne mesure pas une lumière avec ces mots. Elle « apporte tout de même la preuve que le soleil existe ».",
+          "about": {
+            "extract": "texte-feu",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "def-document",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Plus qu’un document",
+          "text": "Un **document** informe : dates, lieux, chiffres. Un **texte littéraire** peut aussi témoigner, mais il choisit, compose, invente des images. Il fait **ressentir** et **réfléchir**, même ceux qui n’ont pas connu l’évènement."
+        }
+      ]
+    },
+    {
+      "id": "engagement",
+      "title": "S’engager, résister",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-engagement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’engagement",
+          "text": "S’engager, c’est prendre parti publiquement, et accepter les risques. Un écrivain engagé met son art au service d’une cause : la paix, la justice, la liberté."
+        },
+        {
+          "id": "p-resistance",
+          "type": "prose",
+          "text": "Sous l’Occupation, écrire devient dangereux. Des poètes comme Paul Éluard, Robert Desnos ou Louis Aragon publient en secret, sous de faux noms. Desnos est arrêté en 1944 et meurt en déportation en 1945. Plusieurs de ces textes sont encore protégés par le droit d’auteur : Brio ne les reproduit pas, mais tu les trouveras au CDI. Cherche « Liberté » d’Éluard ou « Ce cœur qui haïssait la guerre » de Desnos."
+        },
+        {
+          "id": "piege-engagement",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Engagé ne veut pas dire neutre, ni menteur",
+          "text": "Un texte engagé défend un point de vue : ce n’est pas un article neutre. Mais il n’est pas faux pour autant. Demande-toi : que défend-il ? contre qui ? avec quelles preuves, quelles images ?"
+        },
+        {
+          "id": "ex-risque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les poètes de la Résistance signaient-ils d’un faux nom ?",
+          "competencies": ["c4.cul.cite.questionner-engagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour échapper à l’arrestation",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour vendre plus de livres",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parce que leurs poèmes étaient ratés",
+              "correct": false
+            }
+          ],
+          "explanation": "Publier contre l’occupant pouvait mener à la prison, à la déportation, à la mort."
+        },
+        {
+          "id": "ex-engage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui fait un acte d’engagement ?",
+          "competencies": ["c4.cul.cite.questionner-engagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une chanteuse qui dénonce une guerre sur scène, dans un pays où c’est interdit",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un écrivain qui raconte ses vacances",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une journaliste qui donne la météo",
+              "correct": false
+            }
+          ],
+          "explanation": "Prendre parti en public **et** courir un risque : les deux y sont."
+        }
+      ]
+    },
+    {
+      "id": "oeil",
+      "title": "Une cité sans secret",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-fable",
+          "type": "prose",
+          "text": "Un régime est dit **totalitaire** quand il veut contrôler toute la vie : le travail, les loisirs, les mots, les pensées. Voici une fable, écrite pour toi."
+        },
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le jour du sourire",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Le premier décret interdisait de se plaindre le matin. C’était raisonnable. Nous avons obéi."
+            },
+            {
+              "text": "Le deuxième demandait à chacun de sourire en passant devant la statue. Ce n’était pas grand-chose. Nous avons souri."
+            },
+            {
+              "text": "Puis le boulanger a disparu. Il avait souri trop tard. Sa boutique a été repeinte dans la nuit, et personne n’a demandé où il était. Il faisait beau. On nous a dit que le pain serait meilleur."
+            },
+            {
+              "text": "Hier, ma fille de six ans s’est arrêtée devant la statue. Elle l’a regardée longtemps, sans sourire. « Il est où, le boulanger ? » a-t-elle dit, très fort. Toute la place s’est retournée. Alors, une à une, les bouches ont cessé de sourire."
+            }
+          ]
+        },
+        {
+          "id": "ex-etapes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’était raisonnable. » « Ce n’était pas grand-chose. » Que montrent ces phrases ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les décrets sont vraiment utiles.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le narrateur est un proche du pouvoir.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On accepte peu à peu, un petit pas après l’autre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Chaque excuse prépare la suivante, plus grave. Le texte montre comment l’obéissance **s’installe**.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-boulanger",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que comprend-on à propos du boulanger ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a pris sa retraite.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le pouvoir l’a fait disparaitre.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il a déménagé pour trouver du meilleur pain.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Il avait souri trop tard », « repeinte dans la nuit », « personne n’a demandé » : le texte ne le dit pas, mais tout le prouve.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-enfant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel acte de résistance trouve-t-on ici ?",
+          "competencies": ["c4.cul.cite.questionner-engagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "voler du pain",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "poser tout haut la question que tous évitent",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "repeindre la statue",
+              "correct": false
+            }
+          ],
+          "explanation": "La question de l’enfant suffit : « les bouches ont cessé de sourire ». Résister, c’est parfois **dire ce qui est**.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 4,
+            "to": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 31,
+      "blocks": [
+        {
+          "id": "ex-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un poème évoque « les tranchées » et « les obus de Verdun ». À quel conflit le relies-tu ?",
+          "competencies": ["c4.lec.oeuvre.situer-epoque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la Première Guerre mondiale",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "la Seconde Guerre mondiale",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la Révolution française",
+              "correct": false
+            }
+          ],
+          "explanation": "La bataille de Verdun a lieu en 1916. Les tranchées marquent la guerre de 1914-1918."
+        },
+        {
+          "id": "ex-contexte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi le contexte aide-t-il à lire *Le Feu* ?",
+          "competencies": ["c4.lec.oeuvre.situer-epoque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On apprend que Barbusse a tout inventé sans jamais combattre.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "On sait que le livre a été écrit pour des enfants.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On comprend que ses soldats parlent alors que la guerre dure encore.",
+              "correct": true
+            }
+          ],
+          "explanation": "Barbusse a combattu, et publie en 1916. « recommencer la guerre » n’est pas une formule : c’est demain matin.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 7,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-preuve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu écris : « Le narrateur du *Feu* se sent proche des soldats. » Quelle citation le prouve le mieux ?",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« les villages détruits »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« le ciel noir »",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« oui, mon vieux frère »",
+              "correct": true
+            }
+          ],
+          "explanation": "« frère » dit la fraternité. Les autres mots décrivent le ciel et le paysage.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 5,
+            "to": 7
+          }
+        },
+        {
+          "id": "ex-document-ou-oeuvre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« 22 aout 1914 : environ 27 000 soldats français tués en un jour. » « nous tous — dont chacun est invisible et silencieux » Que fait la deuxième phrase, que la première ne fait pas ?",
+          "competencies": ["c4.cul.cite.depasser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle donne un chiffre plus exact.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle rend une voix à ceux que le nombre efface.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle indique la date du combat.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le chiffre est nécessaire, et effrayant. La littérature, elle, nous met **à la place** d’un homme."
+        },
+        {
+          "id": "ex-fable-pourquoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le jour du sourire » ne nomme ni pays ni date. Quel est l’effet ?",
+          "competencies": ["c4.cul.cite.depasser-document"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le lecteur peut y reconnaitre plusieurs dictatures, et rester vigilant.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le texte ne parle de rien de réel.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le lecteur sait exactement où se passe l’histoire.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une fable dépasse un évènement précis : elle avertit. C’est ce qu’un document daté ne peut pas faire.",
+          "about": {
+            "extract": "texte-brio"
+          }
+        },
+        {
+          "id": "ex-mots-peur",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **deux** pronoms qui montrent que le narrateur parle au nom d’un groupe.",
+          "competencies": ["c4.lec.comprendre.justifier-interpretation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Nous avons obéi, puis nous avons souri sans poser de question.",
+          "expected": [0, 4],
+          "explanation": "« Nous » : la responsabilité est partagée. Personne n’a rien dit."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Un matin, dans une ville où il est interdit de poser des questions, quelqu’un en pose une. Raconte la scène en vingt lignes.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis le lieu, et une règle absurde.",
+            "Montre que tout le monde obéit, sans l’expliquer.",
+            "Quelqu’un pose la question, tout haut.",
+            "Termine par la réaction des autres, sans dire ce qu’il faut en penser."
+          ],
+          "checklist": [
+            "La règle interdite apparait dans les cinq premières lignes.",
+            "La question est écrite au discours direct.",
+            "Je montre la peur par un geste ou un silence.",
+            "Je n’écris pas de morale à la fin."
+          ],
+          "solution": "À l’arrêt du tram, on regardait ses chaussures. C’était plus sûr. Le panneau disait : « Toute question retarde la ville. » Le tram de huit heures n’est pas venu. Celui de neuf heures non plus. Personne n’a bougé. Une dame a resserré son foulard. Un homme a fait semblant de lire un journal de la veille. Alors un garçon a posé son sac. Il a dit, comme on demande l’heure : « Pourquoi on attend ? » Le foulard s’est arrêté. Le journal s’est baissé. On a entendu le vent dans les fils. Au bout du quai, quelqu’un a répété, tout bas : « Pourquoi ? » Puis une autre voix. Et nous nous sommes mis à marcher, à pied, sur les rails."
+        }
+      ]
+    }
+  ]
+}

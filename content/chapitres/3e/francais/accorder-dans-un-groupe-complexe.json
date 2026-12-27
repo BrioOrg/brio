@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "accorder-dans-un-groupe-complexe",
+  "title": "Accorder dans un groupe nominal complexe",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "accorder un adjectif avec plusieurs noms ;",
+            "employer *tout, chaque, leur, même, quelque* sans faute ;",
+            "accorder un mot mis en apposition."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Dans un groupe nominal, le **nom noyau** commande. Le déterminant, l’adjectif, le participe le suivent en genre et en nombre. Encore faut-il trouver **quel** nom commande."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif.",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "des nuits (froid) {}",
+          "expected": [["froides"]],
+          "explanation": "« nuits » : féminin pluriel."
+        }
+      ]
+    },
+    {
+      "id": "noms",
+      "title": "Plusieurs noms, plusieurs adjectifs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-noms",
+          "type": "table",
+          "headers": ["Cas", "Accord", "Exemple"],
+          "rows": [
+            ["deux noms féminins", "féminin pluriel", "une jupe et une veste **grises**"],
+            [
+              "un nom masculin et un nom féminin",
+              "**masculin pluriel**",
+              "une chemise et un gilet **gris**"
+            ],
+            [
+              "un nom pluriel, deux adjectifs au singulier",
+              "chacun qualifie une seule chose",
+              "les équipes **française** et **italienne**"
+            ]
+          ]
+        },
+        {
+          "id": "tip-lequel",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Qui est décrit ?",
+          "text": "Une **corbeille de fruits mûrs** : ce sont les fruits qui sont mûrs. Une **corbeille de fruits tressée** : c’est la corbeille qui est tressée. Le sens décide."
+        },
+        {
+          "id": "piege-voisin",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le voisin n’est pas toujours le chef",
+          "text": "Avec deux noms, l’adjectif placé après les deux se met au **pluriel** : « un pull et une écharpe **chauds** ». Pour l’oreille, place le nom masculin en dernier : « une écharpe et un pull chauds »."
+        },
+        {
+          "id": "ex-deux-noms",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif avec les deux noms.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "une tasse et une assiette (blanc) {}",
+          "expected": [["blanches"]],
+          "explanation": "Deux noms féminins : féminin pluriel."
+        },
+        {
+          "id": "ex-mixte",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif avec les deux noms.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "une lampe et un fauteuil (ancien) {}",
+          "expected": [["anciens"]],
+          "explanation": "Un féminin et un masculin : masculin pluriel."
+        },
+        {
+          "id": "ex-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« un panier de cerises trop … » Le panier est trop lourd. Quelle forme choisir ?",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "lourdes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "lourd",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "lourds",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est **le panier** qui est lourd : masculin singulier."
+        }
+      ]
+    },
+    {
+      "id": "determinants",
+      "title": "*Tout, chaque, leur, quelque, même*",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-tout",
+          "type": "table",
+          "headers": ["Mot", "Règle", "Exemple"],
+          "rows": [
+            ["*tout* + nom", "s’accorde", "**toute** la nuit, **tous** les jours"],
+            [
+              "*tout* + adjectif (= *très*)",
+              "adverbe : invariable, sauf devant un féminin commençant par une consonne ou un *h* aspiré",
+              "ils sont **tout** contents ; elle est **toute** petite"
+            ],
+            ["*chaque*", "**toujours au singulier**", "chaque élève"],
+            [
+              "*leur* + nom",
+              "un seul par personne ou plusieurs ?",
+              "Ils ont mis **leur** casque / **leurs** gants."
+            ],
+            [
+              "*même* entre le déterminant et le nom, ou après un pronom",
+              "s’accorde ; mais invariable au sens de *y compris*",
+              "les **mêmes** idées, nous-**mêmes** ; **même** les enfants"
+            ],
+            ["*quelque(s)*", "*quelques* = plusieurs", "**quelques** minutes"]
+          ]
+        },
+        {
+          "id": "piege-chaque",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Chaque* ne prend jamais de *s*",
+          "text": "« chaque jour**s** » n’existe pas : on regarde les jours **un par un**. Mais « **tous les** jours » est au pluriel."
+        },
+        {
+          "id": "ex-tout-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris *tout*, *toute*, *tous* ou *toutes*.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} les fenêtres étaient ouvertes.",
+          "expected": [["Toutes"]],
+          "explanation": "Déterminant devant « les fenêtres », féminin pluriel."
+        },
+        {
+          "id": "ex-tout-adv",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les garçons étaient … surpris. » (= très surpris) Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tout",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "tous",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "toutes",
+              "correct": false
+            }
+          ],
+          "explanation": "« tout » veut dire *très* : adverbe, invariable devant le masculin. « tous surpris » voudrait dire *surpris sans exception* : ce n’est pas le sens demandé."
+        },
+        {
+          "id": "ex-chaque",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Mets le nom à la forme qui convient.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "À chaque (escale) {}, il envoyait une carte.",
+          "expected": [["escale"]],
+          "explanation": "« chaque » : toujours le singulier."
+        }
+      ]
+    },
+    {
+      "id": "apposition",
+      "title": "L’apposition s’accorde aussi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-apposition",
+          "type": "prose",
+          "text": "« **Épuisées** mais **fières**, les randonneuses atteignirent le col. » Le mot détaché par une virgule est mis en **apposition**. Il s’accorde avec le nom qu’il décrit, même si ce nom est loin."
+        },
+        {
+          "id": "def-apposition",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’adjectif ou le participe apposé",
+          "text": "Séparé par une ou deux **virgules**, il s’accorde en genre et en nombre avec le nom ou le pronom qu’il précise. **Cherche qui est décrit**, avant ou après."
+        },
+        {
+          "id": "piege-apposition",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne t’accorde pas avec le premier nom venu",
+          "text": "« **Couverte** de neige, au milieu des sapins, la cabane semblait dormir. » Qu’est-ce qui est couvert ? La cabane. « sapins » est un piège."
+        },
+        {
+          "id": "ex-appo-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe.",
+          "competencies": ["c4.gra.accords.accorder-mis-en-apposition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "(perdre) {} dans le brouillard, les marins sonnaient la cloche.",
+          "expected": [["Perdus"]],
+          "explanation": "Qui est perdu ? **les marins** : masculin pluriel."
+        },
+        {
+          "id": "ex-appo-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif.",
+          "competencies": ["c4.gra.accords.accorder-mis-en-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La voisine, (inquiet) {}, frappa à la porte.",
+          "expected": [["inquiète"]],
+          "explanation": "« inquiète » décrit « La voisine »."
+        },
+        {
+          "id": "ex-appo-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« … par le bruit, elles se turent. » Quelle forme convient ?",
+          "competencies": ["c4.gra.accords.accorder-mis-en-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Surpris",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Surprises",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Surprise",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pronom « elles » est féminin pluriel : c’est lui qui commande."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-ex-gn",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif avec les deux noms.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "un couloir et une cour (désert) {}",
+          "expected": [["déserts"]],
+          "explanation": "Masculin + féminin : masculin pluriel."
+        },
+        {
+          "id": "ex-ex-tout",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris *tout*, *toute*, *tous* ou *toutes*.",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il a plu {} la semaine.",
+          "expected": [["toute"]],
+          "explanation": "« la semaine » : féminin singulier."
+        },
+        {
+          "id": "ex-ex-singulier",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « tous les » par « chaque ».",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tous les matins, un héron se pose ici.",
+          "expected": ["Chaque matin, un héron se pose ici."],
+          "explanation": "« chaque » impose le singulier : « matin »."
+        },
+        {
+          "id": "ex-ex-appo",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe.",
+          "competencies": ["c4.gra.accords.accorder-mis-en-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "(poser) {} sur le rebord, la tasse brillait au soleil.",
+          "expected": [["Posée"]],
+          "explanation": "C’est **la tasse** qui est posée."
+        },
+        {
+          "id": "ex-ex-feminin",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « le danseur » par « la danseuse ». Fais tous les accords.",
+          "competencies": ["c4.gra.accords.accorder-mis-en-apposition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Essoufflé et heureux, le danseur salua.",
+          "expected": ["Essoufflée et heureuse, la danseuse salua."],
+          "explanation": "Les deux mots apposés suivent le nouveau nom."
+        },
+        {
+          "id": "ex-ex-equipes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« les cuisines indienne et mexicaine » : pourquoi les adjectifs sont-ils au singulier ?",
+          "competencies": ["c4.gra.accords.accorder-groupe-complexe"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’auteur a oublié les *s*.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un adjectif de nationalité est toujours invariable.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il y a une cuisine indienne et une cuisine mexicaine.",
+              "correct": true
+            }
+          ],
+          "explanation": "Chaque adjectif ne qualifie qu’**une** cuisine. Le nom, lui, est au pluriel : elles sont deux."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Décris la vitrine d’un antiquaire en six phrases : deux noms avec un seul adjectif, *toute* ou *tous*, *chaque*, et deux appositions.",
+          "competencies": [
+            "c4.gra.accords.accorder-groupe-complexe",
+            "c4.gra.accords.accorder-mis-en-apposition"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Une montre et un collier **dorés** dorment sur du velours. **Tous** les prix sont écrits à la main. **Chaque** objet a son étiquette. **Couverte** de poussière, une poupée nous regarde. Une horloge, **arrêtée** depuis longtemps, indique midi. **Toute** la rue s’y reflète."
+        }
+      ]
+    }
+  ]
+}

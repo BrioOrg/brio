@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "reecrire-et-reviser",
+  "title": "Réécrire et réviser",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "savoir où chercher tes erreurs ;",
+            "réviser en plusieurs passages, un seul objectif à la fois ;",
+            "réussir l’exercice de réécriture du brevet."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Relire « pour voir » ne montre rien : ton œil lit ce que tu **voulais** écrire. Il faut relire avec une **question précise**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Trois enfant joue. » Combien de mots faut-il corriger ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "deux",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "aucun",
+              "correct": false
+            }
+          ],
+          "explanation": "« Trois enfant**s** jou**ent** » : le nom, puis le verbe."
+        }
+      ]
+    },
+    {
+      "id": "zones",
+      "title": "Les zones à risque",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-zones",
+          "type": "table",
+          "headers": ["Où regarder ?", "La question", "Exemple d’erreur"],
+          "rows": [
+            ["un verbe", "Quel est son sujet ?", "*Je les voient.*"],
+            ["un mot en *-é* ou *-er*", "*vendu* ou *vendre* ?", "*Il a manger.*"],
+            ["un participe avec *avoir*", "Le COD est-il avant ?", "*la lettre que j’ai lu*"],
+            ["*a, ou, son, se, leur…*", "Quel mot de remplacement ?", "*Il ce lève.*"],
+            ["un adjectif loin du nom", "Qui est décrit ?", "*Fatigué, Lina dort.*"],
+            [
+              "une phrase longue",
+              "Où sont le sujet, le verbe, les points ?",
+              "deux phrases collées par une virgule"
+            ]
+          ]
+        },
+        {
+          "id": "tip-mes-erreurs",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Tiens ta propre liste",
+          "text": "Reprends tes trois dernières copies. Quelles erreurs reviennent ? Note-les : ce sont **tes** zones à risque, à vérifier d’abord."
+        },
+        {
+          "id": "table-homo",
+          "type": "table",
+          "headers": ["J’hésite entre…", "Je remplace par…"],
+          "rows": [
+            ["*a / à*", "*avait*"],
+            ["*ou / où*", "*ou bien*"],
+            ["*son / sont*", "*étaient*"],
+            ["*ce / se*", "*se* est devant un verbe pronominal : je **me** lève"],
+            ["*leur / leurs*", "*leur* devant un verbe (= *lui*) ne prend jamais de *s*"]
+          ]
+        },
+        {
+          "id": "ex-zone-1",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **deux** mots mal orthographiés.",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Il à perdu ses clés, mais il ne ce fâche pas.",
+          "expected": [1, 8],
+          "explanation": "« Il **avait** perdu » → *a*. « je ne **me** fâche pas » → *se*."
+        },
+        {
+          "id": "ex-zone-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je leurs ai prêté mon vélo. » Où est l’erreur ?",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« prêté » : il faut écrire *prêter*",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "« leurs » : devant un verbe, *leur* est invariable",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "« ai » : il faut écrire *est*",
+              "correct": false
+            }
+          ],
+          "explanation": "*Je lui ai prêté* → « Je **leur** ai prêté ». Après *avoir*, le participe *prêté* est juste."
+        },
+        {
+          "id": "ex-zone-3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Cachée sous l’escalier, mon frère attendait. » Où est l’erreur ?",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Cachée » : il faut *Caché*",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« attendait » : il faut *attendaient*",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "il n’y en a pas",
+              "correct": false
+            }
+          ],
+          "explanation": "Qui est caché ? *mon frère*, masculin singulier. L’adjectif placé loin du nom est une zone à risque."
+        }
+      ]
+    },
+    {
+      "id": "passages",
+      "title": "Réviser en quatre passages",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "regle-passages",
+          "type": "list",
+          "items": [
+            "**Le sens** : l’histoire ou l’idée se comprend-elle ? Manque-t-il un mot ?",
+            "**Les phrases** : une majuscule, un point, un verbe conjugué ; pas trop de *et*, pas trop de *il y a*.",
+            "**Les accords** : verbes, puis groupes nominaux, puis participes.",
+            "**L’orthographe et la présentation** : mots difficiles, accents, alinéas, guillemets."
+          ]
+        },
+        {
+          "id": "tip-envers",
+          "type": "callout",
+          "variant": "tip",
+          "title": "À l’envers",
+          "text": "Pour l’orthographe, commence par la **dernière** phrase, et remonte. Tu ne suis plus l’histoire : tu vois enfin les mots."
+        },
+        {
+          "id": "piege-tout",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne cherche pas tout en même temps",
+          "text": "Quatre relectures rapides valent mieux qu’une longue. À chaque passage, **une seule** question."
+        },
+        {
+          "id": "ex-norme-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il pleut nous restons à l’intérieur. » Quelle correction est juste ?",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il pleut nous. Restons à l’intérieur.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il pleut. nous restons à l’intérieur.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il pleut. Nous restons à l’intérieur.",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux verbes conjugués, deux idées : un point, puis une **majuscule**."
+        },
+        {
+          "id": "ex-norme-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle présentation du dialogue respecte les normes ?",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tu viens demanda hugo",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tu viens, demanda, Hugo ?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "— Tu viens ? demanda Hugo.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un tiret, une majuscule, un point d’interrogation juste après la question."
+        }
+      ]
+    },
+    {
+      "id": "reecriture",
+      "title": "La réécriture du brevet",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-reecriture",
+          "type": "prose",
+          "text": "On te donne un passage et une consigne : « Récris en remplaçant *il* par *elles* ». On compte les **modifications** oubliées, et les erreurs de copie !"
+        },
+        {
+          "id": "regle-reecriture",
+          "type": "list",
+          "items": [
+            "Je **souligne** tout ce qui dépend du mot à changer : verbes, possessifs, pronoms, adjectifs, participes.",
+            "Je récris, sans rien changer d’autre.",
+            "Je compare **mot à mot** avec l’original."
+          ]
+        },
+        {
+          "id": "table-reecriture",
+          "type": "table",
+          "headers": ["Avec *il*", "Avec *elles*"],
+          "rows": [
+            ["Il est assis.", "Elles sont assises."],
+            ["Il pose son sac.", "Elles posent leur sac."],
+            ["Il se tait, inquiet.", "Elles se taisent, inquiètes."]
+          ]
+        },
+        {
+          "id": "piege-reecriture",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne corrige pas le voisin",
+          "text": "« Il regarde **les** oiseaux qui **chantent** » → « Elles regardent les oiseaux qui chantent ». « chantent » ne dépend pas du sujet changé : on n’y touche pas."
+        },
+        {
+          "id": "ex-reec-1",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Il » par « Elles ». Fais tous les changements.",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il est parti sans son chapeau.",
+          "expected": [
+            "Elles sont parties sans leur chapeau.",
+            "Elles sont parties sans leurs chapeaux."
+          ],
+          "explanation": "Auxiliaire, participe, possessif : trois changements."
+        },
+        {
+          "id": "ex-reec-2",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets les verbes à l’imparfait.",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le vent souffle et les volets claquent.",
+          "expected": ["Le vent soufflait et les volets claquaient."],
+          "explanation": "Un verbe au singulier, un au pluriel."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-ex-1",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **deux** mots mal accordés.",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La lune éclaire les toits endormi et les chats rentre chez eux.",
+          "expected": [5, 9],
+          "explanation": "« toits endormi**s** » ; « les chats rentr**ent** »."
+        },
+        {
+          "id": "ex-ex-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle a décider de partir. » Quel test montre l’erreur ?",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle a *vendre* : il faut un infinitif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Elle a *vendu* : il faut un participe, *décidé*",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Elle *vendait* : il faut un imparfait",
+              "correct": false
+            }
+          ],
+          "explanation": "Après *avoir*, toujours un participe passé."
+        },
+        {
+          "id": "ex-ex-3",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Le visiteur » par « Les visiteuses ». Fais tous les changements.",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le visiteur, étonné, s’arrête devant son portrait.",
+          "expected": [
+            "Les visiteuses, étonnées, s’arrêtent devant leur portrait.",
+            "Les visiteuses, étonnées, s’arrêtent devant leurs portraits."
+          ],
+          "explanation": "Un nom, un participe apposé, un verbe, un possessif."
+        },
+        {
+          "id": "ex-ex-4",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « je » par « nous » (des garçons). Fais tous les changements.",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je suis revenu avec mes amis.",
+          "expected": ["Nous sommes revenus avec nos amis."],
+          "explanation": "« sommes », « revenus », « nos »."
+        },
+        {
+          "id": "ex-ex-5",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Il » par « Elle ». Fais seulement les changements nécessaires.",
+          "competencies": ["c4.ecr.reviser.controler-normes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 2,
+          "source": "Il est resté muet devant les tableaux immenses.",
+          "expected": ["Elle est restée muette devant les tableaux immenses."],
+          "explanation": "« restée » et « muette » dépendent d’« Elle ». « immenses » dépend de « tableaux » : on n’y touche pas."
+        },
+        {
+          "id": "ex-ex-6",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La chanson que j’ai entendu était belle. » Quelle zone à risque vérifier ?",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le participe passé avec *avoir*, car le COD est avant",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’adjectif « belle », car il est loin du nom",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le verbe « était », car son sujet est au pluriel",
+              "correct": false
+            }
+          ],
+          "explanation": "« que » = la chanson, avant le verbe : « entendue ». « belle » et « était » sont justes."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Reprends un de tes textes de cette année. Fais les quatre passages, avec une couleur pour chacun. Compte les corrections par zone, puis écris tes trois vérifications personnelles pour le brevet.",
+          "competencies": ["c4.ecr.reviser.reperer-erreurs", "c4.ecr.reviser.controler-normes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple de bilan : « Sens : 1 mot oublié. Phrases : 3 points ajoutés. Accords : 5, dont 4 verbes. Orthographe : 2. Mes trois vérifications : **1.** le sujet de chaque verbe ; **2.** *-é* ou *-er* ; **3.** un point à la fin de chaque idée. »"
+        }
+      ]
+    }
+  ]
+}

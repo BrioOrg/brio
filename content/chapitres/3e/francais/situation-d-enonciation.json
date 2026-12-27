@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "id": "situation-d-enonciation",
+  "title": "Qui parle, à qui, quand, où ?",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "retrouver la situation d’un énoncé : qui, à qui, où, quand ;",
+            "distinguer un énoncé ancré et un énoncé coupé de sa situation ;",
+            "changer de narrateur sans oublier un accord ;",
+            "organiser un texte avec des connecteurs."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Tu trouves ce mot par terre : « Rendez-vous **ici demain**, **je t’**apporterai **ce que tu sais**. » Rien n’est compréhensible ! Il te manque la **situation d’énonciation**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « Je t’attends », qui est désigné par « t’ » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la personne à qui l’on parle",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "la personne qui parle",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une personne absente",
+              "correct": false
+            }
+          ],
+          "explanation": "*je* : celui qui parle. *tu, te* : celui à qui l’on parle."
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "title": "La situation d’énonciation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-situation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Quatre questions",
+          "text": "**Qui** parle ? (*je, nous, mon*) **À qui** ? (*tu, vous, ton*) **Où** ? (*ici, là-bas, ce banc*) **Quand** ? (*maintenant, hier, demain*) Ces mots changent de sens selon la situation."
+        },
+        {
+          "id": "table-ancre",
+          "type": "table",
+          "headers": ["Énoncé ancré dans la situation", "Énoncé coupé de la situation"],
+          "rows": [
+            ["*je, tu, nous*", "*il, elle, ils, elles*"],
+            ["*ici, aujourd’hui, demain, hier*", "*là, ce jour-là, le lendemain, la veille*"],
+            ["présent, passé composé, futur, imparfait", "passé simple, imparfait"],
+            [
+              "lettre, dialogue, journal intime, discours",
+              "conte, roman à la troisième personne, livre d’histoire"
+            ]
+          ]
+        },
+        {
+          "id": "piege-je",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Je* n’est pas toujours un énoncé ancré",
+          "text": "Dans un roman, un narrateur peut dire « je » et raconter au passé simple : « Je **partis** le **lendemain** ». Regarde **tous** les indices, pas un seul."
+        },
+        {
+          "id": "ex-indices",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **deux** mots, un de lieu et un de temps, que l’on ne comprend que si l’on sait où et quand la phrase est écrite.",
+          "competencies": ["c4.gra.textes.interpreter-enonciation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Je t’écris d’ici, mais je pars demain avec ma sœur.",
+          "expected": [4, 8],
+          "explanation": "« ici » : là où je suis. « demain » : le jour après celui où j’écris."
+        },
+        {
+          "id": "ex-coupe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel énoncé est **coupé** de la situation d’énonciation ?",
+          "competencies": ["c4.gra.textes.interpreter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Demain, je quitterai ce palais.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Hier, nous avons quitté le palais.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le lendemain, la reine quitta le palais.",
+              "correct": true
+            }
+          ],
+          "explanation": "Passé simple, « le lendemain », troisième personne. Dans les autres, il faut savoir **quand** l’on parle."
+        },
+        {
+          "id": "ex-date",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Hier, il a gelé. » Tu trouves cette phrase dans un carnet. Que te faut-il pour savoir quand il a gelé ?",
+          "competencies": ["c4.gra.textes.interpreter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le nom de la ville",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le nom du propriétaire",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la date à laquelle la phrase a été écrite",
+              "correct": true
+            }
+          ],
+          "explanation": "« Hier » se compte à partir du jour où l’on écrit."
+        }
+      ]
+    },
+    {
+      "id": "changer",
+      "title": "Changer de personne",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-changer",
+          "type": "prose",
+          "text": "Au brevet, un exercice de **réécriture** demande souvent : « Remplace *je* par *nous* ». Il faut alors tout suivre : pronoms, possessifs, verbes, participes, adjectifs."
+        },
+        {
+          "id": "table-suivre",
+          "type": "table",
+          "headers": ["Ce qui change", "*je* → *nous*"],
+          "rows": [
+            ["pronoms", "je me → nous nous"],
+            ["possessifs", "mon sac → notre sac ; mes amis → nos amis"],
+            ["verbe", "je pars → nous partons"],
+            ["adjectifs et participes", "je suis prêt → nous sommes prêts"]
+          ]
+        },
+        {
+          "id": "piege-je-tu",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Avec *je* et *tu*, l’adjectif dépend de la personne",
+          "text": "« Je suis **contente** » : c’est une femme ou une fille qui parle. L’accord nous renseigne sur celui ou celle qui dit *je*."
+        },
+        {
+          "id": "ex-qui-parle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je suis née ici et j’y suis restée. » Que sait-on de la personne qui parle ?",
+          "competencies": ["c4.gra.textes.adapter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est un homme ou un garçon.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est une femme ou une fille.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "On ne peut rien savoir.",
+              "correct": false
+            }
+          ],
+          "explanation": "« né**e** », « resté**e** » : les participes sont au féminin."
+        },
+        {
+          "id": "ex-je-nous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « je » par « nous ». Fais tous les changements.",
+          "competencies": ["c4.gra.textes.adapter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je range mes affaires.",
+          "expected": ["Nous rangeons nos affaires."],
+          "explanation": "Verbe et possessif suivent la personne. *rangeons* garde un *e*."
+        },
+        {
+          "id": "ex-tu-vous",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « tu » par « vous » (plusieurs personnes). Fais tous les changements.",
+          "competencies": ["c4.gra.textes.adapter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu es arrivé avec ton frère.",
+          "expected": [
+            "Vous êtes arrivés avec votre frère.",
+            "Vous êtes arrivées avec votre frère.",
+            "Vous êtes arrivés avec vos frères.",
+            "Vous êtes arrivées avec vos frères."
+          ],
+          "explanation": "« êtes » ; participe au pluriel ; « votre »."
+        }
+      ]
+    },
+    {
+      "id": "organiser",
+      "title": "Guider son lecteur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-connecteurs",
+          "type": "table",
+          "headers": ["Lien", "Connecteurs"],
+          "rows": [
+            ["temps", "d’abord, puis, ensuite, enfin, soudain"],
+            ["lieu", "au loin, à gauche, plus bas"],
+            ["cause", "car, en effet, parce que"],
+            ["conséquence", "donc, c’est pourquoi, ainsi"],
+            ["opposition", "mais, cependant, pourtant, en revanche"],
+            ["ajout", "de plus, en outre, également"]
+          ]
+        },
+        {
+          "id": "p-marques",
+          "type": "prose",
+          "text": "D’autres marques organisent un texte : le **titre**, les **paragraphes** (une idée, un alinéa), la **ponctuation**, les caractères gras. Elles se voient avant même de lire."
+        },
+        {
+          "id": "piege-connecteur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un connecteur n’est pas une décoration",
+          "text": "« Il était fatigué. **En effet**, il s’endormit. » : faux. S’endormir est une **conséquence** : *donc*. « En effet » annonce une **explication** : « Il s’endormit. En effet, il était fatigué. »"
+        },
+        {
+          "id": "ex-conn-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La route est barrée ; … nous ferons un détour. » Quel connecteur convient ?",
+          "competencies": ["c4.gra.textes.marquer-organisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "c’est pourquoi",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "de plus",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "en effet",
+              "correct": false
+            }
+          ],
+          "explanation": "Le détour est la **conséquence** de la route barrée."
+        },
+        {
+          "id": "ex-conn-2",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.textes.marquer-organisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle connaissait la réponse ; {}, elle se tut. {}, elle craignait de se tromper.",
+          "bank": ["En effet", "Donc", "pourtant"],
+          "expected": ["pourtant", "En effet"],
+          "explanation": "Se taire **malgré** ce qu’on sait : opposition. Craindre de se tromper **explique** son silence."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Carte postale",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Porto, le 12 juillet. Chère Lou, je t’écris d’un café au bord du fleuve. Hier, nous avons gouté des sardines grillées. Tu aurais adoré !"
+            },
+            {
+              "text": "Demain, nous prenons le train pour Lisbonne. J’ai glissé dans cette enveloppe un ticket de tramway. Garde-le pour ton carnet. Ton cousin, Bastien."
+            }
+          ]
+        },
+        {
+          "id": "ex-ex-qui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quelle date Bastien a-t-il gouté des sardines ?",
+          "competencies": ["c4.gra.textes.interpreter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le 12 juillet",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le 11 juillet",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le 13 juillet",
+              "correct": false
+            }
+          ],
+          "explanation": "« Hier » se compte à partir du jour où il écrit : le 12 juillet.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ex-coupe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un narrateur raconte ce voyage au passé simple. Par quoi remplace-t-il « Demain » ?",
+          "competencies": ["c4.gra.textes.interpreter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "hier",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aujourd’hui",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le lendemain",
+              "correct": true
+            }
+          ],
+          "explanation": "Le récit est coupé du moment où l’on écrit : *demain* devient *le lendemain*.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-ex-il",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « je » par « il ». Fais tous les changements.",
+          "competencies": ["c4.gra.textes.adapter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je cherche mes clés dans ma poche.",
+          "expected": ["Il cherche ses clés dans sa poche."],
+          "explanation": "*mes, ma* deviennent *ses, sa*."
+        },
+        {
+          "id": "ex-ex-elles",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « Je » par « Elles ». Fais tous les changements.",
+          "competencies": ["c4.gra.textes.adapter-enonciation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je suis perdu.",
+          "expected": ["Elles sont perdues."],
+          "explanation": "Verbe au pluriel, participe au féminin pluriel."
+        },
+        {
+          "id": "ex-ex-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel ensemble de connecteurs convient pour expliquer une recette ?",
+          "competencies": ["c4.gra.textes.marquer-organisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "d’abord, ensuite, enfin",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "cependant, pourtant, mais",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "car, en effet, parce que",
+              "correct": false
+            }
+          ],
+          "explanation": "Une recette suit un **ordre dans le temps**."
+        },
+        {
+          "id": "ex-ex-conn",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le musée est gratuit. … , peu de gens y vont. » Quel connecteur choisir, et pourquoi ?",
+          "competencies": ["c4.gra.textes.marquer-organisation"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "*Pourtant* : la suite surprend",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "*Donc* : la suite est logique",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "*De plus* : on ajoute une qualité",
+              "correct": false
+            }
+          ],
+          "explanation": "On s’attend à une foule, c’est le contraire : **opposition**."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Écris un message qui n’est compréhensible que si l’on connait la situation. Puis récris-le pour qu’un inconnu, dans cent ans, comprenne tout.",
+          "competencies": [
+            "c4.gra.textes.interpreter-enonciation",
+            "c4.gra.textes.adapter-enonciation",
+            "c4.gra.textes.marquer-organisation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : « **Je te le rends ici, demain.** » → « Le mardi 6 mai 2025, devant la bibliothèque de Rennes, Aya Dumas rendra à Paul Le Goff le vélo qu’elle lui a emprunté. »"
+        }
+      ]
+    }
+  ]
+}

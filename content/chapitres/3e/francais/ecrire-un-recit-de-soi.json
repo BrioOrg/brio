@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "id": "ecrire-un-recit-de-soi",
+  "title": "Écrire un récit de soi",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Écrire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 57,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "écrire un souvenir, vrai ou inventé, qui respecte les règles du genre ;",
+            "garder un récit cohérent du début à la fin ;",
+            "réemployer des tournures trouvées chez les écrivains."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "« Raconte un souvenir » : c’est un sujet fréquent au brevet. Le piège : tout raconter. Un bon récit de soi tient souvent en **un seul moment**, bien regardé."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une autobiographie, qui dit « je » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’auteur, qui raconte sa propre vie",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "un personnage inventé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le lecteur",
+              "correct": false
+            }
+          ],
+          "explanation": "Auteur, narrateur et personnage sont la même personne."
+        }
+      ]
+    },
+    {
+      "id": "genre",
+      "title": "Respecter le genre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-genre",
+          "type": "table",
+          "headers": ["Genre", "Qui raconte ?", "Quand ?", "Une phrase typique"],
+          "rows": [
+            [
+              "autobiographie",
+              "*je*, avec le recul",
+              "des années plus tard",
+              "*Je comprends aujourd’hui que…*"
+            ],
+            [
+              "journal intime",
+              "*je*, sans recul",
+              "le jour même, avec une date",
+              "*Mardi. Je ne sais pas encore…*"
+            ],
+            [
+              "lettre",
+              "*je* à *tu* ou *vous*",
+              "au moment où l’on écrit",
+              "*Tu te souviens du vieux portail ?*"
+            ],
+            [
+              "roman à la première personne",
+              "*je*, un personnage inventé",
+              "au choix",
+              "*Je m’appelle Elias, j’ai mille ans.*"
+            ]
+          ]
+        },
+        {
+          "id": "piege-journal",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un journal ne connait pas la suite",
+          "text": "« Lundi 3 mars. J’ai perdu mon chien. Je le retrouverai dans quinze jours chez le boulanger. » Impossible : ce lundi-là, tu ne le sais **pas encore**."
+        },
+        {
+          "id": "ex-genre-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Mercredi soir. Je tremble encore en écrivant. » De quel genre vient cette phrase ?",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une fable",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un article de dictionnaire",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un journal intime",
+              "correct": true
+            }
+          ],
+          "explanation": "Le jour est noté, l’émotion est toute fraiche, et l’on se voit écrire."
+        },
+        {
+          "id": "ex-genre-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase montre le **recul** de l’adulte qui raconte son enfance ?",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "La mer s’arrête à l’horizon.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je croyais alors que la mer s’arrêtait à l’horizon.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Demain, j’irai voir la mer.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Je croyais alors » : aujourd’hui, il sait que c’est faux. Deux âges parlent dans la même phrase."
+        }
+      ]
+    },
+    {
+      "id": "coherence",
+      "title": "Tenir le fil",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "regle-fil",
+          "type": "list",
+          "items": [
+            "Une seule personne : *je*, du début à la fin.",
+            "Un système de temps : passé simple et imparfait, **ou** passé composé et imparfait.",
+            "Des détails qui se répondent : s’il pleut au début, le sol est mouillé à la fin.",
+            "Une époque : pas de téléphone portable en 1950."
+          ]
+        },
+        {
+          "id": "piege-temps",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne change pas de temps sans raison",
+          "text": "« J’**ouvris** la porte. Le chien **a aboyé**. Je **recule**. » Trois temps pour une même suite d’actions : le lecteur trébuche."
+        },
+        {
+          "id": "ex-coh-1",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Mets le second verbe au passé simple, comme le premier.",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "J’ouvris la porte et le chien a aboyé.",
+          "expected": ["J’ouvris la porte et le chien aboya."],
+          "explanation": "Deux actions qui se suivent, un seul temps."
+        },
+        {
+          "id": "ex-coh-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un souvenir se passe en 1935. Quel détail est incohérent ?",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ma grand-mère alluma la lampe à pétrole.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Je filmai la scène avec mon téléphone.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le facteur arriva à bicyclette.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un objet qui n’existe pas encore s’appelle un **anachronisme**."
+        }
+      ]
+    },
+    {
+      "id": "voler",
+      "title": "Prendre des outils aux écrivains",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-voler",
+          "type": "prose",
+          "text": "Réemployer n’est pas copier. On prend la **forme** d’une phrase, et l’on y met **sa** matière."
+        },
+        {
+          "id": "table-outils",
+          "type": "table",
+          "headers": ["L’outil", "Le moule", "Avec ma matière"],
+          "rows": [
+            [
+              "une suite de sensations",
+              "*Cela sentait le…, le… et le…*",
+              "Cela sentait la craie, le chou et la gomme."
+            ],
+            [
+              "le recul",
+              "*Je ne savais pas encore que…*",
+              "Je ne savais pas encore que ce banc me manquerait."
+            ],
+            [
+              "l’énumération qui s’accélère",
+              "*trois groupes, du plus long au plus court*",
+              "Un grand couloir gris, une porte, le noir."
+            ],
+            [
+              "la phrase courte après une longue",
+              "*… Rien.*",
+              "J’ai attendu, compté les voitures, relu l’horaire. Rien."
+            ]
+          ]
+        },
+        {
+          "id": "piege-copie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La phrase d’un autre se cite",
+          "text": "Reprendre un **moule** est permis. Recopier une **phrase entière** demande des guillemets et le nom de l’auteur."
+        },
+        {
+          "id": "ex-outil-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le moule est « Cela sentait le…, le… et le… ». Quelle phrase le réemploie ?",
+          "competencies": ["c4.ecr.produire.reemployer-lectures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Cela sentait le bois mouillé, le tabac froid et le café.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "L’odeur était bizarre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "J’ai senti une main sur mon épaule.",
+              "correct": false
+            }
+          ],
+          "explanation": "Même construction, nouvelles odeurs. « L’odeur était bizarre » dit l’odeur sans la faire sentir."
+        },
+        {
+          "id": "ex-outil-2",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète pour garder le moule du recul.",
+          "competencies": ["c4.ecr.produire.reemployer-lectures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je ne savais pas {} que cette lettre {} ma vie.",
+          "bank": ["changerait", "changea", "encore"],
+          "expected": ["encore", "changerait"],
+          "explanation": "« encore » annonce la suite ; le conditionnel exprime un **futur vu du passé**."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 40,
+      "blocks": [
+        {
+          "id": "ex-ex-debut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel début convient à un récit d’enfance écrit par un adulte ?",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il était une fois un train très fatigué.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le train est un moyen de transport sur rails.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "J’avais six ans, et je croyais que les trains dormaient debout.",
+              "correct": true
+            }
+          ],
+          "explanation": "« je », un âge, un regard d’enfant. Les autres ouvrent un conte et un article documentaire."
+        },
+        {
+          "id": "ex-ex-lettre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu écris ton souvenir sous la forme d’une **lettre**. Quelle phrase convient le mieux ?",
+          "competencies": ["c4.ecr.produire.inventer-selon-genre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le lecteur se souvient sans doute de la barque.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Chapitre deux : la barque verte.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Te rappelles-tu la barque verte, au bout du ponton ?",
+              "correct": true
+            }
+          ],
+          "explanation": "Une lettre s’adresse à quelqu’un : **tu**."
+        },
+        {
+          "id": "ex-ex-moule",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ai couru, crié, frappé aux volets. Rien. » Quel outil est réemployé ?",
+          "competencies": ["c4.ecr.produire.reemployer-lectures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une comparaison",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une phrase très courte après une énumération",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "une question au lecteur",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot seul tombe comme un silence."
+        },
+        {
+          "id": "ex-ex-recul",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Ajoute le moule du recul : commence par « Je ne savais pas encore que ».",
+          "competencies": ["c4.ecr.produire.reemployer-lectures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "C’était notre dernier été.",
+          "expected": ["Je ne savais pas encore que c’était notre dernier été."],
+          "explanation": "La même information, mais on entend maintenant l’adulte derrière l’enfant."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte la première fois que tu as fait quelque chose tout seul. Le souvenir peut être inventé. Vingt lignes, à la première personne, au passé.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 35,
+          "steps": [
+            "Choisis un seul moment : une heure, pas une année.",
+            "Note cinq détails : deux sons, une odeur, une couleur, un geste.",
+            "Raconte, en gardant le même système de temps.",
+            "Emploie deux outils du chapitre.",
+            "Termine par ce que tu en penses aujourd’hui."
+          ],
+          "checklist": [
+            "Mon texte dit « je » partout.",
+            "Je ne raconte qu’un moment.",
+            "Je peux montrer deux outils réemployés.",
+            "Les temps du récit ne changent pas sans raison."
+          ],
+          "solution": "J’avais neuf ans quand on m’envoya seul acheter le pain. La rue me parut immense. Cela sentait le goudron chaud, le tilleul et la peur. Je serrais la pièce dans ma main, si fort qu’elle y laissa un cercle rouge. Un chien leva la tête, me regarda, se recoucha. Je comptai les portes. Vingt-deux, vingt-trois, la boulangerie. « Une baguette », soufflai-je. La boulangère ne m’entendit pas. Je recommençai, plus fort. Trop fort : tout le monde se retourna. Je ressortis en courant, le pain sous le bras. Je ne savais pas encore que ma mère me suivait depuis le début, cachée derrière les tilleuls. Aujourd’hui, quand je passe dans cette rue, je la trouve minuscule. Mais je compte toujours les portes."
+        }
+      ]
+    }
+  ]
+}

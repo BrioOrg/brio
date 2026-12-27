@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "determinants-pronoms-et-degres",
+  "title": "Déterminants, pronoms, degrés de l’adjectif",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer un déterminant et un pronom de même forme ;",
+            "dire ce que remplace un pronom, y compris *en* et *y* ;",
+            "employer le comparatif et le superlatif."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "La **classe** d’un mot est sa carte d’identité. Un **déterminant** introduit un nom. Un **pronom** se passe de nom : il en remplace un, le plus souvent."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans « Ces nuages m’inquiètent », quelle est la classe de « ces » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pronom démonstratif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "déterminant possessif",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "déterminant démonstratif",
+              "correct": true
+            }
+          ],
+          "explanation": "« ces » introduit le nom « nuages » et le montre."
+        }
+      ]
+    },
+    {
+      "id": "jumeaux",
+      "title": "Même forme, deux classes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« **La** cuisinière goute **la** sauce, puis **la** sale. » Trois fois *la*. Les deux premiers introduisent un nom : déterminants. Le troisième est devant un verbe et remplace *la sauce* : pronom."
+        },
+        {
+          "id": "table-jumeaux",
+          "type": "table",
+          "headers": ["Forme", "Déterminant", "Pronom"],
+          "rows": [
+            ["*le, la, les*", "**les** voisins", "Je **les** salue."],
+            ["*leur*", "**leur** maison", "Je **leur** parle."],
+            [
+              "*certains, plusieurs, aucun*",
+              "**Certains** élèves dorment.",
+              "**Certains** dorment."
+            ],
+            ["*quel / lequel*", "**Quelle** route ?", "**Laquelle** ?"],
+            ["*deux, trois…*", "**Deux** clés manquent.", "Il en manque **deux**."]
+          ]
+        },
+        {
+          "id": "tip-voisin",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Regarde ce qui suit",
+          "text": "Un nom (ou un adjectif suivi d’un nom) ? **Déterminant**. Un verbe, ou rien ? **Pronom**."
+        },
+        {
+          "id": "piege-leur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*leur* devant un verbe ne prend jamais de *s*",
+          "text": "« Je **leur** parle » : pronom, invariable, comme *lui*. « **Leurs** amis » : déterminant, il s’accorde."
+        },
+        {
+          "id": "ex-certains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Plusieurs ont renoncé. » Quelle est la classe de « plusieurs » ?",
+          "competencies": ["c4.gra.classes.differencier-determinants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "déterminant indéfini",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "pronom indéfini",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "adjectif",
+              "correct": false
+            }
+          ],
+          "explanation": "Aucun nom ne suit : « plusieurs » est à lui seul le sujet."
+        },
+        {
+          "id": "ex-toucher-det",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **trois** déterminants.",
+          "competencies": ["c4.gra.classes.differencier-determinants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Chaque matin, elle les nourrit avec du pain et quelques graines.",
+          "expected": [0, 6, 9],
+          "explanation": "« Chaque matin », « du pain », « quelques graines ». « les » est devant un verbe : c’est un pronom."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris *leur* ou *leurs*.",
+          "competencies": ["c4.gra.classes.differencier-determinants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les voisins ont perdu {} clés. Je {} ai prêté mon téléphone.",
+          "expected": [["leurs"], ["leur"]],
+          "explanation": "« leurs clés » : déterminant, pluriel. « Je leur ai prêté » : pronom, comme *lui*."
+        }
+      ]
+    },
+    {
+      "id": "pronoms",
+      "title": "Que remplace ce pronom ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-en-y",
+          "type": "prose",
+          "text": "*En* et *y* sont des **pronoms adverbiaux**. *En* remplace un groupe avec *de* : « Il revient de Lima » → « Il **en** revient. » Il remplace aussi un COD avec *du, de la, des* : « Elle écrit des chansons » → « Elle **en** écrit. » *Y* remplace un groupe avec *à, dans, sur, chez…* : « Elle pense à l’examen » → « Elle **y** pense. »"
+        },
+        {
+          "id": "table-familles",
+          "type": "table",
+          "headers": ["Famille", "Exemples"],
+          "rows": [
+            ["personnels", "je, tu, lui, eux, se"],
+            ["possessifs", "le mien, la vôtre, les leurs"],
+            ["démonstratifs", "ce, ceci, celui-ci, celles"],
+            ["indéfinis", "on, rien, chacun, personne"],
+            ["interrogatifs", "qui, que, lequel"],
+            ["relatifs", "qui, que, dont, où, auquel"],
+            ["adverbiaux", "en, y"]
+          ]
+        },
+        {
+          "id": "piege-reference",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un pronom doit avoir un seul sens possible",
+          "text": "« Léo a vu Karim avec **son** chien. **Il** aboyait. » On comprend. « Léo a vu Karim. **Il** était furieux. » Qui ? Si le lecteur hésite, reprends le nom."
+        },
+        {
+          "id": "ex-en",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Des chansons ? Elle **en** écrit tous les soirs. » Que remplace « en » ?",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "tous les soirs",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des chansons",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "elle",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle écrit *des chansons*. « en » évite la répétition."
+        },
+        {
+          "id": "ex-y",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ce projet compte pour moi, j’**y** travaille depuis un an. » Que remplace « y » ?",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à ce projet",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour moi",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "depuis un an",
+              "correct": false
+            }
+          ],
+          "explanation": "Travailler **à** quelque chose : « y » remplace le groupe avec *à*."
+        },
+        {
+          "id": "ex-en-remplace",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris la phrase en remplaçant « de son voyage » par un pronom.",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle parle de son voyage.",
+          "expected": ["Elle en parle."],
+          "explanation": "Groupe introduit par *de*, chose et non personne : « en », devant le verbe."
+        },
+        {
+          "id": "ex-familles",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ton vélo est rouge, {} est vert : pronom possessif. Je préfère {} : pronom démonstratif. {} n’a répondu : pronom indéfini.",
+          "bank": ["Personne", "le mien", "mon", "celui-ci"],
+          "expected": ["le mien", "celui-ci", "Personne"],
+          "explanation": "« mon » est un déterminant : il lui faudrait un nom."
+        }
+      ]
+    },
+    {
+      "id": "degres",
+      "title": "Plus, moins, aussi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "table-degres",
+          "type": "table",
+          "headers": ["Degré", "Forme", "Exemple"],
+          "rows": [
+            [
+              "**Comparatif**",
+              "plus / aussi / moins + adjectif + *que*",
+              "Le train est **plus rapide que** le bus."
+            ],
+            [
+              "**Superlatif relatif**",
+              "le plus / le moins + adjectif (+ *de*)",
+              "C’est **le plus rapide de** tous."
+            ],
+            ["**Superlatif absolu**", "très, extrêmement… + adjectif", "Il est **très rapide**."]
+          ]
+        },
+        {
+          "id": "piege-meilleur",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*Plus bon* n’existe pas",
+          "text": "bon → **meilleur**. mauvais → **pire** ou *plus mauvais*. bien (adverbe) → **mieux**. On dit « un **meilleur** gâteau » et « elle chante **mieux** »."
+        },
+        {
+          "id": "ex-degre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« C’est la plus vieille horloge de la ville. » À quel degré est l’adjectif ?",
+          "competencies": ["c4.gra.classes.employer-degres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "au comparatif",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "au superlatif absolu",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "au superlatif relatif",
+              "correct": true
+            }
+          ],
+          "explanation": "« la plus… **de** » : elle dépasse toutes les autres d’un ensemble."
+        },
+        {
+          "id": "ex-meilleur",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le comparatif de supériorité de l’adjectif.",
+          "competencies": ["c4.gra.classes.employer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Cette recette est (bon) {} que l’autre.",
+          "expected": [["meilleure"]],
+          "explanation": "*bon* → *meilleur*, accordé avec « recette » : féminin singulier."
+        },
+        {
+          "id": "ex-mieux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.classes.employer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tu danses meilleur que moi.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Tu danses plus bien que moi.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Tu danses mieux que moi.",
+              "correct": true
+            }
+          ],
+          "explanation": "« danses » est un verbe : il lui faut un **adverbe**, *mieux*. *Meilleur* complète un nom."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-jumeaux",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Déterminant ou pronom ?",
+          "competencies": ["c4.gra.classes.differencier-determinants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Je les entends » : « les » est un {}. « Tous les soirs » : « les » est un {}.",
+          "bank": ["déterminant", "adjectif", "pronom"],
+          "expected": ["pronom", "déterminant"],
+          "explanation": "Devant un verbe, *les* remplace un nom. Devant « soirs », il l’introduit."
+        },
+        {
+          "id": "ex-aucun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « aucun » est-il **déterminant** ?",
+          "competencies": ["c4.gra.classes.differencier-determinants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Aucun ne vient jamais ici.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Aucun bruit ne vient de la cave.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "De tous ses amis, aucun n’a appelé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il introduit le nom « bruit ». Ailleurs, il est seul : pronom."
+        },
+        {
+          "id": "ex-y-remplace",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris la phrase en remplaçant « à ce concours » par un pronom.",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Il participe à ce concours.",
+          "expected": ["Il y participe."],
+          "explanation": "Groupe introduit par *à*, chose : « y »."
+        },
+        {
+          "id": "ex-ambigu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Inès a prêté son livre à Zoé, mais elle ne l’aime pas. » Quel est le problème ?",
+          "competencies": ["c4.gra.classes.analyser-pronoms"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "On ne sait pas qui est « elle », ni si « l’ » est le livre ou Zoé.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le pronom « elle » est au mauvais genre.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il manque un déterminant.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux pronoms, plusieurs sens. À l’écrit, reprends un nom : « mais **Zoé** n’aime pas **ce livre** »."
+        },
+        {
+          "id": "ex-superlatif",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot qui complète le superlatif de supériorité.",
+          "competencies": ["c4.gra.classes.employer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "De toutes ces idées, c’est la (bon) {}.",
+          "expected": [["meilleure"]],
+          "explanation": "*la meilleure* : le superlatif de *bon*, au féminin."
+        },
+        {
+          "id": "ex-comparatif",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les **trois** mots qui forment la comparaison d’égalité.",
+          "competencies": ["c4.gra.classes.employer-degres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Ce sentier est aussi raide que l’autre.",
+          "expected": [3, 4, 5],
+          "explanation": "« aussi… que » encadre l’adjectif « raide »."
+        }
+      ]
+    }
+  ]
+}

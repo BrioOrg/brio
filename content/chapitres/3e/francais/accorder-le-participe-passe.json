@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "id": "accorder-le-participe-passe",
+  "title": "Accorder le participe passé",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "accorder le participe passé avec *être* ;",
+            "avec *avoir*, chercher le COD et sa place ;",
+            "ne plus confondre -*é*, -*er* et -*ait*."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Le participe passé vient avec un auxiliaire, *être* ou *avoir*. La première question est toujours : **quel auxiliaire ?**"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elles avaient dormi. » Quel est l’auxiliaire ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "avoir",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "être",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "dormir",
+              "correct": false
+            }
+          ],
+          "explanation": "« avaient » vient d’*avoir* ; « dormi » est le participe passé."
+        }
+      ]
+    },
+    {
+      "id": "etre",
+      "title": "Avec *être* : avec le sujet",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "phrase-etre",
+          "type": "sentence",
+          "text": "[Les hirondelles] [sont revenues].",
+          "groups": ["subject", "verb"],
+          "caption": "Avec *être*, le participe s’accorde avec le sujet : féminin pluriel.",
+          "agreements": [
+            {
+              "group": 2,
+              "with": 1
+            }
+          ]
+        },
+        {
+          "id": "p-comme-adjectif",
+          "type": "prose",
+          "text": "Avec *être*, le participe se comporte comme un **adjectif** : « Elles sont revenu**es** », comme « Elles sont heureus**es** »."
+        },
+        {
+          "id": "piege-pronominal",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Et avec *se* ?",
+          "text": "Les verbes pronominaux demandent de chercher le COD : « Elles se sont lav**ées** » (elles ont lavé *qui ?* elles-mêmes), mais « Elles se sont parl**é** » (parler **à** quelqu’un) et « Elle s’est lav**é** les mains » (COD placé après)."
+        },
+        {
+          "id": "ex-etre-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Ma tante est (partir) {} ce matin.",
+          "expected": [["partie"]],
+          "explanation": "*être* : accord avec « Ma tante », féminin singulier."
+        },
+        {
+          "id": "ex-etre-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les affiches ont été (coller) {} hier.",
+          "expected": [["collées"]],
+          "explanation": "« ont été » est le passé composé d’*être* : voix passive. Accord avec « Les affiches »."
+        }
+      ]
+    },
+    {
+      "id": "avoir",
+      "title": "Avec *avoir* : où est le COD ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "def-avoir",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La règle avec *avoir*",
+          "text": "Le participe **ne s’accorde jamais avec le sujet**. Il s’accorde avec le **COD**, seulement si ce COD est placé **avant** le verbe."
+        },
+        {
+          "id": "regle-etapes",
+          "type": "list",
+          "items": [
+            "Je trouve le participe passé et son auxiliaire, *avoir*.",
+            "Je cherche le COD : j’ai fait **quoi ?**",
+            "Le COD est **après** le verbe, ou il n’y en a pas : je n’accorde pas.",
+            "Le COD est **avant** : j’accorde avec lui."
+          ]
+        },
+        {
+          "id": "table-avant",
+          "type": "table",
+          "headers": ["COD placé avant sous la forme de…", "Exemple"],
+          "rows": [
+            ["un pronom personnel", "Tes clés, je **les** ai trouv**ées**."],
+            ["le pronom relatif *que*", "La chanson **que** tu as chant**ée**…"],
+            [
+              "un groupe interrogatif ou exclamatif",
+              "**Quelle belle nuit** nous avons pass**ée** !"
+            ]
+          ]
+        },
+        {
+          "id": "piege-sujet",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le sujet n’y est pour rien",
+          "text": "« Elles ont **mangé** des cerises » : pas d’accord avec « elles ». Le COD « des cerises » est après. Mais « les cerises qu’elles ont **mangées** » : le COD est avant."
+        },
+        {
+          "id": "piege-coi",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un COI ne compte pas",
+          "text": "« Il **leur** a parl**é** » : parler **à** quelqu’un. « leur » est COI : pas d’accord. Avec *en*, on n’accorde pas non plus : « Des pommes, j’**en** ai mang**é**. »"
+        },
+        {
+          "id": "ex-avoir-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est correcte ?",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lina a fermée la porte.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Lina a fermé la porte.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Lina a fermer la porte.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le COD « la porte » est après le verbe : pas d’accord. Et après *avoir*, c’est un participe, jamais un infinitif."
+        },
+        {
+          "id": "ex-avoir-que",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La lettre que j’ai (recevoir) {} vient de Lisbonne.",
+          "expected": [["reçue"]],
+          "explanation": "« que » = la lettre, COD placé avant : féminin singulier."
+        },
+        {
+          "id": "ex-avoir-les",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ces plantes, tu les as trop (arroser) {}.",
+          "expected": [["arrosées"]],
+          "explanation": "« les » = ces plantes, COD placé avant."
+        },
+        {
+          "id": "ex-avoir-apres",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elles ont (choisir) {} une autre route.",
+          "expected": [["choisi"]],
+          "explanation": "COD « une autre route » placé après : pas d’accord."
+        }
+      ]
+    },
+    {
+      "id": "confondre",
+      "title": "-*é*, -*er* ou -*ait* ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "tip-vendre",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test de *vendre*",
+          "text": "Remplace par *vendre*, *vendu* ou *vendait*. « Il a mang… » → il a **vendu** → mang**é**. « Il va mang… » → il va **vendre** → mang**er**. « Il mang… » → il **vendait** → mang**eait**."
+        },
+        {
+          "id": "ex-test",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il a {} son sac. Il va {} son sac. Autrefois, il {} toujours son sac.",
+          "bank": ["oublier", "oublié", "oubliait"],
+          "expected": ["oublié", "oublier", "oubliait"],
+          "explanation": "Il a *vendu* ; il va *vendre* ; il *vendait*."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-ex-1",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Quelles erreurs avez-vous (corriger) {} ?",
+          "expected": [["corrigées"]],
+          "explanation": "« Quelles erreurs » est COD, placé avant."
+        },
+        {
+          "id": "ex-ex-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde le participe passé.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La directrice leur a (répondre) {} hier.",
+          "expected": [["répondu"]],
+          "explanation": "« leur » est COI (répondre **à**) : pas d’accord."
+        },
+        {
+          "id": "ex-ex-3",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche le **pronom** COD qui commande l’accord de « perdues ».",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Voici les écharpes que nous avons perdues dans le train.",
+          "expected": [3],
+          "explanation": "C’est le pronom relatif « que », placé avant. Il représente « les écharpes » : féminin pluriel."
+        },
+        {
+          "id": "ex-ex-4",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les spectateurs ont … la scène qu’ils ont … . » Quelles formes conviennent ?",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "applaudis, vu",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "applaudi, vus",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "applaudi, vue",
+              "correct": true
+            }
+          ],
+          "explanation": "« la scène » est après « applaudi » : pas d’accord. « qu’ » = la scène, avant « vue » : féminin singulier."
+        },
+        {
+          "id": "ex-ex-5",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace « le message » par « les lettres ». Fais tous les accords.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Le message que tu as envoyé est arrivé.",
+          "expected": ["Les lettres que tu as envoyées sont arrivées."],
+          "explanation": "Deux accords, deux raisons : le COD « que » placé avant, puis le sujet avec *être*."
+        },
+        {
+          "id": "ex-ex-6",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Ils nous ont salués. » / « Ils nous ont parlé. » Pourquoi un seul accord ?",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« nous » est COD de *saluer*, mais COI de *parler*.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« nous » est sujet dans la première phrase.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "La première phrase est à la voix passive.",
+              "correct": false
+            }
+          ],
+          "explanation": "Saluer **quelqu’un** ; parler **à** quelqu’un. Seul un COD placé avant commande l’accord."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte un déménagement en six phrases, au passé composé. Emploie deux participes avec *être*, deux avec *avoir* sans accord, deux avec un COD placé avant. Justifie chaque accord.",
+          "competencies": ["c4.gra.accords.accorder-participe-auxiliaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Nous sommes **partis** tôt (sujet *nous*). Ma sœur est **restée** la dernière (sujet *ma sœur*). J’ai **fermé** les cartons (COD après). Mon père a **oublié** la lampe (COD après). Les clés, il les a **rendues** (COD *les* avant). La maison que nous avons **quittée** semblait petite (COD *que* avant)."
+        }
+      ]
+    }
+  ]
+}

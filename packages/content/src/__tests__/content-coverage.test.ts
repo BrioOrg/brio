@@ -72,6 +72,18 @@ describe('blind', () => {
     ])
     expect(served.choices).toEqual(['Choix 0', 'Choix 1', 'Choix 2'])
   })
+
+  it('should keep the sentence to rewrite: without it the exercise cannot be solved', () => {
+    const served = blind({
+      id: 'r',
+      exerciseType: 'rewrite',
+      prompt: 'Mets au pluriel.',
+      source: 'Le chat dort.',
+      expected: ['Les chats dorment.'],
+    })
+    expect(served.source).toBe('Le chat dort.')
+    expect(served).not.toHaveProperty('expected')
+  })
 })
 
 describe('command line', () => {

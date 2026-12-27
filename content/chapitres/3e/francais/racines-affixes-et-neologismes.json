@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "id": "racines-affixes-et-neologismes",
+  "title": "Racines, affixes et mots nouveaux",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "deviner un mot savant grâce à ses racines ;",
+            "changer un mot de classe avec un suffixe ;",
+            "comprendre comment naissent les mots nouveaux ;",
+            "écrire juste en s’appuyant sur l’origine."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "« Bibliophile », « thermomètre », « podcast », « divulgâcher » : certains sont faits de racines vieilles de plus de deux-mille ans, d’autres sont nés hier. Tous ont été **fabriqués**. Apprends à les démonter."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le radical de *infranchissable* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "in-",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "-able",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "franch-",
+              "correct": true
+            }
+          ],
+          "explanation": "*in-* (préfixe) + *franch(iss)-* + *-able* (suffixe)."
+        }
+      ]
+    },
+    {
+      "id": "racines",
+      "title": "Des racines grecques et latines",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-grec",
+          "type": "table",
+          "headers": ["Racine grecque", "Sens", "Exemples"],
+          "rows": [
+            ["*bio*", "vie", "biologie, biographie"],
+            ["*graph*", "écrire", "autographe, graphique"],
+            ["*phil*", "aimer", "bibliophile"],
+            ["*phob*", "craindre", "claustrophobe"],
+            ["*chron*", "temps", "chronomètre"],
+            ["*path*", "souffrir, ressentir", "sympathie"],
+            ["*démo*", "peuple", "démocratie"]
+          ]
+        },
+        {
+          "id": "table-latin",
+          "type": "table",
+          "headers": ["Racine latine", "Sens", "Exemples"],
+          "rows": [
+            ["*aqua*", "eau", "aquatique, aquarium"],
+            ["*port*", "porter", "transporter, exporter"],
+            ["*-cide*", "tuer", "insecticide"],
+            ["*-vore*", "manger", "herbivore"],
+            ["*omni*", "tout", "omnivore"],
+            ["*audi*", "entendre", "audible, auditeur"]
+          ]
+        },
+        {
+          "id": "tip-lego",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Démonte, puis remonte",
+          "text": "*chrono* (temps) + *mètre* (mesure) = qui mesure le temps. Trouve le sens de chaque morceau, puis vérifie avec la **phrase**."
+        },
+        {
+          "id": "piege-ressemblance",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une ressemblance peut tromper",
+          "text": "*Pédiatre* vient du grec *paidos*, l’enfant ; *pédicure* vient du latin *pedis*, le pied. Vérifie dans un dictionnaire : l’**étymologie** y est donnée, souvent entre crochets ou parenthèses."
+        },
+        {
+          "id": "ex-hydro",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Hydro-* signifie « eau ». D’après ses racines, que craint un être **hydrophobe** ?",
+          "competencies": ["c4.voc.formation.connaitre-racines"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la lumière",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les insectes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’eau",
+              "correct": true
+            }
+          ],
+          "explanation": "*hydro* (eau) + *phobe* (qui craint). *-phile* voudrait dire « qui aime »."
+        },
+        {
+          "id": "ex-sens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète grâce aux racines.",
+          "competencies": ["c4.voc.formation.connaitre-racines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un animal {} mange de tout. Le récit écrit de sa propre vie est une {}. Un produit qui tue les insectes est un {}.",
+          "bank": ["insecticide", "herbivore", "omnivore", "autobiographie"],
+          "expected": ["omnivore", "autobiographie", "insecticide"],
+          "explanation": "*omni* (tout) + *vore* ; *auto* (soi) + *bio* (vie) + *graphie* ; *-cide* (tuer)."
+        },
+        {
+          "id": "ex-polyglotte",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "*Poly-* signifie « plusieurs », *-glotte* « langue ». Comment appelle-t-on une personne qui parle plusieurs langues ?",
+          "competencies": ["c4.voc.formation.connaitre-racines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["polyglotte", "un polyglotte", "une polyglotte"],
+          "explanation": "*poly* + *glotte*."
+        }
+      ]
+    },
+    {
+      "id": "classe",
+      "title": "Changer de classe",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "table-suffixes",
+          "type": "table",
+          "headers": ["On passe de…", "avec…", "Exemples"],
+          "rows": [
+            ["verbe → nom", "*-tion, -ment, -age, -eur*", "déménager → déménage**ment**"],
+            [
+              "adjectif → nom",
+              "*-té, -esse, -eur, -ise*",
+              "beau → beau**té** ; franc → franch**ise**"
+            ],
+            ["nom → adjectif", "*-eux, -al, -ique, -el*", "danger → danger**eux**"],
+            [
+              "adjectif → adverbe",
+              "*-ment*, sur le féminin ; *-ent* → *-emment*, *-ant* → *-amment*",
+              "douce → douce**ment** ; prudent → prud**emment**"
+            ],
+            ["nom, adjectif → verbe", "*-er, -iser, -ifier*", "moderne → modern**iser**"]
+          ]
+        },
+        {
+          "id": "p-nominalisation",
+          "type": "prose",
+          "text": "Transformer un verbe en nom s’appelle la **nominalisation**. Les titres de journaux l’adorent : « On a fermé le pont » → « **Fermeture** du pont »."
+        },
+        {
+          "id": "piege-emment",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*-amment* ou *-emment* ?",
+          "text": "const**ant** → const**amment** ; prud**ent** → prud**emment**. On entend le même son *[amɑ̃]* : regarde l’adjectif."
+        },
+        {
+          "id": "ex-nom-1",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel nom en *-té* correspond à l’adjectif *fragile* ?",
+          "competencies": ["c4.voc.formation.changer-classe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["fragilité", "la fragilité"],
+          "explanation": "*fragile* → *fragilité* : le *e* devient *i*."
+        },
+        {
+          "id": "ex-titre",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Transforme en titre : remplace le verbe par un nom. Commence par « Ouverture ».",
+          "competencies": ["c4.voc.formation.changer-classe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "On ouvre un nouveau musée.",
+          "expected": ["Ouverture d’un nouveau musée"],
+          "explanation": "*ouvrir* → *ouverture*. Le COD devient complément du nom, avec *de*."
+        },
+        {
+          "id": "ex-adverbe",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris l’adverbe formé sur l’adjectif entre parenthèses.",
+          "competencies": ["c4.voc.formation.changer-classe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Il a (récent) {} changé de quartier.",
+          "expected": [["récemment"]],
+          "explanation": "réc**ent** → réc**emment**, avec un *e*."
+        }
+      ]
+    },
+    {
+      "id": "nouveaux",
+      "title": "La langue invente",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-neo",
+          "type": "table",
+          "headers": ["Procédé", "Exemple"],
+          "rows": [
+            ["dérivation", "*végétal* → *végétaliser*"],
+            ["mot-valise", "*franglais* (français + anglais), *divulgâcher* (divulguer + gâcher)"],
+            ["abréviation", "*appli*, *ado*"],
+            ["sigle", "*CDI*, *SMS*"],
+            ["**emprunt**", "*pizza* (italien), *algèbre* (arabe), *robot* (tchèque)"],
+            ["sens nouveau", "la *souris* de l’ordinateur"]
+          ]
+        },
+        {
+          "id": "def-neologisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Néologisme, emprunt",
+          "text": "Un **néologisme** est un mot nouveau, ou un sens nouveau. Un **emprunt** est un mot pris à une autre langue. L’usage décide : s’il plait, il entre dans le dictionnaire."
+        },
+        {
+          "id": "p-evolution",
+          "type": "prose",
+          "text": "Les mots changent aussi de sens. Chez Racine, être « étonné », c’est être frappé **comme par le tonnerre**. Aujourd’hui, c’est à peine être surpris : le sens s’est **affaibli**."
+        },
+        {
+          "id": "piege-emprunt",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un emprunt n’est pas une faute",
+          "text": "Le français a toujours emprunté : *café, zéro, magasin* viennent de l’arabe, *bandit* de l’italien, *chocolat* des langues du Mexique, par l’espagnol. Le français a aussi beaucoup prêté."
+        },
+        {
+          "id": "ex-valise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Clavarder* = clavier + bavarder. Quel est ce procédé ?",
+          "competencies": ["c4.voc.formation.expliquer-neologie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un sigle",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un mot-valise",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un emprunt",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux mots sont **emboités**. Il vient du Québec, où il traduit *to chat*."
+        },
+        {
+          "id": "ex-sens-nouveau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je navigue sur la Toile. » Pourquoi « navigue » est-il ici un néologisme ?",
+          "competencies": ["c4.voc.formation.expliquer-neologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un mot ancien a pris un sens nouveau.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le mot vient d’être inventé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le mot est emprunté à l’anglais.",
+              "correct": false
+            }
+          ],
+          "explanation": "*Naviguer* existe depuis des siècles, pour les bateaux. Internet lui a donné un **sens** de plus."
+        }
+      ]
+    },
+    {
+      "id": "ecrire-juste",
+      "title": "L’origine aide à écrire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "table-origine",
+          "type": "table",
+          "headers": ["On écrit…", "parce que…"],
+          "rows": [
+            ["**ph**oto, **ph**iloso**ph**ie", "le son *f* des mots grecs s’écrit souvent *ph*"],
+            [
+              "r**y**thme, t**h**éâtre, ps**y**c**h**ologie",
+              "*y*, *th* et *ch* prononcé « k » viennent souvent du grec"
+            ],
+            ["tem**p**s", "famille de *temporel*, *temporaire*"],
+            ["lon**g**", "*longue, longueur*"]
+          ]
+        },
+        {
+          "id": "tip-famille",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Appelle la famille",
+          "text": "Une lettre muette s’entend souvent dans un mot de la même famille : ran**g** → ran**g**er ; ven**t** → ven**t**er ; respec**t** → respec**t**er."
+        },
+        {
+          "id": "ex-muette",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot. Pense à sa famille : *regarder*.",
+          "competencies": ["c4.voc.orthographe.exploiter-etymologie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Il lança un (regar…) {} vers la porte.",
+          "expected": [["regard"]],
+          "explanation": "*regarder* fait entendre le *d*."
+        },
+        {
+          "id": "ex-ph",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle orthographe est juste ? Pense aux racines *ortho* et *graph*.",
+          "competencies": ["c4.voc.orthographe.exploiter-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ortographe",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "orthographe",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "orthografe",
+              "correct": false
+            }
+          ],
+          "explanation": "*ortho* (droit, correct) + *graph* (écrire), deux racines grecques."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-ex-chrono",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*Chronologie* : quel sens les racines donnent-elles ?",
+          "competencies": ["c4.voc.formation.connaitre-racines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’amour des montres",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la peur du temps",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’ordre des évènements dans le temps",
+              "correct": true
+            }
+          ],
+          "explanation": "*chronos*, le temps. *-phile* dirait « amour » ; *-phobe*, « peur »."
+        },
+        {
+          "id": "ex-ex-nom",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel nom en *-ment* correspond au verbe *changer* ?",
+          "competencies": ["c4.voc.formation.changer-classe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["changement", "le changement", "un changement"],
+          "explanation": "On garde le *e* devant *-ment* : *changement*."
+        },
+        {
+          "id": "ex-ex-classe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "*moderne → moderniser → modernisation* : quelles sont les classes, dans l’ordre ?",
+          "competencies": ["c4.voc.formation.changer-classe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "adjectif, verbe, nom",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "nom, verbe, adjectif",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "adjectif, nom, verbe",
+              "correct": false
+            }
+          ],
+          "explanation": "Une époque *moderne*, on *modernise*, la *modernisation*."
+        },
+        {
+          "id": "ex-ex-emprunt",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle liste ne contient que des **emprunts** ?",
+          "competencies": ["c4.voc.formation.expliquer-neologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "kiwi, judo, spaghetti",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "appli, ado, télé",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "SNCF, CDI, ONU",
+              "correct": false
+            }
+          ],
+          "explanation": "*kiwi* (maori), *judo* (japonais), *spaghetti* (italien). Les deux autres listes : abréviations, puis sigles."
+        },
+        {
+          "id": "ex-ex-cide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire *aquaphile* ?",
+          "competencies": ["c4.voc.formation.connaitre-racines"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "qui craint l’eau",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "qui tue les poissons",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "qui aime l’eau",
+              "correct": true
+            }
+          ],
+          "explanation": "*aqua* + *phile*. Même un mot rare se comprend, morceau par morceau."
+        },
+        {
+          "id": "ex-ex-evolution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XVIIe siècle, *formidable* voulait dire « qui fait peur ». Que s’est-il passé ?",
+          "competencies": ["c4.voc.formation.expliquer-neologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est devenu un sigle.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le sens du mot a changé avec le temps.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "C’est un mot-valise.",
+              "correct": false
+            }
+          ],
+          "explanation": "*Une armée formidable* était effrayante. Le mot est devenu un compliment."
+        },
+        {
+          "id": "ex-ex-temps",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris le mot. Pense à sa famille : *sportif, sportive*.",
+          "competencies": ["c4.voc.orthographe.exploiter-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Ma sœur fait beaucoup de (spor…) {}.",
+          "expected": [["sport"]],
+          "explanation": "*sportive* fait entendre le *t*."
+        },
+        {
+          "id": "ex-ex-adv",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Écris l’adverbe formé sur l’adjectif entre parenthèses.",
+          "competencies": ["c4.voc.orthographe.exploiter-etymologie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Elle répondit (patient) {}.",
+          "expected": [["patiemment"]],
+          "explanation": "pati**ent** → pati**emment**."
+        },
+        {
+          "id": "ex-ex-champ",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi écrit-on *champ* avec un *p* ?",
+          "competencies": ["c4.voc.orthographe.exploiter-etymologie"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour qu’on prononce le *p*.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il vient du latin *campus*, comme *campagne*.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Parce qu’il est au pluriel.",
+              "correct": false
+            }
+          ],
+          "explanation": "La lettre raconte l’origine. Elle distingue aussi *champ* de *chant* (*chanter*)."
+        }
+      ]
+    }
+  ]
+}

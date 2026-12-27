@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "infinitive-et-participiale",
+  "title": "Les subordonnées infinitive et participiale",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre une subordonnée infinitive, avec son propre sujet ;",
+            "reconnaitre une subordonnée participiale ;",
+            "les employer pour alléger un texte."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "Jusqu’ici, tu comptais les verbes **conjugués**. Voici deux exceptions : des subordonnées dont le verbe est à l’**infinitif** ou au **participe**. Leur secret : elles ont leur **propre sujet**."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’entends que le train arrive. » Quelle est la subordonnée ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "que le train arrive",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "J’entends",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le train",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle est introduite par « que » et complète « J’entends »."
+        }
+      ]
+    },
+    {
+      "id": "infinitive",
+      "title": "La subordonnée infinitive",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« J’entends **le train arriver**. » J’entends *quoi ?* Pas seulement le train : le train **qui arrive**. *Qui arrive ?* Le train. L’infinitif « arriver » a donc un sujet à lui, différent de « je »."
+        },
+        {
+          "id": "def-infinitive",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La proposition infinitive",
+          "text": "Un verbe à l’**infinitif** avec son **propre sujet**. On la trouve surtout après les verbes de perception : *voir, regarder, entendre, écouter, sentir*. Elle est **COD** du verbe principal. Aucun mot ne l’introduit."
+        },
+        {
+          "id": "tip-qui-fait",
+          "type": "callout",
+          "variant": "tip",
+          "title": "La question à poser",
+          "text": "**Qui** fait l’action de l’infinitif ? Si c’est le sujet du verbe conjugué, il n’y a pas de subordonnée infinitive. « Je **veux partir** » : c’est moi qui veux, et moi qui pars."
+        },
+        {
+          "id": "piege-infinitif",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un infinitif ne suffit pas",
+          "text": "« Elle adore **nager** » : un seul sujet, « elle ». Pas de subordonnée. « Elle regarde **son frère nager** » : deux sujets, « elle » et « son frère ». Subordonnée infinitive."
+        },
+        {
+          "id": "ex-inf-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une subordonnée infinitive ?",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous voulons rentrer au port.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Nous venons de rentrer au port.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Nous regardons les bateaux rentrer au port.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont **les bateaux** qui rentrent, pas nous."
+        },
+        {
+          "id": "ex-sujet-inf",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du sujet de l’infinitif « trembler ».",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La cuisinière sent le sol trembler sous ses pieds.",
+          "expected": [3, 4],
+          "explanation": "Qui tremble ? **le sol**. La cuisinière, elle, sent."
+        },
+        {
+          "id": "ex-fonction-inf",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« On entend la mer gronder. » Quelle est la fonction de « la mer gronder » ?",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "sujet de « entend »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "complément circonstanciel de lieu",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "COD de « entend »",
+              "correct": true
+            }
+          ],
+          "explanation": "On entend **quoi ?** la mer gronder."
+        },
+        {
+          "id": "ex-vers-inf",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris avec une subordonnée infinitive, sans « qui ».",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Je vois les nuages qui passent.",
+          "expected": ["Je vois les nuages passer.", "Je vois passer les nuages."],
+          "explanation": "Le verbe de la relative devient un infinitif. Son sujet reste « les nuages »."
+        }
+      ]
+    },
+    {
+      "id": "participiale",
+      "title": "La subordonnée participiale",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "p-observer-2",
+          "type": "prose",
+          "text": "« **Le repas terminé**, chacun lava son assiette. » Qui est terminé ? Le repas. Qui lava ? Chacun. Le participe a, lui aussi, son propre sujet."
+        },
+        {
+          "id": "def-participiale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La proposition participiale",
+          "text": "Un **participe**, présent ou passé, avec son **propre sujet**. Elle est séparée par une **virgule** et joue le rôle d’un **complément circonstanciel** : temps, cause… « **La pluie redoublant**, le match fut arrêté. » (cause)"
+        },
+        {
+          "id": "table-comparer",
+          "type": "table",
+          "headers": ["Construction", "Le participe a-t-il son propre sujet ?", "Exemple"],
+          "rows": [
+            ["Participiale", "oui", "**Le soleil couché**, les loups sortirent."],
+            [
+              "Participe apposé",
+              "non, il décrit le sujet du verbe",
+              "**Fatigués**, les loups dormirent."
+            ]
+          ]
+        },
+        {
+          "id": "piege-apposition",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Participe apposé ou participiale ?",
+          "text": "« **Surprise**, Awa recula » : c’est Awa qui est surprise **et** qui recula. Pas de participiale. « **La surprise passée**, Awa avança » : la surprise est passée, Awa avança. Deux sujets : participiale."
+        },
+        {
+          "id": "ex-part-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase contient une subordonnée participiale ?",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tombée de haut, la tuile se brisa.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "La nuit tombée, le village s’endormit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La nuit était tombée sur le village.",
+              "correct": false
+            }
+          ],
+          "explanation": "« La nuit » est sujet de « tombée », « le village » est sujet de « s’endormit ». Dans « Tombée de haut… », c’est la tuile qui tombe et se brise."
+        },
+        {
+          "id": "ex-sujet-part",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du sujet du participe « aidant ».",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le vent aidant, le voilier gagna la course.",
+          "expected": [0, 1],
+          "explanation": "Qui aide ? **Le vent**. Le voilier, lui, gagna."
+        },
+        {
+          "id": "ex-sens-part",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le professeur étant absent, le cours est reporté. » Quel lien exprime la participiale ?",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la cause",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "le but",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la condition",
+              "correct": false
+            }
+          ],
+          "explanation": "*Parce que le professeur est absent.*"
+        },
+        {
+          "id": "tip-prudence",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Attention au sujet",
+          "text": "Un participe ou un gérondif (*en sortant*) en tête de phrase se rapporte au **sujet** qui suit. « **En sortant du métro**, la pluie m’a trempé » est maladroit : ce n’est pas la pluie qui sortait ! Écris : « En sortant du métro, j’ai été trempé par la pluie. »"
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-tri",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Infinitive ou participiale ?",
+          "competencies": [
+            "c4.gra.phrase.identifier-infinitive",
+            "c4.gra.phrase.identifier-participiale"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Les valises bouclées, ils partirent » : {}. « Ils virent leur maison s’éloigner » : {}.",
+          "bank": ["participiale", "infinitive", "relative"],
+          "expected": ["participiale", "infinitive"],
+          "explanation": "« bouclées » est un participe, « s’éloigner » un infinitif. Chacun a son propre sujet."
+        },
+        {
+          "id": "ex-inf-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il laisse sa sœur choisir. » Qui choisit ?",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "il",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "sa sœur",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "on ne sait pas",
+              "correct": false
+            }
+          ],
+          "explanation": "« sa sœur » est le sujet de l’infinitif « choisir ». On trouve aussi cette construction après *laisser*."
+        },
+        {
+          "id": "ex-inf-3",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris avec une subordonnée infinitive, sans « qui ».",
+          "competencies": ["c4.gra.phrase.identifier-infinitive"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Elle écoute les enfants qui rient.",
+          "expected": ["Elle écoute les enfants rire.", "Elle écoute rire les enfants."],
+          "explanation": "« rient » devient « rire ». Les enfants restent les auteurs du rire."
+        },
+        {
+          "id": "ex-part-2",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Remplace la subordonnée par une participiale. Commence par « Le film ».",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Quand le film fut terminé, nous sortîmes.",
+          "expected": [
+            "Le film terminé, nous sortîmes.",
+            "Le film étant terminé, nous sortîmes.",
+            "Le film fini, nous sortîmes.",
+            "Le film étant fini, nous sortîmes.",
+            "Le film une fois terminé, nous sortîmes.",
+            "Le film ayant été terminé, nous sortîmes."
+          ],
+          "explanation": "On supprime « quand » et le verbe conjugué. La phrase est plus rapide."
+        },
+        {
+          "id": "ex-part-3",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Impatient et curieux, il ouvrit la lettre. » « Les invités partis, il ouvrit la lettre. » Laquelle contient une participiale ?",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la première : « impatient et curieux »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "aucune des deux",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la deuxième : « les invités partis »",
+              "correct": true
+            }
+          ],
+          "explanation": "« impatient » et « curieux » sont des adjectifs, qui décrivent « il ». « partis » est un participe avec son propre sujet, et il indique le temps."
+        },
+        {
+          "id": "ex-maladroit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est bien construite ?",
+          "competencies": ["c4.gra.phrase.identifier-participiale"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "En ouvrant la porte, Malo aperçut un renard.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "En ouvrant la porte, un renard apparut à Malo.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ouvrant la porte, le renard fut aperçu par Malo.",
+              "correct": false
+            }
+          ],
+          "explanation": "Qui ouvre ? Malo. Il doit être **sujet** du verbe conjugué. Sinon, c’est le renard qui ouvre la porte !"
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte une arrivée dans un lieu inconnu, en six phrases. Emploie deux subordonnées infinitives et deux participiales. Souligne le sujet de chacune.",
+          "competencies": [
+            "c4.gra.phrase.identifier-infinitive",
+            "c4.gra.phrase.identifier-participiale"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : **La barrière** franchie, le silence tomba. J’entendis **une branche** craquer. Je m’arrêtai. **La lune** aidant, je vis **une ombre** glisser vers le puits. Elle s’assit. C’était un chat."
+        }
+      ]
+    }
+  ]
+}

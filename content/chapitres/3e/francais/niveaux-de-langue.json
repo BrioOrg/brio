@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "id": "niveaux-de-langue",
+  "title": "Oral, écrit : changer de niveau de langue",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire ce qui fait un niveau de langue : mots, phrases, situation ;",
+            "passer de l’oral à l’écrit ;",
+            "comprendre pourquoi un auteur mêle les niveaux."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Tu ne parles pas pareil à ton meilleur ami et à un jury. Ce n’est pas mentir : c’est **s’adapter**. Aucun niveau n’est honteux ; il est seulement bien ou mal choisi."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ai paumé mes clefs. » Quel est le niveau de langue ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "courant",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "familier",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "soutenu",
+              "correct": false
+            }
+          ],
+          "explanation": "« paumé » est familier. Courant : *perdu*. Soutenu : *égaré*."
+        }
+      ]
+    },
+    {
+      "id": "niveaux",
+      "title": "Trois niveaux, plusieurs indices",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "table-niveaux",
+          "type": "table",
+          "headers": ["Indice", "Familier", "Courant", "Soutenu"],
+          "rows": [
+            [
+              "mots",
+              "*bouffer, une bagnole*",
+              "*manger, une voiture*",
+              "*se restaurer, une automobile*"
+            ],
+            ["négation", "*Je sais pas.*", "*Je ne sais pas.*", "*Je ne sais.*"],
+            ["question", "*T’es où ?*", "*Où est-ce que tu es ?*", "*Où es-tu ?*"],
+            ["situation", "amis, famille", "école, travail, presse", "discours, littérature"]
+          ]
+        },
+        {
+          "id": "piege-vulgaire",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Familier ne veut pas dire vulgaire, ni pauvre",
+          "text": "*Bouquin* est familier, pas grossier. Et « soutenu » ne veut pas dire « compliqué » : une phrase simple et précise est souvent la meilleure."
+        },
+        {
+          "id": "piege-melange",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Garde un seul niveau",
+          "text": "« Il eût fallu que ce mec se restaurât » : le mélange fait rire. C’est bien si tu le veux, gênant si tu ne l’as pas vu."
+        },
+        {
+          "id": "ex-niv-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Pourriez-vous m’indiquer la bibliothèque ? » Dans quelle situation cette phrase convient-elle ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "demander son chemin à une inconnue",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "appeler son petit frère",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "parler à son chat",
+              "correct": false
+            }
+          ],
+          "explanation": "Vouvoiement, inversion, conditionnel de politesse : on s’adresse à quelqu’un qu’on ne connait pas."
+        },
+        {
+          "id": "ex-niv-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est de niveau **soutenu** ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tout le monde connait son nom.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Nul n’ignore son nom.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Son nom, tout le monde le connait, hein.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Nul » et « ignorer » sont soutenus. « Tout le monde connait son nom » est courant ; la phrase avec « hein » garde les marques de l’oral."
+        },
+        {
+          "id": "ex-niv-3",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète.",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« une bagnole » : {}. « une voiture » : {}. « Je ne puis vous répondre » : {}.",
+          "bank": ["courant", "soutenu", "familier"],
+          "expected": ["familier", "courant", "soutenu"],
+          "explanation": "« puis » pour *peux*, et la négation sans *pas*, sont soutenus."
+        }
+      ]
+    },
+    {
+      "id": "oral",
+      "title": "De l’oral à l’écrit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "table-oral",
+          "type": "table",
+          "headers": ["À l’oral, on entend souvent…", "À l’écrit, on rétablit…"],
+          "rows": [
+            ["*J’sais pas*", "la négation complète : Je **ne** sais **pas**"],
+            ["*Y a du monde*", "le sujet : **Il** y a du monde"],
+            ["*Mon père, il travaille*", "un seul sujet : *Mon père travaille*"],
+            [
+              "*On a mangé, pis bon, on est partis*",
+              "des connecteurs : Nous avons mangé, **puis** nous sommes partis"
+            ],
+            ["des gestes, une intonation", "de la ponctuation, des mots précis"]
+          ]
+        },
+        {
+          "id": "tip-lire",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Écris, puis relis comme un inconnu",
+          "text": "À l’oral, l’autre te voit et peut te demander « quoi ? ». À l’écrit, il est seul avec tes mots. Ajoute **tout ce qui lui manque**."
+        },
+        {
+          "id": "p-liaison",
+          "type": "prose",
+          "text": "L’écrit garde aussi la trace de l’oral : pour éviter que deux voyelles se heurtent, on écrit *l’arbre* (**élision**) ; et l’on prononce le *s* de *les amis* (**liaison**)."
+        },
+        {
+          "id": "ex-neg",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris en langue courante : rétablis la négation complète.",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 2,
+          "source": "Il veut pas venir.",
+          "expected": ["Il ne veut pas venir."],
+          "explanation": "« ne… pas » encadre le verbe."
+        },
+        {
+          "id": "ex-sujet",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris en langue courante : supprime la reprise du sujet.",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Ma sœur, elle dort encore.",
+          "expected": ["Ma sœur dort encore."],
+          "explanation": "À l’écrit, un seul sujet suffit."
+        },
+        {
+          "id": "ex-question",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris la question avec « Est-ce que ».",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Tu pars quand ?",
+          "expected": ["Quand est-ce que tu pars ?"],
+          "explanation": "Le mot interrogatif passe en tête, suivi de *est-ce que*."
+        }
+      ]
+    },
+    {
+      "id": "litterature",
+      "title": "Quand les écrivains mélangent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-feu",
+          "type": "extract",
+          "layout": "prose",
+          "title": "« C’est nous ! »",
+          "author": "Henri Barbusse",
+          "work": "Le Feu, chapitre XXIV",
+          "date": "1916",
+          "edition": "Texte du projet Gutenberg",
+          "passages": [
+            {
+              "text": "— Alors faudra continuer à s’ battre après la guerre ?"
+            },
+            {
+              "text": "— Oui, p’t’êt’…"
+            },
+            {
+              "text": "— T’en veux encore, toi !"
+            },
+            {
+              "text": "— Oui, parce que j’ n’en veux plus ! grogna-t-on."
+            }
+          ]
+        },
+        {
+          "id": "p-barbusse",
+          "type": "prose",
+          "text": "Barbusse a fait la guerre avec ces hommes. Il écrit leurs paroles **comme il les entend** : « p’t’êt’ », « s’ battre ». Le récit autour, lui, est très travaillé."
+        },
+        {
+          "id": "ex-feu-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels indices montrent un niveau familier ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des mots anciens et rares",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des verbes au passé simple",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des lettres supprimées et un sujet absent (« faudra »)",
+              "correct": true
+            }
+          ],
+          "explanation": "« faudra » pour *il faudra*, « p’t’êt’ » pour *peut-être* : la prononciation est notée.",
+          "about": {
+            "extract": "texte-feu",
+            "from": 1,
+            "to": 4
+          }
+        },
+        {
+          "id": "ex-feu-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Barbusse ne corrige-t-il pas cette façon de parler ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour que l’on entende de vrais soldats",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "parce qu’il ne connait pas l’orthographe",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour se moquer d’eux",
+              "correct": false
+            }
+          ],
+          "explanation": "Il leur rend leur **voix**. Dans ce livre, ils sont pris au sérieux.",
+          "about": {
+            "extract": "texte-feu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-ex-1",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu écris à la mairie pour demander un terrain de basket. Quelle phrase choisir ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nous souhaiterions disposer d’un terrain de basket.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "On veut un terrain, c’est tout.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ce serait trop stylé d’avoir un terrain.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un destinataire officiel, une demande : niveau courant ou soutenu, conditionnel de politesse."
+        },
+        {
+          "id": "ex-ex-2",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Son discours fut brillant. Ensuite, il s’est cassé la figure. » Que produit le changement de niveau ?",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une phrase impossible à comprendre",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "un niveau de plus en plus soutenu",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un effet comique, par la chute du ton",
+              "correct": true
+            }
+          ],
+          "explanation": "« fut brillant » élève le personnage, « cassé la figure » le fait tomber… dans tous les sens."
+        },
+        {
+          "id": "ex-ex-3",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris en langue courante : rétablis la négation et le sujet.",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Faut pas crier.",
+          "expected": ["Il ne faut pas crier."],
+          "explanation": "Il manque « Il » et « ne »."
+        },
+        {
+          "id": "ex-ex-4",
+          "type": "exercise",
+          "exerciseType": "rewrite",
+          "prompt": "Récris la question avec l’inversion du sujet.",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 2,
+          "source": "Vous avez faim ?",
+          "expected": ["Avez-vous faim ?"],
+          "explanation": "Le pronom sujet passe après le verbe, avec un trait d’union."
+        },
+        {
+          "id": "ex-ex-5",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase convient dans un compte rendu écrit ?",
+          "competencies": ["c4.gra.registres.transposer-oral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Alors le témoin, lui, il a vu genre une voiture rouge.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le témoin a vu une voiture rouge s’éloigner.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Y avait une caisse rouge qui partait.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ni reprise du sujet, ni « genre », ni « y avait », ni « caisse »."
+        },
+        {
+          "id": "ex-ex-6",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Donne un mot **courant** pour *un bouquin*.",
+          "competencies": ["c4.gra.registres.determiner-niveau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["livre", "un livre", "ouvrage", "un ouvrage"],
+          "explanation": "*bouquin* est familier ; *livre* est courant."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Raconte la même anecdote deux fois, en cinq lignes : un message vocal à un ami, puis un courriel à ta principale. Note trois différences.",
+          "competencies": [
+            "c4.gra.registres.determiner-niveau",
+            "c4.gra.registres.transposer-oral"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : « Hé, t’as vu, y a le vieux chêne qu’est tombé ! Ouais, sur le grillage. Pas de blessé, hein. » / « Madame, je vous signale que le vieux chêne de la cour est tombé cette nuit sur le grillage. Personne n’a été blessé. » Différences : négation, sujet *il*, mots précis (*cette nuit*, *de la cour*)."
+        }
+      ]
+    }
+  ]
+}

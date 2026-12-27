@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "attribut-du-cod",
+  "title": "Sujet, COD, COI et attribut du COD",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Langue",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "trouver le sujet, même loin du verbe ou placé après lui ;",
+            "distinguer le COD et le COI, même sous forme de pronoms ;",
+            "reconnaitre l’attribut du COD."
+          ]
+        },
+        {
+          "id": "p-rappel",
+          "type": "prose",
+          "text": "**COD** : qui ? ou quoi ? directement après le verbe. **COI** : à qui ? à quoi ? de qui ? de quoi ? **Attribut du sujet** : il dit ce qu’est le sujet, après *être, sembler, devenir, rester…*"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La nageuse semble épuisée. » Quelle est la fonction de « épuisée » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "attribut du sujet",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "COD",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "complément circonstanciel",
+              "correct": false
+            }
+          ],
+          "explanation": "« épuisée » décrit la nageuse, par le verbe *sembler*."
+        }
+      ]
+    },
+    {
+      "id": "sujet",
+      "title": "Le sujet qui se cache",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-sujet",
+          "type": "prose",
+          "text": "« Dans la cour **dormaient** deux chats roux. » Le sujet n’est pas « la cour ». Qui dormait ? *Ce sont* **deux chats roux** *qui dormaient*."
+        },
+        {
+          "id": "phrase-inverse",
+          "type": "sentence",
+          "text": "[Au fond du couloir] [résonnent] [des pas].",
+          "groups": ["adverbial", "verb", "subject"],
+          "caption": "Le sujet est après le verbe : on dit « sujet inversé ».",
+          "agreements": [
+            {
+              "group": 2,
+              "with": 3
+            }
+          ]
+        },
+        {
+          "id": "tip-sujet",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test",
+          "text": "Encadre avec **c’est… qui** (ou *ce sont… qui*). Puis remplace par *il, elle, ils, elles*. Le mot placé juste avant le verbe n’est pas toujours le sujet."
+        },
+        {
+          "id": "ex-sujet-inverse",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du sujet de « brillaient ».",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Au bord du chemin brillaient des vers luisants.",
+          "expected": [5, 6, 7],
+          "explanation": "Ce sont **des vers luisants** qui brillaient. « Au bord du chemin » indique le lieu."
+        },
+        {
+          "id": "ex-sujet-loin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le capitaine des équipes engagées dans les tournois de printemps **annonce** la liste. » Quel est le nom noyau du sujet ?",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "équipes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "tournois",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "capitaine",
+              "correct": true
+            }
+          ],
+          "explanation": "« des équipes… de printemps » complète « capitaine ». C’est **lui** qui annonce : verbe au singulier."
+        }
+      ]
+    },
+    {
+      "id": "cod-coi",
+      "title": "COD ou COI ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-pronoms",
+          "type": "prose",
+          "text": "« Je **la** regarde. » (Je regarde *qui ?*) « Je **lui** parle. » (Je parle *à qui ?*) Un pronom placé avant le verbe garde sa fonction. Remets un nom à sa place pour la voir."
+        },
+        {
+          "id": "table-pronoms",
+          "type": "table",
+          "headers": ["Pronom", "Fonction possible", "Exemple"],
+          "rows": [
+            ["*le, la, les*", "COD", "Les clés, je **les** cherche."],
+            ["*lui, leur*", "COI", "Tes cousins ? Je **leur** écris."],
+            [
+              "*me, te, nous, vous, se*",
+              "COD ou COI",
+              "Il **me** voit. (COD) / Il **me** répond. (COI)"
+            ],
+            ["*y*", "souvent COI", "J’**y** pense."],
+            ["*en*", "COI ou COD", "J’**en** rêve. (COI) / J’**en** veux. (COD)"]
+          ]
+        },
+        {
+          "id": "piege-de",
+          "type": "callout",
+          "variant": "warning",
+          "title": "*de* n’annonce pas toujours un COI",
+          "text": "« Je bois **de l’eau**. » Je bois *quoi ?* : c’est un COD, avec l’article partitif. « Je parle **de l’eau**. » Je parle *de quoi ?* : COI. Pose la question avec le verbe."
+        },
+        {
+          "id": "ex-me-coi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase « me » est-il **COI** ?",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce film me fascine.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Ce film me plait.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Ce film me surprend.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il plait **à qui ?** : COI. Il fascine **qui ?**, il surprend **qui ?** : COD."
+        },
+        {
+          "id": "ex-partitif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Elle a versé du sable dans le seau. » Quelle est la fonction de « du sable » ?",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "COD",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "complément du nom",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle a versé **quoi ?** « du » est ici un article partitif, pas la préposition *de*."
+        },
+        {
+          "id": "ex-leur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le guide leur montre la fresque. » Quelles sont les fonctions, dans l’ordre, de « leur » et de « la fresque » ?",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "COI, COD",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "COD, COI",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "sujet, COD",
+              "correct": false
+            }
+          ],
+          "explanation": "Il montre **quoi ?** la fresque. **À qui ?** à eux : « leur »."
+        }
+      ]
+    },
+    {
+      "id": "attribut-cod",
+      "title": "Dire ce qu’est le COD",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "p-observer",
+          "type": "prose",
+          "text": "« Je trouve ce roman. » : je le cherchais, je l’ai. « Je trouve ce roman **passionnant**. » : je le juge. Le mot « passionnant » dit ce qu’est **le COD**, à travers le verbe."
+        },
+        {
+          "id": "phrase-attribut",
+          "type": "sentence",
+          "text": "[Le jury] [juge] [ces affiches] originales.",
+          "groups": ["subject", "verb", "direct-object"],
+          "caption": "Le mot restant, « originales », est attribut du COD « ces affiches » : il s’accorde avec lui, au féminin pluriel."
+        },
+        {
+          "id": "def-attribut",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’attribut du COD",
+          "text": "Il donne une qualité ou un état au **COD**, par l’intermédiaire du verbe. On le trouve avec *trouver, juger, croire, rendre, laisser, nommer, élire, appeler, considérer comme…* Il **s’accorde avec le COD**."
+        },
+        {
+          "id": "tip-pronom",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Le test du pronom",
+          "text": "Remplace le COD par *le, la, les*. L’attribut **reste** : « Je **le** trouve **passionnant**. » L’épithète, elle, disparait avec le nom : « Je lis un roman passionnant » → « Je **le** lis. »"
+        },
+        {
+          "id": "piege-epithete",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Attribut ou épithète ?",
+          "text": "« Elle porte une veste **bleue** » : *Elle la porte* : « bleue » est épithète. « Elle a trouvé la porte **ouverte** » : *Elle l’a trouvée ouverte* : le mot reste, il est attribut du COD."
+        },
+        {
+          "id": "ex-reconnaitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phrase y a-t-il un attribut du COD ?",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yanis raconte une histoire joyeuse.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Yanis est joyeux.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Cette nouvelle rend Yanis joyeux.",
+              "correct": true
+            }
+          ],
+          "explanation": "*Elle le rend joyeux* : l’adjectif reste. « joyeuse » est épithète ; dans « Yanis est joyeux », l’adjectif est attribut du **sujet**."
+        },
+        {
+          "id": "ex-toucher",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche l’attribut du COD.",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Les électeurs ont élu cette femme présidente.",
+          "expected": [6],
+          "explanation": "*Ils l’ont élue présidente* : le nom « présidente » dit ce que devient « cette femme »."
+        },
+        {
+          "id": "ex-accorder",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde l’adjectif attribut du COD.",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Je trouve ces photos (flou) {}.",
+          "expected": [["floues"]],
+          "explanation": "« ces photos » est féminin pluriel : *je les trouve floues*."
+        },
+        {
+          "id": "ex-pronom",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Je l’imaginais plus grand. » Quelle est la fonction de « grand » ?",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’attribut du sujet « je »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une épithète",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’attribut du COD « l’ »",
+              "correct": true
+            }
+          ],
+          "explanation": "J’imaginais **qui ?** « l’ » : COD. C’est lui qui est « plus grand », pas moi."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-ex-sujet",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche tous les mots du sujet de « menace ».",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Sur la vallée menace un orage violent.",
+          "expected": [4, 5, 6],
+          "explanation": "C’est **un orage violent** qui menace. Le lieu ouvre la phrase."
+        },
+        {
+          "id": "ex-tri",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "COD ou COI ? Complète.",
+          "competencies": ["c4.gra.constituants.approfondir-complements"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "« Elle nous attend » : « nous » est {}. « Elle nous ressemble » : « nous » est {}.",
+          "bank": ["COD", "COI"],
+          "expected": ["COD", "COI"],
+          "explanation": "Attendre **quelqu’un** : COD. Ressembler **à quelqu’un** : COI."
+        },
+        {
+          "id": "ex-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a laissé la porte grande ouverte. » Quelle est la fonction de « ouverte » ?",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "épithète",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "attribut du COD",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "attribut du sujet",
+              "correct": false
+            }
+          ],
+          "explanation": "*Il l’a laissée grande ouverte* : le mot reste après le pronom."
+        },
+        {
+          "id": "ex-accord-2",
+          "type": "exercise",
+          "exerciseType": "typed-blank",
+          "prompt": "Accorde.",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le froid a rendu ses mains (bleu) {}.",
+          "expected": [["bleues"]],
+          "explanation": "« ses mains », COD, est féminin pluriel : *il les a rendues bleues*."
+        },
+        {
+          "id": "ex-deux-sens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« J’ai trouvé cette clé rouillée. » Remplace par un pronom. Quelle phrase montre que « rouillée » est **attribut** du COD ?",
+          "competencies": ["c4.gra.constituants.identifier-attribut-cod"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Je l’ai trouvée rouillée.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Je l’ai trouvée.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Je l’ai perdue.",
+              "correct": false
+            }
+          ],
+          "explanation": "Si le mot reste, c’est un attribut. S’il part avec le nom (« Je l’ai trouvée »), c’était une épithète. Le pronom départage les deux lectures."
+        },
+        {
+          "id": "ex-papier",
+          "type": "exercise",
+          "exerciseType": "paper",
+          "prompt": "Choisis une série, un livre ou un jeu. Écris six phrases pour le critiquer : deux avec un attribut du COD (*je trouve…, il rend…*), deux avec un pronom COI, deux avec un sujet inversé. Souligne ces mots.",
+          "competencies": [
+            "c4.gra.constituants.approfondir-complements",
+            "c4.gra.constituants.identifier-attribut-cod"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 5,
+          "solution": "Un exemple : Je trouve l’héroïne **attachante**. La musique rend la fin **bouleversante**. Ce jeu **me** plait. Je **lui** donne la note de huit. Dans chaque niveau se cache **un secret**. Au dernier étage attend **un dragon**."
+        }
+      ]
+    }
+  ]
+}

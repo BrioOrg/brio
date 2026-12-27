@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "id": "denoncer-les-travers",
+  "title": "Dénoncer les travers de la société",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 60,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Rire pour dénoncer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "reconnaitre les armes de la satire : ironie, grossissement, rabaissement, déplacement ;",
+            "dire qui est visé, et pourquoi ;",
+            "lire une caricature ;",
+            "réfléchir à ce qu’un rire peut changer… ou blesser."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Un dessin de presse, une imitation, une fable : on peut critiquer en faisant rire. Cette critique moqueuse s’appelle la **satire**. Elle existe depuis l’Antiquité, et elle n’a jamais plu à ceux qu’elle vise."
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dehors, il pleut à torrents. Quelqu’un dit : « Quel temps magnifique ! » Que fait-il ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il se trompe de mot.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il fait une comparaison.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il ironise : il dit le contraire de ce qu’il pense.",
+              "correct": true
+            }
+          ],
+          "explanation": "La pluie est l’indice qui permet de comprendre. C’est l’**ironie**."
+        }
+      ]
+    },
+    {
+      "id": "fable",
+      "title": "La justice des puissants",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-peste",
+          "type": "prose",
+          "text": "La Fontaine publie cette fable en 1678, sous Louis XIV. Critiquer la cour en face est dangereux. Il fait donc parler des animaux : c’est un **déplacement**. La peste ravage leur royaume. Le lion propose de sacrifier le plus coupable."
+        },
+        {
+          "id": "texte-peste",
+          "type": "extract",
+          "layout": "verse",
+          "title": "Les Animaux malades de la peste",
+          "author": "Jean de La Fontaine",
+          "work": "Fables, livre VII",
+          "date": "1678",
+          "edition": "Texte du projet Gutenberg, orthographe modernisée. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Pour moi, satisfaisant mes appétits gloutons,"
+            },
+            {
+              "text": "J’ai dévoré force moutons."
+            },
+            {
+              "text": "Que m’avaient-ils fait ? Nulle offense ;"
+            },
+            {
+              "text": "Même il m’est arrivé quelquefois de manger"
+            },
+            {
+              "text": "Le berger."
+            },
+            {
+              "text": "Je me dévouerai donc, s’il le faut ; mais je pense"
+            },
+            {
+              "text": "Qu’il est bon que chacun s’accuse ainsi que moi ;"
+            },
+            {
+              "text": "Car on doit souhaiter, selon toute justice,"
+            },
+            {
+              "text": "Que le plus coupable périsse."
+            },
+            {
+              "text": "Sire, dit le renard, vous êtes trop bon roi ;",
+              "stanza": true
+            },
+            {
+              "text": "Vos scrupules font voir trop de délicatesse."
+            },
+            {
+              "text": "Eh bien ! manger moutons, canaille, sotte espèce,"
+            },
+            {
+              "text": "Est-ce un péché ? Non, non. Vous leur fîtes, seigneur,"
+            },
+            {
+              "text": "En les croquant, beaucoup d’honneur ;"
+            },
+            {
+              "text": "[…]"
+            },
+            {
+              "text": "L’âne vint à son tour, et dit : J’ai souvenance",
+              "stanza": true
+            },
+            {
+              "text": "Qu’en un pré de moines passant,"
+            },
+            {
+              "text": "La faim, l’occasion, l’herbe tendre, et, je pense,"
+            },
+            {
+              "text": "Quelque diable aussi me poussant,"
+            },
+            {
+              "text": "Je tondis de ce pré la largeur de ma langue ;"
+            },
+            {
+              "text": "Je n’en avais nul droit, puisqu’il faut parler net."
+            },
+            {
+              "text": "À ces mots, on cria haro sur le baudet."
+            },
+            {
+              "text": "Un loup, quelque peu clerc, prouva par sa harangue"
+            },
+            {
+              "text": "Qu’il fallait dévouer ce maudit animal,"
+            },
+            {
+              "text": "Ce pelé, ce galeux, d’où venait tout leur mal."
+            },
+            {
+              "text": "Sa peccadille fut jugée un cas pendable."
+            },
+            {
+              "text": "Manger l’herbe d’autrui ! quel crime abominable !"
+            },
+            {
+              "text": "Rien que la mort n’était capable"
+            },
+            {
+              "text": "D’expier son forfait. On le lui fit bien voir."
+            },
+            {
+              "text": "Selon que vous serez puissant ou misérable,",
+              "stanza": true
+            },
+            {
+              "text": "Les jugements de cour vous rendront blanc ou noir."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "force moutons",
+              "definition": "beaucoup de moutons"
+            },
+            {
+              "term": "scrupules",
+              "definition": "hésitations de celui qui craint de mal faire"
+            },
+            {
+              "term": "canaille",
+              "definition": "ici, êtres méprisables"
+            },
+            {
+              "term": "souvenance",
+              "definition": "souvenir"
+            },
+            {
+              "term": "haro",
+              "definition": "cri pour accuser quelqu’un"
+            },
+            {
+              "term": "clerc",
+              "definition": "savant, qui connait la loi"
+            },
+            {
+              "term": "harangue",
+              "definition": "discours"
+            },
+            {
+              "term": "dévouer",
+              "definition": "ici, sacrifier"
+            },
+            {
+              "term": "peccadille",
+              "definition": "toute petite faute"
+            },
+            {
+              "term": "un cas pendable",
+              "definition": "un crime qui mérite la mort"
+            },
+            {
+              "term": "forfait",
+              "definition": "crime très grave"
+            }
+          ]
+        },
+        {
+          "id": "ex-fautes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Compare les deux aveux. Qui a commis la faute la plus grave ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "l’âne, qui a mangé de l’herbe",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le lion, qui a mangé des moutons et même un berger",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le renard, qui a menti",
+              "correct": false
+            }
+          ],
+          "explanation": "Le lion a tué. L’âne a brouté « la largeur de [sa] langue ». Pourtant, c’est l’âne qu’on tue.",
+          "about": {
+            "extract": "texte-peste"
+          }
+        },
+        {
+          "id": "ex-honneur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À propos des moutons, le renard dit au lion : « Vous leur fîtes, seigneur, / En les croquant, beaucoup d’honneur ». Quelle arme La Fontaine emploie-t-il ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le rabaissement : il insulte le lion",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’ironie : l’excuse est si absurde qu’elle accuse",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "la comparaison : il compare le lion au berger",
+              "correct": false
+            }
+          ],
+          "explanation": "Le renard flatte ; La Fontaine, derrière lui, se moque. Être croqué n’est pas un honneur.",
+          "about": {
+            "extract": "texte-peste",
+            "from": 10,
+            "to": 14
+          }
+        },
+        {
+          "id": "ex-peccadille",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Sa peccadille fut jugée un cas pendable. » Pourquoi rapprocher ces deux mots ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "pour montrer l’écart énorme entre la faute et la peine",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "pour prouver que l’âne est vraiment coupable",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pour expliquer la loi aux animaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Une « peccadille » est une faute minuscule ; « pendable » veut dire puni de mort. L’injustice saute aux yeux.",
+          "about": {
+            "extract": "texte-peste"
+          }
+        },
+        {
+          "id": "ex-morale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que critique la morale : « Selon que vous serez puissant ou misérable… » ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les animaux qui mangent de l’herbe",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les médecins qui ne soignent pas la peste",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une justice qui ne juge pas les actes, mais le rang",
+              "correct": true
+            }
+          ],
+          "explanation": "« Jugements de cour » : la fable parle des hommes, et du pouvoir. Le même acte est « blanc ou noir » selon qui l’a commis.",
+          "about": {
+            "extract": "texte-peste"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portrait",
+      "title": "Celui qui sait tout",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "p-bruyere",
+          "type": "prose",
+          "text": "En 1688, La Bruyère publie *Les Caractères*. Il y dessine des portraits de son temps, sous de faux noms. Voici Arrias. Il est invité à la table d’un homme important."
+        },
+        {
+          "id": "texte-arrias",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Arrias",
+          "author": "Jean de La Bruyère",
+          "work": "Les Caractères, « De la société et de la conversation »",
+          "date": "1694 (8e édition)",
+          "edition": "Texte du projet Gutenberg, deux coquilles corrigées",
+          "passages": [
+            {
+              "text": "Arrias a tout lu, a tout vu, il veut le persuader ainsi ; c’est un homme universel, et il se donne pour tel : il aime mieux mentir que de se taire ou de paraître ignorer quelque chose."
+            },
+            {
+              "text": "On parle à la table d’un grand d’une cour du Nord : il prend la parole, et l’ôte à ceux qui allaient dire ce qu’ils en savent ; il s’oriente dans cette région lointaine comme s’il en était originaire ; il discourt des mœurs de cette cour, des femmes du pays, de ses lois et de ses coutumes ; il récite des historiettes qui y sont arrivées ; il les trouve plaisantes, et il en rit le premier jusqu’à éclater."
+            },
+            {
+              "text": "Quelqu’un se hasarde de le contredire, et lui prouve nettement qu’il dit des choses qui ne sont pas vraies. Arrias ne se trouble point, prend feu au contraire contre l’interrupteur : « Je n’avance, lui dit-il, je ne raconte rien que je ne sache d’original : je l’ai appris de Sethon, ambassadeur de France dans cette cour, revenu à Paris depuis quelques jours, que je connais familièrement, que j’ai fort interrogé, et qui ne m’a caché aucune circonstance. »"
+            },
+            {
+              "text": "Il reprenait le fil de sa narration avec plus de confiance qu’il ne l’avait commencée, lorsque l’un des conviés lui dit : « C’est Sethon à qui vous parlez, lui-même, et qui arrive de son ambassade. »"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "un grand",
+              "definition": "un noble puissant"
+            },
+            {
+              "term": "originaire",
+              "definition": "né dans ce pays"
+            },
+            {
+              "term": "discourt",
+              "definition": "parle longuement"
+            },
+            {
+              "term": "mœurs",
+              "definition": "façons de vivre"
+            },
+            {
+              "term": "historiettes",
+              "definition": "petites histoires amusantes"
+            },
+            {
+              "term": "se hasarde",
+              "definition": "ose"
+            },
+            {
+              "term": "d’original",
+              "definition": "de source sûre"
+            },
+            {
+              "term": "familièrement",
+              "definition": "comme un ami"
+            },
+            {
+              "term": "conviés",
+              "definition": "invités"
+            }
+          ]
+        },
+        {
+          "id": "ex-defaut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel défaut La Bruyère vise-t-il ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la gourmandise à table",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la peur de parler en public",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la vanité de celui qui veut toujours paraitre savant",
+              "correct": true
+            }
+          ],
+          "explanation": "« il aime mieux mentir que de se taire ou de paraître ignorer quelque chose ».",
+          "about": {
+            "extract": "texte-arrias",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-tout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Arrias a **tout** lu, a **tout** vu ». Quel procédé fait déjà sourire ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la personnification",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "l’exagération",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "le discours indirect",
+              "correct": false
+            }
+          ],
+          "explanation": "Personne n’a tout lu. Le **grossissement** nous prévient : ce personnage se vante.",
+          "about": {
+            "extract": "texte-arrias",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-chute",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la dernière phrase est-elle si efficace ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’homme cité comme témoin est assis à table : le mensonge éclate d’un coup.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Arrias comprend son erreur et s’excuse avec élégance.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "On apprend que Sethon a menti lui aussi.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Bruyère s’arrête net, sans commentaire. Cette fin surprenante est une **chute**. Le lecteur imagine le visage d’Arrias.",
+          "about": {
+            "extract": "texte-arrias",
+            "from": 4,
+            "to": 4
+          }
+        },
+        {
+          "id": "def-armes",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les armes de la satire",
+          "text": "**Ironie** : dire autre chose que ce qu’on pense, avec des indices. **Grossissement** : exagérer un trait. **Rabaissement** : rendre ridicule un personnage qui se croit grand. **Déplacement** : parler d’animaux, d’un pays lointain ou du futur pour parler de nous."
+        }
+      ]
+    },
+    {
+      "id": "publicite",
+      "title": "De la réclame jusqu’au ciel",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-villiers",
+          "type": "prose",
+          "text": "1883. La publicité envahit les murs de Paris. Villiers de l’Isle-Adam imagine un ingénieur, M. Grave, qui veut projeter des affiches… sur les étoiles. Le narrateur fait semblant d’applaudir."
+        },
+        {
+          "id": "texte-ciel",
+          "type": "extract",
+          "layout": "prose",
+          "title": "L’affichage céleste",
+          "author": "Auguste de Villiers de l’Isle-Adam",
+          "work": "Contes cruels",
+          "date": "1883",
+          "edition": "Texte du projet Gutenberg. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "À quoi bon, en effet, ces voûtes azurées qui ne servent à rien, qu’à défrayer les imaginations maladives des derniers songe-creux ? Ne serait-ce pas acquérir de légitimes droits à la reconnaissance publique, et, disons-le (pourquoi pas ?), à l’admiration de la Postérité, que de convertir ces espaces stériles en spectacles réellement et fructueusement instructifs, que de faire valoir ces landes immenses et de rendre, finalement, d’un bon rapport, ces Solognes indéfinies et transparentes ?"
+            },
+            {
+              "text": "Il ne s’agit pas ici de faire du sentiment. Les affaires sont les affaires. […]"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "voûtes azurées",
+              "definition": "le ciel bleu"
+            },
+            {
+              "term": "défrayer",
+              "definition": "ici, occuper"
+            },
+            {
+              "term": "songe-creux",
+              "definition": "rêveurs"
+            },
+            {
+              "term": "convertir",
+              "definition": "transformer"
+            },
+            {
+              "term": "stériles",
+              "definition": "qui ne produisent rien"
+            },
+            {
+              "term": "landes",
+              "definition": "terres sauvages, sans cultures"
+            },
+            {
+              "term": "d’un bon rapport",
+              "definition": "qui rapportent de l’argent"
+            },
+            {
+              "term": "Solognes",
+              "definition": "la Sologne est une région longtemps pauvre et peu cultivée"
+            }
+          ]
+        },
+        {
+          "id": "ex-ironie-ciel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le narrateur demande « À quoi bon […] ces voûtes azurées qui ne servent à rien » ? L’auteur le pense-t-il ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : il trouve le ciel inutile.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Non : il prête à son narrateur une idée ridicule pour s’en moquer.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Oui : il vend des affiches.",
+              "correct": false
+            }
+          ],
+          "explanation": "Traiter le ciel comme un terrain mal exploité est absurde. L’exagération est l’indice de l’ironie.",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-cible-ciel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que dénonce ce texte ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "les astronomes, qui se trompent dans leurs calculs",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "les rêveurs, qui regardent trop le ciel",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une société qui ne voit plus que l’argent, même dans la beauté du ciel",
+              "correct": true
+            }
+          ],
+          "explanation": "« Les affaires sont les affaires », « d’un bon rapport » : le vocabulaire de l’argent envahit tout.",
+          "about": {
+            "extract": "texte-ciel",
+            "from": 1,
+            "to": 2
+          }
+        },
+        {
+          "id": "piege-ironie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne prends pas l’ironie au mot",
+          "text": "Un texte ironique dit parfois le **contraire** de ce que pense l’auteur. Cherche les indices : une exagération, un éloge trop beau, une idée absurde. Demande-toi ensuite : de **qui** se moque-t-on ?"
+        }
+      ]
+    },
+    {
+      "id": "caricature",
+      "title": "Lire une caricature",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-nadar",
+          "type": "image",
+          "asset": "images/denoncer-les-travers/nadar-daumier.webp",
+          "alt": "Lithographie en noir et blanc. Un homme, penché en avant dans la nacelle d’un ballon qui tangue, regarde dans un gros appareil photographique. Son chapeau s’envole, ses cheveux et son manteau aussi. Sur la nacelle est écrit « Photographie Nadar ». En dessous, une ville : presque tous les immeubles portent le mot « Photographie ». Légende : « Nadar élevant la Photographie à la hauteur de l’Art ».",
+          "caption": "*Nadar élevant la Photographie à la hauteur de l’Art*",
+          "credit": "Honoré Daumier, lithographie, 1862. The Art Institute of Chicago. Domaine public (CC0).",
+          "width": 1100,
+          "height": 1402
+        },
+        {
+          "id": "p-nadar",
+          "type": "prose",
+          "text": "Nadar est un photographe célèbre. Vers 1858, il prend des photos depuis un ballon. À l’époque, on se dispute : la photographie est-elle un art ? Daumier répond par un dessin."
+        },
+        {
+          "id": "tip-caricature",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Une méthode en quatre temps",
+          "text": "**1.** Je décris : personnages, lieu, mots écrits. **2.** Je repère ce qui est exagéré. **3.** Je lis la légende et je la compare au dessin. **4.** Je dis qui est visé, et quelle idée est défendue."
+        },
+        {
+          "id": "ex-decrire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel détail est exagéré dans le dessin ?",
+          "competencies": ["c4.lec.documents.analyser-image"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le mot « Photographie » est écrit sur presque tous les immeubles.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "La ville est vue d’en haut.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il y a une légende sous le dessin.",
+              "correct": false
+            }
+          ],
+          "explanation": "Aucune ville n’a eu autant de studios : la mode de la photo est **grossie**. Les deux autres remarques sont justes, mais elles n’exagèrent rien.",
+          "about": {
+            "image": "image-nadar"
+          }
+        },
+        {
+          "id": "ex-jeu-de-mots",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La légende dit que Nadar **élève** la photographie « à la hauteur de l’Art ». Où est le jeu de mots ?",
+          "competencies": ["c4.lec.documents.analyser-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Élever » veut dire rendre plus noble… et ici, monter en ballon.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "« Art » est le nom du ballon.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "« Hauteur » désigne la taille de Nadar.",
+              "correct": false
+            }
+          ],
+          "explanation": "Daumier prend l’expression **au pied de la lettre** : voilà la photo en hauteur, grâce à un ballon. Le texte et l’image se répondent.",
+          "about": {
+            "image": "image-nadar"
+          }
+        },
+        {
+          "id": "ex-posture",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que suggèrent la nacelle penchée et le chapeau envolé ?",
+          "competencies": ["c4.lec.documents.analyser-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un voyage calme et sérieux",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la richesse du photographe",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une aventure ridicule et risquée",
+              "correct": true
+            }
+          ],
+          "explanation": "Le grand photographe perd l’équilibre et son chapeau : c’est un **rabaissement**.",
+          "about": {
+            "image": "image-nadar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portee",
+      "title": "Jusqu’où rire ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "p-limites",
+          "type": "prose",
+          "text": "La satire vise d’habitude des puissants, un défaut, une idée. En France, la loi protège la liberté de se moquer, mais elle punit l’injure et la haine contre des personnes à cause de leur origine, de leur religion, de leur sexe ou de leur handicap. Rire **d’une idée** et humilier **une personne**, ce n’est pas la même chose."
+        },
+        {
+          "id": "ex-limite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces situations est une satire, et non une moquerie blessante ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un message public se moque du poids d’une élève.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Un dessin montre un maire qui inaugure un banc comme si c’était un palais.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Une vidéo imite l’accent d’un voisin pour l’humilier.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le dessin critique la vanité d’une personne de pouvoir. Les deux autres visent des particuliers, pour ce qu’ils **sont**."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 32,
+      "blocks": [
+        {
+          "id": "texte-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Le grand plan silence",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "Bonne nouvelle ! Pour lutter contre le bruit, la ville de Tapage-sur-Mer vient d’acheter quatre-cents haut-parleurs. Toutes les cinq minutes, ils hurlent : « Silence ! »"
+            },
+            {
+              "text": "Le maire est ravi. « Jamais, dit-il, le silence ne s’est autant entendu. » Les habitants, eux, ont acheté des bouchons d’oreilles. On n’arrête pas le progrès."
+            }
+          ]
+        },
+        {
+          "id": "ex-plan-ironie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Bonne nouvelle ! » : comment comprends-tu ces mots ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le journaliste est vraiment content.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "C’est ironique : la mesure est absurde.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "La ville est devenue silencieuse.",
+              "correct": false
+            }
+          ],
+          "explanation": "Faire du bruit pour obtenir le silence : l’absurde est l’indice.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-plan-cible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De qui ce texte se moque-t-il ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "des responsables contents d’eux, dont la mesure aggrave le problème",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "des habitants, qui dorment trop",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "des fabricants de bouchons d’oreilles",
+              "correct": false
+            }
+          ],
+          "explanation": "« Le maire est ravi » alors que les habitants se bouchent les oreilles : l’écart le rend ridicule.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-plan-procede",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quatre-cents haut-parleurs, qui hurlent toutes les cinq minutes : quel procédé ?",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le rabaissement",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "le déplacement",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "le grossissement",
+              "correct": true
+            }
+          ],
+          "explanation": "Le nombre et la fréquence sont **exagérés** pour rendre l’idée absurde.",
+          "about": {
+            "extract": "texte-brio",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-armes",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque phrase à son arme : ironie, déplacement, rabaissement.",
+          "competencies": ["c4.cul.satire.analyser-procedes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Des fourmis élisent leur roi : {}. Un général a peur d’une souris : {}. « Quel génie ! » dit-on à celui qui a tout raté : {}.",
+          "bank": ["déplacement", "rabaissement", "ironie"],
+          "expected": ["déplacement", "rabaissement", "ironie"],
+          "explanation": "On parle des hommes à travers des fourmis ; on fait descendre le général de son piédestal ; on dit le contraire de ce qu’on pense."
+        },
+        {
+          "id": "ex-image-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un dessin montre un homme minuscule derrière un bureau immense. Que veut sans doute dire le dessinateur ?",
+          "competencies": ["c4.lec.documents.analyser-image"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le bureau vient d’être acheté.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "L’homme est un enfant.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le personnage est moins grand que sa fonction.",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans une caricature, une **proportion** exagérée porte une idée : ici, un rabaissement."
+        },
+        {
+          "id": "ex-deplacement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La Fontaine fait parler un lion, Villiers imagine un futur ridicule. Pourquoi ce détour rend-il la critique plus forte ?",
+          "competencies": ["c4.cul.satire.saisir-portee"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le lecteur ne peut pas deviner qu’il y a une critique.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le lecteur juge d’abord sans se méfier, puis se reconnait.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le détour supprime toute critique de la société.",
+              "correct": false
+            }
+          ],
+          "explanation": "On condamne le lion, puis on pense à des hommes. Le détour protège aussi l’auteur, comme sous Louis XIV."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris une fausse bonne nouvelle, à la manière du « grand plan silence » : une école, une ville ou une entreprise prend une décision absurde, et le narrateur applaudit. Quinze lignes.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis un vrai travers : la paresse, la vanité, le gaspillage…",
+            "Invente une décision qui aggrave le problème.",
+            "Fais parler un responsable, très fier.",
+            "Glisse une ironie, et termine par une chute."
+          ],
+          "checklist": [
+            "Mon texte commence comme une bonne nouvelle.",
+            "Un personnage parle au discours direct.",
+            "Il y a au moins un nombre exagéré.",
+            "Je vise une idée ou un défaut, pas une personne réelle."
+          ],
+          "solution": "Le collège des Trois-Chênes a trouvé comment gagner du temps. Désormais, un formulaire de quarante pages permettra de demander un stylo. « Avant, explique la directrice du projet, on prêtait un stylo en trois secondes. C’était du bricolage. » Les élèves devront joindre deux photos, une lettre de leurs parents et, bien sûr, remplir le tout… au stylo. La première demande a été acceptée hier, après six mois. L’élève, très ému, a déjà quitté le collège. Le projet est un tel succès qu’un second formulaire est à l’étude : il servira à demander le premier."
+        }
+      ]
+    }
+  ]
+}

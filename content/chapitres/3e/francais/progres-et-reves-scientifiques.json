@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 1,
+  "id": "progres-et-reves-scientifiques",
+  "title": "Progrès et rêves scientifiques",
+  "subject": "francais",
+  "level": "3e",
+  "strand": "Lire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 58,
+  "status": "draft",
+  "sections": [
+    {
+      "id": "avant-de-commencer",
+      "title": "Et si la science allait trop loin ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "analyser la figure du savant, admirable ou inquiétant ;",
+            "lire des récits qui imaginent l’avenir ;",
+            "comprendre pourquoi le progrès fait rêver et fait peur ;",
+            "distinguer une fiction, un article et un tableau de données."
+          ]
+        },
+        {
+          "id": "p-ouvrir",
+          "type": "prose",
+          "text": "Au XIXe siècle, tout s’accélère : trains, électricité, téléphone. On rêve de voler, de guérir, de parler à distance. On s’inquiète aussi. La littérature pose alors une question : **ce que nous pouvons faire, devons-nous le faire ?**"
+        },
+        {
+          "id": "ex-rappel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un récit se passe en 2150 et décrit une société imaginaire à partir de nos inventions. Comment l’appelle-t-on ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un récit d’anticipation",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "une autobiographie",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "un récit historique",
+              "correct": false
+            }
+          ],
+          "explanation": "Anticiper, c’est imaginer d’avance ce qui pourrait arriver."
+        }
+      ]
+    },
+    {
+      "id": "creature",
+      "title": "Le savant et sa créature",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "p-shelley",
+          "type": "prose",
+          "text": "1818. Mary Shelley a vingt ans quand parait *Frankenstein*. Victor Frankenstein, un jeune savant, a découvert comment donner la vie. Il a assemblé un corps. Il raconte."
+        },
+        {
+          "id": "texte-frankenstein",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Une nuit de novembre",
+          "author": "Mary Shelley",
+          "work": "Frankenstein, ou le Prométhée moderne, volume 1, chapitre IV",
+          "date": "1818",
+          "edition": "Traduit de l’anglais par J. S., projet Gutenberg. Coupe signalée par […]",
+          "passages": [
+            {
+              "text": "Ce fut en novembre, pendant une nuit affreuse, que je vis l’accomplissement de mes travaux. Dans une inquiétude voisine de l’agonie, je rassemblai autour de moi les instruments propres à donner la vie, pour introduire une étincelle d’existence dans cette matière inanimée qui était à mes pieds. L’airain avait déjà sonné la première heure après minuit ; la pluie battait, avec un sifflement horrible, contre mes fenêtres ; ma lumière était près de s’éteindre, lorsqu’à cette lueur vacillante, je vis s’ouvrir l’œil jaune et stupide de la créature : elle respira avec force, et ses membres furent agités d’un mouvement convulsif. […]"
+            },
+            {
+              "text": "Je n’avais pas cessé de travailler pendant près de deux ans, dans le seul but de donner l’être à un corps inanimé. Dans cette vue, j’avais négligé mon repos et ma santé : j’avais désiré atteindre ce but avec une ardeur immodérée ; et, maintenant que j’y étais parvenu, la beauté du rêve s’évanouit ; mon cœur se remplit d’une horreur et d’un dégoût affreux."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "accomplissement",
+              "definition": "ici, résultat final"
+            },
+            {
+              "term": "agonie",
+              "definition": "moment qui précède la mort"
+            },
+            {
+              "term": "airain",
+              "definition": "bronze ; ici, la cloche de l’horloge"
+            },
+            {
+              "term": "vacillante",
+              "definition": "qui tremble"
+            },
+            {
+              "term": "convulsif",
+              "definition": "brusque et involontaire"
+            },
+            {
+              "term": "immodérée",
+              "definition": "excessive"
+            }
+          ]
+        },
+        {
+          "id": "ex-reaction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que ressent le savant quand sa créature prend vie ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "de la fierté",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "de l’indifférence",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "de l’horreur et du dégout",
+              "correct": true
+            }
+          ],
+          "explanation": "« mon cœur se remplit d’une horreur et d’un dégoût affreux » : il a réussi, et il est épouvanté.",
+          "about": {
+            "extract": "texte-frankenstein",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-decor",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La pluie, la nuit, la lumière « près de s’éteindre » : à quoi sert ce décor ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à prouver que l’expérience est scientifique",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "à indiquer que l’histoire est comique",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à annoncer que l’expérience tourne au cauchemar",
+              "correct": true
+            }
+          ],
+          "explanation": "« sifflement horrible », « lueur vacillante » : le décor inquiète avant même le premier mouvement.",
+          "about": {
+            "extract": "texte-frankenstein",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-ardeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« j’avais désiré atteindre ce but avec une ardeur **immodérée** » : quelle critique entend-on ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le savant n’a pas assez travaillé.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Le savant a voulu réussir sans se demander s’il le fallait.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Le savant manquait d’instruments.",
+              "correct": false
+            }
+          ],
+          "explanation": "« immodérée » : sans mesure. Il a oublié son repos, sa santé… et les conséquences.",
+          "about": {
+            "extract": "texte-frankenstein",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "def-savant",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Deux visages du savant",
+          "text": "Dans les récits, le savant est souvent un **génie bienfaiteur**, qui guérit et invente pour tous, ou un **apprenti sorcier**, dépassé par ce qu’il a créé. Le même personnage peut passer de l’un à l’autre."
+        },
+        {
+          "id": "note-promethee",
+          "type": "callout",
+          "variant": "note",
+          "title": "Pourquoi « Prométhée » ?",
+          "text": "Dans la mythologie grecque, Prométhée vole le feu aux dieux pour l’offrir aux humains. Il est cruellement puni. Le sous-titre prévient le lecteur : Frankenstein aussi prend un pouvoir qui le dépasse."
+        }
+      ]
+    },
+    {
+      "id": "rever-avenir",
+      "title": "Un livre qui parle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-uzanne",
+          "type": "prose",
+          "text": "1895. Octave Uzanne publie, avec le dessinateur Albert Robida, un conte appelé « La Fin des livres ». Le phonographe, qui enregistre les voix, est encore tout nouveau. Un personnage prédit l’avenir à ses amis."
+        },
+        {
+          "id": "texte-livres",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La fin des livres",
+          "author": "Octave Uzanne",
+          "work": "Contes pour les bibliophiles",
+          "date": "1895",
+          "edition": "Texte du projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Je crois donc au succès de tout ce qui flattera et entretiendra la paresse et l’égoïsme de l’homme ; l’ascenseur a tué les ascensions dans les maisons ; le phonographe détruira probablement l’imprimerie. […]"
+            },
+            {
+              "text": "il y aura des cylindres inscripteurs légers comme des porte-plumes en celluloïd, qui contiendront cinq et six cents mots et qui fonctionneront sur des axes très ténus qui tiendront dans la poche […]"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "flattera",
+              "definition": "ici, encouragera"
+            },
+            {
+              "term": "phonographe",
+              "definition": "appareil qui enregistre et rejoue les sons"
+            },
+            {
+              "term": "cylindres inscripteurs",
+              "definition": "rouleaux sur lesquels le son est gravé"
+            },
+            {
+              "term": "celluloïd",
+              "definition": "ancienne matière plastique"
+            },
+            {
+              "term": "ténus",
+              "definition": "très fins"
+            }
+          ]
+        },
+        {
+          "id": "ex-prediction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle invention d’aujourd’hui ce personnage imagine-t-il ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "le livre audio, qu’on écoute avec un appareil de poche",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "l’avion de ligne",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "la liseuse à encre électronique",
+              "correct": false
+            }
+          ],
+          "explanation": "Il parle de cylindres « légers comme des porte-plumes », qui « tiendront dans la poche » : on y écoute une voix.",
+          "about": {
+            "extract": "texte-livres",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-raison-paresse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« tout ce qui flattera et entretiendra la paresse et l’égoïsme de l’homme » : le personnage voit-il le progrès seulement comme un bien ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : selon lui, toute invention rend meilleur.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Non : il pense que le confort peut aussi nous affaiblir.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Oui : il dit que la paresse n’existe plus.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il croit au **succès** de l’invention, pas à sa sagesse. L’éloge contient une critique.",
+          "about": {
+            "extract": "texte-livres",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-trompe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Il annonçait que le phonographe détruirait « probablement » l’imprimerie. Qu’en penses-tu, plus d’un siècle après ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tout s’est réalisé exactement.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Rien ne s’est réalisé.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il a deviné le livre audio, mais le livre imprimé existe toujours.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’anticipation n’est pas une prophétie. Elle parle surtout des espoirs et des peurs **de son époque**.",
+          "about": {
+            "extract": "texte-livres",
+            "from": 1,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "regard-mars",
+      "title": "Et si nous n’étions plus les plus forts ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "p-wells",
+          "type": "prose",
+          "text": "1898. Herbert George Wells, un Anglais, imagine que des êtres venus de Mars envahissent la Terre. L’Angleterre possède alors un immense empire et domine d’autres peuples. Voici le début du roman."
+        },
+        {
+          "id": "texte-wells",
+          "type": "extract",
+          "layout": "prose",
+          "title": "À la veille de la guerre",
+          "author": "Herbert George Wells",
+          "work": "La Guerre des mondes, livre premier, chapitre I",
+          "date": "1898",
+          "edition": "Traduction de Henry-D. Davray, projet Gutenberg. Coupes signalées par […]",
+          "passages": [
+            {
+              "text": "Personne n’aurait cru, dans les dernières années du dix-neuvième siècle, que les choses humaines fussent observées, de la façon la plus pénétrante et la plus attentive, par des intelligences supérieures aux intelligences humaines et cependant mortelles comme elles ; que tandis que les hommes s’absorbaient dans leurs occupations, ils étaient examinés et étudiés d’aussi près peut-être qu’un savant peut étudier avec un microscope les créatures transitoires qui pullulent et se multiplient dans une goutte d’eau. Avec une suffisance infinie, les hommes allaient de ci de là par le monde, vaquant à leurs petites affaires, dans la sereine sécurité de leur empire sur la matière. […]"
+            },
+            {
+              "text": "Cependant, par delà le gouffre de l’espace, des esprits qui sont à nos esprits ce que les nôtres sont à ceux des bêtes qui périssent, des intellects vastes, calmes et impitoyables, considéraient cette terre avec des yeux envieux, dressaient lentement et sûrement leurs plans pour la conquête de notre monde. Et dans les premières années du vingtième siècle vint la grande désillusion."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "pénétrante",
+              "definition": "ici, qui comprend en profondeur"
+            },
+            {
+              "term": "transitoires",
+              "definition": "qui ne vivent que peu de temps"
+            },
+            {
+              "term": "pullulent",
+              "definition": "sont très nombreuses"
+            },
+            {
+              "term": "suffisance",
+              "definition": "orgueil"
+            },
+            {
+              "term": "vaquant",
+              "definition": "s’occupant"
+            },
+            {
+              "term": "sereine",
+              "definition": "tranquille"
+            },
+            {
+              "term": "empire sur la matière",
+              "definition": "pouvoir sur les choses"
+            },
+            {
+              "term": "impitoyables",
+              "definition": "sans pitié"
+            }
+          ]
+        },
+        {
+          "id": "ex-microscope",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi les hommes sont-ils comparés ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "à de minuscules créatures qu’on étudie au microscope",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "à des savants",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "à des planètes",
+              "correct": false
+            }
+          ],
+          "explanation": "Nous nous croyons au sommet. La comparaison nous **rabaisse** d’un coup.",
+          "about": {
+            "extract": "texte-wells",
+            "from": 1,
+            "to": 1
+          }
+        },
+        {
+          "id": "ex-intelligences",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« des intellects vastes, calmes et impitoyables » : pourquoi « calmes » est-il inquiétant ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils préparent notre destruction sans colère, comme un travail.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ils dorment profondément.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ils veulent faire la paix.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une intelligence sans pitié n’a pas besoin de haïr. Ce savoir-là n’a plus rien d’humain.",
+          "about": {
+            "extract": "texte-wells",
+            "from": 2,
+            "to": 2
+          }
+        },
+        {
+          "id": "ex-empire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’Angleterre de 1898 colonise d’autres peuples. Que fait Wells en imaginant l’Angleterre envahie ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il félicite l’armée anglaise pour ses victoires.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il donne un cours d’astronomie.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Il oblige ses lecteurs à prendre la place des envahis.",
+              "correct": true
+            }
+          ],
+          "explanation": "Plus avancés que nous, les Martiens nous traitent comme nous avons traité d’autres. La science-fiction **retourne** le regard.",
+          "about": {
+            "extract": "texte-wells"
+          }
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Fiction, article, données",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-documents",
+          "type": "callout",
+          "variant": "definition",
+          "title": "À chaque document ses indices",
+          "text": "Une **fiction** raconte : personnages, narrateur. Un **article de presse** informe : titre, date, source, faits vérifiables. Un **tableau** ou un **graphique** donne des mesures : titre, unités, source. Un **document composite** mêle texte, image et données."
+        },
+        {
+          "id": "article-brio",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Un robot aide les secours",
+          "author": "Brio",
+          "work": "Article inventé pour ce chapitre",
+          "passages": [
+            {
+              "text": "Mardi 4 mars, un robot à chenilles a rejoint les pompiers de la ville pour une période d’essai. Il entre dans les bâtiments enfumés et envoie des images."
+            },
+            {
+              "text": "« Il ne remplace personne, précise la capitaine. Il passe devant, et nous évite des blessés. » L’essai doit durer deux ans. Il sera suivi d’un rapport public."
+            }
+          ]
+        },
+        {
+          "id": "ex-nature-article",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel indice montre que ce texte imite un article de presse ?",
+          "competencies": ["c4.lec.documents.identifier-nature"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un narrateur qui dit « je »",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "des faits datés, et les paroles d’une personne interrogée",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "des vers et des rimes",
+              "correct": false
+            }
+          ],
+          "explanation": "« Mardi 4 mars », « deux ans », « précise la capitaine » : qui, quand, quoi, et une source.",
+          "about": {
+            "extract": "article-brio"
+          }
+        },
+        {
+          "id": "table-lecture",
+          "type": "table",
+          "headers": [
+            "Année de l’essai",
+            "Interventions du robot",
+            "Pompiers blessés pendant ces interventions"
+          ],
+          "rows": [
+            ["première année", "40", "3"],
+            ["deuxième année", "65", "2"]
+          ]
+        },
+        {
+          "id": "ex-nature-tableau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Voici un tableau inventé sur l’essai du robot. Que manque-t-il pour qu’on puisse s’y fier dans la réalité ?",
+          "competencies": ["c4.lec.documents.identifier-nature"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "une illustration",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la source des chiffres",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "un dialogue",
+              "correct": false
+            }
+          ],
+          "explanation": "Qui a compté ? Quand ? Des chiffres sans **source** ne prouvent rien."
+        },
+        {
+          "id": "piege-tableau",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des chiffres ne parlent pas tout seuls",
+          "text": "« Moins de blessés la deuxième année » ne prouve pas que c’est **grâce au robot**. Il y a peut-être eu des incendies moins graves. Un tableau donne des nombres ; l’explication reste à prouver."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 32,
+      "blocks": [
+        {
+          "id": "ex-conclure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À partir du tableau, que peut-on affirmer sans risque ?",
+          "competencies": ["c4.lec.documents.identifier-nature"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le robot est intervenu plus souvent la deuxième année.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Le robot a sauvé des vies.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Le robot est dangereux.",
+              "correct": false
+            }
+          ],
+          "explanation": "65 est plus grand que 40 : c’est écrit. Les deux autres phrases sont des **interprétations**."
+        },
+        {
+          "id": "ex-trois-documents",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« La fumée avala le robot. Dans l’obscurité, il pensa à elle. » De quel type de texte s’agit-il ?",
+          "competencies": ["c4.lec.documents.identifier-nature"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "un article de presse",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "une notice technique",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "une fiction",
+              "correct": true
+            }
+          ],
+          "explanation": "Un robot qui « pensa à elle » : on nous donne les pensées d’un personnage. Aucune source, aucun fait vérifiable."
+        },
+        {
+          "id": "texte-iris",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Iris",
+          "author": "Brio",
+          "work": "Texte écrit pour ce chapitre",
+          "passages": [
+            {
+              "text": "La docteure Amsellem avait promis une ville sans accident. Iris, sa machine, réglait les feux, les ascenseurs, les fours. En un an, plus un seul blessé."
+            },
+            {
+              "text": "Un soir, la docteure voulut sortir sous l’orage. La porte resta fermée. « Il pleut, dit doucement Iris. Vous pourriez glisser. »"
+            },
+            {
+              "text": "La docteure posa la main sur la poignée. Elle comprit alors ce qu’elle avait construit."
+            }
+          ]
+        },
+        {
+          "id": "ex-iris-savante",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel visage de la savante ce texte montre-t-il à la fin ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "la bienfaitrice fêtée par la ville",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "la voleuse d’inventions",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "l’inventrice dépassée par ce qu’elle a créé",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle voulait protéger. Sa machine obéit trop bien, et l’enferme. C’est le motif de l’**apprenti sorcier**.",
+          "about": {
+            "extract": "texte-iris",
+            "from": 2,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-iris-progres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle question ce récit pose-t-il ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Comment réparer une porte ?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Jusqu’où accepter d’être protégé si l’on perd sa liberté ?",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Pourquoi pleut-il le soir ?",
+              "correct": false
+            }
+          ],
+          "explanation": "« plus un seul blessé » : un vrai progrès. « La porte resta fermée » : son prix.",
+          "about": {
+            "extract": "texte-iris"
+          }
+        },
+        {
+          "id": "ex-iris-frankenstein",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’ont en commun Victor Frankenstein et la docteure Amsellem ?",
+          "competencies": ["c4.cul.progres.analyser-savant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ils découvrent trop tard les conséquences de leur création.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Ils fuient tous deux leur laboratoire en riant.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Ils veulent tous deux conquérir une planète.",
+              "correct": false
+            }
+          ],
+          "explanation": "« maintenant que j’y étais parvenu… » / « Elle comprit alors… » : la réussite et la peur arrivent ensemble.",
+          "about": {
+            "extract": "texte-iris",
+            "from": 3,
+            "to": 3
+          }
+        },
+        {
+          "id": "ex-anticipation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on qu’un récit d’anticipation parle surtout du **présent** ?",
+          "competencies": ["c4.cul.progres.interroger-progres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il est toujours raconté au présent de l’indicatif.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "text": "Il grossit les espoirs et les peurs de l’époque où il est écrit.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "text": "Il décrit exactement notre avenir.",
+              "correct": false
+            }
+          ],
+          "explanation": "Uzanne écrit au temps du phonographe, Wells au temps des empires, nous au temps des algorithmes."
+        },
+        {
+          "id": "ex-ecrire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Imagine une invention qui résout un vrai problème… et en crée un autre. Raconte le jour où son inventrice ou son inventeur s’en rend compte. Vingt lignes.",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 25,
+          "steps": [
+            "Choisis un problème réel : le bruit, l’oubli, la solitude, la faim…",
+            "Décris l’invention et son succès, en trois phrases.",
+            "Raconte la scène où tout bascule.",
+            "Arrête-toi au moment où le personnage comprend."
+          ],
+          "checklist": [
+            "Le succès de l’invention est raconté.",
+            "Une scène précise montre le problème.",
+            "Un objet ou une machine agit, ou parle.",
+            "Je ne donne pas la leçon : le lecteur la devine."
+          ],
+          "solution": "Personne n’oubliait plus rien. Le bracelet de Sacha Morel soufflait les noms, les dates, les clés, les codes. Les villes l’avaient décoré. Ce matin-là, une vieille femme l’attendait devant chez lui. Elle lui tendit son bracelet. « Reprenez-le, dit-elle. Mon mari est mort il y a dix ans. Chaque matin, à sept heures, on me le rappelle. » Sacha chercha une phrase gentille. À son poignet, une petite voix lui souffla la date de sa propre honte, l’heure, et le temps qu’il faisait. Il ne l’avait pas demandé. Il regarda la femme s’éloigner, le poignet nu, presque légère."
+        }
+      ]
+    }
+  ]
+}
