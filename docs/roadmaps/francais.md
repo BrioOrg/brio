@@ -248,9 +248,13 @@ development exception of `content/AUTHORING.md` (rule 3). They remain due before
 It follows the 2026 programme, in force in 4e in September 2027, as maths already does.
 Like 6e, both are published under the development exception and still need a French teacher's review
 before real students join.
+**3e is written, as drafts**: 65 skills, 27 chapters, year plan in
+[`content/chapitres/3e/francais/README.md`](../../content/chapitres/3e/francais/README.md) (#515).
+It follows the 2020 programme, in force in 3e until September 2028. Nothing is published yet.
 
 Sort into groups, dictation, read-aloud and artwork
-(G9) come here. 3e and French brevet papers come last: the 3e programme changes in 2028.
+(G9) come here. French brevet papers come last. The 3e chapters will need a pass when
+the 3e programme changes in 2028.
 
 ### Order of work
 
