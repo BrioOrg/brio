@@ -74,7 +74,24 @@ instead of names; slides keep the two together. No new exercise type was needed.
 
 Year plan: [`content/chapitres/6e/histoire-geographie/README.md`](../../content/chapitres/6e/histoire-geographie/README.md).
 
-@@CHECK@@
+**Lot 4, state of the opening check**:
+
+- [x] Every exercise solved blind by agents that did not see the answers: the 323 graded ones all matched.
+      The review that followed led to more than 100 corrections of facts, dates and wording; the 30 reworded
+      exercises were solved blind a second time.
+- [x] Quoted texts compared word for word with the Wikisource edition named under each of them.
+- [x] Every map, timeline and picture looked at on a phone screen, next to its text alternative.
+- [x] Accessibility scan (axe) of the 22 chapters and the two tools, light and dark: nothing found. No
+      sideways scrolling at 320 px.
+- [ ] Review by a history-geography teacher. Facts and dates were checked by agents from what they know,
+      not against a reference work.
+- [ ] Try a chapter with a real screen reader: axe does not replace it.
+- [ ] Tutor evaluation on history-geography questions (needs an API key, ADR 0015).
+- [ ] Rights on the pictures and texts, one by one. Each credit names the author and the free licence
+      given on Wikimedia Commons.
+
+The chapters are published under the development exception of `content/AUTHORING.md` (rule 3). The
+unchecked lines remain due before real students join.
 
 ## 6. Later
 
