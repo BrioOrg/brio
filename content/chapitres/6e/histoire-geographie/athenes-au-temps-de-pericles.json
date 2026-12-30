@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "id": "athenes-au-temps-de-pericles",
+  "title": "Athènes au temps de Périclès",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 24,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer comment Athènes est devenue si puissante",
+            "montrer que cette puissance pèse sur les autres cités",
+            "raconter la fête des Panathénées et dire à quoi elle sert"
+          ]
+        },
+        {
+          "id": "texte-quand-on-parle",
+          "type": "prose",
+          "text": "Quand on parle de la Grèce antique, on pense souvent à Athènes et à ses temples de marbre. Au Ve siècle av. J.-C., la cité est à la fois une démocratie, une grande puissance navale et une ville de fêtes. D’où vient sa richesse ?"
+        },
+        {
+          "id": "ex-vote-lois-athenes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui vote les lois à Athènes ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi",
+              "text": "Un roi",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-habitants-esclaves-compris",
+              "text": "Tous les habitants, esclaves compris",
+              "correct": false
+            },
+            {
+              "id": "choix-citoyens-reunis-ecclesia",
+              "text": "Les citoyens réunis à l’Ecclésia",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Ecclésia est l’assemblée des citoyens. Les femmes, les métèques et les esclaves ne votent pas."
+        },
+        {
+          "id": "ex-athena",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Athéna est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-reine-athenes",
+              "text": "une reine d’Athènes",
+              "correct": false
+            },
+            {
+              "id": "choix-deesse-protectrice-athenes",
+              "text": "la déesse protectrice d’Athènes",
+              "correct": true
+            },
+            {
+              "id": "choix-colonie-grecque",
+              "text": "une colonie grecque",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque cité grecque a un dieu protecteur. Athènes porte le nom de sa déesse, Athéna."
+        }
+      ]
+    },
+    {
+      "id": "cite-domine-mer",
+      "title": "Une cité qui domine la mer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-debut-ve-siecle",
+          "type": "prose",
+          "text": "Au début du Ve siècle, l’immense empire **perse** attaque la Grèce. Les cités s’allient contre lui. Les Athéniens gagnent à **Marathon** en 490 av. J.-C. Dix ans plus tard, leurs navires jouent le premier rôle dans la victoire de **Salamine**."
+        },
+        {
+          "id": "frise-athenes-ve-siecle",
+          "type": "timeline",
+          "title": "Athènes au Ve siècle av. J.-C.",
+          "from": -500,
+          "to": -400,
+          "step": 10,
+          "periods": [
+            {
+              "name": "Guerres contre les Perses",
+              "from": -490,
+              "to": -479,
+              "tone": 2
+            },
+            {
+              "name": "Ligue de Délos, avant la guerre contre Sparte",
+              "from": -477,
+              "to": -431,
+              "tone": 3
+            },
+            {
+              "name": "Guerre contre Sparte",
+              "from": -431,
+              "to": -404,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Marathon",
+              "year": -490
+            },
+            {
+              "name": "Salamine",
+              "year": -480
+            },
+            {
+              "name": "Début du Parthénon",
+              "year": -447
+            },
+            {
+              "name": "Mort de Périclès",
+              "year": -429
+            }
+          ]
+        },
+        {
+          "id": "texte-pour-se-defendre",
+          "type": "prose",
+          "text": "Pour se défendre contre un retour des Perses, plus d’une centaine de cités forment une alliance : la **ligue de Délos**. Athènes la dirige. Les alliés donnent des navires ou de l’argent, le **tribut**. L’argent est gardé dans l’ile de **Délos**."
+        },
+        {
+          "id": "carte-ligue",
+          "type": "map",
+          "base": "grece",
+          "alt": "Carte de la mer Égée. Athènes et ses alliés occupent les iles et les côtes de la mer Égée. Sparte, au sud, est leur rivale. Délos est une petite ile au centre.",
+          "caption": "Athènes et ses alliés au Ve siècle av. J.-C. (limites simplifiées)",
+          "places": [
+            {
+              "name": "Athènes",
+              "at": [23.73, 37.98],
+              "side": "below"
+            },
+            {
+              "name": "Délos",
+              "at": [25.27, 37.4],
+              "side": "right"
+            },
+            {
+              "name": "Marathon",
+              "at": [23.97, 38.15],
+              "side": "right"
+            },
+            {
+              "name": "Salamine",
+              "at": [23.45, 37.93],
+              "side": "left"
+            },
+            {
+              "name": "Sparte",
+              "at": [22.42, 37.07],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Athènes et ses alliés",
+              "tone": 2,
+              "ring": [
+                [23.2, 38.1],
+                [23.3, 38.9],
+                [24.3, 38.4],
+                [24.6, 39.8],
+                [23.2, 40.3],
+                [24.4, 40.95],
+                [26.3, 40.9],
+                [27.8, 41],
+                [27.4, 40.1],
+                [26.4, 39.2],
+                [27.4, 38.2],
+                [28, 37.2],
+                [28.2, 36.2],
+                [27, 36.3],
+                [25, 36.8],
+                [24.1, 37.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "def-imperialisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Impérialisme",
+          "text": "L’**impérialisme** est la volonté d’une cité ou d’un État de dominer les autres."
+        },
+        {
+          "id": "texte-danger-perse-s",
+          "type": "prose",
+          "text": "Le danger perse s’éloigne, mais Athènes ne rend pas leur liberté aux alliés. En 454 av. J.-C., elle transporte le trésor de Délos **à Athènes**. Une cité qui veut quitter la ligue est attaquée. Les alliés sont devenus des **sujets**."
+        },
+        {
+          "id": "texte-entre-443-429",
+          "type": "prose",
+          "text": "Entre 443 et 429 av. J.-C., **Périclès** est élu **stratège** presque chaque année. Il fait reconstruire les temples de l’**Acropole**, brulés par les Perses. Le plus grand est le **Parthénon**, dédié à Athéna. Les chantiers donnent du travail à des centaines d’artisans. Une partie de l’argent vient du tribut."
+        },
+        {
+          "id": "image-parthenon",
+          "type": "image",
+          "asset": "images/athenes-au-temps-de-pericles/parthenon.webp",
+          "alt": "Un grand temple de marbre en ruine, posé sur une colline rocheuse. De hautes colonnes en font tout le tour. Le toit a disparu.",
+          "caption": "Le Parthénon, sur l’Acropole d’Athènes, construit entre 447 et 432 av. J.-C.",
+          "credit": "Photographie : Steve Swayne. Wikimedia Commons, CC BY 2.0",
+          "width": 960,
+          "height": 675
+        },
+        {
+          "id": "piege-pericles-n-pas-roi",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Périclès n’est pas un roi",
+          "text": "Il doit être **élu chaque année**, et l’Ecclésia peut refuser ses idées. Il est puissant parce qu’il sait convaincre les citoyens."
+        },
+        {
+          "id": "ex-pourquoi-cites-grecques-creent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les cités grecques créent-elles la ligue de Délos ?",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-se-defendre-contre",
+              "text": "Pour se défendre contre les Perses",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-construire-parthenon",
+              "text": "Pour construire le Parthénon",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-organiser-jeux-olympiques",
+              "text": "Pour organiser les jeux Olympiques",
+              "correct": false
+            }
+          ],
+          "explanation": "La ligue nait après les guerres contre les Perses. Le Parthénon est commencé trente ans plus tard, avec une partie de cet argent."
+        },
+        {
+          "id": "ex-athenes-attaque-cite-veut-quitter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Athènes attaque une cité qui veut quitter la ligue. Que montre ce fait ?",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-allies-sont-egaux",
+              "text": "Tous les alliés sont égaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-athenes-domine-ses-allies",
+              "text": "Athènes domine ses alliés au lieu de les protéger.",
+              "correct": true
+            },
+            {
+              "id": "choix-athenes-peur-cette-cite",
+              "text": "Athènes a peur de cette cité.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans une vraie alliance, on pourrait partir. Ici, les alliés doivent payer et obéir : c’est de l’impérialisme."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-puissance-athenes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que la puissance d’Athènes est navale ?",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-repose-sur-ses",
+              "text": "Elle repose sur ses chevaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-construite-sur-eau",
+              "text": "La ville est construite sur l’eau.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-repose-sur-ses-2",
+              "text": "Elle repose sur ses navires de guerre.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Naval » et « navire » sont des mots de la même famille. Ses bateaux ont gagné à Salamine et surveillent les alliés autour de la mer Égée."
+        }
+      ]
+    },
+    {
+      "id": "fete-pour-deesse-pour-cite",
+      "title": "Une fête pour la déesse et pour la cité",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-chaque-ete-atheniens",
+          "type": "prose",
+          "text": "Chaque été, les Athéniens fêtent l’anniversaire d’Athéna : ce sont les **Panathénées**. Tous les quatre ans, la fête est plus grande encore. Elle dure plusieurs jours."
+        },
+        {
+          "id": "etapes-grandes-panathenees",
+          "type": "steps",
+          "title": "Les Grandes Panathénées",
+          "steps": [
+            {
+              "text": "Des **concours** : courses, luttes, musique, récits d’Homère. Le vainqueur gagne des vases remplis d’huile d’olive."
+            },
+            {
+              "text": "Une **procession** traverse l’Agora et monte à l’Acropole."
+            },
+            {
+              "text": "On offre à Athéna une robe neuve, le **péplos**, tissée par des Athéniennes."
+            },
+            {
+              "text": "On **sacrifie** des bœufs, et la viande est partagée entre les habitants."
+            }
+          ]
+        },
+        {
+          "id": "image-frise-peplos",
+          "type": "image",
+          "asset": "images/athenes-au-temps-de-pericles/frise-peplos.webp",
+          "alt": "Bas-relief de marbre. À gauche, deux jeunes filles portent un siège sur la tête et s’avancent vers une femme. À droite, un homme barbu et un enfant tiennent ensemble un grand tissu plié.",
+          "caption": "Une plaque de la frise du Parthénon, sculptée entre 447 et 432 av. J.-C. On y voit sans doute la remise du péplos.",
+          "credit": "British Museum, Londres. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 857
+        },
+        {
+          "id": "def-role-civique-role-religieux",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Rôle civique, rôle religieux",
+          "text": "**Religieux** : qui concerne les dieux. **Civique** : qui concerne la cité et la vie en commun. Une fête grecque a les deux rôles à la fois."
+        },
+        {
+          "id": "texte-dans-procession-marchent",
+          "type": "prose",
+          "text": "Dans la procession marchent des citoyens, des femmes, des cavaliers, des métèques, et même des envoyés des cités alliées. Tout le monde a une place, mais **pas la même** : la fête montre l’ordre de la cité et sa puissance."
+        },
+        {
+          "id": "texte-printemps-autre-fete",
+          "type": "prose",
+          "text": "Au printemps, une autre fête honore **Dionysos**, le dieu du vin : on y joue des pièces de **théâtre** devant des milliers de spectateurs. C’est aussi un concours."
+        },
+        {
+          "id": "image-theatre-dionysos",
+          "type": "image",
+          "asset": "images/athenes-au-temps-de-pericles/theatre-dionysos.webp",
+          "alt": "Un théâtre antique en plein air, au pied d’une colline. Des rangées de sièges en pierre, en demi-cercle, entourent un sol plat pavé.",
+          "caption": "Le théâtre de Dionysos, au pied de l’Acropole. Les gradins que l’on voit ont été construits environ cent ans après Périclès.",
+          "credit": "Photographie : dronepicr. Wikimedia Commons, CC BY 2.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "piege-theatre-n-etait-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le théâtre n’était pas un simple loisir",
+          "text": "On allait au théâtre pendant une **fête religieuse**, aux frais de la cité et de riches citoyens. Les pièces parlaient souvent de justice, de guerre et de lois."
+        },
+        {
+          "id": "ex-voit-on-droite-sur-cette",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que voit-on à droite, sur cette plaque de la frise du Parthénon ?",
+          "competencies": ["c3.his.grece.expliquer-role-fete"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-frise-peplos"
+          },
+          "choices": [
+            {
+              "id": "choix-homme-enfant-tiennent-tissu",
+              "text": "Un homme et un enfant tiennent un tissu.",
+              "correct": true
+            },
+            {
+              "id": "choix-deux-soldats-se-battent",
+              "text": "Deux soldats se battent.",
+              "correct": false
+            },
+            {
+              "id": "choix-acteur-joue-piece",
+              "text": "Un acteur joue une pièce.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le tissu est sans doute le péplos, la robe offerte à Athéna. La scène est le moment le plus important de la fête."
+        },
+        {
+          "id": "ex-lequel-ces-faits-montre-mieux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces faits montre le mieux le rôle religieux de la fête ?",
+          "competencies": ["c3.his.grece.expliquer-role-fete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cavaliers-defilent-devant-foule",
+              "text": "Les cavaliers défilent devant la foule.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-offre-peplos-athena",
+              "text": "On offre un péplos à Athéna.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-montre-puissance-cite",
+              "text": "On montre la puissance de la cité.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’offrande s’adresse à la déesse. Défiler et montrer sa puissance concernent la vie de la cité : c’est le rôle civique."
+        },
+        {
+          "id": "ex-pourquoi-cites-alliees-doivent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les cités alliées doivent-elles envoyer des représentants à la fête ?",
+          "competencies": [
+            "c3.his.grece.expliquer-role-fete",
+            "c3.his.grece.expliquer-puissance-athenes"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-montrer-elles-reconnaissent",
+              "text": "Pour montrer qu’elles reconnaissent la domination d’Athènes",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-gagner-huile",
+              "text": "Pour gagner de l’huile",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-apprendre-tisser",
+              "text": "Pour apprendre à tisser",
+              "correct": false
+            }
+          ],
+          "explanation": "Les alliés défilent avec leurs offrandes. Toute la ville voit ainsi qui commande : la fête sert aussi la politique d’Athènes."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les alliés paient un {} à Athènes. Avec une partie de cet argent, {} fait construire le Parthénon.",
+          "bank": ["Homère", "péplos", "Périclès", "tribut"],
+          "expected": ["tribut", "Périclès"],
+          "explanation": "Le tribut est l’argent versé par les alliés. Le péplos est la robe d’Athéna. Homère est un poète plus ancien."
+        },
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parthenon-puis-marathon-puis",
+              "text": "Le Parthénon, puis Marathon, puis la ligue de Délos",
+              "correct": false
+            },
+            {
+              "id": "choix-ligue-delos-puis-parthenon",
+              "text": "La ligue de Délos, puis le Parthénon, puis Marathon",
+              "correct": false
+            },
+            {
+              "id": "choix-marathon-puis-ligue-delos",
+              "text": "Marathon, puis la ligue de Délos, puis le Parthénon",
+              "correct": true
+            }
+          ],
+          "explanation": "Marathon : 490. Ligue de Délos : 477. Début du Parthénon : 447 av. J.-C. Avant J.-C., les nombres diminuent quand le temps avance."
+        },
+        {
+          "id": "ex-citoyen-dit-ecclesia-allies-paient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un citoyen dit à l’Ecclésia : « Les alliés paient pour leur défense, pas pour nos temples ! » Que critique-t-il ?",
+          "competencies": ["c3.his.grece.expliquer-puissance-athenes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-usage-tribut-pour-embellir",
+              "text": "L’usage du tribut pour embellir Athènes",
+              "correct": true
+            },
+            {
+              "id": "choix-construction-navires-guerre",
+              "text": "La construction de navires de guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-jeux-olympie",
+              "text": "Les jeux d’Olympie",
+              "correct": false
+            }
+          ],
+          "explanation": "Selon Plutarque, des adversaires de Périclès lui ont fait ce reproche. L’argent des alliés devait servir contre les Perses."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-on",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment ce que l’on offre à la déesse.",
+          "competencies": ["c3.his.grece.expliquer-role-fete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "La procession arrive devant le temple : une jeune fille porte un péplos, et des bœufs avancent vers l’autel.",
+          "expected": [11, 14],
+          "explanation": "Le péplos est donné à Athéna, et les bœufs lui sont sacrifiés. La procession est le défilé, l’autel est la table du sacrifice."
+        },
+        {
+          "id": "ex-apres-sacrifice-viande-partagee-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Après le sacrifice, la viande est partagée entre les habitants. À quoi cela sert-il ?",
+          "competencies": ["c3.his.grece.expliquer-role-fete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-punir-allies",
+              "text": "À punir les alliés",
+              "correct": false
+            },
+            {
+              "id": "choix-nourrir-perses",
+              "text": "À nourrir les Perses",
+              "correct": false
+            },
+            {
+              "id": "choix-renforcer-lien-entre-habitants",
+              "text": "À renforcer le lien entre les habitants de la cité",
+              "correct": true
+            }
+          ],
+          "explanation": "Manger ensemble, c’est faire partie de la même communauté. C’est le rôle civique de la fête. Beaucoup de gens mangeaient rarement de la viande."
+        },
+        {
+          "id": "ex-theatre-etait-joue-pendant-fete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le théâtre était joué pendant une fête en l’honneur de…",
+          "competencies": ["c3.his.grece.expliquer-role-fete"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-zeus",
+              "text": "Zeus",
+              "correct": false
+            },
+            {
+              "id": "choix-dionysos",
+              "text": "Dionysos",
+              "correct": true
+            },
+            {
+              "id": "choix-athena",
+              "text": "Athéna",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Dionysies honorent Dionysos. On fête Zeus à Olympie et Athéna aux Panathénées."
+        }
+      ]
+    }
+  ]
+}

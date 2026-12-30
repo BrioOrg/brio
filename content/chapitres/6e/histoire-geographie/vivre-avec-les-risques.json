@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "id": "vivre-avec-les-risques",
+  "title": "Vivre avec les risques",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 23,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qu’est un risque",
+            "situer les régions touchées par les séismes et les cyclones",
+            "distinguer un risque naturel et un risque anthropique"
+          ]
+        },
+        {
+          "id": "texte-seisme-dans-desert",
+          "type": "prose",
+          "text": "Un séisme dans un désert sans habitants ne tue personne. Le même séisme sous une grande ville peut être une catastrophe. Pourquoi ? C’est toute la question du **risque**."
+        },
+        {
+          "id": "ex-submersion-marine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une submersion marine est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-inondation-par-mer",
+              "text": "une inondation par la mer",
+              "correct": true
+            },
+            {
+              "id": "choix-tremblement-terre",
+              "text": "un tremblement de terre",
+              "correct": false
+            },
+            {
+              "id": "choix-eruption-volcan",
+              "text": "une éruption de volcan",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle arrive surtout pendant les tempêtes et les cyclones."
+        },
+        {
+          "id": "ex-ou-se-trouve-japon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouve le Japon ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amerique-sud",
+              "text": "En Amérique du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-asie-dans-ocean-pacifique",
+              "text": "À l’est de l’Asie, dans l’océan Pacifique",
+              "correct": true
+            },
+            {
+              "id": "choix-dans-ocean-atlantique",
+              "text": "Dans l’océan Atlantique",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Japon est un archipel, un groupe d’iles, à l’est de la Chine et de la Corée."
+        }
+      ]
+    },
+    {
+      "id": "alea-vulnerabilite-risque",
+      "title": "Aléa, vulnérabilité, risque",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-alea",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Aléa",
+          "text": "Un **aléa** est un évènement dangereux qui **peut** se produire : séisme, cyclone, inondation, explosion d’usine…"
+        },
+        {
+          "id": "def-vulnerabilite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Vulnérabilité",
+          "text": "La **vulnérabilité** mesure à quel point des habitants et leurs biens peuvent être touchés : combien sont-ils ? Leurs maisons sont-elles solides ? Sont-ils prévenus ?"
+        },
+        {
+          "id": "def-risque",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Risque",
+          "text": "Il y a **risque** quand un **aléa** menace des **habitants vulnérables**. Sans habitants, presque pas de risque. Quand l’évènement se produit et fait de gros dégâts, c’est une **catastrophe**."
+        },
+        {
+          "id": "tableau-risque-c-rencontre",
+          "type": "table",
+          "headers": ["Situation", "Aléa", "Des habitants ?", "Risque ?"],
+          "rows": [
+            ["un cyclone au milieu de l’océan, loin de tout", "fort", "non", "presque nul"],
+            ["un cyclone sur une côte très peuplée", "fort", "oui", "fort"],
+            ["une côte très peuplée sans cyclone possible", "nul", "oui", "nul (pour les cyclones)"]
+          ],
+          "caption": "Un risque, c’est une rencontre"
+        },
+        {
+          "id": "piege-alea-risque-ne-sont",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Aléa et risque ne sont pas synonymes",
+          "text": "L’**aléa** est le phénomène. Le **risque** est ce qu’il menace de faire à des humains. On ne peut pas empêcher un séisme, mais on peut réduire le risque."
+        },
+        {
+          "id": "ex-volcan-entre-eruption-sur-ile",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un volcan entre en éruption sur une ile sans aucun habitant. Que dit le géographe ?",
+          "competencies": ["c3.gph.risques.definir-risque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-tres-grand",
+              "text": "Il y a un très grand risque.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas d’aléa.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-alea-mais",
+              "text": "Il y a un aléa, mais presque pas de risque.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’éruption est l’aléa. Sans habitants ni constructions, rien n’est vulnérable : le risque est presque nul."
+        },
+        {
+          "id": "ex-rend-ville-plus-vulnerable-seismes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui rend une ville plus vulnérable aux séismes ?",
+          "competencies": ["c3.gph.risques.definir-risque"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-immeubles-mal-construits",
+              "text": "Des immeubles mal construits",
+              "correct": true
+            },
+            {
+              "id": "choix-exercices-evacuation",
+              "text": "Des exercices d’évacuation",
+              "correct": false
+            },
+            {
+              "id": "choix-hopitaux-bien-equipes",
+              "text": "Des hôpitaux bien équipés",
+              "correct": false
+            }
+          ],
+          "explanation": "Les immeubles fragiles s’écroulent sur leurs habitants. Les exercices et les hôpitaux réduisent au contraire la vulnérabilité."
+        },
+        {
+          "id": "ex-complete-formule-geographe",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la formule du géographe.",
+          "competencies": ["c3.gph.risques.definir-risque"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Un {} + des habitants vulnérables = un {}.",
+          "bank": ["aléa", "pays", "risque"],
+          "expected": ["aléa", "risque"],
+          "explanation": "L’aléa seul ne suffit pas. Le risque nait quand il peut toucher des habitants."
+        }
+      ]
+    },
+    {
+      "id": "ou-sont-seismes-cyclones",
+      "title": "Où sont les séismes et les cyclones ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "carte-seismes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère des principales régions sismiques. Elles font le tour de l’océan Pacifique : côte ouest des Amériques, Alaska, Japon, Philippines, Indonésie, Nouvelle-Zélande. Les Caraïbes sont aussi colorées. Une autre bande va de la Méditerranée à l’Himalaya.",
+          "caption": "Les principales régions sismiques (en couleur, limites simplifiées)",
+          "areas": [
+            {
+              "name": "Ouest des Amériques",
+              "tone": 4,
+              "ring": [
+                [-128, 40],
+                [-117, 30],
+                [-105, 17],
+                [-93, 13],
+                [-83, 6],
+                [-82, -6],
+                [-76, -18],
+                [-76, -40],
+                [-69, -40],
+                [-66, -22],
+                [-74, -5],
+                [-74, 9],
+                [-88, 17],
+                [-100, 21],
+                [-112, 34],
+                [-120, 42]
+              ]
+            },
+            {
+              "name": "Caraïbes",
+              "tone": 4,
+              "ring": [
+                [-79, 20.5],
+                [-68, 20.5],
+                [-59, 17],
+                [-60, 11],
+                [-63.5, 13],
+                [-67, 16.5],
+                [-78, 17]
+              ]
+            },
+            {
+              "name": "Alaska et iles Aléoutiennes",
+              "tone": 4,
+              "ring": [
+                [-178, 50],
+                [-165, 52.5],
+                [-152, 56],
+                [-137, 56],
+                [-146, 62.5],
+                [-156, 60],
+                [-168, 55.5],
+                [-178, 53.5]
+              ]
+            },
+            {
+              "name": "Nouvelle-Zélande et Tonga",
+              "tone": 4,
+              "ring": [
+                [165, -47],
+                [173, -44],
+                [179.5, -37],
+                [179.5, -14],
+                [174, -15],
+                [176, -30],
+                [172, -38],
+                [166, -43.5]
+              ]
+            },
+            {
+              "name": "Japon",
+              "tone": 4,
+              "ring": [
+                [127, 24],
+                [137, 31],
+                [143, 34],
+                [147, 43],
+                [157, 49],
+                [164, 56],
+                [157, 56],
+                [145, 47],
+                [138, 40],
+                [129, 33]
+              ]
+            },
+            {
+              "name": "Philippines et Indonésie",
+              "tone": 4,
+              "ring": [
+                [93, 8],
+                [100, -6],
+                [112, -12],
+                [126, -10],
+                [134, -6],
+                [148, -9],
+                [148, -3],
+                [135, 0],
+                [128, 16],
+                [122, 20],
+                [118, 15],
+                [123, 2],
+                [110, -5],
+                [100, 2],
+                [95, 8]
+              ]
+            },
+            {
+              "name": "De la Méditerranée à l’Himalaya",
+              "tone": 4,
+              "ring": [
+                [-8, 36],
+                [8, 45],
+                [20, 45],
+                [30, 42],
+                [45, 41],
+                [60, 38],
+                [72, 40],
+                [92, 30],
+                [98, 26],
+                [90, 24],
+                [76, 30],
+                [62, 26],
+                [50, 28],
+                [38, 35],
+                [22, 34],
+                [8, 35]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-surface-terre-faite",
+          "type": "prose",
+          "text": "La surface de la Terre est faite de grandes **plaques** qui bougent très lentement. Les séismes se produisent surtout là où deux plaques se touchent : autour du **Pacifique** (on parle de « ceinture de feu ») et de la **Méditerranée à l’Himalaya**."
+        },
+        {
+          "id": "carte-cyclones",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère des principales régions touchées par les cyclones. Elles sont près des tropiques : golfe du Mexique et Caraïbes, Pacifique au large du Mexique, est de l’Asie, golfe du Bengale, océan Indien près de Madagascar, nord de l’Australie.",
+          "caption": "Les principales régions cycloniques (en couleur, limites simplifiées)",
+          "areas": [
+            {
+              "name": "Ouragans (Atlantique)",
+              "tone": 2,
+              "ring": [
+                [-98, 20],
+                [-96, 29],
+                [-80, 33],
+                [-60, 30],
+                [-45, 14],
+                [-60, 11],
+                [-83, 14]
+              ]
+            },
+            {
+              "name": "Ouragans (est du Pacifique)",
+              "tone": 2,
+              "ring": [
+                [-105, 18.5],
+                [-97, 14.5],
+                [-93, 11],
+                [-118, 9],
+                [-134, 12],
+                [-130, 20],
+                [-113, 23]
+              ]
+            },
+            {
+              "name": "Typhons",
+              "tone": 2,
+              "ring": [
+                [108, 12],
+                [108, 21],
+                [121, 27],
+                [131, 34],
+                [142, 34],
+                [148, 18],
+                [138, 8],
+                [122, 9]
+              ]
+            },
+            {
+              "name": "Cyclones (golfe du Bengale)",
+              "tone": 2,
+              "ring": [
+                [80, 10],
+                [80, 17],
+                [88, 22.5],
+                [94, 20],
+                [93, 10]
+              ]
+            },
+            {
+              "name": "Cyclones (océan Indien)",
+              "tone": 2,
+              "ring": [
+                [36, -13],
+                [36, -24],
+                [48, -27],
+                [72, -22],
+                [72, -10],
+                [52, -8]
+              ]
+            },
+            {
+              "name": "Cyclones (nord de l’Australie)",
+              "tone": 2,
+              "ring": [
+                [118, -12],
+                [118, -20],
+                [126, -16],
+                [138, -14],
+                [147, -20],
+                [165, -24],
+                [175, -18],
+                [168, -9],
+                [145, -9]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-cyclone-enorme-tempete",
+          "type": "prose",
+          "text": "Un **cyclone** est une énorme tempête qui tourne. Il nait au-dessus d’une mer **chaude**, à plus de 26 °C environ, près des tropiques. Le même phénomène s’appelle **ouragan** dans l’Atlantique et l’est du Pacifique, et **typhon** dans l’ouest du Pacifique."
+        },
+        {
+          "id": "image-ouragan-isabel",
+          "type": "image",
+          "asset": "images/vivre-avec-les-risques/ouragan-isabel.webp",
+          "alt": "Vue depuis l’espace. Une immense spirale de nuages blancs, avec un trou rond au centre. On devine la courbe de la Terre.",
+          "caption": "L’ouragan Isabel, au-dessus de l’Atlantique en septembre 2003. Le trou du centre est l’« œil » : le vent y est calme.",
+          "credit": "NASA, Mike Trenchard. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 847
+        },
+        {
+          "id": "piege-ouragan-typhon-cyclone-seul",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ouragan, typhon, cyclone : un seul phénomène",
+          "text": "Le nom change selon l’océan, pas la force. Et ce n’est pas une tornade : la tornade est bien plus petite et dure peu de temps."
+        },
+        {
+          "id": "ex-ou-se-produisent-plupart-grands",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se produisent la plupart des grands séismes ?",
+          "competencies": ["c3.gph.risques.localiser-aires-a-risques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-centre-afrique",
+              "text": "Au centre de l’Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-autour-ocean-pacifique",
+              "text": "Autour de l’océan Pacifique",
+              "correct": true
+            },
+            {
+              "id": "choix-antarctique",
+              "text": "En Antarctique",
+              "correct": false
+            }
+          ],
+          "explanation": "Les plaques se touchent tout autour du Pacifique. Le centre de l’Afrique et l’Antarctique sont bien plus calmes."
+        },
+        {
+          "id": "ex-pourquoi-cyclones-naissent-ils-pres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les cyclones naissent-ils près des tropiques ?",
+          "competencies": ["c3.gph.risques.localiser-aires-a-risques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plaques-s-y-touchent",
+              "text": "Les plaques s’y touchent.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-plus-montagnes",
+              "text": "Il y a plus de montagnes.",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-y-chaude",
+              "text": "La mer y est chaude.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’eau chaude donne de l’énergie à la tempête. Les plaques expliquent les séismes, pas les cyclones."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-cyclone",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment appelle-t-on un cyclone qui frappe les Philippines ou le Japon ?",
+          "competencies": ["c3.gph.risques.localiser-aires-a-risques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-typhon",
+              "text": "Un typhon",
+              "correct": true
+            },
+            {
+              "id": "choix-ouragan",
+              "text": "Un ouragan",
+              "correct": false
+            },
+            {
+              "id": "choix-tsunami",
+              "text": "Un tsunami",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans l’ouest du Pacifique, on dit typhon. Le tsunami est une vague géante, causée le plus souvent par un séisme sous la mer."
+        }
+      ]
+    },
+    {
+      "id": "naturel-ou-anthropique",
+      "title": "Naturel ou anthropique ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-risque-anthropique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Risque anthropique",
+          "text": "**Anthropique** veut dire : causé par les **humains**. Le risque d’accident d’usine, de marée noire ou de rupture de barrage est anthropique. On parle aussi de risques **technologiques** ou **industriels**."
+        },
+        {
+          "id": "tableau-trois-catastrophes-anthropiques",
+          "type": "table",
+          "headers": ["Catastrophe", "Date", "Ce qui s’est passé"],
+          "rows": [
+            [
+              "**Bhopal** (Inde)",
+              "1984",
+              "une usine de pesticides laisse échapper un gaz toxique : des milliers de morts"
+            ],
+            [
+              "**Tchernobyl** (URSS, aujourd’hui Ukraine)",
+              "1986",
+              "un réacteur nucléaire explose : la région est évacuée"
+            ],
+            [
+              "**AZF, Toulouse** (France)",
+              "2001",
+              "une usine chimique explose : 31 morts et des milliers de blessés"
+            ]
+          ],
+          "caption": "Trois catastrophes anthropiques"
+        },
+        {
+          "id": "image-pripiat",
+          "type": "image",
+          "asset": "images/vivre-avec-les-risques/pripiat.webp",
+          "alt": "Une ville vide vue d’un toit. Des rangées d’immeubles gris, des arbres sans feuilles, aucun habitant. À l’horizon, les bâtiments d’une centrale.",
+          "caption": "Pripiat, en Ukraine. Ses presque 50 000 habitants ont été évacués le lendemain de l’explosion de Tchernobyl. À l’horizon, la centrale.",
+          "credit": "Photographie : Jason Minshull. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "piege-limite-n-pas-toujours",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La limite n’est pas toujours nette",
+          "text": "En **2011**, au Japon, un séisme sous la mer provoque un **tsunami**. La vague abime la centrale nucléaire de **Fukushima**. L’aléa de départ est naturel, mais l’accident nucléaire vient aussi de choix humains : la digue était trop basse."
+        },
+        {
+          "id": "ex-laquelle-ces-catastrophes-anthropique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces catastrophes est anthropique ?",
+          "competencies": ["c3.gph.risques.distinguer-naturel-anthropique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seisme-japon",
+              "text": "Un séisme au Japon",
+              "correct": false
+            },
+            {
+              "id": "choix-typhon-philippines",
+              "text": "Un typhon aux Philippines",
+              "correct": false
+            },
+            {
+              "id": "choix-explosion-reacteur-tchernobyl",
+              "text": "L’explosion du réacteur de Tchernobyl",
+              "correct": true
+            }
+          ],
+          "explanation": "Tchernobyl est une centrale construite et dirigée par des humains. Le séisme et le typhon sont des phénomènes naturels."
+        },
+        {
+          "id": "ex-pourquoi-pripiat-elle-vide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Pripiat est-elle vide ?",
+          "competencies": ["c3.gph.risques.distinguer-naturel-anthropique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-pripiat"
+          },
+          "choices": [
+            {
+              "id": "choix-cyclone-detruite",
+              "text": "Un cyclone l’a détruite.",
+              "correct": false
+            },
+            {
+              "id": "choix-accident-nucleaire-voisin-rendu",
+              "text": "L’accident nucléaire voisin a rendu la région dangereuse.",
+              "correct": true
+            },
+            {
+              "id": "choix-mer-recouverte",
+              "text": "La mer l’a recouverte.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les immeubles sont debout : rien ne les a renversés. Ce sont les substances radioactives, invisibles, qui ont obligé à partir."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-classe-ces-risques",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Classe ces risques.",
+          "competencies": ["c3.gph.risques.distinguer-naturel-anthropique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Un cyclone est un risque {}. Une fuite de gaz dans une usine est un risque {}.",
+          "bank": ["anthropique", "naturel", "tropical"],
+          "expected": ["naturel", "anthropique"],
+          "explanation": "Le cyclone vient de la nature, la fuite vient d’une activité humaine."
+        },
+        {
+          "id": "ex-pourquoi-meme-seisme-peut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un même séisme peut-il faire 10 morts dans un pays et 10 000 dans un autre ?",
+          "competencies": ["c3.gph.risques.definir-risque"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vulnerabilite-habitants-n-pas",
+              "text": "La vulnérabilité des habitants n’est pas la même.",
+              "correct": true
+            },
+            {
+              "id": "choix-alea-n-pas-meme",
+              "text": "L’aléa n’est pas le même.",
+              "correct": false
+            },
+            {
+              "id": "choix-seisme-choisit-pays-pauvres",
+              "text": "Un séisme choisit les pays pauvres.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’aléa est identique. Ce qui change : la solidité des immeubles, le nombre d’habitants, les secours."
+        },
+        {
+          "id": "ex-laquelle-ces-villes-dans-region",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces villes est dans une région très sismique ?",
+          "competencies": ["c3.gph.risques.localiser-aires-a-risques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-paris",
+              "text": "Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-moscou",
+              "text": "Moscou",
+              "correct": false
+            },
+            {
+              "id": "choix-tokyo",
+              "text": "Tokyo",
+              "correct": true
+            }
+          ],
+          "explanation": "Tokyo est au bord du Pacifique, là où plusieurs plaques se touchent. Paris et Moscou sont loin des limites de plaques."
+        },
+        {
+          "id": "ex-nomme-catastrophe-1984-inde-usine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Nomme la catastrophe : en 1984, en Inde, une usine laisse échapper un gaz toxique.",
+          "competencies": ["c3.gph.risques.distinguer-naturel-anthropique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tchernobyl",
+              "text": "Tchernobyl",
+              "correct": false
+            },
+            {
+              "id": "choix-bhopal",
+              "text": "Bhopal",
+              "correct": true
+            },
+            {
+              "id": "choix-fukushima",
+              "text": "Fukushima",
+              "correct": false
+            }
+          ],
+          "explanation": "Bhopal est une ville d’Inde. Tchernobyl (1986) et Fukushima (2011) sont des accidents de centrales nucléaires."
+        }
+      ]
+    }
+  ]
+}

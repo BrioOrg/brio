@@ -1,0 +1,729 @@
+{
+  "schemaVersion": 1,
+  "id": "la-naissance-de-l-agriculture",
+  "title": "La naissance de l’agriculture",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce que change l’invention de l’agriculture",
+            "nommer les régions où elle est née, et ses chemins vers l’Europe",
+            "décrire un village et des objets du Néolithique",
+            "reconnaitre un sanctuaire et une nécropole"
+          ]
+        },
+        {
+          "id": "texte-pendant-presque-toute",
+          "type": "prose",
+          "text": "Pendant presque toute leur histoire, les humains ont chassé et cueilli. Puis, il y a environ 12 000 ans, certains groupes se mettent à semer des graines et à élever des animaux. Leur vie change, et la nôtre avec."
+        },
+        {
+          "id": "ex-paleolithique-comment-humains-trouvaient-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Paléolithique, comment les humains trouvaient-ils à manger ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-chassaient-pechaient-cueillaient",
+              "text": "Ils chassaient, pêchaient et cueillaient.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-cultivaient-ble",
+              "text": "Ils cultivaient du blé.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-achetaient-marche",
+              "text": "Ils achetaient au marché.",
+              "correct": false
+            }
+          ],
+          "explanation": "Au Paléolithique, on prend sa nourriture dans la nature. Cultiver la terre commence plus tard, au Néolithique."
+        },
+        {
+          "id": "ex-groupe-sedentaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un groupe « sédentaire »…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-change-souvent-campement",
+              "text": "change souvent de campement",
+              "correct": false
+            },
+            {
+              "id": "choix-reste-vivre-meme-endroit",
+              "text": "reste vivre au même endroit",
+              "correct": true
+            }
+          ],
+          "explanation": "Sédentaire veut dire qui reste sur place. Celui qui se déplace est nomade."
+        }
+      ]
+    },
+    {
+      "id": "cultiver-elever-revolution-lente",
+      "title": "Cultiver et élever : une révolution lente",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-neolithique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Néolithique",
+          "text": "Le **Néolithique** (« nouvelle pierre ») est la période où des humains deviennent **agriculteurs** et **éleveurs**. Il commence vers 10 000 ou 9 000 av. J.-C. au Proche-Orient."
+        },
+        {
+          "id": "def-domestication",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Domestication",
+          "text": "**Domestiquer** une plante ou un animal, c’est le faire se reproduire près de soi et le transformer peu à peu. Le loup est devenu chien, l’aurochs est devenu vache, une herbe sauvage est devenue blé."
+        },
+        {
+          "id": "texte-pourquoi-reste-t",
+          "type": "prose",
+          "text": "Pourquoi reste-t-on alors au même endroit ? Parce qu’il faut semer, surveiller, récolter, puis garder les grains toute l’année. Des **villages** se forment. La nourriture se conserve, les familles ont davantage d’enfants : la population augmente. C’est la **croissance démographique**."
+        },
+        {
+          "id": "etapes-agriculture-entraine",
+          "type": "steps",
+          "title": "Ce que l’agriculture entraine",
+          "steps": [
+            {
+              "text": "On cultive et on élève."
+            },
+            {
+              "text": "On produit plus de nourriture sur une petite surface, et on la conserve."
+            },
+            {
+              "text": "On reste près des champs et des réserves : des villages naissent et grandissent."
+            },
+            {
+              "text": "La population augmente."
+            }
+          ]
+        },
+        {
+          "id": "piege-cette-revolution-n-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Cette « révolution » n’a pas été rapide, ni parfaite",
+          "text": "Le passage a duré des **milliers d’années**, et beaucoup de groupes ont continué à chasser. Les premiers paysans travaillaient dur. Leur nourriture était moins variée, et des maladies passaient des bêtes aux humains."
+        },
+        {
+          "id": "ex-pourquoi-premiers-agriculteurs-restent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les premiers agriculteurs restent-ils au même endroit ?",
+          "competencies": ["c3.his.prehistoire.expliquer-invention-agriculture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus aucun animal à chasser.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-leur-interdit-partir",
+              "text": "Un roi leur interdit de partir.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-faut-surveiller-champs",
+              "text": "Il faut surveiller les champs et garder les récoltes.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un champ ne se déplace pas : on doit semer, récolter, stocker. On chasse encore au Néolithique, et les premiers rois n’apparaissent que des milliers d’années plus tard."
+        },
+        {
+          "id": "ex-complete-suite-evenements",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la suite des évènements.",
+          "competencies": ["c3.his.prehistoire.expliquer-invention-agriculture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "On cultive la terre → on a plus de {} → la population {}.",
+          "bank": ["augmente", "diminue", "gibier", "nourriture"],
+          "expected": ["nourriture", "augmente"],
+          "explanation": "La culture et l’élevage donnent plus de nourriture sur une même surface. On peut donc nourrir plus de personnes : la population augmente."
+        },
+        {
+          "id": "ex-lequel-ces-changements-domestication",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces changements est une domestication ?",
+          "competencies": ["c3.his.prehistoire.expliquer-invention-agriculture"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chasseur-suit-troupeau-rennes",
+              "text": "Un chasseur suit un troupeau de rennes.",
+              "correct": false
+            },
+            {
+              "id": "choix-loups-deviennent-peu-peu",
+              "text": "Des loups deviennent peu à peu des chiens.",
+              "correct": true
+            },
+            {
+              "id": "choix-enfant-cueille-mures-sauvages",
+              "text": "Un enfant cueille des mures sauvages.",
+              "correct": false
+            }
+          ],
+          "explanation": "Domestiquer, c’est garder des animaux ou des plantes près de soi et les transformer au fil des générations. Suivre un troupeau ou cueillir ne change pas l’espèce."
+        }
+      ]
+    },
+    {
+      "id": "plusieurs-naissances-dans-monde",
+      "title": "Plusieurs naissances dans le monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-agriculture-n-pas",
+          "type": "prose",
+          "text": "L’agriculture n’a pas été inventée une seule fois. Elle nait dans **plusieurs régions**, sans contact entre elles, et à des moments différents. On les appelle des **foyers**."
+        },
+        {
+          "id": "carte-foyers",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Cinq foyers de l’agriculture sont colorés : le Croissant fertile au Proche-Orient, la Chine, la Mésoamérique (le Mexique), les Andes en Amérique du Sud et la Nouvelle-Guinée au nord de l’Australie.",
+          "caption": "Cinq grands foyers du Néolithique",
+          "areas": [
+            {
+              "name": "Croissant fertile : blé, orge, mouton, chèvre",
+              "tone": 2,
+              "ring": [
+                [32, 29],
+                [37, 38.5],
+                [45, 38.5],
+                [50, 30],
+                [46, 29],
+                [41, 33.5],
+                [36, 30]
+              ]
+            },
+            {
+              "name": "Chine : riz, millet, porc",
+              "tone": 3,
+              "ring": [
+                [103, 26],
+                [103, 38],
+                [113, 40],
+                [121, 37],
+                [121, 27],
+                [112, 24]
+              ]
+            },
+            {
+              "name": "Mésoamérique : maïs, courge, haricot",
+              "tone": 4,
+              "ring": [
+                [-105, 21],
+                [-98, 23],
+                [-90, 19],
+                [-88, 14],
+                [-96, 14.5]
+              ]
+            },
+            {
+              "name": "Andes : pomme de terre, lama",
+              "tone": 4,
+              "ring": [
+                [-80, -3],
+                [-76, -3],
+                [-68, -16],
+                [-66, -23],
+                [-70, -22],
+                [-76, -13]
+              ]
+            },
+            {
+              "name": "Nouvelle-Guinée : taro, banane",
+              "tone": 3,
+              "ring": [
+                [131, -1],
+                [141, -2.5],
+                [150, -6],
+                [148, -10],
+                [140, -9],
+                [133, -5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-depuis-proche-orient",
+          "type": "prose",
+          "text": "Depuis le Proche-Orient, l’agriculture gagne l’Europe entre 6500 et 4000 av. J.-C. environ. Des paysans avancent de vallée en vallée avec leurs graines et leurs bêtes. Ils suivent **deux chemins** : l’un par le **Danube**, l’autre par les côtes de la **Méditerranée**."
+        },
+        {
+          "id": "carte-courants",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe. Deux flèches partent d’Anatolie, à l’est. L’une suit le Danube jusqu’au nord de la France. L’autre suit les côtes de la Méditerranée jusqu’en Espagne.",
+          "caption": "Les deux courants qui apportent l’agriculture en Europe",
+          "routes": [
+            {
+              "name": "Courant du Danube",
+              "tone": 3,
+              "path": [
+                [30, 40.5],
+                [25.5, 42.3],
+                [21.5, 44.8],
+                [18.8, 47],
+                [15, 48.6],
+                [10, 49.3],
+                [5, 49.5]
+              ]
+            },
+            {
+              "name": "Courant méditerranéen",
+              "tone": 2,
+              "path": [
+                [28.5, 37],
+                [23.5, 37],
+                [19.3, 39.7],
+                [17, 40.4],
+                [12.5, 37.6],
+                [9, 40],
+                [6.5, 43.2],
+                [3.3, 42.4],
+                [0, 39.5],
+                [-4, 36.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piege-agriculture-n-pas-nee",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’agriculture n’est pas née en Europe",
+          "text": "Le blé, le mouton et la chèvre viennent du Proche-Orient. Les premiers paysans d’Europe descendent en grande partie de gens venus de là-bas."
+        },
+        {
+          "id": "carte-muette-foyers",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. La zone A est au Proche-Orient. La zone B est en Chine. La zone C est au Mexique.",
+          "legend": false,
+          "areas": [
+            {
+              "name": "Zone A",
+              "tone": 2,
+              "ring": [
+                [32, 29],
+                [37, 38.5],
+                [45, 38.5],
+                [50, 30],
+                [46, 29],
+                [41, 33.5],
+                [36, 30]
+              ],
+              "mark": "A"
+            },
+            {
+              "name": "Zone B",
+              "tone": 3,
+              "ring": [
+                [103, 26],
+                [103, 38],
+                [113, 40],
+                [121, 37],
+                [121, 27],
+                [112, 24]
+              ],
+              "mark": "B"
+            },
+            {
+              "name": "Zone C",
+              "tone": 4,
+              "ring": [
+                [-105, 21],
+                [-98, 23],
+                [-90, 19],
+                [-88, 14],
+                [-96, 14.5]
+              ],
+              "mark": "C"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-planisphere-lettre-montre-foyer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur ce planisphère, quelle lettre montre le foyer du blé et du mouton ?",
+          "competencies": ["c3.his.prehistoire.localiser-foyers-neolithiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": true
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "Le blé et le mouton ont été domestiqués dans le Croissant fertile, au Proche-Orient : c’est A. B est en Chine et C au Mexique : on y a cultivé d’autres plantes."
+        },
+        {
+          "id": "ex-associe-chaque-plante-sa-region",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque plante à sa région de naissance.",
+          "competencies": ["c3.his.prehistoire.localiser-foyers-neolithiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le maïs vient de {}. Le riz vient de {}. La pomme de terre vient des {}.",
+          "bank": ["Andes", "Chine", "France", "Mésoamérique"],
+          "expected": ["Mésoamérique", "Chine", "Andes"],
+          "explanation": "Le maïs a été domestiqué en Mésoamérique (le Mexique et ses voisins) et le riz en Chine. La pomme de terre vient des montagnes d’Amérique du Sud, les Andes : elle n’arrive en Europe qu’après 1492."
+        },
+        {
+          "id": "ex-par-quels-chemins-agriculture-arrive",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quels chemins l’agriculture arrive-t-elle en Europe ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.his.prehistoire.localiser-foyers-neolithiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-par-ocean-atlantique-depuis",
+              "text": "Par l’océan Atlantique, depuis l’Amérique",
+              "correct": false
+            },
+            {
+              "id": "choix-long-cotes-mediterranee",
+              "text": "Le long des côtes de la Méditerranée",
+              "correct": true
+            },
+            {
+              "id": "choix-long-danube",
+              "text": "Le long du Danube",
+              "correct": true
+            }
+          ],
+          "explanation": "Deux courants partent d’Anatolie : l’un remonte le Danube, l’autre suit les côtes de la Méditerranée. Aucun bateau ne traverse alors l’Atlantique."
+        }
+      ]
+    },
+    {
+      "id": "vivre-mourir-neolithique",
+      "title": "Vivre et mourir au Néolithique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-villages-ont-maisons",
+          "type": "prose",
+          "text": "Les villages ont des maisons en bois, en terre ou en pierre. On y trouve de nouveaux objets : la **poterie** pour cuire et conserver, la **meule** pour écraser les grains, la **faucille** pour couper les épis, la **hache en pierre polie** pour abattre les arbres. On tisse la laine et le lin."
+        },
+        {
+          "id": "image-catal-hoyuk",
+          "type": "image",
+          "asset": "images/la-naissance-de-l-agriculture/catal-hoyuk.webp",
+          "alt": "Des ruines de maisons en terre, serrées les unes contre les autres, sous un grand toit moderne qui les protège. Les murs forment des pièces rectangulaires, sans rue entre elles. Au fond, un groupe de visiteurs.",
+          "caption": "Çatal Höyük, en Turquie actuelle, vers 7000 av. J.-C. Plusieurs milliers d’habitants y vivaient. On entrait dans les maisons par le toit.",
+          "credit": "Photographie : Murat Özsoy 1958. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 589
+        },
+        {
+          "id": "piege-pierre-taillee-pierre-polie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pierre taillée, pierre polie",
+          "text": "Au **Paléolithique**, on **taille** la pierre en la frappant. Au **Néolithique**, on sait aussi la **polir** : on la frotte longtemps pour la rendre lisse et solide."
+        },
+        {
+          "id": "texte-humains-construisent-aussi",
+          "type": "prose",
+          "text": "Les humains construisent aussi des lieux pour leurs **croyances** et pour leurs **morts**."
+        },
+        {
+          "id": "def-sanctuaire-necropole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sanctuaire et nécropole",
+          "text": "Un **sanctuaire** est un lieu consacré à des dieux ou à des cérémonies. Une **nécropole** est un ensemble de tombes, un cimetière très ancien : à **Varna**, en Bulgarie, vers 4500 av. J.-C., on a retrouvé près de 300 tombes, certaines remplies d’or."
+        },
+        {
+          "id": "image-gobekli-tepe",
+          "type": "image",
+          "asset": "images/la-naissance-de-l-agriculture/gobekli-tepe.webp",
+          "alt": "Une colline sèche fouillée par des archéologues. Au centre, des murs de pierre ronds entourent de hauts piliers dressés.",
+          "caption": "Göbekli Tepe, en Turquie actuelle : un des plus anciens sanctuaires connus, vers 9500 av. J.-C. Ses constructeurs vivaient encore surtout de la chasse.",
+          "credit": "Photographie : Teomancimit. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 850
+        },
+        {
+          "id": "texte-europe-ouest-paysans",
+          "type": "prose",
+          "text": "En Europe de l’Ouest, des paysans dressent d’énormes pierres : les **mégalithes**. Un **menhir** est une pierre debout. Un **dolmen** est une chambre de pierres qui servait de tombe à plusieurs personnes."
+        },
+        {
+          "id": "ex-objet-montre-groupe-mange-cereales",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel objet montre qu’un groupe mange des céréales ?",
+          "competencies": ["c3.his.prehistoire.decrire-vie-neolithique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pointe-fleche",
+              "text": "Une pointe de flèche",
+              "correct": false
+            },
+            {
+              "id": "choix-meule",
+              "text": "Une meule",
+              "correct": true
+            },
+            {
+              "id": "choix-hache-polie",
+              "text": "Une hache polie",
+              "correct": false
+            }
+          ],
+          "explanation": "La meule écrase les grains pour en faire de la farine. La flèche sert à la chasse et la hache polie à couper des arbres."
+        },
+        {
+          "id": "ex-sur-cette-photographie-gobekli-tepe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette photographie de Göbekli Tepe, que voit-on ?",
+          "competencies": ["c3.his.prehistoire.reconnaitre-sanctuaires-necropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-gobekli-tepe"
+          },
+          "choices": [
+            {
+              "id": "choix-grands-piliers-pierre-dans",
+              "text": "De grands piliers de pierre dans des enclos ronds",
+              "correct": true
+            },
+            {
+              "id": "choix-champ-ble-avec-boeufs",
+              "text": "Un champ de blé avec des bœufs",
+              "correct": false
+            },
+            {
+              "id": "choix-tentes-peaux",
+              "text": "Des tentes de peaux",
+              "correct": false
+            }
+          ],
+          "explanation": "On voit des murs ronds et des piliers dressés. Les archéologues pensent que ces enclos servaient à des cérémonies : c’est un sanctuaire."
+        },
+        {
+          "id": "ex-quoi-servait-dolmen",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servait un dolmen ?",
+          "competencies": ["c3.his.prehistoire.reconnaitre-sanctuaires-necropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-garder-moutons",
+              "text": "À garder les moutons",
+              "correct": false
+            },
+            {
+              "id": "choix-moudre-grain",
+              "text": "À moudre le grain",
+              "correct": false
+            },
+            {
+              "id": "choix-enterrer-morts",
+              "text": "À enterrer des morts",
+              "correct": true
+            }
+          ],
+          "explanation": "Un dolmen est une chambre funéraire : on y a retrouvé les os de plusieurs personnes. On le confond souvent avec le menhir, une pierre seule dressée debout."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-village-greniers-pleins-grains-cela",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un village a des greniers pleins de grains. Qu’est-ce que cela permet ?",
+          "competencies": ["c3.his.prehistoire.expliquer-invention-agriculture"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chasser-davantage-mammouths",
+              "text": "De chasser davantage de mammouths",
+              "correct": false
+            },
+            {
+              "id": "choix-ecrire-livres",
+              "text": "D’écrire des livres",
+              "correct": false
+            },
+            {
+              "id": "choix-manger-meme-hiver-sans",
+              "text": "De manger même en hiver, sans se déplacer",
+              "correct": true
+            }
+          ],
+          "explanation": "Les réserves nourrissent le village entre deux récoltes. C’est une des raisons de la sédentarité et de la croissance de la population."
+        },
+        {
+          "id": "ex-agriculture-nee-chine-mexique-ces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’agriculture est née en Chine et au Mexique. Ces régions n’avaient aucun contact. Que faut-il en conclure ?",
+          "competencies": ["c3.his.prehistoire.localiser-foyers-neolithiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-ete-inventee-plusieurs",
+              "text": "Elle a été inventée plusieurs fois.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-ete-inventee-seule",
+              "text": "Elle a été inventée une seule fois, puis copiée.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-nee-europe",
+              "text": "Elle est née en Europe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans contact, personne n’a pu copier. Chaque région a domestiqué ses propres plantes : le riz en Chine, le maïs au Mexique."
+        },
+        {
+          "id": "ex-touche-trois-objets-fabriques-par",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois objets fabriqués par des paysans du Néolithique.",
+          "competencies": ["c3.his.prehistoire.decrire-vie-neolithique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans la maison, on a trouvé une meule, une poterie et une faucille près des restes d’un mouton.",
+          "expected": [7, 9, 12],
+          "explanation": "La meule écrase le grain, la poterie le conserve, la faucille coupe les épis. Le mouton est un animal domestiqué, pas un objet."
+        },
+        {
+          "id": "ex-outil-typique-neolithique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel outil est typique du Néolithique ?",
+          "competencies": ["c3.his.prehistoire.decrire-vie-neolithique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-epee-fer",
+              "text": "Une épée en fer",
+              "correct": false
+            },
+            {
+              "id": "choix-hache-pierre-polie",
+              "text": "Une hache en pierre polie",
+              "correct": true
+            },
+            {
+              "id": "choix-pierre-simplement-taillee",
+              "text": "Une pierre simplement taillée",
+              "correct": false
+            }
+          ],
+          "explanation": "Polir la pierre se répand au Néolithique. La pierre taillée existe déjà au Paléolithique, et le fer n’arrive que des milliers d’années plus tard."
+        },
+        {
+          "id": "ex-complete-avec-bon-mot",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon mot.",
+          "competencies": ["c3.his.prehistoire.reconnaitre-sanctuaires-necropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Un lieu consacré à des cérémonies est un {}. Un ensemble de tombes est une {}.",
+          "bank": ["grenier", "métropole", "nécropole", "sanctuaire"],
+          "expected": ["sanctuaire", "nécropole"],
+          "explanation": "Le sanctuaire sert aux croyances, la nécropole aux morts. La métropole est une très grande ville : ne confonds pas les deux mots."
+        },
+        {
+          "id": "ex-raconte-journee-dans-village-neolithique",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte une journée dans un village du Néolithique. Écris 5 ou 6 phrases.",
+          "competencies": ["c3.his.prehistoire.decrire-vie-neolithique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Choisis un personnage et donne-lui un nom.",
+            "Décris son village : les maisons, les champs, les bêtes.",
+            "Raconte deux activités de la journée, avec les objets utilisés."
+          ],
+          "checklist": [
+            "Mon personnage cultive la terre ou élève des animaux.",
+            "J’ai nommé au moins deux objets du Néolithique.",
+            "Je n’ai pas parlé de métal, d’écriture ni de roi."
+          ],
+          "solution": "Ama se lève avant le soleil. Son village compte une dizaine de maisons en terre, près de la rivière. Le matin, elle conduit les chèvres dans la prairie. À midi, elle écrase des grains de blé avec une meule pour faire une galette. Son frère coupe les épis avec une faucille. Le soir, la famille range le grain dans de grandes poteries."
+        }
+      ]
+    }
+  ]
+}

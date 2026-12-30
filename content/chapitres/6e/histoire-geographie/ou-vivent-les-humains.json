@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "id": "ou-vivent-les-humains",
+  "title": "Où vivent les humains ?",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 26,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer les grands foyers de peuplement",
+            "expliquer pourquoi certaines régions sont presque vides",
+            "suivre les grands flux de migration sur une carte"
+          ]
+        },
+        {
+          "id": "texte-nous-sommes-plus",
+          "type": "prose",
+          "text": "Nous sommes plus de **8 milliards** sur la Terre. Mais nous n’habitons pas partout de la même façon : la moitié des humains vit sur une toute petite partie des continents."
+        },
+        {
+          "id": "ex-sur-continent-se-trouvent-chine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent se trouvent la Chine et l’Inde ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique",
+              "text": "En Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-oceanie",
+              "text": "En Océanie",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "En Asie",
+              "correct": true
+            }
+          ],
+          "explanation": "La Chine est à l’est de l’Asie, l’Inde au sud."
+        },
+        {
+          "id": "ex-equateur-traverse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’équateur traverse…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique-amerique-sud",
+              "text": "l’Afrique et l’Amérique du Sud",
+              "correct": true
+            },
+            {
+              "id": "choix-europe-asie-nord",
+              "text": "l’Europe et l’Asie du Nord",
+              "correct": false
+            }
+          ],
+          "explanation": "L’équateur passe par le Kenya, le Gabon, l’Équateur et le Brésil. L’Europe est bien plus au nord."
+        }
+      ]
+    },
+    {
+      "id": "grands-foyers-peuplement",
+      "title": "De grands foyers de peuplement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-foyer-peuplement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Foyer de peuplement",
+          "text": "Un **foyer de peuplement** est une grande région où beaucoup de personnes vivent près les unes des autres."
+        },
+        {
+          "id": "def-densite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Densité",
+          "text": "La **densité** est le nombre d’habitants par kilomètre carré (hab./km²). Un kilomètre carré est un carré de 1 km de côté."
+        },
+        {
+          "id": "carte-foyers",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Trois foyers principaux sont colorés : l’Asie de l’Est, avec la Chine et le Japon ; l’Asie du Sud, avec l’Inde et le Bangladesh ; l’Europe. Deux foyers secondaires : le golfe de Guinée en Afrique, et le nord-est des États-Unis.",
+          "caption": "Les grands foyers de peuplement : trois principaux, deux secondaires",
+          "areas": [
+            {
+              "name": "Asie de l’Est",
+              "tone": 2,
+              "ring": [
+                [104, 23],
+                [104, 37],
+                [116, 41],
+                [126, 41],
+                [136, 37.5],
+                [141, 41],
+                [142, 36],
+                [131, 31],
+                [122, 28],
+                [117, 23],
+                [109, 20]
+              ]
+            },
+            {
+              "name": "Asie du Sud",
+              "tone": 2,
+              "ring": [
+                [67, 25],
+                [71, 34],
+                [77, 31],
+                [88, 27],
+                [92.5, 26],
+                [91, 21.5],
+                [85, 19],
+                [80.5, 13],
+                [78, 8],
+                [73, 16],
+                [71, 21]
+              ]
+            },
+            {
+              "name": "Europe",
+              "tone": 2,
+              "ring": [
+                [-9, 37],
+                [-9, 43],
+                [-2, 48],
+                [-5, 52],
+                [-3, 57],
+                [10, 57],
+                [20, 55],
+                [33, 53],
+                [38, 50],
+                [30, 45],
+                [22, 38],
+                [16, 38],
+                [0, 38]
+              ]
+            },
+            {
+              "name": "Golfe de Guinée",
+              "tone": 3,
+              "ring": [
+                [-8, 5],
+                [-8, 9],
+                [4, 13],
+                [12, 13],
+                [12, 6],
+                [8, 4],
+                [2, 6]
+              ]
+            },
+            {
+              "name": "Nord-est des États-Unis",
+              "tone": 3,
+              "ring": [
+                [-77, 37],
+                [-88, 41],
+                [-84, 44],
+                [-71, 44],
+                [-70, 41]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-trois-foyers-principaux",
+          "type": "prose",
+          "text": "Les trois foyers principaux sont l’**Asie de l’Est** (Chine, Japon, Corées), l’**Asie du Sud** (Inde, Pakistan, Bangladesh) et l’**Europe**. L’Inde et la Chine ont chacune plus de **1,4 milliard** d’habitants : à elles deux, plus d’un tiers de l’humanité."
+        },
+        {
+          "id": "tableau-densite-cinq-pays",
+          "type": "table",
+          "headers": ["Pays", "Habitants par km² en 2023 (environ)"],
+          "rows": [
+            ["Bangladesh", "1 300"],
+            ["Inde", "480"],
+            ["Japon", "340"],
+            ["France", "120"],
+            ["Niger", "20"]
+          ],
+          "caption": "La densité de cinq pays (source : ONU)"
+        },
+        {
+          "id": "piege-tres-peuple-ne-veut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Très peuplé ne veut pas dire très dense",
+          "text": "La **Chine** a huit fois plus d’habitants que le **Bangladesh**, mais elle est bien plus vaste. C’est le Bangladesh qui est le plus dense. Il faut regarder la population **et** la surface."
+        },
+        {
+          "id": "carte-muette-foyers",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. La zone A couvre la Chine et le Japon. La zone B couvre l’Inde. La zone C couvre l’Europe.",
+          "legend": false,
+          "areas": [
+            {
+              "name": "Zone A",
+              "tone": 2,
+              "ring": [
+                [104, 23],
+                [104, 37],
+                [116, 41],
+                [126, 41],
+                [136, 37.5],
+                [141, 41],
+                [142, 36],
+                [131, 31],
+                [122, 28],
+                [117, 23],
+                [109, 20]
+              ],
+              "mark": "A"
+            },
+            {
+              "name": "Zone B",
+              "tone": 3,
+              "ring": [
+                [67, 25],
+                [71, 34],
+                [77, 31],
+                [88, 27],
+                [92.5, 26],
+                [91, 21.5],
+                [85, 19],
+                [80.5, 13],
+                [78, 8],
+                [73, 16],
+                [71, 21]
+              ],
+              "mark": "B"
+            },
+            {
+              "name": "Zone C",
+              "tone": 4,
+              "ring": [
+                [-9, 37],
+                [-9, 43],
+                [-2, 48],
+                [-5, 52],
+                [-3, 57],
+                [10, 57],
+                [20, 55],
+                [33, 53],
+                [38, 50],
+                [30, 45],
+                [22, 38],
+                [16, 38],
+                [0, 38]
+              ],
+              "mark": "C"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre le foyer de l’Asie du Sud ?",
+          "competencies": ["c3.gph.peuplement.localiser-foyers"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Asie du Sud, c’est l’Inde et ses voisins : la lettre B. A est l’Asie de l’Est, avec la Chine et le Japon. C est l’Europe."
+        },
+        {
+          "id": "ex-dans-foyer-peuplement-vis-tu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel foyer de peuplement vis-tu si tu habites à Lyon ?",
+          "competencies": ["c3.gph.peuplement.localiser-foyers"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": true
+            },
+            {
+              "id": "choix-golfe-guinee",
+              "text": "Le golfe de Guinée",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie de l’Est",
+              "correct": false
+            }
+          ],
+          "explanation": "La France fait partie du foyer européen, un des trois foyers principaux."
+        },
+        {
+          "id": "ex-pays-plus-dense",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays est le plus dense ?",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france-120-hab-km",
+              "text": "La France : 120 hab./km²",
+              "correct": false
+            },
+            {
+              "id": "choix-bangladesh-1-300-hab",
+              "text": "Le Bangladesh : 1 300 hab./km²",
+              "correct": true
+            },
+            {
+              "id": "choix-inde-480-hab-km",
+              "text": "L’Inde : 480 hab./km²",
+              "correct": false
+            }
+          ],
+          "explanation": "La densité compte les habitants par km². L’Inde a beaucoup plus d’habitants, mais ils sont répartis sur un pays bien plus grand."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-ici-pas",
+      "title": "Pourquoi ici et pas là ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-certaines-regions-sont",
+          "type": "prose",
+          "text": "Certaines régions sont presque **vides**. On les explique d’abord par la nature : le froid (Sibérie, Groenland), la sècheresse (Sahara), l’altitude (Himalaya), la forêt très dense (Amazonie)."
+        },
+        {
+          "id": "texte-mais-nature-n",
+          "type": "prose",
+          "text": "Mais la nature n’explique pas tout. L’**histoire** compte aussi : les vallées et les plaines d’Inde et de Chine sont cultivées depuis des milliers d’années. L’**économie** attire : les villes, les ports et les côtes offrent du travail."
+        },
+        {
+          "id": "image-terre-la-nuit",
+          "type": "image",
+          "asset": "images/ou-vivent-les-humains/terre-la-nuit.webp",
+          "alt": "Carte du monde de nuit. Les continents sont bleu foncé. Des points et des taches de lumière brillent surtout en Europe, à l’est des États-Unis, en Inde, à l’est de la Chine et au Japon. Le Sahara, l’Amazonie, la Sibérie et l’Australie intérieure sont presque noirs. En Égypte, une ligne de lumière suit le Nil.",
+          "caption": "La Terre la nuit, d’après des images de satellite.",
+          "credit": "NASA Earth Observatory. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 640
+        },
+        {
+          "id": "piege-lumiere-ne-compte-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La lumière ne compte pas les habitants",
+          "text": "Les États-Unis brillent plus que l’Inde, qui a pourtant quatre fois plus d’habitants. L’image montre où il y a de l’**électricité** et des villes, pas exactement où sont les gens."
+        },
+        {
+          "id": "ex-sur-image-nuit-pourquoi-voit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur l’image de nuit, pourquoi voit-on une ligne de lumière en Égypte ?",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-terre-la-nuit"
+          },
+          "choices": [
+            {
+              "id": "choix-autoroute-traverse-desert",
+              "text": "Une autoroute traverse le désert.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-incendie",
+              "text": "Il y a un incendie.",
+              "correct": false
+            },
+            {
+              "id": "choix-presque-tous-habitants-vivent",
+              "text": "Presque tous les habitants vivent le long du Nil.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces lumières sont celles des villes et des villages. Loin du fleuve, c’est le désert. Depuis l’Antiquité, la population se serre sur les rives du Nil."
+        },
+        {
+          "id": "ex-raison-explique-mieux-sahara-soit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle raison explique le mieux que le Sahara soit presque vide ?",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-trop-loin-europe",
+              "text": "Il est trop loin de l’Europe.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-interdit-y-habiter",
+              "text": "Il est interdit d’y habiter.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-tres-peu",
+              "text": "Il y a très peu d’eau.",
+              "correct": true
+            }
+          ],
+          "explanation": "Sans eau, on ne peut presque rien cultiver. Des gens y vivent pourtant, surtout dans les oasis, là où il y a de l’eau."
+        },
+        {
+          "id": "ex-plaine-gange-inde-tres-peuplee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La plaine du Gange, en Inde, est très peuplée. Pourquoi ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-terre-y-fertile-bien",
+              "text": "La terre y est fertile et bien arrosée.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-fait-froid",
+              "text": "Il y fait froid toute l’année.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-y-cultive-depuis",
+              "text": "On y cultive depuis des milliers d’années.",
+              "correct": true
+            }
+          ],
+          "explanation": "La nature aide (eau, terre fertile) et l’histoire aussi : une agriculture ancienne a nourri beaucoup de monde. Le climat y est chaud."
+        }
+      ]
+    },
+    {
+      "id": "humains-mouvement",
+      "title": "Des humains en mouvement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-migrant-international",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Migrant international",
+          "text": "Un **migrant international** est une personne qui s’est installée dans un autre pays que celui où elle est née."
+        },
+        {
+          "id": "texte-2024-onu-compte",
+          "type": "prose",
+          "text": "En 2024, l’ONU en compte environ **304 millions**. C’est beaucoup, et c’est peu : moins de **4 personnes sur 100** dans le monde. Les autres vivent dans leur pays de naissance."
+        },
+        {
+          "id": "carte-flux",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère avec des flèches de migration : de l’Amérique latine vers les États-Unis, de l’Asie du Sud vers les pays du golfe Persique, de l’Afrique du Nord et de l’Ouest vers l’Europe, de l’Asie vers l’Amérique du Nord, de l’est vers l’ouest de l’Europe. La flèche de l’Asie vers l’Amérique traverse le Pacifique et sort par le bord droit de la carte.",
+          "caption": "Quelques grands flux migratoires d’aujourd’hui (simplifiés). La flèche 4 traverse le Pacifique : elle continue de l’autre côté de la carte.",
+          "routes": [
+            {
+              "name": "De l’Amérique latine vers les États-Unis",
+              "tone": 2,
+              "path": [
+                [-90, 15],
+                [-100, 24],
+                [-98, 36]
+              ]
+            },
+            {
+              "name": "De l’Asie du Sud vers le golfe Persique",
+              "tone": 3,
+              "path": [
+                [80, 20],
+                [68, 23],
+                [55, 25]
+              ]
+            },
+            {
+              "name": "De l’Afrique vers l’Europe",
+              "tone": 4,
+              "path": [
+                [-5, 14],
+                [-4, 28],
+                [1, 43]
+              ]
+            },
+            {
+              "name": "De l’Asie vers l’Amérique du Nord",
+              "tone": 2,
+              "path": [
+                [118, 33],
+                [150, 45],
+                [175, 48]
+              ]
+            },
+            {
+              "name": "De l’Est vers l’Europe de l’Ouest",
+              "tone": 4,
+              "path": [
+                [34, 49],
+                [22, 51],
+                [10, 50]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-pourquoi-partir-pour",
+          "type": "prose",
+          "text": "Pourquoi partir ? Pour trouver du **travail**, rejoindre sa **famille**, faire des **études**, ou fuir une **guerre** ou un danger. Une personne qui obtient la protection d’un autre pays parce qu’elle est en danger chez elle est un **réfugié**."
+        },
+        {
+          "id": "piege-beaucoup-africains-migrent-restent",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Beaucoup d’Africains qui migrent restent en Afrique",
+          "text": "On parle beaucoup de l’arrivée en Europe. Mais, en Afrique subsaharienne, beaucoup de personnes partent d’abord vers un **pays voisin**."
+        },
+        {
+          "id": "ex-pays-accueille-plus-migrants-internationaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays accueille le plus de migrants internationaux ?",
+          "competencies": ["c3.gph.peuplement.localiser-flux-migratoires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-japon",
+              "text": "Le Japon",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": true
+            },
+            {
+              "id": "choix-bangladesh",
+              "text": "Le Bangladesh",
+              "correct": false
+            }
+          ],
+          "explanation": "Les États-Unis en comptent plus de 52 millions en 2024, selon l’ONU. Le Japon en accueille beaucoup moins. Du Bangladesh, on part plus qu’on n’y arrive."
+        },
+        {
+          "id": "ex-vers-ou-partent-travailler-beaucoup",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vers où partent travailler beaucoup de personnes d’Inde, du Bangladesh ou du Pakistan ?",
+          "competencies": ["c3.gph.peuplement.localiser-flux-migratoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vers-groenland",
+              "text": "Vers le Groenland",
+              "correct": false
+            },
+            {
+              "id": "choix-vers-pays-golfe-persique",
+              "text": "Vers les pays du golfe Persique",
+              "correct": true
+            },
+            {
+              "id": "choix-vers-amazonie",
+              "text": "Vers l’Amazonie",
+              "correct": false
+            }
+          ],
+          "explanation": "Les pays riches en pétrole, comme les Émirats arabes unis, emploient des millions de travailleurs venus d’Asie du Sud."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-avec-foyers-peuplement",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les foyers de peuplement.",
+          "competencies": ["c3.gph.peuplement.localiser-foyers"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La Chine et le Japon sont dans le foyer de l’{}. L’Inde est dans le foyer de l’{}.",
+          "bank": ["Asie de l’Est", "Asie du Sud", "Europe", "Océanie"],
+          "expected": ["Asie de l’Est", "Asie du Sud"],
+          "explanation": "Ce sont les deux plus grands foyers du monde. L’Océanie est peu peuplée."
+        },
+        {
+          "id": "ex-australie-vaste-mais-son-centre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’Australie est vaste, mais son centre est presque vide. Où vivent surtout ses habitants ?",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-centre-desert",
+              "text": "Au centre du désert",
+              "correct": false
+            },
+            {
+              "id": "choix-sommet-montagnes",
+              "text": "Au sommet des montagnes",
+              "correct": false
+            },
+            {
+              "id": "choix-sur-cotes-surtout-sud",
+              "text": "Sur les côtes, surtout au sud-est",
+              "correct": true
+            }
+          ],
+          "explanation": "Le centre est un désert. Les côtes ont de la pluie, des ports et les grandes villes comme Sydney."
+        },
+        {
+          "id": "ex-village-600-habitants-surface-3",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un village de 600 habitants a une surface de 3 km². Quelle est sa densité, en habitants par km² ?",
+          "competencies": ["c3.gph.peuplement.expliquer-repartition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 200,
+          "tolerance": 0,
+          "unit": "hab./km²",
+          "explanation": "600 ÷ 3 = 200. Il y a 200 habitants par km², en moyenne."
+        },
+        {
+          "id": "ex-famille-quitte-son-pays-cause",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une famille quitte son pays à cause de la guerre et demande protection en France. Si la France accepte, ses membres deviennent…",
+          "competencies": ["c3.gph.peuplement.localiser-flux-migratoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-refugies",
+              "text": "des réfugiés",
+              "correct": true
+            },
+            {
+              "id": "choix-touristes",
+              "text": "des touristes",
+              "correct": false
+            },
+            {
+              "id": "choix-nomades",
+              "text": "des nomades",
+              "correct": false
+            }
+          ],
+          "explanation": "Un réfugié est protégé par un autre pays parce qu’il est en danger dans le sien. Un touriste repart après son voyage. Un nomade se déplace toute sa vie avec son troupeau."
+        },
+        {
+          "id": "ex-phrase-sur-migrations-juste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase sur les migrations est juste ?",
+          "competencies": ["c3.gph.peuplement.localiser-flux-migratoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moins-4-humains-sur",
+              "text": "Moins de 4 humains sur 100 vivent dans un autre pays que celui de leur naissance.",
+              "correct": true
+            },
+            {
+              "id": "choix-moitie-humains-sont-migrants",
+              "text": "La moitié des humains sont des migrants.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-migrants-vont-europe",
+              "text": "Tous les migrants vont en Europe.",
+              "correct": false
+            }
+          ],
+          "explanation": "304 millions sur plus de 8 milliards, c’est moins de 4 sur 100. Et les destinations sont nombreuses : États-Unis, golfe Persique, pays voisins…"
+        },
+        {
+          "id": "ex-foyer-peuplement-secondaire-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel foyer de peuplement secondaire se trouve en Afrique ?",
+          "competencies": ["c3.gph.peuplement.localiser-foyers"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sahara",
+              "text": "Le Sahara",
+              "correct": false
+            },
+            {
+              "id": "choix-golfe-guinee",
+              "text": "Le golfe de Guinée",
+              "correct": true
+            },
+            {
+              "id": "choix-bassin-congo",
+              "text": "Le bassin du Congo",
+              "correct": false
+            }
+          ],
+          "explanation": "Autour du golfe de Guinée, le Nigeria a plus de 220 millions d’habitants. Le Sahara est un désert, le bassin du Congo une forêt peu peuplée."
+        }
+      ]
+    }
+  ]
+}

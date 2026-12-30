@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "id": "habiter-une-metropole",
+  "title": "Habiter une métropole : Paris et Mumbai",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire ce qu’est une métropole",
+            "décrire un quartier d’affaires, un centre historique et un quartier informel",
+            "comparer la vie à Paris et à Mumbai"
+          ]
+        },
+        {
+          "id": "texte-plus-moitie-humains",
+          "type": "prose",
+          "text": "Plus de la moitié des humains vit dans une ville. Certaines villes sont immenses et ont de l’influence très loin de chez elles. Pour les comprendre, partons à **Paris**, dans un pays développé, et à **Mumbai**, dans un pays émergent, l’**Inde**."
+        },
+        {
+          "id": "def-pays-developpe-pays-emergent",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Pays développé, pays émergent",
+          "text": "Un **pays développé** est un pays riche, où la plupart des habitants ont accès à l’école, aux soins et à un logement correct. Un **pays émergent** s’enrichit vite, mais garde beaucoup de pauvreté."
+        },
+        {
+          "id": "ex-habiter-lieu-geographie-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Habiter un lieu, en géographie, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seulement-y-dormir",
+              "text": "seulement y dormir",
+              "correct": false
+            },
+            {
+              "id": "choix-y-dormir-y-travailler",
+              "text": "y dormir, y travailler, s’y déplacer et s’y amuser",
+              "correct": true
+            }
+          ],
+          "explanation": "Les géographes regardent tout ce que l’on fait dans un lieu, pas seulement le logement."
+        },
+        {
+          "id": "ex-dans-foyer-peuplement-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel foyer de peuplement se trouve l’Inde ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie-sud",
+              "text": "L’Asie du Sud",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie de l’Est",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Inde, le Pakistan et le Bangladesh forment le foyer de l’Asie du Sud."
+        }
+      ]
+    },
+    {
+      "id": "metropole",
+      "title": "Qu’est-ce qu’une métropole ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-metropole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Métropole",
+          "text": "Une **métropole** est une très grande ville qui concentre beaucoup d’habitants **et** des pouvoirs importants. Elle attire et influence une région, un pays, parfois le monde entier."
+        },
+        {
+          "id": "tableau-fonctions-deux-metropoles",
+          "type": "table",
+          "headers": ["Fonction", "À Paris", "À Mumbai"],
+          "rows": [
+            [
+              "**Politique**",
+              "le président, le gouvernement, le Parlement",
+              "le gouvernement de l’État du Maharashtra (la capitale de l’Inde est New Delhi)"
+            ],
+            [
+              "**Économique**",
+              "La Défense, les sièges de grandes entreprises",
+              "la Bourse, les banques, un grand port"
+            ],
+            [
+              "**Culturelle**",
+              "le Louvre, les universités, la mode",
+              "les studios de cinéma de « Bollywood »"
+            ]
+          ],
+          "caption": "Les fonctions de deux métropoles"
+        },
+        {
+          "id": "texte-agglomeration-paris-compte",
+          "type": "prose",
+          "text": "L’agglomération de Paris compte environ **11 millions** d’habitants, celle de Mumbai environ **20 millions**."
+        },
+        {
+          "id": "piege-metropole-n-pas-toujours",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une métropole n’est pas toujours une capitale",
+          "text": "**Mumbai** n’est pas la capitale de l’Inde, et New York n’est pas celle des États-Unis. Ce qui compte, ce sont les **fonctions**, pas le titre."
+        },
+        {
+          "id": "piege-grande-population-ne-suffit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Grande population ne suffit pas",
+          "text": "Une ville peut être très peuplée et avoir peu d’influence. Une métropole a des habitants **et** des pouvoirs de décision."
+        },
+        {
+          "id": "ex-lequel-ces-lieux-metropole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces lieux est une métropole ?",
+          "competencies": ["c3.gph.metropole.definir-metropole"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-village-300-habitants-avec",
+              "text": "Un village de 300 habitants avec un marché",
+              "correct": false
+            },
+            {
+              "id": "choix-station-ski-tres-connue",
+              "text": "Une station de ski très connue",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-avec-millions-habitants",
+              "text": "Une ville avec des millions d’habitants, une Bourse et des universités",
+              "correct": true
+            }
+          ],
+          "explanation": "La métropole réunit une grande population et des fonctions importantes : ici, l’économie et la culture."
+        },
+        {
+          "id": "ex-studios-cinema-bollywood-correspondent-fonction",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les studios de cinéma de Bollywood correspondent à quelle fonction de Mumbai ?",
+          "competencies": ["c3.gph.metropole.definir-metropole"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-politique",
+              "text": "Politique",
+              "correct": false
+            },
+            {
+              "id": "choix-religieuse",
+              "text": "Religieuse",
+              "correct": false
+            },
+            {
+              "id": "choix-culturelle",
+              "text": "Culturelle",
+              "correct": true
+            }
+          ],
+          "explanation": "Le cinéma appartient à la culture. Il fait aussi vivre des entreprises, mais ses films diffusent d’abord des histoires, des chansons et des images."
+        }
+      ]
+    },
+    {
+      "id": "lire-paysage-metropole",
+      "title": "Lire un paysage de métropole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "etapes-decrire-paysage",
+          "type": "steps",
+          "title": "Décrire un paysage",
+          "steps": [
+            {
+              "text": "Dis **où** l’on est : ville, pays."
+            },
+            {
+              "text": "Décris **du premier plan à l’arrière-plan** : ce qui est près, puis ce qui est loin."
+            },
+            {
+              "text": "Nomme les éléments : tours, immeubles, rues, parcs…"
+            },
+            {
+              "text": "**Explique** : à quoi sert ce quartier ? Qui y vit ou y travaille ?"
+            }
+          ]
+        },
+        {
+          "id": "image-paris-defense",
+          "type": "image",
+          "asset": "images/habiter-une-metropole/paris-defense.webp",
+          "alt": "Vue aérienne de Paris. Au premier plan, un grand bâtiment ancien et un jardin. Au deuxième plan, la tour Eiffel, puis des immeubles bas et clairs, tous de la même hauteur. À l’arrière-plan, loin derrière, un groupe de tours modernes.",
+          "caption": "Paris : la tour Eiffel, les immeubles anciens et, au fond, le quartier d’affaires de La Défense.",
+          "credit": "Photographie : Wladyslaw. Wikimedia Commons, CC BY 3.0",
+          "width": 1068,
+          "height": 1100
+        },
+        {
+          "id": "def-quartier-affaires",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Quartier d’affaires",
+          "text": "Un **quartier d’affaires** est un quartier de bureaux, souvent avec des **gratte-ciels**. On y trouve les sièges des entreprises et des banques."
+        },
+        {
+          "id": "texte-dans-centre-historique",
+          "type": "prose",
+          "text": "Dans le **centre historique** de Paris, les immeubles sont anciens et bas : des règles limitent leur hauteur. Les tours ont été construites plus loin, à **La Défense**, à partir de la fin des années 1950. À **Mumbai** aussi, le centre garde de grands bâtiments du XIXe siècle."
+        },
+        {
+          "id": "image-gare-mumbai",
+          "type": "image",
+          "asset": "images/habiter-une-metropole/gare-mumbai.webp",
+          "alt": "Une immense gare en pierre couleur sable, avec une coupole, des tours pointues et beaucoup de sculptures.",
+          "caption": "La gare Chhatrapati Shivaji de Mumbai, achevée en 1888, quand l’Inde était dominée par le Royaume-Uni.",
+          "credit": "Photographie : Joe Ravi. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 747
+        },
+        {
+          "id": "image-dharavi",
+          "type": "image",
+          "asset": "images/habiter-une-metropole/dharavi.webp",
+          "alt": "Vue de haut sur un quartier très serré. Des centaines de petites maisons aux toits de tôle se touchent, sans rue visible. Au fond, dans la brume, de grands immeubles.",
+          "caption": "Dharavi, à Mumbai. Au fond, des immeubles modernes.",
+          "credit": "Photographie : YGLvoices. Wikimedia Commons, CC BY 2.0",
+          "width": 1280,
+          "height": 719
+        },
+        {
+          "id": "def-habitat-informel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Habitat informel",
+          "text": "Un quartier d’**habitat informel** est construit par ses habitants, sans permis officiel et souvent sans eau courante ni égouts. En français, on dit aussi **bidonville**."
+        },
+        {
+          "id": "texte-dharavi-plus-grands",
+          "type": "prose",
+          "text": "**Dharavi** est un des plus grands quartiers informels d’Asie. Des centaines de milliers de personnes y vivent, sur un espace grand comme un petit arrondissement de Paris. Ce n’est pas seulement un quartier pauvre : on y trouve des milliers d’**ateliers** de poterie, de cuir et de recyclage."
+        },
+        {
+          "id": "ex-sur-photographie-paris-ou-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de Paris, où se trouve le quartier d’affaires ?",
+          "competencies": ["c3.gph.metropole.decrire-paysage-urbain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-paris-defense"
+          },
+          "choices": [
+            {
+              "id": "choix-arriere-plan",
+              "text": "À l’arrière-plan",
+              "correct": true
+            },
+            {
+              "id": "choix-premier-plan",
+              "text": "Au premier plan",
+              "correct": false
+            },
+            {
+              "id": "choix-place-tour-eiffel",
+              "text": "À la place de la tour Eiffel",
+              "correct": false
+            }
+          ],
+          "explanation": "Les tours de La Défense sont tout au fond. Au premier plan, il y a un bâtiment ancien et un jardin. La tour Eiffel vient ensuite."
+        },
+        {
+          "id": "ex-sur-photographie-dharavi-quels-elements",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de Dharavi, quels éléments montrent un habitat informel ?",
+          "competencies": ["c3.gph.metropole.decrire-paysage-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-dharavi"
+          },
+          "choices": [
+            {
+              "id": "choix-grands-immeubles-verre",
+              "text": "De grands immeubles de verre",
+              "correct": false
+            },
+            {
+              "id": "choix-petites-maisons-toits-tole",
+              "text": "Des petites maisons aux toits de tôle, serrées, sans rue visible",
+              "correct": true
+            },
+            {
+              "id": "choix-parc-fontaines",
+              "text": "Un parc et des fontaines",
+              "correct": false
+            }
+          ],
+          "explanation": "Les maisons sont faites de matériaux simples et collées les unes aux autres. Les immeubles du fond appartiennent à un autre quartier."
+        },
+        {
+          "id": "ex-dans-meme-photographie-mumbai-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une même photographie de Mumbai, on voit des maisons aux toits de tôle et des immeubles modernes. Que montre ce contraste ?",
+          "competencies": ["c3.gph.metropole.decrire-paysage-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-erreur-photographe",
+              "text": "Une erreur du photographe",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-villes-differentes",
+              "text": "Deux villes différentes",
+              "correct": false
+            },
+            {
+              "id": "choix-grandes-inegalites-entre-habitants",
+              "text": "De grandes inégalités entre les habitants",
+              "correct": true
+            }
+          ],
+          "explanation": "Des gens riches et des gens pauvres vivent à quelques centaines de mètres. C’est fréquent dans les métropoles des pays émergents."
+        }
+      ]
+    },
+    {
+      "id": "journee-dans-metropole",
+      "title": "Une journée dans la métropole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-comment-vit-on",
+          "type": "prose",
+          "text": "Comment vit-on dans ces deux villes ? Voici deux adolescents inventés, mais leur journée ressemble à celle de vrais habitants."
+        },
+        {
+          "id": "tableau-deux-exemples-familles",
+          "type": "table",
+          "headers": [
+            "Ce que l’on compare",
+            "Inès, 12 ans, à Montreuil, près de Paris",
+            "Rohan, 12 ans, à Dharavi, à Mumbai"
+          ],
+          "rows": [
+            [
+              "Se loger",
+              "un appartement au 4e étage, avec l’eau et l’électricité",
+              "une seule pièce pour cinq personnes ; l’eau arrive deux heures par jour"
+            ],
+            [
+              "Se déplacer",
+              "le métro ; ses parents mettent 45 minutes pour aller au travail",
+              "à pied ; son père prend un train de banlieue bondé"
+            ],
+            [
+              "Travailler",
+              "sa mère est infirmière, son père travaille dans un bureau",
+              "son père est chauffeur, sa mère coud des sacs dans un atelier du quartier"
+            ],
+            [
+              "Se détendre",
+              "le parc, le cinéma, le club de judo",
+              "le cricket dans la rue, le bord de mer le dimanche"
+            ]
+          ],
+          "caption": "Deux exemples de familles (inventés) : une près de Paris, une à Dharavi"
+        },
+        {
+          "id": "image-rue-mumbai",
+          "type": "image",
+          "asset": "images/habiter-une-metropole/rue-mumbai.webp",
+          "alt": "Une ruelle étroite entre des maisons basses. Des femmes en vêtements colorés marchent ou sont assises. Deux femmes assises travaillent devant un étal. Des enfants regardent.",
+          "caption": "Une rue de Dharavi, à Mumbai.",
+          "credit": "Photographie : Kounosu. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-beaucoup-choses-se",
+          "type": "prose",
+          "text": "Beaucoup de choses se ressemblent : les longs trajets, les logements chers, l’envie de travailler et d’étudier en ville. D’autres sont très différentes : l’accès à l’eau, la taille du logement, la place de la rue dans la vie de tous les jours."
+        },
+        {
+          "id": "piege-on-n-habite-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "On n’habite pas la même ville selon son quartier",
+          "text": "À Mumbai, des familles riches vivent dans des tours avec piscine. À Paris aussi, certaines familles vivent à cinq dans une seule pièce. Compare des **situations**, pas des clichés."
+        },
+        {
+          "id": "ex-sur-photographie-rue-dharavi-quoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de la rue de Dharavi, à quoi sert la rue ?",
+          "competencies": ["c3.gph.metropole.comparer-pratiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-rue-mumbai"
+          },
+          "choices": [
+            {
+              "id": "choix-seulement-faire-rouler-voitures",
+              "text": "Seulement à faire rouler des voitures",
+              "correct": false
+            },
+            {
+              "id": "choix-passer-travailler-se-retrouver",
+              "text": "À passer, à travailler et à se retrouver",
+              "correct": true
+            },
+            {
+              "id": "choix-rien-elle-vide",
+              "text": "À rien : elle est vide",
+              "correct": false
+            }
+          ],
+          "explanation": "On y marche, des femmes travaillent devant un étal, des enfants y sont. La rue est un lieu de travail et de vie."
+        },
+        {
+          "id": "ex-probleme-partagent-beaucoup-habitants-paris",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel problème partagent beaucoup d’habitants de Paris et de Mumbai ?",
+          "competencies": ["c3.gph.metropole.comparer-pratiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-logements-chers-longs-trajets",
+              "text": "Des logements chers et de longs trajets",
+              "correct": true
+            },
+            {
+              "id": "choix-absence-totale-transports",
+              "text": "L’absence totale de transports",
+              "correct": false
+            },
+            {
+              "id": "choix-manque-eau-robinet",
+              "text": "Le manque d’eau au robinet",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans les deux métropoles, beaucoup de gens veulent habiter près du centre : les prix montent et beaucoup vivent loin. Le manque d’eau touche surtout des quartiers informels de Mumbai."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-associe-chaque-lieu-sa-fonction",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque lieu à sa fonction.",
+          "competencies": ["c3.gph.metropole.definir-metropole"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le Parlement, à Paris : fonction {}. La Bourse de Mumbai : fonction {}. Le musée du Louvre : fonction {}.",
+          "bank": ["culturelle", "économique", "naturelle", "politique"],
+          "expected": ["politique", "économique", "culturelle"],
+          "explanation": "Voter des lois est politique, acheter et vendre des parts d’entreprises est économique, exposer des œuvres est culturel."
+        },
+        {
+          "id": "ex-new-york-n-pas-capitale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« New York n’est pas la capitale des États-Unis, donc ce n’est pas une métropole. » Est-ce juste ?",
+          "competencies": ["c3.gph.metropole.definir-metropole"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-metropole-toujours-capitale",
+              "text": "Oui : une métropole est toujours une capitale.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-new-york-capitale",
+              "text": "Non : New York est la capitale des États-Unis.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-ses-fonctions-economiques",
+              "text": "Non : ses fonctions économiques et culturelles en font une métropole.",
+              "correct": true
+            }
+          ],
+          "explanation": "La capitale est Washington. New York a pourtant une Bourse, des musées et le siège de l’ONU : son influence est mondiale."
+        },
+        {
+          "id": "ex-tu-vois-immeubles-anciens-cathedrale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu vois des immeubles anciens, une cathédrale et des rues étroites pavées. Quel paysage est-ce ?",
+          "competencies": ["c3.gph.metropole.decrire-paysage-urbain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-quartier-affaires",
+              "text": "Un quartier d’affaires",
+              "correct": false
+            },
+            {
+              "id": "choix-centre-ville-historique",
+              "text": "Un centre-ville historique",
+              "correct": true
+            },
+            {
+              "id": "choix-quartier-habitat-informel",
+              "text": "Un quartier d’habitat informel",
+              "correct": false
+            }
+          ],
+          "explanation": "Les bâtiments anciens montrent le cœur de la ville. Le quartier d’affaires a des tours récentes, l’habitat informel des maisons construites par les habitants."
+        },
+        {
+          "id": "ex-phrase-compare-bien-paris-mumbai",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase compare bien Paris et Mumbai ?",
+          "competencies": ["c3.gph.metropole.comparer-pratiques"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-villes-attirent-mais",
+              "text": "Les deux villes attirent, mais l’accès à l’eau est bien plus difficile dans certains quartiers de Mumbai.",
+              "correct": true
+            },
+            {
+              "id": "choix-tout-monde-riche-paris",
+              "text": "Tout le monde est riche à Paris et pauvre à Mumbai.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-vit-exactement-meme",
+              "text": "On vit exactement de la même façon dans les deux villes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une bonne comparaison donne un point commun et une différence, sans cliché. Il y a des riches et des pauvres dans les deux villes."
+        },
+        {
+          "id": "ex-decris-photographie-dharavi-4-ou",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Décris la photographie de Dharavi en 4 ou 5 phrases. Suis l’ordre : premier plan, puis arrière-plan.",
+          "competencies": ["c3.gph.metropole.decrire-paysage-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "about": {
+            "image": "image-dharavi"
+          },
+          "steps": [
+            "Dis où l’on est.",
+            "Décris les maisons au premier plan : leur taille, leur matériau, leur place.",
+            "Décris l’arrière-plan.",
+            "Explique ce que montre le contraste."
+          ],
+          "checklist": [
+            "J’ai nommé la ville et le pays.",
+            "J’ai employé « au premier plan » et « à l’arrière-plan ».",
+            "J’ai employé « habitat informel »."
+          ],
+          "solution": "La photographie montre Dharavi, à Mumbai, en Inde. Au premier plan, on voit des centaines de petites maisons aux toits de tôle, serrées les unes contre les autres. C’est un quartier d’habitat informel. À l’arrière-plan, il y a de grands immeubles. Des habitants riches et des habitants pauvres vivent donc tout près les uns des autres."
+        }
+      ]
+    }
+  ]
+}

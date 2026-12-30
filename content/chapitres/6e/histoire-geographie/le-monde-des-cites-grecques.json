@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "id": "le-monde-des-cites-grecques",
+  "title": "Le monde des cités grecques",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 24,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer Athènes, l’Attique, la mer Égée et un grand sanctuaire",
+            "expliquer ce qu’est une cité-État et une colonie",
+            "montrer ce qui unit tous les Grecs"
+          ]
+        },
+        {
+          "id": "texte-ve-siecle-av",
+          "type": "prose",
+          "text": "Au Ve siècle av. J.-C., il n’existe pas de pays appelé « la Grèce ». Il existe des centaines de petites **cités**, souvent en guerre entre elles. Pourtant, tous leurs habitants se disent **Grecs**. Comment est-ce possible ?"
+        },
+        {
+          "id": "ex-cite-etat-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une cité-État, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-ses-campagnes-se",
+              "text": "une ville et ses campagnes, qui se gouvernent seules",
+              "correct": true
+            },
+            {
+              "id": "choix-tres-grande-ville-sans",
+              "text": "une très grande ville sans campagne",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-plusieurs-peuples",
+              "text": "un empire de plusieurs peuples",
+              "correct": false
+            }
+          ],
+          "explanation": "Tu as vu ce mot avec Ur, en Mésopotamie. Les Grecs ont aussi des cités-États."
+        },
+        {
+          "id": "ex-ve-siecle-av-j-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Ve siècle av. J.-C. va…",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-401-500-apr-j",
+              "text": "de 401 à 500 apr. J.-C.",
+              "correct": false
+            },
+            {
+              "id": "choix-500-401-av-j",
+              "text": "de 500 à 401 av. J.-C.",
+              "correct": true
+            },
+            {
+              "id": "choix-600-501-av-j",
+              "text": "de 600 à 501 av. J.-C.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant J.-C., on compte à l’envers. L’année 500 av. J.-C. finit par 00 : elle appartient au Ve siècle. De 600 à 501, c’est le VIe siècle av. J.-C."
+        }
+      ]
+    },
+    {
+      "id": "cites-autour-mer",
+      "title": "Des cités autour de la mer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-grece-pays-montagnes",
+          "type": "prose",
+          "text": "La Grèce est un pays de **montagnes** et d’**iles**. Les plaines sont petites et séparées. On voyage surtout par la mer : la **mer Égée** relie les cités de Grèce à celles d’Asie Mineure (la Turquie actuelle)."
+        },
+        {
+          "id": "carte-grece",
+          "type": "map",
+          "base": "grece",
+          "alt": "Carte de la Grèce. Athènes est dans l’Attique, une région à l’est. Sparte est au sud. Olympie est à l’ouest, Delphes au centre. La mer Égée sépare la Grèce de l’Asie Mineure, où se trouve Milet.",
+          "caption": "La Grèce au Ve siècle av. J.-C.",
+          "places": [
+            {
+              "name": "Athènes",
+              "at": [23.73, 37.98],
+              "side": "right"
+            },
+            {
+              "name": "Sparte",
+              "at": [22.42, 37.07],
+              "side": "below"
+            },
+            {
+              "name": "Olympie",
+              "at": [21.63, 37.64],
+              "side": "left"
+            },
+            {
+              "name": "Delphes",
+              "at": [22.5, 38.48],
+              "side": "above"
+            },
+            {
+              "name": "Milet",
+              "at": [27.28, 37.53],
+              "side": "right"
+            },
+            {
+              "name": "Mer Égée",
+              "at": [25.1, 39],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Attique, le territoire d’Athènes",
+              "tone": 2,
+              "ring": [
+                [23.15, 38.05],
+                [23.45, 38.3],
+                [23.95, 38.3],
+                [24.15, 37.95],
+                [24.08, 37.62],
+                [23.7, 37.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "def-cite-grecque",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La cité grecque",
+          "text": "Une **cité** grecque est une communauté de citoyens. Elle comprend une ville, des villages et des champs. Elle a ses lois, son armée, souvent sa monnaie, et son dieu protecteur. Le territoire de la cité d’Athènes s’appelle l’**Attique**."
+        },
+        {
+          "id": "texte-entre-viiie-vie",
+          "type": "prose",
+          "text": "Entre le VIIIe et le VIe siècle av. J.-C., beaucoup de Grecs manquent de terres ou cherchent à faire du commerce. Ils partent fonder de nouvelles cités, parfois très loin : des **colonies**."
+        },
+        {
+          "id": "carte-colonies",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la mer Méditerranée. Des villes grecques sont placées sur plusieurs côtes : Massalia au sud de la Gaule, Syracuse en Sicile, Cyrène en Afrique, Byzance près de la mer Noire.",
+          "caption": "Quelques cités grecques autour de la Méditerranée",
+          "places": [
+            {
+              "name": "Athènes",
+              "at": [23.73, 37.98],
+              "side": "above"
+            },
+            {
+              "name": "Massalia",
+              "at": [5.37, 43.3],
+              "side": "above"
+            },
+            {
+              "name": "Syracuse",
+              "at": [15.29, 37.06],
+              "side": "below"
+            },
+            {
+              "name": "Cyrène",
+              "at": [21.86, 32.82],
+              "side": "below"
+            },
+            {
+              "name": "Byzance",
+              "at": [28.98, 41.01],
+              "side": "right"
+            },
+            {
+              "name": "Phocée",
+              "at": [26.75, 38.67],
+              "side": "right"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Des Phocéens fondent Massalia",
+              "tone": 2,
+              "path": [
+                [26.4, 38.5],
+                [23.5, 35.7],
+                [17.5, 36.2],
+                [15.7, 38.2],
+                [10, 41],
+                [5.8, 43]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piege-colonie-grecque-cite-libre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une colonie grecque est une cité libre",
+          "text": "Ce n’est pas un territoire commandé de loin. Massalia (Marseille), fondée vers 600 av. J.-C. par des Grecs de Phocée, a ses propres lois. Elle garde seulement des liens d’amitié et de religion avec sa cité d’origine."
+        },
+        {
+          "id": "carte-muette-grece",
+          "type": "map",
+          "base": "grece",
+          "alt": "Carte muette de la Grèce. Le point A est à l’est, dans l’Attique. Le point B est au sud. Le point C est à l’ouest.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [23.73, 37.98]
+            },
+            {
+              "name": "B",
+              "at": [22.42, 37.07]
+            },
+            {
+              "name": "C",
+              "at": [21.63, 37.64],
+              "side": "left"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre Athènes ?",
+          "competencies": ["c3.his.grece.localiser-monde-grec"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": true
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "Athènes est à l’est, dans l’Attique, près de la mer Égée. B est Sparte, au sud. C est Olympie, à l’ouest."
+        },
+        {
+          "id": "ex-mer-separe-grece-asie-mineure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle mer sépare la Grèce de l’Asie Mineure ?",
+          "competencies": ["c3.his.grece.localiser-monde-grec"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mer-noire",
+              "text": "La mer Noire",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-rouge",
+              "text": "La mer Rouge",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-egee",
+              "text": "La mer Égée",
+              "correct": true
+            }
+          ],
+          "explanation": "La mer Égée est une partie de la Méditerranée, pleine d’iles. La mer Noire est plus au nord, la mer Rouge borde l’Égypte."
+        },
+        {
+          "id": "ex-pourquoi-grecs-fondent-ils-colonies",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des Grecs fondent-ils des colonies ?",
+          "competencies": ["c3.his.grece.caracteriser-cite-etat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-grece-y-oblige",
+              "text": "Un roi de Grèce les y oblige.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-cherchent-terres-veulent",
+              "text": "Ils cherchent des terres et veulent faire du commerce.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-fuient-romains",
+              "text": "Ils fuient les Romains.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les plaines de Grèce sont petites, et la mer permet de vendre au loin. Il n’y a pas de roi de toute la Grèce, et Rome n’est encore qu’une petite cité."
+        }
+      ]
+    },
+    {
+      "id": "cites-differentes-rivales",
+      "title": "Des cités différentes et rivales",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "tableau-deux-grandes-cites",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Athènes", "Sparte"],
+          "rows": [
+            [
+              "Qui décide ?",
+              "l’assemblée des citoyens",
+              "surtout deux rois et un petit groupe d’hommes âgés"
+            ],
+            ["Sa force", "ses bateaux de guerre", "son armée de terre"],
+            [
+              "Les garçons",
+              "apprennent à lire, à chanter, à faire du sport",
+              "sont élevés ensemble pour devenir soldats dès 7 ans"
+            ]
+          ],
+          "caption": "Deux grandes cités du Ve siècle av. J.-C."
+        },
+        {
+          "id": "texte-cites-se-font",
+          "type": "prose",
+          "text": "Les cités se font souvent la **guerre**, pour des terres ou pour commander aux autres. Dans beaucoup de cités, une grande partie du travail est faite par des **esclaves** : des hommes, des femmes et des enfants achetés ou capturés, qui n’ont aucun droit. Les Grecs vivent dans des **sociétés esclavagistes**."
+        },
+        {
+          "id": "ex-athenes-sparte-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Athènes et Sparte sont…",
+          "competencies": ["c3.his.grece.caracteriser-cite-etat"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-quartiers-meme-ville",
+              "text": "deux quartiers de la même ville",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-villes-gouvernees-par",
+              "text": "deux villes gouvernées par le même roi",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-cites-independantes-souvent",
+              "text": "deux cités indépendantes, souvent rivales",
+              "correct": true
+            }
+          ],
+          "explanation": "Chacune a ses lois et son armée. Elles se sont alliées parfois, puis fait une longue guerre à partir de 431 av. J.-C."
+        },
+        {
+          "id": "ex-massalia-bat-sa-propre-monnaie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Massalia bat sa propre monnaie et vote ses lois. Que montre ce fait ?",
+          "competencies": ["c3.his.grece.caracteriser-cite-etat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-colonie-cite-etat-part",
+              "text": "Une colonie est une cité-État à part entière.",
+              "correct": true
+            },
+            {
+              "id": "choix-massalia-obeit-athenes",
+              "text": "Massalia obéit à Athènes.",
+              "correct": false
+            },
+            {
+              "id": "choix-massalia-n-pas-grecque",
+              "text": "Massalia n’est pas grecque.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avoir ses lois et sa monnaie, c’est se gouverner seul. Ses fondateurs venaient de Phocée, et ses habitants parlaient grec."
+        }
+      ]
+    },
+    {
+      "id": "unit-grecs",
+      "title": "Ce qui unit les Grecs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-malgre-leurs-guerres",
+          "type": "prose",
+          "text": "Malgré leurs guerres, les Grecs partagent beaucoup de choses."
+        },
+        {
+          "id": "liste-langue-grec-ceux",
+          "type": "list",
+          "items": [
+            "Une **langue** : le grec. Ceux qui ne le parlent pas sont appelés « barbares ».",
+            "Des **dieux** : Zeus, Héra, Athéna, Apollon, Poséidon… Les Grecs sont polythéistes.",
+            "Des **récits** : les poèmes d’**Homère**, l’*Iliade* et l’*Odyssée*, composés vers le VIIIe siècle av. J.-C.",
+            "Des **sanctuaires** où tous se retrouvent : on les dit **panhelléniques**."
+          ]
+        },
+        {
+          "id": "def-panhellenique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Panhellénique",
+          "text": "**Panhellénique** veut dire « de tous les Grecs ». « Pan » veut dire « tout », et les Grecs s’appelaient eux-mêmes les **Hellènes**."
+        },
+        {
+          "id": "def-mythe",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Mythe",
+          "text": "Un **mythe** est un récit qui met en scène des dieux et des héros. Il explique le monde ou l’origine d’une cité."
+        },
+        {
+          "id": "image-stade-olympie",
+          "type": "image",
+          "asset": "images/le-monde-des-cites-grecques/stade-olympie.webp",
+          "alt": "Un long terrain plat en terre claire, bordé de pentes couvertes d’herbe. Au premier plan, une ligne de dalles de pierre creusées de deux rainures.",
+          "caption": "Le stade d’Olympie. Les coureurs plaçaient leurs pieds sur la ligne de pierre, et les spectateurs s’asseyaient sur les pentes.",
+          "credit": "Photographie : Anna Tziaki. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 1009
+        },
+        {
+          "id": "texte-olympie-tous-quatre",
+          "type": "prose",
+          "text": "À **Olympie**, tous les **quatre ans**, on honore **Zeus** par des sacrifices et des concours sportifs : les **jeux Olympiques**. La tradition les fait commencer en 776 av. J.-C. Une **trêve** protège les voyageurs qui s’y rendent. Seuls les hommes grecs et libres peuvent concourir. À **Delphes**, on vient demander conseil au dieu Apollon."
+        },
+        {
+          "id": "image-coureurs",
+          "type": "image",
+          "asset": "images/le-monde-des-cites-grecques/coureurs.webp",
+          "alt": "Un vase noir et orange. Quatre hommes nus, peints en noir, courent vers la droite, les bras lancés et les genoux levés.",
+          "caption": "Des coureurs, sur un vase d’Athènes offert comme prix, vers 530 av. J.-C.",
+          "credit": "Photographie : Matthias Kabel. Wikimedia Commons, CC BY 2.5",
+          "width": 1280,
+          "height": 938
+        },
+        {
+          "id": "ex-jeux-olympiques-sont-abord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les jeux Olympiques sont d’abord…",
+          "competencies": ["c3.his.grece.expliquer-culture-commune"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-entrainement-pour-guerre-contre",
+              "text": "un entrainement pour la guerre contre Rome",
+              "correct": false
+            },
+            {
+              "id": "choix-fete-religieuse-honneur-zeus",
+              "text": "une fête religieuse en l’honneur de Zeus",
+              "correct": true
+            },
+            {
+              "id": "choix-marche",
+              "text": "un marché",
+              "correct": false
+            }
+          ],
+          "explanation": "Les concours sont offerts au dieu, avec des sacrifices. Aujourd’hui, les jeux Olympiques n’ont plus de sens religieux."
+        },
+        {
+          "id": "ex-athenien-spartiate-ne-se-connaissent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un Athénien et un Spartiate ne se connaissent pas. Qu’ont-ils pourtant en commun ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.his.grece.expliquer-culture-commune"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-leurs-lois",
+              "text": "Leurs lois",
+              "correct": false
+            },
+            {
+              "id": "choix-leurs-dieux",
+              "text": "Leurs dieux",
+              "correct": true
+            },
+            {
+              "id": "choix-leur-langue",
+              "text": "Leur langue",
+              "correct": true
+            }
+          ],
+          "explanation": "Tous les Grecs parlent grec et honorent les mêmes dieux. Mais chaque cité a ses propres lois."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-dans-region-se-trouve-grand",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle région se trouve le grand sanctuaire de Zeus, à Olympie ?",
+          "competencies": ["c3.his.grece.localiser-monde-grec"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie-mineure",
+              "text": "En Asie Mineure",
+              "correct": false
+            },
+            {
+              "id": "choix-sicile",
+              "text": "En Sicile",
+              "correct": false
+            },
+            {
+              "id": "choix-ouest-grece",
+              "text": "À l’ouest de la Grèce",
+              "correct": true
+            }
+          ],
+          "explanation": "Olympie est à l’ouest de la Grèce, loin d’Athènes. On y venait à pied ou en bateau de tout le monde grec."
+        },
+        {
+          "id": "ex-complete-avec-bons-mots",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons mots.",
+          "competencies": [
+            "c3.his.grece.caracteriser-cite-etat",
+            "c3.his.grece.localiser-monde-grec"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Athènes est une {}. Son territoire s’appelle l’{}. Marseille est une ancienne {} grecque.",
+          "bank": ["Attique", "cité", "colonie", "Égée", "empire"],
+          "expected": ["cité", "Attique", "colonie"],
+          "explanation": "La cité d’Athènes a pour territoire l’Attique. Marseille (Massalia) a été fondée par des Grecs venus de Phocée."
+        },
+        {
+          "id": "ex-pourquoi-treve-elle-proclamee-pendant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une trêve est-elle proclamée pendant les jeux d’Olympie ?",
+          "competencies": ["c3.his.grece.expliquer-culture-commune"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-tous-puissent-voyager",
+              "text": "Pour que tous puissent voyager sans danger",
+              "correct": true
+            },
+            {
+              "id": "choix-parce-grecs-ne-font",
+              "text": "Parce que les Grecs ne font jamais la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-tous-soldats-sont",
+              "text": "Parce que tous les soldats sont en vacances",
+              "correct": false
+            }
+          ],
+          "explanation": "Les cités sont souvent en guerre. La trêve protège les sportifs et les spectateurs : la fête commune passe avant les querelles."
+        },
+        {
+          "id": "ex-mot-designe-lieu-religieux-commun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel mot désigne un lieu religieux commun à tous les Grecs ?",
+          "competencies": ["c3.his.grece.expliquer-culture-commune"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-colonie",
+              "text": "Une colonie",
+              "correct": false
+            },
+            {
+              "id": "choix-sanctuaire-panhellenique",
+              "text": "Un sanctuaire panhellénique",
+              "correct": true
+            },
+            {
+              "id": "choix-cite-etat",
+              "text": "Une cité-État",
+              "correct": false
+            }
+          ],
+          "explanation": "« Pan » veut dire « tout » et les Grecs s’appellent Hellènes. Olympie et Delphes sont des sanctuaires panhelléniques."
+        },
+        {
+          "id": "ex-selon-tradition-poete-compose-iliade",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Selon la tradition, quel poète a composé l’Iliade et l’Odyssée ?",
+          "competencies": ["c3.his.grece.expliquer-culture-commune"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Homère", "le poète Homère"],
+          "caseSensitive": false,
+          "explanation": "C’est Homère. On sait très peu de choses sur lui, mais tous les Grecs connaissaient ses poèmes."
+        }
+      ]
+    }
+  ]
+}

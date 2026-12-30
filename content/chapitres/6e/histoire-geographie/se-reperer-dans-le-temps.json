@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "id": "se-reperer-dans-le-temps",
+  "title": "Se repérer dans le temps",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "mesurer le temps, de la seconde au millénaire",
+            "trouver le siècle d’une année et l’écrire en chiffres romains",
+            "placer les grandes périodes sur une frise",
+            "expliquer pourquoi ces périodes sont un choix des historiens"
+          ]
+        },
+        {
+          "id": "texte-quand-as-tu",
+          "type": "prose",
+          "text": "Quand as-tu appris à lire ? Pour répondre, tu donnes une date ou un âge. Les historiens font pareil : ils placent les évènements dans l’ordre, puis ils comptent le temps qui les sépare."
+        },
+        {
+          "id": "ex-combien-annees-y-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien d’années y a-t-il dans un siècle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-10-ans",
+              "text": "10 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-100-ans",
+              "text": "100 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-1-000-ans",
+              "text": "1 000 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "Un siècle dure 100 ans. Dix ans forment une décennie, et 1 000 ans forment un millénaire."
+        },
+        {
+          "id": "ex-evenement-plus-ancien",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement est le plus ancien ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mariage-an-1200",
+              "text": "Un mariage en l’an 1200",
+              "correct": false
+            },
+            {
+              "id": "choix-voyage-an-1500",
+              "text": "Un voyage en l’an 1500",
+              "correct": false
+            },
+            {
+              "id": "choix-course-an-800",
+              "text": "Une course en l’an 800",
+              "correct": true
+            }
+          ],
+          "explanation": "Après la naissance de Jésus-Christ, plus le nombre est petit, plus l’évènement est ancien : 800 vient avant 1200 et 1500."
+        }
+      ]
+    },
+    {
+      "id": "mesurer-temps",
+      "title": "Mesurer le temps",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-temps-se-decoupe",
+          "type": "prose",
+          "text": "Le temps se découpe en unités, de la plus courte à la plus longue. Certaines viennent de la **nature** : le jour (la Terre tourne sur elle-même), l’année (la Terre tourne autour du Soleil). D’autres sont des **inventions humaines** : l’heure, la semaine, le siècle."
+        },
+        {
+          "id": "tableau-unites-temps",
+          "type": "table",
+          "headers": ["Unité", "Durée"],
+          "rows": [
+            ["minute", "60 secondes"],
+            ["heure", "60 minutes"],
+            ["jour", "24 heures"],
+            ["semaine", "7 jours"],
+            ["mois", "de 28 à 31 jours"],
+            ["année", "12 mois, soit 365 ou 366 jours"],
+            ["siècle", "100 ans"],
+            ["millénaire", "1 000 ans"]
+          ],
+          "caption": "Les unités du temps"
+        },
+        {
+          "id": "texte-pour-mesurer-ces",
+          "type": "prose",
+          "text": "Pour mesurer ces durées, les humains ont inventé des instruments de plus en plus précis."
+        },
+        {
+          "id": "tableau-six-instruments-pour",
+          "type": "table",
+          "headers": ["Instrument", "Comment il marche"],
+          "rows": [
+            ["horloge solaire (cadran solaire)", "l’ombre d’une tige se déplace avec le Soleil"],
+            ["clepsydre", "l’eau s’écoule d’un récipient"],
+            ["sablier", "le sable s’écoule d’une ampoule à l’autre"],
+            ["horloge mécanique", "un poids ou un ressort fait tourner des roues dentées"],
+            ["horloge à quartz", "un cristal de quartz vibre grâce à une pile"],
+            ["horloge atomique", "des atomes donnent un rythme presque parfait"]
+          ],
+          "caption": "Six instruments pour mesurer le temps"
+        },
+        {
+          "id": "piege-clepsydre-n-pas-sablier",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une clepsydre n’est pas un sablier",
+          "text": "Les deux laissent couler quelque chose. Dans la **clepsydre**, c’est de l’eau. Dans le **sablier**, c’est du sable."
+        },
+        {
+          "id": "ex-il-fait-nuit-instrument-ne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Il fait nuit. Quel instrument ne peut pas donner l’heure ?",
+          "competencies": ["c3.his.temps.connaitre-mesure-du-temps"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-horloge-solaire",
+              "text": "L’horloge solaire",
+              "correct": true
+            },
+            {
+              "id": "choix-clepsydre",
+              "text": "La clepsydre",
+              "correct": false
+            },
+            {
+              "id": "choix-horloge-mecanique",
+              "text": "L’horloge mécanique",
+              "correct": false
+            }
+          ],
+          "explanation": "L’horloge solaire a besoin de la lumière du Soleil, qui fait l’ombre. La clepsydre (l’eau) et l’horloge mécanique (un poids ou un ressort) marchent aussi la nuit."
+        },
+        {
+          "id": "ex-complete-avec-bonne-unite",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec la bonne unité.",
+          "competencies": ["c3.his.temps.connaitre-mesure-du-temps"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Dix siècles forment un {}. Soixante minutes forment une {}.",
+          "bank": ["année", "heure", "millénaire", "semaine"],
+          "expected": ["millénaire", "heure"],
+          "explanation": "10 × 100 ans = 1 000 ans : c’est un millénaire. Une heure dure 60 minutes."
+        },
+        {
+          "id": "ex-instrument-mesure-temps-avec-eau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel instrument mesure le temps avec de l’eau qui coule ?",
+          "competencies": ["c3.his.temps.connaitre-mesure-du-temps"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sablier",
+              "text": "Le sablier",
+              "correct": false
+            },
+            {
+              "id": "choix-cadran-solaire",
+              "text": "Le cadran solaire",
+              "correct": false
+            },
+            {
+              "id": "choix-horloge-quartz",
+              "text": "L’horloge à quartz",
+              "correct": false
+            },
+            {
+              "id": "choix-clepsydre",
+              "text": "La clepsydre",
+              "correct": true
+            }
+          ],
+          "explanation": "La clepsydre est une horloge à eau. Le sablier utilise du sable, le cadran solaire une ombre, l’horloge à quartz un cristal qui vibre."
+        },
+        {
+          "id": "ex-unite-temps-vient-directement-mouvement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle unité de temps vient directement d’un mouvement de la Terre ?",
+          "competencies": ["c3.his.temps.connaitre-mesure-du-temps"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-semaine",
+              "text": "La semaine",
+              "correct": false
+            },
+            {
+              "id": "choix-siecle",
+              "text": "Le siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-jour",
+              "text": "Le jour",
+              "correct": true
+            }
+          ],
+          "explanation": "La Terre tourne sur elle-même en un jour. La semaine de 7 jours et le siècle de 100 ans ont été choisis par les humains."
+        }
+      ]
+    },
+    {
+      "id": "trouver-siecle-annee",
+      "title": "Trouver le siècle d’une année",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-notre-calendrier-compte",
+          "type": "prose",
+          "text": "Notre calendrier compte les années à partir de la date choisie pour la **naissance de Jésus-Christ**. Avant, on écrit « av. J.-C. ». Après, on peut écrire « apr. J.-C. » ou rien du tout. Il n’y a **pas d’année zéro** : on passe de l’an 1 av. J.-C. à l’an 1."
+        },
+        {
+          "id": "texte-ier-siecle-va",
+          "type": "prose",
+          "text": "Le **Ier siècle** va de l’an 1 à l’an 100. Le IIe siècle va de 101 à 200. Les siècles s’écrivent en chiffres romains : **I** vaut 1, **V** vaut 5, **X** vaut 10."
+        },
+        {
+          "id": "etapes-trouver-siecle",
+          "type": "steps",
+          "title": "Trouver le siècle",
+          "steps": [
+            {
+              "text": "Regarde les deux derniers chiffres de l’année."
+            },
+            {
+              "text": "Si ce n’est pas 00, prends le nombre de centaines et ajoute 1. En 1492 : 14 + 1 = 15, donc XVe siècle."
+            },
+            {
+              "text": "Si c’est 00, garde le nombre de centaines. En 1500 : 15, donc XVe siècle."
+            },
+            {
+              "text": "Pour une date avant J.-C., fais pareil et ajoute « av. J.-C. ». En 52 av. J.-C. : 0 + 1 = 1, donc Ier siècle av. J.-C."
+            }
+          ]
+        },
+        {
+          "id": "frise-quelques-siecles-autour",
+          "type": "timeline",
+          "title": "Quelques siècles autour de l’an 1",
+          "from": -300,
+          "to": 300,
+          "step": 100,
+          "periods": [
+            {
+              "name": "IIIe s. av. J.-C.",
+              "from": -300,
+              "to": -201,
+              "tone": 2
+            },
+            {
+              "name": "IIe s. av. J.-C.",
+              "from": -200,
+              "to": -101,
+              "tone": 3
+            },
+            {
+              "name": "Ier s. av. J.-C.",
+              "from": -100,
+              "to": -1,
+              "tone": 1
+            },
+            {
+              "name": "Ier s.",
+              "from": 1,
+              "to": 100,
+              "tone": 1
+            },
+            {
+              "name": "IIe s.",
+              "from": 101,
+              "to": 200,
+              "tone": 3
+            },
+            {
+              "name": "IIIe s.",
+              "from": 201,
+              "to": 300,
+              "tone": 2
+            }
+          ],
+          "caption": "Avant J.-C., les siècles se comptent à l’envers : le IIIe siècle vient avant le IIe."
+        },
+        {
+          "id": "piege-1789-n-pas-xviie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "1789 n’est pas au XVIIe siècle",
+          "text": "On lit « dix-sept cent » et on pense au XVIIe siècle. Mais le Ier siècle commence en l’an 1 : il faut ajouter 1. 1789 est au **XVIIIe siècle**."
+        },
+        {
+          "id": "astuce-ecrire-chiffres-romains",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Écrire en chiffres romains",
+          "text": "Un petit chiffre placé **avant** un plus grand se retire : IV = 5 − 1 = 4, IX = 10 − 1 = 9. Placé **après**, il s’ajoute : VI = 6, XI = 11."
+        },
+        {
+          "id": "ex-annee-1515-dans-siecle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’année 1515 est dans quel siècle ?",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-xive-siecle",
+              "text": "XIVe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-xve-siecle",
+              "text": "XVe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-xvie-siecle",
+              "text": "XVIe siècle",
+              "correct": true
+            }
+          ],
+          "explanation": "15 + 1 = 16 : 1515 est au XVIe siècle. Le XVe siècle va de 1401 à 1500."
+        },
+        {
+          "id": "ex-comment-ecrit-on-9e-siecle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment écrit-on le 9e siècle en chiffres romains ?",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-xie-siecle",
+              "text": "XIe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-ixe-siecle",
+              "text": "IXe siècle",
+              "correct": true
+            },
+            {
+              "id": "choix-viiiie-siecle",
+              "text": "VIIIIe siècle",
+              "correct": false
+            }
+          ],
+          "explanation": "9 = 10 − 1, donc IX : le I est avant le X. XI vaut 10 + 1 = 11. On n’écrit pas quatre I de suite."
+        },
+        {
+          "id": "ex-dans-siecle-se-trouve-annee",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Dans quel siècle se trouve l’année 800 ? Écris le nombre en chiffres romains.",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "VIII",
+            "VIIIe",
+            "VIIIème",
+            "VIIIeme",
+            "VIIIe siècle",
+            "VIIIème siècle",
+            "VIIIeme siècle",
+            "le VIIIe siècle"
+          ],
+          "caseSensitive": false,
+          "explanation": "800 se termine par 00 : on garde 8. L’année 800 est la dernière du VIIIe siècle."
+        },
+        {
+          "id": "ex-siecle-vient-juste-avant-ive",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel siècle vient juste avant le IVe siècle av. J.-C. ?",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ve-siecle-av-j",
+              "text": "Le Ve siècle av. J.-C.",
+              "correct": true
+            },
+            {
+              "id": "choix-iiie-siecle-av-j",
+              "text": "Le IIIe siècle av. J.-C.",
+              "correct": false
+            },
+            {
+              "id": "choix-ive-siecle",
+              "text": "Le IVe siècle",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant J.-C., les nombres diminuent quand on avance dans le temps. Le Ve siècle av. J.-C. est donc avant le IVe. Le IIIe siècle av. J.-C. vient après."
+        }
+      ]
+    },
+    {
+      "id": "grandes-periodes-choix-historiens",
+      "title": "Les grandes périodes, un choix des historiens",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-pour-s-y",
+          "type": "prose",
+          "text": "Pour s’y retrouver, les historiens ont découpé le passé en grandes périodes. En France, on en compte cinq : la **Préhistoire**, l’**Antiquité**, le **Moyen Âge**, les **Temps modernes** et l’**époque contemporaine**. La nôtre est l’époque contemporaine."
+        },
+        {
+          "id": "frise-quatre-periodes-apres",
+          "type": "timeline",
+          "title": "Les quatre périodes après la naissance de l’écriture",
+          "from": -3500,
+          "to": 2000,
+          "step": 500,
+          "periods": [
+            {
+              "name": "Antiquité",
+              "from": -3300,
+              "to": 476,
+              "tone": 1
+            },
+            {
+              "name": "Moyen Âge",
+              "from": 476,
+              "to": 1492,
+              "tone": 2
+            },
+            {
+              "name": "Temps modernes",
+              "from": 1492,
+              "to": 1789,
+              "tone": 3
+            },
+            {
+              "name": "Époque contemporaine",
+              "from": 1789,
+              "to": 2000,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "Premiers signes d’écriture",
+              "year": -3300,
+              "about": true
+            },
+            {
+              "name": "Fin de l’Empire romain d’Occident",
+              "year": 476
+            },
+            {
+              "name": "Voyage de Christophe Colomb",
+              "year": 1492
+            },
+            {
+              "name": "Révolution française",
+              "year": 1789
+            }
+          ],
+          "caption": "La Préhistoire est trop longue pour cette frise : elle dure plus de 2 millions d’années."
+        },
+        {
+          "id": "texte-regarde-dates-coupure",
+          "type": "prose",
+          "text": "Regarde les dates de coupure. Elles sont pratiques, mais personne ne s’est réveillé un matin en disant « le Moyen Âge est fini ». Ce découpage est une **convention** : un accord entre des gens, que l’on peut discuter."
+        },
+        {
+          "id": "tableau-historiens-hesitent-entre",
+          "type": "table",
+          "headers": ["Fin…", "Une date possible", "Une autre date possible"],
+          "rows": [
+            [
+              "de l’Antiquité",
+              "395 : l’Empire romain est partagé en deux",
+              "476 : le dernier empereur romain d’Occident perd le pouvoir"
+            ],
+            [
+              "du Moyen Âge",
+              "1453 : Constantinople est prise par les Ottomans",
+              "1492 : Christophe Colomb arrive en Amérique"
+            ],
+            [
+              "des Temps modernes",
+              "1789 : début de la Révolution française",
+              "1815 : fin du règne de Napoléon Ier"
+            ]
+          ],
+          "caption": "Les historiens hésitent entre plusieurs dates"
+        },
+        {
+          "id": "def-convention",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Une convention",
+          "text": "Une **convention** est une règle que des personnes décident ensemble, parce qu’elle est utile. Elle aurait pu être différente."
+        },
+        {
+          "id": "piege-prehistoire-n-pas-avant",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La Préhistoire n’est pas « avant l’histoire »",
+          "text": "Les humains de la Préhistoire ont une histoire, même sans textes. Et l’écriture n’apparait pas partout en même temps : une coupure valable au Proche-Orient ne l’est pas ailleurs."
+        },
+        {
+          "id": "ex-changement-marque-par-convention-debut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel changement marque, par convention, le début de l’Antiquité ?",
+          "competencies": ["c3.his.temps.situer-grandes-periodes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-naissance-ecriture",
+              "text": "La naissance de l’écriture",
+              "correct": true
+            },
+            {
+              "id": "choix-apparition-premiers-humains",
+              "text": "L’apparition des premiers humains",
+              "correct": false
+            },
+            {
+              "id": "choix-naissance-jesus-christ",
+              "text": "La naissance de Jésus-Christ",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Antiquité commence avec l’écriture, au IVe millénaire av. J.-C. Les premiers humains vivent pendant la Préhistoire. La naissance de Jésus-Christ sert à compter les années, pas à séparer deux périodes."
+        },
+        {
+          "id": "ex-pourquoi-certains-livres-font-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi certains livres font-ils finir le Moyen Âge en 1453 et d’autres en 1492 ?",
+          "competencies": ["c3.his.temps.comprendre-conventions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-dates-faute-calcul",
+              "text": "Une des deux dates est une faute de calcul.",
+              "correct": false
+            },
+            {
+              "id": "choix-historiens-ne-choisissent-pas",
+              "text": "Les historiens ne choisissent pas tous le même évènement.",
+              "correct": true
+            },
+            {
+              "id": "choix-moyen-age-fini-deux",
+              "text": "Le Moyen Âge a fini deux fois.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux évènements ont bien eu lieu. Le découpage est une convention : chacun retient l’évènement qui lui semble le plus important."
+        },
+        {
+          "id": "ex-complete-frise-periodes-dans-ordre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète la frise des périodes dans l’ordre du temps.",
+          "competencies": ["c3.his.temps.situer-grandes-periodes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Préhistoire → {} → {} → {} → époque contemporaine",
+          "bank": ["Antiquité", "Moyen Âge", "Renaissance", "Temps modernes"],
+          "expected": ["Antiquité", "Moyen Âge", "Temps modernes"],
+          "explanation": "L’Antiquité finit en 476, le Moyen Âge en 1492, les Temps modernes en 1789. La Renaissance est un moment des Temps modernes, pas une des cinq périodes."
+        },
+        {
+          "id": "ex-historien-etudie-pays-ou-ecriture",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un historien étudie un pays où l’écriture arrive très tard. Que peut-il penser de la date de 3300 av. J.-C. pour la fin de la Préhistoire ?",
+          "competencies": ["c3.his.temps.comprendre-conventions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-valable-partout-dans",
+              "text": "Elle est valable partout dans le monde.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ne-convient-pas",
+              "text": "Elle ne convient pas à ce pays.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-prouve-pays-n",
+              "text": "Elle prouve que ce pays n’a pas d’histoire.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette date vient du Proche-Orient. Ailleurs, l’écriture apparait à d’autres moments. Un peuple sans écriture a quand même une histoire, que l’archéologie peut étudier."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-associe-chaque-annee-son-siecle",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque année à son siècle.",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "1214 : {} siècle. 1900 : {} siècle. 2026 : {} siècle.",
+          "bank": ["XIIe", "XIIIe", "XIXe", "XXe", "XXIe"],
+          "expected": ["XIIIe", "XIXe", "XXIe"],
+          "explanation": "1214 : 12 + 1 = 13. 1900 finit par 00 : on garde 19. 2026 : 20 + 1 = 21."
+        },
+        {
+          "id": "ex-charlemagne-meurt-814-pendant-periode",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Charlemagne meurt en 814. Pendant quelle période vit-il ?",
+          "competencies": ["c3.his.temps.situer-grandes-periodes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moyen-age",
+              "text": "Le Moyen Âge",
+              "correct": true
+            },
+            {
+              "id": "choix-antiquite",
+              "text": "L’Antiquité",
+              "correct": false
+            },
+            {
+              "id": "choix-temps-modernes",
+              "text": "Les Temps modernes",
+              "correct": false
+            }
+          ],
+          "explanation": "814 est entre 476 et 1492 : c’est le Moyen Âge. L’Antiquité est déjà finie et les Temps modernes n’ont pas commencé."
+        },
+        {
+          "id": "ex-louis-xiv-regne-1643-1715",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Louis XIV règne de 1643 à 1715. Pendant quelle période vit-il ?",
+          "competencies": ["c3.his.temps.situer-grandes-periodes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moyen-age",
+              "text": "Le Moyen Âge",
+              "correct": false
+            },
+            {
+              "id": "choix-epoque-contemporaine",
+              "text": "L’époque contemporaine",
+              "correct": false
+            },
+            {
+              "id": "choix-temps-modernes",
+              "text": "Les Temps modernes",
+              "correct": true
+            }
+          ],
+          "explanation": "1643 et 1715 sont entre 1492 et 1789 : ce sont les Temps modernes. Le Moyen Âge finit vers 1492, et l’époque contemporaine commence en 1789."
+        },
+        {
+          "id": "ex-yanis-dit-temps-modernes-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Yanis dit : « Les Temps modernes, c’est maintenant. » Que lui réponds-tu ?",
+          "competencies": ["c3.his.temps.situer-grandes-periodes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-moderne-veut-dire",
+              "text": "Oui, moderne veut dire actuel.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-nous-vivons-renaissance",
+              "text": "Non, nous vivons à la Renaissance.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-nous-vivons-epoque",
+              "text": "Non, nous vivons à l’époque contemporaine.",
+              "correct": true
+            }
+          ],
+          "explanation": "En histoire, les Temps modernes finissent vers 1789. Depuis, c’est l’époque contemporaine. La Renaissance se place au début des Temps modernes."
+        },
+        {
+          "id": "ex-dans-cette-liste-convention-coche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui, dans cette liste, est une convention ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.his.temps.comprendre-conventions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-couper-temps-siecles-100",
+              "text": "Couper le temps en siècles de 100 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-terre-met-an-faire",
+              "text": "La Terre met un an à faire le tour du Soleil",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-commencer-moyen-age",
+              "text": "Faire commencer le Moyen Âge en 476",
+              "correct": true
+            }
+          ],
+          "explanation": "Les humains ont choisi le siècle et la date de 476. Ils n’ont pas choisi le temps que met la Terre pour tourner autour du Soleil : c’est la nature."
+        },
+        {
+          "id": "ex-rome-fondee-selon-legende-753",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Rome est fondée, selon la légende, en 753 av. J.-C. Dans quel siècle av. J.-C. ? Écris le nombre en chiffres romains.",
+          "competencies": ["c3.his.temps.ecrire-siecles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "VIII",
+            "VIIIe",
+            "VIIIème",
+            "VIIIeme",
+            "VIIIe siècle",
+            "VIIIème siècle",
+            "VIIIeme siècle",
+            "le VIIIe siècle",
+            "VIIIe siècle av. J.-C.",
+            "VIIIe siècle avant J.-C."
+          ],
+          "caseSensitive": false,
+          "explanation": "7 + 1 = 8 : c’est le VIIIe siècle av. J.-C. La méthode est la même avant et après J.-C."
+        }
+      ]
+    }
+  ]
+}
