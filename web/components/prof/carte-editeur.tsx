@@ -230,7 +230,10 @@ export function CarteEditeur({ bloc, onModifier, onFocusBloc }: EditeurProps) {
             </legend>
             {traces(cle).map((t, i) => (
               <div key={i} className="flex flex-wrap items-end gap-2">
-                <Champ label={`Nom ${cle === 'areas' ? 'de la zone' : 'du trajet'} ${i + 1}`}>
+                <Champ
+                  label={`Nom ${cle === 'areas' ? 'de la zone' : 'du trajet'} ${i + 1}`}
+                  className="flex-1 basis-40"
+                >
                   <input
                     className={CHAMP}
                     value={t.name}

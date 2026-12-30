@@ -37,7 +37,7 @@ function Annee({
   const annee = typeof value === 'number' ? value : 1
   return (
     <div className="flex items-end gap-1">
-      <Champ label={label} className="w-20">
+      <Champ label={label} className="w-24 shrink-0">
         <input
           type="number"
           min={1}
@@ -50,15 +50,17 @@ function Annee({
           {...repere(champ)}
         />
       </Champ>
-      <select
-        aria-label={`${label} : avant ou après Jésus-Christ`}
-        className={`${CHAMP} w-auto`}
-        value={annee < 0 ? 'av' : 'ap'}
-        onChange={(e) => onChange(e.target.value === 'av' ? -Math.abs(annee) : Math.abs(annee))}
-      >
-        <option value="av">av. J.-C.</option>
-        <option value="ap">apr. J.-C.</option>
-      </select>
+      <span className="w-28 shrink-0">
+        <select
+          aria-label={`${label} : avant ou après Jésus-Christ`}
+          className={CHAMP}
+          value={annee < 0 ? 'av' : 'ap'}
+          onChange={(e) => onChange(e.target.value === 'av' ? -Math.abs(annee) : Math.abs(annee))}
+        >
+          <option value="av">av. J.-C.</option>
+          <option value="ap">apr. J.-C.</option>
+        </select>
+      </span>
     </div>
   )
 }
