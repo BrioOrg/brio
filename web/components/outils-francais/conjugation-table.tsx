@@ -10,7 +10,7 @@ import {
   type VerbForm,
 } from '@brio/content'
 
-import { typo } from './tool-parts'
+import { typo } from '@/components/outils/tool-parts'
 import { FormText } from './verb-form'
 
 export const PERSON_LABELS = ['je', 'tu', 'il', 'nous', 'vous', 'ils'] as const

@@ -3,7 +3,7 @@
 import { useId } from 'react'
 
 /**
- * Parts shared by the two French tools (ADR 0066). Each tool has two presentations: the playful Bip
+ * Parts shared by the tools of French (ADR 0066) and history-geography (ADR 0069). Each tool has two presentations: the playful Bip
  * cards of the Bibliothèque, and one sober panel in a course, where nothing moves.
  */
 export type Presentation = 'explorer' | 'course'

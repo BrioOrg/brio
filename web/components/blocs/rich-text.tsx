@@ -1,6 +1,7 @@
 import { parseRichText, type RichTextToken } from '@brio/content'
 
 import { renderKatex } from '@/lib/katex'
+import { unbroken } from '@/lib/unbroken'
 
 export function RichTextRenderer({ text }: { text: string }) {
   const tokens = parseRichText(text)
@@ -16,9 +17,9 @@ export function RichTextRenderer({ text }: { text: string }) {
 export function RichTextSpan({ token }: { token: RichTextToken }) {
   switch (token.kind) {
     case 'text':
-      return <>{token.value}</>
+      return <>{unbroken(token.value)}</>
     case 'bold':
-      return <strong className="font-bold text-ink">{token.value}</strong>
+      return <strong className="font-bold text-ink">{unbroken(token.value)}</strong>
     case 'italic':
       return <em>{token.value}</em>
     case 'highlight':

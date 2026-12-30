@@ -13,7 +13,7 @@ import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 import { SelectInput } from '@/components/ui/select-input'
 
-import { typo } from './tool-parts'
+import { typo } from '@/components/outils/tool-parts'
 
 type Names = Readonly<Record<number, WorkshopRole | undefined>>
 

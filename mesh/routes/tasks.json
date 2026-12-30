@@ -49,6 +49,8 @@
     { "id": "eleve-simulateur-probabilites", "label": "Ouvrir le simulateur de probabilités", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/probabilites", "budget": 2, "cible": 2 },
     { "id": "eleve-atelier-phrases", "label": "Ouvrir l'atelier de phrases", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/phrases", "budget": 2, "cible": 2 },
     { "id": "eleve-machine-a-conjuguer", "label": "Ouvrir la machine à conjuguer", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/conjugaison", "budget": 2, "cible": 2 },
+    { "id": "eleve-planisphere", "label": "Ouvrir le planisphère", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/planisphere", "budget": 2, "cible": 2 },
+    { "id": "eleve-frise", "label": "Ouvrir la frise du temps", "persona": "eleve", "chaude": false, "via": ["/explorer"], "arrivee": "/explorer/frise", "budget": 2, "cible": 2 },
     { "id": "eleve-rejoindre-classe", "label": "Rejoindre une classe avec un code", "persona": "eleve", "chaude": false, "arrivee": "/rejoindre", "budget": 2, "cible": 2 },
     { "id": "prof-creer-devoir", "label": "Créer un devoir", "persona": "enseignant", "chaude": true, "arrivee": "/prof/devoirs/nouveau", "budget": 2, "cible": 2 },
     { "id": "prof-suivre-devoir", "label": "Suivre et corriger un devoir", "persona": "enseignant", "chaude": true, "via": ["/prof/devoirs"], "arrivee": "/prof/devoirs/[id]", "budget": 2, "cible": 2 },

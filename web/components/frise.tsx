@@ -9,6 +9,7 @@ import {
 } from '@brio/content'
 
 import { RichTextRenderer } from '@/components/blocs/rich-text'
+import { unbroken } from '@/lib/unbroken'
 
 const PERIOD: Record<Tone, string> = {
   1: 'bg-tone-1-soft border-tone-1',
@@ -122,7 +123,7 @@ export function Frise({ id, spec }: { id?: string; spec: TimelineSpec }) {
                 <strong className="font-bold">{p.name}</strong>
                 <span className="text-ink-muted">
                   {' '}
-                  ({formatYear(p.from)} à {formatYear(p.to)})
+                  ({unbroken(formatYear(p.from))} à {unbroken(formatYear(p.to))})
                 </span>
               </span>
             </li>
@@ -137,7 +138,7 @@ export function Frise({ id, spec }: { id?: string; spec: TimelineSpec }) {
                 {e.mark}
               </span>
               <span className="pt-0.5">
-                <strong className="font-bold">{eventDate(e)}</strong> : {e.name}
+                <strong className="font-bold">{unbroken(eventDate(e))}</strong> : {e.name}
               </span>
             </li>
           ))}

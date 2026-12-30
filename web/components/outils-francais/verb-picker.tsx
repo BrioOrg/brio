@@ -6,7 +6,7 @@ import { findVerb, foldVerb, suggestVerbs, type Verb } from '@brio/content'
 import { Button } from '@/components/ui/button'
 import { TextInput } from '@/components/ui/text-input'
 
-import { PILL, PILL_OFF, PILL_ON } from './tool-parts'
+import { PILL, PILL_OFF, PILL_ON } from '@/components/outils/tool-parts'
 
 const COMMON = ['être', 'avoir', 'aller', 'faire', 'venir', 'prendre', 'finir', 'manger']
 

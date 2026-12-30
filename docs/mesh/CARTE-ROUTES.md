@@ -27,6 +27,8 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | Ouvrir le simulateur de probabilités | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/probabilites` |
 | Ouvrir l'atelier de phrases | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/phrases` |
 | Ouvrir la machine à conjuguer | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/conjugaison` |
+| Ouvrir le planisphère | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/planisphere` |
+| Ouvrir la frise du temps | eleve |  | 2 | 2 | 2 | `/` → `/explorer` → `/explorer/frise` |
 | Rejoindre une classe avec un code | eleve |  | 2 | 2 | 2 | `/` → `/ma-classe` → `/rejoindre` |
 | Créer un devoir | enseignant | 🔥 | 1 | 2 | 2 | `/prof` → `/prof/devoirs/nouveau` |
 | Suivre et corriger un devoir | enseignant | 🔥 | 2 | 2 | 2 | `/prof` → `/prof/devoirs` → `/prof/devoirs/[id]` |
@@ -66,7 +68,9 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 2 | `/entrainement/[niveau]/[matiere]` |
 | 2 | `/entrainement/[niveau]/[matiere]/[slug]` |
 | 2 | `/explorer/conjugaison` |
+| 2 | `/explorer/frise` |
 | 2 | `/explorer/phrases` |
+| 2 | `/explorer/planisphere` |
 | 2 | `/explorer/probabilites` |
 | 2 | `/ma-classe/cours` |
 | 2 | `/ma-classe/exercices` |
@@ -98,7 +102,9 @@ Un **clic** = un lien suivi ; une page qui ne fait que rediriger coûte 0. `Clic
 | 1 | `/admin/communaute` |
 | 1 | `/explorer/calculatrice` |
 | 1 | `/explorer/conjugaison` |
+| 1 | `/explorer/frise` |
 | 1 | `/explorer/phrases` |
+| 1 | `/explorer/planisphere` |
 | 1 | `/explorer/probabilites` |
 
 ## Profondeur de chaque route — entrée « visiteur » (`/commencer`)

@@ -480,7 +480,7 @@ export { MAP_BASE_IDS, MAP_BASES } from './carte/bases'
 export type { MapArea, MapIssue, MapPlace, MapRoute, MapSide, MapSpec } from './carte/map'
 export { checkMap, MAP_WIDTH, mapFrame, mapPosition, markOf } from './carte/map'
 export type { Point, Projection, ProjectionId } from './carte/projections'
-export { densify, PARALLELS, PROJECTION_IDS, PROJECTIONS } from './carte/projections'
+export { clipLatitudes, densify, PARALLELS, PROJECTION_IDS, PROJECTIONS } from './carte/projections'
 export type { WorldRegion } from './carte/world'
 export {
   compareAreas,
@@ -504,3 +504,7 @@ export {
   toRoman,
   yearsBetween,
 } from './frise/dates'
+export type { CenturyQuestion } from './frise/challenge'
+export { centuryChoice, centuryQuestion, centuryRule, gapRule } from './frise/challenge'
+export type { Landmark, LandmarkQuestion } from './carte/quiz'
+export { LANDMARKS, landmarkQuestion } from './carte/quiz'
