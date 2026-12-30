@@ -7,6 +7,8 @@ import {
   type FigureSpec,
   type ChartSpec,
   type CalculSpec,
+  type MapSpec,
+  type TimelineSpec,
   type ExtractLink,
   type ExtractSpec,
   type PictureLink,
@@ -30,6 +32,8 @@ import { FigureParametree } from '@/components/figure-parametree'
 import { CitationChip } from '@/components/ui/chat/citation-chip'
 import { Icon } from '@/components/ui/icon'
 import { Extrait } from '@/components/extrait'
+import { Carte } from '@/components/carte'
+import { Frise } from '@/components/frise'
 import { PhraseAnalysee } from '@/components/phrase-analysee'
 import { ImageLegendee, ImageLiee } from '@/components/image-legendee'
 import { TexteLie } from '@/components/texte-lie'
@@ -129,6 +133,12 @@ export function BlockRenderer({
 
     case 'sentence':
       return <PhraseAnalysee id={block.id} spec={block as unknown as SentenceSpec} />
+
+    case 'map':
+      return <Carte id={block.id} spec={block as unknown as MapSpec} />
+
+    case 'timeline':
+      return <Frise id={block.id} spec={block as unknown as TimelineSpec} />
 
     case 'chart':
       return (
