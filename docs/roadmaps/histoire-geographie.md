@@ -76,9 +76,10 @@ Year plan: [`content/chapitres/6e/histoire-geographie/README.md`](../../content/
 
 **Lot 4, state of the opening check**:
 
-- [x] Every exercise solved blind by agents that did not see the answers: the 323 graded ones all matched.
-      The review that followed led to more than 100 corrections of facts, dates and wording; the 30 reworded
-      exercises were solved blind a second time.
+- [x] Exercises solved blind by agents that did not see the answers: all 309 graded ones of the first
+      draft matched. The review led to many corrections of facts, dates and wording; the 30 exercises it
+      changed were solved blind again and matched. Two questions rewritten after that (the Congo basin,
+      the wine amphorae) were only checked by their author.
 - [x] Quoted texts compared word for word with the Wikisource edition named under each of them.
 - [x] Every map, timeline and picture looked at on a phone screen, next to its text alternative.
 - [x] Accessibility scan (axe) of the 22 chapters and the two tools, light and dark: nothing found. No
