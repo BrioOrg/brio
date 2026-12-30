@@ -33,7 +33,7 @@
         "code": {
           "description": "Immutable hierarchical identifier: c{cycle}.{domaine}.{theme}.{capacite} (ADR 0009). Engraved in chapters and submissions — never renamed, never reused.",
           "type": "string",
-          "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra|his|gph)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
           "maxLength": 128
         },
         "intitule": {
@@ -54,7 +54,7 @@
           "items": { "type": "string", "enum": ["6e", "5e", "4e", "3e"] }
         },
         "domaine": {
-          "description": "Official programme domain (full slug; the code carries its abbreviation — num, geo, gm, ogd, algo for maths; lec, cul, ecr, voc, gra for French).",
+          "description": "Official programme domain (full slug; the code carries its abbreviation — num, geo, gm, ogd, algo for maths; lec, cul, ecr, voc, gra for French; his, gph for history-geography).",
           "type": "string",
           "enum": [
             "nombres-et-calculs",
@@ -66,7 +66,9 @@
             "culture-litteraire-et-artistique",
             "ecriture",
             "vocabulaire",
-            "grammaire-et-orthographe"
+            "grammaire-et-orthographe",
+            "histoire",
+            "geographie"
           ]
         },
         "referenceOfficielle": {
@@ -89,7 +91,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+            "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra|his|gph)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
           }
         }
       },

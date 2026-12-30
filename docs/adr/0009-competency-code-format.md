@@ -36,6 +36,7 @@ e.g. c4.geo.pythagore.calculer
   `algo` (algorithmique et programmation).
   French (#518): `lec` (lecture), `cul` (culture littéraire et artistique), `ecr`
   (écriture), `voc` (vocabulaire), `gra` (grammaire et orthographe).
+  History-geography (ADR 0067): `his` (histoire), `gph` (géographie).
 - **Segment 3 — theme**: an editorial grouping inside the domain
   (e.g. `pythagore`, `fractions`, `proportionnalite`).
 - **Segment 4 — capacite**: the observable capability, verb-first

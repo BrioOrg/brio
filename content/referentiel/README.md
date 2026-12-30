@@ -33,6 +33,16 @@ is Brio's choice, listed in `content/chapitres/3e/francais/README.md`.
 
 Skills Brio cannot practise or correct (speaking, reading aloud, reciting) get no code (ADR 0058).
 
+## Current state (histoire-geographie-college.json)
+
+| Set | `programme` |
+|---|---|
+| 6e (Arrêté du 22 avril 2026, BO n°22 du 28 mai 2026, annexe 4; in force in September 2027), 67 entries | `cycle3-2026` |
+
+39 history (`his`) and 28 geography (`gph`) entries. Where the programme offers a choice
+(Mesopotamia or Egypt, high mountains or coasts), both have codes. 5e to 3e wait for the new cycle 4
+programme (ADR 0067).
+
 ## Current state (mathematiques-college.json)
 
 | Set | Count | `programme` |
@@ -68,7 +78,8 @@ ADR 0009, « Staggered rollout ».
 
 1. Find the right cycle, domain and theme; reuse an existing theme if one fits.
 2. Follow the grammar `c{cycle}.{domaine}.{theme}.{capacite}` — domain
-   abbreviations: `num`, `geo`, `gm`, `ogd`, `algo` (ADR 0009). The `capacite`
+   abbreviations: `num`, `geo`, `gm`, `ogd`, `algo` in maths; `lec`, `cul`, `ecr`, `voc`, `gra` in French; `his`,
+   `gph` in history-geography (ADR 0009). The `capacite`
    segment starts with a verb (`calculer`, `reconnaitre`, …).
 3. Ground the entry: `intitule` phrased as an observable capability,
    `referenceOfficielle` citing the BOEN programme that justifies it. No entry

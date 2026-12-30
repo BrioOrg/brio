@@ -19,6 +19,8 @@ import {
   checkSolid,
   checkTones,
   checkWorkshop,
+  checkMap,
+  checkTimeline,
   checkFunctionPlot,
   type FigureSpec,
   formatNumber,
@@ -60,6 +62,8 @@ export type BlocType =
   | 'sentence'
   | 'conjugaison'
   | 'atelier-phrases'
+  | 'map'
+  | 'timeline'
   | 'reference'
   | 'figure'
   | 'chart'
@@ -161,6 +165,18 @@ export const BLOCS: {
     label: 'Machine à conjuguer',
     description: 'Un verbe démonté en radical, marque de temps et marque de personne',
     icone: '⚙',
+  },
+  {
+    type: 'map',
+    label: 'Carte',
+    description: 'Des lieux, des zones et des trajets sur un fond de carte',
+    icone: '⚑',
+  },
+  {
+    type: 'timeline',
+    label: 'Frise chronologique',
+    description: 'Des périodes et des dates placées à l’échelle',
+    icone: '⟷',
   },
   { type: 'formula', label: 'Formule', description: 'Une formule mathématique', icone: '∑' },
   { type: 'callout', label: 'Encadré', description: 'Définition, exemple, attention…', icone: '▣' },
@@ -311,22 +327,37 @@ const BLOCS_MATHS = new Set<BlocType>([
   'code',
 ])
 
-/** Le menu de contenu d'une matière. Rien n'est retiré : seul le français a un second groupe. */
+/** Les outils qui ne servent qu'au français. */
+const BLOCS_FRANCAIS = new Set<BlocType>(['sentence', 'atelier-phrases', 'conjugaison'])
+
+/** Les blocs rangés sous « Autres blocs ». Une carte ou un diagramme sert l'histoire-géographie. */
+const BLOCS_SECONDAIRES: Record<string, (type: BlocType) => boolean> = {
+  francais: (type) => BLOCS_MATHS.has(type),
+  'histoire-geographie': (type) =>
+    type !== 'chart' && (BLOCS_MATHS.has(type) || BLOCS_FRANCAIS.has(type)),
+}
+
+/** Le menu de contenu d'une matière. Rien n'est retiré : le reste passe dans un second groupe. */
 export function blocsDeMatiere(matiere?: string) {
   const contenu = BLOCS.filter((b) => b.type !== 'exercise')
-  if (matiere !== 'francais') return { contenu, autres: [] }
+  const secondaire = matiere && BLOCS_SECONDAIRES[matiere]
+  if (!secondaire) return { contenu, autres: [] }
   return {
-    contenu: contenu.filter((b) => !BLOCS_MATHS.has(b.type)),
-    autres: contenu.filter((b) => BLOCS_MATHS.has(b.type)),
+    contenu: contenu.filter((b) => !secondaire(b.type)),
+    autres: contenu.filter((b) => secondaire(b.type)),
   }
 }
 
-const DOMAINES_FRANCAIS = new Set(['lec', 'cul', 'ecr', 'voc', 'gra'])
+const DOMAINES: Record<string, readonly string[]> = {
+  mathematiques: ['num', 'geo', 'gm', 'ogd', 'algo'],
+  francais: ['lec', 'cul', 'ecr', 'voc', 'gra'],
+  'histoire-geographie': ['his', 'gph'],
+}
 
 /** Le code appartient-il au référentiel de la matière ? Matière inconnue ou sans référentiel : oui. */
 export function competenceDeMatiere(code: string | undefined, matiere?: string): boolean {
-  if (matiere !== 'francais' && matiere !== 'mathematiques') return true
-  return DOMAINES_FRANCAIS.has(code?.split('.')[1] ?? '') === (matiere === 'francais')
+  const domaines = matiere && DOMAINES[matiere]
+  return !domaines || domaines.includes(code?.split('.')[1] ?? '')
 }
 
 export const BLOC_LABELS: Record<BlocType, string> = {
@@ -343,6 +374,8 @@ export const BLOC_LABELS: Record<BlocType, string> = {
   sentence: 'Phrase analysée',
   conjugaison: 'Machine à conjuguer',
   'atelier-phrases': 'Atelier de phrases',
+  map: 'Carte',
+  timeline: 'Frise chronologique',
   table: 'Tableau',
   reference: 'Référence',
   figure: 'Figure',
@@ -459,6 +492,10 @@ export function nouveauBloc(
       return { id: genId(), type, verb: '', tense: 'imparfait' }
     case 'atelier-phrases':
       return { id: genId(), type, sentence: '' }
+    case 'map':
+      return { id: genId(), type, base: 'monde', alt: '', places: [] }
+    case 'timeline':
+      return { id: genId(), type, title: '', from: -3500, to: 2000, step: 500, events: [] }
     case 'reference':
       // Externe par défaut (le cas le plus courant : renvoyer vers une ressource en ligne).
       // Passer en « interne » ajoute la cible level/subject/slug, validée à la publication.
@@ -705,6 +742,8 @@ export function blocServi(bloc: Bloc): Bloc {
       return b
     case 'extract':
     case 'sentence':
+    case 'map':
+    case 'timeline':
       for (const champ of Object.keys(b)) if (b[champ] === undefined) delete b[champ]
       return b
     case 'exercise':
@@ -1008,6 +1047,15 @@ function problemesDuBlocServi(b: Bloc): ProblemeBrut[] {
     case 'atelier-phrases':
       for (const i of checkWorkshop(b)) {
         p.push({ code: 'WORKSHOP_INVALID', champ: i.path, message: i.message })
+      }
+      break
+    case 'map':
+      for (const i of checkMap(b))
+        p.push({ code: 'MAP_INVALID', champ: i.path, message: i.message })
+      break
+    case 'timeline':
+      for (const i of checkTimeline(b)) {
+        p.push({ code: 'TIMELINE_INVALID', champ: i.path, message: i.message })
       }
       break
     case 'tree':

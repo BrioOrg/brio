@@ -26,7 +26,7 @@
       "$ref": "#/$defs/plainText"
     },
     "strand": {
-      "description": "French heading the chapter is listed under in the catalogue, shown as written, e.g. 'Lire', 'Langue', 'Écrire' (ADR 0064). Absent when the subject is a single list.",
+      "description": "French heading the chapter is listed under in the catalogue, shown as written, e.g. 'Lire', 'Langue', 'Histoire' (ADR 0064). Absent when the subject is a single list.",
       "$ref": "#/$defs/plainText",
       "maxLength": 40
     },
@@ -82,7 +82,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "pattern": "^c[34]\\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra|his|gph)\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
         "maxLength": 128
       },
       "uniqueItems": true
@@ -139,6 +139,8 @@
         { "$ref": "#/$defs/sentenceBlock" },
         { "$ref": "#/$defs/conjugationBlock" },
         { "$ref": "#/$defs/workshopBlock" },
+        { "$ref": "#/$defs/mapBlock" },
+        { "$ref": "#/$defs/timelineBlock" },
         { "$ref": "#/$defs/unknownBlock" }
       ]
     },
@@ -1782,6 +1784,159 @@
       }
     },
 
+    "mapBlock": {
+      "description": "Places, areas and routes on a base map of the site, in longitudes and latitudes (ADR 0068). Rules beyond this schema: packages/content/src/carte/map.ts.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "base", "alt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nodeId" },
+        "type": { "const": "map" },
+        "base": {
+          "description": "A key of MAP_BASES (packages/content/src/carte/bases.ts), checked in CI and in the teacher editor.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "alt": {
+          "description": "What the map shows, for a student who does not see it. On a map a question asks to read, where each mark is, without the answer.",
+          "$ref": "#/$defs/plainText"
+        },
+        "caption": { "$ref": "#/$defs/richText" },
+        "parallels": {
+          "description": "Draws the equator, the tropics, the polar circles and the Greenwich meridian. World only.",
+          "type": "boolean"
+        },
+        "legend": {
+          "description": "false leaves out the names of the areas and routes: a question asks for them.",
+          "type": "boolean"
+        },
+        "places": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "at"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "at": { "$ref": "#/$defs/mapPoint" },
+              "side": { "enum": ["right", "left", "above", "below"] },
+              "kind": {
+                "description": "'text' writes the name alone: a sea, a river, a region.",
+                "enum": ["point", "text"]
+              }
+            }
+          }
+        },
+        "areas": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "ring", "tone"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "ring": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 60,
+                "items": { "$ref": "#/$defs/mapPoint" }
+              },
+              "tone": { "$ref": "#/$defs/figureTone" },
+              "mark": { "$ref": "#/$defs/mapMark" }
+            }
+          }
+        },
+        "routes": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "path", "tone"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "path": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 60,
+                "items": { "$ref": "#/$defs/mapPoint" }
+              },
+              "tone": { "$ref": "#/$defs/figureTone" },
+              "mark": { "$ref": "#/$defs/mapMark" }
+            }
+          }
+        }
+      }
+    },
+
+    "mapPoint": {
+      "description": "[longitude, latitude] in degrees, east and north positive.",
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": -180, "maximum": 180 }
+    },
+
+    "mapMark": {
+      "description": "Written on the map or the axis instead of the rank: 'A', 'B'… when a question names them.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2
+    },
+
+    "timelineBlock": {
+      "description": "Periods and events on an axis drawn to scale (ADR 0068). Years before Jesus Christ are negative and there is no year 0. Rules beyond this schema: packages/content/src/frise/timeline.ts.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "from", "to", "step"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nodeId" },
+        "type": { "const": "timeline" },
+        "title": { "$ref": "#/$defs/plainText" },
+        "from": { "$ref": "#/$defs/historicalYear" },
+        "to": { "$ref": "#/$defs/historicalYear" },
+        "step": { "description": "Years between two graduations.", "type": "integer", "minimum": 1 },
+        "caption": { "$ref": "#/$defs/richText" },
+        "periods": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "from", "to", "tone"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "from": { "$ref": "#/$defs/historicalYear" },
+              "to": { "$ref": "#/$defs/historicalYear" },
+              "tone": { "$ref": "#/$defs/figureTone" }
+            }
+          }
+        },
+        "events": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "year"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "year": { "$ref": "#/$defs/historicalYear" },
+              "about": {
+                "description": "true for a date only roughly known: « vers 3300 av. J.-C. ».",
+                "type": "boolean"
+              },
+              "mark": { "$ref": "#/$defs/mapMark" }
+            }
+          }
+        }
+      }
+    },
+
+    "historicalYear": { "type": "integer", "not": { "const": 0 } },
+
     "unknownBlock": {
       "description": "Forward-compatibility fallback. A block whose 'type' is none of the known ones still validates as long as it carries an id and a string type. This is what makes adding a new block/exercise type additive rather than a migration.",
       "type": "object",
@@ -1810,7 +1965,7 @@
               "calculatrice",
               "simulateur-probabilites",
               "conjugaison",
-              "atelier-phrases",
+              "atelier-phrases", "map", "timeline",
               "objectives",
               "list",
               "extract",

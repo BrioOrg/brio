@@ -25,7 +25,11 @@ export function styleMatiere(code?: string) {
   )
 }
 
-const CHARACTERS: Record<string, BipCharacter> = { mathematiques: 'calc', francais: 'plume' }
+const CHARACTERS: Record<string, BipCharacter> = {
+  mathematiques: 'calc',
+  francais: 'plume',
+  'histoire-geographie': 'globe',
+}
 
 /** The Bip character of a subject; the book stands for any subject without its own. */
 export function subjectCharacter(code?: string): BipCharacter {

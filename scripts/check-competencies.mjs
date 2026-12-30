@@ -16,7 +16,7 @@ import { join, relative } from "node:path";
 const repoRoot = new URL("..", import.meta.url).pathname;
 
 const CODE_PATTERN =
-  /^c[34]\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra)\.[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
+  /^c[34]\.(num|geo|gm|ogd|algo|lec|cul|ecr|voc|gra|his|gph)\.[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 // Per subject: a French file cannot declare a maths domain, nor the reverse.
 const DOMAINS_BY_SUBJECT = {
@@ -33,6 +33,11 @@ const DOMAINS_BY_SUBJECT = {
     ecr: "ecriture",
     voc: "vocabulaire",
     gra: "grammaire-et-orthographe",
+  },
+  // Not `geo`: it is already geometry.
+  "histoire-geographie": {
+    his: "histoire",
+    gph: "geographie",
   },
 };
 

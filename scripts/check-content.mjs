@@ -130,6 +130,8 @@ let checkPickWords
 let checkSentence
 let checkConjugation
 let checkWorkshop
+let checkMap
+let checkTimeline
 let checkTypedBlank
 let checkRewrite
 // packages/content imports its own modules without an extension, as the bundlers expect; Node's
@@ -169,6 +171,8 @@ try {
   ;({ checkSentence } = await import('../packages/content/src/sentence.ts'))
   ;({ checkConjugation } = await import('../packages/content/src/conjugaison/spec.ts'))
   ;({ checkWorkshop } = await import('../packages/content/src/atelier/spec.ts'))
+  ;({ checkMap } = await import('../packages/content/src/carte/map.ts'))
+  ;({ checkTimeline } = await import('../packages/content/src/frise/timeline.ts'))
   ;({ checkTypedBlank, checkRewrite } = await import('../packages/content/src/typed.ts'))
 } catch (e) {
   console.error(
@@ -1049,6 +1053,8 @@ function checkExtracts(doc, file) {
       if (block.type === 'sentence') issues.push(...checkSentence(block))
       if (block.type === 'conjugaison') issues.push(...checkConjugation(block))
       if (block.type === 'atelier-phrases') issues.push(...checkWorkshop(block))
+      if (block.type === 'map') issues.push(...checkMap(block))
+      if (block.type === 'timeline') issues.push(...checkTimeline(block))
       for (const issue of issues) fail(file, `${path}.${issue.path}`, issue.message)
     }
   }
@@ -1183,7 +1189,10 @@ function checkWrittenExerciseCatalogue(exercises, file) {
 
 // Headings the catalogue lists chapters under (ADR 0064). A chapter without one, or with a
 // misspelt one, would open a stray group in front of students.
-const STRANDS = new Map([['francais', ['Lire', 'Langue', 'Écrire']]])
+const STRANDS = new Map([
+  ['francais', ['Lire', 'Langue', 'Écrire']],
+  ['histoire-geographie', ['Histoire', 'Géographie']],
+])
 
 // The text around the blanks, and the passages a student picks from or rewrites, are shown as
 // written: bold there would reach the student as asterisks.

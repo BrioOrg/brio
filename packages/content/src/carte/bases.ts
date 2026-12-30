@@ -1,0 +1,54 @@
+// The base maps of the `map` block (ADR 0068). `frame` is [west, south, east, north] in degrees.
+// scripts/cartes/build.py reads this object as JSON to draw web/public/cartes/<id>.svg.
+// prettier-ignore
+export const MAP_BASES = {
+  "monde": {
+    "label": "Le monde",
+    "projection": "equal-earth",
+    "frame": [-180, -90, 180, 90]
+  },
+  "europe": {
+    "label": "L’Europe",
+    "projection": "plate",
+    "frame": [-11, 36, 31, 57],
+    "rivers": ["Seine", "Loire", "Rhône", "Rhine", "Danube"]
+  },
+  "mediterranee": {
+    "label": "La mer Méditerranée",
+    "projection": "plate",
+    "frame": [-10, 28, 42, 48],
+    "rivers": ["Nile"]
+  },
+  "grece": {
+    "label": "La Grèce et la mer Égée",
+    "projection": "plate",
+    "frame": [18.5, 34.5, 29.5, 42]
+  },
+  "egypte": {
+    "label": "L’Égypte et le Nil",
+    "projection": "plate",
+    "frame": [24, 21, 37, 32.5],
+    "rivers": ["Nile", "Damietta Branch", "Rosetta Branch"]
+  },
+  "proche-orient": {
+    "label": "Le Proche-Orient",
+    "projection": "plate",
+    "frame": [29, 28, 52, 40],
+    "rivers": ["Tigris", "Euphrates", "Shatt al-Arab"]
+  },
+  "grece-indus": {
+    "label": "De la Grèce à l’Indus",
+    "projection": "plate",
+    "frame": [14, 20, 78, 46],
+    "rivers": ["Nile", "Tigris", "Euphrates", "Indus"]
+  }
+} as const satisfies Record<string, MapBase>
+
+export type MapBase = {
+  label: string
+  projection: 'equal-earth' | 'plate'
+  frame: readonly [number, number, number, number]
+  rivers?: readonly string[]
+}
+export type MapBaseId = keyof typeof MAP_BASES
+export const MAP_BASE_IDS = Object.keys(MAP_BASES) as MapBaseId[]

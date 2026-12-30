@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "matiere": "histoire-geographie",
+  "competences": [
+    {
+      "code": "c3.his.temps.ecrire-siecles",
+      "intitule": "Écrire les siècles en chiffres romains et y placer une année",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Se repérer dans le temps",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.temps.connaitre-mesure-du-temps",
+      "intitule": "Connaitre les unités du découpage du temps et les instruments qui le mesurent",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Se repérer dans le temps",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.temps.situer-grandes-periodes",
+      "intitule": "Situer les grandes périodes historiques sur une frise chronologique",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Se repérer dans le temps",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.temps.comprendre-conventions",
+      "intitule": "Comprendre que le découpage du temps historique est une convention, sujette à débats",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Se repérer dans le temps",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.connaitre-premiers-humains",
+      "intitule": "Connaitre l'apparition des premiers humains en Afrique, Néandertal et Homo sapiens",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.situer-premieres-migrations",
+      "intitule": "Situer les premières migrations humaines dans le temps et dans l'espace",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.decrire-chasseurs-cueilleurs",
+      "intitule": "Décrire la vie des femmes et des hommes du Paléolithique, chasseurs-cueilleurs nomades",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.expliquer-invention-agriculture",
+      "intitule": "Expliquer comment l'invention de l'agriculture favorise les premiers villages et la croissance démographique",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.localiser-foyers-neolithiques",
+      "intitule": "Localiser et nommer les foyers primaires néolithiques et les courants de néolithisation de l'Europe",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.decrire-vie-neolithique",
+      "intitule": "Décrire quelques aspects de la vie quotidienne et quelques objets du Néolithique",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.prehistoire.reconnaitre-sanctuaires-necropoles",
+      "intitule": "Reconnaitre les premiers sanctuaires et les premières nécropoles",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.localiser-mesopotamie",
+      "intitule": "Localiser la Mésopotamie, le Croissant fertile, le Tigre, l'Euphrate et une cité-État",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.caracteriser-cite-etat",
+      "intitule": "Caractériser une cité-État de Mésopotamie et le rôle de son temple",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.expliquer-role-ecriture",
+      "intitule": "Expliquer le rôle de l'écriture",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.decrire-pouvoirs-roi",
+      "intitule": "Décrire les pouvoirs d'un roi à la tête d'un empire",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.localiser-egypte",
+      "intitule": "Localiser le Nil, Memphis, Thèbes, Abou Simbel et le royaume d'Égypte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.caracteriser-royaume-egypte",
+      "intitule": "Caractériser le royaume d'Égypte, unifié et organisé autour du Nil",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.decrire-pouvoirs-pharaon",
+      "intitule": "Décrire les pouvoirs d'un pharaon",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.expliquer-role-temples",
+      "intitule": "Expliquer le rôle des temples en Égypte",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.localiser-israel-juda",
+      "intitule": "Localiser les royaumes d'Israël et de Juda et situer leur histoire",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.expliquer-monotheisme",
+      "intitule": "Expliquer la naissance d'un monothéisme dans un monde polythéiste",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.orient.raconter-episode-biblique",
+      "intitule": "Raconter un épisode de la Bible significatif des croyances du judaïsme",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.localiser-monde-grec",
+      "intitule": "Localiser le monde grec, la mer Égée, Athènes, l'Attique et un sanctuaire panhellénique",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.caracteriser-cite-etat",
+      "intitule": "Caractériser une cité-État grecque et ses colonies",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.expliquer-culture-commune",
+      "intitule": "Expliquer ce qui unit les Grecs : langue, dieux, mythes, sanctuaires et jeux",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.identifier-droits-citoyen",
+      "intitule": "Identifier les droits et les devoirs du citoyen à Athènes",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.identifier-exclus-citoyennete",
+      "intitule": "Identifier la place des femmes, des métèques et des esclaves à Athènes",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.identifier-lieux-democratie",
+      "intitule": "Identifier les lieux et les institutions de la démocratie athénienne",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.expliquer-puissance-athenes",
+      "intitule": "Expliquer la puissance d'Athènes et son impérialisme au Ve siècle av. J.-C.",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.expliquer-role-fete",
+      "intitule": "Expliquer le rôle civique et religieux d'une fête",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.raconter-conquetes-alexandre",
+      "intitule": "Raconter les conquêtes d'Alexandre le Grand",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.localiser-empire-alexandre",
+      "intitule": "Localiser les conquêtes et l'empire d'Alexandre le Grand",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.grece.expliquer-expansion-culture-grecque",
+      "intitule": "Expliquer l'expansion de la culture grecque et son mélange avec d'autres cultures",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.localiser-mondes-celtes",
+      "intitule": "Localiser les mondes celtes, leurs sites et deux peuples de la Gaule",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.decrire-societe-celte",
+      "intitule": "Décrire une société celte : peuples, oppidum, druides et dieux",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.decrire-techniques",
+      "intitule": "Décrire les techniques agricoles et artisanales des Celtes et ce que l'archéologie en montre",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.expliquer-echanges",
+      "intitule": "Expliquer les échanges entre les Celtes et les mondes méditerranéens",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.raconter-guerre-des-gaules",
+      "intitule": "Raconter la guerre des Gaules et la situer dans le temps",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.his.celtes.expliquer-integration-gaules",
+      "intitule": "Expliquer le long processus d'intégration des Gaules aux mondes méditerranéens",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, histoire, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.reperes.expliquer-projections",
+      "intitule": "Expliquer que représenter la Terre à plat la déforme, et comparer des projections",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Je me repère à la surface de la Terre",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.reperes.situer-paralleles-meridiens",
+      "intitule": "Situer les principaux parallèles et le méridien de Greenwich",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Je me repère à la surface de la Terre",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.reperes.situer-continents-oceans",
+      "intitule": "Situer les continents, les océans et la France sur un planisphère",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Je me repère à la surface de la Terre",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.localiser-foyers",
+      "intitule": "Localiser et nommer les principaux foyers de peuplement",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.expliquer-repartition",
+      "intitule": "Expliquer l'inégale répartition de la population sur la Terre",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.localiser-flux-migratoires",
+      "intitule": "Localiser et décrire les principaux flux migratoires dans le monde",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.definir-indicateurs",
+      "intitule": "Définir et utiliser les taux de natalité et de mortalité, les soldes naturel et migratoire et l'espérance de vie",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.expliquer-foyer-forte-natalite",
+      "intitule": "Expliquer la dynamique d'un foyer de peuplement à forte natalité",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.peuplement.expliquer-foyer-vieillissant",
+      "intitule": "Expliquer la dynamique d'un foyer de peuplement vieillissant",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 1",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.metropole.definir-metropole",
+      "intitule": "Définir une métropole et reconnaitre ses fonctions",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.metropole.decrire-paysage-urbain",
+      "intitule": "Décrire un paysage de métropole : quartier d'affaires, centre historique, habitat informel",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.metropole.comparer-pratiques",
+      "intitule": "Analyser la vie quotidienne dans une métropole et comparer deux métropoles",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.metropole.localiser-cinq-metropoles",
+      "intitule": "Localiser et nommer les cinq premières métropoles mondiales",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.metropole.expliquer-rayonnement",
+      "intitule": "Expliquer les fonctions qui font rayonner une métropole à l'échelle mondiale",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 2",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.definir-contrainte",
+      "intitule": "Définir une contrainte naturelle et en donner des exemples",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.localiser-espaces-contraints",
+      "intitule": "Localiser et nommer les grands déserts, forêts tropicales et montagnes",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.decrire-adaptations",
+      "intitule": "Décrire les adaptations d'une société à une contrainte naturelle de forte intensité",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.analyser-paysage-montagne",
+      "intitule": "Analyser le paysage d'une haute montagne habitée",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.expliquer-adaptations-montagne",
+      "intitule": "Expliquer les adaptations des sociétés dans les espaces de haute montagne",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.expliquer-submersion",
+      "intitule": "Expliquer pourquoi des littoraux sont menacés de submersion marine et les localiser",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.decrire-adaptations-littoral",
+      "intitule": "Décrire les adaptations des sociétés sur un littoral menacé",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.contraintes.distinguer-adaptation-attenuation",
+      "intitule": "Distinguer adaptation et atténuation face au dérèglement climatique",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 3",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.definir-risque",
+      "intitule": "Expliquer ce qu'est un risque à partir de l'aléa et de la vulnérabilité",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.localiser-aires-a-risques",
+      "intitule": "Localiser les principales aires soumises aux séismes et aux cyclones",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.distinguer-naturel-anthropique",
+      "intitule": "Distinguer un risque naturel d'un risque anthropique et nommer deux catastrophes",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.expliquer-inegale-vulnerabilite",
+      "intitule": "Expliquer l'inégale vulnérabilité des sociétés à l'échelle mondiale",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.decrire-prevention-gestion",
+      "intitule": "Décrire des dispositifs de prévention et de gestion d'un risque",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    },
+    {
+      "code": "c3.gph.risques.expliquer-role-climat",
+      "intitule": "Expliquer comment le dérèglement climatique aggrave des risques naturels",
+      "cycle": 3,
+      "niveaux": [
+        "6e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
+      "programme": "cycle3-2026"
+    }
+  ]
+}

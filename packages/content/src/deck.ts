@@ -30,10 +30,12 @@ const SUPPORT_TYPES = new Set([
   'code',
   'table',
   'image',
+  'map',
+  'timeline',
 ])
 const LEAD_CALLOUTS = new Set(['definition', 'example'])
-/** Supports a student looks at while answering (#277): a figure, an image, a chart, a tree, a solid. */
-const FIGURE_TYPES = new Set(['figure', 'image', 'chart', 'tree', 'solid'])
+/** Supports a student looks at while answering (#277): a figure, an image, a map, a timeline… */
+const FIGURE_TYPES = new Set(['figure', 'image', 'chart', 'tree', 'solid', 'map', 'timeline'])
 
 function roleOf(block: DeckBlock): Role {
   if (block.type === 'exercise') return 'exercise'
