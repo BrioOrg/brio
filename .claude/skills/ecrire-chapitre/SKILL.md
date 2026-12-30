@@ -1,10 +1,10 @@
 ---
 name: ecrire-chapitre
 description: >-
-  Écrit ou réécrit un chapitre de mathématiques ou de français de collège pour Brio (cours, figures,
+  Écrit ou réécrit un chapitre de mathématiques, de français ou d'histoire-géographie de collège pour Brio (cours, figures,
   exercices corrigés automatiquement), du choix des compétences à la vérification à l'aveugle.
   Use when the user asks to write, complete or fix a chapter ("écris le chapitre sur les
-  fonctions", "le prochain chapitre de 3e", "continue le programme de maths", "le prochain chapitre de français"), asks what is
+  fonctions", "le prochain chapitre de 3e", "continue le programme de maths", "le prochain chapitre de français", "un chapitre d'histoire"), asks what is
   missing from the collège programme, or wants to add a school level (4e).
 ---
 
@@ -14,9 +14,11 @@ description: >-
 /ecrire-chapitre 3e trigonometrie     un chapitre précis
 /ecrire-chapitre 3e                   le prochain chapitre 🔲 du plan
 /ecrire-chapitre 6e francais          le prochain chapitre de français
+/ecrire-chapitre 5e histoire-geographie   le prochain chapitre d'histoire-géographie
 ```
 
-Écrit pour les maths. En français, lire aussi « Le français », en bas : il remplace ce qui diffère.
+Écrit pour les maths. En français, lire aussi « Le français », en bas ; en histoire-géographie, « L’histoire-géographie ». Ces sections
+remplacent ce qui diffère.
 
 **Un chapitre à la fois, une PR par chapitre** (trois au plus si l'utilisateur demande un lot).
 Les réponses et les définitions sont lues par des élèves mineurs : une erreur coute plus cher
@@ -153,3 +155,23 @@ Même méthode, avec ces différences. Les règles d’écriture sont dans `cont
 - **Rendre** : dans la PR, le tableau des réponses avec leur justification, et la source de chaque
   texte. Le chapitre reste en `draft` : un seul chapitre publié ouvre le français à tout le niveau
   (ADR 0058). La relecture par un professeur de français précède la publication.
+
+## L’histoire-géographie
+
+Même méthode, avec ces différences. Les règles d’écriture sont dans `content/AUTHORING.md`, « Écrire un
+chapitre d’histoire-géographie », « Cartes », « Frises chronologiques », « Images à étudier ».
+
+- **Situer** : `node scripts/content-coverage.mjs <niveau> --matiere histoire-geographie`, le README de
+  `content/chapitres/<niveau>/histoire-geographie/`, le référentiel
+  `content/referentiel/histoire-geographie-college.json`. Voisins à lire en entier : `les-mondes-celtes`
+  (Histoire), `des-littoraux-menaces` (Géographie).
+- **Concevoir** : choisir d’abord les documents (carte, frise, image, texte), puis les questions qu’ils
+  permettent. Images et textes : licence vérifiée sur la page de l’original, jamais de mémoire.
+- **Vérifier** : résolution à l’aveugle avec
+  `node scripts/content-coverage.mjs --aveugle <slug> --matiere histoire-geographie`. À la relecture,
+  chercher les affirmations absolues, les dates sans « vers » et les distracteurs vrais à une autre époque.
+  Comparer chaque coordonnée au lieu, et chaque chiffre à sa source.
+- **Regarder** chaque carte et chaque image à 390 px, en grand, avec son `alt` sous les yeux.
+- **Rendre** : dans la PR, les sources des chiffres, des textes et des images. La relecture par un
+  professeur d’histoire-géographie précède l’ouverture à de vrais élèves.
+- 5e, 4e et 3e attendent le nouveau programme du cycle 4 (ADR 0067).
