@@ -738,6 +738,743 @@
       "domaine": "geographie",
       "referenceOfficielle": "BO n°22 du 28 mai 2026, annexe 4, programme d'histoire-géographie du cycle 3, Sixième, géographie, Thème 4",
       "programme": "cycle3-2026"
+    },
+    {
+      "code": "c4.his.empires.situer-empire-byzantin",
+      "intitule": "Situer l’Empire byzantin et montrer qu’il prolonge l’Empire romain",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.empires.expliquer-pouvoir-basileus",
+      "intitule": "Expliquer les pouvoirs politiques et religieux du basileus",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.empires.comparer-chretientes",
+      "intitule": "Comparer les chrétientés d’Orient et d’Occident",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.empires.raconter-conquetes-charlemagne",
+      "intitule": "Raconter la formation de l’Empire carolingien et le couronnement de l’an 800",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.empires.expliquer-gouvernement-charlemagne",
+      "intitule": "Expliquer comment Charlemagne gouverne son empire avec les comtes et l’Église",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.empires.expliquer-partage-empire",
+      "intitule": "Expliquer le partage de l’Empire carolingien en 843",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.situer-naissance-islam",
+      "intitule": "Situer dans le temps et dans l’espace la naissance de l’islam",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.distinguer-tradition-histoire",
+      "intitule": "Distinguer ce que rapporte la tradition musulmane et ce que montrent les historiens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.connaitre-croyances-pratiques",
+      "intitule": "Connaitre les principales croyances et pratiques de l’islam",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.localiser-empires-dynasties",
+      "intitule": "Localiser les conquêtes et les capitales des califes, des premiers califes aux Abbassides",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.expliquer-pouvoir-calife",
+      "intitule": "Expliquer les fonctions du calife et le morcellement de son pouvoir",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.islam.decrire-ville-savoirs",
+      "intitule": "Décrire la ville, la société et les savoirs du monde musulman médiéval",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.contacts.identifier-formes-contacts",
+      "intitule": "Identifier les formes de contact en Méditerranée : guerre, commerce, diplomatie, culture",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.contacts.decrire-echanges-marchands",
+      "intitule": "Décrire les routes et les produits du commerce méditerranéen",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.contacts.expliquer-transmission-savoirs",
+      "intitule": "Expliquer la circulation des savoirs et des arts entre les trois ensembles",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.feodal.definir-seigneurie",
+      "intitule": "Définir la seigneurie et les droits du seigneur",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.feodal.decrire-vie-paysans",
+      "intitule": "Décrire la vie et le travail des paysannes et des paysans",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.feodal.expliquer-conquete-terres",
+      "intitule": "Expliquer la conquête des terres et ses effets sur l’environnement",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.feodal.expliquer-lien-vassal",
+      "intitule": "Expliquer les liens entre un seigneur et ses vassaux",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.eglise.expliquer-role-eglise",
+      "intitule": "Expliquer la place de l’Église dans la vie des femmes et des hommes du Moyen Âge",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.eglise.distinguer-clerges",
+      "intitule": "Distinguer le clergé séculier et le clergé régulier",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.eglise.comparer-roman-gothique",
+      "intitule": "Comparer une église romane et une église gothique",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.villes.expliquer-essor-urbain",
+      "intitule": "Expliquer l’essor des villes et du commerce à partir du XIIe siècle",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.villes.decrire-societe-urbaine",
+      "intitule": "Décrire la société et les métiers de la ville médiévale",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.villes.expliquer-gouvernement-ville",
+      "intitule": "Expliquer comment des villes obtiennent des libertés et se gouvernent",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.royaume.raconter-affirmation-capetiens",
+      "intitule": "Raconter l’agrandissement du domaine royal des Capétiens",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.royaume.expliquer-outils-gouvernement",
+      "intitule": "Expliquer comment le roi impose son autorité : sacre, justice, administration, impôt",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.royaume.raconter-guerre-cent-ans",
+      "intitule": "Raconter la guerre de Cent Ans et dire ce qu’elle change pour l’État",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monde.situer-deux-empires",
+      "intitule": "Situer les empires de Charles Quint et de Soliman",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monde.comparer-deux-souverains",
+      "intitule": "Comparer deux souverains et leur manière de gouverner",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monde.expliquer-rivalite-mediterranee",
+      "intitule": "Expliquer les rivalités et les échanges en Méditerranée au XVIe siècle",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decouvertes.expliquer-causes-voyages",
+      "intitule": "Expliquer pourquoi et comment les Européens partent sur les océans",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decouvertes.localiser-grands-voyages",
+      "intitule": "Localiser les grands voyages de découverte",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decouvertes.expliquer-consequences-ameriques",
+      "intitule": "Expliquer les conséquences de la conquête pour les peuples d’Amérique et d’Afrique",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.renaissance.definir-humanisme",
+      "intitule": "Définir l’humanisme et le rôle de l’imprimerie",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.renaissance.analyser-oeuvre",
+      "intitule": "Analyser une œuvre d’art de la Renaissance",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.renaissance.expliquer-nouveaux-savoirs",
+      "intitule": "Expliquer comment la science change la vision du corps et de l’univers",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.reformes.expliquer-critiques-luther",
+      "intitule": "Expliquer les critiques de Luther et la naissance du protestantisme",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.reformes.comparer-catholiques-protestants",
+      "intitule": "Comparer les croyances et les pratiques catholiques et protestantes",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.reformes.raconter-guerres-religion",
+      "intitule": "Raconter les guerres de Religion en France, de Wassy à l’édit de Nantes",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monarchie.decrire-prince-renaissance",
+      "intitule": "Décrire François Ier, prince de la Renaissance",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monarchie.expliquer-action-henri-iv",
+      "intitule": "Expliquer comment Henri IV rétablit la paix et l’autorité du roi",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monarchie.caracteriser-monarchie-absolue",
+      "intitule": "Caractériser la monarchie absolue de Louis XIV et ses limites",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.monarchie.analyser-mise-en-scene",
+      "intitule": "Analyser la mise en scène du pouvoir : portrait, château, cour",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.demographie.decrire-croissance-mondiale",
+      "intitule": "Décrire la croissance de la population mondiale et ses rythmes",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.demographie.expliquer-transition",
+      "intitule": "Expliquer la croissance par l’écart entre natalité et mortalité",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.demographie.comparer-vieillissement",
+      "intitule": "Comparer la question démographique dans plusieurs régions du monde",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.demographie.expliquer-cas-inde",
+      "intitule": "Expliquer les effets de la croissance démographique en Inde",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.demographie.expliquer-cas-africain",
+      "intitule": "Expliquer les effets de la croissance démographique dans un pays d’Afrique",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.richesse.lire-indicateurs",
+      "intitule": "Lire et comparer des indicateurs de richesse et de développement",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.richesse.localiser-inegalites",
+      "intitule": "Localiser la richesse et la pauvreté dans le monde",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.richesse.expliquer-inegalites-internes",
+      "intitule": "Montrer que les inégalités existent à toutes les échelles",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.localiser-eau",
+      "intitule": "Localiser les régions qui manquent d’eau et celles qui en ont beaucoup",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.expliquer-acces-eau",
+      "intitule": "Distinguer la présence de l’eau et l’accès à une eau potable",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.expliquer-usages-eau",
+      "intitule": "Expliquer les conflits d’usage de l’eau et les solutions",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.distinguer-energies",
+      "intitule": "Distinguer énergies fossiles, nucléaire et renouvelables",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.expliquer-dependance-fossiles",
+      "intitule": "Expliquer la dépendance aux énergies fossiles et ses effets",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ressources.expliquer-transition-energetique",
+      "intitule": "Expliquer la transition énergétique et ses limites",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.alimentation.situer-faim",
+      "intitule": "Situer la faim et la malnutrition et en donner les causes",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.alimentation.comparer-agricultures",
+      "intitule": "Comparer plusieurs manières de produire",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.alimentation.expliquer-production-durable",
+      "intitule": "Expliquer des solutions pour nourrir l’humanité de façon durable",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.climat.expliquer-changement",
+      "intitule": "Expliquer le changement climatique et sa cause principale",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.climat.decrire-effets-regionaux",
+      "intitule": "Décrire des effets différents selon les régions",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.climat.distinguer-actions",
+      "intitule": "Distinguer éviter, modérer et s’adapter à partir d’une étude de cas",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.risques.expliquer-risque-industriel",
+      "intitule": "Expliquer un risque industriel : aléa, enjeux, vulnérabilité",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.risques.expliquer-crise-sanitaire",
+      "intitule": "Expliquer la diffusion et la gestion d’une crise sanitaire",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.risques.decrire-prevention",
+      "intitule": "Décrire la prévention et l’adaptation, de l’État au citoyen",
+      "cycle": 4,
+      "niveaux": [
+        "5e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 5e, géographie, Thème 3",
+      "programme": "cycle4-2020"
     }
   ]
 }

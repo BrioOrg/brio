@@ -174,4 +174,5 @@ chapitre d’histoire-géographie », « Cartes », « Frises chronologiques »,
 - **Regarder** chaque carte et chaque image à 390 px, en grand, avec son `alt` sous les yeux.
 - **Rendre** : dans la PR, les sources des chiffres, des textes et des images. La relecture par un
   professeur d’histoire-géographie précède l’ouverture à de vrais élèves.
-- 5e, 4e et 3e attendent le nouveau programme du cycle 4 (ADR 0067).
+- La 5e suit le programme de 2020, en vigueur (ADR 0067, décision 5) ; la comparer au nouveau programme du
+  cycle 4 dès qu’il est publié. La 4e et la 3e ne sont pas commencées.

@@ -19,6 +19,10 @@ could ground 6e: the one of 2020, in force until summer 2027, and the one of the
 3. **Two headings** in the catalogue: « Histoire », « Géographie » (ADR 0064). They are required.
 4. **EMC stays apart**: it is its own subject in the database and has its own programme.
 5. **5e, 4e and 3e wait** for the new cycle 4 programme, whose draft was under consultation in 2026.
+   **Amended on 2026-12-31 (#592)**: 5e is written on the programme of 2020 (`cycle4-2020`), in force
+   today, as French 3e was. The new text was still unpublished on that date and nobody can say when
+   5e classes will follow it. Its draft changes geography most: once it is published, 5e is compared
+   with it, chapter by chapter. 4e and 3e are not started.
 6. **Facts are sourced.** A chapter names the edition of its texts, the author and licence of its
    pictures, and the producer and year of its figures. A date historians only know roughly says so.
    What is a belief or a story (myths, the Bible) is presented as what people believed or told.
@@ -37,7 +41,7 @@ could ground 6e: the one of 2020, in force until summer 2027, and the one of the
 
 ### Follow-ups
 - Review by a history-geography teacher before real students join.
-- 5e to 3e once the cycle 4 programme is published.
+- Compare 5e with the new cycle 4 programme once it is published, then write 4e and 3e.
 
 ## Alternatives considered
 
