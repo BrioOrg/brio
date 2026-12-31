@@ -126,4 +126,38 @@ describe('cours-modeles — l’histoire-géographie', () => {
     expect(debut('histoire')).toEqual(['objectives', 'timeline', 'map', 'exercise'])
     expect(debut('geographie')).toEqual(['objectives', 'map', 'exercise'])
   })
+
+  it.each([
+    [
+      'histoire',
+      [
+        ['Situer', 'lesson', ['objectives', 'timeline', 'map', 'multiple-choice']],
+        ['Étudier un document', 'lesson', ['extract', 'multiple-choice', 'callout']],
+        ['S’entraîner', 'exercises', ['fill-blank', 'writing']],
+      ],
+    ],
+    [
+      'geographie',
+      [
+        ['Situer', 'lesson', ['objectives', 'map', 'multiple-choice']],
+        ['Expliquer', 'lesson', ['prose', 'chart', 'callout', 'multiple-choice']],
+        ['S’entraîner', 'exercises', ['fill-blank', 'writing']],
+      ],
+    ],
+    [
+      'serie-histoire-geo',
+      [
+        [
+          '',
+          'exercises',
+          ['prose', 'multiple-choice', 'short-answer', 'numeric', 'fill-blank', 'paper'],
+        ],
+      ],
+    ],
+  ] as const)('« %s » pose ses parties et ses blocs dans l’ordre', (id, attendu) => {
+    const { sections } = contenuModele(id)!
+    expect(
+      sections.map((s) => [s.title, s.kind, s.blocks.map((b) => b.exerciseType ?? b.type)])
+    ).toEqual(attendu)
+  })
 })
