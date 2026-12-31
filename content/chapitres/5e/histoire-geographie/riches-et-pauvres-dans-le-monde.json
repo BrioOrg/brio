@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "id": "riches-et-pauvres-dans-le-monde",
+  "title": "Riches et pauvres dans le monde",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "lire des indicateurs de richesse et de développement",
+            "situer des pays riches, émergents et pauvres",
+            "expliquer pourquoi il y a des inégalités à l’intérieur d’un pays"
+          ]
+        },
+        {
+          "id": "texte-enfant-ne-norvege",
+          "type": "prose",
+          "text": "Un enfant né en Norvège peut espérer vivre environ **83 ans**. Un enfant né au Tchad, environ **55 ans**. Comment mesure-t-on de tels écarts ? Et y a-t-il des riches et des pauvres partout ?"
+        },
+        {
+          "id": "ex-moyenne-classe-12-sur-20",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une moyenne de classe est de 12 sur 20. Cela veut-il dire que chaque élève a 12 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-tout-monde-12",
+              "text": "Oui, tout le monde a 12.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-sauf-erreur-professeur",
+              "text": "Oui, sauf une erreur du professeur.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-certains-ont-plus",
+              "text": "Non, certains ont plus et d’autres moins.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une moyenne cache les écarts. C’est aussi vrai pour les revenus d’un pays."
+        },
+        {
+          "id": "ex-pays-emergent-pays",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un pays émergent est un pays…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dont-economie-grandit-vite",
+              "text": "dont l’économie grandit vite",
+              "correct": true
+            },
+            {
+              "id": "choix-entoure-par-mer",
+              "text": "entouré par la mer",
+              "correct": false
+            },
+            {
+              "id": "choix-ou-personne-n-pauvre",
+              "text": "où personne n’est pauvre",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Inde et le Brésil sont des pays émergents."
+        }
+      ]
+    },
+    {
+      "id": "mesurer-richesse",
+      "title": "Mesurer la richesse",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-pib",
+          "type": "callout",
+          "variant": "definition",
+          "title": "PIB",
+          "text": "Le **produit intérieur brut** (**PIB**) est la valeur de tout ce qu’un pays produit en un an. Divisé par le nombre d’habitants, c’est le **PIB par habitant**."
+        },
+        {
+          "id": "graphique-pib-par-habitant",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Le PIB par habitant en 2024",
+          "xLabel": "Pays",
+          "yLabel": "Milliers de dollars par habitant",
+          "yMax": 100,
+          "yStep": 20,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Milliers de dollars par habitant",
+              "data": [
+                {
+                  "label": "Niger",
+                  "value": 2
+                },
+                {
+                  "label": "Éthiopie",
+                  "value": 3
+                },
+                {
+                  "label": "Inde",
+                  "value": 9
+                },
+                {
+                  "label": "Brésil",
+                  "value": 20
+                },
+                {
+                  "label": "France",
+                  "value": 55
+                },
+                {
+                  "label": "Norvège",
+                  "value": 95
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en milliers de dollars. Niger 2, Éthiopie 3, Inde 9, Brésil 20, France 55, Norvège 95.",
+          "caption": "Source : Banque mondiale. Dollars corrigés des différences de prix, nombres arrondis."
+        },
+        {
+          "id": "texte-pib-ne-dit",
+          "type": "prose",
+          "text": "Le PIB ne dit rien de la santé, de l’école, ni du partage des richesses. L’ONU calcule donc un autre indicateur."
+        },
+        {
+          "id": "def-idh",
+          "type": "callout",
+          "variant": "definition",
+          "title": "IDH",
+          "text": "L’**indice de développement humain** (**IDH**) va de 0 à 1. Il réunit trois mesures : l’**espérance de vie**, la durée des **études** et le **revenu**. Plus il est proche de 1, meilleures sont les conditions de vie."
+        },
+        {
+          "id": "tableau-pays-compares-source",
+          "type": "table",
+          "headers": ["Pays (2023)", "IDH (environ)", "Espérance de vie"],
+          "rows": [
+            ["Norvège", "0,97", "83 ans"],
+            ["France", "0,92", "83 ans"],
+            ["Brésil", "0,79", "76 ans"],
+            ["Inde", "0,69", "72 ans"],
+            ["Éthiopie", "0,50", "67 ans"]
+          ],
+          "caption": "Des pays comparés. Source : ONU, nombres arrondis"
+        },
+        {
+          "id": "ex-pays-idh-plus-eleve-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays a l’IDH le plus élevé dans ce tableau ?",
+          "competencies": ["c4.gph.richesse.lire-indicateurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bresil",
+              "text": "Le Brésil",
+              "correct": false
+            },
+            {
+              "id": "choix-norvege",
+              "text": "La Norvège",
+              "correct": true
+            },
+            {
+              "id": "choix-ethiopie",
+              "text": "L’Éthiopie",
+              "correct": false
+            }
+          ],
+          "explanation": "0,97 est le nombre le plus proche de 1."
+        },
+        {
+          "id": "piege-seuil-grande-pauvrete",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le seuil de grande pauvreté",
+          "text": "La Banque mondiale compte comme **extrêmement pauvres** les personnes qui vivent avec moins de **3 dollars par jour** (prix corrigés). Elles sont environ **une sur dix** dans le monde, surtout en Afrique subsaharienne."
+        },
+        {
+          "id": "ex-mesure-idh-plus-revenu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que mesure l’IDH, en plus du revenu ?",
+          "competencies": ["c4.gph.richesse.lire-indicateurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-surface-pays",
+              "text": "La surface du pays",
+              "correct": false
+            },
+            {
+              "id": "choix-sante-education",
+              "text": "La santé et l’éducation",
+              "correct": true
+            },
+            {
+              "id": "choix-nombre-voitures",
+              "text": "Le nombre de voitures",
+              "correct": false
+            }
+          ],
+          "explanation": "L’espérance de vie mesure la santé. La durée des études mesure l’éducation."
+        },
+        {
+          "id": "ex-pib-par-habitant-bresil-environ",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le PIB par habitant du Brésil est environ 20 000 dollars. Que peut-on dire ?",
+          "competencies": ["c4.gph.richesse.lire-indicateurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-moyenne-elle-ne",
+              "text": "C’est une moyenne : elle ne dit pas ce que gagne chacun.",
+              "correct": true
+            },
+            {
+              "id": "choix-chaque-bresilien-gagne-20",
+              "text": "Chaque Brésilien gagne 20 000 dollars.",
+              "correct": false
+            },
+            {
+              "id": "choix-bresil-20-000-habitants",
+              "text": "Le Brésil a 20 000 habitants.",
+              "correct": false
+            }
+          ],
+          "explanation": "On a divisé la richesse produite par le nombre d’habitants. En vrai, les écarts sont immenses."
+        }
+      ]
+    },
+    {
+      "id": "ou-sont-pays-riches-pays",
+      "title": "Où sont les pays riches et les pays pauvres ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-richesses",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Deux zones riches : l’Amérique du Nord et l’Europe de l’Ouest. Une zone où beaucoup de pays sont parmi les plus pauvres : l’Afrique subsaharienne. Des points indiquent des pays émergents : Mexique, Brésil, Afrique du Sud, Inde et Chine.",
+          "caption": "Des richesses inégalement réparties. Les points : des pays émergents",
+          "places": [
+            {
+              "name": "Mexique",
+              "at": [-102, 23],
+              "side": "below"
+            },
+            {
+              "name": "Brésil",
+              "at": [-52, -10],
+              "side": "below"
+            },
+            {
+              "name": "Afrique du Sud",
+              "at": [24, -30],
+              "side": "below"
+            },
+            {
+              "name": "Inde",
+              "at": [78, 22],
+              "side": "below"
+            },
+            {
+              "name": "Chine",
+              "at": [104, 35],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Riche : Amérique du Nord",
+              "tone": 2,
+              "ring": [
+                [-124, 48],
+                [-128, 54],
+                [-110, 62],
+                [-80, 60],
+                [-62, 54],
+                [-66, 45],
+                [-80, 32],
+                [-81, 26],
+                [-90, 29.5],
+                [-97, 27],
+                [-107, 31.5],
+                [-117, 32.5],
+                [-123, 38]
+              ]
+            },
+            {
+              "name": "Riche : Europe de l’Ouest",
+              "tone": 2,
+              "ring": [
+                [-9, 37],
+                [-9, 43],
+                [-5, 49],
+                [-9, 52],
+                [-6, 58],
+                [6, 62],
+                [14, 65],
+                [18, 59],
+                [13, 54],
+                [15, 48],
+                [14, 45],
+                [17, 40],
+                [9, 42],
+                [0, 38]
+              ]
+            },
+            {
+              "name": "Beaucoup de pays très pauvres",
+              "tone": 4,
+              "ring": [
+                [-16, 16],
+                [-12, 20],
+                [10, 20],
+                [24, 18],
+                [36, 18],
+                [43, 12],
+                [51, 11.5],
+                [46, 2],
+                [40, -3],
+                [40, -15],
+                [35, -22],
+                [31, -22],
+                [25, -18],
+                [12, -17],
+                [13, -5],
+                [9, 2],
+                [9, 4.5],
+                [2, 6.5],
+                [-8, 4.8],
+                [-16, 12]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-dans-region-monde-se-trouvent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle région du monde se trouvent la plupart des pays les moins avancés ?",
+          "competencies": ["c4.gph.richesse.localiser-inegalites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe-ouest",
+              "text": "L’Europe de l’Ouest",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-nord",
+              "text": "L’Amérique du Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique-subsaharienne",
+              "text": "L’Afrique subsaharienne",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est l’Afrique au sud du Sahara. Il y a aussi des PMA en Asie, comme l’Afghanistan."
+        },
+        {
+          "id": "liste-pays-riches-amerique",
+          "type": "list",
+          "items": [
+            "**Pays riches** : Amérique du Nord, Europe de l’Ouest, Japon, Australie, quelques pays du Golfe.",
+            "**Pays émergents** : Chine, Inde, Brésil, Mexique, Afrique du Sud…",
+            "**Pays les moins avancés** (**PMA**) : une quarantaine de pays selon l’ONU, surtout en Afrique subsaharienne."
+          ]
+        },
+        {
+          "id": "texte-on-longtemps-parle",
+          "type": "prose",
+          "text": "On a longtemps parlé d’un « **Nord** » riche et d’un « **Sud** » pauvre. Cette image est trop simple. La **Corée du Sud**, classée au « Sud », est devenue riche. La **Chine** a changé de place en trente ans. Son PIB par habitant a été multiplié par **quatorze** environ entre 1990 et 2024."
+        },
+        {
+          "id": "texte-pourquoi-ces-ecarts",
+          "type": "prose",
+          "text": "Pourquoi ces écarts ? Il n’y a pas une seule cause : l’histoire, dont la **colonisation**, les **guerres**, la qualité de l’État, l’accès à la mer, les ressources, l’école, les règles du commerce."
+        },
+        {
+          "id": "ex-pourquoi-opposition-nord-riche-sud",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’opposition « Nord riche, Sud pauvre » est-elle trop simple ?",
+          "competencies": ["c4.gph.richesse.localiser-inegalites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas de pays au Sud.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-pays-ont-meme",
+              "text": "Tous les pays ont la même richesse.",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-sud-sont-riches",
+              "text": "Des pays du Sud sont riches ou émergents.",
+              "correct": true
+            }
+          ],
+          "explanation": "La Corée du Sud est riche. Le Brésil et l’Inde sont émergents. Et il y a des pauvres dans les pays du Nord."
+        },
+        {
+          "id": "ex-parmi-ces-trois-pays-lequel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Parmi ces trois pays, lequel a connu la plus forte hausse de sa richesse par habitant depuis 1990 ?",
+          "competencies": ["c4.gph.richesse.localiser-inegalites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-chine",
+              "text": "La Chine",
+              "correct": true
+            },
+            {
+              "id": "choix-niger",
+              "text": "Le Niger",
+              "correct": false
+            }
+          ],
+          "explanation": "Son PIB par habitant a été multiplié par quatorze environ. Celui de la France a augmenté bien moins vite."
+        }
+      ]
+    },
+    {
+      "id": "inegalites-interieur-pays",
+      "title": "Des inégalités à l’intérieur des pays",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-sao-paulo-bresil",
+          "type": "prose",
+          "text": "À **São Paulo**, au Brésil, des immeubles avec piscine touchent la **favela** de Paraisópolis, un quartier pauvre très peuplé. Le Brésil est l’un des pays les plus **inégalitaires** du monde. L’**Afrique du Sud** aussi, en partie à cause de l’**apartheid**, qui a séparé les habitants selon leur couleur de peau jusqu’au début des années 1990."
+        },
+        {
+          "id": "liste-entre-villes-campagnes",
+          "type": "list",
+          "items": [
+            "**Entre villes et campagnes** : l’école, l’hôpital et l’emploi sont souvent en ville.",
+            "**Entre quartiers** d’une même ville.",
+            "**Entre femmes et hommes** : à travail comparable, les femmes gagnent souvent moins.",
+            "**Entre générations ou origines**, à cause de discriminations."
+          ]
+        },
+        {
+          "id": "texte-pays-riches-ont",
+          "type": "prose",
+          "text": "Les pays riches ont aussi des pauvres. En **France**, plus de **neuf millions** de personnes vivent sous le **seuil de pauvreté**. Ce seuil est différent : une personne est pauvre si son revenu est très inférieur à celui des autres habitants du pays."
+        },
+        {
+          "id": "def-seuil-pauvrete-france",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Seuil de pauvreté en France",
+          "text": "En France, le **seuil de pauvreté** est fixé à **60 % du revenu médian**. Le revenu médian partage les habitants en deux moitiés."
+        },
+        {
+          "id": "texte-peut-faire-etat",
+          "type": "prose",
+          "text": "Que peut faire un État ? Il prélève des **impôts**, plus élevés pour les plus riches, et finance l’**école**, les **soins**, des **aides**. On appelle cela la **redistribution**. Des associations agissent aussi."
+        },
+        {
+          "id": "ex-bresil-favela-touche-quartier-tres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Brésil, une favela touche un quartier très riche. Quel type d’inégalité est-ce ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-inegalite-entre-quartiers-meme",
+              "text": "Une inégalité entre quartiers d’une même ville",
+              "correct": true
+            },
+            {
+              "id": "choix-inegalite-entre-deux-pays",
+              "text": "Une inégalité entre deux pays",
+              "correct": false
+            },
+            {
+              "id": "choix-inegalite-entre-deux-continents",
+              "text": "Une inégalité entre deux continents",
+              "correct": false
+            }
+          ],
+          "explanation": "Les écarts existent à toutes les échelles : monde, pays, ville."
+        },
+        {
+          "id": "ex-peut-on-etre-pauvre-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Peut-on être pauvre dans un pays riche ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-france-plus-neuf",
+              "text": "Oui, en France, plus de neuf millions de personnes sont sous le seuil de pauvreté.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-pib-par-habitant",
+              "text": "Non, le PIB par habitant est trop élevé.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-sauf-touristes",
+              "text": "Non, sauf les touristes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le PIB par habitant est une moyenne. Certains ne peuvent ni se chauffer correctement, ni partir en vacances."
+        },
+        {
+          "id": "ex-comment-etat-peut-il-reduire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment un État peut-il réduire les inégalités ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-fermant-hopitaux",
+              "text": "En fermant les hôpitaux",
+              "correct": false
+            },
+            {
+              "id": "choix-demandant-plus-impots-plus",
+              "text": "En demandant plus d’impôts aux plus riches",
+              "correct": true
+            },
+            {
+              "id": "choix-supprimant-toutes-aides",
+              "text": "En supprimant toutes les aides",
+              "correct": false
+            },
+            {
+              "id": "choix-financant-ecole-soins-pour",
+              "text": "En finançant l’école et les soins pour tous",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la redistribution. On débat de son niveau, mais presque tous les pays la pratiquent."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-pays-pib-par-habitant-eleve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pays A : PIB par habitant élevé, mais on y vit peu longtemps et peu d’enfants étudient. Son IDH est…",
+          "competencies": ["c4.gph.richesse.lire-indicateurs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-forcement-egal-1",
+              "text": "forcément égal à 1",
+              "correct": false
+            },
+            {
+              "id": "choix-impossible-calculer",
+              "text": "impossible à calculer",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-bas-on-ne",
+              "text": "plus bas qu’on ne le croirait avec le PIB seul",
+              "correct": true
+            }
+          ],
+          "explanation": "L’IDH compte aussi la santé et l’éducation. Des pays riches en pétrole sont parfois dans ce cas."
+        },
+        {
+          "id": "ex-pib-par-habitant-environ-55",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Le PIB par habitant est d’environ 55 000 dollars en France et 11 000 dollars en Bolivie. Combien de fois celui de la France est-il plus grand ?",
+          "competencies": ["c4.gph.richesse.lire-indicateurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 5,
+          "tolerance": 0,
+          "unit": "fois",
+          "explanation": "55 000 ÷ 11 000 = 5."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.richesse.localiser-inegalites",
+            "c4.gph.richesse.lire-indicateurs"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le Brésil est un pays {}. Le Niger fait partie des pays les moins {}.",
+          "bank": ["avancés", "émergent", "peuplés", "riches"],
+          "expected": ["émergent", "avancés"],
+          "explanation": "PMA veut dire « pays les moins avancés »."
+        },
+        {
+          "id": "ex-pays-n-pas-dans-hemisphere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays n’est pas dans l’hémisphère Nord mais fait partie des pays riches ?",
+          "competencies": ["c4.gph.richesse.localiser-inegalites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-japon",
+              "text": "Le Japon",
+              "correct": false
+            },
+            {
+              "id": "choix-australie",
+              "text": "L’Australie",
+              "correct": true
+            },
+            {
+              "id": "choix-canada",
+              "text": "Le Canada",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Australie est au sud de l’équateur. On la classait pourtant dans le « Nord » riche : ces mots ne suivent pas l’équateur."
+        },
+        {
+          "id": "ex-deux-pays-ont-meme-pib",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux pays ont le même PIB par habitant. Dans le premier, les revenus sont proches ; dans le second, ils sont très écartés. Que faut-il regarder pour le savoir ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-indicateur-inegalites",
+              "text": "Un indicateur d’inégalités",
+              "correct": true
+            },
+            {
+              "id": "choix-surface-deux-pays",
+              "text": "La surface des deux pays",
+              "correct": false
+            },
+            {
+              "id": "choix-population-deux-pays",
+              "text": "La population des deux pays",
+              "correct": false
+            }
+          ],
+          "explanation": "La moyenne ne suffit pas. L’indice de Gini, par exemple, mesure les écarts de revenus."
+        },
+        {
+          "id": "ex-ou-trouve-t-on-inegalites",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où trouve-t-on des inégalités de richesse ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seulement-afrique",
+              "text": "Seulement en Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-seulement-dans-pays-riches",
+              "text": "Seulement dans les pays riches",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-tous-pays-degres",
+              "text": "Dans tous les pays, à des degrés différents",
+              "correct": true
+            }
+          ],
+          "explanation": "Aucun pays n’est parfaitement égalitaire. Les écarts sont plus forts au Brésil qu’en Norvège."
+        },
+        {
+          "id": "ex-pourquoi-population-pauvre-elle-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la population pauvre est-elle surtout rurale dans beaucoup de pays ?",
+          "competencies": ["c4.gph.richesse.expliquer-inegalites-internes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-y-produit-nourriture",
+              "text": "On y produit de la nourriture.",
+              "correct": false
+            },
+            {
+              "id": "choix-ecoles-hopitaux-emplois-payes",
+              "text": "Écoles, hôpitaux et emplois payés y sont plus rares.",
+              "correct": true
+            },
+            {
+              "id": "choix-villes-interdisent-pauvres",
+              "text": "Les villes interdisent les pauvres.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une petite ferme rapporte souvent peu. C’est l’une des raisons du départ vers les villes."
+        }
+      ]
+    }
+  ]
+}

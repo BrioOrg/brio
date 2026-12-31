@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "la-croissance-demographique",
+  "title": "La croissance démographique",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 28,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire la croissance de la population mondiale",
+            "expliquer la transition démographique",
+            "comparer des populations jeunes et des populations âgées"
+          ]
+        },
+        {
+          "id": "texte-15-novembre-2022",
+          "type": "prose",
+          "text": "Le **15 novembre 2022**, selon l’ONU, la Terre a compté **8 milliards** d’habitants. En 1950, elle en comptait 2,5 milliards. Pourquoi une telle hausse ? Et va-t-elle continuer ?"
+        },
+        {
+          "id": "ex-taux-natalite-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le taux de natalité, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nombre-naissances-an-pour",
+              "text": "le nombre de naissances en un an pour 1 000 habitants",
+              "correct": true
+            },
+            {
+              "id": "choix-nombre-deces-an-pour",
+              "text": "le nombre de décès en un an pour 1 000 habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-nombre-enfants-par-ecole",
+              "text": "le nombre d’enfants par école",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nombre de décès pour 1 000 habitants est le taux de mortalité."
+        },
+        {
+          "id": "ex-quand-population-pays-augmente-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand la population d’un pays augmente-t-elle, sans compter les migrations ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-quand-il-y-plus",
+              "text": "Quand il y a plus de décès que de naissances",
+              "correct": false
+            },
+            {
+              "id": "choix-quand-il-y-plus-2",
+              "text": "Quand il y a plus de naissances que de décès",
+              "correct": true
+            },
+            {
+              "id": "choix-quand-il-y-autant",
+              "text": "Quand il y a autant de naissances que de décès",
+              "correct": false
+            }
+          ],
+          "explanation": "La différence entre naissances et décès s’appelle l’accroissement naturel."
+        }
+      ]
+    },
+    {
+      "id": "1-8-milliards-humains",
+      "title": "De 1 à 8 milliards d’humains",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "graphique-population-mondiale-1800",
+          "type": "chart",
+          "kind": "line",
+          "title": "La population mondiale de 1800 à 2000",
+          "xLabel": "Année",
+          "yLabel": "Milliards d’habitants",
+          "yMax": 7,
+          "yStep": 1,
+          "series": [
+            {
+              "label": "Milliards d’habitants",
+              "data": [
+                {
+                  "label": "1800",
+                  "value": 1
+                },
+                {
+                  "label": "1850",
+                  "value": 1.3
+                },
+                {
+                  "label": "1900",
+                  "value": 1.6
+                },
+                {
+                  "label": "1950",
+                  "value": 2.5
+                },
+                {
+                  "label": "2000",
+                  "value": 6.2
+                }
+              ]
+            }
+          ],
+          "alt": "Courbe de la population mondiale en milliards. 1 en 1800, 1,3 en 1850, 1,6 en 1900, 2,5 en 1950 et 6,2 en 2000. La courbe monte beaucoup plus vite après 1950.",
+          "caption": "Source : ONU et Our World in Data. Nombres arrondis."
+        },
+        {
+          "id": "texte-il-fallu-centaines",
+          "type": "prose",
+          "text": "Il a fallu des centaines de milliers d’années pour atteindre **1 milliard** d’humains, vers 1800. Puis tout s’accélère. Entre 1974 et 2023, la population a **doublé** : de 4 à 8 milliards."
+        },
+        {
+          "id": "texte-mais-hausse-ralentit",
+          "type": "prose",
+          "text": "Mais la hausse **ralentit**. Dans les années 1960, la population augmentait de plus de 2 % par an. Aujourd’hui, c’est moins de 1 %. L’ONU prévoit un **maximum** d’environ **10 milliards** d’habitants vers 2080, puis une légère baisse."
+        },
+        {
+          "id": "piege-prevision-n-pas-certitude",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une prévision n’est pas une certitude",
+          "text": "Les spécialistes calculent plusieurs **scénarios**. Tout dépend du nombre d’enfants que les familles auront. L’ONU revoit ses calculs tous les deux ou trois ans."
+        },
+        {
+          "id": "texte-croissance-change-selon",
+          "type": "prose",
+          "text": "La croissance change selon les régions. En **Europe**, la population ne grandit plus : elle commence à baisser. En **Afrique**, elle a été multipliée par plus de six depuis 1950, et elle continue d’augmenter vite."
+        },
+        {
+          "id": "ex-entre-1950-2023-population-mondiale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Entre 1950 et 2023, la population mondiale a été multipliée par…",
+          "competencies": ["c4.gph.demographie.decrire-croissance-mondiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dix",
+              "text": "dix",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "deux",
+              "correct": false
+            },
+            {
+              "id": "choix-peu-plus-trois",
+              "text": "un peu plus de trois",
+              "correct": true
+            }
+          ],
+          "explanation": "2,5 × 3 = 7,5 et on est à 8,1. C’est donc un peu plus de trois."
+        },
+        {
+          "id": "ex-veut-dire-croissance-ralentit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « la croissance ralentit » ?",
+          "competencies": ["c4.gph.demographie.decrire-croissance-mondiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-diminue",
+              "text": "La population diminue.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-augmente-plus-plus",
+              "text": "La population augmente de plus en plus vite.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-augmente-encore-mais",
+              "text": "La population augmente encore, mais moins vite.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une voiture qui ralentit avance encore. Il nait toujours plus de personnes qu’il n’en meurt dans le monde."
+        },
+        {
+          "id": "ex-sur-continent-population-augmente-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent la population augmente-t-elle le plus vite aujourd’hui ?",
+          "competencies": ["c4.gph.demographie.decrire-croissance-mondiale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": true
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Asie est le continent le plus peuplé, mais sa croissance ralentit. En Europe, la population commence à baisser."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-transition-demographique",
+      "title": "Pourquoi ? La transition démographique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-transition-demographique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Transition démographique",
+          "text": "La **transition démographique** est le passage d’une population qui a **beaucoup de naissances et beaucoup de décès** à une population qui a **peu de naissances et peu de décès**."
+        },
+        {
+          "id": "def-accroissement-naturel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Accroissement naturel",
+          "text": "L’**accroissement naturel** est la différence entre les naissances et les décès, sans compter les migrations."
+        },
+        {
+          "id": "etapes-trois-etapes",
+          "type": "steps",
+          "title": "Trois étapes",
+          "steps": [
+            {
+              "text": "**Avant** : beaucoup de naissances, beaucoup de décès. La population augmente peu."
+            },
+            {
+              "text": "**Pendant** : grâce aux vaccins, à l’eau propre et à une meilleure alimentation, le **taux de mortalité** baisse d’abord. Les naissances restent nombreuses : la population augmente **très vite**."
+            },
+            {
+              "text": "**Après** : le **taux de natalité** baisse à son tour. La population n’augmente presque plus."
+            }
+          ]
+        },
+        {
+          "id": "tableau-cinq-pays-etapes",
+          "type": "table",
+          "headers": [
+            "Pays (2023)",
+            "Naissances pour 1 000 habitants",
+            "Décès pour 1 000 habitants",
+            "Enfants par femme"
+          ],
+          "rows": [
+            ["Niger", "42", "9", "6,1"],
+            ["Éthiopie", "32", "6", "4,0"],
+            ["Inde", "16", "7", "2,0"],
+            ["France", "10", "9", "1,6"],
+            ["Japon", "6", "12", "1,2"]
+          ],
+          "caption": "Cinq pays à des étapes différentes. Source : ONU, nombres arrondis"
+        },
+        {
+          "id": "texte-pourquoi-familles-ont",
+          "type": "prose",
+          "text": "Pourquoi les familles ont-elles moins d’enfants ? Quand presque tous les bébés survivent, on n’en attend plus autant. L’**école des filles**, l’accès à la **contraception**, la vie en ville et le travail des femmes jouent aussi un grand rôle."
+        },
+        {
+          "id": "piege-pas-jugement",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de jugement",
+          "text": "Aucune taille de famille n’est « la bonne ». Le géographe cherche à expliquer des choix, qui dépendent de la santé, de l’école, des revenus et de la culture."
+        },
+        {
+          "id": "ex-pendant-transition-baisse-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pendant la transition, qu’est-ce qui baisse en premier ?",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-taux-mortalite",
+              "text": "Le taux de mortalité",
+              "correct": true
+            },
+            {
+              "id": "choix-taux-natalite",
+              "text": "Le taux de natalité",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-meme-temps",
+              "text": "Les deux en même temps",
+              "correct": false
+            }
+          ],
+          "explanation": "La médecine et l’eau propre font vite reculer la mort. Les habitudes familiales changent plus lentement. L’écart entre les deux fait augmenter la population."
+        },
+        {
+          "id": "ex-niger-on-compte-42-naissances",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Au Niger, on compte 42 naissances et 9 décès pour 1 000 habitants. Quel est l’accroissement naturel pour 1 000 habitants ?",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 33,
+          "tolerance": 0,
+          "unit": "pour 1 000",
+          "explanation": "42 − 9 = 33. La population gagne 33 personnes pour 1 000 habitants en un an."
+        },
+        {
+          "id": "ex-japon-on-compte-6-naissances",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Japon, on compte 6 naissances et 12 décès pour 1 000 habitants. Que se passe-t-il ?",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-augmente-vite",
+              "text": "La population augmente vite.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-ne-change-pas",
+              "text": "La population ne change pas.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-diminue",
+              "text": "La population diminue.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il meurt deux fois plus de personnes qu’il n’en nait. L’immigration, encore faible, ne suffit pas à compenser."
+        },
+        {
+          "id": "ex-changement-aide-faire-baisser-nombre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel changement aide à faire baisser le nombre d’enfants par femme ?",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-pleut-davantage",
+              "text": "Il pleut davantage.",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-filles-vont-ecole",
+              "text": "Plus de filles vont à l’école longtemps.",
+              "correct": true
+            },
+            {
+              "id": "choix-frontieres-ferment",
+              "text": "Les frontières ferment.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une femme qui étudie choisit plus librement quand se marier et combien d’enfants avoir."
+        }
+      ]
+    },
+    {
+      "id": "populations-jeunes-populations-agees",
+      "title": "Des populations jeunes, des populations âgées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-age-median",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Âge médian",
+          "text": "L’**âge médian** partage une population en deux moitiés : la moitié des habitants est plus jeune, l’autre moitié est plus âgée."
+        },
+        {
+          "id": "graphique-age-median-2023",
+          "type": "chart",
+          "kind": "bar",
+          "title": "L’âge médian en 2023",
+          "xLabel": "Pays",
+          "yLabel": "Âge médian (ans)",
+          "yMax": 60,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Âge médian (ans)",
+              "data": [
+                {
+                  "label": "Niger",
+                  "value": 15
+                },
+                {
+                  "label": "Éthiopie",
+                  "value": 19
+                },
+                {
+                  "label": "Inde",
+                  "value": 28
+                },
+                {
+                  "label": "États-Unis",
+                  "value": 38
+                },
+                {
+                  "label": "France",
+                  "value": 42
+                },
+                {
+                  "label": "Japon",
+                  "value": 49
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Niger 15 ans, Éthiopie 19 ans, Inde 28 ans, États-Unis 38 ans, France 42 ans, Japon 49 ans.",
+          "caption": "Source : ONU, World Population Prospects 2024. Nombres arrondis."
+        },
+        {
+          "id": "ex-nous-dit-age-median-42",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous dit l’âge médian de 42 ans en France ?",
+          "competencies": ["c4.gph.demographie.comparer-vieillissement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moitie-habitants-moins-42",
+              "text": "La moitié des habitants a moins de 42 ans.",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-habitants-ont-42",
+              "text": "Tous les habitants ont 42 ans.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-meurt-moyenne-42",
+              "text": "On meurt en moyenne à 42 ans.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’âge auquel on meurt en moyenne se lit avec l’espérance de vie : environ 83 ans en France."
+        },
+        {
+          "id": "texte-niger-habitant-sur",
+          "type": "prose",
+          "text": "Au **Niger**, un habitant sur deux a moins de 15 ans environ. Il faut construire des écoles, puis créer des emplois. Au **Japon**, un habitant sur deux a plus de 49 ans. Il faut payer les retraites et prendre soin des personnes très âgées."
+        },
+        {
+          "id": "def-vieillissement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Vieillissement",
+          "text": "Une population **vieillit** quand la part des personnes âgées augmente. Les gens vivent plus longtemps **et** les naissances sont moins nombreuses."
+        },
+        {
+          "id": "texte-vieillissement-touche-europe",
+          "type": "prose",
+          "text": "Le vieillissement touche l’Europe, le Japon et aussi la **Chine**, où l’âge médian est passé de 24 ans environ en 1990 à **39 ans** en 2023. Les **États-Unis** vieillissent moins vite que l’Europe, en partie grâce aux migrants, souvent jeunes."
+        },
+        {
+          "id": "ex-besoin-plus-urgent-dans-pays",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel besoin est le plus urgent dans un pays où la moitié des habitants a moins de 15 ans ?",
+          "competencies": ["c4.gph.demographie.comparer-vieillissement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ouvrir-maisons-retraite",
+              "text": "Ouvrir des maisons de retraite",
+              "correct": false
+            },
+            {
+              "id": "choix-ouvrir-ecoles",
+              "text": "Ouvrir des écoles",
+              "correct": true
+            },
+            {
+              "id": "choix-fermer-maternites",
+              "text": "Fermer des maternités",
+              "correct": false
+            }
+          ],
+          "explanation": "Une population très jeune a besoin d’écoles et de soins pour les enfants. Plus tard, il faudra des emplois."
+        },
+        {
+          "id": "ex-quelles-sont-deux-causes-vieillissement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les deux causes du vieillissement ?",
+          "competencies": ["c4.gph.demographie.comparer-vieillissement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-ecoles-ferment",
+              "text": "Les écoles ferment.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-moins-naissances",
+              "text": "Il y a moins de naissances.",
+              "correct": true
+            },
+            {
+              "id": "choix-villes-grandissent",
+              "text": "Les villes grandissent.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-vit-plus-longtemps",
+              "text": "On vit plus longtemps.",
+              "correct": true
+            }
+          ],
+          "explanation": "Si les naissances baissent, la part des jeunes diminue. Si on vit plus longtemps, la part des personnes âgées augmente."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-range-ces-pays-population-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Range ces pays de la population la plus jeune à la plus âgée.",
+          "competencies": ["c4.gph.demographie.comparer-vieillissement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-japon-france-inde-niger",
+              "text": "Japon, France, Inde, Niger",
+              "correct": false
+            },
+            {
+              "id": "choix-inde-niger-japon-france",
+              "text": "Inde, Niger, Japon, France",
+              "correct": false
+            },
+            {
+              "id": "choix-niger-inde-france-japon",
+              "text": "Niger, Inde, France, Japon",
+              "correct": true
+            }
+          ],
+          "explanation": "Âges médians : 15, 28, 42 et 49 ans."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Pendant la transition démographique, le taux de {} baisse d’abord. Puis c’est le taux de {} qui baisse.",
+          "bank": ["migration", "mortalité", "natalité"],
+          "expected": ["mortalité", "natalité"],
+          "explanation": "Entre les deux, il y a beaucoup de naissances et peu de décès : la population augmente vite."
+        },
+        {
+          "id": "ex-journal-titre-10-milliards-humains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un journal titre : « 10 milliards d’humains en 2080 ». Quelle est la bonne lecture ?",
+          "competencies": ["c4.gph.demographie.decrire-croissance-mondiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-prevision-peut-changer",
+              "text": "C’est une prévision qui peut changer.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-fait-deja-mesure",
+              "text": "C’est un fait déjà mesuré.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-erreur-population-diminue",
+              "text": "C’est une erreur, la population diminue déjà.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’ONU publie des scénarios. Le chiffre dépend des naissances à venir."
+        },
+        {
+          "id": "ex-pays-compte-16-naissances-7",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un pays compte 16 naissances et 7 décès pour 1 000 habitants. Quel est son accroissement naturel pour 1 000 habitants ?",
+          "competencies": ["c4.gph.demographie.expliquer-transition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 9,
+          "tolerance": 0,
+          "unit": "pour 1 000",
+          "explanation": "16 − 7 = 9. C’est à peu près la situation de l’Inde en 2023."
+        },
+        {
+          "id": "ex-pays-eu-beaucoup-enfants-pendant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un pays a eu beaucoup d’enfants pendant longtemps. Même si chaque femme a maintenant deux enfants, la population augmente encore. Pourquoi ?",
+          "competencies": [
+            "c4.gph.demographie.expliquer-transition",
+            "c4.gph.demographie.decrire-croissance-mondiale"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-enfants-naissent-plus-grands",
+              "text": "Les enfants naissent plus grands.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-beaucoup-jeunes",
+              "text": "Il y a beaucoup de jeunes adultes en âge d’avoir des enfants.",
+              "correct": true
+            },
+            {
+              "id": "choix-personnes-agees-ont-enfants",
+              "text": "Les personnes âgées ont des enfants.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le cas de l’Inde. Les nombreux jeunes d’hier sont les parents d’aujourd’hui."
+        },
+        {
+          "id": "ex-japon-ecoles-ferment-dans-villages",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Japon, des écoles ferment dans les villages. Quelle en est la cause principale ?",
+          "competencies": ["c4.gph.demographie.comparer-vieillissement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-moins-moins",
+              "text": "Il y a de moins en moins d’enfants.",
+              "correct": true
+            },
+            {
+              "id": "choix-enfants-refusent-y-aller",
+              "text": "Les enfants refusent d’y aller.",
+              "correct": false
+            },
+            {
+              "id": "choix-ecole-interdite",
+              "text": "L’école est interdite.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il nait peu d’enfants, et les jeunes adultes partent en ville. Il reste surtout des personnes âgées."
+        }
+      ]
+    }
+  ]
+}

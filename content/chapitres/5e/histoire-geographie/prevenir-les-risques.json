@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "id": "prevenir-les-risques",
+  "title": "Prévenir les risques industriels et sanitaires",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qu’est un risque industriel, avec l’exemple de Toulouse",
+            "expliquer comment une épidémie devient mondiale",
+            "décrire comment on se protège"
+          ]
+        },
+        {
+          "id": "texte-tous-risques-ne",
+          "type": "prose",
+          "text": "Tous les risques ne viennent pas de la nature. Une usine peut exploser. Un virus existe dans la nature, mais nos **déplacements** peuvent lui faire faire le tour du monde. Comment les prévenir ?"
+        },
+        {
+          "id": "ex-alea-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un aléa, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-phenomene-dangereux-peut-se",
+              "text": "un phénomène dangereux qui peut se produire",
+              "correct": true
+            },
+            {
+              "id": "choix-zone-ou-personne-ne",
+              "text": "une zone où personne ne vit",
+              "correct": false
+            },
+            {
+              "id": "choix-aide-etat",
+              "text": "une aide de l’État",
+              "correct": false
+            }
+          ],
+          "explanation": "Il y a un risque quand un aléa menace des personnes ou des biens : ce sont les enjeux."
+        },
+        {
+          "id": "ex-ile-deserte-touchee-par-cyclone",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ile déserte est touchée par un cyclone. Y a-t-il un risque pour des habitants ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-forcement",
+              "text": "Oui, forcément.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-il-n-y",
+              "text": "Non, il n’y a personne à cet endroit.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-car-il-y",
+              "text": "Oui, car il y a du vent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Aléa sans enjeux : pas de risque pour des habitants."
+        }
+      ]
+    },
+    {
+      "id": "risque-industriel-toulouse-2001",
+      "title": "Le risque industriel : Toulouse, 2001",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-risque-industriel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Risque industriel",
+          "text": "Un **risque industriel** est la possibilité qu’un accident dans une usine ou un entrepôt touche les travailleurs, les habitants et l’environnement : explosion, incendie, fuite de produits **toxiques**."
+        },
+        {
+          "id": "texte-21-septembre-2001",
+          "type": "prose",
+          "text": "Le **21 septembre 2001**, à 10 h 17, des tonnes de produits chimiques explosent dans l’usine **AZF**, à Toulouse. **31 personnes** meurent et des milliers sont blessées, souvent par des éclats de verre : des fenêtres fragiles rendent les habitants plus **vulnérables**. Environ **27 000 logements** sont abimés. L’usine, construite dans les années 1920 à la campagne, était entourée par la ville."
+        },
+        {
+          "id": "etapes-comment-risque-grandi",
+          "type": "steps",
+          "title": "Comment le risque a grandi",
+          "steps": [
+            {
+              "text": "Années 1920 : l’usine est bâtie à l’écart de la ville."
+            },
+            {
+              "text": "XXe siècle : Toulouse s’étend. Logements, écoles, hôpital et magasins se rapprochent."
+            },
+            {
+              "text": "2001 : l’explosion touche des quartiers entiers."
+            },
+            {
+              "text": "Aujourd’hui : l’usine a été rasée. À sa place se trouvent un centre de recherche et de soins contre le **cancer** et un mémorial."
+            }
+          ]
+        },
+        {
+          "id": "texte-apres-cet-accident",
+          "type": "prose",
+          "text": "Après cet accident, une loi de **2003** oblige à fixer des règles autour des usines les plus dangereuses : parfois, on renforce les fenêtres ; parfois, on ne peut plus construire ; parfois, des familles doivent partir."
+        },
+        {
+          "id": "def-site-seveso",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Site Seveso",
+          "text": "Un **site Seveso** est une usine ou un entrepôt qui contient des produits dangereux en grande quantité. Il est très surveillé. Le nom vient d’une ville d’**Italie**, touchée par un nuage toxique en **1976**."
+        },
+        {
+          "id": "texte-france-compte-plus",
+          "type": "prose",
+          "text": "La France compte **plus de 1 200** sites Seveso, souvent près des ports et des fleuves, car beaucoup de produits voyagent par bateau. L’**étang de Berre**, près de Marseille, en réunit beaucoup. En 2019, un incendie à l’usine **Lubrizol**, à **Rouen**, a couvert la ville de fumée noire, sans faire de mort."
+        },
+        {
+          "id": "carte-industrie",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte de France. Toulouse est au sud-ouest. Plusieurs régions ont beaucoup d’usines à risque : la vallée de la Seine avec Rouen et Le Havre, Dunkerque au nord, la vallée du Rhône au sud de Lyon, et l’étang de Berre près de Marseille.",
+          "caption": "Quatre zones où les usines à risque sont nombreuses",
+          "places": [
+            {
+              "name": "Toulouse",
+              "at": [1.44, 43.6],
+              "side": "below"
+            },
+            {
+              "name": "Rouen",
+              "at": [1.1, 49.44],
+              "side": "below"
+            },
+            {
+              "name": "Le Havre",
+              "at": [0.1, 49.5],
+              "side": "left"
+            },
+            {
+              "name": "Lyon",
+              "at": [4.84, 45.76],
+              "side": "right"
+            },
+            {
+              "name": "Marseille",
+              "at": [5.37, 43.3],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Vallée de la Seine",
+              "tone": 4,
+              "ring": [
+                [-0.1, 49.7],
+                [1.3, 49.7],
+                [1.4, 49.2],
+                [-0.1, 49.25]
+              ]
+            },
+            {
+              "name": "Région de Dunkerque",
+              "tone": 4,
+              "ring": [
+                [1.9, 51.1],
+                [3.2, 50.9],
+                [3.2, 50.4],
+                [1.9, 50.7]
+              ]
+            },
+            {
+              "name": "Vallée du Rhône",
+              "tone": 4,
+              "ring": [
+                [4.5, 45.8],
+                [5.1, 45.8],
+                [5, 45],
+                [4.5, 45]
+              ]
+            },
+            {
+              "name": "Étang de Berre",
+              "tone": 4,
+              "ring": [
+                [4.6, 43.7],
+                [5.3, 43.7],
+                [5.3, 43.2],
+                [4.6, 43.2]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-pourquoi-beaucoup-usines-dangereuses-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi beaucoup d’usines dangereuses sont-elles près d’un port ou d’un fleuve ?",
+          "competencies": ["c4.gph.risques.expliquer-risque-industriel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-habitants-ont-demande",
+              "text": "Les habitants l’ont demandé.",
+              "correct": false
+            },
+            {
+              "id": "choix-produits-arrivent-repartent-par",
+              "text": "Les produits arrivent et repartent par bateau.",
+              "correct": true
+            },
+            {
+              "id": "choix-eau-empeche-explosions",
+              "text": "L’eau empêche les explosions.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un bateau transporte de grandes quantités à bas prix. Certaines usines ont aussi besoin d’eau pour refroidir leurs machines."
+        },
+        {
+          "id": "ex-pourquoi-explosion-azf-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’explosion d’AZF a-t-elle fait autant de dégâts ?",
+          "competencies": ["c4.gph.risques.expliquer-risque-industriel"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-usine-etait-mer",
+              "text": "L’usine était en mer.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-etait-tremblement-terre",
+              "text": "C’était un tremblement de terre.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-avait-grandi-autour",
+              "text": "La ville avait grandi autour de l’usine.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’aléa est le même, mais les enjeux sont devenus beaucoup plus nombreux."
+        },
+        {
+          "id": "ex-ou-vient-nom-seveso",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’où vient le nom « Seveso » ?",
+          "competencies": ["c4.gph.risques.expliquer-risque-industriel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-inventeur-francais",
+              "text": "D’un inventeur français",
+              "correct": false
+            },
+            {
+              "id": "choix-produit-chimique",
+              "text": "D’un produit chimique",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-italienne-touchee-par",
+              "text": "D’une ville italienne touchée par un accident chimique",
+              "correct": true
+            }
+          ],
+          "explanation": "En 1976, un nuage toxique a touché Seveso, près de Milan. L’Europe a ensuite adopté des règles communes."
+        }
+      ]
+    },
+    {
+      "id": "risque-sanitaire-pandemie-covid-19",
+      "title": "Le risque sanitaire : la pandémie de Covid-19",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-epidemie-pandemie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Épidémie, pandémie",
+          "text": "Une **épidémie** est une maladie qui touche beaucoup de personnes dans une région. Quand elle s’étend sur plusieurs continents, c’est une **pandémie**."
+        },
+        {
+          "id": "texte-fin-2019-nouveau",
+          "type": "prose",
+          "text": "Fin **2019**, un nouveau virus est repéré à **Wuhan**, en Chine. Il cause une maladie, la **Covid-19**. En quelques semaines, il voyage avec les passagers des **avions** et des trains."
+        },
+        {
+          "id": "frise-covid",
+          "type": "timeline",
+          "title": "La pandémie de Covid-19",
+          "from": 2019,
+          "to": 2024,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Pandémie",
+              "from": 2020,
+              "to": 2023,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Premiers cas à Wuhan",
+              "year": 2019
+            },
+            {
+              "name": "Premiers confinements",
+              "year": 2020
+            },
+            {
+              "name": "Vaccination massive",
+              "year": 2021
+            },
+            {
+              "name": "Fin de l’urgence mondiale",
+              "year": 2023
+            }
+          ]
+        },
+        {
+          "id": "carte-covid",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Des lignes partent de Wuhan, en Chine, vers l’Europe, l’Asie du Sud-Est et l’Australie. Elles représentent des liaisons entre grandes villes.",
+          "caption": "Le virus voyage avec les personnes (schéma simplifié)",
+          "places": [
+            {
+              "name": "Wuhan",
+              "at": [114.3, 30.6],
+              "side": "above"
+            },
+            {
+              "name": "Bangkok",
+              "at": [100.5, 13.75],
+              "side": "left"
+            },
+            {
+              "name": "Milan",
+              "at": [9.2, 45.5],
+              "side": "below"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Sydney",
+              "at": [151.2, -33.9],
+              "side": "below"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Vers l’Asie du Sud-Est",
+              "tone": 3,
+              "path": [
+                [114.3, 30.6],
+                [100.5, 13.75]
+              ]
+            },
+            {
+              "name": "Vers l’Europe",
+              "tone": 3,
+              "path": [
+                [114.3, 30.6],
+                [90, 48],
+                [60, 54],
+                [30, 51],
+                [9.2, 45.5]
+              ]
+            },
+            {
+              "name": "Vers l’Australie",
+              "tone": 3,
+              "path": [
+                [114.3, 30.6],
+                [132, 8],
+                [145, -15],
+                [151.2, -33.9]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-debut-avril-2020",
+          "type": "prose",
+          "text": "Début avril 2020, environ la **moitié de l’humanité** est appelée à rester chez elle : c’est le **confinement**. Les écoles ferment. En France, il commence le **17 mars 2020**. Des soignants, des caissières, des livreurs et des enseignants continuent de faire tourner le pays."
+        },
+        {
+          "id": "texte-pays-ont-declare",
+          "type": "prose",
+          "text": "Les pays ont déclaré environ **7 millions** de morts. L’**Organisation mondiale de la santé** (OMS) estime le vrai total bien plus élevé : environ **15 millions** rien qu’en 2020 et 2021. Beaucoup de décès n’ont pas été comptés."
+        },
+        {
+          "id": "image-vaccin",
+          "type": "image",
+          "asset": "images/prevenir-les-risques/vaccin.webp",
+          "alt": "Devant un grand bâtiment ancien orné de statues, une longue tente blanche est installée sur une place. Des personnes passent ou attendent.",
+          "caption": "Un centre de vaccination contre la Covid-19 devant l’hôtel de ville de Paris, en 2021.",
+          "credit": "Photographie : Bruno Barral. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 610
+        },
+        {
+          "id": "texte-vaccins-sont-prets",
+          "type": "prose",
+          "text": "Des **vaccins** sont prêts en moins d’un an, un record, grâce à des recherches commencées bien avant. Mais les pays riches sont servis **d’abord**. Fin 2021, en Afrique, moins d’une personne sur dix était complètement vaccinée."
+        },
+        {
+          "id": "piege-victimes-pas-coupables",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des victimes, pas des coupables",
+          "text": "Un virus n’a pas de nationalité. En 2020, des personnes d’origine asiatique ont été insultées ou agressées. Accuser un groupe d’une maladie est une vieille injustice : au Moyen Âge, on a accusé les juifs d’avoir provoqué la peste."
+        },
+        {
+          "id": "ex-pourquoi-virus-s-il-repandu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le virus s’est-il répandu si vite dans le monde ?",
+          "competencies": ["c4.gph.risques.expliquer-crise-sanitaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-millions-personnes-voyagent-chaque",
+              "text": "Des millions de personnes voyagent chaque jour.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-ete-porte-par",
+              "text": "Il a été porté par le vent.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-voyage-dans-lettres",
+              "text": "Il a voyagé dans des lettres.",
+              "correct": false
+            }
+          ],
+          "explanation": "En 1347, la peste avait mis des années à traverser l’Europe avec les bateaux et les marchands. En 2020, l’avion relie les continents en quelques heures."
+        },
+        {
+          "id": "ex-difference-entre-epidemie-pandemie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la différence entre une épidémie et une pandémie ?",
+          "competencies": ["c4.gph.risques.expliquer-crise-sanitaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-epidemie-plus-grave",
+              "text": "L’épidémie est plus grave.",
+              "correct": false
+            },
+            {
+              "id": "choix-pandemie-ne-touche-animaux",
+              "text": "La pandémie ne touche que les animaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-pandemie-touche-plusieurs-continents",
+              "text": "La pandémie touche plusieurs continents.",
+              "correct": true
+            }
+          ],
+          "explanation": "« Pan » veut dire « tout » en grec. Le mot parle de l’étendue, pas de la gravité."
+        },
+        {
+          "id": "ex-inegalite-vaccination-t-elle-montree",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle inégalité la vaccination a-t-elle montrée ?",
+          "competencies": ["c4.gph.risques.expliquer-crise-sanitaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pays-riches-ont-ete",
+              "text": "Les pays riches ont été servis avant les pays pauvres.",
+              "correct": true
+            },
+            {
+              "id": "choix-seuls-enfants-ont-ete",
+              "text": "Seuls les enfants ont été vaccinés.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-pays-ont-recu",
+              "text": "Tous les pays ont reçu les doses le même jour.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les pays riches avaient réservé des doses à l’avance. Un partage a été organisé par l’ONU, mais il est arrivé tard."
+        }
+      ]
+    },
+    {
+      "id": "prevenir-se-proteger",
+      "title": "Prévenir et se protéger",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "tableau-agir-avant-pendant",
+          "type": "table",
+          "headers": ["Étape", "Risque industriel", "Risque sanitaire"],
+          "rows": [
+            ["Prévoir", "contrôler les usines", "surveiller les maladies"],
+            ["Prévenir", "éloigner les logements", "vacciner, se laver les mains"],
+            [
+              "Alerter",
+              "sirènes, FR-Alert sur les téléphones",
+              "messages de l’OMS et des ministères"
+            ],
+            ["Protéger", "se mettre à l’abri, évacuer", "isoler les malades, porter un masque"],
+            ["Apprendre", "changer la loi après l’accident", "préparer des stocks et des plans"]
+          ],
+          "caption": "Agir avant, pendant et après"
+        },
+        {
+          "id": "liste-entre-dans-batiment",
+          "type": "list",
+          "items": [
+            "**Entre** dans un bâtiment en dur et ferme portes et fenêtres.",
+            "**Coupe** la ventilation et bouche les aérations.",
+            "**Écoute** la radio ou les messages officiels.",
+            "**Ne va pas** chercher ta famille : à l’école, les adultes ont un plan, le **PPMS**."
+          ]
+        },
+        {
+          "id": "texte-ces-gestes-servent",
+          "type": "prose",
+          "text": "Ces gestes servent si une **sirène** annonce un nuage toxique. Les sirènes sont testées le premier mercredi du mois, à midi."
+        },
+        {
+          "id": "texte-se-proteger-c",
+          "type": "prose",
+          "text": "Se protéger, c’est aussi **vérifier l’information**. Pendant la pandémie, de fausses nouvelles ont circulé très vite. Avant de partager : qui parle ? Est-ce une source sérieuse ? D’autres le confirment-ils ?"
+        },
+        {
+          "id": "ex-tu-es-dehors-sirene-annonce",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu es dehors et une sirène annonce une fuite de gaz toxique. Que fais-tu ?",
+          "competencies": ["c4.gph.risques.decrire-prevention"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-je-vais-voir-se",
+              "text": "Je vais voir ce qui se passe.",
+              "correct": false
+            },
+            {
+              "id": "choix-j-entre-dans-batiment",
+              "text": "J’entre dans un bâtiment et je ferme tout.",
+              "correct": true
+            },
+            {
+              "id": "choix-je-cours-chercher-ma",
+              "text": "Je cours chercher ma sœur dans une autre école.",
+              "correct": false
+            }
+          ],
+          "explanation": "Se mettre à l’abri est le bon réflexe. L’autre école protège ta sœur avec son propre plan."
+        },
+        {
+          "id": "ex-vacciner-population-c-agir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vacciner une population, c’est agir…",
+          "competencies": ["c4.gph.risques.decrire-prevention"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-avant-pour-prevenir-maladie",
+              "text": "avant, pour prévenir la maladie",
+              "correct": true
+            },
+            {
+              "id": "choix-apres-pour-punir",
+              "text": "après, pour punir",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-deplacer-usine",
+              "text": "pour déplacer une usine",
+              "correct": false
+            }
+          ],
+          "explanation": "Un vaccin entraine le corps à se défendre. Il a permis de faire disparaitre la variole dans le monde."
+        },
+        {
+          "id": "ex-pourquoi-eloigne-t-on-logements",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi éloigne-t-on les logements d’un site dangereux ?",
+          "competencies": ["c4.gph.risques.decrire-prevention"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-rendre-explosion-plus",
+              "text": "Pour rendre l’explosion plus forte",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-cacher-usine",
+              "text": "Pour cacher l’usine",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-reduire-nombre-personnes",
+              "text": "Pour réduire le nombre de personnes exposées",
+              "correct": true
+            }
+          ],
+          "explanation": "On ne supprime pas l’aléa, on réduit les enjeux. On agit aussi sur l’usine elle-même."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.risques.expliquer-risque-industriel",
+            "c4.gph.risques.expliquer-crise-sanitaire"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Une usine très surveillée à cause de ses produits dangereux est un site {}. Une maladie qui touche plusieurs continents est une {}.",
+          "bank": ["inondation", "pandémie", "Schengen", "Seveso"],
+          "expected": ["Seveso", "pandémie"],
+          "explanation": "L’industrie crée le premier risque. Nos déplacements aggravent le second."
+        },
+        {
+          "id": "ex-avant-2001-aurait-on-pu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Avant 2001, qu’aurait-on pu faire à Toulouse pour réduire le risque ?",
+          "competencies": [
+            "c4.gph.risques.expliquer-risque-industriel",
+            "c4.gph.risques.decrire-prevention"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-arreter-pluie",
+              "text": "Arrêter la pluie",
+              "correct": false
+            },
+            {
+              "id": "choix-ne-pas-construire-logements",
+              "text": "Ne pas construire de logements si près de l’usine",
+              "correct": true
+            },
+            {
+              "id": "choix-peindre-usine-vert",
+              "text": "Peindre l’usine en vert",
+              "correct": false
+            }
+          ],
+          "explanation": "Garder une distance réduit le nombre de personnes exposées. C’est ce que la loi de 2003 encourage."
+        },
+        {
+          "id": "ex-point-commun-entre-azf-covid",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le point commun entre AZF et la Covid-19 ?",
+          "competencies": [
+            "c4.gph.risques.expliquer-risque-industriel",
+            "c4.gph.risques.expliquer-crise-sanitaire"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-crise-aggravee-par-activites",
+              "text": "Une crise aggravée par les activités humaines, qui a conduit à de nouvelles règles",
+              "correct": true
+            },
+            {
+              "id": "choix-catastrophe-causee-par-volcan",
+              "text": "Une catastrophe causée par un volcan",
+              "correct": false
+            },
+            {
+              "id": "choix-evenement-limite-france",
+              "text": "Un évènement limité à la France",
+              "correct": false
+            }
+          ],
+          "explanation": "Loi de 2003 après AZF. Plans de santé et stocks de masques après la pandémie."
+        },
+        {
+          "id": "ex-message-non-signe-dit-boire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un message non signé dit : « Boire de l’eau chaude tue le virus ! » Que fais-tu ?",
+          "competencies": ["c4.gph.risques.decrire-prevention"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-je-partage-vite-tous",
+              "text": "Je le partage vite à tous.",
+              "correct": false
+            },
+            {
+              "id": "choix-je-verifie-aupres-source",
+              "text": "Je vérifie auprès d’une source officielle avant de le croire.",
+              "correct": true
+            },
+            {
+              "id": "choix-je-crois-car-il",
+              "text": "Je le crois, car il a beaucoup de « j’aime ».",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nombre de partages ne prouve rien. L’OMS a dû démentir cette fausse nouvelle et beaucoup d’autres."
+        },
+        {
+          "id": "ex-pourquoi-nombre-reel-morts-covid",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le nombre réel de morts de la Covid-19 est-il difficile à connaitre ?",
+          "competencies": ["c4.gph.risques.expliquer-crise-sanitaire"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-virus-invisible-oeil-nu",
+              "text": "Le virus est invisible à l’œil nu.",
+              "correct": false
+            },
+            {
+              "id": "choix-oms-refuse-compter",
+              "text": "L’OMS refuse de compter.",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-beaucoup-pays-tous",
+              "text": "Dans beaucoup de pays, tous les décès ne sont pas comptés ou testés.",
+              "correct": true
+            }
+          ],
+          "explanation": "On compare alors le nombre de décès avec celui d’une année ordinaire : c’est la surmortalité."
+        },
+        {
+          "id": "ex-lieu-france-reunit-beaucoup-usines",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lieu de France réunit beaucoup d’usines à risque ?",
+          "competencies": ["c4.gph.risques.expliquer-risque-industriel"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sommets-alpes",
+              "text": "Les sommets des Alpes",
+              "correct": false
+            },
+            {
+              "id": "choix-foret-fontainebleau",
+              "text": "La forêt de Fontainebleau",
+              "correct": false
+            },
+            {
+              "id": "choix-etang-berre-pres-marseille",
+              "text": "L’étang de Berre, près de Marseille",
+              "correct": true
+            }
+          ],
+          "explanation": "On y trouve des raffineries et des usines chimiques, près d’un grand port."
+        }
+      ]
+    }
+  ]
+}

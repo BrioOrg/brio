@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "id": "l-energie",
+  "title": "L’énergie, un défi mondial",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 28,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer les énergies fossiles, nucléaire et renouvelables",
+            "expliquer pourquoi le monde dépend des énergies fossiles",
+            "expliquer ce qu’est la transition énergétique"
+          ]
+        },
+        {
+          "id": "texte-se-chauffer-se",
+          "type": "prose",
+          "text": "Se chauffer, se déplacer, éclairer, fabriquer : tout demande de l’**énergie**. Le monde en consomme de plus en plus. D’où vient-elle ? Et peut-on faire autrement ?"
+        },
+        {
+          "id": "ex-barrage-sur-fleuve-peut-produire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un barrage sur un fleuve peut produire…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-petrole",
+              "text": "du pétrole",
+              "correct": false
+            },
+            {
+              "id": "choix-electricite",
+              "text": "de l’électricité",
+              "correct": true
+            },
+            {
+              "id": "choix-charbon",
+              "text": "du charbon",
+              "correct": false
+            }
+          ],
+          "explanation": "L’eau fait tourner des turbines, comme au Grand barrage de la Renaissance, en Éthiopie."
+        },
+        {
+          "id": "ex-ressource-renouvelable-ressource",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ressource renouvelable est une ressource…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-se-reforme-assez-vite",
+              "text": "qui se reforme assez vite pour ne pas s’épuiser",
+              "correct": true
+            },
+            {
+              "id": "choix-coute-cher",
+              "text": "qui coute cher",
+              "correct": false
+            },
+            {
+              "id": "choix-on-trouve-sous-terre",
+              "text": "que l’on trouve sous terre",
+              "correct": false
+            }
+          ],
+          "explanation": "Le vent et le soleil sont là chaque jour. Le pétrole met des millions d’années à se former."
+        }
+      ]
+    },
+    {
+      "id": "ou-vient-energie",
+      "title": "D’où vient l’énergie ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-energies-fossiles",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Énergies fossiles",
+          "text": "Le **pétrole**, le **charbon** et le **gaz naturel** sont des énergies **fossiles**. Ils viennent de restes de plantes et d’animaux enfouis il y a des millions d’années. Les bruler libère du **CO₂**."
+        },
+        {
+          "id": "tableau-trois-familles-energie",
+          "type": "table",
+          "headers": ["Famille", "Exemples", "Atouts", "Limites"],
+          "rows": [
+            [
+              "Fossiles",
+              "pétrole, charbon, gaz",
+              "faciles à stocker et à transporter",
+              "s’épuisent, réchauffent le climat, polluent l’air"
+            ],
+            [
+              "Nucléaire",
+              "uranium",
+              "peu de CO₂, production régulière",
+              "déchets dangereux longtemps, risque d’accident, cout élevé"
+            ],
+            [
+              "Renouvelables",
+              "eau, vent, soleil, bois",
+              "se renouvellent, émettent souvent peu de CO₂",
+              "dépendent du lieu ou de la météo ; le bois pollue l’air et doit être replanté"
+            ]
+          ],
+          "caption": "Trois familles d’énergie"
+        },
+        {
+          "id": "graphique-energie-consommee-dans",
+          "type": "chart",
+          "kind": "bar",
+          "title": "L’énergie consommée dans le monde en 2025",
+          "xLabel": "Source d’énergie",
+          "yLabel": "Part (%)",
+          "yMax": 35,
+          "yStep": 5,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Part (%)",
+              "data": [
+                {
+                  "label": "Pétrole",
+                  "value": 31
+                },
+                {
+                  "label": "Charbon",
+                  "value": 26
+                },
+                {
+                  "label": "Gaz",
+                  "value": 24
+                },
+                {
+                  "label": "Bois, eau, soleil, vent",
+                  "value": 14
+                },
+                {
+                  "label": "Nucléaire",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en pourcentage. Pétrole 31, charbon 26, gaz 24, énergies renouvelables (bois, eau, soleil, vent et autres) 14, nucléaire 5.",
+          "caption": "Source : Energy Institute et Our World in Data. Nombres arrondis. Les renouvelables comptent aussi les agrocarburants."
+        },
+        {
+          "id": "texte-parmi-energies-renouvelables",
+          "type": "prose",
+          "text": "Parmi les énergies renouvelables, la première est encore le **bois**. Le soleil et le vent progressent vite, mais ne donnent que 3 % de l’énergie du monde."
+        },
+        {
+          "id": "piege-energie-n-pas-electricite",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Énergie n’est pas électricité",
+          "text": "L’électricité n’est qu’une **partie** de l’énergie. Une voiture à essence, une chaudière à gaz ou un avion n’utilisent presque pas d’électricité."
+        },
+        {
+          "id": "ex-laquelle-ces-energies-fossile",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces énergies est fossile ?",
+          "competencies": ["c4.gph.ressources.distinguer-energies"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vent",
+              "text": "Le vent",
+              "correct": false
+            },
+            {
+              "id": "choix-uranium",
+              "text": "L’uranium",
+              "correct": false
+            },
+            {
+              "id": "choix-gaz-naturel",
+              "text": "Le gaz naturel",
+              "correct": true
+            }
+          ],
+          "explanation": "Le vent est renouvelable. L’uranium sert à l’énergie nucléaire : c’est un minerai, pas un reste de plantes ou d’animaux."
+        },
+        {
+          "id": "ex-additionne-petrole-charbon-gaz-part",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Additionne le pétrole, le charbon et le gaz. Quelle part de l’énergie mondiale vient des fossiles ?",
+          "competencies": ["c4.gph.ressources.distinguer-energies"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 81,
+          "tolerance": 0,
+          "unit": "%",
+          "explanation": "31 + 26 + 24 = 81. Environ huit dixièmes de l’énergie du monde viennent des fossiles."
+        },
+        {
+          "id": "ex-inconvenient-commun-soleil-vent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est un inconvénient commun au soleil et au vent ?",
+          "competencies": ["c4.gph.ressources.distinguer-energies"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-s-epuiseront-bientot",
+              "text": "Ils s’épuiseront bientôt.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-produisent-beaucoup-co",
+              "text": "Ils produisent beaucoup de CO₂.",
+              "correct": false
+            },
+            {
+              "id": "choix-leur-production-change-avec",
+              "text": "Leur production change avec la météo.",
+              "correct": true
+            }
+          ],
+          "explanation": "La nuit ou sans vent, il faut une autre source, ou de quoi stocker l’électricité."
+        }
+      ]
+    },
+    {
+      "id": "monde-depend-energies-fossiles",
+      "title": "Un monde qui dépend des énergies fossiles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-petrole-fait-rouler",
+          "type": "prose",
+          "text": "Le **pétrole** fait rouler, voler et naviguer. Il sert aussi à fabriquer des plastiques. Le **charbon** produit une grande partie de l’électricité en **Chine** et en **Inde**, et sert à faire l’acier."
+        },
+        {
+          "id": "image-garzweiler",
+          "type": "image",
+          "asset": "images/l-energie/garzweiler.webp",
+          "alt": "Une mine à ciel ouvert immense. Deux excavatrices géantes, avec une grande roue à godets, creusent des couches de terre brune, jaune et noire. Un petit engin parait minuscule à côté.",
+          "caption": "La mine de charbon de Garzweiler, en Allemagne, en 2013.",
+          "credit": "Photographie : Raimond Spekking. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "carte-petrole",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. De grandes zones de production de pétrole et de gaz : le golfe Persique, les États-Unis, la Russie. De grands consommateurs qui importent : Europe, Chine, Inde, Japon. Des flèches relient le Golfe à l’Asie et à l’Europe.",
+          "caption": "De grandes régions productrices de pétrole et de gaz, et deux routes (zones simplifiées)",
+          "places": [
+            {
+              "name": "Europe",
+              "at": [8, 48.5],
+              "side": "above"
+            },
+            {
+              "name": "Chine",
+              "at": [105, 34],
+              "side": "above"
+            },
+            {
+              "name": "Inde",
+              "at": [78, 21],
+              "side": "above"
+            },
+            {
+              "name": "Japon",
+              "at": [138, 36.5],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Golfe Persique",
+              "tone": 4,
+              "ring": [
+                [43, 31],
+                [48, 31],
+                [57, 24.5],
+                [56, 20],
+                [46, 19],
+                [42, 26]
+              ]
+            },
+            {
+              "name": "Russie",
+              "tone": 4,
+              "ring": [
+                [62, 72],
+                [78, 72],
+                [82, 62],
+                [72, 57],
+                [60, 59]
+              ]
+            },
+            {
+              "name": "États-Unis",
+              "tone": 4,
+              "ring": [
+                [-105, 36],
+                [-97, 38],
+                [-90, 31],
+                [-97, 26.5],
+                [-105, 31]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Route vers l’Asie",
+              "tone": 3,
+              "path": [
+                [56.8, 25.6],
+                [60.5, 22.5],
+                [75, 7],
+                [81, 5],
+                [94.5, 6.2],
+                [97.8, 5.8],
+                [100.6, 3.2],
+                [103.4, 1.1],
+                [104.8, 1.5],
+                [112, 12],
+                [119.5, 21],
+                [123, 24.5],
+                [136, 33.5]
+              ]
+            },
+            {
+              "name": "Route vers l’Europe",
+              "tone": 3,
+              "path": [
+                [56.8, 25.6],
+                [60.5, 22.5],
+                [58, 17.5],
+                [52, 13.5],
+                [45, 12],
+                [43.2, 12.6],
+                [41, 15.5],
+                [37.5, 21.5],
+                [33.8, 27.6],
+                [32.6, 29.8],
+                [32.4, 31.8],
+                [18, 35.5],
+                [11.5, 37.6],
+                [4, 38],
+                [-2, 36.2],
+                [-5.6, 35.9],
+                [-10, 36.6],
+                [-10.2, 44],
+                [-6, 49],
+                [1.4, 50.9],
+                [3, 52]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-fossiles-sont-mal",
+          "type": "prose",
+          "text": "Les fossiles sont **mal répartis**. Les **États-Unis**, l’**Arabie saoudite** et la **Russie** sont les trois premiers producteurs de pétrole. La Chine, l’Europe, l’Inde et le Japon en achètent beaucoup. Une guerre ou une dispute peut faire monter les prix partout, comme en **2022**, après l’attaque de l’Ukraine par la Russie."
+        },
+        {
+          "id": "texte-tout-monde-n",
+          "type": "prose",
+          "text": "Tout le monde n’a pas accès à l’énergie. En 2024, environ **655 millions** de personnes n’ont pas l’**électricité**, surtout en Afrique subsaharienne. Deux milliards cuisinent encore au bois ou au charbon, dont la fumée rend malade."
+        },
+        {
+          "id": "ex-pourquoi-prix-essence-peut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le prix de l’essence peut-il monter en France à cause d’une guerre lointaine ?",
+          "competencies": ["c4.gph.ressources.expliquer-dependance-fossiles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france-produit-tout-son",
+              "text": "La France produit tout son pétrole.",
+              "correct": false
+            },
+            {
+              "id": "choix-france-achete-son-petrole",
+              "text": "La France achète son pétrole à l’étranger.",
+              "correct": true
+            },
+            {
+              "id": "choix-essence-fabriquee-avec-ble",
+              "text": "L’essence est fabriquée avec du blé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pétrole se vend sur un marché mondial. Si un grand producteur vend moins, le prix augmente pour tous."
+        },
+        {
+          "id": "ex-pays-fait-partie-trois-premiers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays fait partie des trois premiers producteurs de pétrole ?",
+          "competencies": ["c4.gph.ressources.expliquer-dependance-fossiles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-arabie-saoudite",
+              "text": "L’Arabie saoudite",
+              "correct": true
+            },
+            {
+              "id": "choix-japon",
+              "text": "Le Japon",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec les États-Unis et la Russie. Le Japon et la France n’en produisent presque pas."
+        },
+        {
+          "id": "ex-ou-vivent-plupart-personnes-sans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où vivent la plupart des personnes sans électricité ?",
+          "competencies": ["c4.gph.ressources.expliquer-dependance-fossiles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "En Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique-subsaharienne",
+              "text": "En Afrique subsaharienne",
+              "correct": true
+            },
+            {
+              "id": "choix-amerique-nord",
+              "text": "En Amérique du Nord",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont surtout des habitants des campagnes, loin des réseaux électriques."
+        }
+      ]
+    },
+    {
+      "id": "transition-energetique",
+      "title": "La transition énergétique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-transition-energetique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Transition énergétique",
+          "text": "La **transition énergétique** est le passage d’un système fondé sur les énergies fossiles à un système qui émet **peu de CO₂**. Elle demande aussi de **consommer moins**."
+        },
+        {
+          "id": "liste-sobriete-utiliser-moins",
+          "type": "list",
+          "items": [
+            "**La sobriété** : utiliser moins. Baisser le chauffage, prendre le train.",
+            "**L’efficacité** : faire pareil avec moins d’énergie. Isoler une maison.",
+            "**Changer de source** : remplacer les fossiles par des renouvelables ou du nucléaire."
+          ]
+        },
+        {
+          "id": "image-eolien",
+          "type": "image",
+          "asset": "images/l-energie/eolien.webp",
+          "alt": "Une longue ligne d’éoliennes blanches se dresse dans une mer calme et s’éloigne vers l’horizon.",
+          "caption": "Le parc éolien de Middelgrunden, en mer, devant Copenhague (Danemark), en 2009.",
+          "credit": "Photographie : Kim Hansen. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 932
+        },
+        {
+          "id": "image-noor",
+          "type": "image",
+          "asset": "images/l-energie/noor.webp",
+          "alt": "Vue large d’un désert ocre. Au milieu, d’immenses champs de panneaux brillants, d’un bleu profond, entourés de routes.",
+          "caption": "La centrale solaire Noor, près de Ouarzazate, au Maroc.",
+          "credit": "Photographie : Richard Allaway. Wikimedia Commons, CC BY 2.0",
+          "width": 1280,
+          "height": 596
+        },
+        {
+          "id": "tableau-choix-differents-source",
+          "type": "table",
+          "headers": [
+            "D’où vient l’électricité ? (2024)",
+            "Fossiles",
+            "Nucléaire",
+            "Renouvelables"
+          ],
+          "rows": [
+            ["Monde", "59 %", "9 %", "32 %"],
+            ["France", "5 %", "68 %", "27 %"],
+            ["Inde", "77 %", "3 %", "20 %"],
+            ["Norvège", "1 %", "0 %", "99 %"],
+            ["Éthiopie", "0 %", "0 %", "100 %"]
+          ],
+          "caption": "Des choix différents. Source : Ember, nombres arrondis"
+        },
+        {
+          "id": "ex-apres-tableau-premiere-source-electricite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le tableau, quelle est la première source d’électricité en France ?",
+          "competencies": ["c4.gph.ressources.expliquer-transition-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-charbon",
+              "text": "Le charbon",
+              "correct": false
+            },
+            {
+              "id": "choix-nucleaire",
+              "text": "Le nucléaire",
+              "correct": true
+            },
+            {
+              "id": "choix-soleil",
+              "text": "Le soleil",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nucléaire donne environ 68 % de l’électricité, les renouvelables 27 %."
+        },
+        {
+          "id": "texte-chaque-pays-part",
+          "type": "prose",
+          "text": "Chaque pays part de ce qu’il a. La **Norvège** a des montagnes et des barrages. La **France** a choisi le **nucléaire** dans les années 1970. Les panneaux solaires coutent beaucoup moins cher qu’il y a quinze ans : ils se développent partout, d’abord en Chine."
+        },
+        {
+          "id": "piege-aucune-energie-n-parfaite",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Aucune énergie n’est parfaite",
+          "text": "Les éoliennes et les panneaux demandent des métaux, extraits de mines. Un barrage peut noyer des villages. Le nucléaire laisse des déchets. Choisir, c’est peser des avantages et des inconvénients, et cela se **débat**."
+        },
+        {
+          "id": "ex-isoler-sa-maison-pour-moins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Isoler sa maison pour moins chauffer, c’est agir sur…",
+          "competencies": ["c4.gph.ressources.expliquer-transition-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-efficacite",
+              "text": "l’efficacité",
+              "correct": true
+            },
+            {
+              "id": "choix-production-petrole",
+              "text": "la production de pétrole",
+              "correct": false
+            },
+            {
+              "id": "choix-prix-charbon",
+              "text": "le prix du charbon",
+              "correct": false
+            }
+          ],
+          "explanation": "On garde la même température avec moins d’énergie."
+        },
+        {
+          "id": "ex-pourquoi-electricite-norvege-elle-presque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’électricité de la Norvège est-elle presque toute renouvelable ?",
+          "competencies": ["c4.gph.ressources.expliquer-transition-energetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-n-utilise-pas",
+              "text": "Elle n’utilise pas d’électricité.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-fait-soleil",
+              "text": "Il y fait soleil toute l’année.",
+              "correct": false
+            },
+            {
+              "id": "choix-ses-montagnes-ses-rivieres",
+              "text": "Ses montagnes et ses rivières permettent beaucoup de barrages.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’hydroélectricité dépend du relief et de la pluie. Un pays plat et sec ne peut pas faire pareil."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-classe-chaque-energie",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Classe chaque énergie.",
+          "competencies": ["c4.gph.ressources.distinguer-energies"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le charbon est une énergie {}. Le vent est une énergie {}. L’uranium sert à l’énergie {}.",
+          "bank": ["fossile", "humaine", "nucléaire", "renouvelable"],
+          "expected": ["fossile", "renouvelable", "nucléaire"],
+          "explanation": "Les fossiles viennent d’anciens êtres vivants. Le vent se renouvelle. L’uranium est un minerai."
+        },
+        {
+          "id": "ex-lien-entre-energies-fossiles-climat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le lien entre les énergies fossiles et le climat ?",
+          "competencies": [
+            "c4.gph.ressources.distinguer-energies",
+            "c4.gph.ressources.expliquer-dependance-fossiles"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bruler-libere-co-rechauffe",
+              "text": "Les bruler libère du CO₂, qui réchauffe la planète.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-refroidissent-air",
+              "text": "Elles refroidissent l’air.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-aucun",
+              "text": "Il n’y a aucun lien.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le CO₂ est un gaz à effet de serre. C’est la première raison de la transition énergétique."
+        },
+        {
+          "id": "ex-ethiopie-produit-electricite-100-renouvelable",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’Éthiopie produit une électricité 100 % renouvelable. Pourtant, son problème principal est que…",
+          "competencies": [
+            "c4.gph.ressources.expliquer-dependance-fossiles",
+            "c4.gph.ressources.expliquer-transition-energetique"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-air-y-manque-co",
+              "text": "l’air y manque de CO₂",
+              "correct": false
+            },
+            {
+              "id": "choix-barrages-polluent-mer",
+              "text": "les barrages polluent la mer",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-habitants-n-ont",
+              "text": "beaucoup d’habitants n’ont pas l’électricité",
+              "correct": true
+            }
+          ],
+          "explanation": "Une énergie propre ne suffit pas : il faut aussi que chacun y ait accès."
+        },
+        {
+          "id": "ex-dans-liste-geste-releve-sobriete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans la liste, quel geste relève de la sobriété ?",
+          "competencies": ["c4.gph.ressources.expliquer-transition-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-aller-pied-college-lieu",
+              "text": "Aller à pied au collège au lieu d’y aller en voiture",
+              "correct": true
+            },
+            {
+              "id": "choix-acheter-deuxieme-television",
+              "text": "Acheter une deuxième télévision",
+              "correct": false
+            },
+            {
+              "id": "choix-chauffer-piece-vide",
+              "text": "Chauffer une pièce vide",
+              "correct": false
+            }
+          ],
+          "explanation": "La sobriété, c’est renoncer à une consommation dont on peut se passer."
+        },
+        {
+          "id": "ex-pourquoi-pays-ne-peut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un pays ne peut-il pas arrêter le pétrole du jour au lendemain ?",
+          "competencies": ["c4.gph.ressources.expliquer-dependance-fossiles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-interdit-par-onu",
+              "text": "C’est interdit par l’ONU.",
+              "correct": false
+            },
+            {
+              "id": "choix-petrole-renouvelable",
+              "text": "Le pétrole est renouvelable.",
+              "correct": false
+            },
+            {
+              "id": "choix-transports-usines-chauffage-dependent",
+              "text": "Transports, usines et chauffage en dépendent encore.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut du temps et de l’argent pour changer véhicules, bâtiments et machines. Il faut aussi aider ceux qui travaillent dans ces secteurs."
+        },
+        {
+          "id": "ex-village-refuse-parc-eolien-autre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un village refuse un parc éolien, un autre l’accepte. Que fait le géographe ?",
+          "competencies": ["c4.gph.ressources.expliquer-transition-energetique"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-decide-raison",
+              "text": "Il décide qui a raison.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ecoute-raisons-chacun",
+              "text": "Il écoute les raisons de chacun et compare les effets.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-dit-vent-n",
+              "text": "Il dit que le vent n’existe pas.",
+              "correct": false
+            }
+          ],
+          "explanation": "Paysage, bruit, emplois, climat, argent pour la commune : ces raisons s’opposent. C’est un débat de citoyens."
+        }
+      ]
+    }
+  ]
+}

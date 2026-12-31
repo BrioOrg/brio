@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "id": "l-eglise-au-moyen-age",
+  "title": "L’Église au Moyen Âge",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer la place de l’Église dans la vie des gens",
+            "distinguer les prêtres et les moines",
+            "reconnaitre une église romane et une église gothique"
+          ]
+        },
+        {
+          "id": "texte-moyen-age-occident",
+          "type": "prose",
+          "text": "Au Moyen Âge, en Occident, presque tout le monde est **chrétien** et suit l’Église de Rome. L’Église accompagne chacun de la naissance à la mort. Elle est aussi riche et puissante. Attention à la majuscule : l’**Église** est l’institution, une **église** est un bâtiment."
+        },
+        {
+          "id": "ex-dirige-eglise-occident",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui dirige l’Église d’Occident ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pape",
+              "text": "Le pape",
+              "correct": true
+            },
+            {
+              "id": "choix-patriarche",
+              "text": "Le patriarche",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-france",
+              "text": "Le roi de France",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pape est l’évêque de Rome. Le patriarche dirige l’Église de Constantinople."
+        },
+        {
+          "id": "ex-monastere-peut-il-etre-seigneur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un monastère peut-il être seigneur ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-seuls-chevaliers-peuvent",
+              "text": "Non, seuls les chevaliers le peuvent.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-moines-n-ont",
+              "text": "Non, les moines n’ont pas de terres.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-il-peut-posseder",
+              "text": "Oui, il peut posséder des terres et des tenures.",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup de seigneuries appartiennent à des abbayes ou à des évêques."
+        }
+      ]
+    },
+    {
+      "id": "eglise-presente-partout",
+      "title": "Une Église présente partout",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-dans-chaque-paroisse",
+          "type": "prose",
+          "text": "Dans chaque **paroisse**, les cloches donnent l’heure et appellent aux prières. L’Église enseigne qu’après la mort, chacun sera jugé : le **paradis** ou l’**enfer**. Les fidèles cherchent donc à gagner leur **salut**."
+        },
+        {
+          "id": "liste-sacrements-bapteme-mariage",
+          "type": "list",
+          "items": [
+            "**Les sacrements** : baptême, mariage, derniers sacrements… Ce sont des gestes sacrés donnés par un prêtre.",
+            "**Les pèlerinages** : on marche jusqu’à Rome, Jérusalem ou **Saint-Jacques-de-Compostelle**, en Espagne.",
+            "**Les dons** : on donne de l’argent ou des terres à l’Église.",
+            "**Les fêtes** : Noël, Pâques, les jours des saints rythment l’année."
+          ]
+        },
+        {
+          "id": "texte-eglise-s-occupe",
+          "type": "prose",
+          "text": "L’Église s’occupe aussi des **écoles**, des **hôpitaux** et des **pauvres**. Elle demande aux chevaliers d’arrêter de se battre certains jours : c’est la **trêve de Dieu**. Mais en **1095**, le pape appelle aussi à la **croisade**, pour prendre Jérusalem. Elle perçoit un impôt, la **dime**, environ un dixième des récoltes."
+        },
+        {
+          "id": "def-excommunier",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Excommunier",
+          "text": "**Excommunier** quelqu’un, c’est l’exclure de l’Église. Il n’a plus droit aux sacrements. Même un roi peut être excommunié."
+        },
+        {
+          "id": "piege-ceux-ne-sont-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ceux qui ne sont pas chrétiens, ou pas comme l’Église le veut",
+          "text": "Des communautés **juives** vivent dans de nombreuses villes. Elles sont parfois protégées, souvent maltraitées, et les rois de France les expulsent plusieurs fois. Des chrétiens qui refusent certaines idées de l’Église sont appelés **hérétiques**. Au XIIIe siècle, un tribunal, l’**Inquisition**, les poursuit."
+        },
+        {
+          "id": "ex-dime",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que la dime ?",
+          "competencies": ["c4.his.eglise.expliquer-role-eglise"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pelerinage-rome",
+              "text": "Un pèlerinage à Rome",
+              "correct": false
+            },
+            {
+              "id": "choix-impot-paye-eglise-environ",
+              "text": "Un impôt payé à l’Église, environ un dixième de la récolte",
+              "correct": true
+            },
+            {
+              "id": "choix-livre-prieres",
+              "text": "Un livre de prières",
+              "correct": false
+            }
+          ],
+          "explanation": "« Dime » vient du latin decima, « dixième »."
+        },
+        {
+          "id": "ex-pourquoi-roi-craint-il-etre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un roi craint-il d’être excommunié ?",
+          "competencies": ["c4.his.eglise.expliquer-role-eglise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-perdrait-vue",
+              "text": "Il perdrait la vue.",
+              "correct": false
+            },
+            {
+              "id": "choix-ses-sujets-chretiens-pourraient",
+              "text": "Ses sujets chrétiens pourraient ne plus lui obéir.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-devrait-devenir-moine",
+              "text": "Il devrait devenir moine.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’excommunié est exclu de l’Église. Ses vassaux peuvent se dire libérés de leur serment."
+        },
+        {
+          "id": "ex-cherche-surtout-pelerin-marche-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que cherche surtout un pèlerin qui marche vers Compostelle ?",
+          "competencies": ["c4.his.eglise.expliquer-role-eglise"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-salut-pardon-ses",
+              "text": "Son salut et le pardon de ses fautes",
+              "correct": true
+            },
+            {
+              "id": "choix-or",
+              "text": "De l’or",
+              "correct": false
+            },
+            {
+              "id": "choix-nouvelle-seigneurie",
+              "text": "Une nouvelle seigneurie",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pèlerinage est un effort offert à Dieu. On espère aussi parfois une guérison."
+        }
+      ]
+    },
+    {
+      "id": "deux-clerges",
+      "title": "Deux clergés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-clerge",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Clergé",
+          "text": "Le **clergé** est l’ensemble des personnes au service de l’Église. Les autres chrétiens sont les **laïcs**."
+        },
+        {
+          "id": "tableau-seculier-ou-regulier",
+          "type": "table",
+          "headers": ["Clergé séculier", "Clergé régulier"],
+          "rows": [
+            ["curés, évêques, pape", "moines, moniales, abbés, abbesses"],
+            ["vivent au milieu des fidèles", "vivent en communauté, souvent dans un monastère"],
+            [
+              "disent la messe, donnent les sacrements",
+              "suivent une règle : prier, travailler, obéir"
+            ]
+          ],
+          "caption": "Séculier ou régulier ?"
+        },
+        {
+          "id": "texte-regulier-vient-latin",
+          "type": "prose",
+          "text": "« Régulier » vient du latin *regula*, la **règle**. La plus suivie est celle de **saint Benoit**, écrite au VIe siècle. Les moines prient plusieurs fois par jour, même la nuit. Ils copient des livres et cultivent des terres, avec l’aide de paysans."
+        },
+        {
+          "id": "image-senanque",
+          "type": "image",
+          "asset": "images/l-eglise-au-moyen-age/senanque.webp",
+          "alt": "Une abbaye de pierre grise, basse et sans décor, avec un petit clocher carré. Elle est au pied d’une colline boisée, derrière un champ de lavande en fleur.",
+          "caption": "L’abbaye de Sénanque (Vaucluse), fondée en 1148 par des moines cisterciens.",
+          "credit": "Photographie : Guillaume 1995. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 856
+        },
+        {
+          "id": "texte-abbayes-cluny-puis",
+          "type": "prose",
+          "text": "Les abbayes de **Cluny**, puis de **Citeaux**, créent des centaines de monastères en Europe. Des femmes dirigent aussi des abbayes : à **Fontevraud**, une abbesse commande des moniales **et** des moines. Au XIIIe siècle, de nouveaux ordres, les **franciscains** et les **dominicains**, vivent en ville et prêchent dans les rues."
+        },
+        {
+          "id": "ex-moniale-vit-dans-monastere-suit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une moniale vit dans un monastère et suit une règle. À quel clergé appartient-elle ?",
+          "competencies": ["c4.his.eglise.distinguer-clerges"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-clerge-seculier",
+              "text": "Au clergé séculier",
+              "correct": false
+            },
+            {
+              "id": "choix-aucun-seuls-hommes-font",
+              "text": "À aucun, seuls les hommes en font partie",
+              "correct": false
+            },
+            {
+              "id": "choix-clerge-regulier",
+              "text": "Au clergé régulier",
+              "correct": true
+            }
+          ],
+          "explanation": "Régulier vient de « règle ». Les moniales vivent en communauté, comme les moines."
+        },
+        {
+          "id": "ex-pourquoi-abbaye-elle-souvent-construite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une abbaye est-elle souvent construite loin des villes ?",
+          "competencies": ["c4.his.eglise.distinguer-clerges"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-etre-plus-pres",
+              "text": "Pour être plus près du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-villes-interdisent",
+              "text": "Parce que les villes l’interdisent",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-prier-travailler-ecart",
+              "text": "Pour prier et travailler à l’écart du monde",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est l’idéal des moines cisterciens. Les franciscains, eux, choisissent de vivre en ville."
+        },
+        {
+          "id": "ex-associe-chaque-personne-son-role",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque personne à son rôle.",
+          "competencies": ["c4.his.eglise.distinguer-clerges"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le {} s’occupe d’une paroisse. L’{} dirige un diocèse, qui réunit de nombreuses paroisses. L’{} dirige un monastère.",
+          "bank": ["abbé", "curé", "évêque", "vassal"],
+          "expected": ["curé", "évêque", "abbé"],
+          "explanation": "Curé et évêque sont du clergé séculier. L’abbé est du clergé régulier."
+        }
+      ]
+    },
+    {
+      "id": "roman-ou-gothique",
+      "title": "Roman ou gothique ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-partir-xe-siecle",
+          "type": "prose",
+          "text": "À partir du Xe siècle, on construit des milliers d’églises. L’art **roman** s’épanouit aux XIe et XIIe siècles. L’art **gothique** nait en Ile-de-France vers **1140**, à Saint-Denis, et gagne l’Europe."
+        },
+        {
+          "id": "image-conques",
+          "type": "image",
+          "asset": "images/l-eglise-au-moyen-age/conques.webp",
+          "alt": "Un village de maisons aux toits gris sur une colline. En son centre, une grande église de pierre aux murs épais, avec deux tours à la façade et une tour à huit côtés, plus loin sur le toit.",
+          "caption": "L’abbatiale Sainte-Foy de Conques (Aveyron), construite surtout aux XIe et XIIe siècles : une église romane.",
+          "credit": "Photographie : Krzysztof Golik. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "image-amiens",
+          "type": "image",
+          "asset": "images/l-eglise-au-moyen-age/amiens.webp",
+          "alt": "La façade blanche et très haute d’une cathédrale. En bas, trois grands portails pointus couverts de sculptures. Au-dessus, une rangée de statues et une grande fenêtre ronde. En haut, deux tours de hauteurs différentes.",
+          "caption": "La cathédrale d’Amiens (Somme), commencée en 1220 : une église gothique.",
+          "credit": "Photographie : Jean-Pol GRANDMONT. Wikimedia Commons, CC BY 3.0",
+          "width": 717,
+          "height": 1100
+        },
+        {
+          "id": "tableau-deux-facons-batir",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Art roman", "Art gothique"],
+          "rows": [
+            ["Époque", "surtout XIe et XIIe siècles", "à partir du XIIe siècle"],
+            ["Arcs", "en plein cintre (demi-cercle)", "brisés (en pointe)"],
+            [
+              "Murs",
+              "épais, soutenus par des contreforts",
+              "plus fins, soutenus par des arcs-boutants"
+            ],
+            ["Fenêtres", "petites", "grandes, avec des vitraux"],
+            ["Impression", "solide, sombre", "haut, lumineux"]
+          ],
+          "caption": "Deux façons de bâtir"
+        },
+        {
+          "id": "def-arc-boutant",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Arc-boutant",
+          "text": "Un **arc-boutant** est un arc de pierre placé **dehors**, contre le mur. Il retient la poussée de la voute. Le mur peut alors être percé de grandes fenêtres."
+        },
+        {
+          "id": "texte-cathedrale-eglise-eveque",
+          "type": "prose",
+          "text": "Une cathédrale est l’église de l’**évêque**. La voute d’Amiens monte à **42 mètres**. Vitraux et sculptures racontent des scènes de la Bible à des fidèles qui, pour beaucoup, ne savent pas lire. La ville montre aussi sa richesse."
+        },
+        {
+          "id": "ex-eglise-murs-epais-petites-fenetres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une église a des murs épais, de petites fenêtres et des arcs en demi-cercle. Elle est…",
+          "competencies": ["c4.his.eglise.comparer-roman-gothique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-romane",
+              "text": "romane",
+              "correct": true
+            },
+            {
+              "id": "choix-gothique",
+              "text": "gothique",
+              "correct": false
+            },
+            {
+              "id": "choix-byzantine",
+              "text": "byzantine",
+              "correct": false
+            }
+          ],
+          "explanation": "L’arc en plein cintre et les murs épais sont romans. Le gothique a des arcs brisés et de grands vitraux."
+        },
+        {
+          "id": "ex-pourquoi-eglises-gothiques-ont-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les églises gothiques ont-elles de si grandes fenêtres ?",
+          "competencies": ["c4.his.eglise.comparer-roman-gothique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-verre-porte-voute",
+              "text": "Le verre porte la voute.",
+              "correct": false
+            },
+            {
+              "id": "choix-arcs-boutants-soutiennent-murs",
+              "text": "Les arcs-boutants soutiennent les murs, qu’on peut donc ouvrir.",
+              "correct": true
+            },
+            {
+              "id": "choix-murs-sont-plus-epais",
+              "text": "Les murs sont plus épais que dans l’art roman.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le poids de la voute passe par ses arcs, les piliers et les arcs-boutants. Le mur ne porte presque plus rien."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-lequel-ces-hommes-fait-partie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces hommes fait partie du clergé séculier ?",
+          "competencies": ["c4.his.eglise.distinguer-clerges"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moine-senanque",
+              "text": "Un moine de Sénanque",
+              "correct": false
+            },
+            {
+              "id": "choix-chevalier",
+              "text": "Un chevalier",
+              "correct": false
+            },
+            {
+              "id": "choix-cure-village",
+              "text": "Le curé d’un village",
+              "correct": true
+            }
+          ],
+          "explanation": "Le curé vit parmi les fidèles. Le moine suit une règle. Le chevalier est un laïc."
+        },
+        {
+          "id": "ex-regarde-cathedrale-amiens-indice-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la cathédrale d’Amiens. Quel indice montre qu’elle est gothique ?",
+          "competencies": ["c4.his.eglise.comparer-roman-gothique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-amiens"
+          },
+          "choices": [
+            {
+              "id": "choix-ses-portails-ses-arcs",
+              "text": "Ses portails et ses arcs se terminent en pointe.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-deux-tours",
+              "text": "Elle a deux tours.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-pierre",
+              "text": "Elle est en pierre.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’arc brisé est la marque du gothique. Des églises romanes ont aussi deux tours et sont en pierre."
+        },
+        {
+          "id": "ex-paysan-recolte-50-sacs-ble",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un paysan récolte 50 sacs de blé. Il donne la dime. Combien de sacs lui reste-t-il environ ?",
+          "competencies": ["c4.his.eglise.expliquer-role-eglise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-5",
+              "text": "5",
+              "correct": false
+            },
+            {
+              "id": "choix-40",
+              "text": "40",
+              "correct": false
+            },
+            {
+              "id": "choix-45",
+              "text": "45",
+              "correct": true
+            }
+          ],
+          "explanation": "La dime est environ un dixième : 50 ÷ 10 = 5 sacs. Il en reste 50 − 5 = 45, avant de payer le seigneur."
+        },
+        {
+          "id": "ex-nous-apprend-grande-cathedrale-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend une grande cathédrale sur la ville où elle est construite ?",
+          "competencies": [
+            "c4.his.eglise.comparer-roman-gothique",
+            "c4.his.eglise.expliquer-role-eglise"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-n-pas-eveque",
+              "text": "La ville n’a pas d’évêque.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-assez-riche-croyante",
+              "text": "La ville est assez riche et croyante pour un chantier très long.",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-gouvernee-par-moines",
+              "text": "La ville est gouvernée par des moines.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un chantier dure des dizaines d’années et coute cher. Bourgeois, évêque, artisans et fidèles y participent. Une cathédrale est toujours l’église d’un évêque."
+        },
+        {
+          "id": "ex-role-eglise-joue-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel rôle l’Église joue-t-elle dans la guerre ?",
+          "competencies": ["c4.his.eglise.expliquer-role-eglise"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-essaie-limiter-entre",
+              "text": "Elle essaie de la limiter entre chrétiens, mais elle appelle aussi à la croisade.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-interdit-toutes-guerres",
+              "text": "Elle interdit toutes les guerres.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ne-s-mele",
+              "text": "Elle ne s’en mêle pas.",
+              "correct": false
+            }
+          ],
+          "explanation": "La trêve de Dieu limite les combats entre chrétiens. En 1095, le pape appelle à la croisade."
+        },
+        {
+          "id": "ex-dans-art-gothique-quoi-sert",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans l’art gothique, à quoi sert un vitrail, en plus de laisser entrer la lumière ?",
+          "competencies": ["c4.his.eglise.comparer-roman-gothique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soutenir-voute",
+              "text": "À soutenir la voute",
+              "correct": false
+            },
+            {
+              "id": "choix-raconter-scenes-bible",
+              "text": "À raconter des scènes de la Bible",
+              "correct": true
+            },
+            {
+              "id": "choix-appeler-fideles",
+              "text": "À appeler les fidèles",
+              "correct": false
+            }
+          ],
+          "explanation": "Beaucoup de fidèles ne savent pas lire. Images, sculptures et sermons les instruisent."
+        },
+        {
+          "id": "ex-moines-copient-livres-pourquoi-important",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les moines copient des livres. Pourquoi est-ce important pour nous ?",
+          "competencies": ["c4.his.eglise.distinguer-clerges"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-textes-antiquite-nous-sont",
+              "text": "Des textes de l’Antiquité nous sont parvenus grâce à eux.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-ont-invente-alphabet",
+              "text": "Ils ont inventé l’alphabet.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-imprime-premiers",
+              "text": "Ils ont imprimé les premiers journaux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans copies, un texte disparait. Les savants byzantins et musulmans en ont aussi sauvé beaucoup."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "id": "l-humanisme-et-la-renaissance",
+  "title": "L’humanisme et la Renaissance",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 28,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qu’est un humaniste",
+            "décrire une œuvre de la Renaissance",
+            "montrer comment les savoirs changent aux XVe et XVIe siècles"
+          ]
+        },
+        {
+          "id": "texte-xve-xvie-siecles",
+          "type": "prose",
+          "text": "Aux XVe et XVIe siècles, des artistes et des savants d’Europe disent vivre une époque nouvelle. Ils admirent l’**Antiquité** et veulent la faire « renaitre ». On appelle ce mouvement la **Renaissance**. Il commence en **Italie**, où les villes sont riches et entourées de ruines romaines."
+        },
+        {
+          "id": "ex-periode-appartiennent-athenes-rome-antiques",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quelle période appartiennent Athènes et Rome antiques ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-moyen-age",
+              "text": "Au Moyen Âge",
+              "correct": false
+            },
+            {
+              "id": "choix-prehistoire",
+              "text": "À la Préhistoire",
+              "correct": false
+            },
+            {
+              "id": "choix-antiquite",
+              "text": "À l’Antiquité",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Antiquité va de l’invention de l’écriture à la fin de l’Empire romain d’Occident."
+        },
+        {
+          "id": "ex-comment-copie-t-on-livre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment copie-t-on un livre en Europe avant 1450 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-avec-ordinateur",
+              "text": "Avec un ordinateur",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-souvent-main",
+              "text": "Le plus souvent à la main",
+              "correct": true
+            },
+            {
+              "id": "choix-avec-photocopieuse",
+              "text": "Avec une photocopieuse",
+              "correct": false
+            }
+          ],
+          "explanation": "Des moines, puis des copistes des villes recopient chaque page. Un livre est rare et cher."
+        }
+      ]
+    },
+    {
+      "id": "humanistes",
+      "title": "Les humanistes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-humaniste",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Humaniste",
+          "text": "Un **humaniste** est un savant de la Renaissance qui étudie les textes de l’Antiquité et place l’**être humain** au centre de sa réflexion."
+        },
+        {
+          "id": "liste-lire-textes-origine",
+          "type": "list",
+          "items": [
+            "**Lire les textes d’origine**, en latin, en grec, en hébreu, et corriger les erreurs des copistes.",
+            "**Faire confiance à la raison** et à l’éducation : un enfant bien instruit devient meilleur.",
+            "**Voyager et s’écrire** : ils forment une communauté dans toute l’Europe."
+          ]
+        },
+        {
+          "id": "texte-plus-celebre-erasme",
+          "type": "prose",
+          "text": "Le plus célèbre est **Érasme** de Rotterdam (vers 1466-1536). En France, **Rabelais** se moque dans ses romans d’une éducation où l’on apprend sans comprendre. La plupart des humanistes sont **chrétiens** : ils veulent mieux connaitre la Bible, pas la rejeter."
+        },
+        {
+          "id": "texte-femmes-instruites-y",
+          "type": "prose",
+          "text": "Des femmes instruites y participent, même si l’université leur est fermée : **Christine de Pizan** défend l’intelligence des femmes dès 1405. La reine **Marguerite de Navarre**, sœur de François Ier, écrit et protège des savants."
+        },
+        {
+          "id": "ex-pourquoi-humaniste-apprend-il-grec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un humaniste apprend-il le grec ?",
+          "competencies": ["c4.his.renaissance.definir-humanisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-lire-textes-anciens",
+              "text": "Pour lire les textes anciens dans leur langue d’origine",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-parler-sultan",
+              "text": "Pour parler au sultan",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-etre-elu-pape",
+              "text": "Pour être élu pape",
+              "correct": false
+            }
+          ],
+          "explanation": "Une traduction peut contenir des erreurs. Revenir au texte est la règle d’or des humanistes."
+        },
+        {
+          "id": "ex-idee-humaniste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle idée est humaniste ?",
+          "competencies": ["c4.his.renaissance.definir-humanisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ne-faut-rien",
+              "text": "Il ne faut rien lire d’ancien.",
+              "correct": false
+            },
+            {
+              "id": "choix-etre-humain-ne-peut",
+              "text": "L’être humain ne peut rien comprendre.",
+              "correct": false
+            },
+            {
+              "id": "choix-education-permet-chacun-s",
+              "text": "L’éducation permet à chacun de s’améliorer.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les humanistes ont confiance dans la raison et admirent les auteurs de l’Antiquité."
+        },
+        {
+          "id": "ex-peut-on-dire-humanistes-rejettent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Peut-on dire que les humanistes rejettent la religion ?",
+          "competencies": ["c4.his.renaissance.definir-humanisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-ils-brulent-bibles",
+              "text": "Oui, ils brulent les bibles.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-plupart-sont-chretiens",
+              "text": "Non, la plupart sont chrétiens et veulent mieux lire la Bible.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-ils-adorent-dieux",
+              "text": "Oui, ils adorent les dieux grecs.",
+              "correct": false
+            }
+          ],
+          "explanation": "Érasme publie le Nouveau Testament en grec. Admirer les textes antiques n’est pas croire en leurs dieux."
+        }
+      ]
+    },
+    {
+      "id": "artistes-nouveaux",
+      "title": "Des artistes nouveaux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-florence-banquiers-comme",
+          "type": "prose",
+          "text": "À **Florence**, des banquiers comme les **Médicis** paient des artistes : ce sont des **mécènes**. À Rome, les papes font de même. L’artiste n’est plus vu comme un simple artisan : il peut devenir célèbre."
+        },
+        {
+          "id": "image-athenes",
+          "type": "image",
+          "asset": "images/l-humanisme-et-la-renaissance/athenes.webp",
+          "alt": "Grande peinture murale en arc. Des dizaines de personnages en habits antiques discutent, lisent ou écrivent sur des marches, sous de hautes voutes. Deux hommes marchent au centre ; l’un montre le ciel, l’autre tend la main vers l’avant.",
+          "caption": "*L’École d’Athènes*, fresque de Raphaël au palais du Vatican (Rome), 1509-1511.",
+          "credit": "Musées du Vatican. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 993
+        },
+        {
+          "id": "texte-centre-philosophes-grecs",
+          "type": "prose",
+          "text": "Au centre, les philosophes grecs **Platon** (le doigt vers le ciel) et **Aristote**. Raphaël réunit des savants qui n’ont pas vécu à la même époque. L’architecture rappelle les monuments romains. Toutes les lignes du sol et des voutes se dirigent vers un même point, entre les deux hommes."
+        },
+        {
+          "id": "def-perspective",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Perspective",
+          "text": "La **perspective** est une technique qui donne l’impression de profondeur sur une surface plate. Les lignes semblent se rejoindre en un **point de fuite**."
+        },
+        {
+          "id": "image-joconde",
+          "type": "image",
+          "asset": "images/l-humanisme-et-la-renaissance/joconde.webp",
+          "alt": "Portrait d’une femme assise, les mains croisées. Elle a de longs cheveux bruns et un léger sourire. Derrière elle, un paysage de montagnes et d’eau devient bleuté et flou au loin.",
+          "caption": "*La Joconde*, de Léonard de Vinci, vers 1503-1519. Musée du Louvre, Paris.",
+          "credit": "Musée du Louvre, Paris. Wikimedia Commons, domaine public",
+          "width": 738,
+          "height": 1100
+        },
+        {
+          "id": "texte-leonard-vinci-peint",
+          "type": "prose",
+          "text": "**Léonard de Vinci** peint une vraie personne, sans doute **Lisa Gherardini**, l’épouse d’un marchand de Florence. Il n’y a presque pas de contours : les couleurs se fondent. C’est le **sfumato**. Au loin, tout devient bleu et flou, comme dans la réalité."
+        },
+        {
+          "id": "etapes-decrire-oeuvre-quatre",
+          "type": "steps",
+          "title": "Décrire une œuvre en quatre étapes",
+          "steps": [
+            {
+              "text": "**Présenter** : titre, artiste, date, lieu, technique."
+            },
+            {
+              "text": "**Décrire** : ce que l’on voit, du premier plan à l’arrière-plan."
+            },
+            {
+              "text": "**Expliquer** : la perspective, la lumière, les références à l’Antiquité."
+            },
+            {
+              "text": "**Interpréter** : ce que l’artiste ou le mécène a voulu dire."
+            }
+          ]
+        },
+        {
+          "id": "ex-dans-ecole-athenes-rappelle-antiquite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans L’École d’Athènes, qu’est-ce qui rappelle l’Antiquité ?",
+          "competencies": ["c4.his.renaissance.analyser-oeuvre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-athenes"
+          },
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-palais-pape-visible-loin",
+              "text": "Le palais du pape visible au loin",
+              "correct": false
+            },
+            {
+              "id": "choix-architecture-romaine",
+              "text": "L’architecture à la romaine",
+              "correct": true
+            },
+            {
+              "id": "choix-livres-imprimes",
+              "text": "Les livres imprimés",
+              "correct": false
+            },
+            {
+              "id": "choix-philosophes-grecs",
+              "text": "Les philosophes grecs",
+              "correct": true
+            }
+          ],
+          "explanation": "Platon et Aristote sont grecs. Les voutes et les statues imitent les monuments romains."
+        },
+        {
+          "id": "ex-ou-se-rejoignent-lignes-fuite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se rejoignent les lignes de fuite de cette fresque ?",
+          "competencies": ["c4.his.renaissance.analyser-oeuvre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-athenes"
+          },
+          "choices": [
+            {
+              "id": "choix-entre-deux-personnages-centre",
+              "text": "Entre les deux personnages du centre",
+              "correct": true
+            },
+            {
+              "id": "choix-bas-gauche",
+              "text": "En bas à gauche",
+              "correct": false
+            },
+            {
+              "id": "choix-sommet-arc",
+              "text": "Au sommet de l’arc",
+              "correct": false
+            }
+          ],
+          "explanation": "Le regard va tout droit vers Platon et Aristote. La perspective met les personnages importants en valeur."
+        },
+        {
+          "id": "ex-dans-joconde-comment-leonard-donne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans La Joconde, comment Léonard donne-t-il l’impression que le paysage est loin ?",
+          "competencies": ["c4.his.renaissance.analyser-oeuvre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-joconde"
+          },
+          "choices": [
+            {
+              "id": "choix-il-peint-noir",
+              "text": "Il le peint en noir.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-peint-plus-bleu",
+              "text": "Il le peint plus bleu et plus flou.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-entoure-trait-epais",
+              "text": "Il l’entoure d’un trait épais.",
+              "correct": false
+            }
+          ],
+          "explanation": "On appelle cela la perspective atmosphérique. Regarde des montagnes par temps clair : elles bleuissent avec la distance."
+        }
+      ]
+    },
+    {
+      "id": "nouveaux-savoirs",
+      "title": "De nouveaux savoirs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-vers-1450-mayence",
+          "type": "prose",
+          "text": "Vers **1450**, à Mayence, **Gutenberg** met au point en Europe l’**imprimerie à caractères mobiles** en métal. Des caractères mobiles existaient déjà en **Chine** et en **Corée**. En cinquante ans, des **millions** de livres sont imprimés en Europe. Ils coutent bien moins cher que des livres copiés à la main."
+        },
+        {
+          "id": "image-imprimeur",
+          "type": "image",
+          "asset": "images/l-humanisme-et-la-renaissance/imprimeur.webp",
+          "alt": "Gravure d’un atelier. Au premier plan, un homme retire une feuille d’une grande presse en bois, un autre étale de l’encre. Au fond, deux hommes prennent des lettres dans des casiers. Deux piles de papier sont posées devant eux.",
+          "caption": "L’atelier de l’imprimeur, gravure de Jost Amman, 1568.",
+          "credit": "Jost Amman. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 645
+        },
+        {
+          "id": "texte-savants-observent-lieu",
+          "type": "prose",
+          "text": "Des savants **observent** au lieu de seulement répéter les anciens livres. Le médecin **André Vésale** dissèque des corps et publie en **1543** un grand livre d’anatomie. Il corrige des erreurs du médecin grec Galien."
+        },
+        {
+          "id": "image-vesale",
+          "type": "image",
+          "asset": "images/l-humanisme-et-la-renaissance/vesale.webp",
+          "alt": "Gravure en noir et blanc. Un corps humain debout, sans peau, montre tous ses muscles. Derrière lui, un paysage avec des maisons.",
+          "caption": "Les muscles du corps, planche du livre d’anatomie d’André Vésale, 1543.",
+          "credit": "André Vésale, De humani corporis fabrica. Wikimedia Commons, domaine public",
+          "width": 637,
+          "height": 1100
+        },
+        {
+          "id": "texte-meme-annee-polonais",
+          "type": "prose",
+          "text": "La même année, le Polonais **Nicolas Copernic** affirme que la Terre tourne autour du **Soleil**. On croyait que le Soleil tournait autour de la Terre. Son idée mettra plus d’un siècle à s’imposer. L’Église condamne **Galilée**, qui la défend, en **1633**."
+        },
+        {
+          "id": "tableau-deux-idees-univers",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Géocentrisme", "Héliocentrisme"],
+          "rows": [
+            ["Au centre", "la Terre", "le Soleil"],
+            ["Défenseur", "Ptolémée (IIe siècle)", "Copernic (1543)"],
+            [
+              "Ce qui bouge",
+              "le Soleil et les planètes autour de la Terre",
+              "la Terre et les planètes autour du Soleil"
+            ]
+          ],
+          "caption": "Deux idées de l’Univers"
+        },
+        {
+          "id": "ex-changement-apporte-imprimerie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel changement apporte l’imprimerie ?",
+          "competencies": ["c4.his.renaissance.expliquer-nouveaux-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tout-monde-sait-lire",
+              "text": "Tout le monde sait lire aussitôt.",
+              "correct": false
+            },
+            {
+              "id": "choix-livres-disparaissent",
+              "text": "Les livres disparaissent.",
+              "correct": false
+            },
+            {
+              "id": "choix-livres-deviennent-plus-nombreux",
+              "text": "Les livres deviennent plus nombreux et moins chers.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les idées circulent plus vite. Mais la plupart des Européens ne savent pas encore lire."
+        },
+        {
+          "id": "ex-comment-vesale-corrige-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Vésale corrige-t-il les erreurs de Galien ?",
+          "competencies": ["c4.his.renaissance.expliquer-nouveaux-savoirs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-observant-lui-meme-corps",
+              "text": "En observant lui-même des corps",
+              "correct": true
+            },
+            {
+              "id": "choix-relisant-dix-fois-galien",
+              "text": "En relisant dix fois Galien",
+              "correct": false
+            },
+            {
+              "id": "choix-demandant-roi",
+              "text": "En demandant au roi",
+              "correct": false
+            }
+          ],
+          "explanation": "Observer, vérifier, comparer : c’est une nouvelle façon de travailler. Galien avait surtout disséqué des animaux."
+        },
+        {
+          "id": "ex-defend-copernic",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que défend Copernic ?",
+          "competencies": ["c4.his.renaissance.expliquer-nouveaux-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-terre-tourne-autour-soleil",
+              "text": "La Terre tourne autour du Soleil.",
+              "correct": true
+            },
+            {
+              "id": "choix-soleil-tourne-autour-terre",
+              "text": "Le Soleil tourne autour de la Terre.",
+              "correct": false
+            },
+            {
+              "id": "choix-terre-plate",
+              "text": "La Terre est plate.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est l’héliocentrisme, du grec helios, le Soleil. On savait depuis l’Antiquité que la Terre est ronde."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-banquier-paie-peintre-accueille-chez",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un banquier paie un peintre et l’accueille chez lui. Ce banquier est…",
+          "competencies": ["c4.his.renaissance.analyser-oeuvre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-humaniste",
+              "text": "un humaniste",
+              "correct": false
+            },
+            {
+              "id": "choix-compagnon",
+              "text": "un compagnon",
+              "correct": false
+            },
+            {
+              "id": "choix-mecene",
+              "text": "un mécène",
+              "correct": true
+            }
+          ],
+          "explanation": "Un mécène aide les artistes avec son argent. Les Médicis, à Florence, en sont un exemple."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.renaissance.definir-humanisme",
+            "c4.his.renaissance.expliquer-nouveaux-savoirs"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les {} étudient les textes de l’Antiquité. Grâce à l’{}, leurs idées circulent dans toute l’Europe.",
+          "bank": ["astrolabe", "humanistes", "imprimerie", "mécènes"],
+          "expected": ["humanistes", "imprimerie"],
+          "explanation": "L’humanisme et l’imprimerie grandissent ensemble."
+        },
+        {
+          "id": "ex-peinture-montre-rue-maisons-rapetissent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une peinture montre une rue. Les maisons rapetissent et les lignes se rejoignent au loin. Le peintre utilise…",
+          "competencies": ["c4.his.renaissance.analyser-oeuvre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mosaique",
+              "text": "la mosaïque",
+              "correct": false
+            },
+            {
+              "id": "choix-perspective",
+              "text": "la perspective",
+              "correct": true
+            },
+            {
+              "id": "choix-arc-boutant",
+              "text": "l’arc-boutant",
+              "correct": false
+            }
+          ],
+          "explanation": "Les lignes se rejoignent au point de fuite. On a une impression de profondeur."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-gutenberg-n",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que Gutenberg n’a pas tout inventé ?",
+          "competencies": ["c4.his.renaissance.expliquer-nouveaux-savoirs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grecs-imprimaient-deja-livres",
+              "text": "Les Grecs imprimaient déjà des livres.",
+              "correct": false
+            },
+            {
+              "id": "choix-chine-coree-avaient-deja",
+              "text": "La Chine et la Corée avaient déjà des caractères mobiles.",
+              "correct": true
+            },
+            {
+              "id": "choix-vesale-imprimait-avant-lui",
+              "text": "Vésale imprimait avant lui.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il met au point une méthode efficace : caractères en métal, encre grasse, presse. Rien ne prouve qu’il ait connu l’invention asiatique."
+        },
+        {
+          "id": "ex-pourquoi-renaissance-commence-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Renaissance commence-t-elle en Italie ?",
+          "competencies": [
+            "c4.his.renaissance.definir-humanisme",
+            "c4.his.renaissance.analyser-oeuvre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ses-villes-sont-riches",
+              "text": "Ses villes sont riches et entourées de ruines romaines.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-seul-pays-chretien",
+              "text": "Elle est le seul pays chrétien.",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-y-ete-decouverte",
+              "text": "L’Amérique y a été découverte.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le commerce donne de l’argent aux mécènes. Les monuments antiques servent de modèles. Des savants byzantins y apportent aussi des textes grecs."
+        },
+        {
+          "id": "ex-point-commun-relie-vesale-copernic",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun relie Vésale et Copernic ?",
+          "competencies": ["c4.his.renaissance.expliquer-nouveaux-savoirs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-ont-peint-vatican",
+              "text": "Ils ont peint au Vatican.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-navigue-avec",
+              "text": "Ils ont navigué avec Magellan.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-remettent-cause-disaient",
+              "text": "Ils remettent en cause ce que disaient des auteurs anciens.",
+              "correct": true
+            }
+          ],
+          "explanation": "Admirer les Anciens n’empêche pas de les corriger. Vésale corrige Galien, Copernic corrige Ptolémée."
+        }
+      ]
+    }
+  ]
+}

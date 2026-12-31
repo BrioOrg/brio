@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "id": "la-naissance-de-l-islam",
+  "title": "La naissance de l’islam",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer la naissance de l’islam dans le temps et dans l’espace",
+            "distinguer ce que rapporte la tradition et ce que montrent les historiens",
+            "connaitre les principales croyances et pratiques de l’islam"
+          ]
+        },
+        {
+          "id": "texte-viie-siecle-nouvelle",
+          "type": "prose",
+          "text": "Au VIIe siècle, une nouvelle religion nait en **Arabie** : l’**islam**. En cent ans environ, un empire dirigé par des musulmans s’étend de l’Espagne à l’Indus. Comment tout a-t-il commencé, et comment le sait-on ?"
+        },
+        {
+          "id": "ex-monotheisme-religion-croit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un monothéisme est une religion qui croit en…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plusieurs-dieux",
+              "text": "plusieurs dieux",
+              "correct": false
+            },
+            {
+              "id": "choix-seul-dieu",
+              "text": "un seul dieu",
+              "correct": true
+            },
+            {
+              "id": "choix-aucun-dieu",
+              "text": "aucun dieu",
+              "correct": false
+            }
+          ],
+          "explanation": "« Mono » veut dire « un seul ». Le judaïsme et le christianisme sont des monothéismes. Le polythéisme croit en plusieurs dieux."
+        },
+        {
+          "id": "ex-an-622-appartient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’an 622 appartient au…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vie-siecle",
+              "text": "VIe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-viiie-siecle",
+              "text": "VIIIe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-viie-siecle",
+              "text": "VIIe siècle",
+              "correct": true
+            }
+          ],
+          "explanation": "Le VIIe siècle va de 601 à 700."
+        }
+      ]
+    },
+    {
+      "id": "arabie-viie-siecle",
+      "title": "L’Arabie au VIIe siècle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-arabie-grande-peninsule",
+          "type": "prose",
+          "text": "L’Arabie est une grande péninsule, en partie désertique. Des **nomades** y élèvent des chameaux et des moutons. D’autres habitants vivent dans des **oasis** ou dans des villes de marchands, comme **La Mecque**. Des **caravanes** relient le Yémen à la Syrie."
+        },
+        {
+          "id": "carte-arabie",
+          "type": "map",
+          "base": "atlantique-indus",
+          "alt": "Carte de l’Afrique du Nord et de l’Asie de l’Ouest. La Mecque et Médine sont à l’ouest de l’Arabie, près de la mer Rouge. Au nord se trouvent l’Empire byzantin et l’Empire perse.",
+          "caption": "L’Arabie et ses voisins vers 600 (limites simplifiées). L’Empire byzantin a aussi des terres plus à l’ouest",
+          "places": [
+            {
+              "name": "La Mecque",
+              "at": [39.83, 21.42],
+              "side": "below"
+            },
+            {
+              "name": "Médine",
+              "at": [39.61, 24.47],
+              "side": "left"
+            },
+            {
+              "name": "Damas",
+              "at": [36.3, 33.5],
+              "side": "above"
+            },
+            {
+              "name": "Constantinople",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "Arabie",
+              "at": [47, 20.5],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire byzantin (partie orientale)",
+              "tone": 3,
+              "ring": [
+                [10.5, 33],
+                [11, 37],
+                [16, 38],
+                [20, 40],
+                [24, 42.5],
+                [28.5, 42],
+                [36, 42],
+                [41, 41],
+                [40, 38],
+                [38, 35],
+                [36, 31.5],
+                [34.5, 29],
+                [32.5, 28.5],
+                [31, 24.2],
+                [29.5, 28],
+                [25, 31],
+                [20, 30.5]
+              ]
+            },
+            {
+              "name": "Empire perse",
+              "tone": 4,
+              "ring": [
+                [40.5, 37.5],
+                [44, 41],
+                [49, 41],
+                [49, 38],
+                [54, 37.5],
+                [60, 38],
+                [66, 37],
+                [66, 30],
+                [62, 25.5],
+                [57, 26.5],
+                [51.5, 27.5],
+                [48, 30],
+                [44, 31],
+                [41, 34.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-selon-tradition-musulmane",
+          "type": "prose",
+          "text": "Selon la tradition musulmane, beaucoup d’habitants croient alors en **plusieurs dieux**. À La Mecque, un sanctuaire en forme de cube, la **Kaaba**, abrite leurs statues. Il y a aussi des **juifs** et des **chrétiens** en Arabie."
+        },
+        {
+          "id": "frise-islam",
+          "type": "timeline",
+          "title": "Les débuts de l’islam",
+          "from": 560,
+          "to": 680,
+          "step": 20,
+          "periods": [
+            {
+              "name": "Vie de Mahomet, selon la tradition",
+              "from": 570,
+              "to": 632,
+              "tone": 3
+            },
+            {
+              "name": "Quatre premiers califes",
+              "from": 632,
+              "to": 661,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Hégire",
+              "year": 622
+            },
+            {
+              "name": "Mort de Mahomet",
+              "year": 632
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-grand-ensemble-terres-islam",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel grand ensemble de terres l’islam nait-il ?",
+          "competencies": ["c4.his.islam.situer-naissance-islam"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peninsule-arabie",
+              "text": "La péninsule d’Arabie",
+              "correct": true
+            },
+            {
+              "id": "choix-asie-mineure",
+              "text": "L’Asie Mineure",
+              "correct": false
+            },
+            {
+              "id": "choix-peninsule-iberique",
+              "text": "La péninsule Ibérique",
+              "correct": false
+            }
+          ],
+          "explanation": "La Mecque et Médine sont dans l’ouest de l’Arabie. L’Asie Mineure est la Turquie actuelle, la péninsule Ibérique réunit l’Espagne et le Portugal."
+        },
+        {
+          "id": "ex-quels-sont-deux-grands-empires",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels sont les deux grands empires voisins de l’Arabie vers 600 ?",
+          "competencies": ["c4.his.islam.situer-naissance-islam"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire-byzantin-empire-perse",
+              "text": "L’Empire byzantin et l’Empire perse",
+              "correct": true
+            },
+            {
+              "id": "choix-empire-romain-occident-empire",
+              "text": "L’Empire romain d’Occident et l’Empire carolingien",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-alexandre-egypte-pharaons",
+              "text": "L’Empire d’Alexandre et l’Égypte des pharaons",
+              "correct": false
+            }
+          ],
+          "explanation": "La carte les montre au nord. L’Empire d’Occident a disparu en 476 et l’Empire carolingien nait plus tard."
+        },
+        {
+          "id": "ex-pourquoi-idees-nouvelles-circulent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des idées nouvelles circulent-elles à La Mecque ?",
+          "competencies": ["c4.his.islam.situer-naissance-islam"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-ile",
+              "text": "La ville est une ile.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-capitale-perse",
+              "text": "La ville est la capitale de la Perse.",
+              "correct": false
+            },
+            {
+              "id": "choix-caravanes-marchands-y-passent",
+              "text": "Des caravanes de marchands y passent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les marchands transportent des produits, mais aussi des récits et des croyances. En voyage, ils rencontrent des juifs, des chrétiens et des polythéistes."
+        }
+      ]
+    },
+    {
+      "id": "mahomet-tradition-histoire",
+      "title": "Mahomet : la tradition et l’histoire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-voici-raconte-tradition",
+          "type": "prose",
+          "text": "Voici ce que raconte la **tradition musulmane**, c’est-à-dire le récit transmis par les croyants. **Mahomet** (en arabe, **Muhammad**) nait à La Mecque vers **570**. Vers 610, dans une grotte, l’ange **Gabriel** lui transmet la parole d’un dieu unique, **Allah**. Allah veut dire « Dieu » en arabe."
+        },
+        {
+          "id": "etapes-recit-tradition",
+          "type": "steps",
+          "title": "Le récit de la tradition",
+          "steps": [
+            {
+              "text": "Mahomet demande aux habitants d’abandonner leurs dieux. Beaucoup de riches Mecquois refusent."
+            },
+            {
+              "text": "En **622**, il quitte La Mecque avec ses compagnons pour **Médine**. Ce départ s’appelle l’**hégire**."
+            },
+            {
+              "text": "À Médine, il devient un chef religieux, politique et militaire."
+            },
+            {
+              "text": "En **630**, il revient à La Mecque. Les statues de la Kaaba sont détruites."
+            },
+            {
+              "text": "Il meurt à Médine en **632**."
+            }
+          ]
+        },
+        {
+          "id": "def-hegire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Hégire",
+          "text": "L’**hégire** (« émigration » en arabe) est le départ de Mahomet pour Médine, en **622**. C’est l’année 1 du calendrier musulman."
+        },
+        {
+          "id": "texte-disent-historiens-recits",
+          "type": "prose",
+          "text": "Que disent les **historiens** ? Les récits complets de la vie de Mahomet ont été écrits plus de **cent ans** après sa mort. Pour les vérifier, on cherche des documents plus anciens : inscriptions, pièces de monnaie, textes de voisins byzantins ou arméniens, premiers manuscrits du **Coran**."
+        },
+        {
+          "id": "image-coran-birmingham",
+          "type": "image",
+          "asset": "images/la-naissance-de-l-islam/coran-birmingham.webp",
+          "alt": "Deux feuilles de parchemin brun, abimées sur les bords, couvertes de lignes d’une écriture arabe ancienne, tracée à l’encre brune.",
+          "caption": "Feuilles d’un très ancien manuscrit du Coran, conservées à Birmingham (Royaume-Uni). Datée en laboratoire, la peau remonte au VIe ou au VIIe siècle.",
+          "credit": "Université de Birmingham. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 833
+        },
+        {
+          "id": "piege-croire-savoir",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Croire et savoir",
+          "text": "L’historien ne dit pas si une religion est vraie ou fausse. Qu’un ange ait parlé à Mahomet relève de la **croyance**. Que Mahomet ait existé et dirigé une communauté à Médine est un **fait** admis par les historiens."
+        },
+        {
+          "id": "ex-ange-gabriel-transmet-mahomet-parole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« L’ange Gabriel transmet à Mahomet la parole de Dieu. » De quoi s’agit-il ?",
+          "competencies": ["c4.his.islam.distinguer-tradition-histoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fait-prouve-par-fouilles",
+              "text": "D’un fait prouvé par des fouilles",
+              "correct": false
+            },
+            {
+              "id": "choix-croyance-musulmans",
+              "text": "D’une croyance des musulmans",
+              "correct": true
+            },
+            {
+              "id": "choix-invention-historiens",
+              "text": "D’une invention des historiens",
+              "correct": false
+            }
+          ],
+          "explanation": "Un croyant y voit une vérité de sa foi. L’historien constate que des femmes et des hommes y croient ; il ne peut pas le prouver ni le démentir."
+        },
+        {
+          "id": "ex-pourquoi-historiens-cherchent-ils-documents",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les historiens cherchent-ils des documents du VIIe siècle ?",
+          "competencies": ["c4.his.islam.distinguer-tradition-histoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-recits-complets-vie-mahomet",
+              "text": "Les récits complets de la vie de Mahomet sont écrits longtemps après.",
+              "correct": true
+            },
+            {
+              "id": "choix-recits-plus-recents-sont",
+              "text": "Les récits plus récents sont tous écrits en latin.",
+              "correct": false
+            },
+            {
+              "id": "choix-tradition-ne-donne-aucune",
+              "text": "La tradition ne donne aucune date.",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus un document est proche des faits, plus il est utile. Un récit écrit cent ans après peut avoir changé."
+        },
+        {
+          "id": "ex-se-passe-t-il-622",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en 622 ?",
+          "competencies": [
+            "c4.his.islam.situer-naissance-islam",
+            "c4.his.islam.distinguer-tradition-histoire"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mahomet-meurt",
+              "text": "Mahomet meurt.",
+              "correct": false
+            },
+            {
+              "id": "choix-mahomet-quitte-mecque-pour",
+              "text": "Mahomet quitte La Mecque pour Médine.",
+              "correct": true
+            },
+            {
+              "id": "choix-musulmans-prennent-constantinople",
+              "text": "Les musulmans prennent Constantinople.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est l’hégire, le début du calendrier musulman. Mahomet meurt dix ans plus tard, en 632."
+        },
+        {
+          "id": "ex-comment-sait-on-parchemin-birmingham",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment sait-on que ce parchemin de Birmingham est très ancien ?",
+          "competencies": ["c4.his.islam.distinguer-tradition-histoire"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-coran-birmingham"
+          },
+          "choices": [
+            {
+              "id": "choix-date-ecrite-chiffres-dessus",
+              "text": "Une date est écrite en chiffres dessus.",
+              "correct": false
+            },
+            {
+              "id": "choix-mahomet-signe",
+              "text": "Mahomet l’a signé.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-date-laboratoire-peau",
+              "text": "On a daté en laboratoire la peau dont il est fait.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le parchemin est une peau d’animal. Le carbone 14 permet d’estimer quand l’animal a vécu. L’encre, elle, peut être un peu plus récente."
+        }
+      ]
+    },
+    {
+      "id": "croient-font-musulmans",
+      "title": "Ce que croient et font les musulmans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-islam-musulman",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Islam, musulman",
+          "text": "**Islam** est un mot arabe qui veut dire « soumission à Dieu ». Un **musulman** ou une **musulmane** est une personne dont la religion est l’islam."
+        },
+        {
+          "id": "texte-livre-sacre-coran",
+          "type": "prose",
+          "text": "Le livre sacré est le **Coran**. Pour les musulmans, il contient la parole de Dieu transmise à Mahomet. Il est divisé en **114 sourates**. On y retrouve **Abraham**, **Moïse** et **Jésus**, que l’islam considère comme des **prophètes**. Mahomet est pour les musulmans le dernier prophète."
+        },
+        {
+          "id": "liste-profession-foi-dire",
+          "type": "list",
+          "items": [
+            "**La profession de foi** : dire que Dieu est unique et que Mahomet est son prophète.",
+            "**La prière** : cinq fois par jour, tourné vers La Mecque.",
+            "**L’aumône** : donner une partie de ses biens aux pauvres.",
+            "**Le jeûne** : ne pas manger ni boire de l’aube au coucher du soleil pendant le mois de **ramadan**.",
+            "**Le pèlerinage** à La Mecque, une fois dans sa vie si on le peut."
+          ]
+        },
+        {
+          "id": "texte-on-appelle-ces",
+          "type": "prose",
+          "text": "On appelle ces cinq pratiques les **cinq piliers de l’islam**. Le lieu de prière en commun est la **mosquée**. Ses fidèles y trouvent souvent une cour avec de l’eau pour se laver, un **minaret** d’où l’on appelle à la prière, et une niche, le **mihrab**, qui indique la direction de La Mecque."
+        },
+        {
+          "id": "image-kaaba",
+          "type": "image",
+          "asset": "images/la-naissance-de-l-islam/kaaba.webp",
+          "alt": "Une foule immense entoure un grand cube recouvert d’un tissu noir orné d’une bande dorée, dans la cour d’une mosquée.",
+          "caption": "La Kaaba, à La Mecque, pendant un pèlerinage au XXIe siècle.",
+          "credit": "Photographie : Adli Wahid. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1000,
+          "height": 668
+        },
+        {
+          "id": "piege-arabe-musulman-ne-sont",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Arabe » et « musulman » ne sont pas synonymes",
+          "text": "Est **arabe** une personne dont la langue et la culture sont arabes ; il y a des Arabes chrétiens. La majorité des musulmans d’aujourd’hui ne sont pas arabes : l’Indonésie est l’un des pays qui en comptent le plus."
+        },
+        {
+          "id": "ex-livre-sacre-musulmans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le livre sacré des musulmans ?",
+          "competencies": ["c4.his.islam.connaitre-croyances-pratiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-coran",
+              "text": "Le Coran",
+              "correct": true
+            },
+            {
+              "id": "choix-torah",
+              "text": "La Torah",
+              "correct": false
+            },
+            {
+              "id": "choix-evangiles",
+              "text": "Les Évangiles",
+              "correct": false
+            }
+          ],
+          "explanation": "La Torah est le livre sacré des juifs. Les Évangiles racontent la vie de Jésus et font partie de la Bible chrétienne."
+        },
+        {
+          "id": "ex-quoi-sert-mihrab-dans-mosquee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert le mihrab dans une mosquée ?",
+          "competencies": ["c4.his.islam.connaitre-croyances-pratiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-appeler-priere",
+              "text": "À appeler à la prière",
+              "correct": false
+            },
+            {
+              "id": "choix-indiquer-direction-mecque",
+              "text": "À indiquer la direction de La Mecque",
+              "correct": true
+            },
+            {
+              "id": "choix-garder-tresor-ville",
+              "text": "À garder le trésor de la ville",
+              "correct": false
+            }
+          ],
+          "explanation": "Les musulmans prient tournés vers La Mecque. L’appel à la prière se fait du haut du minaret."
+        },
+        {
+          "id": "ex-partagent-judaisme-christianisme-islam",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que partagent le judaïsme, le christianisme et l’islam ?",
+          "competencies": ["c4.his.islam.connaitre-croyances-pratiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-meme-livre-sacre",
+              "text": "Le même livre sacré",
+              "correct": false
+            },
+            {
+              "id": "choix-personnage-abraham",
+              "text": "Le personnage d’Abraham",
+              "correct": true
+            },
+            {
+              "id": "choix-meme-lieu-pelerinage-obligatoire",
+              "text": "Le même lieu de pèlerinage obligatoire",
+              "correct": false
+            },
+            {
+              "id": "choix-croyance-seul-dieu",
+              "text": "La croyance en un seul Dieu",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont trois monothéismes, et tous trois parlent d’Abraham. Chacun a ses textes et ses pratiques."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.islam.situer-naissance-islam",
+            "c4.his.islam.connaitre-croyances-pratiques"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’islam nait en {} au VIIe siècle. Son livre sacré est le {}.",
+          "bank": ["Arabie", "calendrier", "Coran", "Égypte"],
+          "expected": ["Arabie", "Coran"],
+          "explanation": "La Mecque et Médine sont en Arabie. Le Coran est le livre sacré des musulmans."
+        },
+        {
+          "id": "ex-associe-ne-pas-manger-ni",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Associe : « ne pas manger ni boire de l’aube au coucher du soleil » est…",
+          "competencies": ["c4.his.islam.connaitre-croyances-pratiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-aumone",
+              "text": "l’aumône",
+              "correct": false
+            },
+            {
+              "id": "choix-pelerinage",
+              "text": "le pèlerinage",
+              "correct": false
+            },
+            {
+              "id": "choix-jeune-ramadan",
+              "text": "le jeûne du ramadan",
+              "correct": true
+            }
+          ],
+          "explanation": "L’aumône est un don aux pauvres. Le pèlerinage est un voyage à La Mecque."
+        },
+        {
+          "id": "ex-manuel-ecrit-tradition-musulmane-rapporte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un manuel écrit : « La tradition musulmane rapporte que Mahomet est né vers 570. » Pourquoi cette précision ?",
+          "competencies": ["c4.his.islam.distinguer-tradition-histoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-dire-mahomet-n",
+              "text": "Pour dire que Mahomet n’a pas existé",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-dire-date-certaine",
+              "text": "Pour dire que la date est certaine",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-dire-ou-vient",
+              "text": "Pour dire d’où vient l’information",
+              "correct": true
+            }
+          ],
+          "explanation": "L’historien indique toujours sa source. Aucun document de l’époque ne donne la date de naissance de Mahomet."
+        },
+        {
+          "id": "ex-combien-annees-separent-hegire-mort",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Combien d’années séparent l’hégire de la mort de Mahomet, d’après la frise ?",
+          "competencies": ["c4.his.islam.situer-naissance-islam"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 10,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "632 − 622 = 10."
+        },
+        {
+          "id": "ex-phrase-ecrite-par-historien-prudent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase est écrite par un historien prudent ?",
+          "competencies": ["c4.his.islam.distinguer-tradition-histoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-coran-parole-dieu",
+              "text": "« Le Coran est la parole de Dieu. »",
+              "correct": false
+            },
+            {
+              "id": "choix-selon-musulmans-coran-parole",
+              "text": "« Selon les musulmans, le Coran est la parole de Dieu. »",
+              "correct": true
+            },
+            {
+              "id": "choix-coran-ne-vaut-rien",
+              "text": "« Le Coran ne vaut rien. »",
+              "correct": false
+            }
+          ],
+          "explanation": "« Selon les musulmans » dit qui croit quoi. « Le Coran est la parole de Dieu » est la phrase d’un croyant. « Le Coran ne vaut rien » juge au lieu d’expliquer."
+        },
+        {
+          "id": "ex-ou-mahomet-se-rend-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où Mahomet se rend-il pendant l’hégire ?",
+          "competencies": ["c4.his.islam.situer-naissance-islam"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-medine",
+              "text": "À Médine",
+              "correct": true
+            },
+            {
+              "id": "choix-damas",
+              "text": "À Damas",
+              "correct": false
+            },
+            {
+              "id": "choix-jerusalem",
+              "text": "À Jérusalem",
+              "correct": false
+            }
+          ],
+          "explanation": "Il part de La Mecque pour Médine, plus au nord, elle aussi en Arabie."
+        },
+        {
+          "id": "ex-sont-abraham-moise-jesus-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui sont Abraham, Moïse et Jésus pour les musulmans ?",
+          "competencies": ["c4.his.islam.connaitre-croyances-pratiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prophetes",
+              "text": "Des prophètes",
+              "correct": true
+            },
+            {
+              "id": "choix-califes",
+              "text": "Des califes",
+              "correct": false
+            },
+            {
+              "id": "choix-dieux",
+              "text": "Des dieux",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour les croyants, un prophète transmet la parole de Dieu. L’islam reconnait des prophètes cités aussi par la Bible. Mais pour les musulmans, il n’y a qu’un seul Dieu : un prophète n’est pas un dieu."
+        }
+      ]
+    }
+  ]
+}

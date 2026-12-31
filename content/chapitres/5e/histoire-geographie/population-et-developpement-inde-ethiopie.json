@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "id": "population-et-developpement-inde-ethiopie",
+  "title": "Population et développement : l’Inde et l’Éthiopie",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer les effets de la croissance de la population en Inde",
+            "expliquer les besoins d’un pays africain, l’Éthiopie",
+            "comparer les deux pays"
+          ]
+        },
+        {
+          "id": "texte-population-augmente-vite",
+          "type": "prose",
+          "text": "Une population qui augmente vite, est-ce une chance ou une difficulté ? Les deux ! Allons voir deux pays : l’**Inde**, le plus peuplé du monde, et l’**Éthiopie**, le deuxième pays le plus peuplé d’Afrique."
+        },
+        {
+          "id": "ex-pendant-transition-demographique-population-augmente",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pendant la transition démographique, la population augmente vite car…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-naissances-baissent-avant-deces",
+              "text": "les naissances baissent avant les décès",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-augmentent",
+              "text": "les deux augmentent",
+              "correct": false
+            },
+            {
+              "id": "choix-deces-baissent-avant-naissances",
+              "text": "les décès baissent avant les naissances",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup de naissances et peu de décès : l’écart est grand."
+        },
+        {
+          "id": "ex-developpement-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le développement, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-augmentation-surface-pays",
+              "text": "l’augmentation de la surface d’un pays",
+              "correct": false
+            },
+            {
+              "id": "choix-amelioration-conditions-vie-sante",
+              "text": "l’amélioration des conditions de vie : santé, école, revenus",
+              "correct": true
+            },
+            {
+              "id": "choix-construction-monuments",
+              "text": "la construction de monuments",
+              "correct": false
+            }
+          ],
+          "explanation": "On parle de développement durable quand cette amélioration ne met pas en danger les générations futures."
+        },
+        {
+          "id": "carte-deux-pays",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. L’Inde est en Asie du Sud. L’Éthiopie est dans l’est de l’Afrique.",
+          "caption": "Deux pays à étudier",
+          "places": [
+            {
+              "name": "Inde",
+              "at": [78, 22],
+              "side": "right"
+            },
+            {
+              "name": "Éthiopie",
+              "at": [39, 9],
+              "side": "left"
+            },
+            {
+              "name": "France",
+              "at": [2.5, 46.5],
+              "side": "above"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inde-pays-emergent",
+      "title": "L’Inde, un pays émergent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-2023-inde-devenue",
+          "type": "prose",
+          "text": "En **2023**, l’Inde est devenue le pays le plus peuplé du monde, devant la Chine : environ **1,44 milliard** d’habitants. En 1950, elle en avait 346 millions. Pourtant, la croissance ralentit : en 2023, chaque femme a en moyenne **2 enfants**, contre près de 6 en 1950."
+        },
+        {
+          "id": "def-esperance-vie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Espérance de vie",
+          "text": "L’**espérance de vie** est l’âge moyen que peut espérer atteindre un nouveau-né, si les conditions de santé ne changent pas."
+        },
+        {
+          "id": "tableau-inde-progresse-vite",
+          "type": "table",
+          "headers": ["Inde", "En 1990", "En 2023"],
+          "rows": [
+            ["Espérance de vie", "59 ans", "72 ans"],
+            ["Enfants morts avant 5 ans, sur 100 naissances", "13", "3"],
+            ["Part de la population en ville", "26 %", "35 %"],
+            ["Richesse produite par habitant et par an (PIB), en dollars", "2 100", "8 900"]
+          ],
+          "caption": "L’Inde progresse vite. Sources : ONU, Banque mondiale. Dollars corrigés des différences de prix"
+        },
+        {
+          "id": "def-pays-emergent",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Pays émergent",
+          "text": "Un **pays émergent** est un pays dont l’économie grandit vite et qui prend de l’importance dans le monde, même si une partie des habitants reste pauvre."
+        },
+        {
+          "id": "texte-inde-fabrique-medicaments",
+          "type": "prose",
+          "text": "L’Inde fabrique des médicaments, des voitures et des **logiciels**. **Bangalore** (Bengaluru) est une capitale mondiale de l’informatique. En **2023**, l’Inde a posé un engin près du **pôle Sud de la Lune**."
+        },
+        {
+          "id": "image-delhi",
+          "type": "image",
+          "asset": "images/population-et-developpement-inde-ethiopie/delhi.webp",
+          "alt": "Un métro argenté à bande rouge et blanche, portes ouvertes, est à quai dans une station souterraine propre et éclairée.",
+          "caption": "Le métro de Delhi, ouvert en 2002, est devenu l’un des plus longs du monde.",
+          "credit": "Photographie : Chippu Abraham. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "id": "texte-mais-defis-restent",
+          "type": "prose",
+          "text": "Mais les défis restent énormes. Des millions de personnes vivent dans des **bidonvilles**. Des villes manquent d’eau et l’air y est très pollué. Beaucoup de femmes n’ont pas d’emploi payé. Les campagnes, où vivent encore **deux habitants sur trois**, sont souvent plus pauvres."
+        },
+        {
+          "id": "ex-montre-inde-pays-emergent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui montre que l’Inde est un pays émergent ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-economie-grandit-vite",
+              "text": "Son économie grandit vite et elle envoie des engins sur la Lune.",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-ses-habitants-sont",
+              "text": "Tous ses habitants sont riches.",
+              "correct": false
+            },
+            {
+              "id": "choix-sa-population-diminue",
+              "text": "Sa population diminue.",
+              "correct": false
+            }
+          ],
+          "explanation": "Émergent veut dire « qui sort de l’eau » : le pays monte, mais une partie des habitants reste pauvre."
+        },
+        {
+          "id": "ex-s-il-passe-entre-1990",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que s’est-il passé entre 1990 et 2023 pour les jeunes enfants en Inde ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-inde"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-beaucoup-plus-meurent-avant",
+              "text": "Beaucoup plus meurent avant 5 ans.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-plus-survivent-jusqu",
+              "text": "Beaucoup plus survivent jusqu’à 5 ans.",
+              "correct": true
+            },
+            {
+              "id": "choix-rien-n-change",
+              "text": "Rien n’a changé.",
+              "correct": false
+            }
+          ],
+          "explanation": "13 décès sur 100 naissances en 1990, 3 en 2023. Vaccins, eau potable et soins expliquent ce progrès."
+        },
+        {
+          "id": "ex-pourquoi-population-nombreuse-peut-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une population nombreuse peut-elle être une chance pour l’Inde ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-plus-place",
+              "text": "Il y a plus de place pour chacun.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus besoin d’écoles.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-jeunes-adultes-peuvent",
+              "text": "Beaucoup de jeunes adultes peuvent travailler et créer.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est une chance si ces jeunes sont formés et trouvent un emploi. Sinon, le chômage augmente."
+        }
+      ]
+    },
+    {
+      "id": "ethiopie-population-tres-jeune",
+      "title": "L’Éthiopie, une population très jeune",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-ethiopie-compte-environ",
+          "type": "prose",
+          "text": "L’Éthiopie compte environ **129 millions** d’habitants en 2023, contre 18 millions en 1950. Chaque femme a en moyenne **4 enfants**, contre 7 en 1990. La moitié des habitants a moins de **19 ans**."
+        },
+        {
+          "id": "tableau-ethiopie-progresse-aussi",
+          "type": "table",
+          "headers": ["Éthiopie", "En 1990", "En 2023"],
+          "rows": [
+            ["Espérance de vie", "45 ans", "67 ans"],
+            ["Enfants morts avant 5 ans, sur 100 naissances", "20", "5"],
+            ["Part de la population en ville", "13 %", "23 %"],
+            ["Richesse produite par habitant et par an (PIB), en dollars", "900", "2 800"]
+          ],
+          "caption": "L’Éthiopie progresse aussi. Sources : ONU, Banque mondiale. Dollars corrigés des différences de prix"
+        },
+        {
+          "id": "image-addis",
+          "type": "image",
+          "asset": "images/population-et-developpement-inde-ethiopie/addis.webp",
+          "alt": "Au loin, des dizaines d’immeubles modernes et des grues, sous un ciel nuageux. Au premier plan, une pelouse et beaucoup d’arbres.",
+          "caption": "Addis-Abeba, la capitale de l’Éthiopie, en 2012. La ville a encore beaucoup grandi depuis.",
+          "credit": "Photographie : Simfan34. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-pays-construit-ecoles",
+          "type": "prose",
+          "text": "Le pays construit des écoles, des centres de santé, des routes et de grands **barrages**. Mais plus de quatre habitants sur dix n’ont pas d’**eau potable** près de chez eux, et environ la moitié n’a pas l’**électricité**. Entre 2020 et 2022, une **guerre** dans la région du Tigré a tué et déplacé énormément de personnes."
+        },
+        {
+          "id": "texte-chaque-annee-environ",
+          "type": "prose",
+          "text": "Chaque année, environ **3 millions** d’habitants s’ajoutent. Il faut donc ouvrir de nouvelles classes et créer des emplois **juste pour garder** le même niveau. La sécheresse menace aussi les récoltes, dont vivent la plupart des familles."
+        },
+        {
+          "id": "piege-afrique-n-pas-pays",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’Afrique n’est pas un pays",
+          "text": "Ce qui est vrai en Éthiopie ne l’est pas partout. L’Afrique réunit **54 pays** reconnus par l’ONU. L’espérance de vie dépasse 75 ans au Maroc et reste sous 60 ans au Tchad."
+        },
+        {
+          "id": "ex-pourquoi-ethiopie-doit-elle-ouvrir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Éthiopie doit-elle ouvrir de nouvelles écoles chaque année ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-africain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nombre-enfants-augmente",
+              "text": "Le nombre d’enfants augmente.",
+              "correct": true
+            },
+            {
+              "id": "choix-anciennes-ecoles-sont-toutes",
+              "text": "Les anciennes écoles sont toutes détruites.",
+              "correct": false
+            },
+            {
+              "id": "choix-adultes-retournent-ecole",
+              "text": "Les adultes retournent à l’école.",
+              "correct": false
+            }
+          ],
+          "explanation": "La moitié des habitants a moins de 19 ans. Sans nouvelles classes, il y aurait plus d’élèves par classe."
+        },
+        {
+          "id": "ex-progres-ethiopie-t-elle-fait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel progrès l’Éthiopie a-t-elle fait entre 1990 et 2023 ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-africain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tout-monde-electricite",
+              "text": "Tout le monde a l’électricité.",
+              "correct": false
+            },
+            {
+              "id": "choix-esperance-vie-gagne-plus",
+              "text": "L’espérance de vie a gagné plus de 20 ans.",
+              "correct": true
+            },
+            {
+              "id": "choix-population-cesse-augmenter",
+              "text": "La population a cessé d’augmenter.",
+              "correct": false
+            }
+          ],
+          "explanation": "67 − 45 = 22 ans. L’électricité n’arrive encore qu’à la moitié environ des habitants."
+        },
+        {
+          "id": "ex-evenement-fait-reculer-developpement-ethiopie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement a fait reculer le développement en Éthiopie entre 2020 et 2022 ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-africain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre",
+              "text": "Une guerre",
+              "correct": true
+            },
+            {
+              "id": "choix-tremblement-terre",
+              "text": "Un tremblement de terre",
+              "correct": false
+            },
+            {
+              "id": "choix-eruption-volcanique",
+              "text": "Une éruption volcanique",
+              "correct": false
+            }
+          ],
+          "explanation": "La guerre du Tigré a détruit des hôpitaux et des écoles. Le développement a besoin de paix."
+        }
+      ]
+    },
+    {
+      "id": "comparer-deux-pays",
+      "title": "Comparer les deux pays",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "graphique-combien-enfants-par",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Combien d’enfants par femme ?",
+          "xLabel": "Pays et année",
+          "yLabel": "Enfants par femme",
+          "yMax": 8,
+          "yStep": 1,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Enfants par femme",
+              "data": [
+                {
+                  "label": "Inde 1990",
+                  "value": 4
+                },
+                {
+                  "label": "Inde 2023",
+                  "value": 2
+                },
+                {
+                  "label": "Éthiopie 1990",
+                  "value": 7.2
+                },
+                {
+                  "label": "Éthiopie 2023",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Inde : 4 enfants par femme en 1990 et 2 en 2023. Éthiopie : 7,2 en 1990 et 4 en 2023.",
+          "caption": "Source : ONU, World Population Prospects 2024. Nombres arrondis."
+        },
+        {
+          "id": "ex-montre-graphique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le graphique ?",
+          "competencies": [
+            "c4.gph.demographie.expliquer-cas-inde",
+            "c4.gph.demographie.expliquer-cas-africain"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-baisse-seulement-inde",
+              "text": "Il baisse seulement en Inde.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-augmente-ethiopie",
+              "text": "Il augmente en Éthiopie.",
+              "correct": false
+            },
+            {
+              "id": "choix-nombre-enfants-par-femme",
+              "text": "Le nombre d’enfants par femme baisse dans les deux pays.",
+              "correct": true
+            }
+          ],
+          "explanation": "De 4 à 2 en Inde, de 7,2 à 4 en Éthiopie. L’Éthiopie est à une étape plus précoce de la transition."
+        },
+        {
+          "id": "texte-deux-pays-suivent",
+          "type": "prose",
+          "text": "Les deux pays suivent la **même transition**, avec une trentaine d’années d’écart. L’Éthiopie de 2023 a autant d’enfants par femme que l’Inde de 1990. Rien ne dit pourtant qu’elle suivra exactement le même chemin."
+        },
+        {
+          "id": "texte-etats-associations-onu",
+          "type": "prose",
+          "text": "Des États, des associations et l’**ONU** agissent. Tous les pays ont adopté en 2015 **17 objectifs de développement durable** pour 2030 : réduire la pauvreté, la faim, donner accès à l’école, à la santé, à l’eau…"
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-inde-compte-environ-1-438",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L’Inde compte environ 1 438 millions d’habitants en 2023, contre 346 millions en 1950. Combien de millions d’habitants a-t-elle gagnés ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 1092,
+          "tolerance": 0,
+          "unit": "millions",
+          "explanation": "1 438 − 346 = 1 092 millions. C’est plus d’un milliard de personnes en 73 ans."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.demographie.expliquer-cas-inde",
+            "c4.gph.demographie.expliquer-cas-africain"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Inde est un pays {}. L’Éthiopie a une population plus {} que celle de l’Inde.",
+          "bank": ["âgée", "émergent", "jeune", "riche"],
+          "expected": ["émergent", "jeune"],
+          "explanation": "La moitié des Éthiopiens a moins de 19 ans. En Inde, l’âge médian est de 28 ans."
+        },
+        {
+          "id": "ex-ethiopie-beaucoup-classes-sont-tres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En Éthiopie, beaucoup de classes sont très chargées. Quelle en est la cause principale ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-africain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-eleves-ne-veulent-pas",
+              "text": "Les élèves ne veulent pas apprendre.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-diminue",
+              "text": "La population diminue.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas encore assez d’écoles et de professeurs.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le nombre d’enfants augmente chaque année : il faut sans cesse de nouvelles classes. Le pays fait un gros effort pour l’école."
+        },
+        {
+          "id": "ex-deux-indiens-parlent-cree-logiciels",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux Indiens parlent. L’un crée des logiciels à Bangalore, l’autre cultive un petit champ sans eau courante. Que montre leur rencontre ?",
+          "competencies": ["c4.gph.demographie.expliquer-cas-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-ment",
+              "text": "L’un des deux ment.",
+              "correct": false
+            },
+            {
+              "id": "choix-richesses-sont-mal-reparties",
+              "text": "Les richesses sont mal réparties en Inde.",
+              "correct": true
+            },
+            {
+              "id": "choix-inde-n-pas-agriculture",
+              "text": "L’Inde n’a pas d’agriculture.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le revenu moyen cache de grands écarts entre villes et campagnes, et entre habitants d’une même ville."
+        },
+        {
+          "id": "ex-action-aide-fois-sante-ecole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle action aide à la fois la santé, l’école et l’égalité ?",
+          "competencies": [
+            "c4.gph.demographie.expliquer-cas-africain",
+            "c4.gph.demographie.expliquer-cas-inde"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-installer-eau-potable-pres",
+              "text": "Installer l’eau potable près des villages",
+              "correct": true
+            },
+            {
+              "id": "choix-construire-stade-geant",
+              "text": "Construire un stade géant",
+              "correct": false
+            },
+            {
+              "id": "choix-interdire-demenager",
+              "text": "Interdire de déménager",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans robinet proche, des filles passent des heures à chercher l’eau au lieu d’aller à l’école. L’eau sale rend malade."
+        },
+        {
+          "id": "ex-plus-pays-habitants-plus-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Plus un pays a d’habitants, plus il est pauvre. » Que réponds-tu ?",
+          "competencies": [
+            "c4.gph.demographie.expliquer-cas-inde",
+            "c4.gph.demographie.expliquer-cas-africain"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-vrai-inde-s",
+              "text": "C’est vrai : l’Inde s’appauvrit chaque année.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-vrai-petits-pays",
+              "text": "C’est vrai : les petits pays sont tous riches.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-faux-cela-depend",
+              "text": "C’est faux : cela dépend aussi de l’école, de la santé, de l’emploi et de la paix.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Inde a gagné plus de 500 millions d’habitants depuis 1990 et son revenu moyen a quadruplé."
+        },
+        {
+          "id": "ex-pourquoi-compare-t-on-revenus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi compare-t-on des revenus « corrigés des différences de prix » ?",
+          "competencies": [
+            "c4.gph.demographie.expliquer-cas-inde",
+            "c4.gph.demographie.expliquer-cas-africain"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-meme-objet-ne-coute",
+              "text": "Un même objet ne coute pas le même prix partout.",
+              "correct": true
+            },
+            {
+              "id": "choix-dollars-n-existent-pas",
+              "text": "Les dollars n’existent pas en Inde.",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-cacher-pauvrete",
+              "text": "Pour cacher la pauvreté.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec un dollar, on achète plus de choses en Inde ou en Éthiopie qu’en France. La correction permet une comparaison plus juste."
+        }
+      ]
+    }
+  ]
+}

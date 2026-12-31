@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 1,
+  "id": "du-prince-au-roi-absolu",
+  "title": "Du prince de la Renaissance au roi absolu",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire François Ier, prince de la Renaissance",
+            "expliquer comment Henri IV rétablit la paix",
+            "définir la monarchie absolue de Louis XIV",
+            "analyser l’image d’un roi"
+          ]
+        },
+        {
+          "id": "texte-deux-siecles-rois",
+          "type": "prose",
+          "text": "En deux siècles, les rois de France renforcent leur pouvoir. Voici trois rois : **François Ier**, **Henri IV** et **Louis XIV**. Chacun gouverne à sa façon, et chacun se met en scène."
+        },
+        {
+          "id": "frise-trois-rois",
+          "type": "timeline",
+          "title": "Trois rois de France",
+          "from": 1500,
+          "to": 1720,
+          "step": 20,
+          "periods": [
+            {
+              "name": "François Ier",
+              "from": 1515,
+              "to": 1547,
+              "tone": 2
+            },
+            {
+              "name": "Henri IV",
+              "from": 1589,
+              "to": 1610,
+              "tone": 3
+            },
+            {
+              "name": "Louis XIV",
+              "from": 1643,
+              "to": 1715,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Villers-Cotterêts",
+              "year": 1539
+            },
+            {
+              "name": "Édit de Nantes",
+              "year": 1598
+            },
+            {
+              "name": "Révocation de l’édit",
+              "year": 1685
+            }
+          ]
+        },
+        {
+          "id": "ex-ou-rois-france-sont-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où les rois de France sont-ils sacrés, le plus souvent ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-reims",
+              "text": "À Reims",
+              "correct": true
+            },
+            {
+              "id": "choix-versailles",
+              "text": "À Versailles",
+              "correct": false
+            },
+            {
+              "id": "choix-rome",
+              "text": "À Rome",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sacre fait du roi l’élu de Dieu. Henri IV, lui, est sacré à Chartres, car Reims est tenue par ses ennemis."
+        },
+        {
+          "id": "ex-fait-edit-nantes-1598",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait l’édit de Nantes, en 1598 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-chasse-protestants",
+              "text": "Il chasse les protestants.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-donne-droits-protestants",
+              "text": "Il donne des droits aux protestants.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-partage-empire",
+              "text": "Il partage l’Empire.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il met fin aux guerres de Religion."
+        }
+      ]
+    },
+    {
+      "id": "francois-ier-prince-renaissance",
+      "title": "François Ier, un prince de la Renaissance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-francois",
+          "type": "image",
+          "asset": "images/du-prince-au-roi-absolu/francois.webp",
+          "alt": "Portrait en buste. Un homme barbu, au chapeau orné d’une plume blanche, porte un habit de soie très large, rayé de blanc, de noir et d’or. Sa main droite tient des gants, l’autre est posée sur une épée.",
+          "caption": "François Ier, vers 1530. Portrait attribué à Jean Clouet, musée du Louvre, Paris.",
+          "credit": "Musée du Louvre, Paris. Wikimedia Commons, domaine public",
+          "width": 851,
+          "height": 1100
+        },
+        {
+          "id": "texte-francois-ier-devient",
+          "type": "prose",
+          "text": "**François Ier** devient roi en **1515**. La même année, il gagne la bataille de **Marignan**, en Italie. Il admire l’art italien et invite **Léonard de Vinci**. Il est guerrier, mécène et amateur de fêtes."
+        },
+        {
+          "id": "texte-1539-il-signe",
+          "type": "prose",
+          "text": "En **1539**, il signe l’**ordonnance de Villers-Cotterêts**. Les actes de justice doivent être écrits en **français**, et non plus en latin. Les curés doivent noter les **baptêmes** dans un registre. L’État connait mieux ses habitants."
+        },
+        {
+          "id": "image-chambord",
+          "type": "image",
+          "asset": "images/du-prince-au-roi-absolu/chambord.webp",
+          "alt": "Un immense château blanc se reflète dans l’eau. Il a de grosses tours rondes et un toit couvert de cheminées, de tourelles et de fenêtres décorées.",
+          "caption": "Le château de Chambord (Loir-et-Cher), commencé en 1519.",
+          "credit": "Photographie : Calips. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 956
+        },
+        {
+          "id": "texte-chambord-compte-plus",
+          "type": "prose",
+          "text": "**Chambord** compte plus de **400 pièces**. François Ier n’y a passé que quelques semaines en tout. À quoi sert-il ? À **impressionner**. Les grosses tours rappellent les châteaux forts ; les fenêtres et l’ordre de la façade viennent d’Italie."
+        },
+        {
+          "id": "ex-pourquoi-francois-ier-fait-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi François Ier fait-il construire un château où il vient si peu ?",
+          "competencies": ["c4.his.monarchie.decrire-prince-renaissance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-y-loger-paysans",
+              "text": "Pour y loger les paysans",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-se-cacher",
+              "text": "Pour se cacher",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-montrer-sa-puissance",
+              "text": "Pour montrer sa puissance",
+              "correct": true
+            }
+          ],
+          "explanation": "Des ambassadeurs et des rois le visitent, comme Charles Quint en 1539. Le bâtiment est un message."
+        },
+        {
+          "id": "ex-change-ordonnance-villers-cotterets",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que change l’ordonnance de Villers-Cotterêts ?",
+          "competencies": ["c4.his.monarchie.decrire-prince-renaissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-latin-devient-obligatoire-ecole",
+              "text": "Le latin devient obligatoire à l’école.",
+              "correct": false
+            },
+            {
+              "id": "choix-protestants-sont-chasses",
+              "text": "Les protestants sont chassés.",
+              "correct": false
+            },
+            {
+              "id": "choix-actes-justice-sont-ecrits",
+              "text": "Les actes de justice sont écrits en français.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une seule langue pour la justice aide le roi à unifier son royaume. Beaucoup de Français parlent pourtant une langue régionale."
+        },
+        {
+          "id": "ex-trait-fait-francois-ier-prince",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel trait fait de François Ier un prince de la Renaissance ?",
+          "competencies": ["c4.his.monarchie.decrire-prince-renaissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-refuse-faire-guerre",
+              "text": "Il refuse de faire la guerre.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-protege-artistes-aime",
+              "text": "Il protège les artistes et aime l’art italien.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-vit-comme-moine",
+              "text": "Il vit comme un moine.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il invite Léonard de Vinci en France. Il aime aussi la guerre et la chasse."
+        }
+      ]
+    },
+    {
+      "id": "henri-iv-roi-retablit-paix",
+      "title": "Henri IV, le roi qui rétablit la paix",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-henri",
+          "type": "image",
+          "asset": "images/du-prince-au-roi-absolu/henri.webp",
+          "alt": "Portrait d’un homme aux cheveux et à la barbe gris, souriant. Il porte une armure sombre, un grand col blanc et une écharpe blanche et une croix.",
+          "caption": "Henri IV par Frans Pourbus le Jeune, début du XVIIe siècle.",
+          "credit": "Frans Pourbus le Jeune. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 633
+        },
+        {
+          "id": "texte-1589-quand-henri",
+          "type": "prose",
+          "text": "En **1589**, quand Henri IV devient roi, le pays est ruiné par trente ans de guerres. Il doit conquérir son royaume. Il agit sur trois plans."
+        },
+        {
+          "id": "liste-religion-il-devient",
+          "type": "list",
+          "items": [
+            "**La religion** : il devient catholique en 1593, puis signe l’édit de Nantes en 1598.",
+            "**La négociation** : il pardonne à ses anciens ennemis et leur verse parfois de l’argent.",
+            "**L’économie** : avec son ministre **Sully**, il fait réparer routes et ponts, creuser des canaux et baisser la taille."
+          ]
+        },
+        {
+          "id": "texte-paris-il-termine",
+          "type": "prose",
+          "text": "À Paris, il termine le **Pont-Neuf** et fait construire la place Royale, aujourd’hui place des Vosges. En **1610**, un catholique fanatique, **Ravaillac**, l’assassine. Son épouse, **Marie de Médicis**, gouverne au nom de leur fils de huit ans, Louis XIII : c’est une **régence**."
+        },
+        {
+          "id": "piege-legende-bon-roi",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La légende du bon roi",
+          "text": "Après sa mort, on se souvient de lui comme du « bon roi Henri ». La phrase sur la « poule au pot » du dimanche a été écrite bien après son règne. La légende exagère, mais elle dit combien la paix était attendue."
+        },
+        {
+          "id": "ex-comment-henri-iv-se-fait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Henri IV se fait-il accepter par ses ennemis ?",
+          "competencies": ["c4.his.monarchie.expliquer-action-henri-iv"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-change-religion-negocie",
+              "text": "Il change de religion et négocie avec eux.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-envoie-tous-amerique",
+              "text": "Il les envoie tous en Amérique.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-renonce-etre-roi",
+              "text": "Il renonce à être roi.",
+              "correct": false
+            }
+          ],
+          "explanation": "La force n’aurait pas suffi. Il pardonne, paie et change de religion."
+        },
+        {
+          "id": "ex-but-travaux-sully-sur-routes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but des travaux de Sully sur les routes et les ponts ?",
+          "competencies": ["c4.his.monarchie.expliquer-action-henri-iv"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-relancer-commerce-apres-guerres",
+              "text": "Relancer le commerce après les guerres",
+              "correct": true
+            },
+            {
+              "id": "choix-preparer-croisade",
+              "text": "Préparer une croisade",
+              "correct": false
+            },
+            {
+              "id": "choix-empecher-voyager",
+              "text": "Empêcher de voyager",
+              "correct": false
+            }
+          ],
+          "explanation": "De bonnes routes font circuler les récoltes et les marchandises, qui paient des taxes au roi."
+        },
+        {
+          "id": "ex-regence",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une régence ?",
+          "competencies": ["c4.his.monarchie.expliquer-action-henri-iv"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-entre-deux-rois",
+              "text": "Une guerre entre deux rois",
+              "correct": false
+            },
+            {
+              "id": "choix-impot-sur-sel",
+              "text": "Un impôt sur le sel",
+              "correct": false
+            },
+            {
+              "id": "choix-periode-ou-quelqu-gouverne",
+              "text": "Une période où quelqu’un gouverne à la place d’un roi trop jeune",
+              "correct": true
+            }
+          ],
+          "explanation": "Marie de Médicis pour Louis XIII, puis Anne d’Autriche pour Louis XIV : des reines ont gouverné la France."
+        }
+      ]
+    },
+    {
+      "id": "louis-xiv-roi-absolu",
+      "title": "Louis XIV, le roi absolu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-louis-xiv-devient",
+          "type": "prose",
+          "text": "**Louis XIV** devient roi en **1643**, à quatre ans. Enfant, il doit fuir Paris pendant la **Fronde**, une révolte de nobles et de juges. Il ne l’oubliera pas. En **1661**, à la mort de son ministre Mazarin, il annonce qu’il gouvernera **seul**, sans premier ministre."
+        },
+        {
+          "id": "def-monarchie-absolue",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Monarchie absolue",
+          "text": "Dans une **monarchie absolue**, le roi a **tous les pouvoirs** : il fait la loi, la fait appliquer et juge. Il dit tenir son pouvoir de **Dieu** seul : c’est la monarchie de **droit divin**."
+        },
+        {
+          "id": "liste-ministres-il-choisit",
+          "type": "list",
+          "items": [
+            "**Des ministres** qu’il choisit et peut renvoyer, comme **Colbert**.",
+            "**Des intendants**, envoyés dans les provinces. Ils surveillent, jugent et lèvent l’impôt.",
+            "**Une armée** immense : jusqu’à environ 400 000 hommes au plus fort des guerres.",
+            "**Une seule religion** : en **1685**, il annule l’édit de Nantes : le culte protestant est interdit. Environ **200 000** protestants quittent le royaume, malgré l’interdiction de partir."
+          ]
+        },
+        {
+          "id": "piege-absolu-ne-veut-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Absolu ne veut pas dire sans limites",
+          "text": "Le roi doit respecter la religion, les vieilles coutumes du royaume et les droits de certaines villes et provinces. Il ne peut pas être partout. Les historiens montrent qu’il négocie beaucoup."
+        },
+        {
+          "id": "ex-veut-dire-monarchie-droit-divin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « monarchie de droit divin » ?",
+          "competencies": ["c4.his.monarchie.caracteriser-monarchie-absolue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-dieu",
+              "text": "Le roi est un dieu.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-dit-tenir-son",
+              "text": "Le roi dit tenir son pouvoir de Dieu.",
+              "correct": true
+            },
+            {
+              "id": "choix-pape-gouverne-place-roi",
+              "text": "Le pape gouverne à la place du roi.",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour ses partisans, contester le roi, c’est donc s’opposer à la volonté de Dieu. Il n’est pas un dieu : il se dit son représentant."
+        },
+        {
+          "id": "ex-quoi-servent-intendants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent les intendants ?",
+          "competencies": ["c4.his.monarchie.caracteriser-monarchie-absolue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-preparer-repas-roi",
+              "text": "À préparer les repas du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-appliquer-ordres-roi-dans",
+              "text": "À appliquer les ordres du roi dans les provinces",
+              "correct": true
+            },
+            {
+              "id": "choix-elire-roi",
+              "text": "À élire le roi",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils ressemblent aux baillis du Moyen Âge, avec plus de pouvoirs. Le roi les nomme et peut les renvoyer."
+        },
+        {
+          "id": "ex-consequence-revocation-edit-nantes-1685",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est une conséquence de la révocation de l’édit de Nantes, en 1685 ?",
+          "competencies": ["c4.his.monarchie.caracteriser-monarchie-absolue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-protestants-deviennent-plus-nombreux",
+              "text": "Les protestants deviennent plus nombreux en France.",
+              "correct": false
+            },
+            {
+              "id": "choix-guerres-religion-s-arretent",
+              "text": "Les guerres de Religion s’arrêtent.",
+              "correct": false
+            },
+            {
+              "id": "choix-protestants-fuient-royaume",
+              "text": "Des protestants fuient le royaume.",
+              "correct": true
+            }
+          ],
+          "explanation": "Environ 200 000 personnes partent vers les Provinces-Unies, l’Angleterre ou la Prusse, souvent avec leur savoir-faire."
+        }
+      ]
+    },
+    {
+      "id": "versailles-portrait-roi",
+      "title": "Versailles et le portrait du roi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-versailles",
+          "type": "image",
+          "asset": "images/du-prince-au-roi-absolu/versailles.webp",
+          "alt": "Peinture vue du ciel. Une large avenue mène à un château de briques et de pierres. Derrière, des jardins aux allées droites s’étendent jusqu’à l’horizon. Des carrosses avancent vers la grille d’entrée.",
+          "caption": "Versailles en 1668, par Pierre Patel. Le château sera beaucoup agrandi ensuite.",
+          "credit": "Pierre Patel. Château de Versailles. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 929
+        },
+        {
+          "id": "texte-louis-xiv-transforme",
+          "type": "prose",
+          "text": "Louis XIV transforme le pavillon de chasse de son père en un palais géant. Il s’y installe avec la **cour** en **1682**. Des milliers de nobles y vivent ou y viennent. Le roi les surveille et les occupe : fêtes, chasses, **étiquette** (les règles de la cour). Assister à son lever est un honneur."
+        },
+        {
+          "id": "texte-louis-xiv-choisit",
+          "type": "prose",
+          "text": "Louis XIV choisit le **Soleil** comme emblème : on l’appelle le **Roi-Soleil**."
+        },
+        {
+          "id": "image-louis",
+          "type": "image",
+          "asset": "images/du-prince-au-roi-absolu/louis.webp",
+          "alt": "Portrait en pied. Un homme âgé, à la longue perruque noire, se tient debout, une jambe en avant. Il porte un immense manteau bleu à fleurs de lys d’or, doublé de fourrure blanche. Il s’appuie sur un sceptre. Une couronne est posée près de lui et une épée pend à son côté.",
+          "caption": "Louis XIV en costume de sacre, par Hyacinthe Rigaud, 1701. Musée du Louvre, Paris.",
+          "credit": "Hyacinthe Rigaud. Musée du Louvre, Paris. Wikimedia Commons, domaine public",
+          "width": 774,
+          "height": 1100
+        },
+        {
+          "id": "tableau-lire-portrait-louis",
+          "type": "table",
+          "headers": ["Ce que l’on voit", "Ce que cela veut dire"],
+          "rows": [
+            [
+              "le manteau bleu à fleurs de lys, doublé d’hermine (une fourrure blanche)",
+              "il a été sacré, il est l’élu de Dieu"
+            ],
+            ["la couronne et le sceptre", "il gouverne"],
+            ["l’épée", "il commande l’armée"],
+            ["la main de justice, posée près de la couronne", "il rend la justice"],
+            [
+              "le rideau rouge et la colonne",
+              "la scène est comme un théâtre, le pouvoir est solide"
+            ]
+          ],
+          "caption": "Lire le portrait de Louis XIV"
+        },
+        {
+          "id": "ex-dans-portrait-objet-rappelle-roi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans ce portrait, quel objet rappelle que le roi est chef de guerre ?",
+          "competencies": ["c4.his.monarchie.analyser-mise-en-scene"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-louis"
+          },
+          "choices": [
+            {
+              "id": "choix-epee",
+              "text": "L’épée",
+              "correct": true
+            },
+            {
+              "id": "choix-sceptre",
+              "text": "Le sceptre",
+              "correct": false
+            },
+            {
+              "id": "choix-rideau",
+              "text": "Le rideau",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sceptre montre qu’il gouverne. Le rideau donne un air de théâtre."
+        },
+        {
+          "id": "ex-1701-louis-xiv-63-ans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1701, Louis XIV a 63 ans et marche avec difficulté. Que remarques-tu ?",
+          "competencies": ["c4.his.monarchie.analyser-mise-en-scene"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-louis"
+          },
+          "choices": [
+            {
+              "id": "choix-peintre-montre-malade",
+              "text": "Le peintre le montre malade.",
+              "correct": false
+            },
+            {
+              "id": "choix-peintre-montre-assis",
+              "text": "Le peintre le montre assis.",
+              "correct": false
+            },
+            {
+              "id": "choix-peintre-lui-donne-jambes",
+              "text": "Le peintre lui donne des jambes jeunes et élégantes.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le visage a son âge, mais la pose est celle d’un danseur. Le portrait montre la fonction de roi plus que l’homme."
+        },
+        {
+          "id": "ex-pourquoi-louis-xiv-veut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Louis XIV veut-il la noblesse près de lui, à Versailles ?",
+          "competencies": ["c4.his.monarchie.analyser-mise-en-scene"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-lui-apprendre-cultiver",
+              "text": "Pour lui apprendre à cultiver",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-surveiller-eviter-nouvelle",
+              "text": "Pour la surveiller et éviter une nouvelle Fronde",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-lui-donner-pouvoir",
+              "text": "Pour lui donner le pouvoir",
+              "correct": false
+            }
+          ],
+          "explanation": "Un noble qui attend une faveur du roi ne prépare pas de révolte."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "ex-roi-fait-construire-chambord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel roi a fait construire Chambord ?",
+          "competencies": ["c4.his.monarchie.decrire-prince-renaissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-francois-ier",
+              "text": "François Ier",
+              "correct": true
+            },
+            {
+              "id": "choix-henri-iv",
+              "text": "Henri IV",
+              "correct": false
+            },
+            {
+              "id": "choix-louis-xiv",
+              "text": "Louis XIV",
+              "correct": false
+            }
+          ],
+          "explanation": "Le chantier commence en 1519. Louis XIV, lui, agrandit Versailles."
+        },
+        {
+          "id": "ex-associe-chaque-roi-action",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque roi à une action.",
+          "competencies": [
+            "c4.his.monarchie.decrire-prince-renaissance",
+            "c4.his.monarchie.expliquer-action-henri-iv",
+            "c4.his.monarchie.caracteriser-monarchie-absolue"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "{} signe l’ordonnance de Villers-Cotterêts. {} signe l’édit de Nantes. {} l’annule.",
+          "bank": ["François Ier", "Henri IV", "Hugues Capet", "Louis XIV"],
+          "expected": ["François Ier", "Henri IV", "Louis XIV"],
+          "explanation": "1539, puis 1598, puis 1685. Hugues Capet est devenu roi en 987."
+        },
+        {
+          "id": "ex-louis-xiv-regne-1643-1715",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Louis XIV règne de 1643 à 1715. Combien d’années dure son règne ?",
+          "competencies": ["c4.his.monarchie.caracteriser-monarchie-absolue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 72,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "1715 − 1643 = 72. C’est le plus long règne de l’histoire de France."
+        },
+        {
+          "id": "ex-xviie-siecle-juge-refuse-appliquer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XVIIe siècle, un juge refuse d’appliquer une loi du roi. Dans une monarchie absolue, qui a le dernier mot ?",
+          "competencies": ["c4.his.monarchie.caracteriser-monarchie-absolue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peuple-par-vote",
+              "text": "Le peuple, par un vote",
+              "correct": false
+            },
+            {
+              "id": "choix-parlement-elu",
+              "text": "Le Parlement élu",
+              "correct": false
+            },
+            {
+              "id": "choix-roi",
+              "text": "Le roi",
+              "correct": true
+            }
+          ],
+          "explanation": "Le roi fait la loi et peut obliger les juges à l’appliquer. Les états généraux, qui réunissaient des députés, ne sont plus convoqués après 1614."
+        },
+        {
+          "id": "ex-rapport-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel rapport y a-t-il entre Chambord, Versailles et les portraits des rois ?",
+          "competencies": [
+            "c4.his.monarchie.analyser-mise-en-scene",
+            "c4.his.monarchie.decrire-prince-renaissance"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-montrent-tous-puissance",
+              "text": "Ils montrent à tous la puissance du roi.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-servaient-loger-pauvres",
+              "text": "Ils servaient à loger les pauvres.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-ete-payes",
+              "text": "Ils ont été payés par le pape.",
+              "correct": false
+            }
+          ],
+          "explanation": "Architecture, peinture et fêtes sont des outils de gouvernement. On parle de mise en scène du pouvoir."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-objets",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment des objets remis au roi pendant le sacre.",
+          "competencies": ["c4.his.monarchie.analyser-mise-en-scene"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le peintre a posé la couronne à côté du roi, qui tient son sceptre, devant un rideau et une colonne.",
+          "expected": [5, 13],
+          "explanation": "La couronne et le sceptre sont remis pendant le sacre. Le rideau et la colonne forment le décor."
+        },
+        {
+          "id": "ex-quoi-henri-iv-louis-xiv",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quoi Henri IV et Louis XIV s’opposent-ils sur la religion ?",
+          "competencies": [
+            "c4.his.monarchie.expliquer-action-henri-iv",
+            "c4.his.monarchie.caracteriser-monarchie-absolue"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-musulman-autre-chretien",
+              "text": "L’un est musulman, l’autre chrétien.",
+              "correct": false
+            },
+            {
+              "id": "choix-accorde-droits-protestants-autre",
+              "text": "L’un accorde des droits aux protestants, l’autre les supprime.",
+              "correct": true
+            },
+            {
+              "id": "choix-protestant-toute-sa-vie",
+              "text": "L’un est protestant toute sa vie, l’autre jamais.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’édit de Nantes (1598) est annulé en 1685. Henri IV, né catholique, élevé protestant, est redevenu catholique en 1593."
+        },
+        {
+          "id": "ex-pour-raison-henri-iv-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour quelle raison Henri IV est-il resté populaire ?",
+          "competencies": ["c4.his.monarchie.expliquer-action-henri-iv"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-supprime-tous-impots",
+              "text": "Il a supprimé tous les impôts.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-fait-construire-versailles",
+              "text": "Il a fait construire Versailles.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ramene-paix-apres",
+              "text": "Il a ramené la paix après trente ans de guerres.",
+              "correct": true
+            }
+          ],
+          "explanation": "La paix et la reprise de l’économie ont fait naitre la légende du « bon roi ». Il a baissé la taille, sans la supprimer."
+        }
+      ]
+    }
+  ]
+}

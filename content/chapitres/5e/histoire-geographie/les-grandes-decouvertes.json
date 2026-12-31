@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "id": "les-grandes-decouvertes",
+  "title": "Les grandes découvertes",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi des Européens partent sur les océans",
+            "suivre sur une carte les grands voyages",
+            "décrire les conséquences pour les peuples d’Amérique"
+          ]
+        },
+        {
+          "id": "texte-entre-1492-1522",
+          "type": "prose",
+          "text": "Entre 1492 et 1522, des navigateurs européens traversent l’Atlantique, contournent l’Afrique et font le tour du monde. On parle de « **grandes découvertes** ». Mais des millions de personnes vivaient déjà en Amérique. Une découverte pour qui ?"
+        },
+        {
+          "id": "ex-ou-viennent-epices-vendues-venise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’où viennent les épices vendues à Venise ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amerique",
+              "text": "D’Amérique",
+              "correct": false
+            },
+            {
+              "id": "choix-asie-par-monde-musulman",
+              "text": "D’Asie, par le monde musulman",
+              "correct": true
+            },
+            {
+              "id": "choix-flandre",
+              "text": "De Flandre",
+              "correct": false
+            }
+          ],
+          "explanation": "Elles arrivent par la mer Rouge et Alexandrie. Beaucoup d’intermédiaires les rendent chères."
+        },
+        {
+          "id": "ex-ocean-separe-europe-amerique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel océan sépare l’Europe de l’Amérique ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ocean-atlantique",
+              "text": "L’océan Atlantique",
+              "correct": true
+            },
+            {
+              "id": "choix-ocean-pacifique",
+              "text": "L’océan Pacifique",
+              "correct": false
+            },
+            {
+              "id": "choix-ocean-indien",
+              "text": "L’océan Indien",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Pacifique est de l’autre côté de l’Amérique. L’océan Indien est entre l’Afrique, l’Asie et l’Océanie."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-partir",
+      "title": "Pourquoi partir ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "liste-chercher-richesses-or",
+          "type": "list",
+          "items": [
+            "**Chercher des richesses** : l’or, et les épices d’Asie sans passer par les intermédiaires.",
+            "**Répandre le christianisme** et trouver des alliés contre les musulmans.",
+            "**La gloire et la curiosité** : des rois et des marins veulent être les premiers."
+          ]
+        },
+        {
+          "id": "texte-techniques-aident-marins",
+          "type": "prose",
+          "text": "Des techniques aident les marins. La **caravelle** est un navire rapide et facile à manœuvrer. La **boussole** vient de Chine. L’**astrolabe**, perfectionné par les savants musulmans, aide à trouver la latitude grâce au Soleil ou aux étoiles. Les cartes des côtes, les **portulans**, sont de plus en plus précises."
+        },
+        {
+          "id": "piege-non-on-ne-croyait",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Non, on ne croyait pas la Terre plate",
+          "text": "Depuis les savants grecs, les gens instruits savent que la Terre est **ronde**. Le désaccord portait sur sa **taille**. Colomb la croit bien plus petite qu’elle n’est : il pense que l’Asie est proche."
+        },
+        {
+          "id": "ex-pourquoi-portugais-cherchent-ils-route",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les Portugais cherchent-ils une route maritime vers l’Inde ?",
+          "competencies": ["c4.his.decouvertes.expliquer-causes-voyages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-vendre-tomates",
+              "text": "Pour vendre des tomates",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-echapper-christophe-colomb",
+              "text": "Pour échapper à Christophe Colomb",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-acheter-epices-directement",
+              "text": "Pour acheter les épices directement",
+              "correct": true
+            }
+          ],
+          "explanation": "Sans intermédiaires, les épices coutent moins cher et rapportent plus. La tomate vient d’Amérique : on ne la connait pas encore en Europe."
+        },
+        {
+          "id": "ex-invention-vient-chine-sert-garder",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle invention vient de Chine et sert à garder son cap ?",
+          "competencies": ["c4.his.decouvertes.expliquer-causes-voyages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-boussole",
+              "text": "La boussole",
+              "correct": true
+            },
+            {
+              "id": "choix-astrolabe",
+              "text": "L’astrolabe",
+              "correct": false
+            },
+            {
+              "id": "choix-caravelle",
+              "text": "La caravelle",
+              "correct": false
+            }
+          ],
+          "explanation": "L’aiguille de la boussole indique le nord. L’astrolabe mesure la hauteur d’un astre. La caravelle est un navire."
+        },
+        {
+          "id": "ex-erreur-fait-christophe-colomb",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle erreur fait Christophe Colomb ?",
+          "competencies": ["c4.his.decouvertes.expliquer-causes-voyages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-croit-terre-plate",
+              "text": "Il croit que la Terre est plate.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-croit-terre-plus",
+              "text": "Il croit la Terre plus petite qu’elle n’est.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-croit-atlantique-fleuve",
+              "text": "Il croit que l’Atlantique est un fleuve.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il pense atteindre l’Asie en quelques semaines vers l’ouest. L’Amérique, qu’il ne connait pas, est sur sa route."
+        }
+      ]
+    },
+    {
+      "id": "sur-toutes-mers",
+      "title": "Sur toutes les mers",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-voyages",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Christophe Colomb va d’Espagne aux Caraïbes en 1492. Vasco de Gama part du Portugal, contourne l’Afrique et atteint l’Inde en 1498. L’expédition de Magellan part d’Espagne en 1519, passe au sud de l’Amérique, traverse le Pacifique jusqu’aux Philippines et revient en 1522 par l’océan Indien.",
+          "caption": "Trois grands voyages",
+          "places": [
+            {
+              "name": "Lisbonne",
+              "at": [-9.1, 38.7],
+              "side": "above"
+            },
+            {
+              "name": "Calicut",
+              "at": [75.8, 11.25],
+              "side": "left"
+            },
+            {
+              "name": "Caraïbes",
+              "at": [-75, 23.5],
+              "side": "left"
+            },
+            {
+              "name": "Philippines",
+              "at": [123.9, 10.3],
+              "side": "above"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Colomb, 1492",
+              "tone": 2,
+              "path": [
+                [-6.9, 37.2],
+                [-15, 28.5],
+                [-40, 27],
+                [-60, 25],
+                [-74.5, 24]
+              ]
+            },
+            {
+              "name": "Vasco de Gama, 1497-1498",
+              "tone": 4,
+              "path": [
+                [-9.1, 38.7],
+                [-20, 25],
+                [-25, 12],
+                [-24, -8],
+                [-18, -25],
+                [0, -33],
+                [18, -36],
+                [33, -31],
+                [41, -15],
+                [42, -3],
+                [58, 6],
+                [75.5, 11.2]
+              ]
+            },
+            {
+              "name": "Magellan et Elcano, 1519-1522",
+              "tone": 3,
+              "path": [
+                [-6.4, 36.7],
+                [-18, 20],
+                [-26, 0],
+                [-40, -22],
+                [-55, -36],
+                [-67, -51],
+                [-74, -53],
+                [-85, -38],
+                [-115, -20],
+                [-150, -6],
+                [-179, 6]
+              ]
+            },
+            {
+              "name": "Magellan et Elcano (suite)",
+              "tone": 3,
+              "path": [
+                [179, 6],
+                [160, 12],
+                [145, 13.5],
+                [126, 10.5],
+                [122, 5],
+                [127, 0],
+                [120, -10],
+                [90, -28],
+                [55, -38],
+                [20, -37],
+                [0, -20],
+                [-18, 2],
+                [-24, 18],
+                [-14, 33],
+                [-7, 36.6]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-atteint-inde-contournant-afrique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui atteint l’Inde en contournant l’Afrique ?",
+          "competencies": ["c4.his.decouvertes.localiser-grands-voyages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-christophe-colomb",
+              "text": "Christophe Colomb",
+              "correct": false
+            },
+            {
+              "id": "choix-elcano",
+              "text": "Elcano",
+              "correct": false
+            },
+            {
+              "id": "choix-vasco-gama",
+              "text": "Vasco de Gama",
+              "correct": true
+            }
+          ],
+          "explanation": "Il y arrive en 1498 pour le Portugal. Colomb est allé vers l’ouest. Elcano termine le tour du monde."
+        },
+        {
+          "id": "etapes-trois-expeditions",
+          "type": "steps",
+          "title": "Trois expéditions",
+          "steps": [
+            {
+              "text": "**1492** : **Christophe Colomb**, au service de l’Espagne, atteint des iles des Caraïbes. Il se croit près de l’Asie et appelle les habitants « Indiens »."
+            },
+            {
+              "text": "**1498** : **Vasco de Gama**, portugais, arrive en Inde en contournant l’Afrique."
+            },
+            {
+              "text": "**1519-1522** : **Magellan** part vers l’ouest. Il est tué aux Philippines. **Elcano** ramène un navire et **18 hommes**, sur environ 240 : c’est le premier tour du monde."
+            }
+          ]
+        },
+        {
+          "id": "texte-1494-par-traite",
+          "type": "prose",
+          "text": "En **1494**, par le **traité de Tordesillas**, l’Espagne et le Portugal se partagent les terres à découvrir, selon une ligne tracée dans l’Atlantique. Ils ne demandent l’avis d’aucun autre peuple. C’est pourquoi on parle **portugais** au Brésil et **espagnol** dans beaucoup de pays voisins."
+        },
+        {
+          "id": "image-cantino",
+          "type": "image",
+          "asset": "images/les-grandes-decouvertes/cantino.webp",
+          "alt": "Une carte ancienne du monde, sur parchemin. L’Afrique est au centre, bien dessinée. À gauche, une ligne verticale bleue traverse l’Atlantique et un morceau de côte verte avec des arbres et des perroquets.",
+          "caption": "Le planisphère de Cantino, 1502. La ligne verticale à gauche est celle de Tordesillas.",
+          "credit": "Biblioteca Estense, Modène. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 601
+        },
+        {
+          "id": "texte-cette-carte-ete",
+          "type": "prose",
+          "text": "Cette carte a été copiée en secret au Portugal pour un duc italien. L’**Afrique** y est presque exacte. L’**Amérique** est à peine commencée : on ne connait que des bouts de côte. Une carte montre ce que l’on sait, et ce que l’on ne sait pas."
+        },
+        {
+          "id": "ex-pourquoi-afrique-elle-mieux-dessinee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Afrique est-elle mieux dessinée que l’Amérique sur la carte de 1502 ?",
+          "competencies": ["c4.his.decouvertes.localiser-grands-voyages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-cantino"
+          },
+          "choices": [
+            {
+              "id": "choix-amerique-trop-petite-pour",
+              "text": "L’Amérique est trop petite pour être dessinée.",
+              "correct": false
+            },
+            {
+              "id": "choix-cartographe-vivait-afrique",
+              "text": "Le cartographe vivait en Afrique.",
+              "correct": false
+            },
+            {
+              "id": "choix-portugais-longent-ses-cotes",
+              "text": "Les Portugais longent ses côtes depuis des dizaines d’années.",
+              "correct": true
+            }
+          ],
+          "explanation": "En 1502, les Européens ne connaissent l’Amérique que depuis dix ans."
+        },
+        {
+          "id": "ex-decide-traite-tordesillas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que décide le traité de Tordesillas ?",
+          "competencies": ["c4.his.decouvertes.localiser-grands-voyages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-paix-avec-azteques",
+              "text": "La paix avec les Aztèques",
+              "correct": false
+            },
+            {
+              "id": "choix-partage-terres-nouvelles-entre",
+              "text": "Le partage des terres nouvelles entre l’Espagne et le Portugal",
+              "correct": true
+            },
+            {
+              "id": "choix-fin-esclavage",
+              "text": "La fin de l’esclavage",
+              "correct": false
+            }
+          ],
+          "explanation": "Les peuples concernés n’ont pas été consultés."
+        }
+      ]
+    },
+    {
+      "id": "choc-pour-ameriques",
+      "title": "Un choc pour les Amériques",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-amerique-vivent-grands",
+          "type": "prose",
+          "text": "En Amérique vivent de grands empires. Les **Aztèques** dominent le Mexique. Leur capitale, **Tenochtitlan**, bâtie sur un lac, est plus peuplée que la plupart des villes d’Europe. Les **Incas** gouvernent les Andes, reliées par des milliers de kilomètres de routes."
+        },
+        {
+          "id": "image-tenochtitlan",
+          "type": "image",
+          "asset": "images/les-grandes-decouvertes/tenochtitlan.webp",
+          "alt": "Plan ancien colorié. À droite, une ville est bâtie sur un lac bleu. Au centre, une grande place carrée avec des temples. Des chaussées relient la ville aux rives. À gauche, un petit plan du golfe du Mexique.",
+          "caption": "Tenochtitlan sur un plan imprimé à Nuremberg en 1524, avec les lettres du conquistador Cortés.",
+          "credit": "Newberry Library, Chicago. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 816
+        },
+        {
+          "id": "texte-1521-espagnol-hernan",
+          "type": "prose",
+          "text": "En **1521**, l’Espagnol **Hernán Cortés** prend Tenochtitlan. En **1532**, **Francisco Pizarro** capture l’empereur inca. Comment quelques centaines d’hommes ont-ils pu gagner ?"
+        },
+        {
+          "id": "liste-allies-milliers-amerindiens",
+          "type": "list",
+          "items": [
+            "**Les alliés** : des milliers d’Amérindiens, ennemis des Aztèques, combattent avec Cortés.",
+            "**Les maladies** : la **variole**, la rougeole, la grippe viennent d’Europe. Les Amérindiens n’ont aucune défense contre elles.",
+            "**Les armes** : l’acier, les chevaux et les canons font peur et tuent."
+          ]
+        },
+        {
+          "id": "image-variole",
+          "type": "image",
+          "asset": "images/les-grandes-decouvertes/variole.webp",
+          "alt": "Dessin à l’encre en plusieurs cases. Des malades couverts de boutons sont allongés sur des nattes. Une personne s’occupe de l’un d’eux.",
+          "caption": "La variole au Mexique, dessinée dans le *Codex de Florence*, réalisé au XVIe siècle par le moine espagnol Sahagún avec des Aztèques.",
+          "credit": "Bibliothèque Laurentienne, Florence. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 386
+        },
+        {
+          "id": "texte-xvie-siecle-population",
+          "type": "prose",
+          "text": "Au XVIe siècle, la population d’Amérique s’effondre. Les historiens estiment qu’elle a perdu **plus de la moitié** de ses habitants, peut-être bien davantage. Les survivants sont obligés de travailler dans les champs et les **mines d’argent**, comme à **Potosí**. Des religieux, comme **Bartolomé de Las Casas**, dénoncent ces violences."
+        },
+        {
+          "id": "texte-pour-remplacer-morts",
+          "type": "prose",
+          "text": "Pour remplacer les morts, les Européens font venir de force des **Africains réduits en esclavage**. C’est le début de la **traite atlantique**."
+        },
+        {
+          "id": "tableau-grand-echange",
+          "type": "table",
+          "headers": ["D’Amérique vers l’Europe, l’Afrique et l’Asie", "Vers l’Amérique"],
+          "rows": [
+            ["maïs, pomme de terre, tomate, cacao, tabac", "blé, canne à sucre, riz"],
+            ["dinde", "cheval, vache, mouton"],
+            ["argent des mines", "maladies : variole, rougeole"]
+          ],
+          "caption": "Un grand échange"
+        },
+        {
+          "id": "def-premiere-mondialisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Première mondialisation",
+          "text": "Au XVIe siècle, des produits, des personnes et des maladies circulent pour la première fois entre **tous les continents habités** sauf l’Océanie. On parle de **première mondialisation**."
+        },
+        {
+          "id": "ex-premiere-cause-mort-amerindiens-xvie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la première cause de la mort des Amérindiens au XVIe siècle ?",
+          "competencies": ["c4.his.decouvertes.expliquer-consequences-ameriques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-maladies-venues-europe",
+              "text": "Les maladies venues d’Europe",
+              "correct": true
+            },
+            {
+              "id": "choix-froid",
+              "text": "Le froid",
+              "correct": false
+            },
+            {
+              "id": "choix-tremblements-terre",
+              "text": "Les tremblements de terre",
+              "correct": false
+            }
+          ],
+          "explanation": "Leur corps n’avait jamais rencontré ces microbes. La guerre et le travail forcé aggravent tout."
+        },
+        {
+          "id": "ex-pourquoi-dessin-variole-il-precieux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ce dessin de la variole est-il précieux ?",
+          "competencies": ["c4.his.decouvertes.expliquer-consequences-ameriques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-variole"
+          },
+          "choices": [
+            {
+              "id": "choix-il-ete-fait-avec",
+              "text": "Il a été fait avec des Aztèques : il donne leur point de vue.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-seul-dessin-xvie",
+              "text": "C’est le seul dessin du XVIe siècle.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ete-fait-par",
+              "text": "Il a été fait par Christophe Colomb.",
+              "correct": false
+            }
+          ],
+          "explanation": "La plupart des récits viennent des vainqueurs. Le Codex de Florence garde des témoignages en langue aztèque."
+        },
+        {
+          "id": "ex-produit-voyage-amerique-vers-europe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel produit a voyagé d’Amérique vers l’Europe ?",
+          "competencies": ["c4.his.decouvertes.expliquer-consequences-ameriques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ble",
+              "text": "Le blé",
+              "correct": false
+            },
+            {
+              "id": "choix-mais",
+              "text": "Le maïs",
+              "correct": true
+            },
+            {
+              "id": "choix-riz",
+              "text": "Le riz",
+              "correct": false
+            }
+          ],
+          "explanation": "Le blé vient du Proche-Orient, le riz d’Asie. Ils ont fait le voyage dans l’autre sens."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-dans-ordre-ces-voyages-ont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces voyages ont-ils lieu ?",
+          "competencies": ["c4.his.decouvertes.localiser-grands-voyages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-magellan-colomb-vasco-gama",
+              "text": "Magellan, Colomb, Vasco de Gama",
+              "correct": false
+            },
+            {
+              "id": "choix-vasco-gama-magellan-colomb",
+              "text": "Vasco de Gama, Magellan, Colomb",
+              "correct": false
+            },
+            {
+              "id": "choix-colomb-vasco-gama-magellan",
+              "text": "Colomb, Vasco de Gama, Magellan",
+              "correct": true
+            }
+          ],
+          "explanation": "1492, puis 1498, puis 1519."
+        },
+        {
+          "id": "ex-magellan-part-avec-environ-240",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Magellan part avec environ 240 hommes. 18 reviennent en 1522 sur le navire d’Elcano. Environ combien d’hommes ne sont pas revenus avec lui ?",
+          "competencies": ["c4.his.decouvertes.localiser-grands-voyages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 222,
+          "tolerance": 0,
+          "unit": "hommes",
+          "explanation": "240 − 18 = 222. Beaucoup sont morts de faim, de maladie ou au combat ; un navire d’une cinquantaine d’hommes avait fait demi-tour, et quelques prisonniers sont rentrés plus tard."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.decouvertes.expliquer-causes-voyages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Pour trouver leur latitude, les marins utilisent un {}. Leur navire, la {}, est rapide.",
+          "bank": ["astrolabe", "beffroi", "boussole", "caravelle"],
+          "expected": ["astrolabe", "caravelle"],
+          "explanation": "La boussole indique le nord, elle ne donne pas la latitude."
+        },
+        {
+          "id": "ex-pourquoi-certains-historiens-mettent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi certains historiens mettent-ils « découverte » entre guillemets ?",
+          "competencies": ["c4.his.decouvertes.expliquer-consequences-ameriques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-colomb-n-jamais-existe",
+              "text": "Colomb n’a jamais existé.",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-ete-decouverte-par",
+              "text": "L’Amérique a été découverte par les Romains.",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-etait-deja-habitee",
+              "text": "L’Amérique était déjà habitée.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est une découverte pour les Européens. Pour les Amérindiens, c’est une rencontre, puis une conquête."
+        },
+        {
+          "id": "ex-roi-finance-expedition-raison-n",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un roi finance une expédition. Quelle raison n’en fait pas partie au XVIe siècle ?",
+          "competencies": ["c4.his.decouvertes.expliquer-causes-voyages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-rapporter-or",
+              "text": "Rapporter de l’or",
+              "correct": false
+            },
+            {
+              "id": "choix-etudier-climat-pour-proteger",
+              "text": "Étudier le climat pour protéger la planète",
+              "correct": true
+            },
+            {
+              "id": "choix-convertir-christianisme",
+              "text": "Convertir au christianisme",
+              "correct": false
+            }
+          ],
+          "explanation": "Le climat est une préoccupation d’aujourd’hui. Prêter nos idées aux gens du passé est un anachronisme."
+        },
+        {
+          "id": "ex-pourquoi-cortes-n-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Cortés n’a-t-il pas vaincu seul les Aztèques ?",
+          "competencies": ["c4.his.decouvertes.expliquer-consequences-ameriques"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peuples-amerindiens-ennemis-azteques",
+              "text": "Des peuples amérindiens ennemis des Aztèques l’ont aidé.",
+              "correct": true
+            },
+            {
+              "id": "choix-sultan-lui-envoye-armee",
+              "text": "Le sultan lui a envoyé une armée.",
+              "correct": false
+            },
+            {
+              "id": "choix-vasco-gama-rejoint",
+              "text": "Vasco de Gama l’a rejoint.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Tlaxcaltèques, par exemple, combattent à ses côtés contre leurs ennemis aztèques."
+        },
+        {
+          "id": "ex-montre-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en cinq ou six phrases que les grandes découvertes ont relié et bouleversé des continents.",
+          "competencies": [
+            "c4.his.decouvertes.expliquer-consequences-ameriques",
+            "c4.his.decouvertes.localiser-grands-voyages"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Donne un ou deux voyages, avec leur date.",
+            "Cite des produits qui ont circulé.",
+            "Explique ce qui est arrivé aux Amérindiens."
+          ],
+          "checklist": [
+            "J’ai donné au moins un navigateur et une date.",
+            "J’ai cité au moins deux produits.",
+            "J’ai parlé des maladies ou du travail forcé."
+          ],
+          "solution": "En 1492, Christophe Colomb atteint l’Amérique. En 1498, Vasco de Gama arrive en Inde en contournant l’Afrique. Des produits circulent : le maïs et la tomate viennent en Europe, le blé et les chevaux partent en Amérique. Mais les maladies des Européens tuent une grande partie des Amérindiens. Les survivants doivent travailler dans les mines. Des Africains sont ensuite emmenés de force en Amérique comme esclaves."
+        }
+      ]
+    }
+  ]
+}

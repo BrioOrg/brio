@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "id": "les-rois-de-france",
+  "title": "Les rois de France au Moyen Âge",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter comment les Capétiens agrandissent leur domaine",
+            "expliquer comment le roi gouverne mieux son royaume",
+            "raconter la guerre de Cent Ans"
+          ]
+        },
+        {
+          "id": "texte-987-grands-seigneurs",
+          "type": "prose",
+          "text": "En **987**, les grands seigneurs élisent roi **Hugues Capet**. Il ne commande vraiment qu’à une petite région autour de Paris et d’Orléans. Cinq siècles plus tard, ses descendants gouvernent presque tout le royaume. Comment ont-ils fait ?"
+        },
+        {
+          "id": "ex-sommet-societe-feodale-n-vassal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au sommet de la société féodale, qui n’est le vassal de personne ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-comte",
+              "text": "Le comte",
+              "correct": false
+            },
+            {
+              "id": "choix-chevalier",
+              "text": "Le chevalier",
+              "correct": false
+            },
+            {
+              "id": "choix-roi",
+              "text": "Le roi",
+              "correct": true
+            }
+          ],
+          "explanation": "Les grands seigneurs prêtent hommage au roi. Au Xe siècle, beaucoup sont pourtant plus riches que lui."
+        },
+        {
+          "id": "ex-fief-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un fief, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-impot-paye-pape",
+              "text": "un impôt payé au pape",
+              "correct": false
+            },
+            {
+              "id": "choix-terre-donnee-vassal",
+              "text": "une terre donnée à un vassal",
+              "correct": true
+            },
+            {
+              "id": "choix-impot-paye-par-serfs",
+              "text": "un impôt payé par les serfs",
+              "correct": false
+            }
+          ],
+          "explanation": "Le suzerain donne un fief à son vassal contre sa fidélité et ses services."
+        }
+      ]
+    },
+    {
+      "id": "capetiens-agrandissent-leur-domaine",
+      "title": "Les Capétiens agrandissent leur domaine",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-domaine-royal",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Domaine royal",
+          "text": "Le **domaine royal** est la partie du royaume où le roi est lui-même le seigneur. Ailleurs, il est seulement le **suzerain** de seigneurs puissants."
+        },
+        {
+          "id": "carte-domaine",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte de la France d’aujourd’hui avec ses fleuves. En 987, le domaine royal est une petite bande de terre autour de Paris et d’Orléans. En 1223, il couvre aussi la Normandie, l’Anjou, la Touraine et une partie du Nord.",
+          "caption": "Le domaine royal grandit (limites simplifiées, contours actuels de la France)",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "right"
+            },
+            {
+              "name": "Orléans",
+              "at": [1.9, 47.9],
+              "side": "left"
+            },
+            {
+              "name": "Reims",
+              "at": [4.03, 49.26],
+              "side": "right"
+            },
+            {
+              "name": "Rouen",
+              "at": [1.1, 49.44],
+              "side": "above"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.58, 44.84],
+              "side": "left"
+            },
+            {
+              "name": "Bouvines",
+              "at": [3.19, 50.58],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Domaine royal en 1223",
+              "tone": 3,
+              "ring": [
+                [-1.8, 49.7],
+                [-1.2, 49.4],
+                [0.2, 49.7],
+                [1.4, 50.1],
+                [1.8, 50.9],
+                [3, 50.5],
+                [4.2, 49.8],
+                [3.4, 48.9],
+                [3.3, 48],
+                [2.9, 47],
+                [2.6, 46.2],
+                [1.2, 46.6],
+                [-0.2, 46.8],
+                [-1.2, 47.4],
+                [-0.6, 48.3],
+                [-1.5, 48.6]
+              ]
+            },
+            {
+              "name": "Domaine royal en 987",
+              "tone": 1,
+              "ring": [
+                [1.5, 47.7],
+                [1.7, 48.4],
+                [1.7, 49.2],
+                [2.6, 49.6],
+                [3, 49.2],
+                [2.7, 48.5],
+                [2.6, 47.8],
+                [2.1, 47.4]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-montre-carte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la carte ?",
+          "competencies": ["c4.his.royaume.raconter-affirmation-capetiens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-entre-987-1223-domaine",
+              "text": "Entre 987 et 1223, le domaine royal s’est beaucoup agrandi.",
+              "correct": true
+            },
+            {
+              "id": "choix-1223-roi-ne-possede",
+              "text": "En 1223, le roi ne possède que Paris.",
+              "correct": false
+            },
+            {
+              "id": "choix-987-roi-seigneur-tout",
+              "text": "En 987, le roi est seigneur de tout le royaume.",
+              "correct": false
+            }
+          ],
+          "explanation": "La petite zone de 987 est à l’intérieur de la grande zone de 1223. Bordeaux reste hors du domaine."
+        },
+        {
+          "id": "frise-rois",
+          "type": "timeline",
+          "title": "Quelques rois de France",
+          "from": 980,
+          "to": 1480,
+          "step": 50,
+          "periods": [
+            {
+              "name": "Hugues Capet",
+              "from": 987,
+              "to": 996,
+              "tone": 2
+            },
+            {
+              "name": "Philippe Auguste",
+              "from": 1180,
+              "to": 1223,
+              "tone": 3
+            },
+            {
+              "name": "Louis IX (Saint Louis)",
+              "from": 1226,
+              "to": 1270,
+              "tone": 4
+            },
+            {
+              "name": "Philippe le Bel",
+              "from": 1285,
+              "to": 1314,
+              "tone": 2
+            },
+            {
+              "name": "Charles VII",
+              "from": 1422,
+              "to": 1461,
+              "tone": 3
+            }
+          ],
+          "events": [
+            {
+              "name": "Bouvines",
+              "year": 1214
+            }
+          ]
+        },
+        {
+          "id": "liste-heredite-fils-aine",
+          "type": "list",
+          "items": [
+            "**L’hérédité** : le fils ainé succède à son père. Il n’y a plus d’élection.",
+            "**Le sacre**, à **Reims** : l’archevêque marque le roi d’une huile sainte. Il est alors vu comme l’élu de Dieu.",
+            "**La guerre** : **Philippe Auguste** prend la Normandie au roi d’Angleterre en 1204. Il bat ses ennemis à **Bouvines** en 1214.",
+            "**Les mariages et les achats** : une épouse apporte des terres en dot."
+          ]
+        },
+        {
+          "id": "piege-roi-angleterre-vassal-roi",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le roi d’Angleterre, vassal du roi de France",
+          "text": "En 1152, **Aliénor d’Aquitaine** quitte le roi de France Louis VII. Elle épouse Henri, qui devient roi d’Angleterre en 1154. Henri possède déjà la Normandie et l’Anjou. Avec l’Aquitaine d’Aliénor, il tient presque tout l’ouest du royaume. Pour ces terres, il est pourtant le vassal du roi de France !"
+        },
+        {
+          "id": "ex-effet-sacre-reims",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’effet du sacre à Reims ?",
+          "competencies": ["c4.his.royaume.raconter-affirmation-capetiens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-devient-pape",
+              "text": "Le roi devient pape.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-perd-son-pouvoir",
+              "text": "Le roi perd son pouvoir de guerre.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-apparait-comme-choisi",
+              "text": "Le roi apparait comme choisi par Dieu.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’huile sainte donne au roi un caractère sacré. Aucun autre seigneur ne l’a."
+        },
+        {
+          "id": "ex-gagne-philippe-auguste-1204",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que gagne Philippe Auguste en 1204 ?",
+          "competencies": ["c4.his.royaume.raconter-affirmation-capetiens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-normandie",
+              "text": "La Normandie",
+              "correct": true
+            },
+            {
+              "id": "choix-aquitaine",
+              "text": "L’Aquitaine",
+              "correct": false
+            },
+            {
+              "id": "choix-jerusalem",
+              "text": "Jérusalem",
+              "correct": false
+            }
+          ],
+          "explanation": "Il la prend au roi d’Angleterre Jean sans Terre. L’Aquitaine reste en grande partie anglaise."
+        }
+      ]
+    },
+    {
+      "id": "gouverner-royaume",
+      "title": "Gouverner le royaume",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-plus-domaine-grand",
+          "type": "prose",
+          "text": "Plus le domaine est grand, plus le roi a besoin d’aide. À partir de Philippe Auguste, il envoie dans les provinces des officiers payés : les **baillis** au nord, les **sénéchaux** au sud. Ils jugent, surveillent et collectent l’argent au nom du roi."
+        },
+        {
+          "id": "liste-parlement-paris-cour",
+          "type": "list",
+          "items": [
+            "**Le Parlement de Paris** : une cour de justice. On peut y contester le jugement d’un seigneur.",
+            "**La Chambre des comptes** : elle surveille l’argent du roi.",
+            "**La monnaie royale** : elle circule dans tout le royaume.",
+            "**Les états généraux** : des assemblées du clergé, de la noblesse et des villes. **Philippe le Bel** en réunit une en **1302** pour avoir leur soutien contre le pape."
+          ]
+        },
+        {
+          "id": "texte-louis-ix-appele",
+          "type": "prose",
+          "text": "**Louis IX**, appelé **Saint Louis**, a laissé l’image d’un roi juste. **Joinville**, son compagnon, raconte :"
+        },
+        {
+          "id": "texte-joinville",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Jean de Joinville",
+          "work": "Mémoires",
+          "date": "écrit vers 1305-1309",
+          "edition": "Collection Petitot (Wikisource), orthographe modernisée",
+          "passages": [
+            {
+              "text": "Maintes fois ai vu que le bon saint, après qu’il avait ouï messe en été, il s’allait ébattre au bois de Vincennes, et s’asseyait au pied d’un chêne, et nous faisait asseoir tous auprès de lui : et tous ceux qui avaient affaire à lui venaient à lui parler, sans ce que aucun huissier ni autre leur donnât empêchement."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "ouï",
+              "definition": "entendu"
+            },
+            {
+              "term": "s’allait ébattre",
+              "definition": "allait se promener"
+            },
+            {
+              "term": "huissier",
+              "definition": "garde de la porte"
+            },
+            {
+              "term": "empêchement",
+              "definition": "ce qui gêne ou arrête"
+            }
+          ]
+        },
+        {
+          "id": "piege-temoin-ami",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un témoin… et un ami",
+          "text": "Joinville a connu le roi. Mais il écrit plus de **trente ans** après sa mort, quand l’Église l’a déjà déclaré saint. Il veut montrer un roi parfait. Louis IX a aussi pris des mesures très dures contre les juifs du royaume."
+        },
+        {
+          "id": "ex-apres-joinville-comment-peut-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après Joinville, comment peut-on parler au roi ?",
+          "competencies": ["c4.his.royaume.expliquer-outils-gouvernement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-joinville"
+          },
+          "choices": [
+            {
+              "id": "choix-payant-huissier",
+              "text": "En payant un huissier",
+              "correct": false
+            },
+            {
+              "id": "choix-directement-sans-etre-arrete",
+              "text": "Directement, sans être arrêté par un garde",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-par-lettre",
+              "text": "Seulement par lettre",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte dit que personne ne les en empêchait. Joinville insiste sur un roi proche de ses sujets."
+        },
+        {
+          "id": "ex-role-bailli",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le rôle d’un bailli ?",
+          "competencies": ["c4.his.royaume.expliquer-outils-gouvernement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-representer-roi-dans-partie",
+              "text": "Représenter le roi dans une partie du royaume",
+              "correct": true
+            },
+            {
+              "id": "choix-couronner-roi",
+              "text": "Couronner le roi",
+              "correct": false
+            },
+            {
+              "id": "choix-diriger-abbaye",
+              "text": "Diriger une abbaye",
+              "correct": false
+            }
+          ],
+          "explanation": "Il juge, surveille et collecte l’argent. Au sud, on l’appelle sénéchal. Il est payé par le roi, qui peut le renvoyer."
+        },
+        {
+          "id": "ex-paysan-pense-son-seigneur-mal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un paysan pense que son seigneur l’a mal jugé. Vers 1300, que peut-il parfois faire ?",
+          "competencies": ["c4.his.royaume.expliquer-outils-gouvernement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-changer-roi",
+              "text": "Changer de roi",
+              "correct": false
+            },
+            {
+              "id": "choix-demander-justice-calife",
+              "text": "Demander justice au calife",
+              "correct": false
+            },
+            {
+              "id": "choix-demander-justice-roi",
+              "text": "Demander justice au roi",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est un moyen puissant pour le roi : sa justice passe au-dessus de celle des seigneurs. Le calife est le chef de la communauté musulmane."
+        }
+      ]
+    },
+    {
+      "id": "guerre-cent-ans",
+      "title": "La guerre de Cent Ans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-1328-roi-france",
+          "type": "prose",
+          "text": "En **1328**, le roi de France meurt sans fils. Un cousin, **Philippe VI**, monte sur le trône. En **1337**, il confisque au roi d’Angleterre ses terres d’Aquitaine. Celui-ci, petit-fils de Philippe le Bel par sa mère, réclame la couronne. C’est le début de la **guerre de Cent Ans**."
+        },
+        {
+          "id": "frise-cent-ans",
+          "type": "timeline",
+          "title": "La guerre de Cent Ans",
+          "from": 1330,
+          "to": 1460,
+          "step": 20,
+          "periods": [
+            {
+              "name": "Guerre de Cent Ans",
+              "from": 1337,
+              "to": 1453,
+              "tone": 3
+            }
+          ],
+          "events": [
+            {
+              "name": "Défaite de Crécy",
+              "year": 1346
+            },
+            {
+              "name": "Peste noire",
+              "year": 1348
+            },
+            {
+              "name": "Défaite d’Azincourt",
+              "year": 1415
+            },
+            {
+              "name": "Traité de Troyes",
+              "year": 1420
+            },
+            {
+              "name": "Jeanne d’Arc à Orléans",
+              "year": 1429
+            },
+            {
+              "name": "Victoire de Castillon",
+              "year": 1453
+            }
+          ]
+        },
+        {
+          "id": "image-azincourt",
+          "type": "image",
+          "asset": "images/les-rois-de-france/azincourt.webp",
+          "alt": "Peinture. Deux armées se font face dans un champ. Au premier rang, des archers se tirent dessus. Derrière eux, des hommes à cheval portent des lances et de grands drapeaux.",
+          "caption": "La bataille d’Azincourt (1415). Miniature peinte environ soixante ans plus tard.",
+          "credit": "Miniature du XVe siècle. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "texte-armee-francaise-perd",
+          "type": "prose",
+          "text": "L’armée française perd plusieurs grandes batailles. En **1420**, par le **traité de Troyes**, le roi Charles VI, malade, déshérite son fils et donne sa succession au roi d’Angleterre. La guerre, les pillages et la peste ravagent le pays."
+        },
+        {
+          "id": "texte-1429-jeune-paysanne",
+          "type": "prose",
+          "text": "En **1429**, une jeune paysanne d’environ 17 ans, **Jeanne d’Arc**, dit que Dieu l’envoie. Elle accompagne l’armée qui libère **Orléans**, puis le dauphin jusqu’à **Reims**, où il est sacré : c’est **Charles VII**. Capturée en 1430, elle est jugée par un tribunal d’Église favorable aux Anglais et brulée à **Rouen** en **1431**."
+        },
+        {
+          "id": "image-jeanne",
+          "type": "image",
+          "asset": "images/les-rois-de-france/jeanne.webp",
+          "alt": "Un petit dessin à l’encre brune, dans la marge d’une page. Une jeune femme de profil, aux cheveux longs et en robe, tient une épée et un étendard.",
+          "caption": "Jeanne d’Arc dessinée par un greffier de Paris en mai 1429. Il ne l’avait jamais vue.",
+          "credit": "Archives nationales, Paris. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 751
+        },
+        {
+          "id": "texte-charles-vii-rend",
+          "type": "prose",
+          "text": "Charles VII rend **permanent** un impôt, la **taille**, et crée une **armée permanente**. En **1453**, il gagne à **Castillon**. Les Anglais ne gardent que Calais. Le pouvoir du roi sort renforcé de la guerre."
+        },
+        {
+          "id": "ex-pourquoi-dessin-ne-nous-dit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ce dessin ne nous dit-il pas à quoi ressemblait Jeanne d’Arc ?",
+          "competencies": ["c4.his.royaume.raconter-guerre-cent-ans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-jeanne"
+          },
+          "choices": [
+            {
+              "id": "choix-il-ete-fait-xxe",
+              "text": "Il a été fait au XXe siècle.",
+              "correct": false
+            },
+            {
+              "id": "choix-son-auteur-ne-avait",
+              "text": "Son auteur ne l’avait jamais vue.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-montre-homme",
+              "text": "Il montre un homme.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le greffier note la nouvelle de la victoire d’Orléans et imagine Jeanne. Il la dessine en robe, alors qu’elle combattait en habits d’homme."
+        },
+        {
+          "id": "ex-causes-guerre-cent-ans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est l’une des causes de la guerre de Cent Ans ?",
+          "competencies": ["c4.his.royaume.raconter-guerre-cent-ans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peste-noire-tue-roi",
+              "text": "La peste noire tue le roi.",
+              "correct": false
+            },
+            {
+              "id": "choix-jeanne-arc-attaque-londres",
+              "text": "Jeanne d’Arc attaque Londres.",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-rois-veulent-couronne",
+              "text": "Deux rois veulent la couronne de France.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le roi d’Angleterre est petit-fils de Philippe le Bel. Les Français préfèrent un cousin, Philippe VI."
+        },
+        {
+          "id": "ex-guerre-cent-ans-va-1337",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La guerre de Cent Ans va de 1337 à 1453. Combien d’années séparent ces deux dates ?",
+          "competencies": ["c4.his.royaume.raconter-guerre-cent-ans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 116,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "1453 − 1337 = 116. Son nom est un arrondi. Il y a eu de longues trêves."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": [
+            "c4.his.royaume.raconter-affirmation-capetiens",
+            "c4.his.royaume.raconter-guerre-cent-ans"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-election-hugues-capet-victoire",
+              "text": "Élection d’Hugues Capet, victoire de Bouvines, siège d’Orléans",
+              "correct": true
+            },
+            {
+              "id": "choix-victoire-bouvines-election-hugues",
+              "text": "Victoire de Bouvines, élection d’Hugues Capet, siège d’Orléans",
+              "correct": false
+            },
+            {
+              "id": "choix-siege-orleans-victoire-bouvines",
+              "text": "Siège d’Orléans, victoire de Bouvines, élection d’Hugues Capet",
+              "correct": false
+            }
+          ],
+          "explanation": "987, puis 1214, puis 1429."
+        },
+        {
+          "id": "ex-comment-roi-france-devient-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment le roi de France devient-il plus riche que les grands seigneurs ?",
+          "competencies": ["c4.his.royaume.raconter-affirmation-capetiens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-trouve-or-amerique",
+              "text": "Il trouve de l’or en Amérique.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-agrandit-son-domaine",
+              "text": "Il agrandit son domaine par la guerre, les mariages et les achats.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-vend-royaume-pape",
+              "text": "Il vend le royaume au pape.",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque nouvelle terre lui apporte des revenus et des hommes."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.royaume.expliquer-outils-gouvernement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le roi envoie des {} au nord et des sénéchaux au sud. À Paris, le {} juge au nom du roi.",
+          "bank": ["baillis", "beffroi", "Parlement", "vassaux"],
+          "expected": ["baillis", "Parlement"],
+          "explanation": "Le Parlement est alors une cour de justice, et non une assemblée élue comme aujourd’hui."
+        },
+        {
+          "id": "ex-sont-membres-etats-generaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui sont les membres des états généraux ?",
+          "competencies": ["c4.his.royaume.expliquer-outils-gouvernement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soldats-anglais",
+              "text": "Des soldats anglais",
+              "correct": false
+            },
+            {
+              "id": "choix-hommes-clerge-noblesse-villes",
+              "text": "Des hommes du clergé, de la noblesse et des villes",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-habitants-royaume",
+              "text": "Tous les habitants du royaume",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils ne sont pas élus par tout le monde. Le roi les réunit quand il a besoin d’argent ou de soutien."
+        },
+        {
+          "id": "ex-pourquoi-impot-permanent-change-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’impôt permanent change-t-il tout pour le roi ?",
+          "competencies": [
+            "c4.his.royaume.expliquer-outils-gouvernement",
+            "c4.his.royaume.raconter-guerre-cent-ans"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-plus-besoin",
+              "text": "Il n’a plus besoin d’officiers.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-doit-quitter-paris",
+              "text": "Il doit quitter Paris.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-peut-payer-armee",
+              "text": "Il peut payer une armée sans dépendre de ses vassaux.",
+              "correct": true
+            }
+          ],
+          "explanation": "Avant, le roi dépendait du service de ses vassaux, limité dans le temps. L’armée permanente lui obéit."
+        },
+        {
+          "id": "ex-comment-meurt-jeanne-arc",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment meurt Jeanne d’Arc ?",
+          "competencies": ["c4.his.royaume.raconter-guerre-cent-ans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-brulee-rouen-apres-proces",
+              "text": "Brulée à Rouen après un procès",
+              "correct": true
+            },
+            {
+              "id": "choix-tuee-bataille-azincourt",
+              "text": "Tuée à la bataille d’Azincourt",
+              "correct": false
+            },
+            {
+              "id": "choix-peste-reims",
+              "text": "De la peste, à Reims",
+              "correct": false
+            }
+          ],
+          "explanation": "Un tribunal d’Église favorable aux Anglais la condamne en 1431. Un second procès annule ce jugement en 1456."
+        },
+        {
+          "id": "ex-pourquoi-charles-vii-tient-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Charles VII tient-il tant à être sacré à Reims ?",
+          "competencies": [
+            "c4.his.royaume.raconter-affirmation-capetiens",
+            "c4.his.royaume.raconter-guerre-cent-ans"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-reims-capitale-angleterre",
+              "text": "Reims est la capitale de l’Angleterre.",
+              "correct": false
+            },
+            {
+              "id": "choix-sacre-rapporte-impot",
+              "text": "Le sacre rapporte un impôt.",
+              "correct": false
+            },
+            {
+              "id": "choix-sacre-prouve-tous-il",
+              "text": "Le sacre prouve à tous qu’il est le roi légitime.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le traité de Troyes l’avait déshérité. Pour ses sujets, le sacre fait de lui l’élu de Dieu, comme les rois avant lui."
+        }
+      ]
+    }
+  ]
+}

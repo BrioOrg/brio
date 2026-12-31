@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 1,
+  "id": "les-villes-au-moyen-age",
+  "title": "Les villes au Moyen Âge",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi les villes grandissent à partir du XIe siècle",
+            "décrire les habitants d’une ville et leurs métiers",
+            "expliquer comment une ville obtient des libertés"
+          ]
+        },
+        {
+          "id": "texte-apres-antiquite-beaucoup",
+          "type": "prose",
+          "text": "Après l’Antiquité, beaucoup de villes d’Occident ont perdu une grande partie de leurs habitants. À partir du **XIe siècle**, elles revivent. Vers 1300, **Paris** compte peut-être **200 000** habitants : c’est la plus grande ville d’Occident. Que s’est-il passé ?"
+        },
+        {
+          "id": "ex-entre-an-1000-1300-population",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Entre l’an 1000 et 1300, la population du royaume de France…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-diminue-beaucoup",
+              "text": "diminue beaucoup",
+              "correct": false
+            },
+            {
+              "id": "choix-reste-meme",
+              "text": "reste la même",
+              "correct": false
+            },
+            {
+              "id": "choix-augmente-beaucoup",
+              "text": "augmente beaucoup",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle passe d’environ 6 millions à plus de 15 millions d’habitants. Les nouvelles terres nourrissent plus de monde."
+        },
+        {
+          "id": "ex-ou-vivent-plupart-habitants-royaume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où vivent la plupart des habitants du royaume, même en 1300 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-paris",
+              "text": "à Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-campagne",
+              "text": "à la campagne",
+              "correct": true
+            },
+            {
+              "id": "choix-dans-ports",
+              "text": "dans des ports",
+              "correct": false
+            }
+          ],
+          "explanation": "Moins de deux personnes sur dix vivent en ville."
+        }
+      ]
+    },
+    {
+      "id": "villes-grandissent",
+      "title": "Des villes qui grandissent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "liste-campagnes-produisent-plus",
+          "type": "list",
+          "items": [
+            "**Les campagnes produisent plus** : elles nourrissent des gens qui ne cultivent pas la terre.",
+            "**Le commerce reprend** : foires, ports et routes attirent marchands et artisans.",
+            "**Des paysans arrivent** pour chercher du travail ou échapper à leur seigneur."
+          ]
+        },
+        {
+          "id": "texte-nouveaux-quartiers-naissent",
+          "type": "prose",
+          "text": "De nouveaux quartiers naissent hors des murailles : les **faubourgs**. On agrandit alors les murs. À Paris, le roi **Philippe Auguste** fait construire une grande enceinte autour de **1200**."
+        },
+        {
+          "id": "carte-villes",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe. Les villes de Flandre, au nord, et d’Italie, au sud, sont reliées par des routes marchandes qui passent par les foires de Champagne. Lübeck et Londres sont au nord.",
+          "caption": "Les deux régions les plus urbaines et les routes marchandes vers 1300",
+          "places": [
+            {
+              "name": "Bruges",
+              "at": [3.22, 51.21],
+              "side": "above"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Troyes",
+              "at": [4.07, 48.3],
+              "side": "right"
+            },
+            {
+              "name": "Venise",
+              "at": [12.33, 45.44],
+              "side": "right"
+            },
+            {
+              "name": "Gênes",
+              "at": [8.93, 44.41],
+              "side": "left"
+            },
+            {
+              "name": "Londres",
+              "at": [-0.12, 51.5],
+              "side": "left"
+            },
+            {
+              "name": "Lübeck",
+              "at": [10.69, 53.87],
+              "side": "above"
+            },
+            {
+              "name": "Florence",
+              "at": [11.25, 43.77],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Flandre et villes voisines",
+              "tone": 3,
+              "ring": [
+                [1.8, 50.6],
+                [2.6, 51.3],
+                [4.4, 51.6],
+                [5.6, 50.9],
+                [4.4, 50.2],
+                [2.6, 50]
+              ]
+            },
+            {
+              "name": "Italie du Nord",
+              "tone": 3,
+              "ring": [
+                [7.4, 44.8],
+                [9, 45.9],
+                [12.6, 45.9],
+                [12.6, 44.2],
+                [11.8, 43.2],
+                [10.2, 43.4],
+                [8.4, 44.2]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Route des marchands",
+              "tone": 4,
+              "path": [
+                [8.95, 44.6],
+                [7.2, 45.6],
+                [6.2, 46.4],
+                [5, 47.3],
+                [4.1, 48.2],
+                [3.6, 49.6],
+                [3.25, 51]
+              ]
+            },
+            {
+              "name": "Route maritime de Venise à la Flandre",
+              "tone": 2,
+              "path": [
+                [12.8, 45.1],
+                [15.5, 42.8],
+                [19, 40],
+                [17.5, 37.2],
+                [15.3, 36.2],
+                [14, 36.4],
+                [12, 37.1],
+                [5, 38.2],
+                [0, 37],
+                [-5.6, 35.95],
+                [-8.5, 36.2],
+                [-9.6, 36.6],
+                [-9.9, 43],
+                [-5.6, 48.6],
+                [-1, 50],
+                [2.6, 51.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-pourquoi-champagne-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Pourquoi la Champagne est-elle un bon lieu de rencontre ?",
+          "competencies": ["c4.his.villes.expliquer-essor-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-sur-route-entre",
+              "text": "Elle est sur la route entre l’Italie et la Flandre.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-bord-mer",
+              "text": "Elle est au bord de la mer.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-region-plus-peuplee",
+              "text": "Elle est la région la plus peuplée d’Europe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux grandes régions marchandes s’y retrouvent à mi-chemin."
+        },
+        {
+          "id": "texte-deux-regions-ont",
+          "type": "prose",
+          "text": "Deux régions ont le plus de villes : la **Flandre** et l’**Italie du Nord**. Entre les deux, les **foires de Champagne**, à Troyes ou à Provins, réunissent des marchands de toute l’Europe aux XIIe et XIIIe siècles. On y vend des épices, des cuirs et les célèbres **draps** de Flandre, des tissus de laine."
+        },
+        {
+          "id": "ex-pourquoi-meilleures-recoltes-aident-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi de meilleures récoltes aident-elles les villes à grandir ?",
+          "competencies": ["c4.his.villes.expliquer-essor-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-nourrissent-habitants-ne",
+              "text": "Elles nourrissent des habitants qui ne cultivent pas la terre.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-obligent-paysans-rester",
+              "text": "Elles obligent les paysans à rester au village.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-rendent-murailles-inutiles",
+              "text": "Elles rendent les murailles inutiles.",
+              "correct": false
+            }
+          ],
+          "explanation": "Artisans et marchands achètent leur nourriture. Il faut donc que les campagnes en produisent plus que pour elles."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-quartier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment appelle-t-on un quartier construit hors des murailles ?",
+          "competencies": ["c4.his.villes.expliquer-essor-urbain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fief",
+              "text": "Un fief",
+              "correct": false
+            },
+            {
+              "id": "choix-faubourg",
+              "text": "Un faubourg",
+              "correct": true
+            },
+            {
+              "id": "choix-donjon",
+              "text": "Un donjon",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot existe encore : à Paris, il y a la rue du Faubourg-Saint-Antoine."
+        }
+      ]
+    },
+    {
+      "id": "vivre-travailler-ville",
+      "title": "Vivre et travailler en ville",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-siene",
+          "type": "image",
+          "asset": "images/les-villes-au-moyen-age/siene.webp",
+          "alt": "Une grande peinture murale montre une ville aux maisons hautes et colorées. Dans la rue, on voit des passants, des cavaliers, un groupe qui danse, des boutiques ouvertes et, sur un toit, des ouvriers qui construisent.",
+          "caption": "Les effets du bon gouvernement dans la ville. Fresque d’Ambrogio Lorenzetti, Sienne (Italie), 1338-1339.",
+          "credit": "Palazzo Pubblico, Sienne. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 617
+        },
+        {
+          "id": "texte-cette-peinture-montre",
+          "type": "prose",
+          "text": "Cette peinture montre une ville **idéale**. Elle est peinte dans le palais où se réunissent les dirigeants de Sienne. Son message : quand une ville est bien gouvernée, chacun travaille en paix."
+        },
+        {
+          "id": "liste-marchands-banquiers-forment",
+          "type": "list",
+          "items": [
+            "**Les marchands** et les **banquiers** forment, avec les maitres artisans les plus riches, la **bourgeoisie**.",
+            "**Les artisans** travaillent dans une boutique ouverte sur la rue : tisserands, bouchers, orfèvres…",
+            "**Les ouvriers, les valets et les servantes** louent leurs bras.",
+            "**Les pauvres** vivent de petits travaux ou de l’aumône."
+          ]
+        },
+        {
+          "id": "def-metier",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Métier",
+          "text": "Un **métier** est un groupe d’artisans qui font le même travail. Il fixe les règles : qualité, prix, heures, formation. On commence **apprenti**, on devient **compagnon** (payé à la journée), puis parfois **maitre**."
+        },
+        {
+          "id": "texte-femmes-travaillent-dans",
+          "type": "prose",
+          "text": "Des femmes travaillent dans presque tous les métiers, avec leur mari ou à leur compte. À Paris, vers 1268, le *Livre des métiers* cite plusieurs métiers tenus **par des femmes**, comme les **fileuses de soie**."
+        },
+        {
+          "id": "piege-ville-sale-dangereuse",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une ville sale et dangereuse ?",
+          "text": "Les maisons sont souvent en bois et serrées : les incendies sont fréquents. Les déchets vont dans la rue ou la rivière. Mais les villes font aussi des règlements et ont des bains publics. En **1347-1352**, la **peste noire**, arrivée par les navires de commerce, tue peut-être un tiers des habitants de l’Europe, ou plus."
+        },
+        {
+          "id": "ex-veut-montrer-cette-fresque-sienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut montrer cette fresque de Sienne ?",
+          "competencies": ["c4.his.villes.decrire-societe-urbaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-siene"
+          },
+          "choices": [
+            {
+              "id": "choix-ville-guerre",
+              "text": "Une ville en guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-videe-par-peste",
+              "text": "Une ville vidée par la peste",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-bien-gouvernee-riche",
+              "text": "Une ville bien gouvernée est riche et en paix.",
+              "correct": true
+            }
+          ],
+          "explanation": "On y danse, on construit, on vend. Elle a été commandée par les dirigeants : c’est un message, pas une photographie."
+        },
+        {
+          "id": "ex-dirige-boutique-forme-plus-jeunes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui dirige une boutique et forme les plus jeunes ?",
+          "competencies": ["c4.his.villes.decrire-societe-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-apprenti",
+              "text": "L’apprenti",
+              "correct": false
+            },
+            {
+              "id": "choix-compagnon",
+              "text": "Le compagnon",
+              "correct": false
+            },
+            {
+              "id": "choix-maitre",
+              "text": "Le maitre",
+              "correct": true
+            }
+          ],
+          "explanation": "L’apprenti apprend, le compagnon est payé à la journée, le maitre possède l’atelier."
+        },
+        {
+          "id": "ex-pourquoi-metiers-fixent-ils-regles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les métiers fixent-ils des règles de qualité ?",
+          "competencies": ["c4.his.villes.decrire-societe-urbaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-garantir-produits-limiter",
+              "text": "Pour garantir les produits et limiter la concurrence",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-empecher-travailler",
+              "text": "Pour empêcher de travailler",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-payer-dime",
+              "text": "Pour payer la dime",
+              "correct": false
+            }
+          ],
+          "explanation": "L’acheteur est protégé, et les maitres évitent qu’un concurrent vende moins cher un mauvais produit."
+        }
+      ]
+    },
+    {
+      "id": "ville-obtient-libertes",
+      "title": "La ville obtient des libertés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-ville-depend-seigneur",
+          "type": "prose",
+          "text": "Une ville dépend d’un seigneur, laïc ou évêque. Aux XIe et XIIe siècles, des habitants s’unissent pour obtenir des **libertés**. Ils font un serment commun : la ville devient une **commune**."
+        },
+        {
+          "id": "def-charte-franchise",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Charte de franchise",
+          "text": "Une **charte de franchise** est un texte où le seigneur reconnait des droits aux habitants : payer un impôt fixe, être jugés sur place, élire des dirigeants."
+        },
+        {
+          "id": "etapes-comment-ville-obtient",
+          "type": "steps",
+          "title": "Comment une ville obtient sa charte",
+          "steps": [
+            {
+              "text": "Les bourgeois s’unissent par un serment."
+            },
+            {
+              "text": "Ils négocient, **achètent** leur charte ou se révoltent, comme à **Laon** en 1112."
+            },
+            {
+              "text": "Le seigneur ou le roi accorde la charte, marquée de son sceau."
+            },
+            {
+              "text": "La ville élit ses dirigeants : **échevins** au nord, **consuls** au sud."
+            }
+          ]
+        },
+        {
+          "id": "image-bruges",
+          "type": "image",
+          "asset": "images/les-villes-au-moyen-age/bruges.webp",
+          "alt": "Une très haute tour de briques, carrée en bas et à huit côtés en haut, se dresse au-dessus d’un grand bâtiment aux petites fenêtres.",
+          "caption": "Le beffroi et la halle de Bruges (Belgique), construits à partir du XIIIe siècle.",
+          "credit": "Photographie : Arthurious. Wikimedia Commons, CC BY 4.0",
+          "width": 733,
+          "height": 1100
+        },
+        {
+          "id": "texte-beffroi-tour-ville",
+          "type": "prose",
+          "text": "Le **beffroi** est la tour de la ville. Il garde la charte et une cloche, qui donne l’heure du travail et l’alerte. Il montre que la ville ne dépend plus seulement du château et de l’église. Mais ce sont surtout les **plus riches** qui sont élus."
+        },
+        {
+          "id": "ex-contient-charte-franchise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que contient une charte de franchise ?",
+          "competencies": ["c4.his.villes.expliquer-gouvernement-ville"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-liste-eveques",
+              "text": "La liste des évêques",
+              "correct": false
+            },
+            {
+              "id": "choix-droits-accordes-habitants-ville",
+              "text": "Les droits accordés aux habitants d’une ville",
+              "correct": true
+            },
+            {
+              "id": "choix-recettes-metier",
+              "text": "Les recettes d’un métier",
+              "correct": false
+            }
+          ],
+          "explanation": "« Franchise » veut dire liberté. Le texte est précieux : on le garde dans un coffre."
+        },
+        {
+          "id": "ex-pourquoi-ville-construit-elle-beffroi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une ville construit-elle un beffroi très haut ?",
+          "competencies": ["c4.his.villes.expliquer-gouvernement-ville"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-loger-roi",
+              "text": "Pour loger le roi",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-montrer-sa-richesse",
+              "text": "Pour montrer sa richesse et sa liberté",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-abriter-recoltes-paysans",
+              "text": "Pour abriter les récoltes des paysans",
+              "correct": false
+            }
+          ],
+          "explanation": "La tour se voit de loin, comme le donjon du seigneur et le clocher de l’église."
+        },
+        {
+          "id": "ex-peut-on-dire-tous-habitants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Peut-on dire que tous les habitants gouvernent une commune ?",
+          "competencies": ["c4.his.villes.expliquer-gouvernement-ville"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-tout-monde-vote",
+              "text": "Oui, tout le monde vote.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-meme-serfs-campagnes",
+              "text": "Oui, même les serfs des campagnes.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-sont-surtout-bourgeois",
+              "text": "Non, ce sont surtout les bourgeois riches.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les femmes, les pauvres et la plupart des ouvriers ne sont pas élus. Une commune n’est pas une démocratie d’aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-remets-dans-ordre-carriere-artisan",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets dans l’ordre d’une carrière d’artisan.",
+          "competencies": ["c4.his.villes.decrire-societe-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "On commence {}, puis on devient {}, et parfois {}.",
+          "bank": ["apprenti", "compagnon", "échevin", "maitre"],
+          "expected": ["apprenti", "compagnon", "maitre"],
+          "explanation": "L’échevin dirige la ville : ce n’est pas une étape du métier."
+        },
+        {
+          "id": "ex-serf-s-installe-ville-y",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un serf s’installe en ville et y reste plus d’un an sans être réclamé. Dans beaucoup de villes, que devient-il ?",
+          "competencies": [
+            "c4.his.villes.expliquer-essor-urbain",
+            "c4.his.villes.expliquer-gouvernement-ville"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-homme-libre",
+              "text": "Un homme libre",
+              "correct": true
+            },
+            {
+              "id": "choix-esclave",
+              "text": "Un esclave",
+              "correct": false
+            },
+            {
+              "id": "choix-eveque",
+              "text": "Un évêque",
+              "correct": false
+            }
+          ],
+          "explanation": "De nombreuses chartes le prévoient. Un proverbe allemand dit : « L’air de la ville rend libre. »"
+        },
+        {
+          "id": "ex-produit-grande-specialite-villes-flandre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel produit est la grande spécialité des villes de Flandre ?",
+          "competencies": ["c4.his.villes.expliquer-essor-urbain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-draps-laine",
+              "text": "Les draps de laine",
+              "correct": true
+            },
+            {
+              "id": "choix-epices",
+              "text": "Les épices",
+              "correct": false
+            },
+            {
+              "id": "choix-soie",
+              "text": "La soie",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Flamands tissent de la laine, souvent anglaise. Les épices et la soie viennent d’Asie par l’Italie."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-dirigeants",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment des dirigeants d’une ville.",
+          "competencies": ["c4.his.villes.expliquer-gouvernement-ville"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Au nord, les échevins règlent la vie de la commune ; au sud, ce sont les consuls, pas les compagnons.",
+          "expected": [3, 15],
+          "explanation": "Échevins au nord, consuls au sud. Les compagnons sont des artisans payés à la journée."
+        },
+        {
+          "id": "ex-pourquoi-seigneur-accepte-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un seigneur accepte-t-il de vendre une charte ?",
+          "competencies": ["c4.his.villes.expliquer-gouvernement-ville"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-veut-ville-disparaisse",
+              "text": "Il veut que la ville disparaisse.",
+              "correct": false
+            },
+            {
+              "id": "choix-pape-lui-ordonne",
+              "text": "Le pape le lui ordonne.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-recoit-argent-ville",
+              "text": "Il reçoit de l’argent et la ville reste riche et calme.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une ville active rapporte des taxes. Un accord évite aussi une révolte."
+        },
+        {
+          "id": "ex-nous-apprend-arrivee-peste-noire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend l’arrivée de la peste noire ?",
+          "competencies": [
+            "c4.his.villes.decrire-societe-urbaine",
+            "c4.his.villes.expliquer-essor-urbain"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-villes-etaient-isolees-monde",
+              "text": "Les villes étaient isolées du monde.",
+              "correct": false
+            },
+            {
+              "id": "choix-routes-commerce-transportent-aussi",
+              "text": "Les routes du commerce transportent aussi les maladies.",
+              "correct": true
+            },
+            {
+              "id": "choix-campagnes-n-ont-pas",
+              "text": "Les campagnes n’ont pas été touchées.",
+              "correct": false
+            }
+          ],
+          "explanation": "La maladie arrive en 1347 par des navires venus de la mer Noire. Elle suit les ports et les routes, puis gagne les campagnes."
+        },
+        {
+          "id": "ex-groupe-n-appartient-pas-bourgeoisie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel groupe n’appartient pas à la bourgeoisie ?",
+          "competencies": ["c4.his.villes.decrire-societe-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-banquiers",
+              "text": "Les banquiers",
+              "correct": false
+            },
+            {
+              "id": "choix-valets-servantes",
+              "text": "Les valets et les servantes",
+              "correct": true
+            },
+            {
+              "id": "choix-grands-marchands",
+              "text": "Les grands marchands",
+              "correct": false
+            }
+          ],
+          "explanation": "La bourgeoisie réunit les habitants les plus riches de la ville. Valets et servantes sont payés pour servir."
+        }
+      ]
+    }
+  ]
+}
