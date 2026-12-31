@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "id": "des-gaules-a-rome",
+  "title": "Des Gaules à Rome",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire les échanges entre les Celtes, les Grecs et les Romains",
+            "raconter la guerre des Gaules",
+            "expliquer comment les Gaules deviennent peu à peu romaines"
+          ]
+        },
+        {
+          "id": "texte-52-av-j",
+          "type": "prose",
+          "text": "En 52 av. J.-C., le chef gaulois **Vercingétorix** se rend à **Jules César**. On croit souvent que tout commence ce jour-là entre Gaulois et Romains. En réalité, ils se connaissent et commercent depuis très longtemps."
+        },
+        {
+          "id": "ex-combien-annees-separent-600-av",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien d’années séparent 600 av. J.-C. et 52 av. J.-C. ?",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-550-ans",
+              "text": "Environ 550 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-environ-50-ans",
+              "text": "Environ 50 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-5-000-ans",
+              "text": "Environ 5 000 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "600 − 52 = 548. Entre la fondation de Massalia et la défaite d’Alésia, il se passe plus de cinq siècles."
+        },
+        {
+          "id": "ex-oppidum",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un oppidum ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-temple-romain",
+              "text": "Un temple romain",
+              "correct": false
+            },
+            {
+              "id": "choix-bateau-grec",
+              "text": "Un bateau grec",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-celte-entouree-rempart",
+              "text": "Une ville celte entourée d’un rempart",
+              "correct": true
+            }
+          ],
+          "explanation": "Bibracte, la capitale des Éduens, est un oppidum."
+        }
+      ]
+    },
+    {
+      "id": "siecles-echanges",
+      "title": "Des siècles d’échanges",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-vie-siecle-av",
+          "type": "prose",
+          "text": "Au **VIe siècle av. J.-C.**, une femme très puissante est enterrée à **Vix**, en Bourgogne. Dans sa tombe, on a trouvé un char, un collier d’or et un immense **vase de bronze** fabriqué par des Grecs du sud de l’Italie. Au siècle suivant, un chef est enterré à **Lavau**, près de Troyes, avec des objets grecs et étrusques."
+        },
+        {
+          "id": "image-cratere-vix",
+          "type": "image",
+          "asset": "images/des-gaules-a-rome/cratere-vix.webp",
+          "alt": "Gros plan sur un grand vase de bronze. Une poignée énorme est décorée d’une tête de femme qui tire la langue et de serpents. Sur le col, une frise montre des chevaux, un char et un guerrier.",
+          "caption": "Le cratère de Vix, vers 530-520 av. J.-C. Il mesure 1,64 m de haut et pèse environ 200 kg.",
+          "credit": "Photographie : WikiRigaou. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-comment-ces-objets",
+          "type": "prose",
+          "text": "Comment ces objets sont-ils arrivés là ? Sans doute par **Massalia**, la cité grecque fondée vers 600 av. J.-C., et par les vallées du **Rhône** et de la **Saône**. Les Grecs, puis les Romains, vendent du **vin**, de l’huile et de la vaisselle. Les Celtes vendent de l’**étain**, du fer, du blé, des salaisons et des **esclaves**."
+        },
+        {
+          "id": "carte-echanges",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte des échanges. Une flèche part de Massalia et remonte vers le nord jusqu’à Vix. Une autre descend du nord de la Gaule vers Massalia.",
+          "caption": "Les échanges entre les Celtes et la Méditerranée",
+          "places": [
+            {
+              "name": "Massalia",
+              "at": [5.37, 43.3],
+              "side": "right"
+            },
+            {
+              "name": "Vix",
+              "at": [4.53, 47.9],
+              "side": "right"
+            },
+            {
+              "name": "Lavau",
+              "at": [4.1, 48.33],
+              "side": "above"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "right"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Vin, huile, vaisselle",
+              "tone": 2,
+              "path": [
+                [5.6, 43.7],
+                [5.2, 45],
+                [5.6, 46.6],
+                [4.9, 47.6]
+              ]
+            },
+            {
+              "name": "Étain, blé, esclaves",
+              "tone": 4,
+              "path": [
+                [-1.5, 49],
+                [0, 47.6],
+                [1.4, 46],
+                [3, 44.6],
+                [4.8, 43.7]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piege-commerce-commence-avant-conquete",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le commerce a commencé avant la conquête",
+          "text": "Les vases grecs de Vix ont été enterrés **450 ans** avant la guerre des Gaules. Les Gaulois n’ont pas découvert le vin avec César."
+        },
+        {
+          "id": "ex-pourquoi-vase-grec-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un vase grec se trouve-t-il dans une tombe de Bourgogne ?",
+          "competencies": ["c3.his.celtes.expliquer-echanges"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grecs-avaient-conquis-bourgogne",
+              "text": "Les Grecs avaient conquis la Bourgogne.",
+              "correct": false
+            },
+            {
+              "id": "choix-celtes-faisaient-echanges-avec",
+              "text": "Les Celtes faisaient des échanges avec le monde grec.",
+              "correct": true
+            },
+            {
+              "id": "choix-celtes-ont-copie-apres",
+              "text": "Les Celtes l’ont copié d’après un livre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le vase a été fabriqué par des Grecs du sud de l’Italie, puis transporté. Les Grecs n’ont jamais conquis cette région."
+        },
+        {
+          "id": "ex-on-retrouve-gaule-enormes-quantites",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On retrouve en Gaule d’énormes quantités d’amphores à vin venues d’Italie. Que prouvent-elles ?",
+          "competencies": ["c3.his.celtes.expliquer-echanges"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gaulois-vendaient-vin-romains",
+              "text": "Les Gaulois vendaient du vin aux Romains.",
+              "correct": false
+            },
+            {
+              "id": "choix-romains-habitaient-partout-gaule",
+              "text": "Les Romains habitaient partout en Gaule.",
+              "correct": false
+            },
+            {
+              "id": "choix-gaulois-achetaient-beaucoup-vin",
+              "text": "Les Gaulois achetaient beaucoup de vin aux Romains.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’amphore est l’emballage du vin : elle montre d’où il vient et où il arrive. En échange partaient de l’étain, du blé et des esclaves."
+        },
+        {
+          "id": "ex-chemin-suivent-marchandises-massalia-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel chemin suivent les marchandises de Massalia vers Vix ?",
+          "competencies": ["c3.his.celtes.expliquer-echanges"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vallee-rhone-puis-saone",
+              "text": "La vallée du Rhône, puis de la Saône",
+              "correct": true
+            },
+            {
+              "id": "choix-vallee-nil",
+              "text": "La vallée du Nil",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-baltique",
+              "text": "La mer Baltique",
+              "correct": false
+            }
+          ],
+          "explanation": "Les vallées sont des routes naturelles : on y avance facilement, en bateau ou à pied. Le Nil est en Égypte."
+        }
+      ]
+    },
+    {
+      "id": "guerre-gaules",
+      "title": "La guerre des Gaules",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "texte-vers-120-av",
+          "type": "prose",
+          "text": "Vers **120 av. J.-C.**, les Romains occupent déjà le sud de la Gaule. Ils en font une province. En **58 av. J.-C.**, **Jules César**, un général ambitieux, entre avec ses légions dans le reste des Gaules. Il veut de la gloire et des richesses."
+        },
+        {
+          "id": "carte-guerre",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte des Gaules. Le sud, au bord de la Méditerranée, est une province romaine depuis 120 avant Jésus-Christ. Le reste des Gaules est conquis par César entre 58 et 51. Gergovie est au centre, Alésia plus au nord-est.",
+          "caption": "Rome et les Gaules au Ier siècle av. J.-C.",
+          "places": [
+            {
+              "name": "Gergovie",
+              "at": [3.12, 45.71],
+              "side": "left"
+            },
+            {
+              "name": "Alésia",
+              "at": [4.5, 47.54],
+              "side": "above"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Province romaine depuis 120 av. J.-C. environ",
+              "tone": 2,
+              "ring": [
+                [7.4, 43.7],
+                [7, 44.5],
+                [6.8, 46],
+                [6, 46.3],
+                [4.8, 45.5],
+                [4, 44.4],
+                [2.2, 44.2],
+                [1.1, 44],
+                [0.9, 43.4],
+                [2, 42.5],
+                [3.1, 42.5],
+                [3.3, 43.2],
+                [4.6, 43.4],
+                [6.2, 43]
+              ]
+            },
+            {
+              "name": "Gaules conquises par César (58-51)",
+              "tone": 4,
+              "ring": [
+                [0.9, 43.4],
+                [-1.6, 43.4],
+                [-1.2, 45.8],
+                [-4.7, 48],
+                [-1.6, 49.6],
+                [1.6, 50.9],
+                [4.3, 51.8],
+                [6.5, 51],
+                [8, 49],
+                [7.6, 47.6],
+                [6.2, 46.4],
+                [4.7, 45.6],
+                [4, 44.5],
+                [2.2, 44.3],
+                [1.1, 44.1]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-peuples-gaulois-sont",
+          "type": "prose",
+          "text": "Les peuples gaulois sont **divisés** : certains, comme les Éduens, sont d’abord alliés de Rome. En **52 av. J.-C.**, un jeune noble arverne, **Vercingétorix**, réussit à en réunir beaucoup. Il bat César à **Gergovie**. Puis César l’encercle dans l’oppidum d’**Alésia**. Affamés, les Gaulois se rendent."
+        },
+        {
+          "id": "image-statere-vercingetorix",
+          "type": "image",
+          "asset": "images/des-gaules-a-rome/statere-vercingetorix.webp",
+          "alt": "Une pièce d’or ronde. On y voit de profil une tête jeune, aux cheveux bouclés, avec des lettres au bord.",
+          "caption": "Une monnaie d’or au nom de Vercingétorix. Le visage est peut-être celui d’un dieu : on ne sait pas à quoi ressemblait le chef gaulois.",
+          "credit": "Cabinet des Médailles, Paris. Wikimedia Commons, domaine public",
+          "width": 1135,
+          "height": 1100
+        },
+        {
+          "id": "texte-cesar-raconte-fin",
+          "type": "prose",
+          "text": "César raconte la fin du siège. Vercingétorix propose à ses compagnons de se livrer pour les sauver."
+        },
+        {
+          "id": "texte-alesia",
+          "type": "extract",
+          "layout": "prose",
+          "title": "La reddition de Vercingétorix",
+          "author": "Jules César",
+          "work": "La Guerre des Gaules, livre VII, chapitre 89",
+          "date": "vers 51 av. J.-C.",
+          "edition": "Traduction dirigée par Désiré Nisard, 1865 (Wikisource)",
+          "passages": [
+            {
+              "text": "Le lendemain Vercingétorix convoque l’assemblée, et dit : « Qu’il n’a pas entrepris cette guerre pour ses intérêts personnels, mais pour la défense de la liberté commune ; que, puisqu’il fallait céder à la fortune, il s’offrait à ses compatriotes, leur laissant le choix d’apaiser les Romains par sa mort ou de le livrer vivant. »"
+            },
+            {
+              "text": "On envoie à ce sujet des députés à César. Il ordonne qu’on lui apporte les armes, qu’on lui amène les chefs. Assis sur son tribunal, à la tête de son camp, il fait paraître devant lui les généraux ennemis. Vercingétorix est mis en son pouvoir ; les armes sont jetées à ses pieds."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "compatriotes",
+              "definition": "personnes du même pays"
+            },
+            {
+              "term": "députés",
+              "definition": "envoyés, messagers"
+            },
+            {
+              "term": "fortune",
+              "definition": "le sort, la chance"
+            },
+            {
+              "term": "tribunal",
+              "definition": "ici, l’estrade où siège le général"
+            }
+          ]
+        },
+        {
+          "id": "frise-guerre-gaules",
+          "type": "timeline",
+          "title": "La guerre des Gaules",
+          "from": -60,
+          "to": -50,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Guerre des Gaules",
+              "from": -58,
+              "to": -51,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "César entre en Gaule",
+              "year": -58
+            },
+            {
+              "name": "Gergovie, puis Alésia",
+              "year": -52
+            },
+            {
+              "name": "Derniers combats",
+              "year": -51
+            }
+          ]
+        },
+        {
+          "id": "piege-cesar-raconte-sa-propre",
+          "type": "callout",
+          "variant": "warning",
+          "title": "César raconte sa propre guerre",
+          "text": "On connait surtout ces évènements par le livre de **César** lui-même. Il veut convaincre les Romains de son talent. Un historien le lit donc avec prudence et compare avec les fouilles : à Alésia, elles ont bien retrouvé ses fossés."
+        },
+        {
+          "id": "ex-se-passe-t-il-alesia",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il à Alésia ?",
+          "competencies": ["c3.his.celtes.raconter-guerre-des-gaules"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vercingetorix-bat-cesar",
+              "text": "Vercingétorix bat César.",
+              "correct": false
+            },
+            {
+              "id": "choix-cesar-encercle-gaulois-finissent",
+              "text": "César encercle les Gaulois, qui finissent par se rendre.",
+              "correct": true
+            },
+            {
+              "id": "choix-gaulois-signent-accord-commerce",
+              "text": "Les Gaulois signent un accord de commerce.",
+              "correct": false
+            }
+          ],
+          "explanation": "La victoire gauloise a lieu à Gergovie, la même année. À Alésia, les Romains entourent l’oppidum de fossés : plus rien n’entre."
+        },
+        {
+          "id": "ex-apres-texte-pourquoi-vercingetorix-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après ce texte, pourquoi Vercingétorix a-t-il fait la guerre ?",
+          "competencies": ["c3.his.celtes.raconter-guerre-des-gaules"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-alesia",
+            "from": 1
+          },
+          "choices": [
+            {
+              "id": "choix-pour-liberte-commune",
+              "text": "Pour la liberté commune",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-devenir-riche",
+              "text": "Pour devenir riche",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-aider-cesar",
+              "text": "Pour aider César",
+              "correct": false
+            }
+          ],
+          "explanation": "Il dit n’avoir pas agi « pour ses intérêts personnels, mais pour la défense de la liberté commune ». C’est César qui rapporte ces paroles."
+        },
+        {
+          "id": "ex-pourquoi-faut-il-lire-recit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi faut-il lire le récit de César avec prudence ?",
+          "competencies": ["c3.his.celtes.raconter-guerre-des-gaules"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-jamais-mis",
+              "text": "Il n’a jamais mis les pieds en Gaule.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-deux-camps-veut",
+              "text": "Il est l’un des deux camps et veut se mettre en valeur.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-ecrit-moyen-age",
+              "text": "Il l’a écrit au Moyen Âge.",
+              "correct": false
+            }
+          ],
+          "explanation": "César a dirigé cette guerre : il sait de quoi il parle, mais il veut être admiré. L’historien vérifie avec d’autres sources, comme les fouilles."
+        }
+      ]
+    },
+    {
+      "id": "devenir-romain-long-processus",
+      "title": "Devenir romain, un long processus",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-romanisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Romanisation",
+          "text": "La **romanisation** est le mouvement, lent, par lequel des peuples conquis adoptent une partie de la langue, des lois et du mode de vie des Romains."
+        },
+        {
+          "id": "texte-apres-guerre-gaules",
+          "type": "prose",
+          "text": "Après la guerre, les Gaules font partie du monde romain. Les Romains gouvernent avec l’aide des **nobles gaulois**. Ceux-ci apprennent le **latin**, et certains deviennent citoyens romains. On construit des villes neuves, des routes, des ponts, des temples et des théâtres."
+        },
+        {
+          "id": "image-pont-du-gard",
+          "type": "image",
+          "asset": "images/des-gaules-a-rome/pont-du-gard.webp",
+          "alt": "Un très haut pont de pierre à trois étages d’arches, au-dessus d’une rivière.",
+          "caption": "Le pont du Gard, construit au Ier siècle apr. J.-C. Il portait l’eau vers la ville de Nîmes.",
+          "credit": "Photographie : Emanuele. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-gaulois-gardent-aussi",
+          "type": "prose",
+          "text": "Les Gaulois gardent aussi beaucoup de choses : leurs dieux, souvent mélangés à ceux de Rome, leurs vêtements, leurs tonneaux… que les Romains adoptent. Dans les campagnes, on parle encore gaulois pendant des siècles. On appelle ce mélange la civilisation **gallo-romaine**."
+        },
+        {
+          "id": "piege-gaulois-n-ont-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les Gaulois n’ont pas tout changé en un jour",
+          "text": "L’intégration des Gaules commence par le **commerce**, bien avant César. Elle continue par la **guerre**, puis par plusieurs générations de vie commune."
+        },
+        {
+          "id": "ex-lequel-ces-changements-montre-romanisation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces changements montre la romanisation ?",
+          "competencies": ["c3.his.celtes.expliquer-integration-gaules"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-paysan-gaulois-eleve-porcs",
+              "text": "Un paysan gaulois élève des porcs.",
+              "correct": false
+            },
+            {
+              "id": "choix-forgeron-gaulois-fabrique-epee",
+              "text": "Un forgeron gaulois fabrique une épée comme son grand-père.",
+              "correct": false
+            },
+            {
+              "id": "choix-noble-gaulois-parle-latin",
+              "text": "Un noble gaulois parle latin et fait bâtir un théâtre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les Romains ont apporté en Gaule le latin et les théâtres. L’élevage de porcs et la forge gauloise existaient déjà avant la conquête."
+        },
+        {
+          "id": "ex-autel-porte-fois-dieu-romain",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un autel porte à la fois un dieu romain et un dieu gaulois. Que montre-t-il ?",
+          "competencies": ["c3.his.celtes.expliquer-integration-gaules"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dieux-gaulois-ont-ete",
+              "text": "Les dieux gaulois ont été interdits.",
+              "correct": false
+            },
+            {
+              "id": "choix-croyances-se-sont-melangees",
+              "text": "Les croyances se sont mélangées.",
+              "correct": true
+            },
+            {
+              "id": "choix-romains-sont-devenus-gaulois",
+              "text": "Les Romains sont devenus gaulois.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Gallo-Romains honorent souvent les deux. Rome laisse en général aux peuples conquis leurs dieux."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-remets-dans-ordre-etapes-integration",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets dans l’ordre les étapes de l’intégration des Gaules.",
+          "competencies": [
+            "c3.his.celtes.expliquer-integration-gaules",
+            "c3.his.celtes.expliquer-echanges"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "D’abord le {}, puis la {}, puis la {}.",
+          "bank": ["commerce", "conquête", "démocratie", "romanisation"],
+          "expected": ["commerce", "conquête", "romanisation"],
+          "explanation": "Les échanges commencent dès le VIe siècle av. J.-C. César conquiert les Gaules entre 58 et 51. Ensuite, la romanisation prend plusieurs générations."
+        },
+        {
+          "id": "ex-annee-av-j-c-vercingetorix",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En quelle année av. J.-C. Vercingétorix se rend-il à César ? Écris seulement le nombre.",
+          "competencies": ["c3.his.celtes.raconter-guerre-des-gaules"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 52,
+          "tolerance": 0,
+          "explanation": "C’est en 52 av. J.-C., après le siège d’Alésia."
+        },
+        {
+          "id": "ex-pourquoi-victoire-cesar-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la victoire de César a-t-elle été facilitée ?",
+          "competencies": ["c3.his.celtes.raconter-guerre-des-gaules"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peuples-gaulois-etaient-divises",
+              "text": "Les peuples gaulois étaient divisés.",
+              "correct": true
+            },
+            {
+              "id": "choix-gaulois-n-avaient-pas",
+              "text": "Les Gaulois n’avaient pas d’armes.",
+              "correct": false
+            },
+            {
+              "id": "choix-vercingetorix-s-enfui",
+              "text": "Vercingétorix s’est enfui.",
+              "correct": false
+            }
+          ],
+          "explanation": "Plusieurs peuples étaient alliés de Rome. Les Gaulois avaient d’excellentes armes, et Vercingétorix est resté jusqu’au bout."
+        },
+        {
+          "id": "ex-archeologues-trouvent-bibracte-milliers-morceaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Des archéologues trouvent à Bibracte des milliers de morceaux d’amphores romaines, plus vieilles que la guerre des Gaules. Que prouvent-ils ?",
+          "competencies": [
+            "c3.his.celtes.expliquer-echanges",
+            "c3.his.celtes.expliquer-integration-gaules"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cesar-apporte-premier-vin",
+              "text": "César a apporté le premier vin en Gaule.",
+              "correct": false
+            },
+            {
+              "id": "choix-bibracte-ville-romaine",
+              "text": "Bibracte est une ville romaine.",
+              "correct": false
+            },
+            {
+              "id": "choix-eduens-achetaient-deja-vin",
+              "text": "Les Éduens achetaient déjà du vin romain avant la conquête.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les amphores servaient à transporter le vin. Comme elles datent d’avant la guerre, le commerce est venu en premier."
+        }
+      ]
+    }
+  ]
+}

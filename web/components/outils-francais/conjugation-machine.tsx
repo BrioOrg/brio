@@ -28,8 +28,8 @@ import {
   ToolSection,
   typo,
   type Presentation,
-} from './tool-parts'
-import { useToolMotion } from './use-tool-motion'
+} from '@/components/outils/tool-parts'
+import { useToolMotion } from '@/components/outils/use-tool-motion'
 import { FormPieces } from './verb-form'
 import { VerbPicker } from './verb-picker'
 

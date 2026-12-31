@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "id": "une-population-qui-change",
+  "title": "Une population qui change",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 24,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "utiliser des mots précis : natalité, mortalité, solde naturel, solde migratoire",
+            "expliquer pourquoi la population du Nigeria augmente vite",
+            "expliquer pourquoi celle du Japon vieillit et diminue"
+          ]
+        },
+        {
+          "id": "texte-chaque-minute-plus",
+          "type": "prose",
+          "text": "Chaque minute, plus de 200 bébés naissent dans le monde et un peu plus de 100 personnes meurent. La population mondiale augmente donc. Mais dans certains pays elle grandit très vite, et dans d’autres elle **diminue**."
+        },
+        {
+          "id": "ex-dans-foyer-peuplement-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel foyer de peuplement se trouve le Japon ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie-sud",
+              "text": "L’Asie du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie de l’Est",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Japon est à l’est de la Chine et de la Corée. L’Inde est en Asie du Sud."
+        },
+        {
+          "id": "ex-sur-continent-se-trouve-nigeria",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent se trouve le Nigeria ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique",
+              "text": "En Afrique",
+              "correct": true
+            },
+            {
+              "id": "choix-amerique",
+              "text": "En Amérique",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "En Asie",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Nigeria borde le golfe de Guinée. C’est le pays le plus peuplé d’Afrique."
+        }
+      ]
+    },
+    {
+      "id": "mots-pour-mesurer",
+      "title": "Des mots pour mesurer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-taux-natalite-taux-mortalite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Taux de natalité, taux de mortalité",
+          "text": "Le **taux de natalité** est le nombre de naissances en un an pour **1 000 habitants**. Le **taux de mortalité** est le nombre de décès en un an pour 1 000 habitants."
+        },
+        {
+          "id": "def-solde-naturel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Solde naturel",
+          "text": "**Solde naturel** = naissances − décès. S’il est positif, il y a plus de naissances que de décès."
+        },
+        {
+          "id": "def-solde-migratoire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Solde migratoire",
+          "text": "**Solde migratoire** = personnes qui arrivent − personnes qui partent."
+        },
+        {
+          "id": "def-esperance-vie-naissance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Espérance de vie à la naissance",
+          "text": "L’**espérance de vie à la naissance** est l’âge auquel meurent en moyenne les habitants, si rien ne change dans le pays."
+        },
+        {
+          "id": "exemple-ville-belval",
+          "type": "callout",
+          "variant": "example",
+          "title": "La ville de Belval",
+          "text": "En un an, à Belval (une ville inventée), il y a 120 naissances et 80 décès. Solde naturel : 120 − 80 = **40**. Il arrive 30 personnes et il en part 50. Solde migratoire : 30 − 50 = **−20**. En tout : 40 − 20 = **20** habitants de plus."
+        },
+        {
+          "id": "texte-quand-population-augmente",
+          "type": "prose",
+          "text": "Quand la population augmente, on parle de **croissance démographique**. « Démographique » veut dire : qui concerne la population."
+        },
+        {
+          "id": "piege-esperance-vie-54-ans",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une espérance de vie de 54 ans ne veut pas dire que l’on meurt à 54 ans",
+          "text": "C’est une **moyenne**. Quand beaucoup de très jeunes enfants meurent, elle baisse fortement. Celui qui passe l’enfance vit souvent bien plus longtemps."
+        },
+        {
+          "id": "ex-dans-ville-il-y-300",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dans une ville, il y a 300 naissances et 210 décès en un an. Quel est le solde naturel ?",
+          "competencies": ["c3.gph.peuplement.definir-indicateurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 90,
+          "tolerance": 0,
+          "explanation": "300 − 210 = 90 : il y a 90 naissances de plus que de décès."
+        },
+        {
+          "id": "ex-ville-50-arrivees-80-departs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville a 50 arrivées et 80 départs. Son solde migratoire est…",
+          "competencies": ["c3.gph.peuplement.definir-indicateurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-positif",
+              "text": "positif",
+              "correct": false
+            },
+            {
+              "id": "choix-nul",
+              "text": "nul",
+              "correct": false
+            },
+            {
+              "id": "choix-negatif",
+              "text": "négatif",
+              "correct": true
+            }
+          ],
+          "explanation": "50 − 80 = −30 : il part plus de gens qu’il n’en arrive. Le solde migratoire est négatif."
+        },
+        {
+          "id": "ex-complete-avec-bon-mot",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon mot.",
+          "competencies": ["c3.gph.peuplement.definir-indicateurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Naissances − décès = solde {}. Arrivées − départs = solde {}.",
+          "bank": ["migratoire", "mondial", "naturel"],
+          "expected": ["naturel", "migratoire"],
+          "explanation": "Naitre et mourir : solde naturel. Arriver et partir : solde migratoire."
+        }
+      ]
+    },
+    {
+      "id": "nigeria-population-jeune",
+      "title": "Le Nigeria : une population jeune",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-2023-nigeria-environ",
+          "type": "prose",
+          "text": "En 2023, le **Nigeria** a environ **228 millions** d’habitants. Pour 1 000 habitants, il y a 33 naissances et 12 décès dans l’année."
+        },
+        {
+          "id": "graphique-taux-natalite-2023",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Le taux de natalité en 2023",
+          "xLabel": "Pays",
+          "yLabel": "Naissances pour 1 000 habitants",
+          "yStep": 5,
+          "yMax": 35,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Naissances pour 1 000 habitants",
+              "data": [
+                {
+                  "label": "Nigeria",
+                  "value": 33
+                },
+                {
+                  "label": "Monde",
+                  "value": 16
+                },
+                {
+                  "label": "France",
+                  "value": 10
+                },
+                {
+                  "label": "Japon",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres du taux de natalité pour 1 000 habitants. Nigeria 33, monde 16, France 10, Japon 6.",
+          "caption": "Source : ONU, estimations arrondies."
+        },
+        {
+          "id": "texte-pourquoi-autant-naissances",
+          "type": "prose",
+          "text": "Pourquoi autant de naissances ? Les femmes ont en moyenne entre 4 et 5 enfants. Beaucoup se marient jeunes, une partie des filles quitte l’école tôt, et les enfants aident leur famille. En même temps, la médecine a fait **baisser la mortalité**. Résultat : la population augmente vite, et environ la moitié des habitants a moins de 20 ans."
+        },
+        {
+          "id": "texte-population-jeune-force",
+          "type": "prose",
+          "text": "Une population jeune est une **force** : beaucoup de futurs travailleurs. C’est aussi un **défi** : il faut des écoles, des hôpitaux, des logements et des emplois."
+        },
+        {
+          "id": "piege-natalite-baisse-aussi-nigeria",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La natalité baisse aussi au Nigeria",
+          "text": "Les familles y ont moins d’enfants qu’il y a trente ans, surtout en ville. La population continue pourtant d’augmenter, car les jeunes parents sont très nombreux."
+        },
+        {
+          "id": "ex-pourquoi-population-nigeria-augmente-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la population du Nigeria augmente-t-elle vite ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-forte-natalite"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-personne-n-y-meurt",
+              "text": "Personne n’y meurt.",
+              "correct": false
+            },
+            {
+              "id": "choix-millions-europeens-s-y",
+              "text": "Des millions d’Européens s’y installent.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-beaucoup-plus",
+              "text": "Il y a beaucoup plus de naissances que de décès.",
+              "correct": true
+            }
+          ],
+          "explanation": "33 naissances pour 12 décès, pour 1 000 habitants : le solde naturel est très positif."
+        },
+        {
+          "id": "ex-quoi-nigeria-t-il-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "De quoi le Nigeria a-t-il le plus besoin pour cette population jeune ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-forte-natalite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-villages-vacances",
+              "text": "De villages de vacances",
+              "correct": false
+            },
+            {
+              "id": "choix-ecoles-emplois",
+              "text": "D’écoles et d’emplois",
+              "correct": true
+            },
+            {
+              "id": "choix-maisons-retraite",
+              "text": "De maisons de retraite",
+              "correct": false
+            }
+          ],
+          "explanation": "La moitié des habitants est très jeune : il faut les former, les soigner et leur donner du travail. Les personnes âgées y sont peu nombreuses."
+        }
+      ]
+    },
+    {
+      "id": "japon-population-vieillit",
+      "title": "Le Japon : une population qui vieillit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-2023-japon-environ",
+          "type": "prose",
+          "text": "En 2023, le **Japon** a environ **124 millions** d’habitants. Pour 1 000 habitants, il y a 6 naissances et 12 décès. Le solde naturel est **négatif**."
+        },
+        {
+          "id": "tableau-deux-populations-tres",
+          "type": "table",
+          "headers": ["Pour 2023 (arrondi)", "Nigeria", "Japon"],
+          "rows": [
+            ["Natalité (pour 1 000)", "33", "6"],
+            ["Mortalité (pour 1 000)", "12", "12"],
+            ["Espérance de vie", "54 ans", "85 ans"]
+          ],
+          "caption": "Deux populations très différentes (source : ONU)"
+        },
+        {
+          "id": "def-vieillissement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Vieillissement",
+          "text": "Le **vieillissement** d’une population est l’augmentation de la **part** des personnes âgées. Au Japon, presque 3 habitants sur 10 ont 65 ans ou plus."
+        },
+        {
+          "id": "texte-deux-raisons-s",
+          "type": "prose",
+          "text": "Deux raisons s’ajoutent. Les Japonais vivent **longtemps**, grâce à la médecine et à une bonne alimentation. Et ils ont **peu d’enfants** : les logements sont chers, les journées de travail longues, et beaucoup de couples ont du mal à concilier travail et famille."
+        },
+        {
+          "id": "liste-ecoles-ferment-dans",
+          "type": "list",
+          "items": [
+            "Des écoles ferment dans les campagnes.",
+            "Les entreprises manquent de travailleurs.",
+            "Il faut plus de soins et de services pour les personnes âgées.",
+            "Le Japon accueille peu à peu plus de travailleurs étrangers."
+          ]
+        },
+        {
+          "id": "piege-meme-mortalite-mais-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Même mortalité, mais pas pour la même raison",
+          "text": "Au Nigeria et au Japon, le taux de mortalité est de 12 pour 1 000. Au Nigeria, trop d’enfants et d’adultes meurent faute de soins. Au Japon, on meurt surtout très âgé, mais les personnes âgées sont très nombreuses."
+        },
+        {
+          "id": "ex-japon-il-y-6-naissances",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Japon, il y a 6 naissances et 12 décès pour 1 000 habitants, et peu de personnes viennent s’y installer. Que se passe-t-il ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-vieillissant"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-solde-naturel-negatif-population",
+              "text": "Le solde naturel est négatif : la population diminue.",
+              "correct": true
+            },
+            {
+              "id": "choix-solde-naturel-positif-population",
+              "text": "Le solde naturel est positif : la population augmente.",
+              "correct": false
+            },
+            {
+              "id": "choix-rien-deux-nombres-s",
+              "text": "Rien : les deux nombres s’annulent.",
+              "correct": false
+            }
+          ],
+          "explanation": "6 − 12 = −6. L’immigration ne suffit pas à compenser : la population baisse."
+        },
+        {
+          "id": "ex-pourquoi-population-japon-vieillit-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la population du Japon vieillit-elle ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-vieillissant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-jeunes-japonais-sont-malades",
+              "text": "Les jeunes Japonais sont malades.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-peu-naissances",
+              "text": "Il y a peu de naissances.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-vit-tres",
+              "text": "On y vit très longtemps.",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup de personnes âgées d’un côté, peu d’enfants de l’autre : la part des personnes âgées augmente."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-nigeria-il-y-33-naissances",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Au Nigeria, il y a 33 naissances et 12 décès pour 1 000 habitants. Combien d’habitants gagne-t-on pour 1 000, sans compter les migrations ?",
+          "competencies": [
+            "c3.gph.peuplement.definir-indicateurs",
+            "c3.gph.peuplement.expliquer-foyer-forte-natalite"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 21,
+          "tolerance": 0,
+          "explanation": "33 − 12 = 21. Pour 1 000 habitants, la population gagne 21 personnes en un an."
+        },
+        {
+          "id": "ex-ecole-ferme-dans-village-japonais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une école ferme dans un village japonais. Quelle est l’explication la plus probable ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-vieillissant"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-trop-enfants",
+              "text": "Il y a trop d’enfants.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus assez d’enfants.",
+              "correct": true
+            },
+            {
+              "id": "choix-personnes-agees-vont-ecole",
+              "text": "Les personnes âgées vont à l’école.",
+              "correct": false
+            }
+          ],
+          "explanation": "La natalité est très faible et beaucoup de jeunes partent en ville. Le village n’a presque plus d’élèves."
+        },
+        {
+          "id": "ex-dans-pays-moitie-habitants-moins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans un pays, la moitié des habitants a moins de 20 ans. Que peut-on prévoir ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-forte-natalite"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-va-encore-augmenter",
+              "text": "La population va encore augmenter pendant des années.",
+              "correct": true
+            },
+            {
+              "id": "choix-population-va-disparaitre",
+              "text": "La population va disparaitre.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-aura",
+              "text": "Il n’y aura plus besoin d’écoles.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ces jeunes auront à leur tour des enfants. Même s’ils en ont moins que leurs parents, ils sont très nombreux."
+        },
+        {
+          "id": "ex-veut-dire-esperance-vie-japon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « l’espérance de vie au Japon est de 85 ans » ?",
+          "competencies": ["c3.gph.peuplement.definir-indicateurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tout-monde-meurt-85",
+              "text": "Tout le monde meurt à 85 ans.",
+              "correct": false
+            },
+            {
+              "id": "choix-moyenne-on-y-vit",
+              "text": "En moyenne, on y vit 85 ans.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-ne-peut-pas",
+              "text": "On ne peut pas dépasser 85 ans.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une moyenne : certains meurent plus tôt, et beaucoup de Japonais dépassent 90 ans."
+        },
+        {
+          "id": "ex-description-correspond-foyer-peuplement-vieillissant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle description correspond à un foyer de peuplement vieillissant ?",
+          "competencies": ["c3.gph.peuplement.expliquer-foyer-vieillissant"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-beaucoup-naissances-beaucoup-enfants",
+              "text": "Beaucoup de naissances et beaucoup d’enfants",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-naissances-peu-personnes",
+              "text": "Beaucoup de naissances et peu de personnes âgées",
+              "correct": false
+            },
+            {
+              "id": "choix-peu-naissances-beaucoup-personnes",
+              "text": "Peu de naissances et beaucoup de personnes âgées",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la **part** des personnes âgées qui compte. L’Europe et l’Asie de l’Est sont des foyers vieillissants."
+        }
+      ]
+    }
+  ]
+}

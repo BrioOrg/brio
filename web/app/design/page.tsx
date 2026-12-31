@@ -1,3 +1,5 @@
+import { Carte } from '@/components/carte'
+import { Frise } from '@/components/frise'
 import 'katex/dist/katex.min.css'
 import { BipAction, BipArt, BipProgress } from '@/components/ui/bip'
 
@@ -427,6 +429,72 @@ export default function DesignPage() {
         </Section>
 
         {/* ── Scratch palette ───────────────────────────────────────────────── */}
+        <Section title="Carte" id="carte">
+          <Carte
+            spec={{
+              base: 'mediterranee',
+              alt: 'Carte de la Méditerranée : Athènes, Rome et Massalia, la zone A autour de la Grèce et une route maritime.',
+              places: [
+                { name: 'Athènes', at: [23.7, 38], side: 'right' },
+                { name: 'Rome', at: [12.5, 41.9], side: 'above' },
+                { name: 'Massalia', at: [5.4, 43.3], side: 'above' },
+                { name: 'mer Méditerranée', at: [18, 34.5], kind: 'text' },
+              ],
+              areas: [
+                {
+                  name: 'le monde grec d’Europe',
+                  ring: [
+                    [20, 40],
+                    [24, 41],
+                    [27, 38.5],
+                    [26, 35],
+                    [22, 36],
+                  ],
+                  tone: 4,
+                },
+              ],
+              routes: [
+                {
+                  name: 'la route des Phocéens',
+                  path: [
+                    [26.7, 38.6],
+                    [23, 35.9],
+                    [15.4, 37],
+                    [10, 40.3],
+                    [5.6, 43],
+                  ],
+                  tone: 2,
+                },
+              ],
+            }}
+          />
+          <Carte
+            spec={{ base: 'monde', alt: 'Planisphère avec les grands repères.', parallels: true }}
+          />
+        </Section>
+
+        <Section title="Frise chronologique" id="frise">
+          <Frise
+            spec={{
+              title: 'Les grandes périodes de l’Histoire',
+              from: -3500,
+              to: 2026,
+              step: 500,
+              periods: [
+                { name: 'Antiquité', from: -3000, to: 476, tone: 1 },
+                { name: 'Moyen Âge', from: 476, to: 1492, tone: 2 },
+                { name: 'Temps modernes', from: 1492, to: 1789, tone: 3 },
+                { name: 'Époque contemporaine', from: 1789, to: 2026, tone: 4 },
+              ],
+              events: [
+                { name: 'les premières écritures', year: -3000, about: true },
+                { name: 'la mort d’Alexandre', year: -323 },
+                { name: 'la fin de la guerre des Gaules', year: -52 },
+              ],
+            }}
+          />
+        </Section>
+
         <Section title="Blocs Scratch">
           <Label>Une couleur par catégorie de bloc, identique dans les deux thèmes</Label>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">

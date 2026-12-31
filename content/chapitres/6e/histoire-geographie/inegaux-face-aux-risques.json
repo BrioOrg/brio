@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "inegaux-face-aux-risques",
+  "title": "Inégaux face aux risques",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 22,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi un même aléa ne fait pas les mêmes dégâts partout",
+            "décrire comment on prévient un risque et comment on gère une crise",
+            "expliquer comment le dérèglement climatique aggrave certains risques"
+          ]
+        },
+        {
+          "id": "texte-2010-deux-seismes",
+          "type": "prose",
+          "text": "En 2010, deux séismes frappent à six semaines d’écart. Celui du **Chili** libère environ **500 fois plus d’énergie** que celui d’**Haïti**. Pourtant, Haïti compte ses morts par centaines de milliers, et le Chili par centaines. Comment l’expliquer ?"
+        },
+        {
+          "id": "ex-il-y-risque-quand",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Il y a risque quand…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-alea-se-produit-loin",
+              "text": "un aléa se produit loin de tout",
+              "correct": false
+            },
+            {
+              "id": "choix-alea-menace-habitants-vulnerables",
+              "text": "un aléa menace des habitants vulnérables",
+              "correct": true
+            }
+          ],
+          "explanation": "Risque = aléa + vulnérabilité. Sans habitants, il n’y a presque pas de risque."
+        },
+        {
+          "id": "ex-cyclone",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un cyclone est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-alea-naturel",
+              "text": "un aléa naturel",
+              "correct": true
+            },
+            {
+              "id": "choix-alea-anthropique",
+              "text": "un aléa anthropique",
+              "correct": false
+            }
+          ],
+          "explanation": "Il nait au-dessus d’une mer chaude. « Anthropique » veut dire : causé par les humains."
+        }
+      ]
+    },
+    {
+      "id": "meme-alea-pas-memes-degats",
+      "title": "Le même aléa, pas les mêmes dégâts",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "tableau-deux-seismes-deux",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Haïti, janvier 2010", "Chili, février 2010"],
+          "rows": [
+            ["Force du séisme (magnitude)", "7,0", "8,8"],
+            ["Lieu du séisme", "tout près de la capitale", "en mer, plus loin des grandes villes"],
+            [
+              "Nombre de morts",
+              "d’environ 100 000 à plus de 300 000, selon les sources",
+              "environ 500"
+            ],
+            [
+              "Les constructions",
+              "beaucoup d’immeubles en mauvais béton, sans règles",
+              "des règles antisismiques obligatoires"
+            ],
+            ["Le pays", "très pauvre", "bien plus riche"],
+            [
+              "L’habitude",
+              "aucun grand séisme depuis très longtemps",
+              "des séismes fréquents, des exercices réguliers"
+            ]
+          ],
+          "caption": "Deux séismes, deux bilans"
+        },
+        {
+          "id": "note-chiffres-discutes",
+          "type": "callout",
+          "variant": "note",
+          "title": "Des chiffres discutés",
+          "text": "En Haïti, personne n’a pu compter exactement les morts. Selon les sources, les estimations vont d’environ 100 000 à plus de 300 000."
+        },
+        {
+          "id": "image-haiti",
+          "type": "image",
+          "asset": "images/inegaux-face-aux-risques/haiti.webp",
+          "alt": "Vue de haut sur un quartier détruit. Des toits de tôle et des plaques de béton sont tombés les uns sur les autres. On ne distingue plus les rues.",
+          "caption": "Un quartier pauvre de Port-au-Prince, en Haïti, après le séisme de janvier 2010.",
+          "credit": "Photographie : ONU, Logan Abassi. Wikimedia Commons, CC BY 2.0",
+          "width": 1000,
+          "height": 666
+        },
+        {
+          "id": "texte-on-dit-souvent",
+          "type": "prose",
+          "text": "On dit souvent : « ce ne sont pas les séismes qui tuent, ce sont les **bâtiments** ». Plusieurs choses rendent une société plus vulnérable : la **pauvreté**, des logements fragiles, peu d’hôpitaux, un État qui a peu de moyens, des habitants mal informés."
+        },
+        {
+          "id": "def-inegale-vulnerabilite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Inégale vulnérabilité",
+          "text": "On parle d’**inégale vulnérabilité** quand un même aléa menace beaucoup plus certaines sociétés, ou certains habitants, que d’autres."
+        },
+        {
+          "id": "piege-pays-riches-ne-sont",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les pays riches ne sont pas à l’abri",
+          "text": "Ils ont souvent moins de **morts**, mais de très gros **dégâts en argent** : leurs villes et leurs usines valent cher. Et, dans un pays riche aussi, les plus pauvres et les plus âgés sont les plus touchés."
+        },
+        {
+          "id": "ex-seisme-chili-etait-bien-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le séisme du Chili était bien plus fort que celui d’Haïti. Pourquoi a-t-il tué beaucoup moins ?",
+          "competencies": ["c3.gph.risques.expliquer-inegale-vulnerabilite"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chili-n-pas-habitants",
+              "text": "Le Chili n’a pas d’habitants.",
+              "correct": false
+            },
+            {
+              "id": "choix-seisme-chili-etait-moins",
+              "text": "Le séisme du Chili était moins puissant.",
+              "correct": false
+            },
+            {
+              "id": "choix-immeubles-etaient-construits-pour",
+              "text": "Les immeubles étaient construits pour résister.",
+              "correct": true
+            }
+          ],
+          "explanation": "Magnitude 8,8 contre 7,0 : le séisme était plus puissant au Chili. Il était aussi plus loin des grandes villes. Mais ce sont surtout les constructions solides et les exercices qui ont sauvé des vies."
+        },
+        {
+          "id": "ex-montre-photographie-haiti",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la photographie d’Haïti ?",
+          "competencies": ["c3.gph.risques.expliquer-inegale-vulnerabilite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-haiti"
+          },
+          "choices": [
+            {
+              "id": "choix-immeubles-restes-intacts",
+              "text": "Des immeubles restés intacts",
+              "correct": false
+            },
+            {
+              "id": "choix-maisons-trop-fragiles-ecroulees",
+              "text": "Des maisons trop fragiles, écroulées les unes sur les autres",
+              "correct": true
+            },
+            {
+              "id": "choix-quartier-inonde-par-mer",
+              "text": "Un quartier inondé par la mer",
+              "correct": false
+            }
+          ],
+          "explanation": "Les murs étaient trop faibles : les maisons se sont écroulées. Comme elles étaient très serrées, elles sont tombées les unes sur les autres. C’est un signe de vulnérabilité."
+        },
+        {
+          "id": "ex-dans-meme-ville-souvent-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une même ville, qui est souvent le plus vulnérable lors d’une inondation ?",
+          "competencies": ["c3.gph.risques.expliquer-inegale-vulnerabilite"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-familles-riches-logees-sur",
+              "text": "Les familles riches logées sur la colline",
+              "correct": false
+            },
+            {
+              "id": "choix-touristes-avion",
+              "text": "Les touristes en avion",
+              "correct": false
+            },
+            {
+              "id": "choix-familles-pauvres-logees-bord",
+              "text": "Les familles pauvres logées au bord de la rivière",
+              "correct": true
+            }
+          ],
+          "explanation": "Les terrains dangereux sont moins chers : les plus pauvres s’y installent souvent. La vulnérabilité est aussi inégale à l’intérieur d’un pays."
+        }
+      ]
+    },
+    {
+      "id": "prevenir-gerer",
+      "title": "Prévenir et gérer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-prevention-gestion",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Prévention et gestion",
+          "text": "La **prévention** : ce que l’on fait **avant**, pour réduire les dégâts. La **gestion de crise** : ce que l’on fait **pendant et après**, pour secourir et reconstruire."
+        },
+        {
+          "id": "tableau-deux-moments",
+          "type": "table",
+          "headers": ["Avant : prévenir", "Pendant et après : gérer"],
+          "rows": [
+            ["construire des immeubles antisismiques", "envoyer les secours et les médecins"],
+            ["interdire de bâtir dans une zone inondable", "ouvrir des abris, distribuer de l’eau"],
+            ["faire des exercices à l’école", "rétablir l’électricité et les routes"],
+            ["surveiller et donner l’alerte", "reconstruire, si possible plus solide"]
+          ],
+          "caption": "Deux moments"
+        },
+        {
+          "id": "image-panneau-tsunami",
+          "type": "image",
+          "asset": "images/inegaux-face-aux-risques/panneau-tsunami.webp",
+          "alt": "Un panneau bleu et blanc avec un dessin : une grande vague arrive, et un bonhomme court vers le haut d’une pente. Des phrases sont écrites en thaï et en anglais.",
+          "caption": "Un panneau en Thaïlande. Le texte dit : en cas de séisme, va en hauteur ou loin de la côte. N’attends pas de voir la vague.",
+          "credit": "Photographie : Maksym Kozlenko. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1098,
+          "height": 1100
+        },
+        {
+          "id": "texte-japon-eleves-font",
+          "type": "prose",
+          "text": "Au **Japon**, les élèves font plusieurs exercices par an : se glisser sous la table, s’accrocher aux pieds, puis sortir en ordre. Une alerte arrive sur les téléphones quelques secondes avant les grosses secousses. En 2011, un séisme de magnitude 9 a pourtant fait environ **18 000 morts et disparus**, presque tous à cause du **tsunami** : aucune protection n’est parfaite."
+        },
+        {
+          "id": "texte-france-beaucoup-communes",
+          "type": "prose",
+          "text": "En France, beaucoup de communes menacées ont un **plan de prévention des risques** : il dit où l’on peut construire, et comment. À l’école, tu fais des exercices pour te mettre à l’abri."
+        },
+        {
+          "id": "piege-prevenir-ne-supprime-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Prévenir ne supprime pas l’aléa",
+          "text": "Un immeuble antisismique n’empêche pas la Terre de trembler. Il réduit la **vulnérabilité**."
+        },
+        {
+          "id": "ex-dit-dessin-panneau-meme-quelqu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que dit le dessin de ce panneau, même à quelqu’un qui ne lit pas la langue ?",
+          "competencies": ["c3.gph.risques.decrire-prevention-gestion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-panneau-tsunami"
+          },
+          "choices": [
+            {
+              "id": "choix-cas-grande-vague-cours",
+              "text": "En cas de grande vague, cours vers les hauteurs.",
+              "correct": true
+            },
+            {
+              "id": "choix-baignade-autorisee",
+              "text": "La baignade est autorisée.",
+              "correct": false
+            },
+            {
+              "id": "choix-piste-ski-commence-ici",
+              "text": "Une piste de ski commence ici.",
+              "correct": false
+            }
+          ],
+          "explanation": "La vague montre le danger, le bonhomme qui monte montre quoi faire. C’est un dispositif de prévention."
+        },
+        {
+          "id": "ex-laquelle-ces-actions-prevention",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces actions est de la prévention ?",
+          "competencies": ["c3.gph.risques.decrire-prevention-gestion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-envoyer-secouristes-apres-seisme",
+              "text": "Envoyer des secouristes après le séisme",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-exercice-evacuation-chaque",
+              "text": "Faire un exercice d’évacuation chaque trimestre",
+              "correct": true
+            },
+            {
+              "id": "choix-reconstruire-ecole-detruite",
+              "text": "Reconstruire l’école détruite",
+              "correct": false
+            }
+          ],
+          "explanation": "La prévention se fait avant l’évènement. Secourir et reconstruire, c’est gérer la crise."
+        }
+      ]
+    },
+    {
+      "id": "quand-climat-aggrave-risques",
+      "title": "Quand le climat aggrave les risques",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-activites-humaines-rechauffent",
+          "type": "prose",
+          "text": "Les activités humaines réchauffent le climat, surtout en brulant du charbon, du pétrole et du gaz. Depuis la fin du XIXe siècle, la température moyenne de la Terre a augmenté de **plus de 1 °C**. Cela suffit pour rendre plusieurs aléas plus forts ou plus fréquents."
+        },
+        {
+          "id": "tableau-change-ne-change",
+          "type": "table",
+          "headers": ["Aléa", "Effet du dérèglement climatique"],
+          "rows": [
+            ["**vagues de chaleur**", "plus fréquentes et plus fortes"],
+            ["**sècheresses et feux de forêt**", "plus graves dans beaucoup de régions"],
+            ["**fortes pluies et inondations**", "plus intenses dans beaucoup de régions"],
+            ["**cyclones**", "une plus grande part de cyclones très violents, avec plus de pluie"],
+            ["**submersions marines**", "plus hautes, car la mer monte"],
+            ["**séismes**", "aucun effet : ils viennent du mouvement des plaques"]
+          ],
+          "caption": "Ce qui change, et ce qui ne change pas"
+        },
+        {
+          "id": "piege-climat-n-explique-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le climat n’explique pas tout",
+          "text": "Il n’a **aucun lien** avec les séismes. Et, pour les cyclones, les scientifiques n’annoncent pas forcément plus de tempêtes au total, mais une plus grande part de cyclones **très violents**."
+        },
+        {
+          "id": "texte-il-y-injustice",
+          "type": "prose",
+          "text": "Il y a là une injustice : les pays qui ont rejeté **le moins** de gaz à effet de serre, comme le Bangladesh ou Haïti, sont souvent parmi **les plus** menacés."
+        },
+        {
+          "id": "ex-lequel-ces-aleas-n-aucun",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces aléas n’a aucun lien avec le climat ?",
+          "competencies": ["c3.gph.risques.expliquer-role-climat"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vague-chaleur",
+              "text": "Une vague de chaleur",
+              "correct": false
+            },
+            {
+              "id": "choix-submersion-marine",
+              "text": "Une submersion marine",
+              "correct": false
+            },
+            {
+              "id": "choix-seisme",
+              "text": "Un séisme",
+              "correct": true
+            }
+          ],
+          "explanation": "Un séisme vient du mouvement des plaques, sous nos pieds. La chaleur et la montée de la mer dépendent du climat."
+        },
+        {
+          "id": "ex-pourquoi-climat-plus-chaud-donne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un climat plus chaud donne-t-il des pluies plus fortes ?",
+          "competencies": ["c3.gph.risques.expliquer-role-climat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-air-plus-chaud-peut",
+              "text": "Un air plus chaud peut contenir plus de vapeur d’eau.",
+              "correct": true
+            },
+            {
+              "id": "choix-terre-tourne-plus-vite",
+              "text": "La Terre tourne plus vite.",
+              "correct": false
+            },
+            {
+              "id": "choix-nuages-sont-plus-lourds",
+              "text": "Les nuages sont plus lourds que l’air.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un air plus chaud se charge davantage. Quand il pleut, il en tombe donc plus d’un coup."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-range-chaque-action-bon-moment",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Range chaque action au bon moment.",
+          "competencies": ["c3.gph.risques.decrire-prevention-gestion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Construire un immeuble antisismique : {}. Envoyer des médecins après un séisme : {}.",
+          "bank": ["aléa", "gestion de crise", "prévention"],
+          "expected": ["prévention", "gestion de crise"],
+          "explanation": "On prévient avant, on gère pendant et après. L’aléa est l’évènement lui-même."
+        },
+        {
+          "id": "ex-pays-pauvre-pays-riche-subissent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un pays pauvre et un pays riche subissent le même cyclone. Que peut-on prévoir le plus souvent ?",
+          "competencies": ["c3.gph.risques.expliquer-inegale-vulnerabilite"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-aucun-degat-dans-pays",
+              "text": "Aucun dégât dans le pays riche",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-morts-dans-pays",
+              "text": "Plus de morts dans le pays pauvre, plus de dégâts en argent dans le pays riche",
+              "correct": true
+            },
+            {
+              "id": "choix-exactement-meme-bilan-dans",
+              "text": "Exactement le même bilan dans les deux pays",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pays riche prévient et protège mieux ses habitants, mais ses bâtiments et ses usines valent plus cher."
+        },
+        {
+          "id": "ex-ville-interdit-construire-bord-riviere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville interdit de construire au bord d’une rivière qui déborde. Que fait-elle ?",
+          "competencies": ["c3.gph.risques.decrire-prevention-gestion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-supprime-alea",
+              "text": "Elle supprime l’aléa.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-gere-crise-cours",
+              "text": "Elle gère une crise en cours.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-reduit-vulnerabilite",
+              "text": "Elle réduit la vulnérabilité.",
+              "correct": true
+            }
+          ],
+          "explanation": "La rivière débordera encore, mais il n’y aura pas de maisons à cet endroit. C’est de la prévention."
+        },
+        {
+          "id": "ex-rechauffement-va-provoquer-plus-seismes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Le réchauffement va provoquer plus de séismes. » Que réponds-tu ?",
+          "competencies": ["c3.gph.risques.expliquer-role-climat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-seismes-viennent-plaques",
+              "text": "Non : les séismes viennent des plaques, pas du climat.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-chaleur-fait-trembler",
+              "text": "Oui : la chaleur fait trembler la Terre.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-tous-risques-augmentent",
+              "text": "Oui : tous les risques augmentent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le climat agit sur l’air et sur l’eau : chaleur, pluie, tempêtes, niveau de la mer. Il ne fait pas bouger les plaques."
+        }
+      ]
+    }
+  ]
+}

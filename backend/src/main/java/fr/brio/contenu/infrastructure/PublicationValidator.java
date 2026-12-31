@@ -54,6 +54,7 @@ public class PublicationValidator {
                 } else if ("image".equals(type)
                         || "figure".equals(type)
                         || "chart".equals(type)
+                        || "map".equals(type)
                         || "tree".equals(type)
                         || "solid".equals(type)) {
                     assertAltPresent(sectionId, block);

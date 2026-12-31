@@ -10,7 +10,7 @@ import {
   type WorkshopSentence,
 } from '@brio/content'
 
-import { PillChoice, typo } from './tool-parts'
+import { PillChoice, typo } from '@/components/outils/tool-parts'
 
 const LABELS: Record<Transform, string> = {
   negative: 'Forme négative',

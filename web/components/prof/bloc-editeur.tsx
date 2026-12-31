@@ -13,6 +13,8 @@ import {
   AtelierPhrasesEditeur,
   ConjugaisonEditeur,
 } from '@/components/prof/outils-francais-editeur'
+import { CarteEditeur } from '@/components/prof/carte-editeur'
+import { FriseEditeur } from '@/components/prof/frise-editeur'
 import { ExtraitEditeur } from '@/components/prof/extrait-editeur'
 import { PhraseEditeur } from '@/components/prof/phrase-editeur'
 import { LienTexteEditeur } from '@/components/prof/lien-texte-editeur'
@@ -404,6 +406,12 @@ export function BlocEditeur({ bloc, onModifier, onFocusBloc, competences, extrai
 
     case 'atelier-phrases':
       return <AtelierPhrasesEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+
+    case 'map':
+      return <CarteEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
+
+    case 'timeline':
+      return <FriseEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />
 
     case 'reference':
       return <ReferenceEditeur bloc={bloc} onModifier={onModifier} onFocusBloc={onFocusBloc} />

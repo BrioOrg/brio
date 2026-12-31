@@ -116,6 +116,14 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             return new TextBlock(id, type, SentenceText.forTutor(b));
         }
 
+        if ("map".equals(type)) {
+            return new TextBlock(id, type, mapText(b));
+        }
+
+        if ("timeline".equals(type)) {
+            return new TextBlock(id, type, timelineText(b));
+        }
+
         if ("table".equals(type)) {
             return new TextBlock(id, type, tableText(b));
         }
@@ -154,6 +162,42 @@ class ChapitreContentApiImpl implements ChapitreContentApi {
             text.append("Atelier de phrases : supprimer, déplacer, remplacer et nommer les groupes d'une phrase");
         }
         return consigne.isEmpty() ? text.toString() : text.append("\n").append(consigne).toString();
+    }
+
+    /**
+     * A map as the tutor reads it (ADR 0068): its description, then what is written on it. On a map a
+     * question asks to read ({@code legend: false}), the hidden names are the answer: they stay out.
+     */
+    static String mapText(JsonNode b) {
+        List<String> lines = new ArrayList<>();
+        lines.add("Carte : " + b.path("alt").asText(""));
+        if (b.hasNonNull("caption")) {
+            lines.add(b.path("caption").asText());
+        }
+        b.path("places").forEach(place -> lines.add("- " + place.path("name").asText("")));
+        if (b.path("legend").asBoolean(true)) {
+            b.path("areas").forEach(area -> lines.add("- " + area.path("name").asText("")));
+            b.path("routes").forEach(route -> lines.add("- " + route.path("name").asText("")));
+        }
+        return String.join("\n", lines);
+    }
+
+    /** A timeline as the tutor reads it (ADR 0068): one line per period, then per event. */
+    static String timelineText(JsonNode b) {
+        List<String> lines = new ArrayList<>();
+        lines.add("Frise chronologique : " + b.path("title").asText("").strip());
+        b.path("periods").forEach(p -> lines.add("- " + p.path("name").asText("") + " : de "
+                + year(p.path("from").asInt()) + " à " + year(p.path("to").asInt())));
+        b.path("events").forEach(e -> lines.add("- " + (e.path("about").asBoolean() ? "vers " : "")
+                + year(e.path("year").asInt()) + " : " + e.path("name").asText("")));
+        if (b.hasNonNull("caption")) {
+            lines.add(b.path("caption").asText());
+        }
+        return String.join("\n", lines);
+    }
+
+    private static String year(int year) {
+        return year < 0 ? -year + " av. J.-C." : String.valueOf(year);
     }
 
     /** A table as the tutor reads it: its caption, its headers, then one line per row. */

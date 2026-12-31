@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "id": "les-premiers-humains",
+  "title": "Les premiers humains",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 28,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire où et quand apparaissent les premiers humains",
+            "suivre leurs voyages sur une carte du monde",
+            "raconter la vie des chasseurs-cueilleurs du Paléolithique",
+            "comprendre comment on le sait"
+          ]
+        },
+        {
+          "id": "texte-personne-n-ecrit",
+          "type": "prose",
+          "text": "Personne n’a écrit l’histoire des premiers humains : l’écriture n’existait pas. On la connait grâce aux **archéologues**, qui fouillent le sol et étudient ce qui reste : des os, des outils, des traces de feu, des peintures."
+        },
+        {
+          "id": "ex-cherche-archeologue",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que cherche un archéologue ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dinosaures",
+              "text": "Des dinosaures",
+              "correct": false
+            },
+            {
+              "id": "choix-traces-laissees-par-humains",
+              "text": "Des traces laissées par les humains du passé",
+              "correct": true
+            },
+            {
+              "id": "choix-planetes",
+              "text": "Des planètes",
+              "correct": false
+            }
+          ],
+          "explanation": "L’archéologue étudie les traces des humains : outils, maisons, tombes. Les dinosaures avaient disparu depuis plus de 60 millions d’années quand les humains sont apparus."
+        },
+        {
+          "id": "ex-dans-ordre-il-y-300",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ? « Il y a 300 000 ans » est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plus-recent-il-y",
+              "text": "plus récent qu’il y a 2 millions d’années",
+              "correct": true
+            },
+            {
+              "id": "choix-plus-ancien-il-y",
+              "text": "plus ancien qu’il y a 2 millions d’années",
+              "correct": false
+            }
+          ],
+          "explanation": "« Il y a » compte en remontant depuis aujourd’hui. Un plus petit nombre est donc plus proche de nous."
+        }
+      ]
+    },
+    {
+      "id": "humanite-nee-afrique",
+      "title": "Une humanité née en Afrique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-plus-anciens-fossiles",
+          "type": "prose",
+          "text": "Les plus anciens fossiles du genre humain ont été trouvés en **Afrique**. Ils ont plus de **2 millions d’années**. Ces premiers humains marchent debout et fabriquent des outils en pierre."
+        },
+        {
+          "id": "def-homo",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Homo",
+          "text": "**Homo** est un mot latin qui veut dire « être humain ». Les savants l’utilisent pour nommer toutes les espèces humaines, celles d’hier et la nôtre."
+        },
+        {
+          "id": "texte-pendant-tres-longtemps",
+          "type": "prose",
+          "text": "Pendant très longtemps, **plusieurs espèces humaines** ont vécu en même temps. En Europe et en Asie de l’Ouest vivait **Néandertal**. En Afrique est apparu **Homo sapiens**, notre espèce : ses plus anciennes traces connues, au Maroc, datent d’environ **300 000 ans**"
+        },
+        {
+          "id": "frise-quelques-reperes-prehistoire",
+          "type": "timeline",
+          "title": "Quelques repères de la Préhistoire",
+          "from": -450000,
+          "to": 2000,
+          "step": 50000,
+          "periods": [
+            {
+              "name": "Néandertal et Homo sapiens en même temps",
+              "from": -300000,
+              "to": -38000,
+              "tone": 2
+            },
+            {
+              "name": "Homo sapiens seul",
+              "from": -38000,
+              "to": 2000,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "Usage courant du feu",
+              "year": -400000,
+              "about": true
+            },
+            {
+              "name": "Plus anciennes traces de sapiens",
+              "year": -300000,
+              "about": true
+            },
+            {
+              "name": "Disparition de Néandertal",
+              "year": -38000,
+              "about": true
+            }
+          ],
+          "caption": "Toutes ces dates sont approximatives : une découverte peut les changer."
+        },
+        {
+          "id": "piege-nous-ne-descendons-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Nous ne descendons pas de Néandertal en ligne droite",
+          "text": "Le dessin d’un singe qui se redresse peu à peu jusqu’à l’homme est faux. L’histoire humaine ressemble à un **buisson** : plusieurs espèces ont vécu ensemble. Néandertal a disparu il y a environ 40 000 ans, mais les deux espèces ont eu des enfants ensemble. Beaucoup d’entre nous ont un peu de lui."
+        },
+        {
+          "id": "ex-sur-continent-premiers-humains-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent les premiers humains sont-ils apparus ?",
+          "competencies": ["c3.his.prehistoire.connaitre-premiers-humains"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "En Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique",
+              "text": "En Amérique",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "En Afrique",
+              "correct": true
+            }
+          ],
+          "explanation": "Les plus anciens fossiles humains viennent d’Afrique. L’Europe a été peuplée ensuite, et l’Amérique bien plus tard."
+        },
+        {
+          "id": "ex-espece-appartiennent-tous-humains-aujourd",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quelle espèce appartiennent tous les humains d’aujourd’hui ?",
+          "competencies": ["c3.his.prehistoire.connaitre-premiers-humains"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-neandertal",
+              "text": "Néandertal",
+              "correct": false
+            },
+            {
+              "id": "choix-homo-sapiens",
+              "text": "Homo sapiens",
+              "correct": true
+            },
+            {
+              "id": "choix-plusieurs-especes-differentes",
+              "text": "Plusieurs espèces différentes",
+              "correct": false
+            }
+          ],
+          "explanation": "Aujourd’hui, il ne reste qu’une espèce humaine : Homo sapiens. Néandertal a disparu il y a environ 40 000 ans."
+        },
+        {
+          "id": "ex-sait-on-neandertal-homo-sapiens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que sait-on de Néandertal et de Homo sapiens ?",
+          "competencies": ["c3.his.prehistoire.connaitre-premiers-humains"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-neandertal-s-transforme-homo",
+              "text": "Néandertal s’est transformé en Homo sapiens.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ne-se-sont",
+              "text": "Ils ne se sont jamais rencontrés.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-vecu-meme",
+              "text": "Ils ont vécu à la même époque.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les deux espèces ont vécu en même temps et se sont croisées : on en trouve des traces dans nos gènes. L’une ne s’est pas transformée en l’autre."
+        }
+      ]
+    },
+    {
+      "id": "afrique-monde-entier",
+      "title": "De l’Afrique au monde entier",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-groupes-humains-quittent",
+          "type": "prose",
+          "text": "Des groupes humains quittent l’Afrique plusieurs fois. Les premiers le font il y a presque 2 millions d’années. **Homo sapiens** part à son tour, plus tard, et finit par peupler presque toute la Terre."
+        },
+        {
+          "id": "carte-migrations",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Des flèches partent d’Afrique vers le Proche-Orient, puis vers l’Europe, l’Asie, l’Australie et l’Amérique en passant par le nord-est de l’Asie.",
+          "caption": "Les grandes migrations de Homo sapiens (trajets simplifiés)",
+          "places": [
+            {
+              "name": "Jebel Irhoud",
+              "at": [-9, 32],
+              "side": "left"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Vers le Proche-Orient, l’Asie et l’Australie",
+              "tone": 2,
+              "path": [
+                [33, 8],
+                [32, 22],
+                [34, 30],
+                [44, 31],
+                [58, 28],
+                [78, 22],
+                [100, 16],
+                [112, 0],
+                [125, -10],
+                [134, -18]
+              ]
+            },
+            {
+              "name": "Vers l’Europe, depuis le Proche-Orient",
+              "tone": 3,
+              "path": [
+                [36, 33],
+                [34, 37.5],
+                [29, 41],
+                [18, 47],
+                [4, 47]
+              ]
+            },
+            {
+              "name": "Vers l’Amérique",
+              "tone": 4,
+              "path": [
+                [78, 24],
+                [90, 42],
+                [112, 55],
+                [140, 63],
+                [170, 66]
+              ]
+            },
+            {
+              "name": "En Amérique",
+              "tone": 4,
+              "path": [
+                [-165, 65],
+                [-140, 62],
+                [-120, 50],
+                [-105, 35],
+                [-92, 16],
+                [-76, 0],
+                [-70, -20],
+                [-70, -42]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-ces-voyages-durent",
+          "type": "prose",
+          "text": "Ces voyages durent des **dizaines de milliers d’années**. Personne n’a traversé un continent d’un coup : chaque groupe avançait un peu, pour suivre le gibier ou trouver de l’eau."
+        },
+        {
+          "id": "tableau-dates-chaque-decouverte",
+          "type": "table",
+          "headers": ["Où ?", "Homo sapiens y vit depuis environ…"],
+          "rows": [
+            ["Afrique", "300 000 ans"],
+            ["Australie", "plus de 50 000 ans"],
+            ["Europe", "45 000 ans"],
+            ["Amérique", "15 000 à 23 000 ans"]
+          ],
+          "caption": "Des dates que chaque découverte peut changer"
+        },
+        {
+          "id": "note-comment-passer-amerique",
+          "type": "callout",
+          "variant": "note",
+          "title": "Comment passer en Amérique ?",
+          "text": "Pendant les périodes très froides, beaucoup d’eau est prise dans les glaces : la mer est plus basse. L’Asie et l’Amérique étaient alors reliées par une bande de terre."
+        },
+        {
+          "id": "ex-continent-homo-sapiens-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel continent Homo sapiens a-t-il peuplé en dernier, parmi ceux-ci ?",
+          "competencies": ["c3.his.prehistoire.situer-premieres-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amerique",
+              "text": "L’Amérique",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-australie",
+              "text": "L’Australie",
+              "correct": false
+            }
+          ],
+          "explanation": "Homo sapiens arrive en Australie il y a plus de 50 000 ans et en Europe un peu plus tard. L’Amérique, la plus loin de l’Afrique par la terre, est peuplée ensuite."
+        },
+        {
+          "id": "ex-apres-carte-migrations-par-region",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte des migrations, par quelle région Homo sapiens passe-t-il pour sortir d’Afrique ?",
+          "competencies": ["c3.his.prehistoire.situer-premieres-migrations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe-ouest",
+              "text": "L’Europe de l’Ouest",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-nord",
+              "text": "L’Amérique du Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-proche-orient",
+              "text": "Le Proche-Orient",
+              "correct": true
+            }
+          ],
+          "explanation": "Les flèches passent par le Proche-Orient, qui touche l’Afrique. De là, elles se séparent vers l’Europe et vers l’Asie."
+        },
+        {
+          "id": "ex-pourquoi-groupes-humains-se-deplacaient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les groupes humains se déplaçaient-ils ?",
+          "competencies": ["c3.his.prehistoire.situer-premieres-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-decouvrir-nouveaux-continents",
+              "text": "Pour découvrir de nouveaux continents",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-trouver-gibier-plantes",
+              "text": "Pour trouver du gibier, des plantes et de l’eau",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-vendre-leurs-recoltes",
+              "text": "Pour vendre leurs récoltes",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils suivaient ce qui les faisait vivre. Ils ne savaient pas que d’autres continents existaient, et personne ne cultivait encore la terre."
+        }
+      ]
+    },
+    {
+      "id": "vivre-paleolithique",
+      "title": "Vivre au Paléolithique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-paleolithique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Paléolithique",
+          "text": "Le **Paléolithique** (« ancienne pierre ») est la plus longue période de la Préhistoire. Les humains y vivent de la **chasse**, de la **pêche** et de la **cueillette**. Ils taillent la pierre en la frappant."
+        },
+        {
+          "id": "texte-femmes-hommes-paleolithique",
+          "type": "prose",
+          "text": "Les femmes et les hommes du Paléolithique sont des **chasseurs-cueilleurs**. Ils sont **nomades** : ils changent de campement au fil des saisons. Ils vivent en petits groupes, sous des tentes de peaux ou à l’entrée des grottes. Vers 400 000 av. J.-C., ils savent se servir du **feu** : il chauffe, éclaire, cuit la viande et éloigne les animaux."
+        },
+        {
+          "id": "image-chevaux-chauvet",
+          "type": "image",
+          "asset": "images/les-premiers-humains/chevaux-chauvet.webp",
+          "alt": "Peinture sur une paroi claire. Quatre têtes de chevaux au trait noir se suivent, l’une derrière l’autre. Autour, on voit des rhinocéros et des bovins aux grandes cornes.",
+          "caption": "Les chevaux de la grotte Chauvet, en Ardèche, peints il y a environ 36 000 ans. Ici, une copie grandeur nature.",
+          "credit": "Copie de la grotte Chauvet. Photographie : Thomas T. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1110,
+          "height": 1100
+        },
+        {
+          "id": "texte-ils-sont-aussi",
+          "type": "prose",
+          "text": "Ils sont aussi des **artistes**. À Chauvet puis à Lascaux, ils peignent des animaux avec du charbon et des terres colorées. Pourquoi ? On ne le sait pas : sans texte, on ne peut faire que des hypothèses."
+        },
+        {
+          "id": "piege-hommes-cavernes-n-habitaient",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les « hommes des cavernes » n’habitaient pas au fond des grottes",
+          "text": "Le fond d’une grotte est noir, froid et humide. On y allait pour peindre. On vivait dehors, sous des tentes, ou à l’entrée des grottes."
+        },
+        {
+          "id": "ex-veut-dire-nomade",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « nomade » ?",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-change-regulierement-lieu-vie",
+              "text": "Qui change régulièrement de lieu de vie",
+              "correct": true
+            },
+            {
+              "id": "choix-vit-fond-grotte",
+              "text": "Qui vit au fond d’une grotte",
+              "correct": false
+            },
+            {
+              "id": "choix-cultive-champ",
+              "text": "Qui cultive un champ",
+              "correct": false
+            }
+          ],
+          "explanation": "Un nomade se déplace avec son groupe. Le contraire est « sédentaire ». Les agriculteurs, plus tard, seront souvent sédentaires."
+        },
+        {
+          "id": "ex-complete-portrait-paleolithique",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le portrait du Paléolithique.",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les humains vivent de la {} et de la cueillette. Ils {} la pierre pour fabriquer des outils.",
+          "bank": ["chasse", "fondent", "récolte", "taillent"],
+          "expected": ["chasse", "taillent"],
+          "explanation": "Au Paléolithique, on chasse et on cueille : l’agriculture n’existe pas encore, donc pas de récolte. La pierre est taillée, et non fondue comme un métal."
+        },
+        {
+          "id": "ex-dans-cette-peinture-chauvet-voit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans cette peinture de Chauvet, que voit-on ?",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-chevaux-chauvet"
+          },
+          "choices": [
+            {
+              "id": "choix-champs-villages",
+              "text": "Des champs et des villages",
+              "correct": false
+            },
+            {
+              "id": "choix-lettres-nombres",
+              "text": "Des lettres et des nombres",
+              "correct": false
+            },
+            {
+              "id": "choix-chevaux-autres-animaux",
+              "text": "Des chevaux et d’autres animaux",
+              "correct": true
+            }
+          ],
+          "explanation": "On voit des têtes de chevaux, des rhinocéros et des bovins. Au Paléolithique, il n’y a ni champs, ni villages, ni écriture."
+        },
+        {
+          "id": "ex-pourquoi-ne-sait-on-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ne sait-on pas exactement à quoi servaient ces peintures ?",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-humains-cette-epoque-n",
+              "text": "Les humains de cette époque n’ont laissé aucun texte.",
+              "correct": true
+            },
+            {
+              "id": "choix-personne-ne-etudiees",
+              "text": "Personne ne les a étudiées.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-ont-ete-peintes",
+              "text": "Elles ont été peintes au Moyen Âge.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans écriture, on n’a que les images. Les archéologues font des hypothèses : une cérémonie, un récit, un lieu sacré. Ils datent les peintures d’il y a environ 36 000 ans."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-avec-bons-noms",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons noms.",
+          "competencies": ["c3.his.prehistoire.connaitre-premiers-humains"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "En Europe vivait {}. Notre espèce, {}, est apparue en Afrique.",
+          "bank": ["Cro-Magnon", "Homo sapiens", "Lascaux", "Néandertal"],
+          "expected": ["Néandertal", "Homo sapiens"],
+          "explanation": "Néandertal vivait en Europe et en Asie de l’Ouest. Homo sapiens est né en Afrique. Lascaux est une grotte. Cro-Magnon est un abri où l’on a trouvé des Homo sapiens."
+        },
+        {
+          "id": "ex-on-trouve-maroc-os-homo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On trouve au Maroc des os de Homo sapiens d’environ 300 000 ans. Que montre cette découverte ?",
+          "competencies": ["c3.his.prehistoire.connaitre-premiers-humains"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-notre-espece-nee-europe",
+              "text": "Notre espèce est née en Europe.",
+              "correct": false
+            },
+            {
+              "id": "choix-notre-espece-tres-ancienne",
+              "text": "Notre espèce est très ancienne et vient d’Afrique.",
+              "correct": true
+            },
+            {
+              "id": "choix-humains-ont-toujours-vecu",
+              "text": "Les humains ont toujours vécu partout.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Maroc est en Afrique. On n’a rien trouvé d’aussi vieux pour Homo sapiens en Europe : il y est arrivé bien plus tard."
+        },
+        {
+          "id": "ex-remets-ces-arrivees-homo-sapiens",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets ces arrivées de Homo sapiens dans l’ordre, de la plus ancienne à la plus récente.",
+          "competencies": ["c3.his.prehistoire.situer-premieres-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Afrique → {} → {}",
+          "bank": ["Amérique", "Antarctique", "Australie"],
+          "expected": ["Australie", "Amérique"],
+          "explanation": "Homo sapiens est en Australie il y a plus de 50 000 ans, et en Amérique il y a environ 20 000 ans. En Antarctique, on ne vit que depuis le XXe siècle, dans des bases scientifiques."
+        },
+        {
+          "id": "ex-quand-mer-etait-plus-basse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand la mer était plus basse, qu’est-ce qui reliait l’Asie et l’Amérique ?",
+          "competencies": ["c3.his.prehistoire.situer-premieres-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pont-bois",
+              "text": "Un pont de bois",
+              "correct": false
+            },
+            {
+              "id": "choix-bande-terre",
+              "text": "Une bande de terre",
+              "correct": true
+            },
+            {
+              "id": "choix-ligne-bateaux-voile",
+              "text": "Une ligne de bateaux à voile",
+              "correct": false
+            }
+          ],
+          "explanation": "Une partie de l’eau était prise dans les glaces : le fond de la mer était à sec entre les deux continents. Des groupes l’ont traversé à pied, en suivant le gibier."
+        },
+        {
+          "id": "ex-touche-trois-mots-nomment-activite",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois mots qui nomment une activité pour se nourrir au Paléolithique.",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le groupe vit de la chasse, de la pêche et de la cueillette, puis il repart vers une autre vallée.",
+          "expected": [5, 8, 12],
+          "explanation": "Chasse, pêche et cueillette : on prend dans la nature, sans rien cultiver. « Repart » montre que le groupe est nomade."
+        },
+        {
+          "id": "ex-archeologues-trouvent-foyer-restes-feu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Des archéologues trouvent un foyer (des restes de feu), des os de renne brisés et des éclats de pierre, mais aucune trace de maison en dur. Quelle est la meilleure hypothèse ?",
+          "competencies": ["c3.his.prehistoire.decrire-chasseurs-cueilleurs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-village-agriculteurs",
+              "text": "Un village d’agriculteurs",
+              "correct": false
+            },
+            {
+              "id": "choix-palais-roi",
+              "text": "Le palais d’un roi",
+              "correct": false
+            },
+            {
+              "id": "choix-campement-chasseurs-nomades",
+              "text": "Un campement de chasseurs nomades",
+              "correct": true
+            }
+          ],
+          "explanation": "Le feu et les os montrent un repas de chasseurs, les éclats montrent qu’on taillait des outils. Sans maison en dur, on pense à un campement de passage."
+        }
+      ]
+    }
+  ]
+}

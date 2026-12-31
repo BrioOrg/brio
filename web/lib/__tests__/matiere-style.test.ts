@@ -10,6 +10,7 @@ describe('subject identity', () => {
   it('gives each subject its character, and the book to the others', () => {
     expect(subjectCharacter('mathematiques')).toBe('calc')
     expect(subjectCharacter('francais')).toBe('plume')
+    expect(subjectCharacter('histoire-geographie')).toBe('globe')
     expect(subjectCharacter('anglais')).toBe('book')
     expect(subjectCharacter()).toBe('book')
   })

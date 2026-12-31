@@ -160,4 +160,35 @@ class ChapitreContentApiImplTest {
                         "Atelier de phrases : supprimer, déplacer, remplacer et nommer les groupes d'une phrase\nTeste."),
                 new TextBlock("p", "prose", "Un texte."));
     }
+
+    @Test
+    void shouldGiveTheTutorAMapWithItsNames() throws Exception {
+        assertThat(ChapitreContentApiImpl.mapText(objectMapper.readTree(MAP.formatted(""))))
+                .isEqualTo("Carte : La Grèce\n- Athènes\n- l’Attique\n- une route");
+    }
+
+    @Test
+    void shouldKeepTheHiddenNamesOfAMapToReadFromTheTutor() throws Exception {
+        assertThat(ChapitreContentApiImpl.mapText(objectMapper.readTree(MAP.formatted("\"legend\": false,"))))
+                .isEqualTo("Carte : La Grèce\n- Athènes");
+    }
+
+    private static final String MAP = """
+            { "id": "m", "type": "map", "base": "grece", "alt": "La Grèce", %s
+              "places": [ { "name": "Athènes", "at": [23.7, 38] } ],
+              "areas": [ { "name": "l’Attique", "tone": 1, "ring": [[23, 38], [24, 38], [24, 39]] } ],
+              "routes": [ { "name": "une route", "tone": 2, "path": [[23, 38], [25, 37]] } ] }
+            """;
+
+    @Test
+    void shouldGiveTheTutorATimelineWithItsDates() throws Exception {
+        var block = objectMapper.readTree(
+                """
+                { "id": "f", "type": "timeline", "title": "La Grèce", "from": -1000, "to": 500, "step": 500,
+                  "periods": [ { "name": "Antiquité", "from": -1000, "to": 476, "tone": 1 } ],
+                  "events": [ { "name": "l’Iliade", "year": -800, "about": true } ] }
+                """);
+        assertThat(ChapitreContentApiImpl.timelineText(block)).isEqualTo(
+                "Frise chronologique : La Grèce\n- Antiquité : de 1000 av. J.-C. à 476\n- vers 800 av. J.-C. : l’Iliade");
+    }
 }

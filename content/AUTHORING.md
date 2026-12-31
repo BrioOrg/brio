@@ -783,6 +783,41 @@ Un bloc `image` montre une œuvre ou une photographie. Jamais de figure mathéma
   d'interpréter. Un élève aveugle doit pouvoir répondre.
 - Une question sur l'image porte `"about": { "image": "<id>" }` : l'élève rouvre l'image en grand.
 
+### Cartes (ADR 0068)
+
+Un bloc `map` place des lieux, des zones et des trajets sur un fond de carte du site. Tout s'écrit en
+**longitude puis latitude** (`[2.35, 48.86]` : Paris), jamais en pixels : on vérifie dans un atlas.
+
+```json
+{ "id": "carte-egypte", "type": "map", "base": "egypte",
+  "alt": "Carte de l’Égypte. Le Nil coule du sud vers le nord. Memphis est au début du delta.",
+  "caption": "Le royaume d’Égypte",
+  "places": [{ "name": "Memphis", "at": [31.25, 29.85], "side": "right" },
+             { "name": "Désert", "at": [27.5, 28], "kind": "text" }],
+  "areas": [{ "name": "Terres cultivées", "tone": 3, "ring": [[29.9, 31.1], [32, 31.2], [31, 29]] }] }
+```
+
+- Fonds : `monde`, `europe`, `mediterranee`, `grece`, `proche-orient`, `egypte`, `grece-indus`. Le monde est
+  dessiné à surfaces égales (Equal Earth). Un nouveau fond se fabrique avec `scripts/cartes/build.py`.
+- `kind: "text"` écrit un nom sans point : une mer, un désert. `side` place le nom autour du point.
+- Une zone ou un trajet porte un **numéro**, expliqué dans la légende : la couleur ne suffit jamais. Le
+  numéro se pose au milieu de la zone. Sur une petite zone il cache la ville : mettre le nom de la ville
+  dans la légende (« Royaume de Juda (capitale : Jérusalem) »).
+- **Question sur une carte** : une carte muette juste avant l'exercice, avec `"legend": false` et des
+  lettres (`"mark": "A"`). Son `alt` dit où est chaque lettre **sans nommer le lieu demandé**.
+- Une limite ancienne est approximative : l'écrire dans `caption` (« limites simplifiées »).
+- Regarder chaque carte à 390 px : les noms se chevauchent vite sur un planisphère.
+
+### Frises chronologiques (ADR 0068)
+
+Un bloc `timeline` dessine des périodes et des évènements sur un axe **à l'échelle**.
+
+- Une année avant J.-C. est négative (`-52`). **L'année 0 n'existe pas** : le script la refuse.
+- 12 graduations au plus. Les périodes se suivent dans l'ordre et ne se chevauchent pas ; pour deux
+  faits en même temps, nommer la période commune (« Néandertal et Homo sapiens en même temps »).
+- `"about": true` pour une date que les historiens connaissent mal : la frise écrit « vers ».
+- La Préhistoire écrase tout le reste : lui faire sa propre frise.
+
 ### Phrase analysée (ADR 0061)
 
 Un bloc `sentence` nomme les groupes d'une phrase, entre crochets et dans l'ordre :
@@ -836,6 +871,28 @@ Trois formes, une par rubrique (ADR 0058). `strand` est obligatoire : `"Lire"`, 
 - Phrases d’exemple : inventées pour Brio, ou citées avec leur source. Prénoms variés, aucune situation
   qui réserve un rôle à un genre ou à une origine.
 - Deux textes à écrire au plus par chapitre : ils ne sont pas corrigés.
+
+### Écrire un chapitre d’histoire-géographie
+
+`strand` vaut `"Histoire"` ou `"Géographie"` (ADR 0067). Fil : une question → les faits, situés dans le
+temps et l’espace → un document à lire → garder l’essentiel.
+
+- **Situer d’abord.** Une frise ou une carte ouvre le cours, puis une carte muette fait retrouver le lieu.
+- **Un document se lit, il ne décore pas.** Chaque image et chaque texte porte une question (`about`). La
+  réponse se prouve dans le document ; l’`explanation` montre où regarder. Regarder l’image en grand avant
+  d’écrire son `alt` : le nom d’un fichier trompe (« Olympia Stadion » est le stade de Berlin).
+- **Dire comment on le sait, et ce qu’on ne sait pas.** Fouilles, texte écrit par un camp, copie tardive.
+  Une date discutée s’écrit « vers », un nombre discuté s’écrit avec ses bornes.
+- **Se méfier de « tous », « toujours », « seul ».** C’est la première cause d’erreur dans ces chapitres.
+- **Un distracteur doit être faux à la date de la question.** « Ur, capitale de toute la Mésopotamie » est
+  faux vers 2500 av. J.-C. et presque vrai vers 2100 : écrire la date dans l’énoncé.
+- **Religions** : distinguer ce que disent les croyants et ce que montrent les historiens, sans
+  hiérarchie. Ne rien demander à l’élève sur ce qu’il croit.
+- **Géographie sans cliché** : comparer donne un point commun et une différence. Une catastrophe
+  s’explique par l’aléa **et** la vulnérabilité. Une famille inventée est présentée comme inventée.
+- **Chiffres** : arrondis, datés, avec leur source, et listés dans « Données à rafraichir » du README du
+  niveau.
+- Territoires disputés : fonds de carte sans frontières d’États ; ne pas trancher dans un énoncé.
 
 ### Callouts
 

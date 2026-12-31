@@ -19,9 +19,10 @@
 export default {
   testRunner: 'vitest',
   plugins: ['@stryker-mutator/vitest-runner'],
-  // `related: false`: from the root, Vitest cannot map mutated files back to their tests. The dry
-  // run takes the whole web suite once; `perTest` coverage then narrows each mutant to its tests.
-  vitest: { configFile: 'web/vitest.config.ts', dir: 'web', related: false },
+  // `related: true`: only the tests that import a mutated file run. A mutant in code that runs at
+  // import time cannot be narrowed further by `perTest`: with the whole suite, 36 of them passed the
+  // 30 min limit of the job (#591). Works from the root because web/vitest.config.ts sets `root`.
+  vitest: { configFile: 'web/vitest.config.ts', dir: 'web', related: true },
   inPlace: true,
   // The project is web/ and packages/ only. In place, Stryker rewrites the files it reads and drops
   // their executable bit (scripts/**/*.mjs); everything else stays on disk for the tests anyway.

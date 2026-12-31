@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 1,
+  "id": "la-naissance-du-judaisme",
+  "title": "La naissance du judaïsme",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer les royaumes d’Israël et de Juda",
+            "expliquer ce qu’est un monothéisme",
+            "raconter un épisode de la Bible hébraïque",
+            "distinguer ce que raconte un texte et ce que prouvent les fouilles"
+          ]
+        },
+        {
+          "id": "texte-ier-millenaire-av",
+          "type": "prose",
+          "text": "Au Ier millénaire av. J.-C., presque tous les peuples croient en **plusieurs dieux**. Un petit peuple du Proche-Orient fait peu à peu un autre choix : ne croire qu’en **un seul Dieu**. C’est la naissance du **judaïsme**."
+        },
+        {
+          "id": "ex-roi-babylone-prend-jerusalem-vie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel roi de Babylone prend Jérusalem au VIe siècle av. J.-C. ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ramses-ii",
+              "text": "Ramsès II",
+              "correct": false
+            },
+            {
+              "id": "choix-alexandre-grand",
+              "text": "Alexandre le Grand",
+              "correct": false
+            },
+            {
+              "id": "choix-nabuchodonosor-ii",
+              "text": "Nabuchodonosor II",
+              "correct": true
+            }
+          ],
+          "explanation": "Nabuchodonosor II règne à Babylone de 605 à 562 av. J.-C. Ramsès II était un pharaon, bien avant. Alexandre arrive deux siècles plus tard."
+        },
+        {
+          "id": "ex-egyptiens-priaient-amon-re-osiris",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les Égyptiens priaient Amon, Rê, Osiris et beaucoup d’autres dieux. Ils étaient…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-monotheistes",
+              "text": "monothéistes",
+              "correct": false
+            },
+            {
+              "id": "choix-polytheistes",
+              "text": "polythéistes",
+              "correct": true
+            }
+          ],
+          "explanation": "« Poly » veut dire « plusieurs ». « Mono » veut dire « un seul »."
+        }
+      ]
+    },
+    {
+      "id": "deux-petits-royaumes-entre-grands",
+      "title": "Deux petits royaumes entre de grands empires",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-vers-ixe-siecle",
+          "type": "prose",
+          "text": "Vers le IXe siècle av. J.-C., il existe deux petits royaumes entre l’Égypte et la Mésopotamie : **Israël** au nord, avec sa capitale **Samarie**, et **Juda** au sud, avec sa capitale **Jérusalem**."
+        },
+        {
+          "id": "carte-israel-juda",
+          "type": "map",
+          "base": "proche-orient",
+          "alt": "Carte du Proche-Orient. Près de la côte de la Méditerranée, le royaume d’Israël est au nord et le royaume de Juda au sud. Ninive, la grande ville des Assyriens, est au nord-est. Babylone est à l’est.",
+          "caption": "Les royaumes d’Israël et de Juda (IXe-VIe siècle av. J.-C.)",
+          "places": [
+            {
+              "name": "Ninive",
+              "at": [43.15, 36.36],
+              "side": "above"
+            },
+            {
+              "name": "Babylone",
+              "at": [44.42, 32.54],
+              "side": "above"
+            },
+            {
+              "name": "Égypte",
+              "at": [30.8, 29.3],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Royaume d’Israël (capitale : Samarie)",
+              "tone": 3,
+              "ring": [
+                [35.0, 32.1],
+                [34.95, 32.7],
+                [35.15, 33.1],
+                [35.7, 33.3],
+                [36.3, 32.9],
+                [36.1, 32.1],
+                [35.6, 31.95]
+              ]
+            },
+            {
+              "name": "Royaume de Juda (capitale : Jérusalem)",
+              "tone": 4,
+              "ring": [
+                [34.65, 31.9],
+                [35.5, 31.85],
+                [35.4, 31.2],
+                [34.9, 30.95],
+                [34.45, 31.3]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Exil à Babylone",
+              "tone": 2,
+              "path": [
+                [35.6, 31.9],
+                [36.3, 34],
+                [38, 35.7],
+                [40.4, 35],
+                [42.6, 33.9],
+                [44.1, 32.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-ces-royaumes-ont",
+          "type": "prose",
+          "text": "Ces royaumes ont de puissants voisins. En **722 av. J.-C.** environ, les **Assyriens** détruisent le royaume d’Israël. En **587 av. J.-C.**, le roi de Babylone, **Nabuchodonosor II**, prend Jérusalem et détruit son **Temple**. Une partie des habitants est emmenée de force à Babylone : c’est l’**Exil**."
+        },
+        {
+          "id": "texte-environ-cinquante-ans",
+          "type": "prose",
+          "text": "Environ cinquante ans plus tard, le roi des Perses prend Babylone. Il laisse les **Judéens** (les gens de Juda) rentrer chez eux. Ils reconstruisent le Temple de Jérusalem."
+        },
+        {
+          "id": "frise-deux-royaumes-exil",
+          "type": "timeline",
+          "title": "Les deux royaumes et l’Exil",
+          "from": -900,
+          "to": -400,
+          "step": 100,
+          "periods": [
+            {
+              "name": "Israël et Juda",
+              "from": -900,
+              "to": -722,
+              "tone": 3
+            },
+            {
+              "name": "Juda seul",
+              "from": -722,
+              "to": -587,
+              "tone": 4
+            },
+            {
+              "name": "Exil",
+              "from": -587,
+              "to": -538,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Chute d’Israël",
+              "year": -722,
+              "about": true
+            },
+            {
+              "name": "Chute de Jérusalem",
+              "year": -587
+            },
+            {
+              "name": "Retour possible",
+              "year": -538
+            }
+          ]
+        },
+        {
+          "id": "def-exil",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Exil",
+          "text": "Un **exil** est un départ forcé, loin de son pays."
+        },
+        {
+          "id": "carte-muette-royaumes",
+          "type": "map",
+          "base": "proche-orient",
+          "alt": "Carte muette. Le royaume A est au nord. Le royaume B est au sud.",
+          "legend": false,
+          "areas": [
+            {
+              "name": "Royaume A",
+              "tone": 3,
+              "ring": [
+                [35.0, 32.1],
+                [34.95, 32.7],
+                [35.15, 33.1],
+                [35.7, 33.3],
+                [36.3, 32.9],
+                [36.1, 32.1],
+                [35.6, 31.95]
+              ],
+              "mark": "A"
+            },
+            {
+              "name": "Royaume B",
+              "tone": 4,
+              "ring": [
+                [34.65, 31.9],
+                [35.5, 31.85],
+                [35.4, 31.2],
+                [34.9, 30.95],
+                [34.45, 31.3]
+              ],
+              "mark": "B"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-royaume-celui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quel royaume est celui de Juda ?",
+          "competencies": ["c3.his.orient.localiser-israel-juda"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nord",
+              "text": "A, au nord",
+              "correct": false
+            },
+            {
+              "id": "choix-b-sud",
+              "text": "B, au sud",
+              "correct": true
+            }
+          ],
+          "explanation": "Juda est au sud, autour de Jérusalem. Israël est au nord, autour de Samarie."
+        },
+        {
+          "id": "ex-evenement-lieu-587-av-j",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement a lieu en 587 av. J.-C. ?",
+          "competencies": ["c3.his.orient.localiser-israel-juda"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prise-jerusalem-par-roi",
+              "text": "La prise de Jérusalem par le roi de Babylone",
+              "correct": true
+            },
+            {
+              "id": "choix-destruction-royaume-israel-par",
+              "text": "La destruction du royaume d’Israël par les Assyriens",
+              "correct": false
+            },
+            {
+              "id": "choix-construction-pyramides",
+              "text": "La construction des pyramides",
+              "correct": false
+            }
+          ],
+          "explanation": "Le royaume d’Israël tombe plus tôt, vers 722 av. J.-C. En 587, les grandes pyramides ont déjà presque 2 000 ans."
+        },
+        {
+          "id": "ex-pourquoi-ces-deux-royaumes-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ces deux royaumes sont-ils souvent attaqués ?",
+          "competencies": ["c3.his.orient.localiser-israel-juda"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-possedent-plus-grande",
+              "text": "Ils possèdent la plus grande armée de la région.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-sont-sur-ile",
+              "text": "Ils sont sur une ile.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-sont-petits-places",
+              "text": "Ils sont petits et placés entre de grands empires.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils se trouvent sur la route entre l’Égypte et la Mésopotamie. Les grands rois veulent contrôler ce passage."
+        }
+      ]
+    },
+    {
+      "id": "seul-dieu",
+      "title": "Un seul Dieu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-monotheisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Monothéisme",
+          "text": "Le **monothéisme** est la croyance en un **seul Dieu**. Le judaïsme est un des premiers monothéismes. Le christianisme et l’islam naitront plus tard et reconnaitront aussi un seul Dieu."
+        },
+        {
+          "id": "texte-debut-habitants-israel",
+          "type": "prose",
+          "text": "Au début, les habitants d’Israël et de Juda honorent leur dieu, **Yahvé**, sans dire que les dieux des voisins n’existent pas. Des fouilles ont même retrouvé des objets d’autres cultes. Puis, surtout pendant et après l’**Exil**, les Judéens affirment qu’il n’y a qu’un Dieu, créateur du monde, pour tous les peuples."
+        },
+        {
+          "id": "texte-pourquoi-moment-temple",
+          "type": "prose",
+          "text": "Pourquoi à ce moment-là ? Le Temple est détruit et le peuple est dispersé. Les croyants se rassemblent alors autour de **textes** et de **règles** qu’ils peuvent emporter partout."
+        },
+        {
+          "id": "liste-sabbat-septieme-jour",
+          "type": "list",
+          "items": [
+            "Le **sabbat** : le septième jour de la semaine, on se repose et on prie.",
+            "Pas d’**image** de Dieu : on ne le représente pas par une statue.",
+            "L’**Alliance** : Dieu protège son peuple, et le peuple respecte sa loi."
+          ]
+        },
+        {
+          "id": "piege-monotheisme-n-pas-ne",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le monothéisme n’est pas né en un jour",
+          "text": "Ce choix a pris **plusieurs siècles**. La Bible raconte cette histoire du point de vue des croyants. Les historiens, eux, étudient comment cette croyance a changé peu à peu."
+        },
+        {
+          "id": "ex-apres-exil-quoi-religion-judeens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Après l’Exil, en quoi la religion des Judéens est-elle différente de celle de leurs voisins ?",
+          "competencies": ["c3.his.orient.expliquer-monotheisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-croient-seul-dieu",
+              "text": "Ils croient en un seul Dieu, sans statue.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-croient-plus-dieux",
+              "text": "Ils croient en plus de dieux que les autres.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-n-ont-aucune",
+              "text": "Ils n’ont aucune religion.",
+              "correct": false
+            }
+          ],
+          "explanation": "À Babylone ou en Égypte, chaque temple abrite la statue d’un dieu. Les Judéens refusent les autres dieux et les images du leur."
+        },
+        {
+          "id": "ex-pourquoi-exil-t-il-renforce",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Exil a-t-il renforcé le rôle des textes ?",
+          "competencies": ["c3.his.orient.expliquer-monotheisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-babyloniens-ont-ecrit-bible",
+              "text": "Les Babyloniens ont écrit la Bible.",
+              "correct": false
+            },
+            {
+              "id": "choix-judeens-ont-appris-ecriture",
+              "text": "Les Judéens ont appris l’écriture à Babylone.",
+              "correct": false
+            },
+            {
+              "id": "choix-sans-temple-croyants-se",
+              "text": "Sans Temple, les croyants se retrouvent autour d’écrits qu’ils peuvent emporter.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Temple est détruit et les croyants sont loin de leur pays. Un texte se transporte et se lit partout. On écrivait déjà en Israël et en Juda avant l’Exil."
+        },
+        {
+          "id": "ex-complete-avec-bons-mots",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons mots.",
+          "competencies": ["c3.his.orient.expliquer-monotheisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Croire en plusieurs dieux, c’est le {}. Croire en un seul Dieu, c’est le {}.",
+          "bank": ["monothéisme", "paganisme", "polythéisme", "sabbat"],
+          "expected": ["polythéisme", "monothéisme"],
+          "explanation": "« Poly » : plusieurs. « Mono » : un seul. Le sabbat est le jour de repos du judaïsme."
+        }
+      ]
+    },
+    {
+      "id": "bible-hebraique-raconte",
+      "title": "La Bible hébraïque raconte",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-livre-saint-judaisme",
+          "type": "prose",
+          "text": "Le livre saint du judaïsme est la **Bible hébraïque**. Elle rassemble plusieurs livres, écrits surtout en hébreu, à partir du **IXe siècle av. J.-C.** environ et pendant des siècles. Ses cinq premiers livres forment la **Torah**, c’est-à-dire « l’enseignement » ou « la Loi »."
+        },
+        {
+          "id": "image-rouleau-isaie",
+          "type": "image",
+          "asset": "images/la-naissance-du-judaisme/rouleau-isaie.webp",
+          "alt": "Un très long rouleau de parchemin clair, montré en trois morceaux l’un sous l’autre. Il est couvert de colonnes de texte écrites à la main. Ses bords sont abimés.",
+          "caption": "Le grand rouleau d’Isaïe, copié vers le IIe siècle av. J.-C. et retrouvé près de la mer Morte. C’est un des plus anciens manuscrits de la Bible.",
+          "credit": "Musée d’Israël, Jérusalem. Photographie : Ardon Bar Hama. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 404
+        },
+        {
+          "id": "texte-ses-recits-plus",
+          "type": "prose",
+          "text": "Un de ses récits les plus importants est la **sortie d’Égypte**, dans le livre de l’**Exode**. Voici l’histoire. Les Hébreux sont esclaves du pharaon. Dieu choisit **Moïse** pour les libérer. Le pharaon refuse, puis il cède, puis il les poursuit. Devant Moïse, la mer s’ouvre : le peuple passe à pied sec. Dans le désert, au mont **Sinaï**, Dieu donne à Moïse les **dix commandements**."
+        },
+        {
+          "id": "texte-exode",
+          "type": "extract",
+          "layout": "prose",
+          "title": "Les dix commandements (extraits)",
+          "author": "Texte biblique",
+          "work": "La Bible, livre de l’Exode, chapitre 20",
+          "date": "mis par écrit au Ier millénaire av. J.-C.",
+          "edition": "La Sainte Bible, traduction de Louis Segond, 1910 (Wikisource)",
+          "passages": [
+            {
+              "text": "Je suis l’Éternel, ton Dieu, qui t’ai fait sortir du pays d’Égypte, de la maison de servitude."
+            },
+            {
+              "text": "Tu n’auras pas d’autres dieux devant ma face."
+            },
+            {
+              "text": "Tu ne te feras point d’image taillée, ni de représentation quelconque des choses qui sont en haut dans les cieux, qui sont en bas sur la terre, et qui sont dans les eaux plus bas que la terre."
+            },
+            {
+              "text": "[…] Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l’Éternel, ton Dieu, te donne."
+            },
+            {
+              "text": "Tu ne tueras point."
+            },
+            {
+              "text": "[…] Tu ne déroberas point."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "l’Éternel",
+              "definition": "le nom donné ici au Dieu unique, Yahvé"
+            },
+            {
+              "term": "servitude",
+              "definition": "esclavage"
+            },
+            {
+              "term": "devant ma face",
+              "definition": "devant moi, en ma présence"
+            },
+            {
+              "term": "déroberas",
+              "definition": "voleras"
+            }
+          ]
+        },
+        {
+          "id": "texte-recit-exprime-grandes",
+          "type": "prose",
+          "text": "Ce récit exprime les grandes croyances du judaïsme : Dieu est **unique**, il **libère** son peuple, il fait **alliance** avec lui, et il lui donne une **loi**. Chaque année, la fête de **Pessah** (la Pâque juive) rappelle la sortie d’Égypte."
+        },
+        {
+          "id": "piege-croire-savoir-deux-questions",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Croire et savoir : deux questions différentes",
+          "text": "Les archéologues n’ont pas trouvé de trace de cette sortie d’Égypte. L’historien ne dit pas aux croyants ce qu’ils doivent croire. Il se demande **quand** le texte a été écrit, **par qui** et **ce qu’il voulait dire**."
+        },
+        {
+          "id": "ex-dans-texte-phrase-demande-n",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans ce texte, quelle phrase demande de n’honorer qu’un seul Dieu ?",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-exode"
+          },
+          "choices": [
+            {
+              "id": "choix-tu-ne-tueras-point",
+              "text": "« Tu ne tueras point. »",
+              "correct": false
+            },
+            {
+              "id": "choix-tu-n-auras-pas",
+              "text": "« Tu n’auras pas d’autres dieux devant ma face. »",
+              "correct": true
+            },
+            {
+              "id": "choix-tu-ne-deroberas-point",
+              "text": "« Tu ne déroberas point. »",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette phrase interdit d’honorer d’autres dieux : c’est le cœur du monothéisme. Les deux autres sont des règles pour vivre ensemble."
+        },
+        {
+          "id": "ex-comment-dieu-se-presente-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Dieu se présente-t-il au début du texte ?",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-exode",
+            "from": 1,
+            "to": 2
+          },
+          "choices": [
+            {
+              "id": "choix-comme-celui-fait-sortir",
+              "text": "Comme celui qui a fait sortir son peuple d’Égypte",
+              "correct": true
+            },
+            {
+              "id": "choix-comme-dieu-nil",
+              "text": "Comme le dieu du Nil",
+              "correct": false
+            },
+            {
+              "id": "choix-comme-roi-babylone",
+              "text": "Comme un roi de Babylone",
+              "correct": false
+            }
+          ],
+          "explanation": "La première phrase de l’extrait rappelle la sortie d’Égypte et la « maison de servitude », c’est-à-dire l’esclavage. La loi est donnée après la libération."
+        },
+        {
+          "id": "ex-dans-livre-exode-conduit-hebreux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le livre de l’Exode, qui conduit les Hébreux hors d’Égypte ?",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ramses-ii",
+              "text": "Ramsès II",
+              "correct": false
+            },
+            {
+              "id": "choix-nabuchodonosor-ii",
+              "text": "Nabuchodonosor II",
+              "correct": false
+            },
+            {
+              "id": "choix-moise",
+              "text": "Moïse",
+              "correct": true
+            }
+          ],
+          "explanation": "Moïse guide le peuple. Dans le récit, le pharaon refuse de laisser partir les Hébreux. Nabuchodonosor II vit bien plus tard."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-resume-recit",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète ce résumé du récit.",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les Hébreux sont esclaves en {}. Ils traversent la {}. Au Sinaï, Moïse reçoit les dix {}.",
+          "bank": ["commandements", "Égypte", "mer", "Mésopotamie", "pyramides"],
+          "expected": ["Égypte", "mer", "commandements"],
+          "explanation": "C’est la suite du récit de l’Exode : l’esclavage, le passage de la mer, puis la Loi donnée dans le désert."
+        },
+        {
+          "id": "ex-lina-ecrit-mer-s-ouverte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lina écrit : « La mer s’est ouverte, c’est prouvé par les fouilles. » Que lui réponds-tu ?",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-raconte-bible-mais",
+              "text": "C’est ce que raconte la Bible, mais aucune fouille ne le montre.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-archeologues-ont-retrouve",
+              "text": "Oui, les archéologues ont retrouvé le passage.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-bible-ne-parle",
+              "text": "Non, la Bible ne parle pas de la mer.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le récit appartient à la foi des croyants. L’historien étudie le texte et cherche des traces : ici, il n’en a pas trouvé."
+        },
+        {
+          "id": "ex-royaume-nord-detruit-par-assyriens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le royaume du nord, détruit par les Assyriens ?",
+          "competencies": ["c3.his.orient.localiser-israel-juda"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-juda",
+              "text": "Juda",
+              "correct": false
+            },
+            {
+              "id": "choix-israel",
+              "text": "Israël",
+              "correct": true
+            },
+            {
+              "id": "choix-babylone",
+              "text": "Babylone",
+              "correct": false
+            }
+          ],
+          "explanation": "Israël, avec Samarie, est détruit vers 722 av. J.-C. Juda, au sud, tient jusqu’en 587 av. J.-C."
+        },
+        {
+          "id": "ex-appelle-t-on-torah",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’appelle-t-on la Torah ?",
+          "competencies": ["c3.his.orient.expliquer-monotheisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-temple-jerusalem",
+              "text": "Le Temple de Jérusalem",
+              "correct": false
+            },
+            {
+              "id": "choix-cinq-premiers-livres-bible",
+              "text": "Les cinq premiers livres de la Bible hébraïque",
+              "correct": true
+            },
+            {
+              "id": "choix-jour-repos",
+              "text": "Le jour de repos",
+              "correct": false
+            }
+          ],
+          "explanation": "La Torah est la Loi : ce sont des textes. Le Temple est un bâtiment, et le jour de repos s’appelle le sabbat."
+        },
+        {
+          "id": "ex-raconte-sortie-egypte-comme-dans",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte la sortie d’Égypte comme dans la Bible, en 5 ou 6 phrases.",
+          "competencies": ["c3.his.orient.raconter-episode-biblique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis d’abord d’où vient le récit : « Dans la Bible… ».",
+            "Présente Moïse et le pharaon.",
+            "Raconte le passage de la mer, puis les dix commandements."
+          ],
+          "checklist": [
+            "J’ai écrit que c’est un récit de la Bible.",
+            "J’ai nommé Moïse.",
+            "J’ai expliqué que Dieu donne une loi à son peuple."
+          ],
+          "solution": "Dans la Bible, le livre de l’Exode raconte que les Hébreux étaient esclaves en Égypte. Dieu choisit Moïse pour les libérer. Le pharaon refuse longtemps, puis les laisse partir. Il change d’avis et les poursuit. La mer s’ouvre alors devant les Hébreux et se referme derrière eux. Dans le désert, Dieu donne à Moïse dix commandements que son peuple doit respecter."
+        }
+      ]
+    }
+  ]
+}

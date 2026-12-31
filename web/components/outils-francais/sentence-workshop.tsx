@@ -25,10 +25,10 @@ import { Icon } from '@/components/ui/icon'
 import { SelectInput } from '@/components/ui/select-input'
 
 import { NameGroups } from './name-groups'
-import { PillChoice, ToolSection, typo, type Presentation } from './tool-parts'
+import { PillChoice, ToolSection, typo, type Presentation } from '@/components/outils/tool-parts'
 import { TransformSentence } from './transform-sentence'
 import { useTileDrag } from './use-tile-drag'
-import { useToolMotion } from './use-tool-motion'
+import { useToolMotion } from '@/components/outils/use-tool-motion'
 
 type Level = WorkshopSentence['level']
 const LEVELS: readonly Level[] = ['6e', '5e', '4e']

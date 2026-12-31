@@ -59,6 +59,34 @@ class ContentSchemaValidatorTest {
         }
     }
 
+    /** Maps and timelines (ADR 0068). */
+    private static final String MAP = """
+            { "id": "m", "type": "map", "base": "%s", "alt": "La Grèce",
+              "places": [ { "name": "Athènes", "at": %s, "side": "left" } ],
+              "areas": [ { "name": "A", "tone": 1, "ring": [[23, 38], [24, 38], [24, 39]] } ] }
+            """;
+
+    private static final String TIMELINE = """
+            { "id": "f", "type": "timeline", "from": %s, "to": 500, "step": 500,
+              "events": [ { "name": "Marathon", "year": -490 } ] }
+            """;
+
+    @Test
+    void shouldAcceptAMapAndATimeline() {
+        assertThatCode(() -> validator.validate(
+                        chapterWith(MAP.formatted("grece", "[23.7, 38]") + "," + TIMELINE.formatted("-1000"))))
+                .doesNotThrowAnyException();
+    }
+
+    @Test
+    void shouldRejectAPlaceOffTheEarthAndTheYearZero() {
+        for (String block : new String[] {
+            MAP.formatted("grece", "[230, 38]"), TIMELINE.formatted("0")
+        }) {
+            assertThatThrownBy(() -> validator.validate(chapterWith(block))).isInstanceOf(RuntimeException.class);
+        }
+    }
+
     @Test
     void shouldAcceptTheFourAdditiveBlocks() {
         String blocks =

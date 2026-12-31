@@ -150,23 +150,26 @@ export function ChartRenderer({
       </div>
 
       {series && (
-        <table className="sr-only">
-          {title && <caption>{title}</caption>}
-          <thead>
-            <tr>
-              <th scope="col">{spec.xLabel ?? 'Catégorie'}</th>
-              <th scope="col">{series.label}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {series.data.map((d) => (
-              <tr key={d.label}>
-                <th scope="row">{d.label}</th>
-                <td>{formatNumber(d.value)}</td>
+        // The wrapper hides the table: a table ignores the 1px width of `sr-only` and would widen the page.
+        <div className="sr-only">
+          <table>
+            {title && <caption>{title}</caption>}
+            <thead>
+              <tr>
+                <th scope="col">{spec.xLabel ?? 'Catégorie'}</th>
+                <th scope="col">{series.label}</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {series.data.map((d) => (
+                <tr key={d.label}>
+                  <th scope="row">{d.label}</th>
+                  <td>{formatNumber(d.value)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
 
       {caption && (

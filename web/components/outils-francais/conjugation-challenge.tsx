@@ -17,7 +17,7 @@ import { Button } from '@/components/ui/button'
 import { Icon } from '@/components/ui/icon'
 
 import { personLabel } from './conjugation-table'
-import { typo, PillChoice } from './tool-parts'
+import { typo, PillChoice } from '@/components/outils/tool-parts'
 
 const HIDDEN_LABEL: Record<HiddenPart, string> = {
   radical: 'le radical',

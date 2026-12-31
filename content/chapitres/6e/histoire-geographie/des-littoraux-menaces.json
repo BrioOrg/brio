@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "id": "des-littoraux-menaces",
+  "title": "Des littoraux menacés",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 25,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi la mer menace certains littoraux",
+            "comparer les Pays-Bas et le Bangladesh",
+            "faire la différence entre s’adapter et atténuer"
+          ]
+        },
+        {
+          "id": "texte-beaucoup-humains-vivent",
+          "type": "prose",
+          "text": "Beaucoup d’humains vivent près de la mer : on y pêche, on y commerce, on s’y repose. Mais la mer monte. Que faire quand elle menace d’entrer dans les maisons ?"
+        },
+        {
+          "id": "def-littoral",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Littoral",
+          "text": "Un **littoral** est l’espace où la terre et la mer se rencontrent : plages, ports, falaises, deltas…"
+        },
+        {
+          "id": "ex-dans-foyer-peuplement-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel foyer de peuplement se trouve le Bangladesh ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie-sud",
+              "text": "L’Asie du Sud",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-golfe-guinee",
+              "text": "Le golfe de Guinée",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Bangladesh est à l’est de l’Inde. C’est un des pays les plus denses du monde."
+        },
+        {
+          "id": "ex-delta",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un delta est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-montagne-bord-mer",
+              "text": "une montagne au bord de la mer",
+              "correct": false
+            },
+            {
+              "id": "choix-plaine-basse-ou-fleuve",
+              "text": "une plaine basse, là où un fleuve se jette dans la mer",
+              "correct": true
+            },
+            {
+              "id": "choix-ile-milieu-ocean",
+              "text": "une ile au milieu de l’océan",
+              "correct": false
+            }
+          ],
+          "explanation": "Tu connais déjà le delta du Nil. Un delta est plat et très bas : la mer y entre facilement."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-mer-menace-t-elle",
+      "title": "Pourquoi la mer menace-t-elle ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-submersion-marine",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Submersion marine",
+          "text": "Une **submersion marine** est une inondation par la mer. Elle arrive surtout pendant une **tempête** : le vent pousse l’eau vers la côte."
+        },
+        {
+          "id": "texte-dereglement-climatique-aggrave",
+          "type": "prose",
+          "text": "Le **dérèglement climatique** aggrave cette menace. L’air se réchauffe, à cause des gaz à effet de serre rejetés par les activités humaines. Alors, la mer **monte**, pour deux raisons."
+        },
+        {
+          "id": "liste-eau-plus-chaude",
+          "type": "list",
+          "items": [
+            "L’eau plus chaude prend **plus de place**.",
+            "Les **glaciers** et les calottes de glace posés sur la terre fondent, et leur eau rejoint la mer."
+          ]
+        },
+        {
+          "id": "texte-depuis-1900-mer",
+          "type": "prose",
+          "text": "Depuis 1900, la mer a monté d’environ **20 centimètres**, et elle monte de plus en plus vite. Vingt centimètres, cela parait peu. Mais, pendant une tempête, cela peut suffire pour que l’eau passe par-dessus une digue."
+        },
+        {
+          "id": "piege-glace-flotte-ne-fait",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La glace qui flotte ne fait presque pas monter la mer",
+          "text": "Un glaçon qui fond dans un verre plein ne le fait pas déborder. C’est pareil pour la **banquise** de l’Arctique, qui flotte. Ce sont les glaces posées sur la **terre** (Groenland, Antarctique, montagnes) qui font monter la mer."
+        },
+        {
+          "id": "carte-littoraux",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Des littoraux menacés : les Pays-Bas en Europe, la Floride aux États-Unis, le delta du Gange au Bangladesh, les Maldives dans l’océan Indien et les Tuvalu dans l’océan Pacifique.",
+          "caption": "Des littoraux menacés de submersion",
+          "places": [
+            {
+              "name": "Pays-Bas",
+              "at": [4.9, 52.3],
+              "side": "above"
+            },
+            {
+              "name": "Floride",
+              "at": [-81, 26],
+              "side": "below"
+            },
+            {
+              "name": "Delta du Gange",
+              "at": [90, 22.5],
+              "side": "above"
+            },
+            {
+              "name": "Maldives",
+              "at": [73.5, 4.2],
+              "side": "left"
+            },
+            {
+              "name": "Tuvalu",
+              "at": [178, -8],
+              "side": "left"
+            }
+          ]
+        },
+        {
+          "id": "image-male",
+          "type": "image",
+          "asset": "images/des-littoraux-menaces/male.webp",
+          "alt": "Vue aérienne d’une ile entièrement couverte d’immeubles, posée au ras de l’eau bleue. Une digue en fait le tour.",
+          "caption": "Malé, la capitale des Maldives, dans l’océan Indien. Le pays est à environ 1,50 m au-dessus de la mer en moyenne.",
+          "credit": "Photographie : Shahee Ilyas. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "texte-toi-te-reperer",
+          "type": "prose",
+          "text": "À toi de te repérer : sur cette carte, les noms ont disparu."
+        },
+        {
+          "id": "carte-muette-littoraux",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. A est en Europe, au bord de la mer du Nord. B est au fond du golfe du Bengale. C est au sud-est des États-Unis.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [4.9, 52.3]
+            },
+            {
+              "name": "B",
+              "at": [90, 22.5]
+            },
+            {
+              "name": "C",
+              "at": [-81, 26]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre le delta du Gange ?",
+          "competencies": ["c3.gph.contraintes.expliquer-submersion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "Le delta du Gange est au Bangladesh et en Inde, au fond du golfe du Bengale : c’est B. A est les Pays-Bas, C la Floride."
+        },
+        {
+          "id": "ex-pourquoi-niveau-mer-monte-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le niveau de la mer monte-t-il ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.gph.contraintes.expliquer-submersion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-il-y-trop-bateaux",
+              "text": "Il y a trop de bateaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-glaces-posees-sur-terre",
+              "text": "Les glaces posées sur la terre fondent.",
+              "correct": true
+            },
+            {
+              "id": "choix-eau-plus-chaude-prend",
+              "text": "L’eau plus chaude prend plus de place.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces deux phénomènes viennent du réchauffement. Les bateaux déplacent un peu d’eau, mais leur effet est minuscule à l’échelle des océans."
+        },
+        {
+          "id": "ex-pourquoi-male-elle-tres-menacee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Malé est-elle très menacée ?",
+          "competencies": ["c3.gph.contraintes.expliquer-submersion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-male"
+          },
+          "choices": [
+            {
+              "id": "choix-ile-tres-basse-entouree",
+              "text": "L’ile est très basse et entourée par la mer.",
+              "correct": true
+            },
+            {
+              "id": "choix-ile-tres-froide",
+              "text": "L’ile est très froide.",
+              "correct": false
+            },
+            {
+              "id": "choix-ile-sommet-montagne",
+              "text": "L’ile est au sommet d’une montagne.",
+              "correct": false
+            }
+          ],
+          "explanation": "À 1,50 m en moyenne, les grosses vagues d’une tempête peuvent passer par-dessus la digue. Et l’on ne peut pas reculer vers l’intérieur : l’ile est petite."
+        }
+      ]
+    },
+    {
+      "id": "s-adapter-pays-bas-bangladesh",
+      "title": "S’adapter : les Pays-Bas et le Bangladesh",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-pays-bas-environ",
+          "type": "prose",
+          "text": "Aux **Pays-Bas**, environ un quart du pays est **sous le niveau de la mer**. Depuis des siècles, les habitants construisent des **digues** et pompent l’eau, d’abord avec des moulins. En **1953**, une tempête tue plus de 1 800 personnes. Le pays décide alors d’un immense chantier : le **plan Delta**."
+        },
+        {
+          "id": "image-barrage-escaut",
+          "type": "image",
+          "asset": "images/des-littoraux-menaces/barrage-escaut.webp",
+          "alt": "Un très long barrage posé sur la mer. De hauts piliers de béton tiennent de grandes portes de métal, juste au-dessus de l’eau.",
+          "caption": "Le barrage de l’Escaut oriental, aux Pays-Bas, terminé en 1986. Ses portes restent ouvertes et se ferment pendant les tempêtes.",
+          "credit": "Photographie : Vladimír Šiman. Wikimedia Commons, CC BY 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-bangladesh-lui-aussi",
+          "type": "prose",
+          "text": "Le **Bangladesh** est lui aussi très bas et très peuplé, mais bien plus pauvre. En **1970**, un cyclone y a tué au moins 300 000 personnes. Le pays ne peut pas construire de barrages géants : c’est trop cher, et les bras du delta se déplacent sans cesse. Il s’est donc organisé autrement."
+        },
+        {
+          "id": "liste-abris-beton-construits",
+          "type": "list",
+          "items": [
+            "Des **abris** en béton, construits sur des piliers, servent d’école le reste du temps.",
+            "Des dizaines de milliers de **volontaires** préviennent les villages à vélo, avec des mégaphones et des drapeaux.",
+            "Des **digues** de terre, et des maisons bâties sur des buttes.",
+            "Des paysans cultivent du riz qui supporte le sel, ou élèvent des crevettes."
+          ]
+        },
+        {
+          "id": "texte-resultat-spectaculaire-cyclones",
+          "type": "prose",
+          "text": "Le résultat est spectaculaire. Les cyclones font encore des victimes : plus de 3 000 morts en 2007. Mais, ces dernières années, ils font le plus souvent quelques dizaines de morts, et non plus des centaines de milliers."
+        },
+        {
+          "id": "tableau-meme-menace-deux",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Pays-Bas", "Bangladesh"],
+          "rows": [
+            ["Menace", "tempêtes de la mer du Nord", "cyclones, crues du Gange"],
+            ["Richesse par habitant", "très élevée", "faible"],
+            [
+              "Adaptation principale",
+              "barrages géants, digues, pompes",
+              "alerte, abris, digues de terre"
+            ],
+            [
+              "Limite",
+              "cela coute des milliards d’euros",
+              "les maisons et les champs restent mal protégés"
+            ]
+          ],
+          "caption": "La même menace, deux réponses"
+        },
+        {
+          "id": "piege-pauvre-ne-veut-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pauvre ne veut pas dire sans solution",
+          "text": "Le système d’alerte du Bangladesh sauve énormément de vies pour peu d’argent. D’autres pays le prennent en exemple."
+        },
+        {
+          "id": "ex-quoi-sert-barrage-escaut-oriental",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert le barrage de l’Escaut oriental ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations-littoral"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-barrage-escaut"
+          },
+          "choices": [
+            {
+              "id": "choix-produire-neige",
+              "text": "À produire de la neige",
+              "correct": false
+            },
+            {
+              "id": "choix-garder-eau-douce-pour",
+              "text": "À garder l’eau douce pour les champs",
+              "correct": false
+            },
+            {
+              "id": "choix-fermer-passage-mer-pendant",
+              "text": "À fermer le passage à la mer pendant les tempêtes",
+              "correct": true
+            }
+          ],
+          "explanation": "Ses portes restent ouvertes presque toute l’année pour laisser passer la marée. On les ferme quand la mer devient dangereuse."
+        },
+        {
+          "id": "ex-pourquoi-cyclones-tuent-ils-beaucoup",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les cyclones tuent-ils beaucoup moins au Bangladesh qu’en 1970 ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations-littoral"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-habitants-sont-prevenus-rejoignent",
+              "text": "Les habitants sont prévenus et rejoignent des abris.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus de cyclones.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-habitants-ont-quitte",
+              "text": "Tous les habitants ont quitté la côte.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les cyclones sont toujours là, et la côte est toujours très peuplée. Ce sont l’alerte et les abris qui sauvent des vies."
+        }
+      ]
+    },
+    {
+      "id": "s-adapter-ou-attenuer",
+      "title": "S’adapter ou atténuer ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-adaptation-attenuation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Adaptation et atténuation",
+          "text": "L’**adaptation** : on se prépare aux **effets** du dérèglement climatique. L’**atténuation** : on agit sur ses **causes**, en rejetant moins de gaz à effet de serre."
+        },
+        {
+          "id": "tableau-quatre-actions",
+          "type": "table",
+          "headers": ["Action", "Type"],
+          "rows": [
+            ["construire une digue", "adaptation"],
+            ["construire des maisons flottantes", "adaptation"],
+            ["remplacer une centrale à charbon par des éoliennes", "atténuation"],
+            ["prendre le train plutôt que l’avion", "atténuation"]
+          ],
+          "caption": "Quatre actions"
+        },
+        {
+          "id": "astuce-bonne-question",
+          "type": "callout",
+          "variant": "tip",
+          "title": "La bonne question",
+          "text": "Demande-toi : « cette action aide-t-elle à freiner le réchauffement, ou à vivre avec ? » Freiner : atténuation. Vivre avec : adaptation."
+        },
+        {
+          "id": "texte-il-faut-deux",
+          "type": "prose",
+          "text": "Il faut les deux. Sans atténuation, la mer montera toujours plus et les digues ne suffiront plus. Sans adaptation, les habitants des côtes sont en danger dès aujourd’hui."
+        },
+        {
+          "id": "ex-ville-installe-panneaux-solaires-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville installe des panneaux solaires pour ne plus bruler de charbon. C’est…",
+          "competencies": ["c3.gph.contraintes.distinguer-adaptation-attenuation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-adaptation",
+              "text": "de l’adaptation",
+              "correct": false
+            },
+            {
+              "id": "choix-attenuation",
+              "text": "de l’atténuation",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle rejette moins de gaz à effet de serre : elle agit sur la cause. S’adapter, ce serait par exemple relever une digue."
+        },
+        {
+          "id": "ex-village-construit-ses-maisons-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un village construit ses maisons sur des buttes de terre. C’est…",
+          "competencies": ["c3.gph.contraintes.distinguer-adaptation-attenuation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-adaptation",
+              "text": "de l’adaptation",
+              "correct": true
+            },
+            {
+              "id": "choix-attenuation",
+              "text": "de l’atténuation",
+              "correct": false
+            }
+          ],
+          "explanation": "Les buttes protègent des effets : l’inondation. Elles ne changent rien au climat."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-complete-avec-bon-mot",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon mot.",
+          "competencies": ["c3.gph.contraintes.distinguer-adaptation-attenuation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Agir sur les causes du dérèglement climatique : {}. Se préparer à ses effets : {}.",
+          "bank": ["adaptation", "atténuation", "submersion"],
+          "expected": ["atténuation", "adaptation"],
+          "explanation": "Atténuer, c’est rendre moins fort. S’adapter, c’est changer sa façon de vivre. La submersion est l’inondation par la mer."
+        },
+        {
+          "id": "ex-pourquoi-bangladesh-ne-construit-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le Bangladesh ne construit-il pas les mêmes barrages géants que les Pays-Bas ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations-littoral"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-pas-besoin",
+              "text": "Il n’en a pas besoin.",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-n-y-monte",
+              "text": "La mer n’y monte pas.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-coutent-tres-cher",
+              "text": "Ils coutent très cher, et son littoral est immense et mouvant.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le delta du Gange est bien plus grand, et ses bras se déplacent. Avec peu d’argent, le pays a choisi l’alerte et les abris."
+        },
+        {
+          "id": "ex-banquise-arctique-flotte-fond-mer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La banquise de l’Arctique, qui flotte, fond. La mer monte-t-elle beaucoup à cause d’elle ?",
+          "competencies": ["c3.gph.contraintes.expliquer-submersion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-plusieurs-metres",
+              "text": "Oui, de plusieurs mètres.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-car-cette-glace",
+              "text": "Non, car cette glace flotte déjà sur l’eau.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-car-elle-posee",
+              "text": "Oui, car elle est posée sur la terre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Comme le glaçon dans un verre. C’est la glace posée sur la terre, au Groenland par exemple, qui ajoute de l’eau à la mer."
+        },
+        {
+          "id": "ex-bangladesh-quoi-sert-abri-anti",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Bangladesh, à quoi sert un abri anti-cyclone les jours ordinaires ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations-littoral"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prison",
+              "text": "De prison",
+              "correct": false
+            },
+            {
+              "id": "choix-moulin",
+              "text": "De moulin",
+              "correct": false
+            },
+            {
+              "id": "choix-ecole",
+              "text": "D’école",
+              "correct": true
+            }
+          ],
+          "explanation": "Un même bâtiment rend deux services : c’est moins cher, et tout le monde sait où il se trouve."
+        }
+      ]
+    }
+  ]
+}

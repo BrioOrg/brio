@@ -160,7 +160,7 @@ function main(args) {
         section: s.title,
         // The figures and tables a question may refer to, in reading order with the exercises.
         blocks: s.blocks
-          .filter((b) => ['exercise', 'figure', 'table', 'chart', 'code', 'tree', 'solid'].includes(b.type))
+          .filter((b) => ['exercise', 'figure', 'table', 'chart', 'code', 'tree', 'solid', 'map', 'timeline', 'extract', 'image'].includes(b.type))
           .map((b) => (b.type === 'exercise' ? blind(b) : b)),
       }))
       console.log(JSON.stringify(context, null, 2))

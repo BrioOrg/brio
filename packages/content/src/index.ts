@@ -474,3 +474,37 @@ export {
 export { findSentence, WORKSHOP_SENTENCES } from './atelier/sentences'
 export type { WorkshopIssue, WorkshopSpec } from './atelier/spec'
 export { checkWorkshop } from './atelier/spec'
+// Maps and timelines (ADR 0068), and the two history-geography tools (ADR 0069)
+export type { MapBase, MapBaseId } from './carte/bases'
+export { MAP_BASE_IDS, MAP_BASES } from './carte/bases'
+export type { MapArea, MapIssue, MapPlace, MapRoute, MapSide, MapSpec } from './carte/map'
+export { checkMap, MAP_WIDTH, mapFrame, mapPosition, markOf } from './carte/map'
+export type { Point, Projection, ProjectionId } from './carte/projections'
+export { clipLatitudes, densify, PARALLELS, PROJECTION_IDS, PROJECTIONS } from './carte/projections'
+export type { WorldRegion } from './carte/world'
+export {
+  compareAreas,
+  mapArea,
+  projectRegion,
+  WORLD_REGION_IDS,
+  WORLD_REGIONS,
+} from './carte/world-shapes'
+export type { TimelineEvent, TimelineIssue, TimelinePeriod, TimelineSpec } from './frise/timeline'
+export { checkTimeline, eventDate, eventMark, timelineTicks, yearPosition } from './frise/timeline'
+export {
+  centuryBounds,
+  centuryOf,
+  centuryParts,
+  formatYear,
+  isYear,
+  linear,
+  millenniumOf,
+  PERIODS,
+  periodOf,
+  toRoman,
+  yearsBetween,
+} from './frise/dates'
+export type { CenturyQuestion } from './frise/challenge'
+export { centuryChoice, centuryQuestion, centuryRule, gapRule } from './frise/challenge'
+export type { Landmark, LandmarkQuestion } from './carte/quiz'
+export { LANDMARKS, landmarkQuestion } from './carte/quiz'

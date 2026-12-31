@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "id": "habiter-un-espace-contraint",
+  "title": "Habiter un espace contraint",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 24,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire ce qu’est une contrainte naturelle",
+            "situer les grands déserts, forêts tropicales et montagnes",
+            "décrire comment des sociétés s’adaptent"
+          ]
+        },
+        {
+          "id": "texte-humains-vivent-sahara",
+          "type": "prose",
+          "text": "Des humains vivent au Sahara, sur les côtes froides du Groenland et à plus de 4 000 mètres dans les Andes. Comment font-ils ?"
+        },
+        {
+          "id": "ex-espace-presque-vide-habitants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel espace est presque vide d’habitants ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plaine-gange",
+              "text": "La plaine du Gange",
+              "correct": false
+            },
+            {
+              "id": "choix-europe-ouest",
+              "text": "L’Europe de l’Ouest",
+              "correct": false
+            },
+            {
+              "id": "choix-centre-sahara",
+              "text": "Le centre du Sahara",
+              "correct": true
+            }
+          ],
+          "explanation": "Il y a très peu d’eau au centre du Sahara. La plaine du Gange et l’Europe font partie des grands foyers de peuplement."
+        },
+        {
+          "id": "ex-ou-se-trouvent-regions-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouvent les régions les plus froides de la Terre ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-autour-deux-poles",
+              "text": "Autour des deux pôles",
+              "correct": true
+            },
+            {
+              "id": "choix-autour-equateur",
+              "text": "Autour de l’équateur",
+              "correct": false
+            },
+            {
+              "id": "choix-entre-deux-tropiques",
+              "text": "Entre les deux tropiques",
+              "correct": false
+            }
+          ],
+          "explanation": "Au-delà des cercles polaires, le Soleil chauffe peu. Entre les tropiques, il fait chaud, sauf en altitude."
+        }
+      ]
+    },
+    {
+      "id": "contrainte-naturelle",
+      "title": "Qu’est-ce qu’une contrainte naturelle ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-contrainte-naturelle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Contrainte naturelle",
+          "text": "Une **contrainte naturelle** est un élément de la nature qui rend plus difficile la vie ou le travail des humains à un endroit."
+        },
+        {
+          "id": "tableau-cinq-contraintes",
+          "type": "table",
+          "headers": ["Contrainte", "Ce qu’elle rend difficile", "Exemple"],
+          "rows": [
+            ["la sècheresse", "boire, cultiver", "le Sahara"],
+            ["le froid", "se chauffer, construire, cultiver", "le Groenland"],
+            ["la pente et l’altitude", "se déplacer, cultiver, respirer", "l’Himalaya"],
+            ["la forêt très dense", "circuler, bâtir", "l’Amazonie"],
+            ["l’eau trop proche", "se protéger des inondations", "le delta du Gange"]
+          ],
+          "caption": "Cinq contraintes"
+        },
+        {
+          "id": "piege-contrainte-n-pas-interdiction",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une contrainte n’est pas une interdiction",
+          "text": "Une contrainte gêne, elle ne décide pas. Avec des techniques et de l’argent, des sociétés s’installent presque partout. **Las Vegas**, une ville de plus de 600 000 habitants, est en plein désert."
+        },
+        {
+          "id": "texte-meme-lieu-peut",
+          "type": "prose",
+          "text": "Un même lieu peut être une contrainte **et** une chance. La montagne est difficile à cultiver, mais elle attire les skieurs. Le désert est sec, mais on y trouve du pétrole ou du soleil pour produire de l’électricité."
+        },
+        {
+          "id": "ex-laquelle-ces-situations-contrainte-naturelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces situations est une contrainte naturelle ?",
+          "competencies": ["c3.gph.contraintes.definir-contrainte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-magasin-ferme-lundi",
+              "text": "Le magasin est fermé le lundi.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ne-pleut-presque",
+              "text": "Il ne pleut presque jamais.",
+              "correct": true
+            },
+            {
+              "id": "choix-loyer-trop-cher",
+              "text": "Le loyer est trop cher.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le manque de pluie vient de la nature. Les horaires et les prix sont décidés par des humains."
+        },
+        {
+          "id": "ex-personne-ne-peut-vivre-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Personne ne peut vivre dans un désert. » Est-ce juste ?",
+          "competencies": ["c3.gph.contraintes.definir-contrainte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-contrainte-rend-vie",
+              "text": "Oui : une contrainte rend la vie impossible.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-il-n-y",
+              "text": "Oui : il n’y a aucune eau dans les déserts.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-contrainte-gene-mais",
+              "text": "Non : une contrainte gêne, mais des sociétés s’y adaptent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Des millions de personnes vivent dans des déserts. L’eau existe dans le sous-sol, dans des fleuves comme le Nil, ou vient de loin par des tuyaux."
+        }
+      ]
+    },
+    {
+      "id": "ou-sont-espaces-tres-contraints",
+      "title": "Où sont les espaces très contraints ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "carte-deserts",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Les déserts colorés sont le Sahara en Afrique, l’Atacama en Amérique du Sud et le Gobi en Asie. Les forêts tropicales sont l’Amazonie, le bassin du Congo et l’Indonésie.",
+          "caption": "Quelques grands déserts et forêts tropicales",
+          "places": [
+            {
+              "name": "Arctique",
+              "at": [-5, 68],
+              "kind": "text"
+            },
+            {
+              "name": "Antarctique",
+              "at": [20, -80],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Désert du Sahara",
+              "tone": 4,
+              "ring": [
+                [-15, 17],
+                [-14, 28],
+                [-5, 31],
+                [10, 32],
+                [25, 30],
+                [34, 28],
+                [36, 20],
+                [25, 16],
+                [5, 16]
+              ]
+            },
+            {
+              "name": "Désert d’Atacama",
+              "tone": 4,
+              "ring": [
+                [-70.5, -19],
+                [-68, -20],
+                [-68.5, -27],
+                [-71, -28]
+              ]
+            },
+            {
+              "name": "Désert de Gobi",
+              "tone": 4,
+              "ring": [
+                [92, 42],
+                [97, 46],
+                [108, 46],
+                [116, 44],
+                [112, 41],
+                [103, 39.5],
+                [95, 40]
+              ]
+            },
+            {
+              "name": "Forêt d’Amazonie",
+              "tone": 3,
+              "ring": [
+                [-77, -2],
+                [-73, 3],
+                [-61, 5],
+                [-51, 2],
+                [-48, -3],
+                [-55, -11],
+                [-66, -13],
+                [-74, -10]
+              ]
+            },
+            {
+              "name": "Forêt du bassin du Congo",
+              "tone": 3,
+              "ring": [
+                [9, 3],
+                [17, 4.5],
+                [27, 4],
+                [29, -1],
+                [24, -5],
+                [14, -4],
+                [10, -2]
+              ]
+            },
+            {
+              "name": "Forêts d’Indonésie",
+              "tone": 3,
+              "ring": [
+                [95, 5],
+                [104, 2],
+                [109, 2],
+                [117, 6],
+                [119, 1],
+                [116, -4],
+                [106, -6.5],
+                [101, -3]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-antarctique-partie-terres",
+          "type": "prose",
+          "text": "L’**Antarctique** et une partie des terres de l’**Arctique** sont des **déserts froids** : il y tombe très peu de neige, et presque rien n’y pousse. Un désert n’est pas forcément chaud : c’est un endroit où il tombe **très peu d’eau**. Le **Gobi**, par exemple, est brulant l’été et glacial l’hiver."
+        },
+        {
+          "id": "carte-montagnes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Cinq grandes chaines de montagnes : les Rocheuses en Amérique du Nord, les Andes en Amérique du Sud, les Alpes en Europe, l’Atlas en Afrique du Nord et l’Himalaya en Asie.",
+          "caption": "Cinq grandes chaines de montagnes",
+          "areas": [
+            {
+              "name": "Rocheuses",
+              "tone": 2,
+              "ring": [
+                [-136, 60],
+                [-130, 62],
+                [-118, 52],
+                [-105, 41],
+                [-104, 33],
+                [-110, 34],
+                [-116, 44],
+                [-127, 54]
+              ]
+            },
+            {
+              "name": "Andes",
+              "tone": 2,
+              "ring": [
+                [-77, 7.5],
+                [-73, 10],
+                [-76, 0],
+                [-68, -14],
+                [-64, -22],
+                [-68, -33],
+                [-70, -46],
+                [-74, -46],
+                [-72, -33],
+                [-71, -20],
+                [-78, -9],
+                [-81, -3]
+              ]
+            },
+            {
+              "name": "Alpes",
+              "tone": 2,
+              "ring": [
+                [5.5, 44],
+                [6.5, 46.8],
+                [12, 48],
+                [16, 47.5],
+                [13, 46],
+                [8, 45],
+                [7, 43.8]
+              ]
+            },
+            {
+              "name": "Atlas",
+              "tone": 2,
+              "ring": [
+                [-9.5, 30],
+                [-5, 34],
+                [3, 36.5],
+                [9.5, 36.8],
+                [8, 34.8],
+                [0, 33],
+                [-6, 30.5]
+              ]
+            },
+            {
+              "name": "Himalaya",
+              "tone": 2,
+              "ring": [
+                [71, 36],
+                [78, 36],
+                [90, 31],
+                [98, 29],
+                [96, 26.5],
+                [88, 26.8],
+                [80, 29],
+                [74, 32.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-toi-te-reperer",
+          "type": "prose",
+          "text": "À toi de te repérer : sur cette carte, les noms ont disparu."
+        },
+        {
+          "id": "carte-muette-contraintes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. La zone A est dans le nord de l’Afrique. La zone B est dans le nord de l’Amérique du Sud. La zone C longe l’ouest de l’Amérique du Sud. La zone D est au nord de l’Inde.",
+          "legend": false,
+          "areas": [
+            {
+              "name": "Zone A",
+              "tone": 4,
+              "ring": [
+                [-15, 17],
+                [-14, 28],
+                [-5, 31],
+                [10, 32],
+                [25, 30],
+                [34, 28],
+                [36, 20],
+                [25, 16],
+                [5, 16]
+              ],
+              "mark": "A"
+            },
+            {
+              "name": "Zone B",
+              "tone": 3,
+              "ring": [
+                [-77, -2],
+                [-73, 3],
+                [-61, 5],
+                [-51, 2],
+                [-48, -3],
+                [-55, -11],
+                [-66, -13],
+                [-74, -10]
+              ],
+              "mark": "B"
+            },
+            {
+              "name": "Zone C",
+              "tone": 2,
+              "ring": [
+                [-77, 7.5],
+                [-73, 10],
+                [-76, 0],
+                [-68, -14],
+                [-64, -22],
+                [-68, -33],
+                [-70, -46],
+                [-74, -46],
+                [-72, -33],
+                [-71, -20],
+                [-78, -9],
+                [-81, -3]
+              ],
+              "mark": "C"
+            },
+            {
+              "name": "Zone D",
+              "tone": 2,
+              "ring": [
+                [71, 36],
+                [78, 36],
+                [90, 31],
+                [98, 29],
+                [96, 26.5],
+                [88, 26.8],
+                [80, 29],
+                [74, 32.5]
+              ],
+              "mark": "D"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre l’Himalaya ?",
+          "competencies": ["c3.gph.contraintes.localiser-espaces-contraints"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            },
+            {
+              "id": "choix-x-2",
+              "text": "D",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Himalaya est au nord de l’Inde : c’est D. A est le Sahara, B l’Amazonie, C les Andes."
+        },
+        {
+          "id": "ex-fait-region-desert",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui fait qu’une région est un désert ?",
+          "competencies": [
+            "c3.gph.contraintes.localiser-espaces-contraints",
+            "c3.gph.contraintes.definir-contrainte"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-fait-toujours",
+              "text": "Il y fait toujours très chaud.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-tombe-tres",
+              "text": "Il y tombe très peu d’eau.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-couverte-sable",
+              "text": "Elle est couverte de sable.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Antarctique est un désert, et il y fait très froid. Beaucoup de déserts sont faits de cailloux : au Sahara, le sable ne couvre qu’une petite partie."
+        },
+        {
+          "id": "ex-sur-continent-se-trouve-foret",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent se trouve la forêt du bassin du Congo ?",
+          "competencies": ["c3.gph.contraintes.localiser-espaces-contraints"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique",
+              "text": "En Afrique",
+              "correct": true
+            },
+            {
+              "id": "choix-amerique-sud",
+              "text": "En Amérique du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "En Asie",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle est au centre de l’Afrique, autour du fleuve Congo. L’Amazonie est en Amérique du Sud, et les forêts d’Indonésie sont en Asie."
+        }
+      ]
+    },
+    {
+      "id": "s-adapter",
+      "title": "S’adapter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-adaptation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Adaptation",
+          "text": "Une **adaptation** est un changement dans la façon de vivre, de construire ou de produire, pour mieux vivre avec une contrainte."
+        },
+        {
+          "id": "titre-dans-desert-chaud",
+          "type": "heading",
+          "level": 2,
+          "text": "Dans un désert chaud : Ghardaïa, en Algérie"
+        },
+        {
+          "id": "image-ghardaia",
+          "type": "image",
+          "asset": "images/habiter-un-espace-contraint/ghardaia.webp",
+          "alt": "Une ville couleur sable s’étend au pied de collines sèches et nues. Les maisons, basses et serrées, entourent une tour. Au premier plan, des palmiers. À droite, le lit d’une rivière sans eau.",
+          "caption": "Ghardaïa, dans le Sahara algérien. Le lit de l’oued est à sec presque toute l’année.",
+          "credit": "Photographie : Addounya. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 582
+        },
+        {
+          "id": "texte-maisons-sont-serrees",
+          "type": "prose",
+          "text": "Les maisons sont **serrées** : les rues étroites restent à l’ombre. Les murs épais et clairs gardent la fraicheur. Près de la ville, une **palmeraie** : les palmiers font de l’ombre aux légumes, et l’eau vient de puits profonds. De petits barrages gardent l’eau des rares pluies."
+        },
+        {
+          "id": "titre-dans-desert-froid",
+          "type": "heading",
+          "level": 2,
+          "text": "Dans un désert froid : Longyearbyen, en Norvège"
+        },
+        {
+          "id": "image-longyearbyen",
+          "type": "image",
+          "asset": "images/habiter-un-espace-contraint/longyearbyen.webp",
+          "alt": "Un village de maisons de bois colorées, alignées au pied de montagnes nues tachées de neige. Aucun arbre.",
+          "caption": "Longyearbyen, sur une ile au nord de la Norvège, à 78° nord.",
+          "credit": "Photographie : Wofratz. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 375
+        },
+        {
+          "id": "texte-ici-sol-reste",
+          "type": "prose",
+          "text": "Ici, le sol reste **gelé** en profondeur toute l’année. Les maisons sont posées sur des **pilotis** : sinon, leur chaleur ferait fondre le sol et elles s’enfonceraient. Les tuyaux d’eau passent **au-dessus** du sol. Presque toute la nourriture arrive par bateau ou par avion."
+        },
+        {
+          "id": "piege-s-adapter-cout",
+          "type": "callout",
+          "variant": "warning",
+          "title": "S’adapter a un cout",
+          "text": "À Las Vegas, l’eau vient du lac d’un grand barrage. Dans les villes du Golfe, on enlève le sel de l’eau de mer. Partout, on climatise. Cela marche, mais il faut beaucoup d’argent et d’énergie. Et si l’on puise l’eau plus vite qu’elle ne se renouvelle, le puits finit par se vider."
+        },
+        {
+          "id": "ex-pourquoi-rues-ghardaia-sont-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les rues de Ghardaïa sont-elles étroites ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-garder-ombre-fraicheur",
+              "text": "Pour garder de l’ombre et de la fraicheur",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-empecher-neige-entrer",
+              "text": "Pour empêcher la neige d’entrer",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-habitants-manquent-pierres",
+              "text": "Parce que les habitants manquent de pierres",
+              "correct": false
+            }
+          ],
+          "explanation": "Les maisons se font de l’ombre les unes aux autres. C’est une adaptation à la chaleur du désert."
+        },
+        {
+          "id": "ex-pourquoi-construit-on-maisons-longyearbyen",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi construit-on les maisons de Longyearbyen sur des pilotis ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-voir-plus-loin",
+              "text": "Pour voir plus loin",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-se-proteger-crocodiles",
+              "text": "Pour se protéger des crocodiles",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-leur-chaleur-ne",
+              "text": "Pour que leur chaleur ne fasse pas fondre le sol gelé",
+              "correct": true
+            }
+          ],
+          "explanation": "Le sol est gelé en profondeur. S’il fond, il devient mou et la maison penche ou s’enfonce."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-associe-chaque-contrainte-lieu",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque contrainte à un lieu.",
+          "competencies": [
+            "c3.gph.contraintes.definir-contrainte",
+            "c3.gph.contraintes.localiser-espaces-contraints"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "La sècheresse : le {}. Le froid : l’{}. L’altitude : l’{}.",
+          "bank": ["Amazonie", "Antarctique", "Himalaya", "Sahara"],
+          "expected": ["Sahara", "Antarctique", "Himalaya"],
+          "explanation": "Le Sahara manque d’eau, l’Antarctique est le continent le plus froid, l’Himalaya a les plus hauts sommets. En Amazonie, la contrainte est la forêt dense."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-adaptation",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment une adaptation à la sècheresse.",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans ce village, on tire l’eau d’un puits et on la garde dans un petit réservoir avant la récolte des dattes.",
+          "expected": [9, 17],
+          "explanation": "Le puits va chercher l’eau du sous-sol, le réservoir la garde. Le village est le lieu, les dattes sont la récolte."
+        },
+        {
+          "id": "ex-ville-desert-enleve-sel-eau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville du désert enlève le sel de l’eau de mer pour la boire. De quoi a-t-elle surtout besoin ?",
+          "competencies": ["c3.gph.contraintes.decrire-adaptations"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-beaucoup-pluie",
+              "text": "De beaucoup de pluie",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-energie-argent",
+              "text": "De beaucoup d’énergie et d’argent",
+              "correct": true
+            },
+            {
+              "id": "choix-foret",
+              "text": "D’une forêt",
+              "correct": false
+            }
+          ],
+          "explanation": "Dessaler l’eau demande des usines et de l’énergie. Tous les pays n’ont pas les moyens de cette adaptation."
+        },
+        {
+          "id": "ex-froid-contrainte-pour-agriculture-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le froid est une contrainte pour l’agriculture. Pour quelle activité peut-il être une chance ?",
+          "competencies": ["c3.gph.contraintes.definir-contrainte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-culture-ble",
+              "text": "La culture du blé",
+              "correct": false
+            },
+            {
+              "id": "choix-baignade",
+              "text": "La baignade",
+              "correct": false
+            },
+            {
+              "id": "choix-ski",
+              "text": "Le ski",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec la neige, on ouvre des stations de ski. Une contrainte pour une activité peut être un atout pour une autre."
+        }
+      ]
+    }
+  ]
+}

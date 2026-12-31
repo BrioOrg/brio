@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "id": "l-egypte-des-pharaons",
+  "title": "L’Égypte des pharaons",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 28,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer le Nil, Memphis, Thèbes et Abou Simbel",
+            "expliquer pourquoi le royaume est organisé autour du Nil",
+            "décrire les pouvoirs d’un pharaon comme Ramsès II",
+            "expliquer le rôle des temples"
+          ]
+        },
+        {
+          "id": "texte-vers-3000-av",
+          "type": "prose",
+          "text": "Vers **3000 av. J.-C.**, un roi réunit toute l’Égypte en un seul royaume. Ce royaume va durer près de **3 000 ans** : c’est plus long que le temps qui nous sépare de Jules César."
+        },
+        {
+          "id": "ex-veut-dire-polytheiste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « polythéiste » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-croit-plusieurs-dieux",
+              "text": "Qui croit en plusieurs dieux",
+              "correct": true
+            },
+            {
+              "id": "choix-croit-seul-dieu",
+              "text": "Qui croit en un seul dieu",
+              "correct": false
+            },
+            {
+              "id": "choix-plusieurs-rois",
+              "text": "Qui a plusieurs rois",
+              "correct": false
+            }
+          ],
+          "explanation": "En grec, « poly » veut dire « plusieurs » et « théos » veut dire « dieu ». Les Égyptiens et les Mésopotamiens étaient polythéistes."
+        },
+        {
+          "id": "ex-vers-2500-av-j-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vers 2500 av. J.-C., dans quelle région trouve-t-on des cités-États comme Ur ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gaule",
+              "text": "En Gaule",
+              "correct": false
+            },
+            {
+              "id": "choix-mesopotamie",
+              "text": "En Mésopotamie",
+              "correct": true
+            },
+            {
+              "id": "choix-grece",
+              "text": "En Grèce",
+              "correct": false
+            }
+          ],
+          "explanation": "Ur est une cité-État de Mésopotamie, entre le Tigre et l’Euphrate. Les cités grecques naissent bien plus tard."
+        }
+      ]
+    },
+    {
+      "id": "royaume-long-fleuve",
+      "title": "Un royaume le long d’un fleuve",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-egypte-desert-traverse",
+          "type": "prose",
+          "text": "L’Égypte est un désert traversé par un fleuve : le **Nil**. Il coule du **sud vers le nord** et se jette dans la Méditerranée par un **delta**. Presque tous les habitants vivent sur ses rives."
+        },
+        {
+          "id": "carte-egypte",
+          "type": "map",
+          "base": "egypte",
+          "alt": "Carte de l’Égypte. Le Nil coule du sud vers le nord. Memphis est au nord, au début du delta. Thèbes est au sud, au milieu de la vallée. Abou Simbel est tout au sud.",
+          "caption": "Le royaume d’Égypte",
+          "places": [
+            {
+              "name": "Memphis",
+              "at": [31.25, 29.85],
+              "side": "right"
+            },
+            {
+              "name": "Thèbes",
+              "at": [32.6, 25.7],
+              "side": "left"
+            },
+            {
+              "name": "Abou Simbel",
+              "at": [31.6, 22.34],
+              "side": "right"
+            },
+            {
+              "name": "Mer Méditerranée",
+              "at": [28.5, 31.9],
+              "kind": "text"
+            },
+            {
+              "name": "Mer Rouge",
+              "at": [35.4, 25.6],
+              "kind": "text"
+            },
+            {
+              "name": "Désert",
+              "at": [27.5, 28],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Terres cultivées",
+              "tone": 3,
+              "ring": [
+                [29.9, 31.2],
+                [31, 31.5],
+                [32.3, 31.2],
+                [31.5, 29.9],
+                [31.5, 28.5],
+                [32, 26.9],
+                [33, 26.2],
+                [33.1, 24.2],
+                [32.7, 24.2],
+                [32.3, 25.5],
+                [31.4, 26.6],
+                [30.6, 28],
+                [30.8, 29.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-chaque-ete-nil",
+          "type": "prose",
+          "text": "Chaque été, le Nil **déborde**. En se retirant, il laisse sur les champs une boue noire et fertile, le **limon**. Les paysans sèment alors le blé, l’orge et le lin. Sans la crue, pas de récolte : c’est la famine."
+        },
+        {
+          "id": "piege-sud-haut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le sud est en « haut »",
+          "text": "La **Haute-Égypte** est au **sud**, et la **Basse-Égypte** au **nord**. « Haut » veut dire ici : plus près de la source du fleuve, en altitude. Le Nil descend vers le nord."
+        },
+        {
+          "id": "carte-muette-egypte",
+          "type": "map",
+          "base": "egypte",
+          "alt": "Carte muette de l’Égypte. La ville un est au début du delta, au nord. La ville deux est au milieu de la vallée du Nil. Le site trois est tout au sud.",
+          "legend": false,
+          "places": [
+            {
+              "name": "1",
+              "at": [31.25, 29.85]
+            },
+            {
+              "name": "2",
+              "at": [32.6, 25.7]
+            },
+            {
+              "name": "3",
+              "at": [31.6, 22.34]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-numero-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quel numéro montre Thèbes ?",
+          "competencies": ["c3.his.orient.localiser-egypte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "1",
+              "correct": false
+            },
+            {
+              "id": "choix-2",
+              "text": "2",
+              "correct": true
+            },
+            {
+              "id": "choix-3",
+              "text": "3",
+              "correct": false
+            }
+          ],
+          "explanation": "Thèbes est au milieu de la vallée du Nil : c’est 2. Le 1 est Memphis, près du delta. Le 3 est Abou Simbel, tout au sud."
+        },
+        {
+          "id": "ex-dans-sens-coule-nil",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel sens coule le Nil ?",
+          "competencies": ["c3.his.orient.localiser-egypte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nord-vers-sud",
+              "text": "Du nord vers le sud",
+              "correct": false
+            },
+            {
+              "id": "choix-vers-ouest",
+              "text": "De l’est vers l’ouest",
+              "correct": false
+            },
+            {
+              "id": "choix-sud-vers-nord",
+              "text": "Du sud vers le nord",
+              "correct": true
+            }
+          ],
+          "explanation": "Il descend des hauteurs d’Afrique, au sud, et se jette dans la Méditerranée, au nord. C’est pourquoi la Haute-Égypte est au sud."
+        },
+        {
+          "id": "ex-pourquoi-crue-nil-elle-utile",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la crue du Nil est-elle utile ?",
+          "competencies": ["c3.his.orient.caracteriser-royaume-egypte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-depose-boue-rend",
+              "text": "Elle dépose une boue qui rend la terre fertile.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-chasse-ennemis",
+              "text": "Elle chasse les ennemis.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-remplit-mer-rouge",
+              "text": "Elle remplit la mer Rouge.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le limon nourrit la terre, et l’eau l’humidifie. Le Nil se jette dans la Méditerranée, pas dans la mer Rouge."
+        }
+      ]
+    },
+    {
+      "id": "royaume-unifie-organise",
+      "title": "Un royaume unifié et organisé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-palette-narmer",
+          "type": "image",
+          "asset": "images/l-egypte-des-pharaons/palette-narmer.webp",
+          "alt": "Les deux faces d’une plaque de pierre grise. À gauche, un roi plus grand que tous les autres, coiffé d’une haute couronne en forme de quille, lève une arme au-dessus d’un ennemi à genoux qu’il tient par les cheveux. À droite, le même roi porte une autre couronne et marche devant des porteurs d’enseignes.",
+          "caption": "La palette de Narmer, vers 3000 av. J.-C. Le roi porte la couronne blanche de Haute-Égypte sur une face, la couronne rouge de Basse-Égypte sur l’autre.",
+          "credit": "Musée égyptien, Le Caire. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 902
+        },
+        {
+          "id": "texte-sur-cette-pierre",
+          "type": "prose",
+          "text": "Sur cette pierre, le roi **Narmer** porte les couronnes des deux pays. Il est le roi du Sud **et** du Nord : l’Égypte est **unifiée**. Pour gouverner un royaume si long, le roi a besoin d’aide."
+        },
+        {
+          "id": "frise-trois-mille-ans",
+          "type": "timeline",
+          "title": "Trois mille ans d’Égypte",
+          "from": -3500,
+          "to": 500,
+          "step": 500,
+          "periods": [
+            {
+              "name": "Royaume des pharaons",
+              "from": -3000,
+              "to": -30,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Unification",
+              "year": -3000,
+              "about": true
+            },
+            {
+              "name": "Pyramide de Khéops",
+              "year": -2560,
+              "about": true
+            },
+            {
+              "name": "Début du règne de Ramsès II",
+              "year": -1279
+            },
+            {
+              "name": "L’Égypte devient romaine",
+              "year": -30
+            }
+          ]
+        },
+        {
+          "id": "tableau-societe-egyptienne",
+          "type": "table",
+          "headers": ["Qui ?", "Rôle"],
+          "rows": [
+            ["Le pharaon", "commande à tous"],
+            [
+              "Le vizir (le premier ministre du roi) et les hauts fonctionnaires",
+              "font appliquer ses ordres"
+            ],
+            ["Les prêtres", "servent les dieux dans les temples"],
+            ["Les scribes", "écrivent, comptent les récoltes et les impôts"],
+            ["Les artisans", "construisent et décorent"],
+            [
+              "Les paysans, de loin les plus nombreux",
+              "cultivent et donnent une partie de leur récolte"
+            ]
+          ],
+          "caption": "La société égyptienne"
+        },
+        {
+          "id": "image-scribe",
+          "type": "image",
+          "asset": "images/l-egypte-des-pharaons/scribe.webp",
+          "alt": "Statue peinte d’un homme assis en tailleur, torse nu, qui regarde droit devant lui. Il tient un rouleau ouvert sur ses genoux.",
+          "caption": "Le Scribe accroupi, vers 2500 av. J.-C. Il écrivait sur un rouleau de papyrus.",
+          "credit": "Musée du Louvre, Paris. Photographie : Rama. Wikimedia Commons, CC BY-SA 3.0 fr",
+          "width": 1100,
+          "height": 1100
+        },
+        {
+          "id": "texte-scribes-utilisent-hieroglyphes",
+          "type": "prose",
+          "text": "Les scribes utilisent les **hiéroglyphes**, une écriture faite de petits dessins qui notent des mots ou des sons. Pour écrire vite, ils ont une écriture plus simple."
+        },
+        {
+          "id": "ex-montrent-deux-couronnes-palette-narmer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montrent les deux couronnes de la palette de Narmer ?",
+          "competencies": ["c3.his.orient.caracteriser-royaume-egypte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-palette-narmer"
+          },
+          "choices": [
+            {
+              "id": "choix-il-y-deux-rois",
+              "text": "Il y a deux rois ennemis.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-change-couronne-vieillissant",
+              "text": "Le roi a changé de couronne en vieillissant.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-gouverne-fois-sud",
+              "text": "Le roi gouverne à la fois le Sud et le Nord.",
+              "correct": true
+            }
+          ],
+          "explanation": "La couronne blanche est celle de la Haute-Égypte, la rouge celle de la Basse-Égypte. Le même roi porte les deux : le royaume est unifié."
+        },
+        {
+          "id": "ex-pourquoi-roi-t-il-besoin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le roi a-t-il besoin des scribes ?",
+          "competencies": ["c3.his.orient.caracteriser-royaume-egypte"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-labourer-ses-champs",
+              "text": "Pour labourer ses champs",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-noter-recoltes-impots",
+              "text": "Pour noter les récoltes et les impôts",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-porter-sa-couronne",
+              "text": "Pour porter sa couronne",
+              "correct": false
+            }
+          ],
+          "explanation": "Les scribes comptent et écrivent. Grâce à eux, le roi sait ce que chaque région produit et ce qu’elle doit payer."
+        },
+        {
+          "id": "ex-complete-avec-bons-mots",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons mots.",
+          "competencies": ["c3.his.orient.caracteriser-royaume-egypte"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le {} unifie l’Égypte vers 3000 av. J.-C. L’écriture en dessins s’appelle les {}.",
+          "bank": ["cunéiformes", "hiéroglyphes", "roi", "scribe"],
+          "expected": ["roi", "hiéroglyphes"],
+          "explanation": "C’est un roi, Narmer, qui réunit les deux pays. Les cunéiformes sont l’écriture de Mésopotamie, en forme de coins."
+        }
+      ]
+    },
+    {
+      "id": "pharaon-roi-presque-dieu",
+      "title": "Le pharaon, roi et presque dieu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-pharaon",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Pharaon",
+          "text": "Le **pharaon** est le roi d’Égypte. Pour les Égyptiens, il est le fils des dieux et leur représentant sur la Terre. Son rôle est de maintenir l’ordre du monde."
+        },
+        {
+          "id": "texte-ramses-ii-regne",
+          "type": "prose",
+          "text": "**Ramsès II** règne de 1279 à 1213 av. J.-C. : 66 ans ! Comme les autres pharaons, il a plusieurs pouvoirs."
+        },
+        {
+          "id": "liste-il-gouverne-il",
+          "type": "list",
+          "items": [
+            "Il **gouverne** : il donne des ordres et rend la justice.",
+            "Il **fait la guerre** : à Qadesh, il combat les Hittites, puis signe la paix avec eux.",
+            "Il **construit** : des temples, des statues, une nouvelle capitale.",
+            "Il est le **chef de la religion** : lui seul peut parler aux dieux, et il choisit les prêtres qui le remplacent."
+          ]
+        },
+        {
+          "id": "image-abou-simbel",
+          "type": "image",
+          "asset": "images/l-egypte-des-pharaons/abou-simbel.webp",
+          "alt": "Façade taillée dans une falaise. Quatre statues géantes d’un roi assis encadrent une petite porte. Une des statues est cassée. De petites statues se tiennent entre ses jambes.",
+          "caption": "Le temple d’Abou Simbel, creusé dans la roche sous Ramsès II. Les quatre géants, hauts d’environ 20 mètres, le représentent tous.",
+          "credit": "Photographie : Than217. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-abou-simbel-tres",
+          "type": "prose",
+          "text": "Abou Simbel est très au sud, en **Nubie**, un pays conquis par les pharaons. Ceux qui passent sur le Nil voient ces géants. Le message est clair : ce pays obéit à un roi puissant."
+        },
+        {
+          "id": "piege-pyramides-ne-datent-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les pyramides ne datent pas de Ramsès II",
+          "text": "La grande pyramide a été construite pour le roi **Khéops** vers 2560 av. J.-C. À l’époque de Ramsès II, elle a déjà plus de 1 200 ans. Les pharaons de son temps sont enterrés dans des tombes creusées dans la **vallée des Rois**, près de Thèbes."
+        },
+        {
+          "id": "ex-message-donnent-statues-geantes-abou",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel message donnent les statues géantes d’Abou Simbel ?",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-pharaon"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-abou-simbel"
+          },
+          "choices": [
+            {
+              "id": "choix-pharaon-tres-puissant",
+              "text": "Le pharaon est très puissant.",
+              "correct": true
+            },
+            {
+              "id": "choix-pharaon-mesurait-20-metres",
+              "text": "Le pharaon mesurait 20 mètres.",
+              "correct": false
+            },
+            {
+              "id": "choix-pharaon-aimait-solitude",
+              "text": "Le pharaon aimait la solitude.",
+              "correct": false
+            }
+          ],
+          "explanation": "La taille montre l’importance, pas la taille réelle. Placées au bord du Nil, ces statues impressionnent ceux qui arrivent."
+        },
+        {
+          "id": "ex-lesquels-ces-pouvoirs-appartiennent-pharaon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lesquels de ces pouvoirs appartiennent au pharaon ? Coche les deux bonnes réponses.",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-pharaon"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-etre-elu-par-paysans",
+              "text": "Être élu par les paysans",
+              "correct": false
+            },
+            {
+              "id": "choix-etre-chef-religion",
+              "text": "Être le chef de la religion",
+              "correct": true
+            },
+            {
+              "id": "choix-diriger-armee",
+              "text": "Diriger l’armée",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pharaon dirige l’armée et la religion. Personne ne l’élit : le plus souvent, un fils succède à son père."
+        },
+        {
+          "id": "ex-qadesh-ramses-ii-combat-hittites",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À Qadesh, Ramsès II combat les Hittites. Quel rôle du pharaon voit-on ici ?",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-pharaon"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-juge",
+              "text": "Juge",
+              "correct": false
+            },
+            {
+              "id": "choix-chef-guerre",
+              "text": "Chef de guerre",
+              "correct": true
+            },
+            {
+              "id": "choix-scribe",
+              "text": "Scribe",
+              "correct": false
+            }
+          ],
+          "explanation": "Il mène l’armée au combat. Le pharaon est aussi juge, mais pas pendant une bataille. Écrire est le métier des scribes."
+        }
+      ]
+    },
+    {
+      "id": "temple-maison-dieu",
+      "title": "Le temple, maison du dieu",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-egypte-temple-maison",
+          "type": "prose",
+          "text": "En Égypte, un temple est la **maison d’un dieu**. À **Thèbes**, le grand temple de Karnak est celui d’**Amon**. La statue du dieu vit dans la pièce la plus sombre, au fond. Chaque jour, des prêtres la lavent, l’habillent et lui offrent à manger."
+        },
+        {
+          "id": "texte-temple-aussi-grande",
+          "type": "prose",
+          "text": "Le temple est aussi une grande **entreprise**. Il possède des champs, des troupeaux, des greniers et des ateliers. Des milliers de personnes travaillent pour lui."
+        },
+        {
+          "id": "piege-temple-egyptien-n-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un temple égyptien n’est pas ouvert à tous",
+          "text": "Le peuple n’entre pas dans la salle du dieu : seuls le pharaon et les prêtres y vont. Les jours de **fête**, les prêtres la sortent en procession, cachée dans une barque sacrée."
+        },
+        {
+          "id": "ex-peut-entrer-dans-salle-ou",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui peut entrer dans la salle où se trouve la statue du dieu ?",
+          "competencies": ["c3.his.orient.expliquer-role-temples"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-habitants",
+              "text": "Tous les habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-marchands-etrangers",
+              "text": "Les marchands étrangers",
+              "correct": false
+            },
+            {
+              "id": "choix-pharaon-pretres",
+              "text": "Le pharaon et les prêtres",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette salle est réservée à ceux qui servent le dieu. Les habitants prient à l’extérieur et suivent la procession les jours de fête."
+        },
+        {
+          "id": "ex-pourquoi-offre-t-on-chaque",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi offre-t-on chaque jour de la nourriture à la statue ?",
+          "competencies": ["c3.his.orient.expliquer-role-temples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-egyptiens-pensent-dieu-habite",
+              "text": "Les Égyptiens pensent que le dieu habite dans la statue.",
+              "correct": true
+            },
+            {
+              "id": "choix-statue-sert-grenier",
+              "text": "La statue sert de grenier.",
+              "correct": false
+            },
+            {
+              "id": "choix-pretres-veulent-vendre-ces",
+              "text": "Les prêtres veulent vendre ces plats.",
+              "correct": false
+            }
+          ],
+          "explanation": "On traite la statue comme un roi vivant dans sa maison : on la lave, on l’habille, on la nourrit. Satisfait, le dieu protège l’Égypte."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "ex-tu-pars-thebes-bateau-tu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu pars de Thèbes en bateau et tu te laisses porter par le courant. Où arrives-tu ?",
+          "competencies": ["c3.his.orient.localiser-egypte"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-abou-simbel",
+              "text": "À Abou Simbel",
+              "correct": false
+            },
+            {
+              "id": "choix-memphis-puis-mediterranee",
+              "text": "À Memphis, puis à la Méditerranée",
+              "correct": true
+            },
+            {
+              "id": "choix-mer-rouge",
+              "text": "À la mer Rouge",
+              "correct": false
+            }
+          ],
+          "explanation": "Le courant va vers le nord. Memphis est au nord de Thèbes, et le delta encore plus loin. Abou Simbel est au sud : il faudrait remonter le courant."
+        },
+        {
+          "id": "ex-temple-karnak-possede-champs-boeufs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le temple de Karnak possède des champs, des bœufs et des greniers. Que montre ce fait ?",
+          "competencies": ["c3.his.orient.expliquer-role-temples"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-temple-joue-aussi-role",
+              "text": "Le temple joue aussi un rôle économique.",
+              "correct": true
+            },
+            {
+              "id": "choix-temple-n-aucun-lien",
+              "text": "Le temple n’a aucun lien avec la religion.",
+              "correct": false
+            },
+            {
+              "id": "choix-temple-prison",
+              "text": "Le temple est une prison.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le temple sert un dieu, mais il produit et stocke aussi des richesses. Il fait vivre beaucoup de gens."
+        }
+      ]
+    }
+  ]
+}

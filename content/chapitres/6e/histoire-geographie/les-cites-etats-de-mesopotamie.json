@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 1,
+  "id": "les-cites-etats-de-mesopotamie",
+  "title": "Les cités-États de Mésopotamie",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer la Mésopotamie, ses fleuves et la cité d’Ur",
+            "décrire une cité-État et son temple",
+            "expliquer à quoi sert l’écriture",
+            "décrire les pouvoirs d’un roi à la tête d’un empire"
+          ]
+        },
+        {
+          "id": "texte-proche-orient-villages",
+          "type": "prose",
+          "text": "Au Proche-Orient, des villages de paysans grandissent pendant des milliers d’années. Vers **3000 av. J.-C.**, certains sont devenus de vraies villes, avec des rois, des temples et des gens qui savent écrire. C’est là que commence l’Antiquité."
+        },
+        {
+          "id": "ex-date-plus-ancienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle date est la plus ancienne ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-600-av-j-c",
+              "text": "600 av. J.-C.",
+              "correct": false
+            },
+            {
+              "id": "choix-3000-av-j-c",
+              "text": "3000 av. J.-C.",
+              "correct": true
+            },
+            {
+              "id": "choix-600-apr-j-c",
+              "text": "600 apr. J.-C.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant J.-C., plus le nombre est grand, plus la date est ancienne : 3000 av. J.-C. est bien avant 600 av. J.-C."
+        },
+        {
+          "id": "ex-ou-agriculture-ble-elle-nee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où l’agriculture du blé est-elle née ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-croissant-fertile-proche",
+              "text": "Dans le Croissant fertile, au Proche-Orient",
+              "correct": true
+            },
+            {
+              "id": "choix-france",
+              "text": "En France",
+              "correct": false
+            },
+            {
+              "id": "choix-chine",
+              "text": "En Chine",
+              "correct": false
+            }
+          ],
+          "explanation": "Le blé a été domestiqué dans le Croissant fertile. En Chine, on a domestiqué le riz et le millet."
+        }
+      ]
+    },
+    {
+      "id": "pays-entre-deux-fleuves",
+      "title": "Un pays entre deux fleuves",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-mesopotamie-mot-grec",
+          "type": "prose",
+          "text": "**Mésopotamie** est un mot grec : « le pays **entre les fleuves** ». Ces fleuves sont le **Tigre** et l’**Euphrate**. Le pays se trouve aujourd’hui surtout en Irak. Il pleut peu, alors les habitants creusent des **canaux** pour amener l’eau dans les champs : c’est l’**irrigation**."
+        },
+        {
+          "id": "carte-mesopotamie",
+          "type": "map",
+          "base": "proche-orient",
+          "alt": "Carte du Proche-Orient. Le Croissant fertile est une zone en arc de cercle, de la côte de la Méditerranée jusqu’au golfe Persique. Le Tigre et l’Euphrate coulent vers le golfe. Ur et Uruk sont au sud, Babylone au centre, Ninive au nord.",
+          "caption": "La Mésopotamie et le Croissant fertile dans l’Antiquité",
+          "places": [
+            {
+              "name": "Ur",
+              "at": [46.1, 30.96],
+              "side": "below"
+            },
+            {
+              "name": "Uruk",
+              "at": [45.64, 31.32],
+              "side": "left"
+            },
+            {
+              "name": "Babylone",
+              "at": [44.42, 32.54],
+              "side": "left"
+            },
+            {
+              "name": "Ninive",
+              "at": [43.15, 36.36],
+              "side": "above"
+            },
+            {
+              "name": "Tigre",
+              "at": [45.2, 34.3],
+              "kind": "text"
+            },
+            {
+              "name": "Euphrate",
+              "at": [39.6, 34.5],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Croissant fertile",
+              "tone": 3,
+              "ring": [
+                [34.3, 31.2],
+                [35, 33],
+                [35.8, 35.2],
+                [36.5, 37.2],
+                [40, 37.8],
+                [43, 37.3],
+                [45.5, 35],
+                [47.8, 32.3],
+                [48.5, 30.3],
+                [46.5, 30],
+                [44, 31.3],
+                [42, 33.6],
+                [39.5, 35.2],
+                [37.5, 35.3],
+                [36.6, 33.5],
+                [35.8, 31.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "def-croissant-fertile",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Croissant fertile",
+          "text": "Le **Croissant fertile** est une région en forme de croissant de lune, où la terre est bonne à cultiver. Il va de la côte de la Méditerranée au golfe Persique. La Mésopotamie en est la partie est."
+        },
+        {
+          "id": "carte-fleuves",
+          "type": "map",
+          "base": "proche-orient",
+          "alt": "Carte muette du Proche-Orient. Le trait A est le fleuve le plus à l’est, qui passe par Ninive. Le trait B est le fleuve le plus à l’ouest, qui passe près de Babylone. Les deux se rejoignent près du golfe Persique.",
+          "legend": false,
+          "places": [
+            {
+              "name": "Babylone",
+              "at": [44.42, 32.54],
+              "side": "left"
+            },
+            {
+              "name": "Ninive",
+              "at": [43.15, 36.36],
+              "side": "above"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Fleuve A",
+              "tone": 2,
+              "path": [
+                [43.1, 36.4],
+                [43.4, 35.4],
+                [44.2, 34],
+                [44.5, 33],
+                [45.6, 32.6],
+                [46.7, 31.9],
+                [47.4, 31]
+              ],
+              "mark": "A"
+            },
+            {
+              "name": "Fleuve B",
+              "tone": 4,
+              "path": [
+                [38.2, 36.5],
+                [39.2, 35.8],
+                [40.4, 35],
+                [42, 34.2],
+                [43.4, 33.3],
+                [44.3, 32.3],
+                [45.3, 31.4],
+                [46.4, 30.95],
+                [47.4, 31]
+              ],
+              "mark": "B"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-fleuve-euphrate",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quel fleuve est l’Euphrate ?",
+          "competencies": ["c3.his.orient.localiser-mesopotamie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-celui",
+              "text": "A, celui de l’est",
+              "correct": false
+            },
+            {
+              "id": "choix-b-celui-ouest",
+              "text": "B, celui de l’ouest",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Euphrate est à l’ouest et passe près de Babylone. Le Tigre est à l’est et passe par Ninive. Astuce : dans l’alphabet, E vient avant T, comme sur la carte de gauche à droite."
+        },
+        {
+          "id": "ex-veut-dire-mesopotamie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « Mésopotamie » ?",
+          "competencies": ["c3.his.orient.localiser-mesopotamie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pays-pyramides",
+              "text": "Le pays des pyramides",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-desert",
+              "text": "Le pays du désert",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-entre-fleuves",
+              "text": "Le pays entre les fleuves",
+              "correct": true
+            }
+          ],
+          "explanation": "En grec, « mésos » veut dire « au milieu » et « potamos » veut dire « fleuve ». Les pyramides sont en Égypte."
+        },
+        {
+          "id": "ex-dans-partie-mesopotamie-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle partie de la Mésopotamie se trouve la cité d’Ur ?",
+          "competencies": ["c3.his.orient.localiser-mesopotamie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nord-pres-ninive",
+              "text": "Au nord, près de Ninive",
+              "correct": false
+            },
+            {
+              "id": "choix-sur-cote-mediterranee",
+              "text": "Sur la côte de la Méditerranée",
+              "correct": false
+            },
+            {
+              "id": "choix-sud-pres-golfe-persique",
+              "text": "Au sud, près du golfe Persique",
+              "correct": true
+            }
+          ],
+          "explanation": "Ur est tout au sud, près de l’Euphrate. Dans l’Antiquité, la mer arrivait plus près de la ville. Ninive est au nord, sur le Tigre."
+        }
+      ]
+    },
+    {
+      "id": "ur-cite-etat",
+      "title": "Ur, une cité-État",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-cite-etat",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Cité-État",
+          "text": "Une **cité-État** est une ville qui se gouverne seule, avec les campagnes autour d’elle. Elle a son roi, son dieu protecteur, son armée et ses lois."
+        },
+        {
+          "id": "texte-vers-2500-av",
+          "type": "prose",
+          "text": "Vers 2500 av. J.-C., la Mésopotamie n’est pas un seul pays. **Ur**, **Uruk** et d’autres cités-États sont voisines et souvent rivales. Des murailles les protègent."
+        },
+        {
+          "id": "image-etendard-ur",
+          "type": "image",
+          "asset": "images/les-cites-etats-de-mesopotamie/etendard-ur.webp",
+          "alt": "Panneau en mosaïque bleue, blanche et rouge, partagé en trois bandes. En haut, au centre, un homme plus grand que les autres fait face à des prisonniers. Au milieu, des soldats casqués marchent en rang. En bas, des chars à quatre roues tirés par des animaux renversent des ennemis.",
+          "caption": "L’étendard d’Ur, vers 2500 av. J.-C. : la face de la guerre.",
+          "credit": "British Museum, Londres. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 560
+        },
+        {
+          "id": "astuce-lire-image-antiquite",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Lire une image de l’Antiquité",
+          "text": "Les artistes dessinent souvent le personnage le plus **important** plus **grand** que les autres. Ce n’était pas un géant !"
+        },
+        {
+          "id": "texte-coeur-cite-se",
+          "type": "prose",
+          "text": "Au cœur de la cité se dresse le **temple**, la maison du dieu protecteur. À Ur, c’est **Nanna**, le dieu de la Lune. Le temple est posé sur une tour à étages, la **ziggurat**. Des prêtres y servent le dieu. Le temple possède aussi des champs, des troupeaux et des ateliers : il est riche."
+        },
+        {
+          "id": "image-ziggurat-ur",
+          "type": "image",
+          "asset": "images/les-cites-etats-de-mesopotamie/ziggurat-ur.webp",
+          "alt": "Une énorme construction en briques de couleur sable, à deux étages, avec de très grands escaliers qui montent vers le sommet. Autour, le sol est désert.",
+          "caption": "La ziggurat d’Ur, construite vers 2100 av. J.-C. et en partie reconstruite au XXe siècle.",
+          "credit": "Photographie : Hardnfast. Wikimedia Commons, CC BY 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "piege-ziggurat-n-pas-pyramide",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une ziggurat n’est pas une pyramide",
+          "text": "La **pyramide** d’Égypte est une tombe de roi. La **ziggurat** porte un temple : personne n’y est enterré. Elle a des étages et des escaliers."
+        },
+        {
+          "id": "ex-voit-on-sur-bande-milieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que voit-on sur la bande du milieu de l’étendard d’Ur ?",
+          "competencies": ["c3.his.orient.caracteriser-cite-etat"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-etendard-ur"
+          },
+          "choices": [
+            {
+              "id": "choix-soldats-marchent-rang",
+              "text": "Des soldats qui marchent en rang",
+              "correct": true
+            },
+            {
+              "id": "choix-paysans-sement-ble",
+              "text": "Des paysans qui sèment du blé",
+              "correct": false
+            },
+            {
+              "id": "choix-pretres-prient-dans-temple",
+              "text": "Des prêtres qui prient dans un temple",
+              "correct": false
+            }
+          ],
+          "explanation": "À gauche, des soldats casqués avancent en rang : c’est l’armée de la cité. À droite, ils ont vaincu des ennemis. Les chars de guerre sont sur la bande du bas."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-vers-2500",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que, vers 2500 av. J.-C., Ur est une cité-État ?",
+          "competencies": ["c3.his.orient.caracteriser-cite-etat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-capitale-toute-mesopotamie",
+              "text": "Elle est la capitale de toute la Mésopotamie.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-se-gouverne-seule",
+              "text": "Elle se gouverne seule, avec les campagnes autour d’elle.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-obeit-pharaon-egypte",
+              "text": "Elle obéit au pharaon d’Égypte.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ur a son propre roi, ses lois et son armée, comme Uruk et les autres cités. À cette époque, chacune est indépendante. Plus tard, des rois réuniront plusieurs cités."
+        },
+        {
+          "id": "ex-quoi-servait-ziggurat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servait la ziggurat ?",
+          "competencies": ["c3.his.orient.caracteriser-cite-etat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-enterrer-roi",
+              "text": "À enterrer le roi",
+              "correct": false
+            },
+            {
+              "id": "choix-stocker-eau-fleuve",
+              "text": "À stocker l’eau du fleuve",
+              "correct": false
+            },
+            {
+              "id": "choix-porter-temple-dieu-cite",
+              "text": "À porter le temple du dieu de la cité",
+              "correct": true
+            }
+          ],
+          "explanation": "Le temple était au sommet, près du ciel. Les rois d’Ur étaient enterrés sous terre, dans des tombes. La pyramide, elle, est une tombe de roi en Égypte."
+        }
+      ]
+    },
+    {
+      "id": "ecrire-pour-compter-puis-pour",
+      "title": "Écrire pour compter, puis pour raconter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-premiers-signes-ecriture",
+          "type": "prose",
+          "text": "Les premiers signes d’écriture apparaissent à **Uruk vers 3300 av. J.-C.** Le temple reçoit des moutons, de l’orge, de la bière. Comment se souvenir de tout ? On trace des signes sur de petites **tablettes d’argile**."
+        },
+        {
+          "id": "image-tablette-biere",
+          "type": "image",
+          "asset": "images/les-cites-etats-de-mesopotamie/tablette-biere.webp",
+          "alt": "Une tablette d’argile claire, partagée en cases. Dans les cases, des dessins gravés : des jarres pointues et des ronds qui servent de nombres.",
+          "caption": "Une tablette du sud de la Mésopotamie, vers 3100-3000 av. J.-C. Elle note des quantités de bière données à des travailleurs.",
+          "credit": "British Museum, Londres. Photographie : BabelStone. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 981
+        },
+        {
+          "id": "texte-peu-peu-dessins",
+          "type": "prose",
+          "text": "Peu à peu, les dessins deviennent des signes en forme de **coins** (ou de clous), imprimés avec un roseau taillé. On appelle cette écriture le **cunéiforme**. Elle a des centaines de signes : presque seuls les **scribes**, formés pendant des années, savent la lire."
+        },
+        {
+          "id": "texte-ensuite-ecriture-sert",
+          "type": "prose",
+          "text": "Ensuite, l’écriture sert à bien d’autres choses : fixer des **lois**, envoyer des lettres, prier les dieux, raconter des histoires. *L’Épopée de Gilgamesh*, l’aventure d’un roi d’Uruk, est un des plus anciens récits du monde."
+        },
+        {
+          "id": "ex-quoi-servaient-toutes-premieres-tablettes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servaient les toutes premières tablettes ?",
+          "competencies": ["c3.his.orient.expliquer-role-ecriture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-compter-biens",
+              "text": "À compter des biens",
+              "correct": true
+            },
+            {
+              "id": "choix-ecrire-romans",
+              "text": "À écrire des romans",
+              "correct": false
+            },
+            {
+              "id": "choix-apprendre-alphabet",
+              "text": "À apprendre l’alphabet",
+              "correct": false
+            }
+          ],
+          "explanation": "Elles notaient des quantités d’orge, de bière ou de moutons. Les récits viennent plus tard, et l’alphabet est inventé bien après."
+        },
+        {
+          "id": "ex-mesopotamie-comment-appelle-t-on",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "En Mésopotamie, comment appelle-t-on la personne dont le métier est de lire et d’écrire les tablettes ?",
+          "competencies": ["c3.his.orient.expliquer-role-ecriture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["scribe", "un scribe", "le scribe", "les scribes", "scribes"],
+          "caseSensitive": false,
+          "explanation": "C’est le scribe. Il a appris des centaines de signes pendant des années : très peu de gens savent écrire."
+        },
+        {
+          "id": "ex-veut-dire-cuneiforme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « cunéiforme » ?",
+          "competencies": ["c3.his.orient.expliquer-role-ecriture"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ecrit-avec-encre",
+              "text": "Écrit avec de l’encre",
+              "correct": false
+            },
+            {
+              "id": "choix-venu-egypte",
+              "text": "Venu d’Égypte",
+              "correct": false
+            },
+            {
+              "id": "choix-forme-coin-ou-clou",
+              "text": "En forme de coin ou de clou",
+              "correct": true
+            }
+          ],
+          "explanation": "Le roseau appuyé dans l’argile laisse une marque en forme de coin. On écrit dans l’argile, pas à l’encre. L’écriture d’Égypte s’appelle les hiéroglyphes."
+        }
+      ]
+    },
+    {
+      "id": "roi-tete-empire",
+      "title": "Un roi à la tête d’un empire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-empire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Empire",
+          "text": "Un **empire** est un très grand territoire où un seul chef domine **plusieurs peuples**, souvent après des guerres."
+        },
+        {
+          "id": "texte-ier-millenaire-av",
+          "type": "prose",
+          "text": "Au Ier millénaire av. J.-C., des rois conquièrent tout le Proche-Orient. Le plus célèbre règne à **Babylone** de 605 à 562 av. J.-C. : c’est **Nabuchodonosor II**."
+        },
+        {
+          "id": "carte-empire",
+          "type": "map",
+          "base": "proche-orient",
+          "alt": "Carte du Proche-Orient. L’empire de Nabuchodonosor deux s’étend du golfe Persique à la Méditerranée. Babylone est au centre, Jérusalem à l’ouest.",
+          "caption": "L’empire de Babylone vers 570 av. J.-C.",
+          "places": [
+            {
+              "name": "Babylone",
+              "at": [44.42, 32.54],
+              "side": "below"
+            },
+            {
+              "name": "Jérusalem",
+              "at": [35.2, 31.78],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire de Nabuchodonosor II",
+              "tone": 2,
+              "ring": [
+                [34.2, 30.9],
+                [35, 33.2],
+                [35.7, 35.5],
+                [35.5, 37],
+                [39.5, 37.7],
+                [43.5, 37],
+                [45.5, 35],
+                [47.8, 32],
+                [48.8, 30.2],
+                [46, 29],
+                [41, 31],
+                [37, 30.8],
+                [35.2, 29.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-roi-trois-grands",
+          "type": "prose",
+          "text": "Le roi a trois grands rôles :"
+        },
+        {
+          "id": "liste-conquerant-il-dirige",
+          "type": "list",
+          "items": [
+            "**Conquérant** : il dirige l’armée. Il prend Jérusalem et déporte une partie de ses habitants à Babylone.",
+            "**Bâtisseur** : il reconstruit Babylone, ses murailles, ses temples et la porte d’Ishtar.",
+            "**Serviteur des dieux** : il gouverne au nom de **Marduk**, le grand dieu de Babylone, et prend soin de ses temples."
+          ]
+        },
+        {
+          "id": "image-porte-ishtar",
+          "type": "image",
+          "asset": "images/les-cites-etats-de-mesopotamie/porte-ishtar.webp",
+          "alt": "Une immense porte en briques bleues, avec une arche et des tours. Des rangées de taureaux et de dragons jaunes décorent les murs. Des visiteurs, au pied, paraissent tout petits.",
+          "caption": "La porte d’Ishtar, construite à Babylone sous Nabuchodonosor II, vers 575 av. J.-C. et remontée dans un musée de Berlin.",
+          "credit": "Pergamonmuseum, Berlin. Photographie : Rictor Norton. Wikimedia Commons, CC BY 2.0",
+          "width": 1024,
+          "height": 768
+        },
+        {
+          "id": "ex-pourquoi-roi-fait-il-construire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un roi fait-il construire une porte aussi grande et aussi belle ?",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-roi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-porte-ishtar"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-montrer-sa-puissance",
+              "text": "Pour montrer sa puissance et honorer les dieux",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-y-habiter-avec",
+              "text": "Pour y habiter avec sa famille",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-garder-ses-troupeaux",
+              "text": "Pour garder ses troupeaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Les visiteurs doivent être impressionnés dès l’entrée, et la porte est dédiée à la déesse Ishtar. Le roi vivait dans un palais."
+        },
+        {
+          "id": "ex-complete-portrait-nabuchodonosor-ii",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le portrait de Nabuchodonosor II.",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-roi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Il dirige l’armée : c’est un roi {}. Il fait construire des temples et des murailles : c’est un roi {}.",
+          "bank": ["bâtisseur", "conquérant", "élu", "nomade"],
+          "expected": ["conquérant", "bâtisseur"],
+          "explanation": "Conquérir, c’est prendre des territoires par la guerre. Bâtir, c’est construire. Il n’est pas élu : il reçoit le pouvoir de son père."
+        },
+        {
+          "id": "ex-difference-entre-cite-etat-ur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la différence entre la cité-État d’Ur et l’empire de Babylone ?",
+          "competencies": [
+            "c3.his.orient.decrire-pouvoirs-roi",
+            "c3.his.orient.caracteriser-cite-etat"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire-plus-petit-cite",
+              "text": "L’empire est plus petit qu’une cité-État.",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-reunit-beaucoup-villes",
+              "text": "L’empire réunit beaucoup de villes et de peuples.",
+              "correct": true
+            },
+            {
+              "id": "choix-empire-n-pas-roi",
+              "text": "L’empire n’a pas de roi.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une cité-État, c’est une ville et ses campagnes. Un empire domine de nombreuses villes et plusieurs peuples. Les deux ont un roi."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "ex-complete-avec-bons-noms-lieux",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons noms de lieux.",
+          "competencies": ["c3.his.orient.localiser-mesopotamie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Deux fleuves traversent la Mésopotamie : {} passe près d’Ur, au sud, et {} passe à Ninive, au nord.",
+          "bank": ["le Danube", "l’Euphrate", "le Nil", "le Tigre"],
+          "expected": ["l’Euphrate", "le Tigre"],
+          "explanation": "Ur est proche de l’Euphrate et Ninive sur le Tigre. Le Nil coule en Égypte et le Danube en Europe."
+        },
+        {
+          "id": "ex-tablette-trouvee-dans-temple-dit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une tablette trouvée dans un temple dit : « 30 moutons reçus, 12 donnés aux tisserandes ». Qu’apprend-elle à un historien ?",
+          "competencies": ["c3.his.orient.expliquer-role-ecriture"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dieu-cree-monde",
+              "text": "Quel dieu a créé le monde",
+              "correct": false
+            },
+            {
+              "id": "choix-comment-temple-gerait-ses",
+              "text": "Comment le temple gérait ses biens",
+              "correct": true
+            },
+            {
+              "id": "choix-nom-roi-egypte",
+              "text": "Le nom du roi d’Égypte",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un compte, tenu par un scribe. Ces tablettes nous renseignent sur le travail et la nourriture des habitants."
+        },
+        {
+          "id": "ex-nabuchodonosor-ii-prend-jerusalem-587",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Nabuchodonosor II prend Jérusalem en 587 av. J.-C. Quel rôle du roi cela montre-t-il ?",
+          "competencies": ["c3.his.orient.decrire-pouvoirs-roi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-role-chef-guerre",
+              "text": "Son rôle de chef de guerre",
+              "correct": true
+            },
+            {
+              "id": "choix-son-role-batisseur",
+              "text": "Son rôle de bâtisseur",
+              "correct": false
+            },
+            {
+              "id": "choix-son-role-scribe",
+              "text": "Son rôle de scribe",
+              "correct": false
+            }
+          ],
+          "explanation": "Il prend une ville avec son armée : c’est le roi conquérant. Il est aussi bâtisseur, mais à Babylone."
+        }
+      ]
+    }
+  ]
+}

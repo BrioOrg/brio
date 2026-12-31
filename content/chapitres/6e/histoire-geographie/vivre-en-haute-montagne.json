@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "id": "vivre-en-haute-montagne",
+  "title": "Vivre en haute montagne",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 23,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "analyser le paysage d’une montagne habitée",
+            "expliquer comment les habitants s’adaptent à la pente, au froid et à l’altitude",
+            "comprendre ce que change le dérèglement climatique"
+          ]
+        },
+        {
+          "id": "texte-partons-nepal-dans",
+          "type": "prose",
+          "text": "Partons au **Népal**, dans l’**Himalaya**, la plus haute chaine de montagnes du monde. Là-bas, des villages se trouvent plus haut que la plupart des sommets des Alpes."
+        },
+        {
+          "id": "ex-ou-se-trouve-himalaya",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouve l’Himalaya ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie-nord-inde",
+              "text": "En Asie, au nord de l’Inde",
+              "correct": true
+            },
+            {
+              "id": "choix-amerique-sud",
+              "text": "En Amérique du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-europe",
+              "text": "En Europe",
+              "correct": false
+            }
+          ],
+          "explanation": "En Amérique du Sud, ce sont les Andes. En Europe, les Alpes."
+        },
+        {
+          "id": "ex-adaptation-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une adaptation, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-contrainte-tres-forte",
+              "text": "une contrainte très forte",
+              "correct": false
+            },
+            {
+              "id": "choix-changement-pour-mieux-vivre",
+              "text": "un changement pour mieux vivre avec une contrainte",
+              "correct": true
+            },
+            {
+              "id": "choix-depart-vers-autre-pays",
+              "text": "un départ vers un autre pays",
+              "correct": false
+            }
+          ],
+          "explanation": "S’adapter, c’est par exemple construire, cultiver ou se déplacer autrement."
+        }
+      ]
+    },
+    {
+      "id": "contraintes-haute-montagne",
+      "title": "Les contraintes de la haute montagne",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "liste-pente-eau-terre",
+          "type": "list",
+          "items": [
+            "La **pente** : l’eau et la terre descendent, les routes sont rares, les éboulements et les avalanches menacent.",
+            "Le **froid** : on perd environ 6 °C chaque fois que l’on monte de 1 000 mètres.",
+            "L’**altitude** : plus on monte, moins il y a d’oxygène dans chaque respiration. On se fatigue vite."
+          ]
+        },
+        {
+          "id": "graphique-temperature-baisse-avec",
+          "type": "chart",
+          "kind": "bar",
+          "title": "La température baisse avec l’altitude (exemple)",
+          "xLabel": "Altitude",
+          "yLabel": "Température (°C)",
+          "yMax": 25,
+          "yStep": 5,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Température (°C)",
+              "data": [
+                {
+                  "label": "500 m",
+                  "value": 20
+                },
+                {
+                  "label": "1 500 m",
+                  "value": 14
+                },
+                {
+                  "label": "2 500 m",
+                  "value": 8
+                },
+                {
+                  "label": "3 500 m",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. À 500 mètres 20 degrés, à 1 500 mètres 14 degrés, à 2 500 mètres 8 degrés, à 3 500 mètres 2 degrés.",
+          "caption": "Un même jour, sur une même montagne : on perd 6 °C tous les 1 000 mètres."
+        },
+        {
+          "id": "carte-villages",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. L’Himalaya est au nord de l’Inde. Namche Bazaar est au Népal, Pisac dans les Andes au Pérou, Val Thorens dans les Alpes en France.",
+          "caption": "Les trois villages de ce chapitre et leur montagne",
+          "places": [
+            {
+              "name": "Namche Bazaar",
+              "at": [86.7, 27.8],
+              "side": "below"
+            },
+            {
+              "name": "Pisac",
+              "at": [-71.8, -13.4],
+              "side": "left"
+            },
+            {
+              "name": "Val Thorens",
+              "at": [6.6, 45.3],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Himalaya",
+              "tone": 2,
+              "ring": [
+                [71, 36],
+                [78, 36],
+                [90, 31],
+                [98, 29],
+                [96, 26.5],
+                [88, 26.8],
+                [80, 29],
+                [74, 32.5]
+              ]
+            },
+            {
+              "name": "Andes",
+              "tone": 3,
+              "ring": [
+                [-77, 7.5],
+                [-73, 10],
+                [-76, 0],
+                [-68, -14],
+                [-64, -22],
+                [-68, -33],
+                [-70, -46],
+                [-70.7, -46],
+                [-71.4, -46],
+                [-72.1, -46],
+                [-72.8, -46],
+                [-74, -46],
+                [-72, -33],
+                [-71, -20],
+                [-78, -9],
+                [-81, -3]
+              ]
+            },
+            {
+              "name": "Alpes",
+              "tone": 4,
+              "ring": [
+                [5.5, 44],
+                [6.5, 46.8],
+                [12, 48],
+                [16, 47.5],
+                [13, 46],
+                [8, 45],
+                [7, 43.8]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piege-plus-pres-soleil-ne",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Plus près du Soleil ne veut pas dire plus chaud",
+          "text": "La montagne nous rapproche de quelques kilomètres d’un Soleil situé à 150 millions de kilomètres : cela ne compte pas. L’air, plus léger en altitude, garde moins bien la chaleur."
+        },
+        {
+          "id": "ex-pied-montagne-il-fait-18",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au pied d’une montagne, il fait 18 °C. Quelle température fait-il environ 1 000 mètres plus haut ?",
+          "competencies": ["c3.gph.contraintes.expliquer-adaptations-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-24-c",
+              "text": "24 °C",
+              "correct": false
+            },
+            {
+              "id": "choix-18-c",
+              "text": "18 °C",
+              "correct": false
+            },
+            {
+              "id": "choix-12-c",
+              "text": "12 °C",
+              "correct": true
+            }
+          ],
+          "explanation": "On perd environ 6 °C pour 1 000 mètres : 18 − 6 = 12. Beaucoup de plantes de la vallée ne poussent donc plus en haut."
+        },
+        {
+          "id": "ex-pourquoi-visiteur-il-vite-essouffle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un visiteur est-il vite essoufflé à 3 500 mètres ?",
+          "competencies": ["c3.gph.contraintes.expliquer-adaptations-montagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-fait-trop-chaud",
+              "text": "Il fait trop chaud.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-moins-oxygene",
+              "text": "Il y a moins d’oxygène dans l’air qu’il respire.",
+              "correct": true
+            },
+            {
+              "id": "choix-terre-tourne-plus-vite",
+              "text": "La Terre tourne plus vite.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut plusieurs jours pour s’habituer. Les habitants nés en altitude y sont mieux préparés."
+        }
+      ]
+    },
+    {
+      "id": "lire-paysage-namche-bazaar",
+      "title": "Lire le paysage de Namche Bazaar",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-namche",
+          "type": "image",
+          "asset": "images/vivre-en-haute-montagne/namche.webp",
+          "alt": "Vue de haut d’un village sous la neige, en forme de demi-cercle, dans un creux de montagne. Les maisons sont rangées sur des terrasses, comme les gradins d’un théâtre. Autour, des pentes raides, en partie couvertes de forêt. Derrière, une très haute montagne enneigée.",
+          "caption": "Namche Bazaar, au Népal, à 3 440 mètres d’altitude, à la fin du mois de mars.",
+          "credit": "Photographie : Gurkhanabin. Wikimedia Commons, CC BY 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-regarde-image-dans",
+          "type": "prose",
+          "text": "Regarde l’image dans l’ordre. Le village est installé dans un **creux** à l’abri du vent. Les maisons suivent des **terrasses**, des marches taillées dans la pente. Il n’y a **aucune route** : on arrive à pied ou en hélicoptère, et les yaks portent les charges."
+        },
+        {
+          "id": "def-terrasse",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Terrasse",
+          "text": "Une **terrasse** est une marche plate construite sur une pente et retenue par un mur. Elle garde la terre et l’eau, et permet de cultiver ou de bâtir."
+        },
+        {
+          "id": "def-etagement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "L’étagement",
+          "text": "Dans une montagne, les activités sont **étagées**, comme les étages d’un immeuble : les cultures en bas, la forêt plus haut, puis les prairies pour les animaux, et enfin les rochers et la glace."
+        },
+        {
+          "id": "tableau-exemple-etagement-altitudes",
+          "type": "table",
+          "headers": ["Altitude", "Ce que l’on y trouve, dans cette région du Népal"],
+          "rows": [
+            ["moins de 3 000 m", "du riz, du maïs, des villages nombreux"],
+            ["de 3 000 à 4 000 m", "des pommes de terre, de l’orge, la forêt"],
+            ["de 4 000 à 5 000 m", "des prairies d’été pour les yaks"],
+            ["plus de 5 000 m", "des rochers, des glaciers"]
+          ],
+          "caption": "Un exemple d’étagement (altitudes approximatives)"
+        },
+        {
+          "id": "ex-comment-maisons-namche-bazaar-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment les maisons de Namche Bazaar sont-elles placées ?",
+          "competencies": ["c3.gph.contraintes.analyser-paysage-montagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-namche"
+          },
+          "choices": [
+            {
+              "id": "choix-ligne-bord-route",
+              "text": "En ligne, au bord d’une route",
+              "correct": false
+            },
+            {
+              "id": "choix-sommet-pic",
+              "text": "Au sommet d’un pic",
+              "correct": false
+            },
+            {
+              "id": "choix-arc-sur-terrasses",
+              "text": "En arc, sur des terrasses",
+              "correct": true
+            }
+          ],
+          "explanation": "Elles suivent la forme du creux, comme les gradins d’un théâtre. Aucune route n’arrive au village, et il est dominé par des montagnes bien plus hautes."
+        },
+        {
+          "id": "ex-element-photographie-montre-contrainte-pente",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel élément de la photographie montre la contrainte de la pente ?",
+          "competencies": ["c3.gph.contraintes.analyser-paysage-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-namche"
+          },
+          "choices": [
+            {
+              "id": "choix-terrasses-gradins",
+              "text": "Les terrasses en gradins",
+              "correct": true
+            },
+            {
+              "id": "choix-neige-sur-toits",
+              "text": "La neige sur les toits",
+              "correct": false
+            },
+            {
+              "id": "choix-arbres",
+              "text": "Les arbres",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans murs, la terre et les maisons glisseraient. La neige montre le froid, une autre contrainte."
+        },
+        {
+          "id": "ex-pourquoi-ne-voit-on-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ne voit-on pas de champs de riz autour de Namche Bazaar ?",
+          "competencies": ["c3.gph.contraintes.analyser-paysage-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-personne",
+              "text": "Il n’y a personne pour les cultiver.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-fait-trop-froid",
+              "text": "Il fait trop froid à cette altitude.",
+              "correct": true
+            },
+            {
+              "id": "choix-riz-interdit-nepal",
+              "text": "Le riz est interdit au Népal.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le riz demande de la chaleur et beaucoup d’eau : il pousse plus bas. À 3 440 mètres, on cultive surtout des pommes de terre et de l’orge."
+        }
+      ]
+    },
+    {
+      "id": "s-adapter-ici-ailleurs",
+      "title": "S’adapter, ici et ailleurs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-namche-bazaar-peuple",
+          "type": "prose",
+          "text": "À Namche Bazaar, le peuple **sherpa** vivait de l’élevage et du commerce avec le Tibet. Aujourd’hui, le **tourisme** a tout changé : c’est l’étape des marcheurs qui vont vers l’**Everest**. On y trouve des hôtels, des cafés et Internet. Certains habitants guident les alpinistes."
+        },
+        {
+          "id": "image-pisac",
+          "type": "image",
+          "asset": "images/vivre-en-haute-montagne/pisac.webp",
+          "alt": "Une pente de montagne découpée en dizaines de longues terrasses vertes et courbes, retenues par des murets de pierre. Autour, de hautes montagnes.",
+          "caption": "Les terrasses de Pisac, dans les Andes, au Pérou. Elles ont été construites par les Incas, il y a plus de 500 ans.",
+          "credit": "Photographie : Alexson Scheppa Peisino. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "image-val-thorens",
+          "type": "image",
+          "asset": "images/vivre-en-haute-montagne/val-thorens.webp",
+          "alt": "Une station de ski dans la neige. Au premier plan, des skieurs descendent une piste. Au milieu, de grands immeubles et une route dégagée. Au fond, des sommets blancs. Aucun arbre.",
+          "caption": "Val Thorens, dans les Alpes françaises, à 2 300 mètres : une station construite pour le ski à partir des années 1970.",
+          "credit": "Photographie : Dimitri Neyt. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 851
+        },
+        {
+          "id": "tableau-trois-facons-habiter",
+          "type": "table",
+          "headers": ["Lieu", "Adaptation principale", "De quoi vit-on ?"],
+          "rows": [
+            [
+              "Namche Bazaar (Népal)",
+              "terrasses, yaks, transport à pied et par hélicoptère",
+              "élevage, tourisme"
+            ],
+            ["Pisac (Pérou)", "terrasses irriguées", "agriculture, tourisme"],
+            [
+              "Val Thorens (France)",
+              "routes déneigées, remontées mécaniques, paravalanches",
+              "ski et tourisme"
+            ]
+          ],
+          "caption": "Trois façons d’habiter la montagne"
+        },
+        {
+          "id": "texte-dereglement-climatique-change",
+          "type": "prose",
+          "text": "Le **dérèglement climatique** change la montagne très vite. Les **glaciers** fondent. Des lacs se forment devant eux, retenus par des tas de cailloux. Ils peuvent se vider d’un coup dans la vallée. Dans les Alpes, la neige manque plus souvent en dessous de 2 000 mètres."
+        },
+        {
+          "id": "liste-nepal-on-surveille",
+          "type": "list",
+          "items": [
+            "Au Népal, on surveille les lacs, et on fait baisser le niveau de certains, par un canal.",
+            "Dans les Alpes, des stations proposent des activités d’été ou ferment des remontées.",
+            "La neige artificielle aide pour quelques années, mais elle demande de l’eau, de l’énergie et du froid."
+          ]
+        },
+        {
+          "id": "piege-meme-contrainte-moyens-differents",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La même contrainte, des moyens différents",
+          "text": "La France peut construire des routes et des tunnels en altitude. Au Népal, un pays pauvre, beaucoup de villages n’ont toujours pas de route. La nature n’explique pas tout : les **moyens** comptent aussi."
+        },
+        {
+          "id": "ex-quoi-servent-terrasses-pisac",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent les terrasses de Pisac ?",
+          "competencies": ["c3.gph.contraintes.expliquer-adaptations-montagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-pisac"
+          },
+          "choices": [
+            {
+              "id": "choix-cultiver-pente-retenant-terre",
+              "text": "À cultiver une pente en retenant la terre et l’eau",
+              "correct": true
+            },
+            {
+              "id": "choix-faire-ski",
+              "text": "À faire du ski",
+              "correct": false
+            },
+            {
+              "id": "choix-se-proteger-avalanches",
+              "text": "À se protéger des avalanches",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque mur retient une bande de terre plate. L’eau descend doucement d’une terrasse à l’autre au lieu d’emporter le sol."
+        },
+        {
+          "id": "ex-station-ski-1-200-metres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une station de ski à 1 200 mètres développe la randonnée d’été. Pourquoi ?",
+          "competencies": ["c3.gph.contraintes.expliquer-adaptations-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-touristes-n-aiment-plus",
+              "text": "Les touristes n’aiment plus la neige.",
+              "correct": false
+            },
+            {
+              "id": "choix-montagne-devient-plus-haute",
+              "text": "La montagne devient plus haute.",
+              "correct": false
+            },
+            {
+              "id": "choix-neige-y-moins-moins",
+              "text": "La neige y est de moins en moins sure.",
+              "correct": true
+            }
+          ],
+          "explanation": "Avec le réchauffement, la neige tombe et tient moins à basse altitude. Changer d’activité est une adaptation."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-remets-etages-dans-ordre-bas",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Remets les étages dans l’ordre, de bas en haut.",
+          "competencies": ["c3.gph.contraintes.analyser-paysage-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les {}, puis la {}, puis les {}, puis les {}.",
+          "bank": ["cultures", "forêt", "glaciers", "ports", "prairies"],
+          "expected": ["cultures", "forêt", "prairies", "glaciers"],
+          "explanation": "Plus on monte, plus il fait froid : les cultures s’arrêtent d’abord, puis les arbres, puis l’herbe. En haut, il ne reste que les rochers et la glace."
+        },
+        {
+          "id": "ex-sur-photographie-val-thorens-quels",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de Val Thorens, quels éléments montrent que l’on vit du ski ?",
+          "competencies": ["c3.gph.contraintes.analyser-paysage-montagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-val-thorens"
+          },
+          "choices": [
+            {
+              "id": "choix-skieurs-sur-piste-grands",
+              "text": "Les skieurs sur la piste et les grands immeubles",
+              "correct": true
+            },
+            {
+              "id": "choix-champs-pommes-terre",
+              "text": "Les champs de pommes de terre",
+              "correct": false
+            },
+            {
+              "id": "choix-yaks",
+              "text": "Les yaks",
+              "correct": false
+            }
+          ],
+          "explanation": "La station a été bâtie pour le ski. Les yaks et les pommes de terre se trouvent au Népal."
+        },
+        {
+          "id": "ex-pourquoi-compare-t-on-namche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi compare-t-on Namche Bazaar et Val Thorens ?",
+          "competencies": [
+            "c3.gph.contraintes.expliquer-adaptations-montagne",
+            "c3.gph.contraintes.analyser-paysage-montagne"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-villages-sont-dans",
+              "text": "Les deux villages sont dans le même pays.",
+              "correct": false
+            },
+            {
+              "id": "choix-contrainte-meme-mais-moyens",
+              "text": "La contrainte est la même, mais les moyens pour s’adapter sont différents.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-vit-exactement",
+              "text": "On y vit exactement de la même façon.",
+              "correct": false
+            }
+          ],
+          "explanation": "Pente, froid et altitude existent dans les deux lieux. La France a construit une route et des remontées ; à Namche Bazaar, on arrive à pied ou en hélicoptère."
+        },
+        {
+          "id": "ex-glacier-fond-lac-grandit-dessus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un glacier fond et un lac grandit au-dessus d’un village. Que peut faire le village pour s’adapter ?",
+          "competencies": ["c3.gph.contraintes.expliquer-adaptations-montagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-construire-nouvelles-maisons-bord",
+              "text": "Construire de nouvelles maisons au bord du lac",
+              "correct": false
+            },
+            {
+              "id": "choix-attendre-lac-gele",
+              "text": "Attendre que le lac gèle",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-baisser-niveau-lac",
+              "text": "Faire baisser le niveau du lac et installer une alerte",
+              "correct": true
+            }
+          ],
+          "explanation": "Baisser le niveau du lac réduit le danger, et l’alerte donne le temps de fuir. Bâtir plus près augmenterait le danger."
+        }
+      ]
+    }
+  ]
+}

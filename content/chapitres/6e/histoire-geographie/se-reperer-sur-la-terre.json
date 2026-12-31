@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "id": "se-reperer-sur-la-terre",
+  "title": "Se repérer sur la Terre",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 26,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi toute carte du monde déforme la Terre",
+            "situer l’équateur, les tropiques, les cercles polaires et le méridien de Greenwich",
+            "situer les continents, les océans et la France"
+          ]
+        },
+        {
+          "id": "texte-terre-presque-boule",
+          "type": "prose",
+          "text": "La Terre est presque une **boule**. Une carte est une **feuille plate**. Comment passer de l’une à l’autre ? C’est un vieux problème, et il n’a pas de solution parfaite."
+        },
+        {
+          "id": "image-terre-apollo-17",
+          "type": "image",
+          "asset": "images/se-reperer-sur-la-terre/terre-apollo-17.webp",
+          "alt": "La Terre entière, ronde, sur fond noir. On voit l’Afrique et l’Arabie, brunes, entourées d’océans bleus. En bas, l’Antarctique est blanc. Des nuages blancs tournent un peu partout.",
+          "caption": "La Terre photographiée par l’équipage d’Apollo 17 le 7 décembre 1972.",
+          "credit": "NASA, équipage d’Apollo 17. Wikimedia Commons, domaine public",
+          "width": 1100,
+          "height": 1100
+        },
+        {
+          "id": "ex-representation-terre-meme-forme-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle représentation de la Terre a la même forme qu’elle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-planisphere",
+              "text": "Un planisphère",
+              "correct": false
+            },
+            {
+              "id": "choix-globe",
+              "text": "Un globe",
+              "correct": true
+            },
+            {
+              "id": "choix-plan-ville",
+              "text": "Un plan de ville",
+              "correct": false
+            }
+          ],
+          "explanation": "Le globe est rond, comme la Terre. Le planisphère est une carte plate du monde entier."
+        },
+        {
+          "id": "ex-sur-photographie-apollo-17-continent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie d’Apollo 17, quel continent voit-on le mieux ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-terre-apollo-17"
+          },
+          "choices": [
+            {
+              "id": "choix-amerique-nord",
+              "text": "L’Amérique du Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Afrique occupe le haut et le centre de l’image. L’Antarctique, tout blanc, est en bas. L’Amérique est de l’autre côté de la Terre."
+        }
+      ]
+    },
+    {
+      "id": "aplatir-terre-c-deformer",
+      "title": "Aplatir la Terre, c’est la déformer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-essaie-aplatir-peau",
+          "type": "prose",
+          "text": "Essaie d’aplatir la peau d’une orange : elle se déchire. Pour la Terre, c’est pareil. Il faut étirer certaines parties, et donc les **déformer**."
+        },
+        {
+          "id": "def-projection",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Projection",
+          "text": "Une **projection** est la méthode choisie pour passer de la Terre ronde à une carte plate. Aucune n’est parfaite : chacune garde certaines choses justes et en déforme d’autres."
+        },
+        {
+          "id": "tableau-quatre-projections",
+          "type": "table",
+          "headers": ["Projection", "Ce qu’elle garde", "Ce qu’elle déforme"],
+          "rows": [
+            [
+              "**Mercator** (1569)",
+              "les formes et les directions : utile aux marins",
+              "les tailles : les régions proches des pôles deviennent énormes"
+            ],
+            ["**Peters** (1973)", "les tailles", "les formes : l’Afrique parait étirée"],
+            [
+              "**Lambert**, pour une région comme la France",
+              "les formes, avec peu de déformation",
+              "le reste du monde, si on l’utilise trop loin"
+            ],
+            [
+              "**Equal Earth** (2018)",
+              "les tailles, avec des formes agréables",
+              "les formes, vers les bords"
+            ]
+          ],
+          "caption": "Quatre projections"
+        },
+        {
+          "id": "exemple-groenland-afrique",
+          "type": "callout",
+          "variant": "example",
+          "title": "Le Groenland et l’Afrique",
+          "text": "Sur une carte de Mercator, le Groenland parait aussi grand que l’Afrique. En réalité, l’Afrique est environ **14 fois** plus grande."
+        },
+        {
+          "id": "astuce-essaie-toi-meme",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Essaie toi-même",
+          "text": "Dans Explorer, ouvre l’outil **Planisphère** : tu peux changer de projection et voir le Groenland grandir ou rétrécir."
+        },
+        {
+          "id": "piege-carte-n-pas-fausse",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une carte n’est pas « fausse », elle est choisie",
+          "text": "La question n’est pas « quelle carte est vraie ? ». C’est : « que garde-t-elle juste, et cela sert-il à ce que je veux faire ? »"
+        },
+        {
+          "id": "ex-pourquoi-toute-carte-monde-deforme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi toute carte du monde déforme-t-elle la Terre ?",
+          "competencies": ["c3.gph.reperes.expliquer-projections"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-ne-peut-pas",
+              "text": "On ne peut pas aplatir une boule sans l’étirer.",
+              "correct": true
+            },
+            {
+              "id": "choix-geographes-mesurent-mal-pays",
+              "text": "Les géographes mesurent mal les pays.",
+              "correct": false
+            },
+            {
+              "id": "choix-terre-change-forme-tous",
+              "text": "La Terre change de forme tous les ans.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les mesures par satellite sont très précises. Le problème vient du passage d’une surface courbe à une surface plate."
+        },
+        {
+          "id": "ex-tu-veux-comparer-taille-deux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu veux comparer la taille de deux pays. Quelle projection évites-tu ?",
+          "competencies": ["c3.gph.reperes.expliquer-projections"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mercator",
+              "text": "Mercator",
+              "correct": true
+            },
+            {
+              "id": "choix-peters",
+              "text": "Peters",
+              "correct": false
+            },
+            {
+              "id": "choix-equal-earth",
+              "text": "Equal Earth",
+              "correct": false
+            }
+          ],
+          "explanation": "Mercator agrandit ce qui est loin de l’équateur : la comparaison serait faussée. Peters et Equal Earth gardent les tailles."
+        },
+        {
+          "id": "ex-marin-veut-garder-bonnes-directions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un marin veut garder les bonnes directions. Quelle projection est faite pour lui ?",
+          "competencies": ["c3.gph.reperes.expliquer-projections"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peters",
+              "text": "Peters",
+              "correct": false
+            },
+            {
+              "id": "choix-equal-earth",
+              "text": "Equal Earth",
+              "correct": false
+            },
+            {
+              "id": "choix-mercator",
+              "text": "Mercator",
+              "correct": true
+            }
+          ],
+          "explanation": "Mercator respecte les angles : un cap se trace comme une ligne droite. C’est pour cela qu’on l’a inventée en 1569."
+        }
+      ]
+    },
+    {
+      "id": "lignes-pour-se-reperer",
+      "title": "Des lignes pour se repérer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-pour-se-reperer",
+          "type": "prose",
+          "text": "Pour se repérer, on a imaginé des lignes sur la Terre. Elles n’existent pas dans la nature. Les **parallèles** font le tour de la Terre, d’est en ouest. Les **méridiens** vont d’un pôle à l’autre."
+        },
+        {
+          "id": "carte-paralleles",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère avec ses principaux parallèles. Du nord au sud : le cercle polaire arctique, le tropique du Cancer, l’équateur, le tropique du Capricorne et le cercle polaire antarctique. La France métropolitaine est entre le tropique du Cancer et le cercle polaire arctique.",
+          "caption": "Les principaux parallèles et le méridien de Greenwich",
+          "parallels": true,
+          "places": [
+            {
+              "name": "France",
+              "at": [2.5, 46.5],
+              "side": "right"
+            },
+            {
+              "name": "Équateur",
+              "at": [-28, 4.5],
+              "kind": "text"
+            },
+            {
+              "name": "Tropique du Cancer",
+              "at": [-48, 28],
+              "kind": "text"
+            },
+            {
+              "name": "Tropique du Capricorne",
+              "at": [75, -19],
+              "kind": "text"
+            },
+            {
+              "name": "Cercle polaire arctique",
+              "at": [62, 61],
+              "kind": "text"
+            },
+            {
+              "name": "Cercle polaire antarctique",
+              "at": [55, -62],
+              "kind": "text"
+            },
+            {
+              "name": "Greenwich",
+              "at": [28, -42],
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "liste-equateur-0-partage",
+          "type": "list",
+          "items": [
+            "L’**équateur** (0°) partage la Terre en deux moitiés : l’hémisphère **nord** et l’hémisphère **sud**.",
+            "Le **tropique du Cancer** (environ 23° nord) et le **tropique du Capricorne** (environ 23° sud) entourent la zone chaude.",
+            "Les **cercles polaires** (environ 66° nord et sud) entourent les zones froides.",
+            "Le **méridien de Greenwich** (0°) passe à **Londres**. Il sépare l’est de l’ouest."
+          ]
+        },
+        {
+          "id": "astuce-cancer-ou-capricorne",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Cancer ou Capricorne ?",
+          "text": "Le tropique du Cancer est au nord, comme la France. Dans l’ordre alphabétique, **Can**cer vient avant **Cap**ricorne ; sur la carte aussi, de haut en bas."
+        },
+        {
+          "id": "piege-il-ne-fait-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Il ne fait pas 40 °C partout sur l’équateur",
+          "text": "La chaleur dépend aussi de l’altitude. Au Kenya, sur l’équateur, le mont Kenya porte encore de petits glaciers."
+        },
+        {
+          "id": "carte-muette-paralleles",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet avec cinq parallèles, dont quatre ont une lettre. A est la plus au nord, juste au-dessus de l’Islande. Chaque lettre est écrite sous sa ligne. B traverse le Sahara. C traverse le centre de l’Afrique et l’Amazonie. D traverse l’Australie.",
+          "parallels": true,
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [-32, 61],
+              "kind": "text"
+            },
+            {
+              "name": "B",
+              "at": [-38, 18],
+              "kind": "text"
+            },
+            {
+              "name": "C",
+              "at": [-28, -5.5],
+              "kind": "text"
+            },
+            {
+              "name": "D",
+              "at": [-28, -29],
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-ligne-equateur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle ligne est l’équateur ?",
+          "competencies": ["c3.gph.reperes.situer-paralleles-meridiens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": true
+            },
+            {
+              "id": "choix-x-2",
+              "text": "D",
+              "correct": false
+            }
+          ],
+          "explanation": "L’équateur traverse le centre de l’Afrique et l’Amazonie : c’est C. B est le tropique du Cancer, D celui du Capricorne, A le cercle polaire arctique."
+        },
+        {
+          "id": "ex-ligne-separe-ouest",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ligne sépare l’est et l’ouest ?",
+          "competencies": ["c3.gph.reperes.situer-paralleles-meridiens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-equateur",
+              "text": "L’équateur",
+              "correct": false
+            },
+            {
+              "id": "choix-meridien-greenwich",
+              "text": "Le méridien de Greenwich",
+              "correct": true
+            },
+            {
+              "id": "choix-tropique-cancer",
+              "text": "Le tropique du Cancer",
+              "correct": false
+            }
+          ],
+          "explanation": "On a choisi le méridien de Greenwich (0°). L’équateur et le tropique du Cancer sont des parallèles : ils vont d’est en ouest."
+        },
+        {
+          "id": "ex-france-metropolitaine-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La France métropolitaine est entre…",
+          "competencies": ["c3.gph.reperes.situer-paralleles-meridiens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-equateur-tropique-cancer",
+              "text": "l’équateur et le tropique du Cancer",
+              "correct": false
+            },
+            {
+              "id": "choix-tropique-cancer-cercle-polaire",
+              "text": "le tropique du Cancer et le cercle polaire arctique",
+              "correct": true
+            },
+            {
+              "id": "choix-tropique-capricorne-cercle-polaire",
+              "text": "le tropique du Capricorne et le cercle polaire antarctique",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle est vers 46° nord, entre 23° et 66°. C’est la zone tempérée de l’hémisphère nord."
+        }
+      ]
+    },
+    {
+      "id": "continents-oceans",
+      "title": "Continents et océans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-continents",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Les noms des continents et des océans sont écrits à leur place.",
+          "caption": "Les continents et les océans",
+          "places": [
+            {
+              "name": "Amérique du Nord",
+              "at": [-102, 45],
+              "kind": "text"
+            },
+            {
+              "name": "Amérique du Sud",
+              "at": [-60, -14],
+              "kind": "text"
+            },
+            {
+              "name": "Europe",
+              "at": [18, 53],
+              "kind": "text"
+            },
+            {
+              "name": "Afrique",
+              "at": [19, 8],
+              "kind": "text"
+            },
+            {
+              "name": "Asie",
+              "at": [92, 46],
+              "kind": "text"
+            },
+            {
+              "name": "Océanie",
+              "at": [135, -25],
+              "kind": "text"
+            },
+            {
+              "name": "Antarctique",
+              "at": [30, -79],
+              "kind": "text"
+            },
+            {
+              "name": "Océan Atlantique",
+              "at": [-38, 24],
+              "kind": "text"
+            },
+            {
+              "name": "Océan Indien",
+              "at": [74, -38],
+              "kind": "text"
+            },
+            {
+              "name": "Océan Pacifique",
+              "at": [-122, -4],
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "texte-on-compte-souvent",
+          "type": "prose",
+          "text": "On compte souvent **six continents** : l’Afrique, l’Amérique, l’Antarctique, l’Asie, l’Europe et l’Océanie. Certains en comptent sept, en séparant l’Amérique du Nord et l’Amérique du Sud. Il y a **cinq océans** : **Pacifique** (le plus grand), **Atlantique**, **Indien**, **Arctique** et **Austral**."
+        },
+        {
+          "id": "note-france-aussi-loin-europe",
+          "type": "callout",
+          "variant": "note",
+          "title": "La France est aussi loin de l’Europe",
+          "text": "La Guyane est en Amérique du Sud, La Réunion dans l’océan Indien, la Polynésie française dans l’océan Pacifique."
+        },
+        {
+          "id": "piege-arctique-n-pas-antarctique",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’Arctique n’est pas l’Antarctique",
+          "text": "L’**Arctique**, au nord, est un **océan** gelé entouré de terres. L’**Antarctique**, au sud, est un **continent** couvert de glace."
+        },
+        {
+          "id": "carte-muette-oceans",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. A est l’océan à l’ouest de l’Europe et de l’Afrique. B est l’océan entre l’Afrique et l’Australie. C est l’océan entre l’Amérique et l’Asie. D est le continent au sud de l’Europe.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [-35, 28],
+              "kind": "text"
+            },
+            {
+              "name": "B",
+              "at": [78, -22],
+              "kind": "text"
+            },
+            {
+              "name": "C",
+              "at": [-145, 5],
+              "kind": "text"
+            },
+            {
+              "name": "D",
+              "at": [20, 8],
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre l’océan Indien ?",
+          "competencies": ["c3.gph.reperes.situer-continents-oceans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "L’océan Indien est au sud de l’Inde, entre l’Afrique et l’Australie : c’est B. A est l’Atlantique, C le Pacifique. D est un continent, l’Afrique."
+        },
+        {
+          "id": "ex-ocean-borde-france-metropolitaine-ouest",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel océan borde la France métropolitaine à l’ouest ?",
+          "competencies": ["c3.gph.reperes.situer-continents-oceans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ocean-atlantique",
+              "text": "L’océan Atlantique",
+              "correct": true
+            },
+            {
+              "id": "choix-ocean-pacifique",
+              "text": "L’océan Pacifique",
+              "correct": false
+            },
+            {
+              "id": "choix-ocean-indien",
+              "text": "L’océan Indien",
+              "correct": false
+            }
+          ],
+          "explanation": "Bordeaux, Nantes et Brest sont tournés vers l’Atlantique. Le Pacifique est de l’autre côté de l’Amérique."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-complete-avec-bons-mots",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec les bons mots.",
+          "competencies": ["c3.gph.reperes.situer-paralleles-meridiens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Toutes les lignes qui font le tour de la Terre d’est en ouest sont les {}. Celles qui vont d’un pôle à l’autre sont les {}.",
+          "bank": ["continents", "méridiens", "parallèles", "tropiques"],
+          "expected": ["parallèles", "méridiens"],
+          "explanation": "Les parallèles ne se croisent jamais. Les méridiens se rejoignent aux deux pôles. Les tropiques sont deux parallèles particuliers."
+        },
+        {
+          "id": "ex-sur-carte-groenland-parait-aussi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur une carte, le Groenland parait aussi grand que l’Afrique. Quelle projection a-t-on utilisée ?",
+          "competencies": ["c3.gph.reperes.expliquer-projections"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peters",
+              "text": "Peters",
+              "correct": false
+            },
+            {
+              "id": "choix-equal-earth",
+              "text": "Equal Earth",
+              "correct": false
+            },
+            {
+              "id": "choix-mercator",
+              "text": "Mercator",
+              "correct": true
+            }
+          ],
+          "explanation": "Mercator agrandit les régions proches des pôles. Sur les deux autres, on voit que l’Afrique est environ 14 fois plus grande."
+        },
+        {
+          "id": "ex-plus-grand-ocean",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le plus grand océan ?",
+          "competencies": ["c3.gph.reperes.situer-continents-oceans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ocean-pacifique",
+              "text": "L’océan Pacifique",
+              "correct": true
+            },
+            {
+              "id": "choix-ocean-atlantique",
+              "text": "L’océan Atlantique",
+              "correct": false
+            },
+            {
+              "id": "choix-ocean-arctique",
+              "text": "L’océan Arctique",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Pacifique couvre à lui seul près d’un tiers de la Terre. L’Arctique est le plus petit."
+        },
+        {
+          "id": "ex-scientifique-travaille-antarctique-ou-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un scientifique travaille en Antarctique. Où est-il ?",
+          "competencies": ["c3.gph.reperes.situer-continents-oceans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sur-continent-couvert-glace",
+              "text": "Sur un continent couvert de glace, au sud",
+              "correct": true
+            },
+            {
+              "id": "choix-sur-ocean-gele-nord",
+              "text": "Sur un océan gelé, au nord",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-nord-canada",
+              "text": "Dans le nord du Canada",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Antarctique est le continent du pôle Sud. L’océan gelé du nord est l’Arctique."
+        },
+        {
+          "id": "ex-ville-sud-equateur-meridien-greenwich",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville est au sud de l’équateur et à l’est du méridien de Greenwich. Laquelle est-ce ?",
+          "competencies": ["c3.gph.reperes.situer-paralleles-meridiens"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-new-york-etats-unis",
+              "text": "New York, aux États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-sydney-australie",
+              "text": "Sydney, en Australie",
+              "correct": true
+            },
+            {
+              "id": "choix-rio-janeiro-bresil",
+              "text": "Rio de Janeiro, au Brésil",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Australie est au sud et à l’est. New York est au nord et à l’ouest. Rio est au sud, mais à l’ouest de Greenwich."
+        }
+      ]
+    }
+  ]
+}

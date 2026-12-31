@@ -131,6 +131,19 @@ export default async function ExplorerPage() {
             </Resource>
           </li>
         </ul>
+        <h3 className="bip-label mt-5 mb-2">Histoire-géographie</h3>
+        <ul aria-label="Histoire-géographie" className="grid grid-cols-2 gap-3 sm:gap-6">
+          <li className="col-span-2 sm:col-span-1">
+            <Resource href="/explorer/planisphere" icon="globe" title="Le planisphère">
+              Mets la Terre à plat de quatre façons et compare la taille des continents.
+            </Resource>
+          </li>
+          <li className="col-span-2 sm:col-span-1">
+            <Resource href="/explorer/frise" icon="hourglass" title="La frise du temps">
+              Trouve le siècle d’une année et compte le temps entre deux dates.
+            </Resource>
+          </li>
+        </ul>
       </section>
     </main>
   )

@@ -26,6 +26,9 @@ export type ModeleId =
   | 'texte'
   | 'ecriture'
   | 'serie-francais'
+  | 'histoire'
+  | 'geographie'
+  | 'serie-histoire-geo'
   | 'page-blanche'
 
 export type Modele = {
@@ -85,10 +88,31 @@ const MODELES_FRANCAIS: Modele[] = [
   PAGE_BLANCHE,
 ]
 
+/** Un cours d'histoire part d'une période, un cours de géographie d'un paysage. */
+const MODELES_HISTOIRE_GEO: Modele[] = [
+  {
+    id: 'histoire',
+    libelle: 'Leçon d’histoire',
+    description: 'Situer dans le temps et l’espace, étudier un document, raconter.',
+  },
+  {
+    id: 'geographie',
+    libelle: 'Étude de géographie',
+    description: 'Situer un lieu, décrire un paysage, expliquer, comparer.',
+  },
+  {
+    id: 'serie-histoire-geo',
+    libelle: 'Série d’exercices',
+    description: 'Une consigne et cinq exercices, pour s’entraîner.',
+  },
+  PAGE_BLANCHE,
+]
+
 export const MODELE_DEFAUT: ModeleId = 'cours-complet'
 
 /** Les modèles proposés pour une matière ; le premier est le choix par défaut. */
 export function modelesDeMatiere(matiere?: string): Modele[] {
+  if (matiere === 'histoire-geographie') return MODELES_HISTOIRE_GEO
   return matiere === 'francais' ? MODELES_FRANCAIS : MODELES
 }
 
@@ -190,6 +214,53 @@ function sectionsModele(id: ModeleId): Section[] {
           nouveauBloc('exercise', 'fill-blank'),
           nouveauBloc('exercise', 'typed-blank'),
           nouveauBloc('exercise', 'rewrite'),
+        ]),
+      ]
+    case 'histoire':
+      return [
+        partie('Situer', 'lesson', [
+          nouveauBloc('objectives'),
+          nouveauBloc('timeline'),
+          nouveauBloc('map'),
+          nouveauBloc('exercise', 'multiple-choice'),
+        ]),
+        partie('Étudier un document', 'lesson', [
+          nouveauBloc('extract'),
+          nouveauBloc('exercise', 'multiple-choice'),
+          nouveauBloc('callout'),
+        ]),
+        partie('S’entraîner', 'exercises', [
+          nouveauBloc('exercise', 'fill-blank'),
+          nouveauBloc('exercise', 'writing'),
+        ]),
+      ]
+    case 'geographie':
+      return [
+        partie('Situer', 'lesson', [
+          nouveauBloc('objectives'),
+          nouveauBloc('map'),
+          nouveauBloc('exercise', 'multiple-choice'),
+        ]),
+        partie('Expliquer', 'lesson', [
+          nouveauBloc('prose'),
+          nouveauBloc('chart'),
+          nouveauBloc('callout'),
+          nouveauBloc('exercise', 'multiple-choice'),
+        ]),
+        partie('S’entraîner', 'exercises', [
+          nouveauBloc('exercise', 'fill-blank'),
+          nouveauBloc('exercise', 'writing'),
+        ]),
+      ]
+    case 'serie-histoire-geo':
+      return [
+        partie('', 'exercises', [
+          nouveauBloc('prose'),
+          nouveauBloc('exercise', 'multiple-choice'),
+          nouveauBloc('exercise', 'short-answer'),
+          nouveauBloc('exercise', 'numeric'),
+          nouveauBloc('exercise', 'fill-blank'),
+          nouveauBloc('exercise', 'paper'),
         ]),
       ]
     case 'page-blanche':

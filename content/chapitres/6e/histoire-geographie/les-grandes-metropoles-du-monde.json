@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "id": "les-grandes-metropoles-du-monde",
+  "title": "Les grandes métropoles du monde",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 21,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer les cinq métropoles les plus peuplées du monde",
+            "expliquer comment une métropole influence le monde entier",
+            "lire un classement avec un œil critique"
+          ]
+        },
+        {
+          "id": "texte-2025-onu-compte",
+          "type": "prose",
+          "text": "En 2025, l’ONU compte **33 villes** de plus de 10 millions d’habitants. En 1975, il n’y en avait que 8. La plupart sont en Asie."
+        },
+        {
+          "id": "ex-metropole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une métropole ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-capitale-pays-meme-petite",
+              "text": "La capitale d’un pays, même petite",
+              "correct": false
+            },
+            {
+              "id": "choix-quartier-bureaux",
+              "text": "Un quartier de bureaux",
+              "correct": false
+            },
+            {
+              "id": "choix-tres-grande-ville-concentre",
+              "text": "Une très grande ville qui concentre des habitants et des pouvoirs",
+              "correct": true
+            }
+          ],
+          "explanation": "Une métropole a une grande population et des fonctions politiques, économiques ou culturelles."
+        },
+        {
+          "id": "ex-ou-se-trouvent-deux-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouvent les deux plus grands foyers de peuplement du monde ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "En Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "En Asie",
+              "correct": true
+            },
+            {
+              "id": "choix-amerique",
+              "text": "En Amérique",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont l’Asie de l’Est et l’Asie du Sud. On ne s’étonnera donc pas d’y trouver d’immenses villes."
+        }
+      ]
+    },
+    {
+      "id": "cinq-plus-peuplees",
+      "title": "Les cinq plus peuplées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-cinq",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. Les cinq métropoles les plus peuplées sont toutes en Asie : Jakarta en Indonésie, Dacca au Bangladesh, Tokyo au Japon, New Delhi en Inde et Shanghai en Chine.",
+          "caption": "Les cinq métropoles les plus peuplées en 2025, selon l’ONU",
+          "places": [
+            {
+              "name": "Jakarta",
+              "at": [106.8, -6.2],
+              "side": "below"
+            },
+            {
+              "name": "Dacca",
+              "at": [90.4, 23.8],
+              "side": "right"
+            },
+            {
+              "name": "Tokyo",
+              "at": [139.7, 35.7],
+              "side": "right"
+            },
+            {
+              "name": "New Delhi",
+              "at": [77.2, 28.6],
+              "side": "left"
+            },
+            {
+              "name": "Shanghai",
+              "at": [121.5, 31.2],
+              "side": "below"
+            }
+          ]
+        },
+        {
+          "id": "graphique-cinq-metropoles-plus",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les cinq métropoles les plus peuplées en 2025",
+          "xLabel": "Métropole",
+          "yLabel": "Millions d’habitants",
+          "yMax": 45,
+          "yStep": 5,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions d’habitants",
+              "data": [
+                {
+                  "label": "Jakarta",
+                  "value": 42
+                },
+                {
+                  "label": "Dacca",
+                  "value": 37
+                },
+                {
+                  "label": "Tokyo",
+                  "value": 33
+                },
+                {
+                  "label": "New Delhi",
+                  "value": 30
+                },
+                {
+                  "label": "Shanghai",
+                  "value": 30
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions d’habitants. Jakarta 42, Dacca 37, Tokyo 33, New Delhi 30, Shanghai 30.",
+          "caption": "Source : ONU, World Urbanization Prospects 2025. Nombres arrondis."
+        },
+        {
+          "id": "piege-ton-livre-dit-peut",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ton livre dit peut-être « Tokyo, première ville du monde »",
+          "text": "Jusqu’en 2025, l’ONU plaçait **Tokyo** en tête. Elle a changé sa façon de tracer la limite des villes : elle regarde maintenant où les habitants vivent très près les uns des autres, et non plus les frontières choisies par chaque pays. Avec l’ancienne règle, Jakarta serait vers la 30e place ; avec la nouvelle, elle est 1re. Les villes n’ont pas bougé : c’est la **règle de mesure** qui a changé."
+        },
+        {
+          "id": "carte-muette-metropoles",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère muet. A est une ile d’Indonésie, près de l’équateur. B est au Japon. C est sur la côte est de la Chine. D est au nord de l’Inde.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [106.8, -6.2]
+            },
+            {
+              "name": "B",
+              "at": [139.7, 35.7]
+            },
+            {
+              "name": "C",
+              "at": [121.5, 31.2]
+            },
+            {
+              "name": "D",
+              "at": [77.2, 28.6],
+              "side": "left"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre Tokyo ?",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            },
+            {
+              "id": "choix-x-2",
+              "text": "D",
+              "correct": false
+            }
+          ],
+          "explanation": "Tokyo est au Japon, un archipel à l’est de l’Asie : c’est B. A est Jakarta, C est Shanghai, D est New Delhi."
+        },
+        {
+          "id": "ex-point-commun-ont-cinq-metropoles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun ont les cinq métropoles les plus peuplées ?",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-sont-toutes-asie",
+              "text": "Elles sont toutes en Asie.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-sont-toutes-capitales",
+              "text": "Elles sont toutes des capitales.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-sont-toutes-chine",
+              "text": "Elles sont toutes en Chine.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elles se trouvent dans cinq pays d’Asie. Shanghai n’est pas une capitale : celle de la Chine est Pékin."
+        },
+        {
+          "id": "ex-pourquoi-jakarta-elle-passee-tete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Jakarta est-elle passée en tête du classement ?",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tokyo-ete-detruite",
+              "text": "Tokyo a été détruite.",
+              "correct": false
+            },
+            {
+              "id": "choix-jakarta-gagne-30-millions",
+              "text": "Jakarta a gagné 30 millions d’habitants en un an.",
+              "correct": false
+            },
+            {
+              "id": "choix-onu-change-sa-facon",
+              "text": "L’ONU a changé sa façon de mesurer les villes.",
+              "correct": true
+            }
+          ],
+          "explanation": "Jakarta grandit, mais son bond vient surtout de la nouvelle règle. Un classement dépend toujours de la façon de compter."
+        }
+      ]
+    },
+    {
+      "id": "rayonner-sur-monde",
+      "title": "Rayonner sur le monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-rayonnement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Rayonnement",
+          "text": "Le **rayonnement** d’une métropole est son influence au loin : on y prend des décisions, on y crée des objets, des idées ou des images qui comptent ailleurs."
+        },
+        {
+          "id": "image-shanghai",
+          "type": "image",
+          "asset": "images/les-grandes-metropoles-du-monde/shanghai.webp",
+          "alt": "Au bord d’un large fleuve, un groupe de gratte-ciels très hauts. L’un d’eux est une tour avec de grosses boules roses. Des bateaux passent devant.",
+          "caption": "Shanghai : le quartier d’affaires de Pudong. Il y a quarante ans, il y avait surtout des champs et des entrepôts.",
+          "credit": "Photographie : PierreSelim. Wikimedia Commons, CC BY 3.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "tableau-cinq-metropoles-comptent",
+          "type": "table",
+          "headers": ["Métropole", "Ce qui la fait rayonner"],
+          "rows": [
+            [
+              "**Shanghai**",
+              "le plus grand port de conteneurs du monde, une grande Bourse, des usines"
+            ],
+            [
+              "**Tokyo**",
+              "la capitale du Japon, les sièges d’entreprises mondiales, les mangas et les jeux vidéo"
+            ],
+            [
+              "**New Delhi**",
+              "la capitale de l’Inde : le gouvernement, le Parlement, les ambassades"
+            ],
+            [
+              "**New York**",
+              "Wall Street, la plus grande Bourse du monde ; le siège de l’ONU ; les musées et les théâtres de Broadway"
+            ],
+            ["**Paris**", "le siège de l’Unesco, le luxe et la mode, le Louvre"]
+          ],
+          "caption": "Cinq métropoles qui comptent"
+        },
+        {
+          "id": "image-shibuya",
+          "type": "image",
+          "asset": "images/les-grandes-metropoles-du-monde/shibuya.webp",
+          "alt": "Un grand carrefour la nuit. Des centaines de piétons traversent. Tout autour, des immeubles couverts d’écrans et d’enseignes lumineuses.",
+          "caption": "Le carrefour de Shibuya, à Tokyo.",
+          "credit": "Photographie : Benh LIEU SONG. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "def-megapole-metropole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Mégapole et métropole",
+          "text": "Une **mégapole** est une ville de plus de 10 millions d’habitants : ce mot ne parle que de **taille**. **Métropole** parle aussi de **pouvoir**."
+        },
+        {
+          "id": "piege-plus-peuplee-n-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La plus peuplée n’est pas la plus influente",
+          "text": "**Dacca** a plus d’habitants que **New York**, mais moins de sièges d’entreprises, de grandes banques ou d’organisations internationales."
+        },
+        {
+          "id": "ex-port-shanghai-expedie-conteneurs-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le port de Shanghai expédie des conteneurs vers tous les continents. Quelle fonction fait rayonner la ville ?",
+          "competencies": ["c3.gph.metropole.expliquer-rayonnement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fonction-economique",
+              "text": "La fonction économique",
+              "correct": true
+            },
+            {
+              "id": "choix-fonction-politique",
+              "text": "La fonction politique",
+              "correct": false
+            },
+            {
+              "id": "choix-fonction-religieuse",
+              "text": "La fonction religieuse",
+              "correct": false
+            }
+          ],
+          "explanation": "Produire et vendre dans le monde entier, c’est économique. Le gouvernement de la Chine est à Pékin."
+        },
+        {
+          "id": "ex-organisation-mondiale-son-siege-new",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle organisation mondiale a son siège à New York ?",
+          "competencies": ["c3.gph.metropole.expliquer-rayonnement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-onu",
+              "text": "L’ONU",
+              "correct": true
+            },
+            {
+              "id": "choix-fifa",
+              "text": "La FIFA",
+              "correct": false
+            },
+            {
+              "id": "choix-unesco",
+              "text": "L’Unesco",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Organisation des Nations unies réunit presque tous les pays du monde à New York. L’Unesco est à Paris et la FIFA à Zurich."
+        },
+        {
+          "id": "ex-adolescents-monde-entier-lisent-mangas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Des adolescents du monde entier lisent des mangas. Quelle métropole rayonne ainsi ?",
+          "competencies": ["c3.gph.metropole.expliquer-rayonnement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dacca-par-son-port",
+              "text": "Dacca, par son port",
+              "correct": false
+            },
+            {
+              "id": "choix-new-delhi-par-son",
+              "text": "New Delhi, par son Parlement",
+              "correct": false
+            },
+            {
+              "id": "choix-tokyo-par-sa-culture",
+              "text": "Tokyo, par sa culture",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup de maisons d’édition de mangas sont à Tokyo. C’est un rayonnement culturel."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-associe-chaque-metropole-son-pays",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque métropole à son pays.",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Jakarta : {}. Dacca : {}. Shanghai : {}.",
+          "bank": ["Bangladesh", "Chine", "Inde", "Indonésie", "Japon"],
+          "expected": ["Indonésie", "Bangladesh", "Chine"],
+          "explanation": "Tokyo est au Japon et New Delhi en Inde. Ce sont les cinq pays des cinq plus grandes métropoles."
+        },
+        {
+          "id": "ex-laquelle-ces-metropoles-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces métropoles se trouve presque sur l’équateur ?",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tokyo",
+              "text": "Tokyo",
+              "correct": false
+            },
+            {
+              "id": "choix-jakarta",
+              "text": "Jakarta",
+              "correct": true
+            },
+            {
+              "id": "choix-new-delhi",
+              "text": "New Delhi",
+              "correct": false
+            }
+          ],
+          "explanation": "Jakarta est à 6° au sud de l’équateur. Tokyo et New Delhi sont loin au nord, au-delà du tropique du Cancer."
+        },
+        {
+          "id": "ex-dacca-plus-peuplee-new-york",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dacca est plus peuplée que New York, mais New York a plus d’influence. Pourquoi ?",
+          "competencies": ["c3.gph.metropole.expliquer-rayonnement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-new-york-plus-ancienne",
+              "text": "New York est plus ancienne que Dacca.",
+              "correct": false
+            },
+            {
+              "id": "choix-new-york-meilleur-climat",
+              "text": "New York a un meilleur climat.",
+              "correct": false
+            },
+            {
+              "id": "choix-new-york-concentre-plus",
+              "text": "New York concentre plus de pouvoirs économiques et politiques.",
+              "correct": true
+            }
+          ],
+          "explanation": "Bourse, banques, ONU, médias : ce sont ces fonctions qui font le rayonnement. Le climat n’y est pour rien, et Dacca est plus ancienne que New York."
+        },
+        {
+          "id": "ex-quelles-fonctions-font-abord-rayonner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles fonctions font d’abord rayonner New Delhi ?",
+          "competencies": ["c3.gph.metropole.expliquer-rayonnement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fonctions-politiques-gouvernement-ambassades",
+              "text": "Des fonctions politiques : gouvernement et ambassades",
+              "correct": true
+            },
+            {
+              "id": "choix-fonctions-portuaires",
+              "text": "Des fonctions portuaires",
+              "correct": false
+            },
+            {
+              "id": "choix-fonctions-station-balneaire",
+              "text": "Des fonctions de station balnéaire",
+              "correct": false
+            }
+          ],
+          "explanation": "New Delhi est la capitale de l’Inde. Elle est loin de la mer : elle n’a pas de port."
+        },
+        {
+          "id": "ex-deux-sites-donnent-nombre-habitants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux sites donnent un nombre d’habitants différent pour Tokyo. Que fais-tu ?",
+          "competencies": [
+            "c3.gph.metropole.localiser-cinq-metropoles",
+            "c3.gph.metropole.expliquer-rayonnement"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-je-prends-plus-grand",
+              "text": "Je prends le plus grand nombre.",
+              "correct": false
+            },
+            {
+              "id": "choix-je-cherche-date-source",
+              "text": "Je cherche la date, la source et la limite choisie pour la ville.",
+              "correct": true
+            },
+            {
+              "id": "choix-je-pense-deux-sont",
+              "text": "Je pense que les deux sont faux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nombre change selon que l’on compte la ville seule ou toute l’agglomération. Une source sérieuse, comme l’ONU, dit ce qu’elle compte."
+        },
+        {
+          "id": "ex-ville-plus-nord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ville est la plus au nord ?",
+          "competencies": ["c3.gph.metropole.localiser-cinq-metropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-jakarta",
+              "text": "Jakarta",
+              "correct": false
+            },
+            {
+              "id": "choix-tokyo",
+              "text": "Tokyo",
+              "correct": true
+            },
+            {
+              "id": "choix-dacca",
+              "text": "Dacca",
+              "correct": false
+            }
+          ],
+          "explanation": "Tokyo est à environ 36° nord. Dacca est à 24° nord, près du tropique du Cancer. Jakarta est au sud de l’équateur."
+        }
+      ]
+    }
+  ]
+}

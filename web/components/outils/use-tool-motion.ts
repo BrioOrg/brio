@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef } from 'react'
 import { distance, duration, ease } from '@/lib/motion-tokens'
 
 /**
- * The motion of the French tools, within the budget of docs/design/MOTION.md: transform and opacity
+ * The motion of the tools, within the budget of docs/design/MOTION.md: transform and opacity
  * only, no overshoot, nothing idle, nothing under reduced motion, and any press ends it. The screen
  * is always complete without it.
  */

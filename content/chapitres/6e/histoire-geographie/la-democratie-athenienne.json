@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "la-democratie-athenienne",
+  "title": "La démocratie athénienne",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 22,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire qui est citoyen à Athènes, avec ses droits et ses devoirs",
+            "dire qui ne l’est pas",
+            "nommer les lieux où les citoyens décident",
+            "comparer avec une démocratie d’aujourd’hui"
+          ]
+        },
+        {
+          "id": "texte-ve-siecle-av",
+          "type": "prose",
+          "text": "Au Ve siècle av. J.-C., à **Athènes**, ce n’est pas un roi qui décide. Ce sont les citoyens, réunis en plein air. Les Grecs appellent ce système **demokratia**. Mais qui est citoyen ?"
+        },
+        {
+          "id": "ex-dans-beaucoup-pays-proche-orient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans beaucoup de pays du Proche-Orient, à la même époque, qui décide ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-maire-elu",
+              "text": "Un maire élu",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-habitants",
+              "text": "Tous les habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-roi",
+              "text": "Un roi",
+              "correct": true
+            }
+          ],
+          "explanation": "Le roi des Perses, par exemple, commande un immense empire. Le système d’Athènes est donc très original."
+        },
+        {
+          "id": "ex-territoire-cite-athenes-s-appelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le territoire de la cité d’Athènes s’appelle…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-attique",
+              "text": "l’Attique",
+              "correct": true
+            },
+            {
+              "id": "choix-asie-mineure",
+              "text": "l’Asie Mineure",
+              "correct": false
+            },
+            {
+              "id": "choix-gaule",
+              "text": "la Gaule",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Attique comprend la ville, ses villages, ses champs et son port, le Pirée."
+        }
+      ]
+    },
+    {
+      "id": "etre-citoyen",
+      "title": "Être citoyen",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "def-democratie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Démocratie",
+          "text": "En grec, « démos » veut dire **peuple** et « kratos » veut dire **pouvoir**. Dans une **démocratie**, le peuple a le pouvoir de décider."
+        },
+        {
+          "id": "def-citoyen",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Citoyen",
+          "text": "À Athènes, un **citoyen** est un homme libre, d’au moins 18 ans, dont le père est athénien. À partir de 451 av. J.-C., la **mère** doit l’être aussi."
+        },
+        {
+          "id": "tableau-citoyen-athenien",
+          "type": "table",
+          "headers": ["Ses droits", "Ses devoirs"],
+          "rows": [
+            ["voter les lois à l’assemblée", "défendre la cité à la guerre"],
+            ["être tiré au sort ou élu pour une charge", "respecter les lois"],
+            ["juger au tribunal", "participer au culte des dieux"],
+            [
+              "posséder une terre et une maison",
+              "payer, pour les plus riches, un navire de guerre ou une fête"
+            ]
+          ],
+          "caption": "Le citoyen athénien"
+        },
+        {
+          "id": "ex-peut-devenir-citoyen-athenes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui peut devenir citoyen à Athènes ?",
+          "competencies": ["c3.his.grece.identifier-droits-citoyen"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-toute-personne-nee-dans",
+              "text": "Toute personne née dans la ville",
+              "correct": false
+            },
+            {
+              "id": "choix-fils-deux-atheniens-age",
+              "text": "Le fils de deux Athéniens, à l’âge adulte",
+              "correct": true
+            },
+            {
+              "id": "choix-tout-etranger-assez-riche",
+              "text": "Tout étranger assez riche",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut un père athénien et une mère fille d’Athénien, être un homme, et être adulte. La richesse ne suffit pas, et être né dans la ville non plus."
+        },
+        {
+          "id": "ex-lequel-devoir-citoyen-non-droit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel est un devoir du citoyen, et non un droit ?",
+          "competencies": ["c3.his.grece.identifier-droits-citoyen"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-voter-assemblee",
+              "text": "Voter à l’assemblée",
+              "correct": false
+            },
+            {
+              "id": "choix-combattre-pour-cite",
+              "text": "Combattre pour la cité",
+              "correct": true
+            },
+            {
+              "id": "choix-posseder-maison",
+              "text": "Posséder une maison",
+              "correct": false
+            }
+          ],
+          "explanation": "Un devoir est une obligation : le citoyen est aussi un soldat. Voter et posséder une maison sont des droits."
+        }
+      ]
+    },
+    {
+      "id": "ou-decide-t-on",
+      "title": "Où décide-t-on ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "tableau-lieux-democratie",
+          "type": "table",
+          "headers": ["Lieu", "Ce qui s’y passe"],
+          "rows": [
+            [
+              "la **Pnyx**, une colline",
+              "l’**Ecclésia** : l’assemblée des citoyens discute et vote les lois, à main levée"
+            ],
+            [
+              "l’**Agora**, la grande place",
+              "la **Boulè** : 500 citoyens tirés au sort préparent les lois ; l’**Héliée** : le tribunal, avec des juges tirés au sort ; le marché"
+            ],
+            ["l’**Acropole**, la colline sacrée", "les temples et les fêtes des dieux"]
+          ],
+          "caption": "Les lieux de la démocratie"
+        },
+        {
+          "id": "image-pnyx",
+          "type": "image",
+          "asset": "images/la-democratie-athenienne/pnyx.webp",
+          "alt": "Une grande terrasse de roche claire, presque plate, sous le ciel. Au fond, un mur de pierre et des marches taillées dans la roche. Des arbres derrière.",
+          "caption": "La Pnyx, à Athènes. Plusieurs milliers de citoyens pouvaient s’y réunir. L’orateur parlait depuis les marches de pierre.",
+          "credit": "Photographie : Mirjanamimi. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "texte-beaucoup-charges-sont",
+          "type": "prose",
+          "text": "Beaucoup de charges sont **tirées au sort**. Les Athéniens pensent que c’est plus juste : tout citoyen peut servir la cité. Les chefs de l’armée, les **stratèges**, sont en revanche **élus** chaque année. À l’époque de **Périclès**, la cité donne un peu d’argent à ceux qui jugent au tribunal : même un citoyen pauvre peut alors y aller."
+        },
+        {
+          "id": "etapes-loi-athenes",
+          "type": "steps",
+          "title": "Une loi à Athènes",
+          "steps": [
+            {
+              "text": "La **Boulè** prépare le texte."
+            },
+            {
+              "text": "L’**Ecclésia** se réunit sur la Pnyx. Tout citoyen peut prendre la parole."
+            },
+            {
+              "text": "Les citoyens votent à main levée."
+            },
+            {
+              "text": "Ceux qui ont une charge appliquent la loi, et l’**Héliée** juge ceux qui ne la respectent pas."
+            }
+          ]
+        },
+        {
+          "id": "image-ostrakon",
+          "type": "image",
+          "asset": "images/la-democratie-athenienne/ostrakon.webp",
+          "alt": "Le dessous d’un vase rond, noir et orange, vu de face. Des lettres grecques ont été gravées tout autour du bord.",
+          "caption": "Un ostrakon, vers 480 av. J.-C. On y a gravé « Thémistocle, fils de Néoclès ».",
+          "credit": "Musée de l’Agora antique, Athènes. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 486
+        },
+        {
+          "id": "texte-si-homme-parait",
+          "type": "prose",
+          "text": "Si un homme parait dangereux pour la démocratie, les citoyens gravent son nom sur un morceau de poterie, un **ostrakon**. S’il y a assez de votes, il doit quitter Athènes pendant dix ans : c’est l’**ostracisme**."
+        },
+        {
+          "id": "piege-agora-n-pas-pnyx",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’Agora n’est pas la Pnyx",
+          "text": "On **se réunit pour voter** sur la **Pnyx**. L’**Agora** est la place où l’on trouve le conseil, les tribunaux et le marché."
+        },
+        {
+          "id": "ex-ou-se-reunit-assemblee-tous",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se réunit l’assemblée de tous les citoyens ?",
+          "competencies": ["c3.his.grece.identifier-lieux-democratie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sur-pnyx",
+              "text": "Sur la Pnyx",
+              "correct": true
+            },
+            {
+              "id": "choix-sur-acropole",
+              "text": "Sur l’Acropole",
+              "correct": false
+            },
+            {
+              "id": "choix-olympie",
+              "text": "À Olympie",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Ecclésia se tient sur la colline de la Pnyx. L’Acropole est réservée aux dieux. Olympie est un sanctuaire, loin d’Athènes."
+        },
+        {
+          "id": "ex-quoi-servait-morceau-poterie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servait ce morceau de poterie ?",
+          "competencies": ["c3.his.grece.identifier-lieux-democratie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-ostrakon"
+          },
+          "choices": [
+            {
+              "id": "choix-payer-marche",
+              "text": "À payer au marché",
+              "correct": false
+            },
+            {
+              "id": "choix-decorer-temple",
+              "text": "À décorer un temple",
+              "correct": false
+            },
+            {
+              "id": "choix-voter-pour-eloigner-homme",
+              "text": "À voter pour éloigner un homme de la cité",
+              "correct": true
+            }
+          ],
+          "explanation": "On y a gravé le nom de Thémistocle : c’est un bulletin d’ostracisme. Les Athéniens payaient avec des pièces d’argent."
+        },
+        {
+          "id": "ex-complete-avec-bon-nom",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète avec le bon nom.",
+          "competencies": ["c3.his.grece.identifier-lieux-democratie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le conseil de 500 citoyens s’appelle la {}. Le tribunal s’appelle l’{}. L’assemblée s’appelle l’{}.",
+          "bank": ["Acropole", "Agora", "Boulè", "Ecclésia", "Héliée"],
+          "expected": ["Boulè", "Héliée", "Ecclésia"],
+          "explanation": "La Boulè prépare les lois, l’Ecclésia les vote, l’Héliée juge. L’Agora et l’Acropole sont des lieux."
+        }
+      ]
+    },
+    {
+      "id": "ceux-ne-decident-pas",
+      "title": "Ceux qui ne décident pas",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-vers-430-av",
+          "type": "prose",
+          "text": "Vers 430 av. J.-C., l’Attique compte peut-être 300 000 habitants. Les historiens estiment qu’environ **40 000** seulement étaient citoyens. C’est à peu près **une personne sur huit**."
+        },
+        {
+          "id": "graphique-population-attique-vers",
+          "type": "chart",
+          "kind": "bar",
+          "title": "La population de l’Attique vers 430 av. J.-C.",
+          "xLabel": "Groupe",
+          "yLabel": "Milliers de personnes",
+          "yMax": 140,
+          "yStep": 20,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Milliers de personnes",
+              "data": [
+                {
+                  "label": "Citoyens",
+                  "value": 40
+                },
+                {
+                  "label": "Leurs familles",
+                  "value": 120
+                },
+                {
+                  "label": "Métèques et familles",
+                  "value": 40
+                },
+                {
+                  "label": "Esclaves",
+                  "value": 100
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Citoyens 40 000, femmes et enfants de citoyens 120 000, métèques et leurs familles 40 000, esclaves 100 000.",
+          "caption": "Ce sont des ordres de grandeur : aucun compte précis n’existe, et les historiens en discutent."
+        },
+        {
+          "id": "tableau-exclus-citoyennete",
+          "type": "table",
+          "headers": ["Groupe", "Sa place dans la cité"],
+          "rows": [
+            [
+              "Les **femmes** de familles athéniennes",
+              "Elles dirigent la maison et jouent un rôle important dans la religion. Elles ne votent pas."
+            ],
+            [
+              "Les **métèques**",
+              "Des étrangers libres installés à Athènes, souvent artisans ou marchands. Ils paient un impôt et combattent, mais ils ne votent pas."
+            ],
+            [
+              "Les **esclaves**",
+              "Ils appartiennent à un maitre ou à la cité. Ils travaillent dans les maisons, les champs et les mines. Ils n’ont aucun droit."
+            ]
+          ],
+          "caption": "Les exclus de la citoyenneté"
+        },
+        {
+          "id": "piege-peuple-ne-veut-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Le peuple » ne veut pas dire « tout le monde »",
+          "text": "À Athènes, le « démos » qui décide est une **minorité**. Mais, pour l’époque, donner le même vote à un paysan pauvre et à un homme riche est une grande nouveauté."
+        },
+        {
+          "id": "ex-aspasia-nee-milet-libre-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Aspasia est née à Milet. Libre, elle vit à Athènes. Quel est son statut ?",
+          "competencies": ["c3.his.grece.identifier-exclus-citoyennete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-citoyenne",
+              "text": "Citoyenne",
+              "correct": false
+            },
+            {
+              "id": "choix-esclave",
+              "text": "Esclave",
+              "correct": false
+            },
+            {
+              "id": "choix-meteque",
+              "text": "Métèque",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle est libre, mais étrangère : c’est une métèque. Elle n’est pas esclave, puisqu’elle est libre. Les femmes n’ont pas les droits politiques des citoyens."
+        },
+        {
+          "id": "ex-peut-faire-femme-famille-athenienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut faire une femme de famille athénienne ?",
+          "competencies": ["c3.his.grece.identifier-exclus-citoyennete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-voter-loi",
+              "text": "Voter une loi",
+              "correct": false
+            },
+            {
+              "id": "choix-etre-pretresse-deesse",
+              "text": "Être prêtresse d’une déesse",
+              "correct": true
+            },
+            {
+              "id": "choix-sieger-tribunal",
+              "text": "Siéger au tribunal",
+              "correct": false
+            }
+          ],
+          "explanation": "Les femmes tiennent une grande place dans la religion : la prêtresse d’Athéna est très respectée. La politique est réservée aux citoyens, des hommes."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-athenes-groupe-pouvait-voter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À Athènes, quel groupe pouvait voter ?",
+          "competencies": [
+            "c3.his.grece.identifier-exclus-citoyennete",
+            "c3.his.grece.identifier-droits-citoyen"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-meteques",
+              "text": "Les métèques",
+              "correct": false
+            },
+            {
+              "id": "choix-esclaves",
+              "text": "Les esclaves",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-habitants",
+              "text": "Tous les habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-citoyens",
+              "text": "Les citoyens",
+              "correct": true
+            }
+          ],
+          "explanation": "Seuls les citoyens votent : environ 40 000 personnes sur 300 000. Les métèques sont libres mais étrangers, et les esclaves n’ont aucun droit."
+        },
+        {
+          "id": "ex-aujourd-hui-france-femmes-votent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Aujourd’hui, en France, les femmes votent et l’esclavage est interdit. Quelle autre différence y a-t-il avec Athènes ?",
+          "competencies": [
+            "c3.his.grece.identifier-droits-citoyen",
+            "c3.his.grece.identifier-lieux-democratie"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france-on-elit-deputes",
+              "text": "En France, on élit des députés qui votent les lois.",
+              "correct": true
+            },
+            {
+              "id": "choix-france-on-tire-deputes",
+              "text": "En France, on tire les députés au sort.",
+              "correct": false
+            },
+            {
+              "id": "choix-france-roi-vote-lois",
+              "text": "En France, un roi vote les lois.",
+              "correct": false
+            }
+          ],
+          "explanation": "À Athènes, les citoyens votent eux-mêmes les lois : c’est une démocratie directe. En France, les citoyens élisent des représentants."
+        },
+        {
+          "id": "ex-complete-portrait-chaque-habitant",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le portrait de chaque habitant.",
+          "competencies": ["c3.his.grece.identifier-exclus-citoyennete"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Kéramos, un potier libre venu de Corinthe, est un {}. Thratta, achetée au marché, est une {}.",
+          "bank": ["citoyen", "esclave", "métèque", "prêtresse"],
+          "expected": ["métèque", "esclave"],
+          "explanation": "Un étranger libre installé à Athènes est un métèque. Une personne achetée et vendue est esclave."
+        },
+        {
+          "id": "ex-citoyen-pauvre-recoit-argent-quand",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un citoyen pauvre reçoit de l’argent quand il juge au tribunal. Pourquoi est-ce important ?",
+          "competencies": ["c3.his.grece.identifier-droits-citoyen"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-devient-riche-jour",
+              "text": "Il devient riche en un jour.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-peut-perdre-journee",
+              "text": "Il peut perdre une journée de travail sans perdre son pain.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-achete-vote-juges",
+              "text": "Il achète le vote des juges.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans cette petite somme, seuls les riches auraient le temps de juger. Elle permet à chaque citoyen d’exercer ses droits."
+        },
+        {
+          "id": "ex-sur-colline-se-trouvent-temples",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quelle colline se trouvent les temples d’Athènes ?",
+          "competencies": ["c3.his.grece.identifier-lieux-democratie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pnyx",
+              "text": "La Pnyx",
+              "correct": false
+            },
+            {
+              "id": "choix-agora",
+              "text": "L’Agora",
+              "correct": false
+            },
+            {
+              "id": "choix-acropole",
+              "text": "L’Acropole",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Acropole, « la ville haute », est la colline des dieux. Sur la Pnyx, on vote. L’Agora est une place, pas une colline."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "id": "alexandre-le-grand",
+  "title": "Alexandre le Grand",
+  "subject": "histoire-geographie",
+  "level": "6e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 24,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter les conquêtes d’Alexandre",
+            "les suivre sur une carte, de la Grèce à l’Indus",
+            "expliquer comment la culture grecque se répand et se mélange"
+          ]
+        },
+        {
+          "id": "texte-336-av-j",
+          "type": "prose",
+          "text": "En 336 av. J.-C., un jeune homme de **20 ans** devient roi de **Macédoine**, un royaume au nord de la Grèce. Treize ans plus tard, il meurt à la tête d’un des plus grands empires de l’Antiquité. On l’appelle **Alexandre le Grand**."
+        },
+        {
+          "id": "ex-empire-attaque-grece-ve-siecle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel empire a attaqué la Grèce au Ve siècle av. J.-C. ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire-romain",
+              "text": "L’empire romain",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-egyptien",
+              "text": "L’empire égyptien",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-perse",
+              "text": "L’empire perse",
+              "correct": true
+            }
+          ],
+          "explanation": "Les Perses ont été battus à Marathon et à Salamine. Leur empire va de l’Égypte à l’Indus."
+        },
+        {
+          "id": "ex-alexandre-roi-336-323-av",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Alexandre est roi de 336 à 323 av. J.-C. Dans quel siècle ?",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ive-siecle-av-j",
+              "text": "Le IVe siècle av. J.-C.",
+              "correct": true
+            },
+            {
+              "id": "choix-iiie-siecle-av-j",
+              "text": "Le IIIe siècle av. J.-C.",
+              "correct": false
+            },
+            {
+              "id": "choix-ive-siecle-apr-j",
+              "text": "Le IVe siècle apr. J.-C.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans 336 et 323, le chiffre des centaines est 3. On ajoute 1 : c’est le IVe siècle. Et c’est avant J.-C."
+        }
+      ]
+    },
+    {
+      "id": "roi-conquerant",
+      "title": "Un roi conquérant",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-pere-alexandre-roi",
+          "type": "prose",
+          "text": "Le père d’Alexandre, le roi **Philippe II**, a soumis presque toutes les cités grecques. Alexandre a eu un professeur célèbre : le philosophe **Aristote**. Devenu roi, il veut attaquer l’immense **empire perse** du roi **Darius III**."
+        },
+        {
+          "id": "frise-vie-alexandre",
+          "type": "timeline",
+          "title": "La vie d’Alexandre",
+          "from": -360,
+          "to": -320,
+          "step": 5,
+          "periods": [
+            {
+              "name": "Règne d’Alexandre",
+              "from": -336,
+              "to": -323,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Naissance",
+              "year": -356
+            },
+            {
+              "name": "Départ pour l’Asie",
+              "year": -334
+            },
+            {
+              "name": "Victoire d’Issos",
+              "year": -333
+            },
+            {
+              "name": "Victoire de Gaugamèles",
+              "year": -331
+            },
+            {
+              "name": "Arrivée à l’Indus",
+              "year": -326
+            },
+            {
+              "name": "Mort à Babylone",
+              "year": -323
+            }
+          ]
+        },
+        {
+          "id": "etapes-dix-ans-conquetes",
+          "type": "steps",
+          "title": "Dix ans de conquêtes",
+          "steps": [
+            {
+              "text": "En **334** av. J.-C., il passe en Asie avec environ 40 000 soldats, macédoniens et grecs."
+            },
+            {
+              "text": "En **333**, il bat Darius III à **Issos**."
+            },
+            {
+              "text": "En **332-331**, il prend l’Égypte. Il y est reconnu pharaon et fonde **Alexandrie**."
+            },
+            {
+              "text": "En **331**, il bat de nouveau Darius à **Gaugamèles**. Il prend Babylone puis Persépolis."
+            },
+            {
+              "text": "En **326**, il traverse l’**Indus**. Un peu plus loin, ses soldats, épuisés, refusent d’avancer."
+            },
+            {
+              "text": "En **323**, il meurt à **Babylone**, de maladie, à 32 ans."
+            }
+          ]
+        },
+        {
+          "id": "image-bataille-issos",
+          "type": "image",
+          "asset": "images/alexandre-le-grand/bataille-issos.webp",
+          "alt": "Grande mosaïque abimée par endroits. À gauche, un cavalier sans casque charge, une longue lance à la main. À droite, un homme barbu debout sur un char tend le bras vers lui, pendant que ses chevaux font demi-tour. Entre eux, une mêlée de soldats et des lances dressées.",
+          "caption": "La bataille d’Alexandre contre Darius. Mosaïque trouvée à Pompéi, vers 100 av. J.-C., d’après une peinture grecque plus ancienne.",
+          "credit": "Musée archéologique national, Naples. Photographie : Berthold Werner. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 766
+        },
+        {
+          "id": "piege-cette-mosaique-n-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Cette mosaïque n’est pas une photographie",
+          "text": "Elle a été faite plus de **200 ans** après la bataille. L’artiste veut raconter le courage d’Alexandre. L’historien y cherche des détails, mais il compare avec d’autres sources."
+        },
+        {
+          "id": "ex-sur-cette-mosaique-fait-homme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette mosaïque, que fait l’homme debout sur le char, à droite ?",
+          "competencies": ["c3.his.grece.raconter-conquetes-alexandre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-bataille-issos"
+          },
+          "choices": [
+            {
+              "id": "choix-il-gagne-bataille",
+              "text": "Il gagne la bataille.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-fuit-ses-chevaux",
+              "text": "Il fuit : ses chevaux font demi-tour.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-attaque-alexandre-avec",
+              "text": "Il attaque Alexandre avec une épée.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est Darius III. Son char repart, et il tend la main vers le combat. L’artiste montre un roi battu face à un Alexandre qui charge."
+        },
+        {
+          "id": "ex-pourquoi-alexandre-s-arrete-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Alexandre s’arrête-t-il dans la région de l’Indus ?",
+          "competencies": ["c3.his.grece.raconter-conquetes-alexandre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ses-soldats-epuises-refusent",
+              "text": "Ses soldats épuisés refusent d’avancer.",
+              "correct": true
+            },
+            {
+              "id": "choix-darius-iii-arrete",
+              "text": "Darius III l’arrête.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-tue-combat",
+              "text": "Il est tué au combat.",
+              "correct": false
+            }
+          ],
+          "explanation": "Darius est mort depuis plusieurs années. L’armée marche depuis huit ans et veut rentrer. Alexandre meurt plus tard, de maladie, à Babylone."
+        },
+        {
+          "id": "ex-evenement-lieu-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement a lieu en premier ?",
+          "competencies": ["c3.his.grece.raconter-conquetes-alexandre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mort-alexandre",
+              "text": "La mort d’Alexandre",
+              "correct": false
+            },
+            {
+              "id": "choix-arrivee-indus",
+              "text": "L’arrivée à l’Indus",
+              "correct": false
+            },
+            {
+              "id": "choix-bataille-issos",
+              "text": "La bataille d’Issos",
+              "correct": true
+            }
+          ],
+          "explanation": "Issos : 333. Indus : 326. Mort d’Alexandre : 323 av. J.-C. Avant J.-C., le plus grand nombre est le plus ancien."
+        }
+      ]
+    },
+    {
+      "id": "empire-grece-indus",
+      "title": "Un empire de la Grèce à l’Indus",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-alexandre",
+          "type": "map",
+          "base": "grece-indus",
+          "alt": "Carte de la Grèce à l’Inde. Le trajet d’Alexandre part de Pella en Macédoine, traverse l’Asie Mineure, descend en Égypte jusqu’à Alexandrie, passe par Gaugamèles, Babylone et Persépolis, va jusqu’à l’Indus, puis revient à Babylone. L’empire couvre toutes ces régions.",
+          "caption": "Les conquêtes d’Alexandre (334-323 av. J.-C.)",
+          "places": [
+            {
+              "name": "Pella",
+              "at": [22.5, 40.76],
+              "side": "above"
+            },
+            {
+              "name": "Issos",
+              "at": [36.1, 36.85],
+              "side": "left"
+            },
+            {
+              "name": "Alexandrie",
+              "at": [29.9, 31.2],
+              "side": "below"
+            },
+            {
+              "name": "Gaugamèles",
+              "at": [43.4, 36.4],
+              "side": "above"
+            },
+            {
+              "name": "Babylone",
+              "at": [44.42, 32.54],
+              "side": "left"
+            },
+            {
+              "name": "Persépolis",
+              "at": [52.9, 29.93],
+              "side": "below"
+            },
+            {
+              "name": "Indus",
+              "at": [70.5, 28.3],
+              "kind": "text"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire d’Alexandre",
+              "tone": 3,
+              "ring": [
+                [20.5, 40],
+                [22, 41.8],
+                [27, 42],
+                [31, 41.2],
+                [36, 41.3],
+                [41, 41],
+                [44.5, 39],
+                [49, 37.4],
+                [54, 37],
+                [57, 39],
+                [63, 40.3],
+                [70, 41],
+                [72, 37],
+                [75.5, 33],
+                [75, 30],
+                [70.5, 27],
+                [67.5, 24],
+                [61, 25.3],
+                [56, 27.2],
+                [51, 28.4],
+                [48.3, 30.4],
+                [43, 30.5],
+                [38.5, 32.5],
+                [36, 30],
+                [34, 28],
+                [33, 24],
+                [31, 24],
+                [29.5, 29],
+                [25, 30.8],
+                [29, 31.6],
+                [33, 31.6],
+                [34.9, 33.5],
+                [35.5, 36],
+                [31, 36.3],
+                [27.6, 36.7],
+                [23.5, 36.6],
+                [21.5, 37]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Trajet d’Alexandre",
+              "tone": 2,
+              "path": [
+                [22.5, 40.76],
+                [26.4, 40.2],
+                [27.3, 38],
+                [30.5, 37],
+                [32, 39.7],
+                [35, 37],
+                [36.1, 36.8],
+                [35.2, 33.3],
+                [33, 31],
+                [29.9, 31.2],
+                [33, 31],
+                [35.5, 33.5],
+                [38.5, 36.2],
+                [43.4, 36.4],
+                [44.4, 32.6],
+                [48.2, 32.2],
+                [52.9, 30],
+                [49, 34.8],
+                [54, 35.8],
+                [61, 35],
+                [65, 31.8],
+                [69.2, 34.5],
+                [66.9, 36.8],
+                [69.5, 40],
+                [69.5, 34.8],
+                [75, 31.6],
+                [71, 28.5],
+                [68, 25],
+                [62, 26],
+                [56.5, 28.5],
+                [52.9, 29.4],
+                [48.4, 31.6],
+                [44.6, 32.2]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-cet-empire-reunit",
+          "type": "prose",
+          "text": "Cet empire réunit trois mondes déjà anciens : la **Grèce**, l’**Égypte** et la **Perse**, avec la Mésopotamie. D’ouest en est, il s’étend sur près de 5 000 km."
+        },
+        {
+          "id": "carte-muette-alexandre",
+          "type": "map",
+          "base": "grece-indus",
+          "alt": "Carte muette. Le point A est en Macédoine, au nord de la Grèce. Le point B est dans le delta du Nil. Le point C est en Mésopotamie. Le point D est dans la vallée de l’Indus.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [22.5, 40.76]
+            },
+            {
+              "name": "B",
+              "at": [29.9, 31.2]
+            },
+            {
+              "name": "C",
+              "at": [44.42, 32.54]
+            },
+            {
+              "name": "D",
+              "at": [71, 29.5]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre Alexandrie ?",
+          "competencies": ["c3.his.grece.localiser-empire-alexandre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            },
+            {
+              "id": "choix-x-2",
+              "text": "D",
+              "correct": false
+            }
+          ],
+          "explanation": "Alexandrie est en Égypte, au bord de la Méditerranée, près du delta du Nil : c’est B. A est la Macédoine, C est Babylone, D est la vallée de l’Indus."
+        },
+        {
+          "id": "ex-pres-fleuve-se-trouve-limite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Près de quel fleuve se trouve la limite est de l’empire d’Alexandre ?",
+          "competencies": ["c3.his.grece.localiser-empire-alexandre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-indus",
+              "text": "L’Indus",
+              "correct": true
+            },
+            {
+              "id": "choix-nil",
+              "text": "Le Nil",
+              "correct": false
+            },
+            {
+              "id": "choix-tigre",
+              "text": "Le Tigre",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Indus coule dans le Pakistan actuel. Le Tigre est au milieu de l’empire. Le Nil est encore plus à l’ouest."
+        },
+        {
+          "id": "ex-complete-trajet-dans-ordre",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le trajet dans l’ordre.",
+          "competencies": [
+            "c3.his.grece.localiser-empire-alexandre",
+            "c3.his.grece.raconter-conquetes-alexandre"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Macédoine → Asie Mineure → {} → Babylone → Persépolis → {}",
+          "bank": ["Égypte", "Gaule", "Indus", "Rome"],
+          "expected": ["Égypte", "Indus"],
+          "explanation": "Alexandre descend d’abord vers l’Égypte, puis repart vers l’est jusqu’à l’Indus. Il n’est jamais allé en Gaule ni à Rome."
+        }
+      ]
+    },
+    {
+      "id": "culture-grecque-se-repand",
+      "title": "La culture grecque se répand",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-alexandre-fonde-villes",
+          "type": "prose",
+          "text": "Alexandre fonde des villes, dont beaucoup s’appellent **Alexandrie**. Des soldats et des marchands grecs s’y installent. On y construit des temples, des théâtres et des gymnases. Le **grec** devient la langue des échanges, de l’Égypte à l’Asie centrale."
+        },
+        {
+          "id": "texte-mais-alexandre-ne",
+          "type": "prose",
+          "text": "Mais Alexandre ne remplace pas tout. Il garde des gouverneurs perses, porte des vêtements perses et épouse **Roxane**, une princesse d’Asie centrale. En Égypte, il honore les dieux du pays. Les cultures se **mélangent**."
+        },
+        {
+          "id": "exemple-ai-khanoum-ville-grecque",
+          "type": "callout",
+          "variant": "example",
+          "title": "Aï Khanoum, une ville grecque en Afghanistan",
+          "text": "À 4 000 km d’Athènes, des archéologues ont trouvé un théâtre et un gymnase grecs… à côté d’un palais inspiré de la Perse. Les habitants ont pris à chaque culture ce qui leur plaisait."
+        },
+        {
+          "id": "texte-mort-alexandre-ses",
+          "type": "prose",
+          "text": "À la mort d’Alexandre, ses généraux se disputent et **partagent** l’empire en plusieurs royaumes. L’Égypte revient à **Ptolémée**. À Alexandrie, ses descendants font construire un grand phare et une immense bibliothèque. La dernière reine de cette famille est **Cléopâtre**."
+        },
+        {
+          "id": "piege-empire-disparait-pas-culture",
+          "type": "callout",
+          "variant": "warning",
+          "title": "L’empire disparait, pas la culture",
+          "text": "L’empire d’Alexandre se partage après sa mort. La langue et l’art grecs, eux, restent vivants pendant des siècles."
+        },
+        {
+          "id": "ex-montre-site-ai-khanoum",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le site d’Aï Khanoum ?",
+          "competencies": ["c3.his.grece.expliquer-expansion-culture-grecque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grecs-ont-efface-toutes",
+              "text": "Les Grecs ont effacé toutes les autres cultures.",
+              "correct": false
+            },
+            {
+              "id": "choix-alexandre-n-jamais-alle",
+              "text": "Alexandre n’est jamais allé en Asie.",
+              "correct": false
+            },
+            {
+              "id": "choix-cultures-grecque-perse-se",
+              "text": "Des cultures grecque et perse se sont mélangées.",
+              "correct": true
+            }
+          ],
+          "explanation": "On y trouve à la fois un théâtre grec et un palais de style perse. Les deux cultures vivent côte à côte."
+        },
+        {
+          "id": "ex-pourquoi-marchand-egyptien-apprend-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un marchand égyptien apprend-il le grec vers 300 av. J.-C. ?",
+          "competencies": ["c3.his.grece.expliquer-expansion-culture-grecque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grec-seule-langue-monde",
+              "text": "Le grec est la seule langue du monde.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-langue-echanges-egypte",
+              "text": "C’est la langue des échanges de l’Égypte à l’Asie centrale.",
+              "correct": true
+            },
+            {
+              "id": "choix-egyptien-n-existe-plus",
+              "text": "L’égyptien n’existe plus.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le grec permet à des marchands de pays différents de se comprendre. Chez eux, les gens continuent à parler leur propre langue."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-alexandre-se-fait-reconnaitre-pharaon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Alexandre se fait reconnaitre pharaon en Égypte. Pourquoi ?",
+          "competencies": [
+            "c3.his.grece.raconter-conquetes-alexandre",
+            "c3.his.grece.expliquer-expansion-culture-grecque"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-etre-accepte-par",
+              "text": "Pour être accepté par les Égyptiens",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-apprendre-construire-pyramides",
+              "text": "Pour apprendre à construire des pyramides",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-quitter-macedoine",
+              "text": "Pour quitter la Macédoine",
+              "correct": false
+            }
+          ],
+          "explanation": "En respectant les traditions du pays, il gouverne plus facilement. Il fait la même chose en Perse."
+        },
+        {
+          "id": "ex-devient-empire-apres-mort-alexandre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que devient l’empire après la mort d’Alexandre ?",
+          "competencies": ["c3.his.grece.raconter-conquetes-alexandre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-fils-adulte-gouverne",
+              "text": "Son fils adulte gouverne tout l’empire.",
+              "correct": false
+            },
+            {
+              "id": "choix-rome-conquiert-meme-annee",
+              "text": "Rome le conquiert la même année.",
+              "correct": false
+            },
+            {
+              "id": "choix-ses-generaux-se-partagent",
+              "text": "Ses généraux se le partagent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Son fils n’est pas encore né. Les généraux se font la guerre et créent plusieurs royaumes. Les Romains ne viendront que bien plus tard."
+        },
+        {
+          "id": "ex-tu-voyages-vers-depuis-grece",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tu voyages vers l’est depuis la Grèce. Dans quel ordre traverses-tu ces régions ?",
+          "competencies": ["c3.his.grece.localiser-empire-alexandre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-perse-asie-mineure-vallee",
+              "text": "Perse, Asie Mineure, vallée de l’Indus, Mésopotamie",
+              "correct": false
+            },
+            {
+              "id": "choix-asie-mineure-mesopotamie-perse",
+              "text": "Asie Mineure, Mésopotamie, Perse, vallée de l’Indus",
+              "correct": true
+            },
+            {
+              "id": "choix-vallee-indus-perse-mesopotamie",
+              "text": "Vallée de l’Indus, Perse, Mésopotamie, Asie Mineure",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Asie Mineure touche la mer Égée. Viennent ensuite la Mésopotamie, la Perse, puis l’Indus, tout à l’est."
+        },
+        {
+          "id": "ex-lequel-ces-faits-montre-culture",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces faits montre que la culture grecque s’est répandue en Asie ?",
+          "competencies": ["c3.his.grece.expliquer-expansion-culture-grecque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-trouve-theatre-grec",
+              "text": "On a trouvé un théâtre grec en Afghanistan.",
+              "correct": true
+            },
+            {
+              "id": "choix-alexandre-ne-macedoine",
+              "text": "Alexandre est né en Macédoine.",
+              "correct": false
+            },
+            {
+              "id": "choix-darius-iii-etait-roi",
+              "text": "Darius III était roi des Perses.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un théâtre est un bâtiment typiquement grec. S’il y en a un si loin, c’est que des habitants y vivaient en partie à la grecque."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-batiments",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment des bâtiments grecs.",
+          "competencies": ["c3.his.grece.expliquer-expansion-culture-grecque"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "À côté du palais, les archéologues ont dégagé un théâtre et un gymnase tout près du fleuve.",
+          "expected": [9, 12],
+          "explanation": "Le théâtre et le gymnase sont des bâtiments de la vie grecque. Le palais, lui, imite ceux des rois de Perse."
+        }
+      ]
+    }
+  ]
+}

@@ -110,3 +110,54 @@ describe('cours-modeles — le français', () => {
     }
   })
 })
+
+describe('cours-modeles — l’histoire-géographie', () => {
+  it('propose une leçon d’histoire, une étude de géographie et une série', () => {
+    expect(modelesDeMatiere('histoire-geographie').map((m) => m.id)).toEqual([
+      'histoire',
+      'geographie',
+      'serie-histoire-geo',
+      'page-blanche',
+    ])
+  })
+
+  it('part d’une frise et d’une carte en histoire, d’une carte en géographie', () => {
+    const debut = (id: ModeleId) => contenuModele(id)!.sections[0].blocks.map((b) => b.type)
+    expect(debut('histoire')).toEqual(['objectives', 'timeline', 'map', 'exercise'])
+    expect(debut('geographie')).toEqual(['objectives', 'map', 'exercise'])
+  })
+
+  it.each([
+    [
+      'histoire',
+      [
+        ['Situer', 'lesson', ['objectives', 'timeline', 'map', 'multiple-choice']],
+        ['Étudier un document', 'lesson', ['extract', 'multiple-choice', 'callout']],
+        ['S’entraîner', 'exercises', ['fill-blank', 'writing']],
+      ],
+    ],
+    [
+      'geographie',
+      [
+        ['Situer', 'lesson', ['objectives', 'map', 'multiple-choice']],
+        ['Expliquer', 'lesson', ['prose', 'chart', 'callout', 'multiple-choice']],
+        ['S’entraîner', 'exercises', ['fill-blank', 'writing']],
+      ],
+    ],
+    [
+      'serie-histoire-geo',
+      [
+        [
+          '',
+          'exercises',
+          ['prose', 'multiple-choice', 'short-answer', 'numeric', 'fill-blank', 'paper'],
+        ],
+      ],
+    ],
+  ] as const)('« %s » pose ses parties et ses blocs dans l’ordre', (id, attendu) => {
+    const { sections } = contenuModele(id)!
+    expect(
+      sections.map((s) => [s.title, s.kind, s.blocks.map((b) => b.exerciseType ?? b.type)])
+    ).toEqual(attendu)
+  })
+})
