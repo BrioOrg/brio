@@ -798,7 +798,8 @@ Un bloc `map` place des lieux, des zones et des trajets sur un fond de carte du 
 ```
 
 - Fonds : `monde`, `europe`, `mediterranee`, `grece`, `proche-orient`, `egypte`, `grece-indus`, `france`,
-  `atlantique-indus` (de l’Atlantique à l’Indus). Le monde est dessiné à surfaces égales (Equal Earth). Un nouveau fond se fabrique avec `scripts/cartes/build.py`.
+  `atlantique-indus` (de l’Atlantique à l’Indus), `europe-large` (jusqu’à Moscou), `atlantique`,
+  `etats-unis`, `afrique-de-l-ouest`. Le monde est dessiné à surfaces égales (Equal Earth). Un nouveau fond se fabrique avec `scripts/cartes/build.py`.
 - `kind: "text"` écrit un nom sans point : une mer, un désert. `side` place le nom autour du point.
 - Une zone ou un trajet porte un **numéro**, expliqué dans la légende : la couleur ne suffit jamais. Le
   numéro se pose au milieu de la zone. Sur une petite zone il cache la ville : mettre le nom de la ville
@@ -806,7 +807,8 @@ Un bloc `map` place des lieux, des zones et des trajets sur un fond de carte du 
 - **Question sur une carte** : une carte muette juste avant l'exercice, avec `"legend": false` et des
   lettres (`"mark": "A"`). Son `alt` dit où est chaque lettre **sans nommer le lieu demandé**.
 - Une limite ancienne est approximative : l'écrire dans `caption` (« limites simplifiées »).
-- Regarder chaque carte à 390 px : les noms se chevauchent vite sur un planisphère.
+- Regarder chaque carte à 390 px : les noms se chevauchent vite sur un planisphère. Un nom long près du
+  bord est coupé : changer `side`.
 
 ### Frises chronologiques (ADR 0068)
 
