@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "id": "la-france-et-l-europe-dans-le-monde",
+  "title": "La France et l’Europe dans le monde",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire l’influence de la France dans le monde",
+            "expliquer ce qui fait la puissance de l’Union européenne",
+            "montrer les limites de cette puissance"
+          ]
+        },
+        {
+          "id": "texte-france-compte-moins",
+          "type": "prose",
+          "text": "La France compte moins de **1 %** des habitants du monde. L’Union européenne, environ **5 à 6 %**. Comment pèsent-elles encore sur la planète ?"
+        },
+        {
+          "id": "ex-quels-territoires-donnent-france-presence",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels territoires donnent à la France une présence dans trois océans ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-regions-massif-central",
+              "text": "Les régions du Massif central",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-union-europeenne",
+              "text": "Les pays de l’Union européenne",
+              "correct": false
+            },
+            {
+              "id": "choix-territoires-outre-mer",
+              "text": "Les territoires d’outre-mer",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils lui apportent aussi un immense espace maritime."
+        },
+        {
+          "id": "ex-organisation-mondiale-ete-creee-1945",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle organisation mondiale a été créée en 1945 pour maintenir la paix ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-union-europeenne",
+              "text": "L’Union européenne",
+              "correct": false
+            },
+            {
+              "id": "choix-onu",
+              "text": "L’ONU",
+              "correct": true
+            },
+            {
+              "id": "choix-otan",
+              "text": "L’OTAN",
+              "correct": false
+            }
+          ],
+          "explanation": "La France est l’un des cinq membres permanents de son Conseil de sécurité."
+        }
+      ]
+    },
+    {
+      "id": "france-influence-mondiale",
+      "title": "La France, une influence mondiale",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-puissance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Puissance",
+          "text": "La **puissance** d’un État est sa capacité à agir et à influencer les autres. On distingue la force, militaire ou économique, et l’**influence**, par la culture, la langue ou les idées, que l’on appelle souvent *soft power*."
+        },
+        {
+          "id": "tableau-cinq-formes-influence",
+          "type": "table",
+          "headers": ["Domaine", "La France dans le monde"],
+          "rows": [
+            [
+              "**Diplomatie**",
+              "Membre permanent du Conseil de sécurité de l’ONU, avec droit de veto"
+            ],
+            ["**Armée**", "Arme nucléaire, porte-avions, soldats présents hors du pays"],
+            [
+              "**Langue**",
+              "Environ 396 millions de francophones en 2026, dont environ 65 % en Afrique"
+            ],
+            [
+              "**Culture**",
+              "Cinéma, mode, cuisine, musées. Un réseau mondial de lycées et d’**Alliances françaises**"
+            ],
+            ["**Économie**", "De grandes entreprises mondiales : luxe, avions, énergie, pharmacie"]
+          ],
+          "caption": "Cinq formes d’influence"
+        },
+        {
+          "id": "def-droit-veto",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Droit de veto",
+          "text": "Le **droit de veto** permet à un seul pays de bloquer une décision. À l’ONU, cinq États l’ont : la Chine, les États-Unis, la France, le Royaume-Uni et la Russie."
+        },
+        {
+          "id": "image-porte-avions",
+          "type": "image",
+          "asset": "images/la-france-et-l-europe-dans-le-monde/porte-avions.webp",
+          "alt": "Photographie prise de haut. Un très grand navire militaire gris, au pont plat, navigue en mer. Des avions sont rangés sur le pont. Deux autres navires sont au loin.",
+          "caption": "Le porte-avions français *Charles de Gaulle* en mer, en 2003.",
+          "credit": "Photographie : Paul Farley, marine des États-Unis. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 361
+        },
+        {
+          "id": "def-francophonie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Francophonie",
+          "text": "La **francophonie** est l’ensemble des personnes qui parlent français. L’Organisation internationale de la Francophonie réunit des États sur tous les continents habités."
+        },
+        {
+          "id": "carte-francophonie",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère avec six villes où le français est une langue officielle ou très parlée : Paris, Montréal, Dakar, Kinshasa, Alger et Nouméa.",
+          "caption": "Le français parlé sur plusieurs continents (exemples)",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Montréal",
+              "at": [-73.6, 45.5],
+              "side": "left"
+            },
+            {
+              "name": "Dakar",
+              "at": [-17.4, 14.7],
+              "side": "left"
+            },
+            {
+              "name": "Alger",
+              "at": [3, 36.7],
+              "side": "left"
+            },
+            {
+              "name": "Kinshasa",
+              "at": [15.3, -4.3],
+              "side": "right"
+            },
+            {
+              "name": "Nouméa",
+              "at": [166.4, -22.3],
+              "side": "left"
+            }
+          ]
+        },
+        {
+          "id": "texte-kinshasa-republique-democratique",
+          "type": "prose",
+          "text": "Kinshasa, en République démocratique du Congo, est souvent citée comme la plus grande ville francophone du monde, devant Paris. Le français n’appartient donc pas à la France seule. Sa présence en Afrique vient en grande partie de la **colonisation**, et il y vit aujourd’hui sa propre vie."
+        },
+        {
+          "id": "ex-quels-elements-relevent-influence-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels éléments relèvent de l’influence par la culture ?",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-langue-francaise",
+              "text": "La langue française",
+              "correct": true
+            },
+            {
+              "id": "choix-arme-nucleaire",
+              "text": "L’arme nucléaire",
+              "correct": false
+            },
+            {
+              "id": "choix-alliances-francaises",
+              "text": "Les Alliances françaises",
+              "correct": true
+            },
+            {
+              "id": "choix-porte-avions",
+              "text": "Le porte-avions",
+              "correct": false
+            }
+          ],
+          "explanation": "L’arme nucléaire et le porte-avions relèvent de la force militaire."
+        },
+        {
+          "id": "ex-sur-continent-vivent-plupart-francophones",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quel continent vivent la plupart des francophones ?",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amerique-sud",
+              "text": "L’Amérique du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": true
+            }
+          ],
+          "explanation": "Environ 65 % d’entre eux. Leur nombre augmente avec la population et l’école."
+        },
+        {
+          "id": "ex-permet-droit-veto-onu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que permet le droit de veto à l’ONU ?",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-choisir-president-union-europeenne",
+              "text": "Choisir le président de l’Union européenne",
+              "correct": false
+            },
+            {
+              "id": "choix-bloquer-decision-conseil-securite",
+              "text": "Bloquer une décision du Conseil de sécurité",
+              "correct": true
+            },
+            {
+              "id": "choix-declarer-seul-guerre-mondiale",
+              "text": "Déclarer seul une guerre mondiale",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un grand pouvoir pour un pays de taille moyenne."
+        }
+      ]
+    },
+    {
+      "id": "union-europeenne-geant-economique",
+      "title": "L’Union européenne, géant économique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "graphique-part-exportations-mondiales",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Part des exportations mondiales de marchandises en 2023",
+          "yLabel": "Part (en %)",
+          "series": [
+            {
+              "label": "Part (en %)",
+              "data": [
+                {
+                  "label": "Union européenne",
+                  "value": 14.3
+                },
+                {
+                  "label": "États-Unis",
+                  "value": 10.4
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Union européenne : 14,3 pour cent des exportations mondiales de marchandises. États-Unis : 10,4 pour cent.",
+          "caption": "Source : Eurostat. Sans les échanges entre pays de l’Union. La Chine est première."
+        },
+        {
+          "id": "ex-apres-graphique-sa-legende-rang",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique et sa légende, quel rang l’Union occupe-t-elle dans les exportations de marchandises ?",
+          "competencies": ["c4.gph.puissance.expliquer-puissance-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deuxieme-derriere-chine",
+              "text": "Le deuxième, derrière la Chine",
+              "correct": true
+            },
+            {
+              "id": "choix-premier",
+              "text": "Le premier",
+              "correct": false
+            },
+            {
+              "id": "choix-dernier",
+              "text": "Le dernier",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle passe devant les États-Unis."
+        },
+        {
+          "id": "liste-marche-plus-450",
+          "type": "list",
+          "items": [
+            "**Un marché.** Plus de 450 millions de consommateurs qui ont en moyenne un niveau de vie élevé.",
+            "**Une monnaie.** L’euro est la deuxième monnaie la plus utilisée au monde, après le dollar.",
+            "**Des règles.** Quand l’Union fixe une règle, par exemple sur les données personnelles ou les chargeurs, des entreprises du monde entier la suivent pour pouvoir vendre ici.",
+            "**Une aide.** Avec ses États, l’Union est l’un des premiers donateurs d’aide au développement."
+          ]
+        },
+        {
+          "id": "texte-union-attire-aussi",
+          "type": "prose",
+          "text": "L’Union attire aussi : des étudiants, des touristes et des migrants viennent du monde entier. Plusieurs pays sont **candidats** pour y entrer, dont l’Ukraine et la Moldavie depuis 2022."
+        },
+        {
+          "id": "ex-pourquoi-entreprises-etrangeres-suivent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des entreprises étrangères suivent-elles des règles européennes ?",
+          "competencies": ["c4.gph.puissance.expliquer-puissance-ue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-pouvoir-vendre-leurs",
+              "text": "Pour pouvoir vendre leurs produits dans l’Union",
+              "correct": true
+            },
+            {
+              "id": "choix-parce-armee-europeenne-y",
+              "text": "Parce que l’armée européenne les y oblige",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-elles-sont-toutes",
+              "text": "Parce qu’elles sont toutes européennes",
+              "correct": false
+            }
+          ],
+          "explanation": "La taille du marché donne un pouvoir : celui de fixer des normes."
+        },
+        {
+          "id": "ex-quels-elements-font-puissance-economique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels éléments font la puissance économique de l’Union ?",
+          "competencies": ["c4.gph.puissance.expliquer-puissance-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-langue-unique",
+              "text": "Une langue unique",
+              "correct": false
+            },
+            {
+              "id": "choix-grand-marche",
+              "text": "Un grand marché",
+              "correct": true
+            },
+            {
+              "id": "choix-seule-armee",
+              "text": "Une seule armée",
+              "correct": false
+            },
+            {
+              "id": "choix-euro",
+              "text": "L’euro",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Union a 24 langues officielles et pas d’armée commune."
+        }
+      ]
+    },
+    {
+      "id": "limites-cette-puissance",
+      "title": "Des limites à cette puissance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "liste-pas-armee-commune",
+          "type": "list",
+          "items": [
+            "**Pas d’armée commune.** Chaque État décide seul d’envoyer ses soldats. La plupart comptent sur l’**OTAN** et donc sur les États-Unis pour leur défense.",
+            "**27 voix.** En politique étrangère, il faut en général l’accord de **tous** les États. C’est lent, et un seul peut bloquer.",
+            "**Des dépendances.** L’Union achète à l’étranger beaucoup de pétrole, de gaz, de composants électroniques.",
+            "**Des concurrents.** La Chine, l’Inde et d’autres puissances grandissent. La part de l’Europe dans la population et l’économie du monde diminue."
+          ]
+        },
+        {
+          "id": "texte-guerre-ukraine-depuis",
+          "type": "prose",
+          "text": "La guerre en **Ukraine**, depuis 2022, montre les deux faces. L’Union a pris des **sanctions** contre la Russie, accueilli des millions de réfugiés et donné des armes et de l’argent. Mais elle dépendait du gaz russe et a découvert que ses stocks d’armes étaient faibles."
+        },
+        {
+          "id": "texte-france-aussi-voit",
+          "type": "prose",
+          "text": "La **France** aussi voit son influence discutée. Entre 2022 et 2025, ses soldats ont quitté plusieurs pays d’Afrique, comme le **Mali**, le **Niger** ou le **Tchad**, à la demande des dirigeants de ces pays ou après une rupture avec eux."
+        },
+        {
+          "id": "def-sanction-economique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sanction économique",
+          "text": "Une **sanction économique** est une punition décidée contre un pays : on refuse d’acheter ou de vendre certains produits, ou on bloque de l’argent."
+        },
+        {
+          "id": "ex-pourquoi-union-t-elle-mal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Union a-t-elle du mal à parler d’une seule voix ?",
+          "competencies": ["c4.gph.puissance.montrer-limites-puissance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-n-pas-drapeau",
+              "text": "Elle n’a pas de drapeau.",
+              "correct": false
+            },
+            {
+              "id": "choix-27-etats-doivent-general",
+              "text": "Les 27 États doivent en général être d’accord en politique étrangère.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-n-pas-droit",
+              "text": "Elle n’a pas le droit de se réunir.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un pays peut avoir des intérêts différents de ceux de ses voisins."
+        },
+        {
+          "id": "ex-montre-guerre-ukraine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la guerre en Ukraine ?",
+          "competencies": ["c4.gph.puissance.montrer-limites-puissance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-union-armee-unique",
+              "text": "L’Union a une armée unique.",
+              "correct": false
+            },
+            {
+              "id": "choix-union-dependait-gaz-russe",
+              "text": "L’Union dépendait du gaz russe.",
+              "correct": true
+            },
+            {
+              "id": "choix-union-ne-fait-rien",
+              "text": "L’Union ne fait rien hors de ses frontières.",
+              "correct": false
+            },
+            {
+              "id": "choix-union-peut-prendre-sanctions",
+              "text": "L’Union peut prendre des sanctions.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un même évènement peut montrer une force et une faiblesse."
+        },
+        {
+          "id": "ex-changement-recent-touche-influence-france",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel changement récent touche l’influence de la France en Afrique ?",
+          "competencies": ["c4.gph.puissance.montrer-limites-puissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-repris-ses-colonies",
+              "text": "Elle a repris ses colonies.",
+              "correct": false
+            },
+            {
+              "id": "choix-francais-n-y-plus",
+              "text": "Le français n’y est plus parlé.",
+              "correct": false
+            },
+            {
+              "id": "choix-ses-soldats-ont-quitte",
+              "text": "Ses soldats ont quitté plusieurs pays.",
+              "correct": true
+            }
+          ],
+          "explanation": "La langue, elle, y progresse en nombre de locuteurs."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La France est membre {} du Conseil de sécurité de l’{}. Elle y possède un droit de {}.",
+          "bank": ["élu", "ONU", "permanent", "veto", "vote unique"],
+          "expected": ["permanent", "ONU", "veto"],
+          "explanation": "Cinq États seulement ont ce droit."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-ensemble",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on l’ensemble des personnes qui parlent français ?",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["francophonie", "la francophonie"],
+          "caseSensitive": false,
+          "explanation": "Le mot vient du géographe Onésime Reclus, à la fin du XIXe siècle."
+        },
+        {
+          "id": "ex-classe-cet-exemple-serie-francaise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Classe cet exemple : « Une série française est regardée dans plus de cent pays. »",
+          "competencies": ["c4.gph.puissance.decrire-influence-france"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-force-militaire",
+              "text": "Force militaire",
+              "correct": false
+            },
+            {
+              "id": "choix-sanction-economique",
+              "text": "Sanction économique",
+              "correct": false
+            },
+            {
+              "id": "choix-influence-culturelle",
+              "text": "Influence culturelle",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est un exemple de *soft power*."
+        },
+        {
+          "id": "ex-argument-montre-limite-puissance-union",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel argument montre une limite de la puissance de l’Union ?",
+          "competencies": ["c4.gph.puissance.montrer-limites-puissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-grand-marche",
+              "text": "Elle a un grand marché.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-depend-autres-pays",
+              "text": "Elle dépend d’autres pays pour une partie de son énergie.",
+              "correct": true
+            },
+            {
+              "id": "choix-euro-utilise-dans-monde",
+              "text": "L’euro est utilisé dans le monde.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux autres phrases montrent des forces."
+        },
+        {
+          "id": "ex-journaliste-ecrit-union-europeenne-geant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un journaliste écrit : « L’Union européenne est un géant économique et un nain politique. » Que peux-tu dire de cette phrase ?",
+          "competencies": [
+            "c4.gph.puissance.expliquer-puissance-ue",
+            "c4.gph.puissance.montrer-limites-puissance"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-grossit-trait-economie",
+              "text": "Elle grossit le trait : l’économie est sa grande force, mais elle agit aussi en politique.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-entierement-fausse-car",
+              "text": "Elle est entièrement fausse, car l’Union n’a aucun commerce.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-exacte-car-union",
+              "text": "Elle est exacte, car l’Union n’a jamais pris de sanction.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les formules frappantes sont utiles si on les discute."
+        },
+        {
+          "id": "ex-explique-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en sept ou huit phrases si l’on peut dire que la France et l’Europe sont puissantes.",
+          "competencies": [
+            "c4.gph.puissance.decrire-influence-france",
+            "c4.gph.puissance.expliquer-puissance-ue",
+            "c4.gph.puissance.montrer-limites-puissance"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Définis la puissance.",
+            "Donne deux exemples pour la France.",
+            "Donne deux exemples pour l’Union.",
+            "Donne deux limites et conclus."
+          ],
+          "checklist": [
+            "J’ai distingué la force et l’influence.",
+            "J’ai donné un chiffre.",
+            "Ma conclusion répond à la question."
+          ],
+          "solution": "La puissance est la capacité d’agir sur les autres, par la force ou par l’influence. La France a un droit de veto à l’ONU et une arme nucléaire. Sa langue est parlée par près de 400 millions de personnes, surtout en Afrique. L’Union européenne, avec plus de 450 millions d’habitants, est le deuxième exportateur de marchandises du monde. Ses règles s’imposent à des entreprises de tous les pays. Mais elle n’a pas d’armée commune, et ses 27 États ne sont pas toujours d’accord. Elle dépend aussi d’autres pays pour son énergie. La France et l’Europe restent donc puissantes, surtout quand elles agissent ensemble, mais leur poids diminue."
+        }
+      ]
+    }
+  ]
+}

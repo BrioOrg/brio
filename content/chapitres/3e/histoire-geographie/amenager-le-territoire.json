@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "id": "amenager-le-territoire",
+  "title": "Aménager pour répondre aux inégalités entre territoires français",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 38,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer les inégalités entre les territoires français",
+            "identifier ceux qui décident et paient un aménagement",
+            "analyser un aménagement et débattre de son utilité"
+          ]
+        },
+        {
+          "id": "texte-ligne-train-pont",
+          "type": "prose",
+          "text": "Une ligne de train, un pont, un hôpital, un musée : chaque **aménagement** change la vie d’un territoire. Mais l’argent et l’espace sont limités. Qui décide ? Pour qui ?"
+        },
+        {
+          "id": "ex-aire-urbaine-loin-plus-peuplee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle aire urbaine est de loin la plus peuplée de France ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-celle-lyon",
+              "text": "Celle de Lyon",
+              "correct": false
+            },
+            {
+              "id": "choix-celle-lille",
+              "text": "Celle de Lille",
+              "correct": false
+            },
+            {
+              "id": "choix-celle-paris",
+              "text": "Celle de Paris",
+              "correct": true
+            }
+          ],
+          "explanation": "Presque un habitant sur cinq y vit."
+        },
+        {
+          "id": "ex-desert-medical",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un désert médical ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-territoire-sans-pluie",
+              "text": "Un territoire sans pluie",
+              "correct": false
+            },
+            {
+              "id": "choix-territoire-ou-il-difficile",
+              "text": "Un territoire où il est difficile de trouver un médecin",
+              "correct": true
+            },
+            {
+              "id": "choix-hopital-ferme-nuit",
+              "text": "Un hôpital fermé la nuit",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un exemple d’inégalité entre territoires."
+        }
+      ]
+    },
+    {
+      "id": "territoires-inegaux",
+      "title": "Des territoires inégaux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-amenager",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Aménager",
+          "text": "**Aménager** un territoire, c’est le transformer pour répondre à des besoins : se déplacer, se soigner, travailler, protéger la nature."
+        },
+        {
+          "id": "tableau-inegalites-toutes-echelles",
+          "type": "table",
+          "headers": ["Échelle", "Exemple d’inégalité"],
+          "rows": [
+            [
+              "Entre régions",
+              "L’Île-de-France produit environ 30 % des richesses du pays, avec moins de 20 % des habitants"
+            ],
+            [
+              "Entre villes et campagnes",
+              "Certains habitants sont loin d’un hôpital, d’une gare ou d’un lycée"
+            ],
+            ["Dans une même ville", "Des quartiers riches et des quartiers pauvres se touchent"],
+            [
+              "Entre métropole et outre-mer",
+              "Le chômage est bien plus élevé à La Réunion ou en Guyane"
+            ]
+          ],
+          "caption": "Des inégalités à toutes les échelles"
+        },
+        {
+          "id": "ex-inegalite-tableau-montre-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle inégalité le tableau montre-t-il entre l’Île-de-France et les autres régions ?",
+          "competencies": ["c4.gph.amenagement.expliquer-inegalites-territoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-produit-plus-grande",
+              "text": "Elle produit une plus grande part des richesses que sa part d’habitants.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-region-moins-peuplee",
+              "text": "Elle est la région la moins peuplée.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ne-produit-aucune",
+              "text": "Elle ne produit aucune richesse.",
+              "correct": false
+            }
+          ],
+          "explanation": "Mais en Île-de-France aussi, il y a des quartiers très pauvres."
+        },
+        {
+          "id": "texte-apres-guerre-etat",
+          "type": "prose",
+          "text": "Après la guerre, l’État s’inquiète du poids de **Paris**. En **1947**, le géographe Jean-François Gravier publie *Paris et le désert français*. En **1963**, l’État crée la **DATAR**, une administration chargée d’aménager le territoire. Elle aide des villes de province, des stations de ski et des ports."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-inegalites-existent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que les inégalités existent « à toutes les échelles » ?",
+          "competencies": ["c4.gph.amenagement.expliquer-inegalites-territoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-ne-voit-sur",
+              "text": "On ne les voit que sur une carte du monde.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-ont-disparu-depuis",
+              "text": "Elles ont disparu depuis 1963.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-trouve-entre-regions",
+              "text": "On les trouve entre régions, mais aussi dans une même ville.",
+              "correct": true
+            }
+          ],
+          "explanation": "Changer d’échelle est un réflexe de géographe."
+        },
+        {
+          "id": "ex-pourquoi-etat-cree-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’État crée-t-il la DATAR en 1963 ?",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-agrandir-paris",
+              "text": "Pour agrandir Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-mieux-repartir-activites",
+              "text": "Pour mieux répartir les activités dans le pays",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-organiser-elections",
+              "text": "Pour organiser les élections",
+              "correct": false
+            }
+          ],
+          "explanation": "Une administration nationale décide alors beaucoup depuis Paris."
+        }
+      ]
+    },
+    {
+      "id": "amenage",
+      "title": "Qui aménage ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-decentralisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Décentralisation",
+          "text": "La **décentralisation** est le transfert de pouvoirs de l’État vers des collectivités élues. Elle commence vraiment avec des lois de **1982-1983**."
+        },
+        {
+          "id": "tableau-acteurs-nombreux",
+          "type": "table",
+          "headers": ["Acteur", "Ce qu’il fait, par exemple"],
+          "rows": [
+            [
+              "**Commune** et intercommunalité",
+              "Écoles primaires, permis de construire, bus et trams"
+            ],
+            ["**Département**", "Collèges, routes départementales, aide sociale"],
+            ["**Région**", "Lycées, trains régionaux (TER), aide aux entreprises"],
+            ["**État**", "Autoroutes, grandes lignes de train, universités, sécurité"],
+            ["**Union européenne**", "Argent pour les régions en difficulté"],
+            [
+              "**Entreprises et habitants**",
+              "Construction, associations, manifestations, enquêtes publiques"
+            ]
+          ],
+          "caption": "Des acteurs nombreux"
+        },
+        {
+          "id": "texte-174",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Union européenne",
+          "work": "Traité sur le fonctionnement de l’Union européenne, article 174",
+          "date": "2009",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "(…) l’Union vise à réduire l’écart entre les niveaux de développement des diverses régions et le retard des régions les moins favorisées."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "écart",
+              "definition": "la différence"
+            },
+            {
+              "term": "les moins favorisées",
+              "definition": "les plus pauvres ou les plus isolées"
+            }
+          ]
+        },
+        {
+          "id": "texte-grand-projet-souvent",
+          "type": "prose",
+          "text": "Un grand projet est souvent payé par **plusieurs** acteurs. L’Union européenne aide surtout les régions les moins riches, comme celles d’outre-mer."
+        },
+        {
+          "id": "ex-s-occupe-colleges",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui s’occupe des collèges ?",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-departement",
+              "text": "Le département",
+              "correct": true
+            },
+            {
+              "id": "choix-region",
+              "text": "La région",
+              "correct": false
+            },
+            {
+              "id": "choix-commune",
+              "text": "La commune",
+              "correct": false
+            }
+          ],
+          "explanation": "La commune s’occupe des écoles primaires, la région des lycées."
+        },
+        {
+          "id": "ex-apres-extrait-cherche-union-europeenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’extrait, que cherche l’Union européenne ?",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-174"
+          },
+          "choices": [
+            {
+              "id": "choix-supprimer-regions",
+              "text": "À supprimer les régions",
+              "correct": false
+            },
+            {
+              "id": "choix-reduire-ecarts-entre-regions",
+              "text": "À réduire les écarts entre les régions",
+              "correct": true
+            },
+            {
+              "id": "choix-aider-seulement-plus-riches",
+              "text": "À aider seulement les plus riches",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est ce que l’on appelle la politique de **cohésion**."
+        },
+        {
+          "id": "ex-comment-habitant-peut-il-donner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment un habitant peut-il donner son avis sur un projet ?",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-signant-lui-meme-loi",
+              "text": "En signant lui-même la loi",
+              "correct": false
+            },
+            {
+              "id": "choix-rejoignant-association",
+              "text": "En rejoignant une association",
+              "correct": true
+            },
+            {
+              "id": "choix-changeant-budget-region",
+              "text": "En changeant le budget de la région",
+              "correct": false
+            },
+            {
+              "id": "choix-participant-enquete-publique",
+              "text": "En participant à une enquête publique",
+              "correct": true
+            }
+          ],
+          "explanation": "Avant un grand aménagement, une **enquête publique** permet à chacun de s’informer et de s’exprimer."
+        }
+      ]
+    },
+    {
+      "id": "etudier-amenagement",
+      "title": "Étudier un aménagement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "image-rennes",
+          "type": "image",
+          "asset": "images/amenager-le-territoire/rennes.webp",
+          "alt": "Photographie en couleurs prise de haut. Un TGV gris et blanc longe un quai couvert, où attendent de nombreux voyageurs. Autour, d’autres voies, des trains et des immeubles.",
+          "caption": "Un TGV en gare de Rennes, en 2025.",
+          "credit": "Photographie : RAIL P. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 851
+        },
+        {
+          "id": "texte-depuis-juillet-2017",
+          "type": "prose",
+          "text": "Depuis **juillet 2017**, une **ligne à grande vitesse** (LGV) relie Le Mans à Rennes. Paris n’est plus qu’à environ **1 h 30** de Rennes, au lieu de plus de 2 heures. La ligne a couté plus de **3 milliards d’euros**, payés par l’État, la région Bretagne, d’autres collectivités, l’Union européenne, SNCF Réseau et une entreprise privée."
+        },
+        {
+          "id": "texte-croquis-carte-simplifiee",
+          "type": "prose",
+          "text": "Un **croquis** est une carte simplifiée. Il a toujours un **titre** et une **légende**, qui explique les couleurs et les signes."
+        },
+        {
+          "id": "carte-lgv",
+          "type": "map",
+          "base": "bretagne",
+          "alt": "Croquis. La ligne à grande vitesse part de Paris, passe au Mans et va jusqu’à Rennes. Depuis Rennes, deux lignes classiques continuent, l’une vers Brest, à l’ouest, l’autre vers Quimper, au sud-ouest.",
+          "caption": "Croquis : la LGV vers la Bretagne (tracé simplifié)",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Le Mans",
+              "at": [0.2, 48],
+              "side": "below"
+            },
+            {
+              "name": "Rennes",
+              "at": [-1.68, 48.11],
+              "side": "above"
+            },
+            {
+              "name": "Brest",
+              "at": [-4.45, 48.4],
+              "side": "above"
+            },
+            {
+              "name": "Quimper",
+              "at": [-4.1, 48],
+              "side": "below"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Ligne à grande vitesse",
+              "tone": 2,
+              "path": [
+                [2.1, 48.75],
+                [1, 48.3],
+                [0.3, 48.05],
+                [-1.5, 48.1]
+              ]
+            },
+            {
+              "name": "Ligne classique vers Brest",
+              "tone": 1,
+              "path": [
+                [-1.9, 48.15],
+                [-2.3, 48.35],
+                [-2.8, 48.5],
+                [-3.6, 48.52],
+                [-4.2, 48.42]
+              ]
+            },
+            {
+              "name": "Ligne classique vers Quimper",
+              "tone": 1,
+              "path": [
+                [-1.85, 48],
+                [-2.8, 47.75],
+                [-3.85, 47.97]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-principal-effet-lgv-pour-rennes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le principal effet de la LGV pour Rennes ?",
+          "competencies": ["c4.gph.amenagement.analyser-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-plus-proche-paris",
+              "text": "La ville est plus proche de Paris en temps.",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-change-place",
+              "text": "La ville a changé de place.",
+              "correct": false
+            },
+            {
+              "id": "choix-trains-regionaux-ont-disparu",
+              "text": "Les trains régionaux ont disparu.",
+              "correct": false
+            }
+          ],
+          "explanation": "La distance en kilomètres ne change presque pas. La **distance-temps**, si."
+        },
+        {
+          "id": "tableau-gagne-perd",
+          "type": "table",
+          "headers": ["Pour qui ?", "Effets"],
+          "rows": [
+            ["Gagnants", "Rennes et ses entreprises, les voyageurs pressés, les touristes"],
+            [
+              "Moins gagnants",
+              "Les petites gares où le TGV ne s’arrête pas, l’ouest de la Bretagne, encore loin"
+            ],
+            ["Perdants", "Des agriculteurs dont les champs sont coupés, des milieux naturels"]
+          ],
+          "caption": "Qui gagne, qui perd ?"
+        },
+        {
+          "id": "image-millau",
+          "type": "image",
+          "asset": "images/amenager-le-territoire/millau.webp",
+          "alt": "Photographie en couleurs. Au loin, un très long pont aux piles hautes et fines franchit une vallée. Devant, une rivière, des collines boisées, des toits de tuiles et des fleurs rouges.",
+          "caption": "Le viaduc de Millau, dans l’Aveyron, ouvert en 2004 (photographie de 2018).",
+          "credit": "Photographie : Chamoixvert. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-viaduc-millau-evite",
+          "type": "prose",
+          "text": "Le viaduc de Millau évite aux voitures de descendre dans la vallée du Tarn. Mais un aménagement peut aussi être **refusé**. À **Notre-Dame-des-Landes**, près de Nantes, l’État voulait construire un aéroport. Des habitants, des agriculteurs et des militants s’y sont opposés pendant des années."
+        },
+        {
+          "id": "image-ndl",
+          "type": "image",
+          "asset": "images/amenager-le-territoire/ndl.webp",
+          "alt": "Photographie en couleurs. Des manifestants marchent sur une route avec des drapeaux, derrière un tracteur et sa remorque. Sur la chaussée, un avion barré est peint dans un cercle.",
+          "caption": "Manifestation contre le projet d’aéroport de Notre-Dame-des-Landes, le 17 novembre 2012.",
+          "credit": "Photographie : KoS. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 618,
+          "height": 1100
+        },
+        {
+          "id": "texte-2016-vote-local",
+          "type": "prose",
+          "text": "En **2016**, un vote local a donné 55 % de oui au projet. En **janvier 2018**, l’État y a pourtant renoncé, à cause des tensions et des doutes sur son utilité. C’est un **conflit d’aménagement** : plusieurs avis sur l’usage d’un même lieu s’opposent."
+        },
+        {
+          "id": "ex-pourquoi-tous-habitants-ne-profitent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi tous les habitants ne profitent-ils pas de la LGV de la même façon ?",
+          "competencies": ["c4.gph.amenagement.analyser-amenagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-train-interdit-touristes",
+              "text": "Le train est interdit aux touristes.",
+              "correct": false
+            },
+            {
+              "id": "choix-champs-ont-ete-coupes",
+              "text": "Des champs ont été coupés par la ligne.",
+              "correct": true
+            },
+            {
+              "id": "choix-ligne-ne-va-pas",
+              "text": "La ligne ne va pas jusqu’à Rennes.",
+              "correct": false
+            },
+            {
+              "id": "choix-train-ne-s-arrete",
+              "text": "Le train ne s’arrête pas partout.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un aménagement peut réduire une inégalité et en créer une autre."
+        },
+        {
+          "id": "ex-conflit-amenagement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un conflit d’aménagement ?",
+          "competencies": ["c4.gph.amenagement.analyser-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-entre-deux-pays",
+              "text": "Une guerre entre deux pays",
+              "correct": false
+            },
+            {
+              "id": "choix-panne-train",
+              "text": "Une panne de train",
+              "correct": false
+            },
+            {
+              "id": "choix-desaccord-sur-usage-lieu",
+              "text": "Un désaccord sur l’usage d’un lieu",
+              "correct": true
+            }
+          ],
+          "explanation": "À Notre-Dame-des-Landes : un aéroport, ou des champs et des zones humides ?"
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "image-gpe",
+          "type": "image",
+          "asset": "images/amenager-le-territoire/gpe.webp",
+          "alt": "Photographie en couleurs. Au bord d’une route, un bâtiment en construction et des palissades. On y lit « Gare Le Bourget aéroport, ligne 17 » et « Grand Paris Express, le nouveau métro ». Deux grues se dressent derrière.",
+          "caption": "Le chantier d’une gare du Grand Paris Express au Bourget, en 2022 : 200 km de métro automatique prévus autour de Paris.",
+          "credit": "Photographie : DiscoA340. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "ex-grand-paris-express-reliera-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Grand Paris Express reliera surtout des banlieues entre elles, sans passer par le centre. À quelle inégalité répond-il ?",
+          "competencies": ["c4.gph.amenagement.expliquer-inegalites-territoires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-gpe"
+          },
+          "choices": [
+            {
+              "id": "choix-certaines-banlieues-sont-mal",
+              "text": "Certaines banlieues sont mal reliées aux emplois.",
+              "correct": true
+            },
+            {
+              "id": "choix-paris-manque-musees",
+              "text": "Paris manque de musées.",
+              "correct": false
+            },
+            {
+              "id": "choix-campagnes-manquent-medecins",
+              "text": "Les campagnes manquent de médecins.",
+              "correct": false
+            }
+          ],
+          "explanation": "Aujourd’hui, pour aller d’une banlieue à une autre, il faut souvent passer par Paris."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La commune gère les écoles, le {} gère les collèges et la {} gère les lycées.",
+          "bank": ["département", "gare", "préfet", "région"],
+          "expected": ["département", "région"],
+          "explanation": "Depuis les lois de décentralisation, ces collectivités ont plus de pouvoirs."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-transfert",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on le transfert de pouvoirs de l’État vers les collectivités élues ?",
+          "competencies": ["c4.gph.amenagement.identifier-acteurs-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["décentralisation", "la décentralisation", "decentralisation"],
+          "caseSensitive": false,
+          "explanation": "Les grandes lois datent de 1982-1983."
+        },
+        {
+          "id": "ex-imagine-2050-campagnes-sont-reliees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Imagine : en 2050, les campagnes sont reliées par de nouvelles lignes de train. Quel effet peut-on prévoir ?",
+          "competencies": ["c4.gph.amenagement.analyser-amenagement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-villes-disparaitraient-an",
+              "text": "Les villes disparaitraient en un an.",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-habitants-pourraient-y",
+              "text": "Plus d’habitants pourraient y vivre sans voiture.",
+              "correct": true
+            },
+            {
+              "id": "choix-climat-ne-changerait-plus",
+              "text": "Le climat ne changerait plus jamais.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est de la **prospective** : on imagine des futurs possibles pour mieux décider aujourd’hui."
+        },
+        {
+          "id": "ex-doit-contenir-croquis-geographie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que doit contenir un croquis de géographie ?",
+          "competencies": ["c4.gph.amenagement.analyser-amenagement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-long-texte",
+              "text": "Un long texte",
+              "correct": false
+            },
+            {
+              "id": "choix-legende",
+              "text": "Une légende",
+              "correct": true
+            },
+            {
+              "id": "choix-photographie-auteur",
+              "text": "Une photographie de l’auteur",
+              "correct": false
+            },
+            {
+              "id": "choix-titre",
+              "text": "Un titre",
+              "correct": true
+            }
+          ],
+          "explanation": "Ajoute l’orientation et, si tu le peux, l’échelle."
+        },
+        {
+          "id": "ex-presente-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente en sept ou huit phrases un aménagement : la LGV vers Rennes, ou un aménagement près de chez toi.",
+          "competencies": [
+            "c4.gph.amenagement.identifier-acteurs-amenagement",
+            "c4.gph.amenagement.analyser-amenagement"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Dis où il est et à quoi il sert.",
+            "Dis qui a décidé et payé.",
+            "Donne deux effets positifs.",
+            "Donne un effet négatif ou un désaccord."
+          ],
+          "checklist": [
+            "J’ai situé l’aménagement.",
+            "J’ai cité au moins deux acteurs.",
+            "J’ai montré des avantages et des limites."
+          ],
+          "solution": "La ligne à grande vitesse entre Le Mans et Rennes a ouvert en 2017, dans l’ouest de la France. Elle sert à rapprocher la Bretagne de Paris. L’État, la région, d’autres collectivités et l’Union européenne l’ont payée avec une entreprise. Grâce à elle, Rennes n’est plus qu’à une heure et demie de Paris. La ville attire des entreprises et des touristes. Mais le train ne s’arrête pas dans les petites gares. Des agriculteurs ont vu leurs champs coupés. Cet aménagement réduit donc une inégalité, mais il n’aide pas tout le monde de la même façon."
+        }
+      ]
+    }
+  ]
+}

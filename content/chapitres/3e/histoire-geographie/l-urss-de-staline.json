@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "id": "l-urss-de-staline",
+  "title": "L’URSS de Staline",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter comment Staline prend tout le pouvoir",
+            "expliquer la collectivisation et la planification, et leurs effets",
+            "décrire la propagande et la terreur"
+          ]
+        },
+        {
+          "id": "texte-1924-lenine-meurt",
+          "type": "prose",
+          "text": "En **1924**, Lénine meurt. En quelques années, un seul homme dirige l’URSS : **Staline**. Il promet une société nouvelle. Il construit un régime qui contrôle tout, et qui fait des millions de victimes."
+        },
+        {
+          "id": "ex-prend-pouvoir-russie-octobre-1917",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui prend le pouvoir en Russie en octobre 1917 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tsar-nicolas-ii",
+              "text": "Le tsar Nicolas II",
+              "correct": false
+            },
+            {
+              "id": "choix-armee-allemande",
+              "text": "L’armée allemande",
+              "correct": false
+            },
+            {
+              "id": "choix-bolcheviks-diriges-par-lenine",
+              "text": "Les bolcheviks, dirigés par Lénine",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils créent ensuite l’URSS, en 1922."
+        },
+        {
+          "id": "ex-dans-idee-communiste-doivent-appartenir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans l’idée communiste, à qui doivent appartenir les usines et les terres ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous",
+              "text": "À tous",
+              "correct": true
+            },
+            {
+              "id": "choix-quelques-familles-riches",
+              "text": "À quelques familles riches",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-etrangers",
+              "text": "Aux pays étrangers",
+              "correct": false
+            }
+          ],
+          "explanation": "En URSS, c’est en fait l’État, dirigé par le Parti, qui décide de tout."
+        }
+      ]
+    },
+    {
+      "id": "staline-prend-tout-pouvoir",
+      "title": "Staline prend tout le pouvoir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "frise-urss",
+          "type": "timeline",
+          "title": "L’URSS de Lénine à Staline",
+          "from": 1917,
+          "to": 1953,
+          "step": 3,
+          "periods": [
+            {
+              "name": "Lénine dirige",
+              "from": 1917,
+              "to": 1924,
+              "tone": 1
+            },
+            {
+              "name": "Lutte pour le pouvoir",
+              "from": 1924,
+              "to": 1929,
+              "tone": 3
+            },
+            {
+              "name": "Staline dirige",
+              "from": 1929,
+              "to": 1953,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Révolution d’octobre",
+              "year": 1917
+            },
+            {
+              "name": "Mort de Lénine",
+              "year": 1924
+            },
+            {
+              "name": "Trotski expulsé",
+              "year": 1929
+            },
+            {
+              "name": "Grande Terreur",
+              "year": 1937
+            },
+            {
+              "name": "Mort de Staline",
+              "year": 1953
+            }
+          ]
+        },
+        {
+          "id": "texte-staline-secretaire-general",
+          "type": "prose",
+          "text": "**Staline** est secrétaire général du Parti communiste depuis 1922. Ce poste semble modeste. En réalité, il lui permet de nommer partout des hommes qui lui doivent leur place. Il écarte ses rivaux un par un. Le plus connu, **Trotski**, est expulsé d’URSS en **1929**, puis assassiné au Mexique en **1940** sur ordre de Staline."
+        },
+        {
+          "id": "image-avant",
+          "type": "image",
+          "asset": "images/l-urss-de-staline/avant.webp",
+          "alt": "Photographie en noir et blanc. Lénine, en costume, parle du haut d’une estrade en bois, devant une foule. À droite de l’estrade, sur des marches, deux hommes en casquette se tiennent debout. Le plus proche de nous, en uniforme, est Trotski.",
+          "caption": "Moscou, 5 mai 1920 : Lénine parle à des soldats qui partent au front. Trotski est debout à droite de l’estrade.",
+          "credit": "Photographe inconnu. Spaarnestad Photo. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "id": "image-retouche",
+          "type": "image",
+          "asset": "images/l-urss-de-staline/retouche.webp",
+          "alt": "La même photographie : Lénine parle du haut de l’estrade en bois, devant la foule. Mais à droite, sur les marches, Trotski n’est plus là. On ne voit plus que l’homme en casquette qui se tenait derrière lui.",
+          "caption": "La même photographie, retouchée plus tard : Trotski a disparu.",
+          "credit": "Photographe inconnu. Spaarnestad Photo. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 973
+        },
+        {
+          "id": "texte-ces-deux-images",
+          "type": "prose",
+          "text": "Ces deux images sont la même photographie. Sous Staline, on a effacé Trotski. Le régime ne supprime pas seulement ses adversaires : il veut aussi les faire disparaitre de l’histoire."
+        },
+        {
+          "id": "ex-compare-deux-photographies-disparu-seconde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Compare les deux photographies. Qui a disparu de la seconde ?",
+          "competencies": ["c4.his.urss.raconter-prise-pouvoir-staline"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-retouche"
+          },
+          "choices": [
+            {
+              "id": "choix-lenine",
+              "text": "Lénine",
+              "correct": false
+            },
+            {
+              "id": "choix-trotski",
+              "text": "Trotski",
+              "correct": true
+            },
+            {
+              "id": "choix-foule",
+              "text": "La foule",
+              "correct": false
+            }
+          ],
+          "explanation": "Son visage ne devait plus rappeler qu’il avait été un des chefs de la révolution."
+        },
+        {
+          "id": "ex-comment-staline-devient-il-maitre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Staline devient-il le maitre du Parti ?",
+          "competencies": ["c4.his.urss.raconter-prise-pouvoir-staline"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-gagne-elections-libres",
+              "text": "Il gagne des élections libres contre d’autres partis.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-place-hommes-fideles",
+              "text": "Il place des hommes fidèles et écarte ses rivaux.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-heritier-tsar",
+              "text": "Il est l’héritier du tsar.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le poste de secrétaire général lui donne le contrôle des nominations."
+        },
+        {
+          "id": "ex-vrai-ou-faux-photographie-ancienne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vrai ou faux : une photographie ancienne montre forcément ce qui s’est passé.",
+          "competencies": ["c4.his.urss.raconter-prise-pouvoir-staline"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vrai",
+              "text": "Vrai",
+              "correct": false
+            },
+            {
+              "id": "choix-faux",
+              "text": "Faux",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle peut être retouchée, recadrée ou mise en scène. Il faut toujours chercher qui l’a diffusée et pourquoi."
+        }
+      ]
+    },
+    {
+      "id": "transformer-economie-par-force",
+      "title": "Transformer l’économie par la force",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "tableau-deux-transformations-brutales",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Dans les campagnes", "Dans les usines"],
+          "rows": [
+            [
+              "Ce que l’État décide",
+              "La **collectivisation** : les paysans doivent donner leurs terres et leurs bêtes à une ferme collective, le **kolkhoze**",
+              "La **planification** : un plan de cinq ans fixe ce que chaque usine doit produire"
+            ],
+            ["À partir de", "1929", "1928"],
+            [
+              "Ce que l’État veut",
+              "Nourrir les villes et vendre du blé à l’étranger",
+              "Faire de l’URSS une grande puissance industrielle"
+            ],
+            [
+              "Ce qui se passe",
+              "Des révoltes, puis la famine",
+              "Une forte hausse de la production, mais un niveau de vie très bas"
+            ]
+          ],
+          "caption": "Deux transformations brutales"
+        },
+        {
+          "id": "image-affiche-urss",
+          "type": "image",
+          "asset": "images/l-urss-de-staline/affiche-urss.webp",
+          "alt": "Affiche en couleurs, rouge, noire et ocre, avec de grandes lettres russes. Un tracteur rouge roule en bas, près de tas de grains et de tissus. Derrière lui, une roue géante et une bande courbe montent vers une usine.",
+          "caption": "Affiche soviétique : « Accélérons le rythme de l’industrialisation de l’URSS en déposant notre argent dans les caisses d’épargne » (fin des années 1920 ou début des années 1930).",
+          "credit": "Affiche soviétique anonyme. London School of Economics. Wikimedia Commons, sans restriction connue",
+          "width": 714,
+          "height": 1000
+        },
+        {
+          "id": "texte-paysans-refusent-sont",
+          "type": "prose",
+          "text": "Les paysans qui refusent sont traités de **koulaks**, c’est-à-dire de paysans riches et ennemis du peuple. Environ **deux millions** de personnes sont déportées vers des régions froides et vides. Des agents de l’État fouillent les fermes et prennent le grain."
+        },
+        {
+          "id": "image-kolkhoze",
+          "type": "image",
+          "asset": "images/l-urss-de-staline/kolkhoze.webp",
+          "alt": "Photographie en noir et blanc. Devant un grand tas de paille, une personne en gros manteau tire une toile claire cachée au sol. Une autre, accroupie dans l’ombre, tient un sac.",
+          "caption": "Des agents découvrent du grain caché par des paysans, vers 1930-1933. La photographie a été prise pour la presse du régime.",
+          "credit": "Photographie : U. Druzhelubov. Wikimedia Commons, domaine public",
+          "width": 900,
+          "height": 619
+        },
+        {
+          "id": "texte-1932-1933-famine",
+          "type": "prose",
+          "text": "En **1932-1933**, une famine tue entre cinq et sept millions de personnes, surtout en **Ukraine** et au Kazakhstan. L’État continue pourtant de prendre le blé et empêche les affamés de partir. En Ukraine, environ quatre millions de personnes meurent. Les Ukrainiens appellent ce crime **Holodomor**, « extermination par la faim ». Le Parlement européen et plusieurs pays, dont la France, l’ont reconnu comme un **génocide**. Des historiens discutent encore de ce mot, pas de la responsabilité du pouvoir."
+        },
+        {
+          "id": "ex-kolkhoze",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un kolkhoze ?",
+          "competencies": ["c4.his.urss.expliquer-economie-collectivisee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ferme-collective",
+              "text": "Une ferme collective",
+              "correct": true
+            },
+            {
+              "id": "choix-prison",
+              "text": "Une prison",
+              "correct": false
+            },
+            {
+              "id": "choix-journal-parti",
+              "text": "Un journal du Parti",
+              "correct": false
+            }
+          ],
+          "explanation": "Les paysans y travaillent ensemble des terres qui ne leur appartiennent plus."
+        },
+        {
+          "id": "ex-sur-affiche-idee-courbe-monte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur l’affiche, quelle idée la courbe qui monte donne-t-elle ?",
+          "competencies": ["c4.his.urss.expliquer-economie-collectivisee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-affiche-urss"
+          },
+          "choices": [
+            {
+              "id": "choix-population-diminue",
+              "text": "La population diminue.",
+              "correct": false
+            },
+            {
+              "id": "choix-prix-pain-baisse",
+              "text": "Le prix du pain baisse.",
+              "correct": false
+            },
+            {
+              "id": "choix-economie-urss-progresse-vite",
+              "text": "L’économie de l’URSS progresse vite.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’affiche montre un avenir de machines et de blé. Elle ne dit rien des pénuries."
+        },
+        {
+          "id": "ex-pourquoi-famine-1932-1933-n",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la famine de 1932-1933 n’est-elle pas seulement un malheur naturel ?",
+          "competencies": ["c4.his.urss.expliquer-economie-collectivisee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-comete-detruit-recoltes",
+              "text": "Une comète a détruit les récoltes.",
+              "correct": false
+            },
+            {
+              "id": "choix-etat-empeche-affames-partir",
+              "text": "L’État empêche les affamés de partir.",
+              "correct": true
+            },
+            {
+              "id": "choix-paysans-ne-savaient-pas",
+              "text": "Les paysans ne savaient pas cultiver.",
+              "correct": false
+            },
+            {
+              "id": "choix-etat-prend-grain-paysans",
+              "text": "L’État prend le grain des paysans.",
+              "correct": true
+            }
+          ],
+          "explanation": "Des décisions politiques ont causé et aggravé la famine."
+        }
+      ]
+    },
+    {
+      "id": "faire-croire-faire-peur",
+      "title": "Faire croire et faire peur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-regime-totalitaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Régime totalitaire",
+          "text": "Un **régime totalitaire** est une dictature qui veut contrôler toute la société, jusqu’aux idées et à la vie privée. Il a un chef adoré, un parti unique, une idéologie obligatoire, une propagande partout et une police qui sème la terreur."
+        },
+        {
+          "id": "liste-culte-personnalite-portraits",
+          "type": "list",
+          "items": [
+            "**Le culte de la personnalité.** Des portraits de Staline sont affichés partout. Les poèmes, les films et les livres d’école le disent génial et bon.",
+            "**L’encadrement.** Les enfants entrent chez les **Pionniers**, puis les jeunes au **Komsomol**, l’organisation de jeunesse du Parti.",
+            "**La police politique.** Elle s’appelle le **NKVD** à partir de 1934. Elle arrête sur une simple dénonciation.",
+            "**Le Goulag.** Ce sont des camps de travail forcé. Environ **18 millions** de personnes y passent entre 1930 et 1953. Plus d’un million et demi y meurent."
+          ]
+        },
+        {
+          "id": "texte-1937-1938-pendant",
+          "type": "prose",
+          "text": "En **1937-1938**, pendant la **Grande Terreur**, environ **1,5 million** de personnes sont arrêtées et près de **700 000** sont exécutées : d’anciens chefs communistes, des officiers, des prêtres, des membres de minorités et des gens ordinaires. Des procès truqués sont montrés au public."
+        },
+        {
+          "id": "ex-quels-elements-montrent-urss-staline",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels éléments montrent que l’URSS de Staline est un régime totalitaire ?",
+          "competencies": ["c4.his.urss.decrire-terreur-propagande"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-presse-libre",
+              "text": "Une presse libre",
+              "correct": false
+            },
+            {
+              "id": "choix-culte-chef",
+              "text": "Un culte du chef",
+              "correct": true
+            },
+            {
+              "id": "choix-elections-entre-plusieurs-partis",
+              "text": "Des élections entre plusieurs partis",
+              "correct": false
+            },
+            {
+              "id": "choix-seul-parti-autorise",
+              "text": "Un seul parti autorisé",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut y ajouter la propagande, la police politique et l’encadrement de la jeunesse."
+        },
+        {
+          "id": "ex-comment-s-appelle-systeme-camps",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment s’appelle le système de camps de travail forcé en URSS ?",
+          "competencies": ["c4.his.urss.decrire-terreur-propagande"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Goulag", "le Goulag", "goulag", "le goulag"],
+          "caseSensitive": false,
+          "explanation": "Les prisonniers y construisent des canaux, abattent des arbres, creusent des mines."
+        },
+        {
+          "id": "ex-pourquoi-terreur-touche-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la terreur touche-t-elle aussi des communistes fidèles ?",
+          "competencies": ["c4.his.urss.decrire-terreur-propagande"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parce-ils-voulaient-tous",
+              "text": "Parce qu’ils voulaient tous le retour du tsar",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-parti-interdit",
+              "text": "Parce que le Parti est interdit",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-personne-ne-se",
+              "text": "Pour que personne ne se sente à l’abri et ne critique Staline",
+              "correct": true
+            }
+          ],
+          "explanation": "La peur fait taire tout le monde, même dans le Parti."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.urss.expliquer-economie-collectivisee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "À la campagne, l’État impose la {}. Dans l’industrie, un {} de cinq ans fixe la production.",
+          "bank": ["collectivisation", "décolonisation", "plan", "traité"],
+          "expected": ["collectivisation", "plan"],
+          "explanation": "Ce sont les deux piliers de l’économie dirigée par l’État."
+        },
+        {
+          "id": "ex-evenement-ouvre-lutte-pour-succeder",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement ouvre la lutte pour succéder au chef de l’URSS ?",
+          "competencies": ["c4.his.urss.raconter-prise-pouvoir-staline"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mort-lenine-1924",
+              "text": "La mort de Lénine en 1924",
+              "correct": true
+            },
+            {
+              "id": "choix-armistice-1918",
+              "text": "L’armistice de 1918",
+              "correct": false
+            },
+            {
+              "id": "choix-famine-1932",
+              "text": "La famine de 1932",
+              "correct": false
+            }
+          ],
+          "explanation": "Aucune règle ne disait qui devait lui succéder."
+        },
+        {
+          "id": "ex-classe-ces-faits-dans-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Classe ces faits dans l’ordre.",
+          "competencies": [
+            "c4.his.urss.raconter-prise-pouvoir-staline",
+            "c4.his.urss.decrire-terreur-propagande"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grande-terreur-mort-lenine",
+              "text": "Grande Terreur, mort de Lénine, exil de Trotski",
+              "correct": false
+            },
+            {
+              "id": "choix-mort-lenine-exil-trotski",
+              "text": "Mort de Lénine, exil de Trotski, Grande Terreur",
+              "correct": true
+            },
+            {
+              "id": "choix-exil-trotski-grande-terreur",
+              "text": "Exil de Trotski, Grande Terreur, mort de Lénine",
+              "correct": false
+            }
+          ],
+          "explanation": "1924, 1929, 1937-1938."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-outils",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment des outils de propagande : une image et des textes.",
+          "competencies": ["c4.his.urss.decrire-terreur-propagande"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Dans chaque classe, un portrait de Staline est accroché au mur, et les élèves récitent des poèmes à sa gloire.",
+          "expected": [4, 16],
+          "explanation": "La propagande passe aussi par l’école. C’est un exemple de culte de la personnalité."
+        },
+        {
+          "id": "ex-affiche-officielle-1933-montre-paysans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une affiche officielle de 1933 montre des paysans joyeux devant une montagne de blé. Que peut en tirer l’historien ?",
+          "competencies": [
+            "c4.his.urss.expliquer-economie-collectivisee",
+            "c4.his.urss.decrire-terreur-propagande"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-prouve-personne-n",
+              "text": "Elle prouve que personne n’avait faim.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ne-sert-rien",
+              "text": "Elle ne sert à rien.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-montre-regime-voulait",
+              "text": "Elle montre ce que le régime voulait faire croire.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un document de propagande renseigne sur son auteur et sur son but. Il faut le croiser avec d’autres sources."
+        },
+        {
+          "id": "ex-montre-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en six ou sept phrases que l’URSS de Staline est un régime totalitaire.",
+          "competencies": [
+            "c4.his.urss.raconter-prise-pouvoir-staline",
+            "c4.his.urss.decrire-terreur-propagande"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Rappelle qui est Staline et depuis quand il dirige.",
+            "Donne un exemple de propagande.",
+            "Donne un exemple de terreur.",
+            "Explique le contrôle de l’économie."
+          ],
+          "checklist": [
+            "J’ai donné la définition de « totalitaire ».",
+            "J’ai cité deux dates.",
+            "J’ai donné un chiffre."
+          ],
+          "solution": "Staline élimine ses rivaux après la mort de Lénine et dirige seul l’URSS à partir de 1929. Son régime est totalitaire, car il veut contrôler toute la société. Le Parti communiste est le seul autorisé. La propagande montre partout le portrait du chef, et même des photographies sont truquées. L’État contrôle l’économie : il impose les kolkhozes aux paysans et des plans aux usines. Ceux qui résistent sont déportés, et la famine de 1932-1933 fait des millions de morts. En 1937-1938, la Grande Terreur envoie des innocents à la mort ou au Goulag."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "id": "refonder-la-republique",
+  "title": "1944-1947 : refonder la République, redéfinir la démocratie",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter le retour de la République",
+            "expliquer le vote des femmes et son importance",
+            "expliquer les réformes inspirées par la Résistance"
+          ]
+        },
+        {
+          "id": "texte-ete-1944-france",
+          "type": "prose",
+          "text": "À l’été **1944**, la France est peu à peu libérée. Il faut tout refaire : un État, des lois, une économie. Et cette fois, la démocratie doit être plus juste qu’avant la guerre."
+        },
+        {
+          "id": "ex-regime-petain-avait-il-mis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime Pétain avait-il mis à la place de la République ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etat-francais-vichy",
+              "text": "L’État français, à Vichy",
+              "correct": true
+            },
+            {
+              "id": "choix-empire",
+              "text": "L’Empire",
+              "correct": false
+            },
+            {
+              "id": "choix-ve-republique",
+              "text": "La Ve République",
+              "correct": false
+            }
+          ],
+          "explanation": "De Gaulle considère que ce régime n’a jamais été légal."
+        },
+        {
+          "id": "ex-preside-premiere-reunion-cnr-mai",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui préside la première réunion du CNR, en mai 1943 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-leon-blum",
+              "text": "Léon Blum",
+              "correct": false
+            },
+            {
+              "id": "choix-philippe-petain",
+              "text": "Philippe Pétain",
+              "correct": false
+            },
+            {
+              "id": "choix-jean-moulin",
+              "text": "Jean Moulin",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Conseil national de la Résistance réunit des mouvements, des partis et des syndicats."
+        }
+      ]
+    },
+    {
+      "id": "retour-republique",
+      "title": "Le retour de la République",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-champs-elysees",
+          "type": "image",
+          "asset": "images/refonder-la-republique/champs-elysees.webp",
+          "alt": "Photographie en couleurs. Une foule immense borde une large avenue, jusqu’à l’Arc de triomphe. Des véhicules militaires avancent au milieu. Une banderole dit « Vive de Gaulle ».",
+          "caption": "Paris, 26 aout 1944 : la foule fête la Libération sur les Champs-Élysées.",
+          "credit": "Photographie : Jack Downey. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 1005
+        },
+        {
+          "id": "texte-gprf-gouvernement-provisoire",
+          "type": "prose",
+          "text": "Le **GPRF**, le Gouvernement provisoire de la République française, est créé à **Alger** en juin 1944. **De Gaulle** le dirige. Il s’installe à Paris à la fin du mois d’aout. L’ordonnance du **9 aout 1944** déclare que la République n’a jamais cessé d’exister en droit. Les lois de Vichy contraires à la République, comme le statut des Juifs, sont annulées."
+        },
+        {
+          "id": "liste-punir-epuration-sanctionne",
+          "type": "list",
+          "items": [
+            "**Punir.** L’**épuration** sanctionne les collaborateurs. Près de 10 000 personnes sont tuées, le plus souvent sans procès, autour de la Libération. Puis des tribunaux prennent le relais. Pétain est condamné à mort ; sa peine devient la prison à vie.",
+            "**Nourrir et reconstruire.** Le pain reste rationné jusqu’en 1949. Des milliers de ponts et de nombreuses gares sont détruits.",
+            "**Décider.** Le 21 octobre 1945, les Français refusent par référendum le retour de la Troisième République."
+          ]
+        },
+        {
+          "id": "frise-liberation",
+          "type": "timeline",
+          "title": "De la Libération à la Quatrième République",
+          "from": 1944,
+          "to": 1948,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Gouvernement provisoire",
+              "from": 1944,
+              "to": 1946,
+              "tone": 1
+            },
+            {
+              "name": "Quatrième République",
+              "from": 1946,
+              "to": 1948,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Libération de Paris",
+              "year": 1944
+            },
+            {
+              "name": "Sécurité sociale, premières élections",
+              "year": 1945
+            },
+            {
+              "name": "Nouvelle Constitution",
+              "year": 1946
+            }
+          ]
+        },
+        {
+          "id": "texte-deputes-preparent-nouvelle",
+          "type": "prose",
+          "text": "Les députés préparent une nouvelle Constitution. De Gaulle juge qu’elle donnera trop peu de pouvoir au gouvernement : il quitte le pouvoir en janvier **1946**. Les Français rejettent un premier projet en mai, puis en acceptent un second en octobre. La **Quatrième République** nait avec la Constitution du **27 octobre 1946**."
+        },
+        {
+          "id": "ex-dit-ordonnance-9-aout-1944",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que dit l’ordonnance du 9 aout 1944 ?",
+          "competencies": ["c4.his.liberation.raconter-retour-republique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vichy-reste-gouvernement-legal",
+              "text": "Vichy reste le gouvernement légal.",
+              "correct": false
+            },
+            {
+              "id": "choix-republique-n-jamais-cesse",
+              "text": "La République n’a jamais cessé d’exister en droit.",
+              "correct": true
+            },
+            {
+              "id": "choix-france-devient-monarchie",
+              "text": "La France devient une monarchie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Vichy est donc vu comme un régime de fait, sans valeur légale."
+        },
+        {
+          "id": "ex-veut-dire-epuration-1944-1945",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « épuration » en 1944-1945 ?",
+          "competencies": ["c4.his.liberation.raconter-retour-republique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-punition-collaborateurs",
+              "text": "La punition des collaborateurs",
+              "correct": true
+            },
+            {
+              "id": "choix-nettoyage-rues",
+              "text": "Le nettoyage des rues",
+              "correct": false
+            },
+            {
+              "id": "choix-reconstruction-ponts",
+              "text": "La reconstruction des ponts",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle commence dans la violence, puis passe par des tribunaux."
+        },
+        {
+          "id": "ex-sigle-designe-gouvernement-dirige-par",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel sigle désigne le gouvernement dirigé par de Gaulle en 1944 ?",
+          "competencies": ["c4.his.liberation.raconter-retour-republique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["GPRF", "le GPRF", "G.P.R.F."],
+          "caseSensitive": false,
+          "explanation": "Gouvernement provisoire de la République française."
+        }
+      ]
+    },
+    {
+      "id": "femmes-deviennent-electrices",
+      "title": "Les femmes deviennent électrices",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-affiche-vote",
+          "type": "image",
+          "asset": "images/refonder-la-republique/affiche-vote.webp",
+          "alt": "Affiche ancienne. Une femme au bonnet rouge, Marianne, hésite, une enveloppe à la main, devant une urne. Texte : « Ne votons pas à la légère ! L’union a sauvé la France… Moi, si l’on me consultait, je voterais pour le candidat unioniste ».",
+          "caption": "Affiche électorale d’Adrien Barrère, 1928. Marianne représente la République, mais les Françaises ne votent pas.",
+          "credit": "Affiche d’Adrien Barrère. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 853,
+          "height": 1100
+        },
+        {
+          "id": "texte-si-on-me",
+          "type": "prose",
+          "text": "« **Si l’on me consultait** » : en 1928, aucune femme ne vote en France. Des militantes, les **suffragistes**, le demandent depuis longtemps. La Chambre des députés vote oui plusieurs fois, mais le **Sénat** bloque."
+        },
+        {
+          "id": "texte-ord44",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Gouvernement provisoire",
+          "work": "Ordonnance du 21 avril 1944, article 17",
+          "date": "21 avril 1944",
+          "edition": "Digithèque MJP, université de Perpignan. Extrait",
+          "passages": [
+            {
+              "text": "Les femmes sont électrices et éligibles dans les mêmes conditions que les hommes."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "électrices",
+              "definition": "qui ont le droit de voter"
+            },
+            {
+              "term": "éligibles",
+              "definition": "qui ont le droit d’être élues"
+            }
+          ]
+        },
+        {
+          "id": "texte-ordonnance-signee-alger",
+          "type": "prose",
+          "text": "L’ordonnance est signée à Alger le **21 avril 1944**. Les femmes votent pour la première fois le **29 avril 1945**, aux élections municipales. Le 21 octobre, **33 femmes** sont élues à l’Assemblée, sur 586 députés. C’est tard : les Néo-Zélandaises votent depuis 1893, les Allemandes depuis 1918, les Britanniques depuis 1918 aussi (à égalité avec les hommes en 1928), les Turques depuis les années 1930."
+        },
+        {
+          "id": "def-suffrage-universel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Suffrage universel",
+          "text": "Le **suffrage universel** donne le droit de vote à tous les citoyens adultes. En France, en 1848, il ne concernait que les **hommes**. Il ne devient vraiment universel qu’avec les femmes, en 1944."
+        },
+        {
+          "id": "piege-pas-encore-toutes",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas encore toutes",
+          "text": "En **Algérie** et dans d’autres colonies, beaucoup de femmes et d’hommes n’ont toujours pas les mêmes droits politiques que les autres. La plupart des Algériennes musulmanes ne votent qu’à partir de 1958."
+        },
+        {
+          "id": "ex-pourquoi-affiche-1928-elle-surprenante",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’affiche de 1928 est-elle surprenante ?",
+          "competencies": ["c4.his.liberation.expliquer-vote-femmes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-affiche-vote"
+          },
+          "choices": [
+            {
+              "id": "choix-elle-montre-reine",
+              "text": "Elle montre une reine.",
+              "correct": false
+            },
+            {
+              "id": "choix-femme-y-fait-campagne",
+              "text": "Une femme y fait campagne, alors que les femmes n’ont pas le droit de voter.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-annonce-vote-femmes",
+              "text": "Elle annonce le vote des femmes pour 1928.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le dessinateur s’en amuse avec « si l’on me consultait »."
+        },
+        {
+          "id": "ex-apres-ordonnance-peuvent-faire-femmes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’ordonnance, que peuvent faire les femmes ?",
+          "competencies": ["c4.his.liberation.expliquer-vote-femmes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-ord44"
+          },
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-voter-seulement-si-elles",
+              "text": "Voter seulement si elles sont mariées",
+              "correct": false
+            },
+            {
+              "id": "choix-etre-elues",
+              "text": "Être élues",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-conseiller-hommes",
+              "text": "Seulement conseiller les hommes",
+              "correct": false
+            },
+            {
+              "id": "choix-voter",
+              "text": "Voter",
+              "correct": true
+            }
+          ],
+          "explanation": "« Électrices et éligibles » : éligible veut dire « qui peut être élu »."
+        },
+        {
+          "id": "ex-quand-francaises-votent-elles-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand les Françaises votent-elles pour la première fois ?",
+          "competencies": ["c4.his.liberation.expliquer-vote-femmes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1848",
+              "text": "En 1848",
+              "correct": false
+            },
+            {
+              "id": "choix-1936",
+              "text": "En 1936",
+              "correct": false
+            },
+            {
+              "id": "choix-avril-1945",
+              "text": "En avril 1945",
+              "correct": true
+            }
+          ],
+          "explanation": "L’ordonnance date de 1944, le premier vote de 1945."
+        }
+      ]
+    },
+    {
+      "id": "democratie-plus-sociale",
+      "title": "Une démocratie plus sociale",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-cnr",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Conseil national de la Résistance",
+          "work": "Programme d’action",
+          "date": "15 mars 1944",
+          "edition": "Cité par Wikipédia, article « Programme du Conseil national de la Résistance ». Extrait",
+          "passages": [
+            {
+              "text": "un plan complet de sécurité sociale, visant à assurer à tous les citoyens des moyens d’existence, dans tous les cas où ils sont incapables de se le procurer par le travail"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "moyens d’existence",
+              "definition": "de quoi vivre : se nourrir, se loger, se soigner"
+            }
+          ]
+        },
+        {
+          "id": "texte-programme-ecrit-secret",
+          "type": "prose",
+          "text": "Ce programme est écrit **en secret**, en mars 1944, par des résistants qui risquent leur vie. Ils sont communistes, socialistes, chrétiens ou gaullistes. Ils veulent que la liberté s’accompagne de droits **sociaux**."
+        },
+        {
+          "id": "tableau-idees-devenues-lois",
+          "type": "table",
+          "headers": ["Réforme", "Date", "But"],
+          "rows": [
+            ["**Comités d’entreprise**", "1945", "Donner aux salariés une voix dans l’entreprise"],
+            [
+              "**Sécurité sociale**",
+              "1945",
+              "Protéger contre la maladie, la vieillesse, les accidents du travail"
+            ],
+            [
+              "**Nationalisations** : mines, électricité, gaz, Renault, grandes banques",
+              "1944-1946",
+              "Faire gérer par l’État des entreprises essentielles"
+            ],
+            [
+              "**Préambule de la Constitution**",
+              "1946",
+              "Inscrire des droits sociaux dans la loi la plus haute"
+            ]
+          ],
+          "caption": "Des idées devenues des lois"
+        },
+        {
+          "id": "def-securite-sociale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sécurité sociale",
+          "text": "La **Sécurité sociale** repose sur la **solidarité**. Ceux qui travaillent versent des **cotisations**. En échange, chacun est aidé quand il est malade, âgé ou quand il a des enfants. Le ministre communiste **Ambroise Croizat** et le haut fonctionnaire **Pierre Laroque** l’ont mise en place."
+        },
+        {
+          "id": "texte-preambule",
+          "type": "extract",
+          "layout": "prose",
+          "author": "République française",
+          "work": "Préambule de la Constitution du 27 octobre 1946",
+          "date": "1946",
+          "edition": "Conseil constitutionnel. Extraits",
+          "passages": [
+            {
+              "text": "La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l’homme."
+            },
+            {
+              "text": "[La Nation] garantit à tous, notamment à l’enfant, à la mère et aux vieux travailleurs, la protection de la santé, la sécurité matérielle, le repos et les loisirs."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "garantit",
+              "definition": "promet et protège par la loi"
+            },
+            {
+              "term": "Nation",
+              "definition": "l’ensemble des citoyens, représenté par l’État"
+            }
+          ]
+        },
+        {
+          "id": "texte-preambule-toujours-vigueur",
+          "type": "prose",
+          "text": "Ce préambule est **toujours en vigueur** : la Constitution actuelle y renvoie."
+        },
+        {
+          "id": "ex-lien-entre-programme-cnr-securite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le lien entre le programme du CNR et la Sécurité sociale ?",
+          "competencies": ["c4.his.liberation.expliquer-programme-cnr"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-cnr"
+          },
+          "choices": [
+            {
+              "id": "choix-programme-voulait-supprimer",
+              "text": "Le programme voulait la supprimer.",
+              "correct": false
+            },
+            {
+              "id": "choix-programme-demandait-elle-creee",
+              "text": "Le programme la demandait, et elle est créée en 1945.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-n-y-aucun",
+              "text": "Il n’y a aucun lien.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte réclame un « plan complet de sécurité sociale »."
+        },
+        {
+          "id": "ex-comment-securite-sociale-fonctionne-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment la Sécurité sociale fonctionne-t-elle ?",
+          "competencies": ["c4.his.liberation.expliquer-programme-cnr"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-travailleurs-cotisent-chacun-aide",
+              "text": "Les travailleurs cotisent, et chacun est aidé en cas de besoin.",
+              "correct": true
+            },
+            {
+              "id": "choix-chacun-paie-seulement-pour",
+              "text": "Chacun paie seulement pour soi.",
+              "correct": false
+            },
+            {
+              "id": "choix-seuls-plus-riches-sont",
+              "text": "Seuls les plus riches sont aidés.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le principe de solidarité."
+        },
+        {
+          "id": "ex-veut-dire-nationaliser-entreprise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « nationaliser » une entreprise ?",
+          "competencies": ["c4.his.liberation.expliquer-programme-cnr"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vendre-autre-pays",
+              "text": "La vendre à un autre pays",
+              "correct": false
+            },
+            {
+              "id": "choix-fermer",
+              "text": "La fermer",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-passer-proprietaires-prives",
+              "text": "La faire passer de propriétaires privés à l’État",
+              "correct": true
+            }
+          ],
+          "explanation": "Renault, par exemple, est nationalisée en 1945, aussi pour punir la collaboration de son patron."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.liberation.expliquer-vote-femmes",
+            "c4.his.liberation.expliquer-programme-cnr"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "En 1944, les {} obtiennent le droit de vote. En 1945, la {} protège contre la maladie et la vieillesse.",
+          "bank": ["colonies", "femmes", "Milice", "Sécurité sociale"],
+          "expected": ["femmes", "Sécurité sociale"],
+          "explanation": "La démocratie devient à la fois plus large et plus sociale."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.liberation.raconter-retour-republique",
+            "c4.his.liberation.expliquer-vote-femmes"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-premier-vote-femmes-programme",
+              "text": "Premier vote des femmes, programme du CNR, Constitution de 1946, libération de Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-liberation-paris-constitution-1946",
+              "text": "Libération de Paris, Constitution de 1946, programme du CNR, premier vote des femmes",
+              "correct": false
+            },
+            {
+              "id": "choix-programme-cnr-liberation-paris",
+              "text": "Programme du CNR, libération de Paris, premier vote des femmes, Constitution de 1946",
+              "correct": true
+            }
+          ],
+          "explanation": "Mars 1944, aout 1944, avril 1945, octobre 1946."
+        },
+        {
+          "id": "ex-pourquoi-gaulle-quitte-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi de Gaulle quitte-t-il le pouvoir en janvier 1946 ?",
+          "competencies": ["c4.his.liberation.raconter-retour-republique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-perdu-guerre",
+              "text": "Il a perdu la guerre.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-desaccord-avec-regime",
+              "text": "Il est en désaccord avec le régime que préparent les partis.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-elu-president-etats",
+              "text": "Il est élu président des États-Unis.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il voulait un président fort. Il y parviendra en 1958."
+        },
+        {
+          "id": "ex-eleve-ecrit-suffrage-universel-france",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « Le suffrage est universel en France depuis 1848. » Que lui réponds-tu ?",
+          "competencies": ["c4.his.liberation.expliquer-vote-femmes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1848-seuls-hommes-votent",
+              "text": "En 1848, seuls les hommes votent. Il faut attendre 1944 pour les femmes.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-exact",
+              "text": "C’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-personne-ne-votait-1848",
+              "text": "Personne ne votait en 1848.",
+              "correct": false
+            }
+          ],
+          "explanation": "Pendant près d’un siècle, on a dit « universel » en oubliant la moitié de la population."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases comment la France refonde la République entre 1944 et 1947.",
+          "competencies": [
+            "c4.his.liberation.raconter-retour-republique",
+            "c4.his.liberation.expliquer-vote-femmes",
+            "c4.his.liberation.expliquer-programme-cnr"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Explique la situation à la Libération.",
+            "Parle du vote des femmes.",
+            "Parle d’une réforme sociale.",
+            "Termine par la nouvelle Constitution."
+          ],
+          "checklist": [
+            "J’ai cité de Gaulle et le CNR.",
+            "J’ai donné trois dates.",
+            "J’ai expliqué à quoi servent les réformes."
+          ],
+          "solution": "En 1944, la France est libérée et le gouvernement provisoire de De Gaulle rétablit la République. Les lois racistes de Vichy sont annulées. Par l’ordonnance du 21 avril 1944, les femmes obtiennent le droit de voter et d’être élues. Elles votent pour la première fois en avril 1945. La même année, la Sécurité sociale est créée, comme le demandait le programme du CNR. Elle protège les travailleurs contre la maladie et la vieillesse. Enfin, la Constitution d’octobre 1946 fonde la Quatrième République et reconnait des droits sociaux."
+        }
+      ]
+    }
+  ]
+}

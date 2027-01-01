@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 1,
+  "id": "l-allemagne-nazie",
+  "title": "L’Allemagne nazie",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer l’arrivée d’Hitler au pouvoir",
+            "décrire la dictature nazie",
+            "expliquer l’idéologie nazie et les persécutions des Juifs avant la guerre"
+          ]
+        },
+        {
+          "id": "texte-1919-allemagne-devient",
+          "type": "prose",
+          "text": "En **1919**, l’Allemagne devient une république démocratique. Quatorze ans plus tard, **Adolf Hitler** la détruit en quelques mois. Comment un pays d’écoles, de savants et de journaux a-t-il pu basculer ?"
+        },
+        {
+          "id": "ex-traite-allemagne-signe-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel traité l’Allemagne signe-t-elle en 1919 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-traite-rome",
+              "text": "Le traité de Rome",
+              "correct": false
+            },
+            {
+              "id": "choix-accords-paris",
+              "text": "Les accords de Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-traite-versailles",
+              "text": "Le traité de Versailles",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup d’Allemands l’appellent un *Diktat*, une paix imposée."
+        },
+        {
+          "id": "ex-regime-totalitaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un régime totalitaire ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dictature-veut-controler-toute",
+              "text": "Une dictature qui veut contrôler toute la société",
+              "correct": true
+            },
+            {
+              "id": "choix-republique-avec-plusieurs-partis",
+              "text": "Une république avec plusieurs partis",
+              "correct": false
+            },
+            {
+              "id": "choix-monarchie-sans-armee",
+              "text": "Une monarchie sans armée",
+              "correct": false
+            }
+          ],
+          "explanation": "L’URSS de Staline en est un exemple."
+        }
+      ]
+    },
+    {
+      "id": "hitler-arrive-pouvoir",
+      "title": "Hitler arrive au pouvoir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "graphique-voix-obtenues-par",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Voix obtenues par le parti nazi aux élections législatives",
+          "yLabel": "Part des voix (en %)",
+          "series": [
+            {
+              "label": "Part des voix (en %)",
+              "data": [
+                {
+                  "label": "1928",
+                  "value": 2.6
+                },
+                {
+                  "label": "1930",
+                  "value": 18.3
+                },
+                {
+                  "label": "Juillet 1932",
+                  "value": 37.3
+                },
+                {
+                  "label": "Nov. 1932",
+                  "value": 33.1
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres de la part des voix du parti nazi. 1928 : 2,6 pour cent. 1930 : 18,3 pour cent. Juillet 1932 : 37,3 pour cent. Novembre 1932 : 33,1 pour cent."
+        },
+        {
+          "id": "ex-apres-graphique-quand-parti-nazi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, quand le parti nazi progresse-t-il fortement ?",
+          "competencies": ["c4.his.nazisme.expliquer-arrivee-hitler"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-avant-1928-pendant-prosperite",
+              "text": "Avant 1928, pendant la prospérité",
+              "correct": false
+            },
+            {
+              "id": "choix-apres-1929-pendant-crise",
+              "text": "Après 1929, pendant la crise",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-apres-1933",
+              "text": "Seulement après 1933",
+              "correct": false
+            }
+          ],
+          "explanation": "Il passe de 2,6 % des voix en 1928 à 37,3 % en juillet 1932."
+        },
+        {
+          "id": "liste-rancune-hitler-accuse",
+          "type": "list",
+          "items": [
+            "**La rancune.** Hitler accuse le traité de Versailles et prétend que l’armée allemande a été trahie par les Juifs et les communistes. C’est un mensonge.",
+            "**La crise.** En **1929**, la Bourse de New York s’effondre. C’est le début de la **Grande Dépression**. En 1932, l’Allemagne compte environ **six millions** de chômeurs.",
+            "**La peur.** Des industriels et des gens des classes moyennes craignent une révolution communiste.",
+            "**La violence.** Les **SA**, la milice nazie en chemises brunes, attaquent les adversaires dans la rue."
+          ]
+        },
+        {
+          "id": "def-nsdap",
+          "type": "callout",
+          "variant": "definition",
+          "title": "NSDAP",
+          "text": "Le **NSDAP** est le parti national-socialiste des travailleurs allemands. On dit « parti **nazi** ». Hitler le dirige depuis 1921."
+        },
+        {
+          "id": "texte-parti-nazi-n",
+          "type": "prose",
+          "text": "Le parti nazi n’a jamais obtenu la majorité des voix dans une élection libre. Mais il devient le premier parti du pays. Des hommes politiques conservateurs pensent pouvoir utiliser Hitler et le contrôler. Le **30 janvier 1933**, le président **Hindenburg** le nomme **chancelier**, c’est-à-dire chef du gouvernement."
+        },
+        {
+          "id": "ex-comment-hitler-devient-il-chancelier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Hitler devient-il chancelier ?",
+          "competencies": ["c4.his.nazisme.expliquer-arrivee-hitler"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-gagne-guerre-civile",
+              "text": "Il gagne une guerre civile.",
+              "correct": false
+            },
+            {
+              "id": "choix-president-nomme",
+              "text": "Le président le nomme.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-obtient-plus-moitie",
+              "text": "Il obtient plus de la moitié des voix.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il arrive au pouvoir en respectant les formes légales, puis il détruit la démocratie."
+        },
+        {
+          "id": "ex-quelles-raisons-aident-hitler-gagner",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles raisons aident Hitler à gagner des voix ?",
+          "competencies": ["c4.his.nazisme.expliquer-arrivee-hitler"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-victoire-1918",
+              "text": "La victoire de 1918",
+              "correct": false
+            },
+            {
+              "id": "choix-rejet-traite-versailles",
+              "text": "Le rejet du traité de Versailles",
+              "correct": true
+            },
+            {
+              "id": "choix-baisse-nombre-chomeurs",
+              "text": "La baisse du nombre de chômeurs",
+              "correct": false
+            },
+            {
+              "id": "choix-chomage-masse",
+              "text": "Le chômage de masse",
+              "correct": true
+            }
+          ],
+          "explanation": "La crise et la rancune rendent ses promesses séduisantes."
+        }
+      ]
+    },
+    {
+      "id": "dictature-quelques-mois",
+      "title": "Une dictature en quelques mois",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "etapes-democratie-detruite",
+          "type": "steps",
+          "title": "La démocratie détruite",
+          "steps": [
+            {
+              "text": "**Février 1933.** Le **Reichstag**, le parlement, brule. Hitler accuse les communistes et supprime les libertés."
+            },
+            {
+              "text": "**Mars 1933.** Le premier grand camp de concentration ouvre à **Dachau**, pour les opposants. Le parlement, sous la menace, donne les pleins pouvoirs à Hitler."
+            },
+            {
+              "text": "**Juillet 1933.** Le parti nazi devient le seul parti autorisé."
+            },
+            {
+              "text": "**Aout 1934.** À la mort de Hindenburg, Hitler devient chef de l’État. On doit l’appeler *Führer*, « guide »."
+            }
+          ]
+        },
+        {
+          "id": "image-nuremberg",
+          "type": "image",
+          "asset": "images/l-allemagne-nazie/nuremberg.webp",
+          "alt": "Photographie en noir et blanc prise de haut. Une place immense est remplie d’hommes, rangés en blocs parfaitement alignés. Trois hommes se tiennent seuls dans l’espace vide du milieu. Au fond, trois grands drapeaux à croix gammée.",
+          "caption": "Le congrès du parti nazi à Nuremberg, en septembre 1934.",
+          "credit": "Photographe inconnu. Bundesarchiv, Bild 102-16196. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 349
+        },
+        {
+          "id": "texte-ces-congres-sont",
+          "type": "prose",
+          "text": "Ces congrès sont de la **propagande**. Tout est mis en scène : les hommes ne sont plus que des points dans la foule, tournés vers le chef. **Joseph Goebbels**, le ministre de la Propagande, contrôle la radio, le cinéma, la presse et les livres."
+        },
+        {
+          "id": "tableau-comment-regime-tient",
+          "type": "table",
+          "headers": ["Moyen de contrôle", "Exemple"],
+          "rows": [
+            [
+              "Encadrer la jeunesse",
+              "Les **Jeunesses hitlériennes** préparent les garçons à la guerre. Les filles ont leur propre organisation. Ces organisations deviennent obligatoires dans la seconde moitié des années 1930."
+            ],
+            ["Surveiller", "La **Gestapo**, la police politique, s’appuie sur les dénonciations."],
+            [
+              "Terroriser",
+              "La **SS**, une milice très fidèle à Hitler, dirige les camps de concentration."
+            ],
+            [
+              "Donner du travail",
+              "Grands chantiers et fabrication d’armes. Le chômage baisse, mais le pays prépare la guerre."
+            ]
+          ],
+          "caption": "Comment le régime tient la société"
+        },
+        {
+          "id": "image-autodafe",
+          "type": "image",
+          "asset": "images/l-allemagne-nazie/autodafe.webp",
+          "alt": "Photographie en noir et blanc prise de nuit. Un grand tas de livres brule. Derrière, une foule regarde, dont des hommes en uniforme. Beaucoup tendent le bras droit.",
+          "caption": "Berlin, mai 1933 : des étudiants et des SA brulent des livres d’auteurs juifs, pacifistes ou de gauche.",
+          "credit": "Photographie : Georg Pahl. Bundesarchiv, Bild 102-14597. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 1280,
+          "height": 973
+        },
+        {
+          "id": "ex-montre-photographie-congres-nuremberg",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la photographie du congrès de Nuremberg ?",
+          "competencies": ["c4.his.nazisme.decrire-regime-nazi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-nuremberg"
+          },
+          "choices": [
+            {
+              "id": "choix-hommes-choisissent-librement-leur",
+              "text": "Les hommes choisissent librement leur place.",
+              "correct": false
+            },
+            {
+              "id": "choix-parti-nazi-peu-membres",
+              "text": "Le parti nazi a peu de membres.",
+              "correct": false
+            },
+            {
+              "id": "choix-regime-veut-faire-admirer",
+              "text": "Le régime veut faire admirer sa force et son chef.",
+              "correct": true
+            }
+          ],
+          "explanation": "La photographie elle-même sert la propagande : elle efface les individus."
+        },
+        {
+          "id": "ex-comment-s-appelle-police-politique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment s’appelle la police politique du régime nazi ?",
+          "competencies": ["c4.his.nazisme.decrire-regime-nazi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gestapo",
+              "text": "La Gestapo",
+              "correct": true
+            },
+            {
+              "id": "choix-goulag",
+              "text": "Le Goulag",
+              "correct": false
+            },
+            {
+              "id": "choix-reichstag",
+              "text": "Le Reichstag",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Goulag désigne les camps soviétiques. Le Reichstag est le parlement allemand."
+        },
+        {
+          "id": "ex-pourquoi-nazis-brulent-ils-livres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les nazis brulent-ils des livres ?",
+          "competencies": ["c4.his.nazisme.decrire-regime-nazi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-autodafe"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-chauffer-ville",
+              "text": "Pour chauffer la ville",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-feter-victoire-militaire",
+              "text": "Pour fêter une victoire militaire",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-faire-disparaitre-idees",
+              "text": "Pour faire disparaitre des idées qu’ils rejettent",
+              "correct": true
+            }
+          ],
+          "explanation": "Un régime totalitaire veut décider de ce que les gens lisent et pensent."
+        }
+      ]
+    },
+    {
+      "id": "ideologie-raciste",
+      "title": "Une idéologie raciste",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-dans-mein-kampf",
+          "type": "prose",
+          "text": "Dans *Mein Kampf*, un livre publié en 1925-1926, Hitler affirme que l’humanité est divisée en races inégales. Il place au sommet une prétendue race **aryenne**. C’est **faux** : il n’existe pas de races humaines. Mais cette idée devient la base des lois."
+        },
+        {
+          "id": "def-antisemitisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Antisémitisme",
+          "text": "L’**antisémitisme** est la haine des Juifs. Il existe depuis longtemps en Europe. Les nazis en font le centre de leur politique : ils présentent les Juifs, moins de 1 % de la population allemande, comme responsables de tous les malheurs."
+        },
+        {
+          "id": "image-boycott",
+          "type": "image",
+          "asset": "images/l-allemagne-nazie/boycott.webp",
+          "alt": "Photographie en noir et blanc. Devant la vitrine d’un magasin, deux hommes en uniforme nazi fixent une affiche en allemand. L’un porte un brassard à croix gammée. À gauche, une femme en manteau sombre regarde.",
+          "caption": "Berlin, 1er avril 1933 : des SA appellent à ne plus acheter dans les magasins tenus par des Juifs. L’affiche dit : « Allemands, défendez-vous ! N’achetez pas chez les Juifs ! »",
+          "credit": "Photographie : Georg Pahl. Bundesarchiv, Bild 102-14468. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 330
+        },
+        {
+          "id": "etapes-persecutions-plus-plus",
+          "type": "steps",
+          "title": "Des persécutions de plus en plus dures",
+          "steps": [
+            {
+              "text": "**Avril 1933.** Boycott des magasins. Les Juifs sont chassés des emplois publics."
+            },
+            {
+              "text": "**Septembre 1935, les lois de Nuremberg.** Les Juifs perdent leur citoyenneté. Les mariages entre Juifs et non-Juifs sont interdits."
+            },
+            {
+              "text": "**9 et 10 novembre 1938, la Nuit de cristal.** Encouragés par les chefs du régime, des nazis incendient des synagogues dans tout le pays, détruisent des milliers de magasins et tuent au moins 91 Juifs, sans doute bien plus. Environ **30 000** hommes juifs sont envoyés dans des camps."
+            }
+          ]
+        },
+        {
+          "id": "texte-reich",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Loi sur la citoyenneté du Reich",
+          "work": "Paragraphe 2",
+          "date": "15 septembre 1935",
+          "edition": "Traduction de Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "Seul est citoyen du Reich le ressortissant de l’État de sang allemand ou apparenté (…)."
+            },
+            {
+              "text": "Seuls les citoyens du Reich jouissent de la totalité des droits politiques"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Reich",
+              "definition": "l’État allemand"
+            },
+            {
+              "term": "ressortissant",
+              "definition": "personne qui dépend d’un État"
+            },
+            {
+              "term": "apparenté",
+              "definition": "ici : considéré par les nazis comme de la même « race »"
+            }
+          ]
+        },
+        {
+          "id": "texte-plus-moitie-juifs",
+          "type": "prose",
+          "text": "Plus de la moitié des Juifs d’Allemagne réussissent à partir avant la guerre. Mais beaucoup de pays ferment leurs portes. D’autres groupes sont persécutés : les opposants politiques, les Témoins de Jéhovah, les homosexuels, les **Tsiganes**, les personnes handicapées, dont beaucoup sont stérilisées de force."
+        },
+        {
+          "id": "ex-apres-loi-1935-peut-avoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la loi de 1935, qui peut avoir des droits politiques ?",
+          "competencies": ["c4.his.nazisme.expliquer-antisemitisme-nazi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-reich"
+          },
+          "choices": [
+            {
+              "id": "choix-seulement-personnes-nazis-disent",
+              "text": "Seulement les personnes que les nazis disent « de sang allemand »",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-ceux-sont-nes",
+              "text": "Tous ceux qui sont nés en Allemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-ceux-paient-impots",
+              "text": "Tous ceux qui paient des impôts",
+              "correct": false
+            }
+          ],
+          "explanation": "Des Allemands perdent leurs droits parce qu’ils sont juifs, même si leur famille vit là depuis des siècles."
+        },
+        {
+          "id": "ex-se-passe-t-il-pendant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il pendant la Nuit de cristal ?",
+          "competencies": ["c4.his.nazisme.expliquer-antisemitisme-nazi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-hitler-nomme-chancelier",
+              "text": "Hitler est nommé chancelier.",
+              "correct": false
+            },
+            {
+              "id": "choix-hommes-juifs-sont-envoyes",
+              "text": "Des hommes juifs sont envoyés dans des camps.",
+              "correct": true
+            },
+            {
+              "id": "choix-traite-versailles-signe",
+              "text": "Le traité de Versailles est signé.",
+              "correct": false
+            },
+            {
+              "id": "choix-synagogues-sont-incendiees",
+              "text": "Des synagogues sont incendiées.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le nom vient du verre brisé des vitrines. Il cache la gravité des faits : on parle aussi de pogrom de novembre 1938."
+        },
+        {
+          "id": "ex-idee-races-humaines-superieures-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’idée de races humaines supérieures est-elle scientifique ?",
+          "competencies": ["c4.his.nazisme.expliquer-antisemitisme-nazi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-biologie-prouvee",
+              "text": "Oui, la biologie l’a prouvée.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-elle-fausse",
+              "text": "Non, elle est fausse.",
+              "correct": true
+            }
+          ],
+          "explanation": "Tous les êtres humains appartiennent à la même espèce. Les nazis ont utilisé un faux discours savant pour justifier leurs crimes."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-annee-hitler-devient-il-chancelier",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En quelle année Hitler devient-il chancelier ?",
+          "competencies": ["c4.his.nazisme.expliquer-arrivee-hitler"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 1933,
+          "tolerance": 0,
+          "explanation": "Le 30 janvier 1933."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.nazisme.expliquer-arrivee-hitler",
+            "c4.his.nazisme.expliquer-antisemitisme-nazi"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-lois-nuremberg-crise-1929",
+              "text": "Lois de Nuremberg, crise de 1929, Nuit de cristal, Hitler chancelier",
+              "correct": false
+            },
+            {
+              "id": "choix-crise-1929-hitler-chancelier",
+              "text": "Crise de 1929, Hitler chancelier, lois de Nuremberg, Nuit de cristal",
+              "correct": true
+            },
+            {
+              "id": "choix-hitler-chancelier-nuit-cristal",
+              "text": "Hitler chancelier, Nuit de cristal, crise de 1929, lois de Nuremberg",
+              "correct": false
+            }
+          ],
+          "explanation": "1929, 1933, 1935, 1938."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.nazisme.decrire-regime-nazi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "En 1933, les {} sont supprimées et le parti nazi devient le parti {}.",
+          "bank": ["colonies", "libertés", "unique", "vaincu"],
+          "expected": ["libertés", "unique"],
+          "explanation": "Il ne reste alors aucun moyen légal de s’opposer."
+        },
+        {
+          "id": "ex-point-commun-y-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun y a-t-il entre l’URSS de Staline et l’Allemagne nazie ?",
+          "competencies": ["c4.his.nazisme.decrire-regime-nazi"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parti-unique-propagande-police",
+              "text": "Un parti unique, une propagande et une police politique",
+              "correct": true
+            },
+            {
+              "id": "choix-meme-ideologie",
+              "text": "La même idéologie",
+              "correct": false
+            },
+            {
+              "id": "choix-absence-chef",
+              "text": "L’absence de chef",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux régimes sont totalitaires. Mais leurs idéologies s’opposent : l’une parle de classes sociales, l’autre de races."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases comment Hitler arrive au pouvoir et installe une dictature.",
+          "competencies": [
+            "c4.his.nazisme.expliquer-arrivee-hitler",
+            "c4.his.nazisme.decrire-regime-nazi"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Rappelle la situation de l’Allemagne après 1919.",
+            "Explique l’effet de la crise de 1929.",
+            "Raconte 1933 et 1934."
+          ],
+          "checklist": [
+            "J’ai donné au moins trois dates.",
+            "J’ai dit qu’Hitler a été nommé, et non élu à la majorité.",
+            "J’ai donné un exemple de dictature."
+          ],
+          "solution": "Après 1919, beaucoup d’Allemands rejettent le traité de Versailles. La crise de 1929 met environ six millions de personnes au chômage. Hitler promet du travail et accuse les Juifs et les communistes. Le parti nazi devient le premier parti du pays, sans avoir la majorité. Le 30 janvier 1933, le président nomme Hitler chancelier. En quelques mois, il supprime les libertés, interdit les autres partis et ouvre des camps pour ses opposants. En 1934, il devient le Führer, chef unique de l’État."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "id": "les-aires-urbaines-en-france",
+  "title": "Les aires urbaines, une nouvelle géographie d’une France mondialisée",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire une aire urbaine et ses parties",
+            "expliquer la périurbanisation et ses effets",
+            "localiser les grandes métropoles françaises"
+          ]
+        },
+        {
+          "id": "texte-beaucoup-francais-vivent",
+          "type": "prose",
+          "text": "Beaucoup de Français vivent dans une petite commune, mais travaillent, étudient ou font leurs courses dans une grande ville. Où s’arrête donc la ville ? Pour répondre, les géographes regardent les **déplacements**."
+        },
+        {
+          "id": "ex-metropole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une métropole ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-village-montagne",
+              "text": "Un village de montagne",
+              "correct": false
+            },
+            {
+              "id": "choix-grande-ville-influence-vaste",
+              "text": "Une grande ville qui influence un vaste territoire",
+              "correct": true
+            },
+            {
+              "id": "choix-ile",
+              "text": "Une ile",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle concentre des habitants, des emplois, des universités et des sièges d’entreprises."
+        },
+        {
+          "id": "ex-etalement-urbain",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que l’étalement urbain ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-disparition-villes",
+              "text": "La disparition des villes",
+              "correct": false
+            },
+            {
+              "id": "choix-construction-tours-centre",
+              "text": "La construction de tours au centre",
+              "correct": false
+            },
+            {
+              "id": "choix-agrandissement-ville-sur-campagne",
+              "text": "L’agrandissement de la ville sur la campagne",
+              "correct": true
+            }
+          ],
+          "explanation": "Tu as peut-être déjà étudié ce phénomène ailleurs dans le monde."
+        }
+      ]
+    },
+    {
+      "id": "ville-tout-entoure",
+      "title": "Une ville et tout ce qui l’entoure",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-aire-urbaine",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Aire urbaine",
+          "text": "Une **aire urbaine** est un ensemble formé d’une ville et des communes dont beaucoup d’habitants vont y travailler. Depuis 2020, l’Insee parle d’**aire d’attraction** d’une ville."
+        },
+        {
+          "id": "tableau-parties-aire-urbaine",
+          "type": "table",
+          "headers": ["Partie", "Ce qu’on y trouve"],
+          "rows": [
+            [
+              "**Ville-centre**",
+              "Rues anciennes, mairie, gare, bureaux, commerces, musées. Logements chers"
+            ],
+            [
+              "**Banlieue**",
+              "Communes collées à la ville : immeubles, pavillons, usines, zones commerciales"
+            ],
+            [
+              "**Couronne périurbaine**",
+              "Villages et petites villes séparés par des champs. Beaucoup de maisons avec jardin"
+            ],
+            ["**Axes de transport**", "Autoroutes, trains et trams qui relient le tout"]
+          ],
+          "caption": "Les parties d’une aire urbaine"
+        },
+        {
+          "id": "texte-ville-centre-banlieue",
+          "type": "prose",
+          "text": "La ville-centre, la banlieue et la couronne périurbaine sont liées par les **mobilités pendulaires** : les allers et retours entre le domicile et le travail. Le mot vient du pendule d’une horloge, qui va et vient."
+        },
+        {
+          "id": "carte-aires",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte de onze grandes aires urbaines de France. Paris est au nord. Lille est tout au nord. Strasbourg est à l’est. Lyon et Grenoble sont au sud-est. Marseille, Montpellier et Toulouse sont au sud. Bordeaux, Nantes et Rennes sont à l’ouest.",
+          "caption": "De grandes aires urbaines françaises",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "right"
+            },
+            {
+              "name": "Lille",
+              "at": [3.06, 50.63],
+              "side": "left"
+            },
+            {
+              "name": "Strasbourg",
+              "at": [7.75, 48.58],
+              "side": "left"
+            },
+            {
+              "name": "Lyon",
+              "at": [4.85, 45.76],
+              "side": "left"
+            },
+            {
+              "name": "Grenoble",
+              "at": [5.72, 45.19],
+              "side": "right"
+            },
+            {
+              "name": "Marseille",
+              "at": [5.37, 43.3],
+              "side": "below"
+            },
+            {
+              "name": "Montpellier",
+              "at": [3.88, 43.61],
+              "side": "above"
+            },
+            {
+              "name": "Toulouse",
+              "at": [1.44, 43.6],
+              "side": "below"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.57, 44.84],
+              "side": "right"
+            },
+            {
+              "name": "Nantes",
+              "at": [-1.55, 47.22],
+              "side": "right"
+            },
+            {
+              "name": "Rennes",
+              "at": [-1.68, 48.11],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-quelles-metropoles-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, quelles métropoles sont dans l’ouest de la France ?",
+          "competencies": ["c4.gph.aires.localiser-metropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-strasbourg",
+              "text": "Strasbourg",
+              "correct": false
+            },
+            {
+              "id": "choix-rennes",
+              "text": "Rennes",
+              "correct": true
+            },
+            {
+              "id": "choix-grenoble",
+              "text": "Grenoble",
+              "correct": false
+            },
+            {
+              "id": "choix-nantes",
+              "text": "Nantes",
+              "correct": true
+            }
+          ],
+          "explanation": "Bordeaux aussi est à l’ouest, au sud de Nantes."
+        },
+        {
+          "id": "texte-2023-plus-neuf",
+          "type": "prose",
+          "text": "En **2023**, plus de **neuf habitants sur dix** vivent dans l’aire d’attraction d’une ville. Celle de **Paris** compte **13,3 millions** d’habitants, soit presque un Français sur cinq. **Lyon** et **Marseille** viennent ensuite, avec environ deux millions chacune. Ces métropoles sont aussi les mieux reliées au monde, par leurs aéroports, leurs gares et leurs entreprises."
+        },
+        {
+          "id": "ex-dans-espace-trouve-t-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel espace trouve-t-on des villages séparés par des champs, mais liés à la ville ?",
+          "competencies": ["c4.gph.aires.decrire-aire-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-couronne-periurbaine",
+              "text": "La couronne périurbaine",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-centre",
+              "text": "La ville-centre",
+              "correct": false
+            },
+            {
+              "id": "choix-banlieue",
+              "text": "La banlieue",
+              "correct": false
+            }
+          ],
+          "explanation": "Le préfixe « péri » veut dire « autour »."
+        },
+        {
+          "id": "ex-part-habitants-france-vit-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle part des habitants de la France vit dans l’aire de Paris ?",
+          "competencies": ["c4.gph.aires.localiser-metropoles"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-sur-cinq",
+              "text": "Environ un sur cinq",
+              "correct": true
+            },
+            {
+              "id": "choix-environ-sur-cent",
+              "text": "Environ un sur cent",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-moitie",
+              "text": "Plus de la moitié",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est 19,5 % en 2023. Aucune autre ville n’en approche : on parle de poids de la capitale."
+        },
+        {
+          "id": "ex-permet-dire-commune-fait-partie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui permet de dire qu’une commune fait partie d’une aire urbaine ?",
+          "competencies": ["c4.gph.aires.decrire-aire-urbaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-plus-100-000",
+              "text": "Elle a plus de 100 000 habitants.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-cathedrale",
+              "text": "Elle a une cathédrale.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-ses-habitants-vont",
+              "text": "Beaucoup de ses habitants vont travailler dans la ville.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le critère est le lien avec la ville, pas l’aspect de la commune."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-ville-s-etale",
+      "title": "Pourquoi la ville s’étale",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-marne",
+          "type": "image",
+          "asset": "images/les-aires-urbaines-en-france/marne.webp",
+          "alt": "Photographie aérienne en couleurs. De grands quartiers de maisons et de petits immeubles s’étendent au milieu de champs et de bois. Une voie de transport courbe les longe.",
+          "caption": "Bussy-Saint-Georges, à l’est de Paris, dans la ville nouvelle de Marne-la-Vallée, en 2009.",
+          "credit": "Photographie : Vertounoir. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 781,
+          "height": 1100
+        },
+        {
+          "id": "def-periurbanisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Périurbanisation",
+          "text": "La **périurbanisation** est l’installation d’habitants et d’activités autour des villes, au-delà de la banlieue, dans des communes encore entourées de champs."
+        },
+        {
+          "id": "liste-prix-terrain-coute",
+          "type": "list",
+          "items": [
+            "**Le prix.** Un terrain coute moins cher loin du centre.",
+            "**L’envie d’espace.** Beaucoup de familles veulent un jardin et du calme.",
+            "**La voiture et le train.** On peut habiter à 30 km de son travail.",
+            "**Les activités suivent.** Entrepôts, zones commerciales et usines cherchent de grands terrains près des autoroutes."
+          ]
+        },
+        {
+          "id": "graphique-part-actifs-vont",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Part des actifs qui vont au travail en voiture ou en deux-roues à moteur, en 2023",
+          "yLabel": "Part des actifs (en %)",
+          "series": [
+            {
+              "label": "Part des actifs (en %)",
+              "data": [
+                {
+                  "label": "Couronnes des aires",
+                  "value": 86
+                },
+                {
+                  "label": "Hors des aires",
+                  "value": 84
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Dans les communes des couronnes, 86 pour cent des actifs vont au travail en voiture ou en deux-roues à moteur. Hors des aires, 84 pour cent.",
+          "caption": "Source : Insee, recensement de 2023."
+        },
+        {
+          "id": "ex-montre-graphique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le graphique ?",
+          "competencies": ["c4.gph.aires.expliquer-periurbanisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-couronnes-presque-tout",
+              "text": "Dans les couronnes, presque tout le monde prend le train.",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-couronnes-grande-majorite",
+              "text": "Dans les couronnes, la grande majorité des actifs va au travail en voiture ou en deux-roues à moteur.",
+              "correct": true
+            },
+            {
+              "id": "choix-voiture-peu-utilisee-hors",
+              "text": "La voiture est peu utilisée hors des villes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Peu de lignes de bus ou de train relient ces communes entre elles."
+        },
+        {
+          "id": "texte-dans-aire-paris",
+          "type": "prose",
+          "text": "Dans l’aire de Paris, **42 %** des actifs prennent les transports en commun. C’est bien plus qu’ailleurs."
+        },
+        {
+          "id": "tableau-effets-etalement",
+          "type": "table",
+          "headers": ["Effet", "Exemple"],
+          "rows": [
+            [
+              "Sur l’environnement",
+              "Des champs deviennent des routes et des lotissements. La voiture pollue"
+            ],
+            ["Sur la vie quotidienne", "Embouteillages, longs trajets, dépenses d’essence"],
+            [
+              "Sur la société",
+              "Les familles les plus modestes ont du mal à se loger au centre. Les quartiers riches et pauvres se séparent"
+            ]
+          ],
+          "caption": "Les effets de l’étalement"
+        },
+        {
+          "id": "ex-pourquoi-familles-s-installent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des familles s’installent-elles dans le périurbain ?",
+          "competencies": ["c4.gph.aires.expliquer-periurbanisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-elles-n-ont-plus",
+              "text": "Elles n’ont plus besoin de travailler.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-veulent-plus-espace",
+              "text": "Elles veulent plus d’espace.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-plus-metros",
+              "text": "Il y a plus de métros qu’au centre.",
+              "correct": false
+            },
+            {
+              "id": "choix-logement-y-moins-cher",
+              "text": "Le logement y est moins cher.",
+              "correct": true
+            }
+          ],
+          "explanation": "Mais ce que l’on gagne sur le logement, on peut le perdre en trajets et en essence."
+        },
+        {
+          "id": "ex-sur-photographie-bussy-saint-georges",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de Bussy-Saint-Georges, qu’est-ce qui montre l’étalement de la ville ?",
+          "competencies": ["c4.gph.aires.expliquer-periurbanisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-marne"
+          },
+          "choices": [
+            {
+              "id": "choix-quartiers-neufs-construits-milieu",
+              "text": "Des quartiers neufs construits au milieu des champs",
+              "correct": true
+            },
+            {
+              "id": "choix-vieille-eglise",
+              "text": "Une vieille église",
+              "correct": false
+            },
+            {
+              "id": "choix-foret-intacte",
+              "text": "Une forêt intacte",
+              "correct": false
+            }
+          ],
+          "explanation": "La voie ferrée et l’autoroute expliquent cet endroit : on rejoint Paris en moins d’une heure."
+        }
+      ]
+    },
+    {
+      "id": "vivre-changer-ville",
+      "title": "Vivre et changer la ville",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-defense",
+          "type": "image",
+          "asset": "images/les-aires-urbaines-en-france/defense.webp",
+          "alt": "Photographie en couleurs prise de haut. Une immense esplanade, où marchent de petits groupes de personnes, est bordée de grandes tours de bureaux. Au fond, une avenue file vers Paris.",
+          "caption": "Le quartier d’affaires de La Défense, à l’ouest de Paris, en 2017.",
+          "credit": "Photographie : Captain Sprutz. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 825,
+          "height": 1100
+        },
+        {
+          "id": "texte-metropoles-concentrent-plus",
+          "type": "prose",
+          "text": "Les métropoles concentrent de plus en plus d’habitants, de richesses et d’emplois très qualifiés : c’est la **métropolisation**. À **La Défense**, des dizaines de milliers de personnes arrivent chaque matin dans des tours de bureaux. Le soir, le quartier se vide."
+        },
+        {
+          "id": "texte-meme-moment-centres",
+          "type": "prose",
+          "text": "Au même moment, des centres de **villes moyennes** perdent des magasins et des habitants. Pour limiter l’étalement, des villes choisissent de **densifier**, c’est-à-dire de construire sur des terrains déjà utilisés : anciennes usines, gares, casernes. Une loi de **2021** demande d’arrêter peu à peu de bétonner de nouveaux terrains, avec un objectif en 2050. Elle fait débat : des maires veulent pouvoir encore construire."
+        },
+        {
+          "id": "carte-axes",
+          "type": "map",
+          "base": "france",
+          "alt": "Schéma de trois grands axes qui partent de Paris. Le premier va vers Lille, au nord. Le deuxième va vers Lyon, puis Marseille, au sud-est. Le troisième va vers Bordeaux, au sud-ouest.",
+          "caption": "Des axes qui relient les métropoles à Paris",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "right"
+            },
+            {
+              "name": "Lille",
+              "at": [3.06, 50.63],
+              "side": "right"
+            },
+            {
+              "name": "Lyon",
+              "at": [4.85, 45.76],
+              "side": "right"
+            },
+            {
+              "name": "Marseille",
+              "at": [5.37, 43.3],
+              "side": "left"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.57, 44.84],
+              "side": "left"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Axe du nord",
+              "tone": 1,
+              "path": [
+                [2.4, 49.1],
+                [2.65, 49.75],
+                [3, 50.5]
+              ]
+            },
+            {
+              "name": "Axe Paris-Lyon-Marseille",
+              "tone": 2,
+              "path": [
+                [2.6, 48.6],
+                [4.4, 46.9],
+                [4.75, 46]
+              ]
+            },
+            {
+              "name": "Suite vers Marseille",
+              "tone": 2,
+              "path": [
+                [4.85, 45.5],
+                [4.8, 44.4],
+                [5.3, 43.5]
+              ]
+            },
+            {
+              "name": "Axe du sud-ouest",
+              "tone": 3,
+              "path": [
+                [2.1, 48.6],
+                [0.5, 46.9],
+                [-0.4, 45.1]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-seconde-carte-vers-ville",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la seconde carte, vers quelle ville convergent les grands axes ?",
+          "competencies": ["c4.gph.aires.localiser-metropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-lyon",
+              "text": "Lyon",
+              "correct": false
+            },
+            {
+              "id": "choix-bordeaux",
+              "text": "Bordeaux",
+              "correct": false
+            },
+            {
+              "id": "choix-paris",
+              "text": "Paris",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce dessin en étoile date des routes royales et des chemins de fer du XIXe siècle."
+        },
+        {
+          "id": "ex-veut-dire-densifier-ville",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « densifier » une ville ?",
+          "competencies": ["c4.gph.aires.expliquer-periurbanisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-construire-loin-dans-champs",
+              "text": "Construire loin dans les champs",
+              "correct": false
+            },
+            {
+              "id": "choix-construire-sur-terrains-deja",
+              "text": "Construire sur des terrains déjà urbains",
+              "correct": true
+            },
+            {
+              "id": "choix-vider-centre-ses-habitants",
+              "text": "Vider le centre de ses habitants",
+              "correct": false
+            }
+          ],
+          "explanation": "Cela protège des terres agricoles, mais les habitants craignent parfois de perdre des espaces verts."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-deplacements",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on les déplacements quotidiens entre le domicile et le travail ?",
+          "competencies": ["c4.gph.aires.decrire-aire-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "mobilités pendulaires",
+            "les mobilités pendulaires",
+            "migrations pendulaires",
+            "mouvements pendulaires",
+            "déplacements pendulaires",
+            "mobilité pendulaire",
+            "les migrations pendulaires",
+            "migration pendulaire",
+            "les déplacements pendulaires",
+            "déplacement pendulaire",
+            "les mouvements pendulaires",
+            "mouvement pendulaire",
+            "trajets pendulaires",
+            "navettes",
+            "les navettes"
+          ],
+          "caseSensitive": false,
+          "explanation": "Comme un pendule, on va puis on revient."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.aires.decrire-aire-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Une aire urbaine comprend une ville-{}, une {} collée à elle et une {} périurbaine.",
+          "bank": ["banlieue", "centre", "couronne", "frontière", "montagne"],
+          "expected": ["centre", "banlieue", "couronne"],
+          "explanation": "Plus on s’éloigne du centre, plus les champs sont nombreux."
+        },
+        {
+          "id": "ex-quelles-villes-sont-metropoles-sud",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles villes sont des métropoles du sud de la France ?",
+          "competencies": ["c4.gph.aires.localiser-metropoles"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-lille",
+              "text": "Lille",
+              "correct": false
+            },
+            {
+              "id": "choix-toulouse",
+              "text": "Toulouse",
+              "correct": true
+            },
+            {
+              "id": "choix-strasbourg",
+              "text": "Strasbourg",
+              "correct": false
+            },
+            {
+              "id": "choix-marseille",
+              "text": "Marseille",
+              "correct": true
+            }
+          ],
+          "explanation": "Montpellier aussi. Lille et Strasbourg sont près des frontières belge et allemande."
+        },
+        {
+          "id": "ex-lea-habite-village-25-km",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Léa habite un village à 25 km de Rennes. Ses parents y travaillent et prennent chacun leur voiture. Dans quel espace vit-elle ? (exemple inventé)",
+          "competencies": ["c4.gph.aires.decrire-aire-urbaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-ville-centre",
+              "text": "Dans la ville-centre",
+              "correct": false
+            },
+            {
+              "id": "choix-hors-toute-influence-urbaine",
+              "text": "Hors de toute influence urbaine",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-couronne-periurbaine-rennes",
+              "text": "Dans la couronne périurbaine de Rennes",
+              "correct": true
+            }
+          ],
+          "explanation": "La famille vit dans un village, mais son quotidien est lié à la ville."
+        },
+        {
+          "id": "ex-habitant-dit-s-etaler-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un habitant dit : « S’étaler, c’est bien, chacun a son jardin. » Quel argument peut-on lui opposer ?",
+          "competencies": ["c4.gph.aires.expliquer-periurbanisation"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etalement-detruit-terres-agricoles",
+              "text": "L’étalement détruit des terres agricoles et oblige à rouler beaucoup.",
+              "correct": true
+            },
+            {
+              "id": "choix-jardins-sont-interdits",
+              "text": "Les jardins sont interdits.",
+              "correct": false
+            },
+            {
+              "id": "choix-villes-n-ont-plus",
+              "text": "Les villes n’ont plus d’emplois.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il n’y a pas une seule bonne réponse politique, mais il faut peser les effets."
+        },
+        {
+          "id": "ex-decris-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Décris en six ou sept phrases une aire urbaine française, puis explique pourquoi elle s’étale.",
+          "competencies": [
+            "c4.gph.aires.decrire-aire-urbaine",
+            "c4.gph.aires.expliquer-periurbanisation",
+            "c4.gph.aires.localiser-metropoles"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Nomme et situe l’aire urbaine.",
+            "Décris ses trois parties.",
+            "Donne deux raisons de l’étalement.",
+            "Donne un effet négatif."
+          ],
+          "checklist": [
+            "J’ai employé « banlieue » et « périurbain ».",
+            "J’ai parlé des déplacements.",
+            "J’ai donné un exemple précis."
+          ],
+          "solution": "L’aire urbaine de Paris, au nord de la France, compte plus de 13 millions d’habitants. Au centre se trouvent Paris, ses bureaux et ses musées. Autour, la banlieue mêle immeubles, pavillons et zones d’activités, comme La Défense. Plus loin, des communes périurbaines sont entourées de champs. Beaucoup de familles s’y installent, car le logement y est moins cher et plus grand. Le train et l’autoroute permettent d’aller travailler ailleurs. Mais les trajets sont longs et des terres agricoles disparaissent."
+        }
+      ]
+    }
+  ]
+}

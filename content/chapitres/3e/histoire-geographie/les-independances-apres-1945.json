@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "id": "les-independances-apres-1945",
+  "title": "Indépendances et nouveaux États",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi les empires coloniaux s’effondrent",
+            "raconter l’indépendance de l’Inde",
+            "comparer deux chemins vers l’indépendance et les défis des nouveaux États"
+          ]
+        },
+        {
+          "id": "texte-1945-pres-tiers",
+          "type": "prose",
+          "text": "En 1945, près d’un tiers des habitants du monde vit dans une colonie ou un territoire dominé. Trente ans plus tard, presque toutes les colonies d’Asie et d’Afrique sont **indépendantes**. C’est un des plus grands changements du XXe siècle."
+        },
+        {
+          "id": "ex-colonie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une colonie ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etat-membre-onu",
+              "text": "Un État membre de l’ONU",
+              "correct": false
+            },
+            {
+              "id": "choix-territoire-domine-par-etat",
+              "text": "Un territoire dominé par un État étranger",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-nouvelle",
+              "text": "Une ville nouvelle",
+              "correct": false
+            }
+          ],
+          "explanation": "L’État qui domine s’appelle la **métropole**."
+        },
+        {
+          "id": "ex-quels-etats-ont-plus-grands",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels États ont les plus grands empires coloniaux avant 1945 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-suisse",
+              "text": "La Suisse",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": true
+            },
+            {
+              "id": "choix-bresil",
+              "text": "Le Brésil",
+              "correct": false
+            },
+            {
+              "id": "choix-royaume-uni",
+              "text": "Le Royaume-Uni",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces deux empires couvrent ensemble environ un tiers des terres du globe."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-empires-s-effondrent",
+      "title": "Pourquoi les empires s’effondrent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-decolonisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Décolonisation",
+          "text": "La **décolonisation** est le processus par lequel des peuples colonisés deviennent indépendants. Elle peut se faire par la négociation, par la guerre, ou par les deux."
+        },
+        {
+          "id": "tableau-quatre-causes-s",
+          "type": "table",
+          "headers": ["Cause", "Explication"],
+          "rows": [
+            [
+              "Les **mouvements nationalistes**",
+              "Dans les colonies, des partis demandent l’indépendance, souvent depuis les années 1920 ou avant"
+            ],
+            [
+              "**La guerre**",
+              "Les métropoles sont affaiblies. Des soldats des colonies ont combattu pour la liberté de l’Europe et la réclament chez eux"
+            ],
+            [
+              "**Les deux grandes puissances**",
+              "Les États-Unis et l’URSS critiquent le colonialisme, chacun à sa façon"
+            ],
+            ["**L’ONU**", "Sa charte parle du droit des peuples à disposer d’eux-mêmes"]
+          ],
+          "caption": "Quatre causes qui s’ajoutent"
+        },
+        {
+          "id": "carte-independances",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère des indépendances. Inde et Pakistan : 1947. Indonésie : proclamée en 1945, reconnue en 1949. Ghana : 1957. Sénégal : 1960. Algérie : 1962. Angola : 1975.",
+          "caption": "Quelques indépendances, de l’Asie à l’Afrique",
+          "places": [
+            {
+              "name": "Inde, 1947",
+              "at": [78, 22],
+              "side": "above"
+            },
+            {
+              "name": "Indonésie, 1949",
+              "at": [112, -2],
+              "side": "below"
+            },
+            {
+              "name": "Ghana, 1957",
+              "at": [-1, 6],
+              "side": "below"
+            },
+            {
+              "name": "Sénégal, 1960",
+              "at": [-15, 14.5],
+              "side": "left"
+            },
+            {
+              "name": "Algérie, 1962",
+              "at": [3, 30],
+              "side": "above"
+            },
+            {
+              "name": "Angola, 1975",
+              "at": [17, -12],
+              "side": "below"
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-continent-se-decolonise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, quel continent se décolonise en premier après 1945 ?",
+          "competencies": ["c4.his.decolonisations.expliquer-causes-independances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-nord",
+              "text": "L’Amérique du Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": true
+            }
+          ],
+          "explanation": "Sur cette carte, les dates d’Asie sont 1947 et 1949. Celles d’Afrique vont de 1957 à 1975."
+        },
+        {
+          "id": "texte-mouvement-commence-surtout",
+          "type": "prose",
+          "text": "Le mouvement commence surtout en **Asie**, à la fin des années 1940. Il gagne ensuite l’**Afrique**. En **1960**, dix-sept pays africains deviennent indépendants la même année, dont quatorze anciens territoires français."
+        },
+        {
+          "id": "ex-pourquoi-seconde-guerre-mondiale-accelere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Seconde Guerre mondiale accélère-t-elle la décolonisation ?",
+          "competencies": ["c4.his.decolonisations.expliquer-causes-independances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-metropoles-sortent-affaiblies",
+              "text": "Les métropoles en sortent affaiblies.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-agrandit-empires",
+              "text": "Elle agrandit les empires.",
+              "correct": false
+            },
+            {
+              "id": "choix-soldats-colonises-ont-combattu",
+              "text": "Des soldats colonisés ont combattu pour la liberté.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-supprime-partis-nationalistes",
+              "text": "Elle supprime les partis nationalistes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il devient difficile de défendre la liberté en Europe et de la refuser en Asie ou en Afrique."
+        },
+        {
+          "id": "ex-annee-dix-sept-pays-africains",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En quelle année dix-sept pays africains deviennent-ils indépendants ?",
+          "competencies": ["c4.his.decolonisations.expliquer-causes-independances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 1960,
+          "tolerance": 0,
+          "explanation": "On l’appelle souvent « l’année de l’Afrique »."
+        }
+      ]
+    },
+    {
+      "id": "inde-gandhi-partition",
+      "title": "L’Inde, de Gandhi à la partition",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-sel",
+          "type": "image",
+          "asset": "images/les-independances-apres-1945/sel.webp",
+          "alt": "Photographie en noir et blanc. Une foule d’hommes en vêtements clairs, beaucoup avec un calot blanc, marche vers nous sur un sol de terre. Parmi eux, Gandhi, torse nu, avance d’un pas rapide.",
+          "caption": "Gandhi pendant la marche du sel, en mars-avril 1930.",
+          "credit": "Photographe inconnu, 1930. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 924
+        },
+        {
+          "id": "etapes-trente-ans-lutte",
+          "type": "steps",
+          "title": "Trente ans de lutte",
+          "steps": [
+            {
+              "text": "**1920.** **Gandhi** devient le chef du mouvement national, avec le parti du **Congrès**. Il propose la **non-violence** : désobéir aux lois injustes, sans frapper."
+            },
+            {
+              "text": "**1930, la marche du sel.** Les Britanniques gardent pour eux la vente du sel et la taxent. Gandhi marche plus de 300 km jusqu’à la mer et ramasse du sel. Des dizaines de milliers d’Indiens l’imitent et sont arrêtés."
+            },
+            {
+              "text": "**1946-1947.** Ruiné par la guerre, le Royaume-Uni négocie. **Nehru** parle pour le Congrès. **Jinnah**, chef de la **Ligue musulmane**, demande un État pour les musulmans."
+            },
+            {
+              "text": "**Nuit du 14 au 15 aout 1947.** L’Inde est indépendante. Le **Pakistan** l’est aussi, séparé de l’Inde."
+            }
+          ]
+        },
+        {
+          "id": "image-nehru",
+          "type": "image",
+          "asset": "images/les-independances-apres-1945/nehru.webp",
+          "alt": "Photographie en noir et blanc. Plusieurs hommes debout, vêtus de blanc, lisent un texte qu’ils tiennent à la main. L’un porte un turban. Devant à droite, Nehru porte un calot et des lunettes.",
+          "caption": "New Delhi, nuit du 14 au 15 aout 1947 : Nehru et d’autres élus prêtent serment.",
+          "credit": "Photographe inconnu, 1947. Image recadrée. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 255
+        },
+        {
+          "id": "carte-partition",
+          "type": "map",
+          "base": "inde",
+          "alt": "Carte du partage de 1947. L’Inde occupe la plus grande partie du sous-continent. Le Pakistan est en deux morceaux : l’un au nord-ouest, l’autre à l’est, séparés par plus de 1 500 km. Deux flèches de sens opposés franchissent la frontière du nord-ouest.",
+          "caption": "La partition de 1947 (zones simplifiées ; le Cachemire, au nord, est disputé)",
+          "places": [
+            {
+              "name": "Delhi",
+              "at": [77.2, 28.6],
+              "side": "right"
+            },
+            {
+              "name": "Karachi",
+              "at": [67, 24.9],
+              "side": "left"
+            },
+            {
+              "name": "Calcutta",
+              "at": [88.4, 22.6],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Inde",
+              "tone": 1,
+              "ring": [
+                [74.5, 34],
+                [77.5, 34.3],
+                [79, 31],
+                [88, 27.5],
+                [96.5, 28],
+                [94, 24],
+                [92.2, 25.3],
+                [89, 26.3],
+                [88, 24.6],
+                [88.2, 22],
+                [85, 19.9],
+                [80.3, 15.5],
+                [79.7, 10.8],
+                [77.5, 8.5],
+                [76, 11],
+                [73.2, 17],
+                [72.9, 21],
+                [69.5, 22.3],
+                [70.3, 25],
+                [74.8, 31]
+              ]
+            },
+            {
+              "name": "Pakistan",
+              "tone": 2,
+              "ring": [
+                [62, 25.4],
+                [66.6, 25.1],
+                [68.2, 24],
+                [70, 25],
+                [74.3, 31],
+                [73.8, 33.5],
+                [74.3, 36.5],
+                [71.5, 36],
+                [69.5, 33],
+                [66.5, 30],
+                [61.8, 29.5]
+              ]
+            },
+            {
+              "name": "Pakistan oriental (Bangladesh depuis 1971)",
+              "tone": 2,
+              "ring": [
+                [88.8, 26.1],
+                [89.2, 25.9],
+                [91.9, 25],
+                [92, 21.5],
+                [90.5, 22.5],
+                [89, 22.2],
+                [88.4, 24.4]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Hindous et sikhs vers l’Inde",
+              "tone": 3,
+              "path": [
+                [72, 30],
+                [76, 29.6]
+              ]
+            },
+            {
+              "name": "Musulmans vers le Pakistan",
+              "tone": 3,
+              "path": [
+                [76, 27.8],
+                [71.5, 28]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-montrent-deux-fleches-opposees-carte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montrent les deux flèches opposées de la carte ?",
+          "competencies": ["c4.his.decolonisations.raconter-independance-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-armees-envahissent-inde",
+              "text": "Deux armées envahissent l’Inde.",
+              "correct": false
+            },
+            {
+              "id": "choix-touristes-voyagent",
+              "text": "Des touristes voyagent.",
+              "correct": false
+            },
+            {
+              "id": "choix-populations-changent-pays-selon",
+              "text": "Des populations changent de pays selon leur religion.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est un des plus grands déplacements de population du siècle, souvent dans la violence."
+        },
+        {
+          "id": "texte-partition-drame-entre",
+          "type": "prose",
+          "text": "La **partition** est un drame. Entre **12 et 15 millions** de personnes changent de pays. Des massacres éclatent entre hindous, sikhs et musulmans : plusieurs centaines de milliers de morts, peut-être un million. Gandhi, qui refusait la division, est assassiné le 30 janvier **1948** par un extrémiste hindou."
+        },
+        {
+          "id": "ex-pourquoi-gandhi-ramasse-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Gandhi ramasse-t-il du sel en 1930 ?",
+          "competencies": ["c4.his.decolonisations.raconter-independance-inde"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-nourrir-armee-britannique",
+              "text": "Pour nourrir l’armée britannique",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-desobeir-sans-violence",
+              "text": "Pour désobéir sans violence à une loi injuste",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-ouvrir-magasin",
+              "text": "Pour ouvrir un magasin",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sel touche tout le monde, riches et pauvres : tout le pays peut participer."
+        },
+        {
+          "id": "ex-quels-etats-naissent-aout-1947",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels États naissent en aout 1947 ?",
+          "competencies": ["c4.his.decolonisations.raconter-independance-inde"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-pakistan",
+              "text": "Le Pakistan",
+              "correct": true
+            },
+            {
+              "id": "choix-algerie",
+              "text": "L’Algérie",
+              "correct": false
+            },
+            {
+              "id": "choix-ghana",
+              "text": "Le Ghana",
+              "correct": false
+            },
+            {
+              "id": "choix-inde",
+              "text": "L’Inde",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Pakistan est alors en deux morceaux. Sa partie est devient le Bangladesh en 1971."
+        }
+      ]
+    },
+    {
+      "id": "algerie-guerre-puis-defis",
+      "title": "L’Algérie : une guerre, puis des défis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-algerie-cas-different",
+          "type": "prose",
+          "text": "L’**Algérie** est un cas différent. Conquise par la France à partir de 1830, elle est organisée en départements. Environ **un million d’Européens** y vivent, face à plus de **huit millions** d’Algériens musulmans qui n’ont pas les mêmes droits. Le gouvernement français refuse l’indépendance."
+        },
+        {
+          "id": "frise-algerie",
+          "type": "timeline",
+          "title": "La guerre d’Algérie",
+          "from": 1954,
+          "to": 1963,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Guerre d’Algérie",
+              "from": 1954,
+              "to": 1962,
+              "tone": 3
+            }
+          ],
+          "events": [
+            {
+              "name": "Début de l’insurrection",
+              "year": 1954
+            },
+            {
+              "name": "Bataille d’Alger",
+              "year": 1957
+            },
+            {
+              "name": "Retour de de Gaulle",
+              "year": 1958
+            },
+            {
+              "name": "Référendum sur l’autodétermination",
+              "year": 1961
+            },
+            {
+              "name": "Accords d’Évian",
+              "year": 1962
+            }
+          ]
+        },
+        {
+          "id": "liste-1er-novembre-1954",
+          "type": "list",
+          "items": [
+            "**1er novembre 1954.** Le **FLN**, le Front de libération nationale, commence la lutte armée.",
+            "**Une guerre sans nom.** La France envoie en tout plus d’un million de jeunes **appelés**. Son armée utilise la **torture**. Le FLN commet des attentats et tue aussi des Algériens qui ne le suivent pas.",
+            "**1958-1961.** De Gaulle revient au pouvoir en 1958. En 1959, il propose l’**autodétermination** : les Algériens choisiront leur avenir. En 1961, un référendum l’approuve.",
+            "**18 mars 1962.** Les **accords d’Évian** prévoient un cessez-le-feu et un vote. L’Algérie est indépendante en **juillet 1962**."
+          ]
+        },
+        {
+          "id": "texte-guerre-fait-plusieurs",
+          "type": "prose",
+          "text": "La guerre fait plusieurs centaines de milliers de morts, surtout algériens. En 1962, la grande majorité des Européens, les **pieds-noirs**, partent pour la France. Les **harkis**, des Algériens qui ont servi dans l’armée française, sont souvent abandonnés : beaucoup sont massacrés. En France, on n’a parlé officiellement de « guerre » qu’en **1999**."
+        },
+        {
+          "id": "tableau-deux-chemins-vers",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Inde", "Algérie"],
+          "rows": [
+            ["Colonisateur", "Royaume-Uni", "France"],
+            [
+              "Méthode principale",
+              "Non-violence et négociation",
+              "Guerre de près de huit ans et négociation"
+            ],
+            ["Date", "1947", "1962"],
+            [
+              "Violences",
+              "Surtout **au moment** de l’indépendance, entre habitants",
+              "Surtout **avant** l’indépendance, entre le FLN et l’armée française"
+            ]
+          ],
+          "caption": "Deux chemins vers l’indépendance"
+        },
+        {
+          "id": "texte-apres-independance-tout",
+          "type": "prose",
+          "text": "Après l’indépendance, tout reste à construire : des écoles, des hôpitaux, une économie moins dépendante de l’ancienne métropole, l’unité d’un pays aux langues et aux religions nombreuses. La constitution de l’Inde s’applique à partir de **1950** : le pays devient une **démocratie** très peuplée. Ailleurs, un parti unique ou l’armée prend parfois le pouvoir."
+        },
+        {
+          "id": "ex-difference-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence y a-t-il entre les deux indépendances ?",
+          "competencies": ["c4.his.decolonisations.comparer-chemins-independance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-algerie-obtient-apres-longue",
+              "text": "L’Algérie l’obtient après une longue guerre contre la métropole.",
+              "correct": true
+            },
+            {
+              "id": "choix-inde-n-connu-aucune",
+              "text": "L’Inde n’a connu aucune violence.",
+              "correct": false
+            },
+            {
+              "id": "choix-algerie-devenue-independante-avant",
+              "text": "L’Algérie est devenue indépendante avant l’Inde.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux pays ont connu la violence, mais pas au même moment ni entre les mêmes adversaires."
+        },
+        {
+          "id": "ex-quels-defis-attendent-nouvel-etat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels défis attendent un nouvel État ?",
+          "competencies": ["c4.his.decolonisations.comparer-chemins-independance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-choisir-roi-europe",
+              "text": "Choisir un roi en Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-unir-populations-differentes",
+              "text": "Unir des populations différentes",
+              "correct": true
+            },
+            {
+              "id": "choix-rendre-son-territoire-metropole",
+              "text": "Rendre son territoire à la métropole",
+              "correct": false
+            },
+            {
+              "id": "choix-former-enseignants-medecins",
+              "text": "Former des enseignants et des médecins",
+              "correct": true
+            }
+          ],
+          "explanation": "L’indépendance politique ne supprime pas la pauvreté ni la dépendance économique."
+        },
+        {
+          "id": "ex-sont-harkis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui sont les harkis ?",
+          "competencies": ["c4.his.decolonisations.comparer-chemins-independance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europeens-algerie",
+              "text": "Des Européens d’Algérie",
+              "correct": false
+            },
+            {
+              "id": "choix-algeriens-ont-servi-dans",
+              "text": "Des Algériens qui ont servi dans l’armée française",
+              "correct": true
+            },
+            {
+              "id": "choix-soldats-britanniques",
+              "text": "Des soldats britanniques",
+              "correct": false
+            }
+          ],
+          "explanation": "Le président de la République leur a demandé pardon en 2021. Une loi de 2022 reconnait la responsabilité de la France."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.decolonisations.raconter-independance-inde",
+            "c4.his.decolonisations.comparer-chemins-independance"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Inde devient indépendante en {}, après des négociations. L’Algérie le devient en {}, après une {}.",
+          "bank": ["1914", "1947", "1962", "élection", "guerre"],
+          "expected": ["1947", "1962", "guerre"],
+          "explanation": "Les accords d’Évian sont signés en mars, l’indépendance est proclamée en juillet 1962."
+        },
+        {
+          "id": "ex-demande-etat-separe-pour-musulmans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui demande un État séparé pour les musulmans de l’Inde ?",
+          "competencies": ["c4.his.decolonisations.raconter-independance-inde"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gandhi",
+              "text": "Gandhi",
+              "correct": false
+            },
+            {
+              "id": "choix-fln",
+              "text": "Le FLN",
+              "correct": false
+            },
+            {
+              "id": "choix-jinnah-ligue-musulmane",
+              "text": "Jinnah et la Ligue musulmane",
+              "correct": true
+            }
+          ],
+          "explanation": "Gandhi, lui, voulait une Inde unie."
+        },
+        {
+          "id": "ex-eleve-ecrit-colonies-sont-devenues",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « Les colonies sont devenues indépendantes grâce à la bonté des métropoles. » Que lui réponds-tu ?",
+          "competencies": ["c4.his.decolonisations.expliquer-causes-independances"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-peuples-colonises-ont-lutte",
+              "text": "Les peuples colonisés ont lutté, et les métropoles étaient affaiblies.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-exact-elles-ont",
+              "text": "C’est exact, elles ont tout donné.",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune-colonie-n-devenue",
+              "text": "Aucune colonie n’est devenue indépendante.",
+              "correct": false
+            }
+          ],
+          "explanation": "Même quand il y a eu négociation, elle répondait à une forte pression."
+        },
+        {
+          "id": "ex-raconte-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en sept ou huit phrases comment un pays de ton choix, l’Inde ou l’Algérie, est devenu indépendant.",
+          "competencies": [
+            "c4.his.decolonisations.raconter-independance-inde",
+            "c4.his.decolonisations.comparer-chemins-independance"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Dis qui dominait le pays.",
+            "Présente les acteurs et leurs moyens d’action.",
+            "Raconte l’indépendance.",
+            "Explique un problème du nouvel État."
+          ],
+          "checklist": [
+            "J’ai donné au moins deux dates.",
+            "J’ai cité un acteur important.",
+            "J’ai parlé des violences et de leurs victimes."
+          ],
+          "solution": "L’Inde est une colonie britannique. Le parti du Congrès, avec Gandhi et Nehru, demande l’indépendance. Gandhi choisit la non-violence : en 1930, pendant la marche du sel, il désobéit à une loi injuste. Après la Seconde Guerre mondiale, le Royaume-Uni est affaibli et accepte de négocier. Mais Jinnah veut un État pour les musulmans. Dans la nuit du 14 au 15 aout 1947, l’Inde devient indépendante, et le Pakistan aussi. La partition pousse au moins douze millions de personnes sur les routes et provoque des massacres. Le nouvel État doit ensuite construire son unité et une démocratie."
+        }
+      ]
+    }
+  ]
+}

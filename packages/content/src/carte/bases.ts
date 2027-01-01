@@ -76,6 +76,47 @@ export const MAP_BASES = {
     "projection": "plate",
     "frame": [-19, 2, 17, 28],
     "rivers": ["Niger"]
+  },
+  "europe-oural": {
+    "label": "L’Europe jusqu’à l’Oural",
+    "projection": "plate",
+    "frame": [-12, 34, 60, 67],
+    "rivers": ["Rhine", "Danube", "Volga"]
+  },
+  "europe-nord": {
+    "label": "L’Europe, du nord au sud",
+    "projection": "plate",
+    "frame": [-12, 34, 42, 71],
+    "rivers": ["Rhine", "Danube"]
+  },
+  "inde": {
+    "label": "L’Inde et ses voisins",
+    "projection": "plate",
+    "frame": [59, 4, 99, 38],
+    "rivers": ["Indus", "Ganges"]
+  },
+  "anatolie": {
+    "label": "L’Anatolie et le nord du Proche-Orient",
+    "projection": "plate",
+    "frame": [25, 31, 47, 43],
+    "rivers": ["Tigris", "Euphrates"]
+  },
+  "bretagne": {
+    "label": "De la Bretagne à Paris",
+    "projection": "plate",
+    "frame": [-5.5, 46.5, 3.5, 50],
+    "rivers": ["Seine", "Loire"]
+  },
+  "balkans": {
+    "label": "Les Balkans",
+    "projection": "plate",
+    "frame": [10, 37, 31, 49],
+    "rivers": ["Danube"]
+  },
+  "ocean-indien-ouest": {
+    "label": "L’ouest de l’océan Indien",
+    "projection": "plate",
+    "frame": [30, -30, 62, 2]
   }
 } as const satisfies Record<string, MapBase>
 

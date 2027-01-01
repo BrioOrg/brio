@@ -23,8 +23,9 @@ could ground 6e: the one of 2020, in force until summer 2027, and the one of the
    today, as French 3e was. The new text was still unpublished on that date and nobody can say when
    5e classes will follow it. Its draft changes geography most: once it is published, 5e is compared
    with it, chapter by chapter.
-   **Amended on 2027-01-01 (#594)**: 4e follows, on the same text and for the same reasons. 3e is not
-   started.
+   **Amended on 2027-01-01 (#594)**: 4e follows, on the same text and for the same reasons.
+   **Amended on 2027-01-01 (#597)**: 3e follows too. The new text had gone before the Conseil supérieur
+   de l'éducation but was still unpublished, and a new programme usually reaches 3e last.
 6. **Facts are sourced.** A chapter names the edition of its texts, the author and licence of its
    pictures, and the producer and year of its figures. A date historians only know roughly says so.
    What is a belief or a story (myths, the Bible) is presented as what people believed or told.
@@ -43,7 +44,8 @@ could ground 6e: the one of 2020, in force until summer 2027, and the one of the
 
 ### Follow-ups
 - Review by a history-geography teacher before real students join.
-- Compare 5e and 4e with the new cycle 4 programme once it is published; write 3e.
+- Compare 5e, 4e and 3e with the new cycle 4 programme once it is published.
+- Brevet past papers.
 
 ## Alternatives considered
 

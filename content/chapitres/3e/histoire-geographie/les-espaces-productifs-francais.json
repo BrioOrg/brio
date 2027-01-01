@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "id": "les-espaces-productifs-francais",
+  "title": "Les espaces productifs et leurs évolutions",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "distinguer les grands types d’espaces productifs",
+            "expliquer les changements de l’industrie",
+            "expliquer les changements de l’agriculture, du tourisme et des services"
+          ]
+        },
+        {
+          "id": "texte-champ-ble-usine",
+          "type": "prose",
+          "text": "Un champ de blé, une usine d’avions, une station de ski, une tour de bureaux : tous ces lieux **produisent** quelque chose. Depuis cinquante ans, la mondialisation les oblige à changer."
+        },
+        {
+          "id": "ex-mondialisation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que la mondialisation ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fin-commerce",
+              "text": "La fin du commerce",
+              "correct": false
+            },
+            {
+              "id": "choix-multiplication-echanges-entre-regions",
+              "text": "La multiplication des échanges entre les régions du monde",
+              "correct": true
+            },
+            {
+              "id": "choix-accord-sur-climat",
+              "text": "Un accord sur le climat",
+              "correct": false
+            }
+          ],
+          "explanation": "Les entreprises françaises vendent au monde entier et affrontent des concurrents de partout."
+        },
+        {
+          "id": "ex-evenement-1973-freine-economie-francaise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement de 1973 a freiné l’économie française ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chute-mur",
+              "text": "La chute du Mur",
+              "correct": false
+            },
+            {
+              "id": "choix-front-populaire",
+              "text": "Le Front populaire",
+              "correct": false
+            },
+            {
+              "id": "choix-choc-petrolier",
+              "text": "Le choc pétrolier",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pétrole devient très cher. Beaucoup d’usines anciennes ferment ensuite."
+        }
+      ]
+    },
+    {
+      "id": "espaces-pour-produire",
+      "title": "Des espaces pour produire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-espace-productif",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Espace productif",
+          "text": "Un **espace productif** est un lieu aménagé pour produire des richesses : des aliments, des objets ou des services."
+        },
+        {
+          "id": "graphique-emplois-par-secteur",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Emplois par secteur en France, en 2025",
+          "yLabel": "Part des emplois (en %)",
+          "series": [
+            {
+              "label": "Part des emplois (en %)",
+              "data": [
+                {
+                  "label": "Services",
+                  "value": 76.8
+                },
+                {
+                  "label": "Industrie",
+                  "value": 13
+                },
+                {
+                  "label": "Construction",
+                  "value": 6.7
+                },
+                {
+                  "label": "Agriculture",
+                  "value": 2.3
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Services : 76,8 pour cent des emplois. Industrie : 13 pour cent. Construction : 6,7 pour cent. Agriculture : 2,3 pour cent.",
+          "caption": "Source : Insee. Le reste des emplois n’a pas de secteur connu."
+        },
+        {
+          "id": "ex-apres-graphique-secteur-donne-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, quel secteur donne le plus d’emplois ?",
+          "competencies": ["c4.gph.productifs.distinguer-espaces-productifs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-services",
+              "text": "Les services",
+              "correct": true
+            },
+            {
+              "id": "choix-industrie",
+              "text": "L’industrie",
+              "correct": false
+            },
+            {
+              "id": "choix-agriculture",
+              "text": "L’agriculture",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus de trois emplois sur quatre : commerce, santé, école, transport, banque, tourisme…"
+        },
+        {
+          "id": "tableau-quatre-types-espaces",
+          "type": "table",
+          "headers": ["Type d’espace", "Où ?", "Ce qui attire"],
+          "rows": [
+            [
+              "**Industriel**",
+              "Ports, vallées, abords des grandes villes",
+              "Main-d’œuvre, autoroutes, arrivée des matières premières"
+            ],
+            [
+              "**Agricole**",
+              "Plaines et bassins, vallées, montagnes pour l’élevage",
+              "Sols, climat, proximité des usines alimentaires"
+            ],
+            [
+              "**Touristique**",
+              "Littoraux, montagnes, grandes villes",
+              "Paysages, soleil, neige, monuments"
+            ],
+            ["**D’affaires et de services**", "Métropoles", "Clients, cadres, transports rapides"]
+          ],
+          "caption": "Quatre types d’espaces productifs"
+        },
+        {
+          "id": "texte-ces-espaces-se",
+          "type": "prose",
+          "text": "Ces espaces se mélangent souvent. Une ferme peut vendre son fromage, accueillir des vacanciers et produire de l’électricité avec des panneaux solaires."
+        },
+        {
+          "id": "ex-ou-trouve-t-on-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où trouve-t-on surtout les quartiers d’affaires ?",
+          "competencies": ["c4.gph.productifs.distinguer-espaces-productifs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-metropoles",
+              "text": "Dans les métropoles",
+              "correct": true
+            },
+            {
+              "id": "choix-haute-montagne",
+              "text": "En haute montagne",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-villages-agricoles",
+              "text": "Dans les villages agricoles",
+              "correct": false
+            }
+          ],
+          "explanation": "Les entreprises veulent être près de leurs clients, des gares et des aéroports."
+        },
+        {
+          "id": "ex-usine-s-installe-pres-port",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une usine s’installe près d’un port. Quel avantage y trouve-t-elle ?",
+          "competencies": ["c4.gph.productifs.distinguer-espaces-productifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-n-plus-besoin",
+              "text": "Elle n’a plus besoin de salariés.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-recoit-expedie-facilement",
+              "text": "Elle reçoit et expédie facilement des marchandises.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-evite-mondialisation",
+              "text": "Elle évite la mondialisation.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le cas au Havre, à Dunkerque ou à Fos-sur-Mer, près de Marseille. On parle de **zone industrialo-portuaire**."
+        }
+      ]
+    },
+    {
+      "id": "industrie-change-visage",
+      "title": "L’industrie change de visage",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-depuis-annees-1970",
+          "type": "prose",
+          "text": "Depuis les années 1970, la France a perdu environ la moitié de ses emplois industriels. C’est la **désindustrialisation**. Des mines de charbon, des usines textiles et des hauts-fourneaux ont fermé dans le **Nord** et en **Lorraine**."
+        },
+        {
+          "id": "liste-concurrence-produits-sont",
+          "type": "list",
+          "items": [
+            "**La concurrence.** Des produits sont fabriqués moins cher ailleurs. Des entreprises déplacent leurs usines : ce sont les **délocalisations**.",
+            "**Les machines.** Des robots remplacent des ouvriers.",
+            "**Les choix.** Des entreprises confient à d’autres le ménage, le transport ou l’informatique : ces emplois comptent alors dans les services."
+          ]
+        },
+        {
+          "id": "def-reconversion",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Reconversion",
+          "text": "La **reconversion** d’un territoire, c’est le remplacement d’activités qui disparaissent par de nouvelles activités."
+        },
+        {
+          "id": "image-louvre-lens",
+          "type": "image",
+          "asset": "images/les-espaces-productifs-francais/louvre-lens.webp",
+          "alt": "Photographie en couleurs. Dans une longue salle claire aux murs brillants, des visiteurs marchent entre des statues et des objets anciens.",
+          "caption": "Le musée du Louvre-Lens, ouvert en 2012 sur une ancienne mine de charbon (photographie de 2024).",
+          "credit": "Photographie : Karelschp. Wikimedia Commons, CC BY 4.0",
+          "width": 1280,
+          "height": 603
+        },
+        {
+          "id": "texte-lens-musee-remplace",
+          "type": "prose",
+          "text": "À **Lens**, un musée a remplacé une mine. Depuis 2023, de grandes usines de **batteries** pour voitures électriques s’installent près de Lens, de **Douai** et de **Dunkerque**. À **Toulouse**, l’industrie des avions emploie des dizaines de milliers de personnes."
+        },
+        {
+          "id": "image-sophia",
+          "type": "image",
+          "asset": "images/les-espaces-productifs-francais/sophia.webp",
+          "alt": "Photographie en couleurs prise de haut. Des immeubles de bureaux bas sont posés au milieu d’une forêt, avec des parkings. Au loin, on devine la mer.",
+          "caption": "Le technopôle de Sophia-Antipolis, près de Nice, en 2013.",
+          "credit": "Photographie : Ouuups. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "def-technopole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Technopôle",
+          "text": "Un **technopôle** est un espace qui réunit des entreprises de haute technologie, des laboratoires et des écoles. Ils travaillent ensemble pour **innover**, c’est-à-dire inventer."
+        },
+        {
+          "id": "carte-industrie",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte de quelques espaces industriels. Dunkerque et Lens sont au nord. Le Havre est sur la Manche. Toulouse est au sud-ouest. Fos-sur-Mer et Sophia-Antipolis sont au sud-est, près de la Méditerranée. Deux zones sont coloriées : le Nord, autour de Lens, et la Lorraine, au nord-est.",
+          "caption": "Des espaces industriels anciens et nouveaux",
+          "places": [
+            {
+              "name": "Dunkerque",
+              "at": [2.38, 51.03],
+              "side": "left"
+            },
+            {
+              "name": "Lens",
+              "at": [2.83, 50.43],
+              "side": "left"
+            },
+            {
+              "name": "Le Havre",
+              "at": [0.11, 49.49],
+              "side": "left"
+            },
+            {
+              "name": "Toulouse",
+              "at": [1.44, 43.6],
+              "side": "above"
+            },
+            {
+              "name": "Fos-sur-Mer",
+              "at": [4.95, 43.44],
+              "side": "below"
+            },
+            {
+              "name": "Sophia-Antipolis",
+              "at": [7.05, 43.62],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Nord, en reconversion",
+              "tone": 3,
+              "ring": [
+                [2.4, 50.7],
+                [3.2, 50.75],
+                [4.2, 50.3],
+                [4.2, 50.1],
+                [3.2, 49.95],
+                [2.5, 50.2]
+              ]
+            },
+            {
+              "name": "Lorraine, en reconversion",
+              "tone": 3,
+              "ring": [
+                [5.6, 49.5],
+                [6.9, 49.2],
+                [6.9, 48.9],
+                [6, 48.6],
+                [5.6, 49]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-pourquoi-usines-ont-elles-ferme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des usines ont-elles fermé dans le Nord et en Lorraine ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-absence-routes",
+              "text": "L’absence de routes",
+              "correct": false
+            },
+            {
+              "id": "choix-fin-mines-charbon",
+              "text": "La fin des mines de charbon",
+              "correct": true
+            },
+            {
+              "id": "choix-manque-habitants",
+              "text": "Le manque d’habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-concurrence-autres-pays",
+              "text": "La concurrence d’autres pays",
+              "correct": true
+            }
+          ],
+          "explanation": "Les grandes usines étaient liées au charbon et au fer. Quand ils sont devenus trop chers à extraire, elles ont souffert."
+        },
+        {
+          "id": "ex-montre-exemple-louvre-lens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre l’exemple du Louvre-Lens ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-louvre-lens"
+          },
+          "choices": [
+            {
+              "id": "choix-delocalisation-louvre-etranger",
+              "text": "Une délocalisation du Louvre à l’étranger",
+              "correct": false
+            },
+            {
+              "id": "choix-retour-charbon",
+              "text": "Le retour du charbon",
+              "correct": false
+            },
+            {
+              "id": "choix-reconversion-culture-remplace-mine",
+              "text": "Une reconversion : la culture remplace la mine.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le musée attire des visiteurs. Mais il ne remplace pas à lui seul les milliers d’emplois perdus."
+        },
+        {
+          "id": "ex-reunit-technopole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que réunit un technopôle ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-mines",
+              "text": "Des mines",
+              "correct": false
+            },
+            {
+              "id": "choix-entreprises-haute-technologie",
+              "text": "Des entreprises de haute technologie",
+              "correct": true
+            },
+            {
+              "id": "choix-stations-ski",
+              "text": "Des stations de ski",
+              "correct": false
+            },
+            {
+              "id": "choix-laboratoires",
+              "text": "Des laboratoires",
+              "correct": true
+            }
+          ],
+          "explanation": "L’idée est que la proximité aide à inventer ensemble."
+        }
+      ]
+    },
+    {
+      "id": "agriculture-tourisme-services-autres-mutations",
+      "title": "Agriculture, tourisme et services : d’autres mutations",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "graphique-nombre-fermes-france",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Nombre de fermes en France métropolitaine",
+          "yLabel": "Fermes (en milliers)",
+          "series": [
+            {
+              "label": "Fermes (en milliers)",
+              "data": [
+                {
+                  "label": "1988",
+                  "value": 1017
+                },
+                {
+                  "label": "2010",
+                  "value": 490
+                },
+                {
+                  "label": "2020",
+                  "value": 389
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. 1988 : environ 1 017 milliers de fermes. 2010 : 490 milliers. 2020 : 389 milliers.",
+          "caption": "Source : Insee et ministère de l’Agriculture."
+        },
+        {
+          "id": "ex-apres-graphique-devient-nombre-fermes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, que devient le nombre de fermes depuis 1988 ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-agriculture-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ete-divise-par",
+              "text": "Il a été divisé par plus de deux.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-double",
+              "text": "Il a doublé.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-reste-meme",
+              "text": "Il est resté le même.",
+              "correct": false
+            }
+          ],
+          "explanation": "De 1 017 000 à 389 000 environ. Les terres des fermes qui ferment agrandissent souvent les voisines."
+        },
+        {
+          "id": "texte-fermes-sont-moins",
+          "type": "prose",
+          "text": "Les fermes sont **moins nombreuses**, mais **plus grandes** et plus mécanisées. C’est l’**agriculture productiviste** : produire beaucoup, avec des machines, des engrais et des pesticides. Elle a fait de la France la première puissance agricole de l’Union européenne. Mais elle abime les sols et l’eau, et beaucoup d’agriculteurs gagnent peu."
+        },
+        {
+          "id": "liste-agriculture-biologique-n",
+          "type": "list",
+          "items": [
+            "**L’agriculture biologique** n’utilise pas d’engrais ni de pesticides chimiques de synthèse.",
+            "**Les circuits courts** rapprochent le producteur et le client : marché, vente à la ferme.",
+            "**Les labels**, comme les **AOP**, protègent un produit lié à un lieu : comté, roquefort…"
+          ]
+        },
+        {
+          "id": "image-karellis",
+          "type": "image",
+          "asset": "images/les-espaces-productifs-francais/karellis.webp",
+          "alt": "Photographie en couleurs. Des adultes et des enfants, souvent à ski, se tiennent dans la neige devant un magasin de sport. Derrière, une montagne enneigée.",
+          "caption": "La station de ski des Karellis, en Savoie, en 2026.",
+          "credit": "Photographie : Wlofab. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-tourisme-autre-force",
+          "type": "prose",
+          "text": "Le **tourisme** est une autre force. En **2025**, la France a reçu environ **102 millions** de visiteurs internationaux : c’est le pays le plus visité du monde. Les littoraux, Paris et les Alpes en accueillent le plus. Mais le tourisme aussi doit changer : avec le réchauffement, la neige manque en moyenne montagne. Des stations proposent du vélo ou de la randonnée, et certaines ferment."
+        },
+        {
+          "id": "texte-services-changent-aussi",
+          "type": "prose",
+          "text": "Les **services** changent aussi. Des quartiers d’affaires, comme La Défense, près de Paris, se sont agrandis. Avec le commerce en ligne, de grands entrepôts s’installent près des autoroutes."
+        },
+        {
+          "id": "ex-pourquoi-stations-ski-doivent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les stations de ski doivent-elles évoluer ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-agriculture-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-touristes-n-existent-plus",
+              "text": "Les touristes n’existent plus.",
+              "correct": false
+            },
+            {
+              "id": "choix-montagne-s-abaisse",
+              "text": "La montagne s’abaisse.",
+              "correct": false
+            },
+            {
+              "id": "choix-rechauffement-reduit-neige",
+              "text": "Le réchauffement réduit la neige.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les plus basses sont touchées les premières."
+        },
+        {
+          "id": "ex-quelles-pratiques-cherchent-rendre-agriculture",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles pratiques cherchent à rendre l’agriculture plus durable ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-agriculture-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-usage-plus-pesticides",
+              "text": "L’usage de plus de pesticides",
+              "correct": false
+            },
+            {
+              "id": "choix-circuits-courts",
+              "text": "Les circuits courts",
+              "correct": true
+            },
+            {
+              "id": "choix-transport-fruits-par-avion",
+              "text": "Le transport des fruits par avion",
+              "correct": false
+            },
+            {
+              "id": "choix-agriculture-biologique",
+              "text": "L’agriculture biologique",
+              "correct": true
+            }
+          ],
+          "explanation": "Elles ne résolvent pas tout : produire bio demande souvent plus de travail."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La {} est la perte d’emplois dans l’industrie. La {} remplace d’anciennes activités par de nouvelles.",
+          "bank": ["désindustrialisation", "dissolution", "métropolisation", "reconversion"],
+          "expected": ["désindustrialisation", "reconversion"],
+          "explanation": "Une même région peut vivre l’une puis l’autre."
+        },
+        {
+          "id": "ex-espace-productif-decrit-on-hotels",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel espace productif décrit-on ? « Des hôtels, une plage, des restaurants ouverts surtout l’été. »",
+          "competencies": ["c4.gph.productifs.distinguer-espaces-productifs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-espace-industriel",
+              "text": "Un espace industriel",
+              "correct": false
+            },
+            {
+              "id": "choix-espace-touristique-littoral",
+              "text": "Un espace touristique de littoral",
+              "correct": true
+            },
+            {
+              "id": "choix-technopole",
+              "text": "Un technopôle",
+              "correct": false
+            }
+          ],
+          "explanation": "L’activité y est **saisonnière** : forte une partie de l’année seulement."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-deplacement",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on le déplacement d’une usine vers un pays où produire coute moins cher ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "délocalisation",
+            "une délocalisation",
+            "la délocalisation",
+            "delocalisation"
+          ],
+          "caseSensitive": false,
+          "explanation": "Le contraire, faire revenir une usine, s’appelle une relocalisation."
+        },
+        {
+          "id": "ex-ferme-jura-produit-lait-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ferme du Jura produit du lait pour le comté AOP et loue des chambres l’été (exemple inventé). Que montre cet exemple ?",
+          "competencies": [
+            "c4.gph.productifs.distinguer-espaces-productifs",
+            "c4.gph.productifs.expliquer-mutations-agriculture-tourisme"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tourisme-interdit-agriculture",
+              "text": "Le tourisme interdit l’agriculture.",
+              "correct": false
+            },
+            {
+              "id": "choix-ferme-peut-avoir-plusieurs",
+              "text": "Une ferme peut avoir plusieurs activités.",
+              "correct": true
+            },
+            {
+              "id": "choix-aop-se-fabrique-partout",
+              "text": "Une AOP se fabrique partout.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cela s’appelle la **pluriactivité**. Elle aide à garder des habitants dans les campagnes."
+        },
+        {
+          "id": "ex-journal-titre-il-n-y",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un journal titre : « Il n’y a plus d’usines en France. » Que réponds-tu ?",
+          "competencies": ["c4.gph.productifs.expliquer-mutations-industrie"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-exact",
+              "text": "C’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-faux-industrie-premier",
+              "text": "C’est faux : l’industrie est le premier employeur.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-faux-industrie-recule",
+              "text": "C’est faux : l’industrie a reculé, mais elle fournit encore plus d’un emploi sur dix.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le graphique donne 13 % des emplois en 2025."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases comment un espace productif français s’est transformé depuis cinquante ans.",
+          "competencies": [
+            "c4.gph.productifs.distinguer-espaces-productifs",
+            "c4.gph.productifs.expliquer-mutations-industrie",
+            "c4.gph.productifs.expliquer-mutations-agriculture-tourisme"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Choisis un espace : industriel, agricole ou touristique.",
+            "Décris-le avant.",
+            "Explique les causes du changement.",
+            "Décris-le aujourd’hui."
+          ],
+          "checklist": [
+            "J’ai situé l’espace en France.",
+            "J’ai employé « reconversion », « productiviste » ou « saisonnier ».",
+            "J’ai donné une difficulté."
+          ],
+          "solution": "Le bassin minier, autour de Lens, dans le nord de la France, a longtemps vécu du charbon. Des milliers de mineurs et d’ouvriers y travaillaient. Dans les dernières décennies du XXe siècle, les mines et beaucoup d’usines ont fermé. Le charbon coutait trop cher et la concurrence était forte. Le chômage a beaucoup augmenté. La région cherche sa reconversion. Un musée, le Louvre-Lens, a ouvert en 2012 sur une ancienne mine, et des usines de batteries s’installent. Mais ces emplois ne remplacent pas tous ceux qui ont été perdus."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "id": "la-cinquieme-republique",
+  "title": "La Ve République, de la République gaullienne à l’alternance et à la cohabitation",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer la naissance de la Ve République en 1958",
+            "expliquer les pouvoirs du président",
+            "expliquer l’alternance et la cohabitation"
+          ]
+        },
+        {
+          "id": "texte-regime-politique-actuel",
+          "type": "prose",
+          "text": "Le régime politique actuel de la France date de **1958**. Il nait d’une crise, au milieu d’une guerre. Il a été pensé pour un homme, le général **de Gaulle**. Comment a-t-il pu durer après lui ?"
+        },
+        {
+          "id": "ex-regime-france-t-elle-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime la France a-t-elle entre 1946 et 1958 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etat-francais",
+              "text": "L’État français",
+              "correct": false
+            },
+            {
+              "id": "choix-quatrieme-republique",
+              "text": "La Quatrième République",
+              "correct": true
+            },
+            {
+              "id": "choix-troisieme-republique",
+              "text": "La Troisième République",
+              "correct": false
+            }
+          ],
+          "explanation": "Ses gouvernements tombent souvent : plus de vingt en douze ans."
+        },
+        {
+          "id": "ex-guerre-commence-1954",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle guerre commence en 1954 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-algerie",
+              "text": "La guerre d’Algérie",
+              "correct": true
+            },
+            {
+              "id": "choix-guerre-coree",
+              "text": "La guerre de Corée",
+              "correct": false
+            },
+            {
+              "id": "choix-seconde-guerre-mondiale",
+              "text": "La Seconde Guerre mondiale",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle dure jusqu’en 1962."
+        }
+      ]
+    },
+    {
+      "id": "1958-republique-nee-crise",
+      "title": "1958 : une République née d’une crise",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-de-gaulle",
+          "type": "image",
+          "asset": "images/la-cinquieme-republique/de-gaulle.webp",
+          "alt": "Photographie en noir et blanc. Charles de Gaulle, en costume sombre, parle devant un micro. Il lève le poing.",
+          "caption": "Charles de Gaulle lors d’une conférence de presse à Paris, en mai 1958.",
+          "credit": "Photographie : Anefo. Wikimedia Commons, CC0",
+          "width": 604,
+          "height": 1100
+        },
+        {
+          "id": "etapes-crise-nouveau-regime",
+          "type": "steps",
+          "title": "De la crise au nouveau régime",
+          "steps": [
+            {
+              "text": "**13 mai 1958.** À **Alger**, des Européens et des militaires prennent d’assaut le bâtiment du Gouvernement général, qui représente l’État français en Algérie. Ils veulent garder l’Algérie française et réclament de Gaulle."
+            },
+            {
+              "text": "**1er juin.** Le président René Coty a appelé de Gaulle. Les députés le nomment chef du gouvernement. Il peut préparer une nouvelle Constitution."
+            },
+            {
+              "text": "**28 septembre.** Les Français disent **oui** à près de 80 % par référendum."
+            },
+            {
+              "text": "**4 octobre 1958.** La Constitution de la **Ve République** est publiée. De Gaulle est élu président en décembre, par environ 80 000 élus."
+            }
+          ]
+        },
+        {
+          "id": "texte-opposants-comme-pierre",
+          "type": "prose",
+          "text": "Des opposants, comme Pierre Mendès France ou François Mitterrand, critiquent un retour au pouvoir obtenu sous la menace de l’armée. De Gaulle répond qu’il a respecté la loi et laissé le peuple décider. Contrairement à ce qu’espéraient ceux d’Alger, il accepte l’**indépendance de l’Algérie** en 1962."
+        },
+        {
+          "id": "ex-evenement-ramene-gaulle-pouvoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement ramène de Gaulle au pouvoir ?",
+          "competencies": ["c4.his.republique5.expliquer-naissance-1958"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-greve-1936",
+              "text": "La grève de 1936",
+              "correct": false
+            },
+            {
+              "id": "choix-chute-mur-berlin",
+              "text": "La chute du mur de Berlin",
+              "correct": false
+            },
+            {
+              "id": "choix-crise-13-mai-1958",
+              "text": "La crise du 13 mai 1958 à Alger",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pays craint alors un coup d’État militaire."
+        },
+        {
+          "id": "ex-comment-constitution-1958-elle-adoptee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment la Constitution de 1958 est-elle adoptée ?",
+          "competencies": ["c4.his.republique5.expliquer-naissance-1958"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-par-referendum",
+              "text": "Par un référendum",
+              "correct": true
+            },
+            {
+              "id": "choix-par-vote-seuls-militaires",
+              "text": "Par un vote des seuls militaires",
+              "correct": false
+            },
+            {
+              "id": "choix-sans-demander-avis-citoyens",
+              "text": "Sans demander l’avis des citoyens",
+              "correct": false
+            }
+          ],
+          "explanation": "Un **référendum** est un vote où tous les électeurs répondent oui ou non à une question."
+        },
+        {
+          "id": "ex-reproche-mitterrand-retour-gaulle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que reproche Mitterrand au retour de De Gaulle ?",
+          "competencies": ["c4.his.republique5.expliquer-naissance-1958"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ete-refuse-par",
+              "text": "Il a été refusé par référendum.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-s-fait-sous",
+              "text": "Il s’est fait sous la menace de l’armée.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-met-fin-guerre",
+              "text": "Il met fin à la guerre froide.",
+              "correct": false
+            }
+          ],
+          "explanation": "De Gaulle, lui, souligne qu’il a été investi par les députés, puis par le peuple."
+        }
+      ]
+    },
+    {
+      "id": "president-puissant",
+      "title": "Un président puissant",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-art5",
+          "type": "extract",
+          "layout": "prose",
+          "author": "République française",
+          "work": "Constitution du 4 octobre 1958, articles 6 et 12 (texte actuel)",
+          "date": "Texte en vigueur",
+          "edition": "Conseil constitutionnel. Extraits",
+          "passages": [
+            {
+              "text": "Le Président de la République est élu pour cinq ans au suffrage universel direct."
+            },
+            {
+              "text": "Le Président de la République peut, après consultation du Premier ministre et des présidents des assemblées, prononcer la dissolution de l’Assemblée nationale."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "suffrage universel direct",
+              "definition": "tous les citoyens votent eux-mêmes"
+            },
+            {
+              "term": "dissolution",
+              "definition": "la fin de l’Assemblée avant la date prévue : les électeurs choisissent de nouveaux députés"
+            }
+          ]
+        },
+        {
+          "id": "tableau-fait-quoi",
+          "type": "table",
+          "headers": ["Pouvoir", "Président (depuis 1958)", "Gouvernement", "Parlement"],
+          "rows": [
+            [
+              "Nommer",
+              "Nomme le Premier ministre",
+              "Le Premier ministre propose les ministres",
+              "L’Assemblée nationale peut renverser le gouvernement"
+            ],
+            [
+              "Décider",
+              "Peut consulter le peuple par référendum",
+              "Conduit la politique du pays",
+              "Vote les lois et le budget"
+            ],
+            [
+              "Arbitrer",
+              "Peut **dissoudre** l’Assemblée nationale",
+              "Dépend de la confiance des députés",
+              "Ne peut pas renverser le président, sauf par une destitution pour une faute très grave"
+            ],
+            [
+              "Défendre",
+              "Chef des armées",
+              "Le Premier ministre est responsable de la défense nationale",
+              "Autorise la déclaration de guerre"
+            ]
+          ],
+          "caption": "Qui fait quoi ?"
+        },
+        {
+          "id": "ex-dans-tableau-vote-lois",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le tableau, qui vote les lois ?",
+          "competencies": ["c4.his.republique5.expliquer-pouvoirs-president"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-president",
+              "text": "Le président",
+              "correct": false
+            },
+            {
+              "id": "choix-premier-ministre-seul",
+              "text": "Le Premier ministre seul",
+              "correct": false
+            },
+            {
+              "id": "choix-parlement",
+              "text": "Le Parlement",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Parlement comprend l’Assemblée nationale et le Sénat."
+        },
+        {
+          "id": "def-dissoudre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Dissoudre",
+          "text": "**Dissoudre** l’Assemblée nationale, c’est mettre fin à son mandat. Les électeurs doivent alors élire de nouveaux députés."
+        },
+        {
+          "id": "texte-octobre-1962-gaulle",
+          "type": "prose",
+          "text": "En **octobre 1962**, de Gaulle propose par référendum que le président soit élu **au suffrage universel direct**, c’est-à-dire par tous les électeurs. Le oui gagne à 62 %. Le président peut alors dire qu’il a été choisi par le peuple. La première élection de ce type a lieu en **1965**. De Gaulle gagne au second tour contre Mitterrand."
+        },
+        {
+          "id": "texte-gaulle-veut-aussi",
+          "type": "prose",
+          "text": "De Gaulle veut aussi une France **indépendante**. Elle a sa propre bombe atomique dès 1960. Elle quitte le commandement militaire de l’OTAN en 1966, sans quitter l’alliance. En **1969**, il perd un référendum et démissionne aussitôt."
+        },
+        {
+          "id": "ex-apres-article-12-peut-faire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’article 12, que peut faire le président ?",
+          "competencies": ["c4.his.republique5.expliquer-pouvoirs-president"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-art5"
+          },
+          "choices": [
+            {
+              "id": "choix-nommer-tous-deputes",
+              "text": "Nommer tous les députés",
+              "correct": false
+            },
+            {
+              "id": "choix-voter-lois-place-parlement",
+              "text": "Voter les lois à la place du Parlement",
+              "correct": false
+            },
+            {
+              "id": "choix-dissoudre-assemblee-nationale",
+              "text": "Dissoudre l’Assemblée nationale",
+              "correct": true
+            }
+          ],
+          "explanation": "Il doit d’abord demander l’avis du Premier ministre et des présidents des deux assemblées."
+        },
+        {
+          "id": "ex-change-referendum-1962",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que change le référendum de 1962 ?",
+          "competencies": ["c4.his.republique5.expliquer-pouvoirs-president"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-president-designe-par-armee",
+              "text": "Le président est désigné par l’armée.",
+              "correct": false
+            },
+            {
+              "id": "choix-president-elu-directement-par",
+              "text": "Le président est élu directement par les citoyens.",
+              "correct": true
+            },
+            {
+              "id": "choix-president-nomme-par-senat",
+              "text": "Le président est nommé par le Sénat.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cela lui donne une grande autorité face aux députés, eux aussi élus par le peuple."
+        }
+      ]
+    },
+    {
+      "id": "alternance-cohabitation",
+      "title": "Alternance et cohabitation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "frise-presidents",
+          "type": "timeline",
+          "title": "Les présidents de la Ve République jusqu’en 2002",
+          "from": 1958,
+          "to": 2002,
+          "step": 4,
+          "periods": [
+            {
+              "name": "Droite et centre",
+              "from": 1959,
+              "to": 1981,
+              "tone": 1
+            },
+            {
+              "name": "Gauche",
+              "from": 1981,
+              "to": 1995,
+              "tone": 2
+            },
+            {
+              "name": "Droite",
+              "from": 1995,
+              "to": 2002,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "De Gaulle",
+              "year": 1959
+            },
+            {
+              "name": "Pompidou",
+              "year": 1969
+            },
+            {
+              "name": "Giscard d’Estaing",
+              "year": 1974
+            },
+            {
+              "name": "Mitterrand",
+              "year": 1981
+            },
+            {
+              "name": "Chirac",
+              "year": 1995
+            }
+          ]
+        },
+        {
+          "id": "image-mitterrand",
+          "type": "image",
+          "asset": "images/la-cinquieme-republique/mitterrand.webp",
+          "alt": "Photographie en noir et blanc. François Mitterrand, en costume, parle à une tribune, devant deux micros. Il lève la main gauche.",
+          "caption": "François Mitterrand en réunion publique à Caen, le 7 avril 1981, un mois avant son élection.",
+          "credit": "Photographie : Jacques Paillette. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 849
+        },
+        {
+          "id": "def-alternance",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Alternance",
+          "text": "L’**alternance** est le passage du pouvoir d’un camp politique à un autre, par des élections. C’est un signe de démocratie : les perdants acceptent leur défaite."
+        },
+        {
+          "id": "texte-10-mai-1981",
+          "type": "prose",
+          "text": "Le **10 mai 1981**, le socialiste **François Mitterrand** est élu. C’est la première alternance à gauche de la Ve République. Son gouvernement fait voter l’abolition de la **peine de mort** (1981), crée la cinquième semaine de congés payés et nationalise de grandes entreprises. En 1983, face aux difficultés économiques, il choisit la rigueur."
+        },
+        {
+          "id": "def-cohabitation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Cohabitation",
+          "text": "Il y a **cohabitation** quand le président et le Premier ministre viennent de camps opposés. Cela arrive quand les électeurs envoient à l’Assemblée une majorité contraire au président."
+        },
+        {
+          "id": "tableau-trois-cohabitations",
+          "type": "table",
+          "headers": ["Dates", "Président", "Premier ministre"],
+          "rows": [
+            ["1986-1988", "François Mitterrand (gauche)", "Jacques Chirac (droite)"],
+            ["1993-1995", "François Mitterrand (gauche)", "Édouard Balladur (droite)"],
+            ["1997-2002", "Jacques Chirac (droite)", "Lionel Jospin (gauche)"]
+          ],
+          "caption": "Trois cohabitations"
+        },
+        {
+          "id": "ex-regarde-tableau-premier-ministre-jacques",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde le tableau : qui est le Premier ministre de Jacques Chirac de 1997 à 2002 ?",
+          "competencies": ["c4.his.republique5.expliquer-alternance-cohabitation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-lionel-jospin",
+              "text": "Lionel Jospin",
+              "correct": true
+            },
+            {
+              "id": "choix-edouard-balladur",
+              "text": "Édouard Balladur",
+              "correct": false
+            },
+            {
+              "id": "choix-francois-mitterrand",
+              "text": "François Mitterrand",
+              "correct": false
+            }
+          ],
+          "explanation": "Chirac avait dissous l’Assemblée en 1997. La gauche a gagné les élections."
+        },
+        {
+          "id": "texte-pendant-cohabitation-premier",
+          "type": "prose",
+          "text": "Pendant une cohabitation, le Premier ministre dirige surtout la politique intérieure. Le président garde un grand rôle dans la défense et les affaires étrangères. En **2000**, un référendum réduit le mandat présidentiel de **sept à cinq ans**. Depuis 2002, on élit d’ordinaire les députés juste après le président : la cohabitation devient plus rare."
+        },
+        {
+          "id": "ex-pourquoi-parle-t-on-alternance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi parle-t-on d’alternance en 1981 ?",
+          "competencies": ["c4.his.republique5.expliquer-alternance-cohabitation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pouvoir-passe-droite-gauche",
+              "text": "Le pouvoir passe de la droite à la gauche.",
+              "correct": true
+            },
+            {
+              "id": "choix-gaulle-reelu",
+              "text": "De Gaulle est réélu.",
+              "correct": false
+            },
+            {
+              "id": "choix-constitution-supprimee",
+              "text": "La Constitution est supprimée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Depuis 1958, des présidents de droite et du centre dirigeaient le pays."
+        },
+        {
+          "id": "ex-dans-situation-y-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle situation y a-t-il cohabitation ?",
+          "competencies": ["c4.his.republique5.expliquer-alternance-cohabitation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-president-premier-ministre-sont",
+              "text": "Le président et le Premier ministre sont du même parti.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus de Premier ministre.",
+              "correct": false
+            },
+            {
+              "id": "choix-president-droite-premier-ministre",
+              "text": "Le président est de droite et le Premier ministre de gauche.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’inverse marche aussi : un président de gauche et un Premier ministre de droite."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.republique5.expliquer-naissance-1958",
+            "c4.his.republique5.expliquer-pouvoirs-president"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La Ve République nait en {}. Depuis le référendum de {}, le président est élu au suffrage universel {}.",
+          "bank": ["1946", "1958", "1962", "censitaire", "direct"],
+          "expected": ["1958", "1962", "direct"],
+          "explanation": "« Direct » veut dire que les citoyens votent eux-mêmes pour le candidat."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-situation",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on la situation où le président et le Premier ministre sont de camps opposés ?",
+          "competencies": ["c4.his.republique5.expliquer-alternance-cohabitation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["cohabitation", "la cohabitation", "une cohabitation"],
+          "caseSensitive": false,
+          "explanation": "La France en a connu trois entre 1986 et 2002."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.republique5.expliquer-naissance-1958",
+            "c4.his.republique5.expliquer-alternance-cohabitation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-election-mitterrand-crise-alger",
+              "text": "Élection de Mitterrand, crise d’Alger, première cohabitation, élection du président au suffrage universel",
+              "correct": false
+            },
+            {
+              "id": "choix-crise-alger-election-president",
+              "text": "Crise d’Alger, élection du président au suffrage universel, élection de Mitterrand, première cohabitation",
+              "correct": true
+            },
+            {
+              "id": "choix-premiere-cohabitation-election-mitterrand",
+              "text": "Première cohabitation, élection de Mitterrand, élection du président au suffrage universel, crise d’Alger",
+              "correct": false
+            }
+          ],
+          "explanation": "1958, 1965, 1981, 1986."
+        },
+        {
+          "id": "ex-pourquoi-constitution-1958-donne-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Constitution de 1958 donne-t-elle plus de pouvoir au président ?",
+          "competencies": ["c4.his.republique5.expliquer-pouvoirs-president"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-supprimer-elections",
+              "text": "Pour supprimer les élections",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-eviter-instabilite-quatrieme",
+              "text": "Pour éviter l’instabilité de la Quatrième République",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-copier-monarchie-absolue",
+              "text": "Pour copier la monarchie absolue",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant 1958, un gouvernement durait en moyenne quelques mois."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases pourquoi le président a une place centrale sous la Ve République.",
+          "competencies": [
+            "c4.his.republique5.expliquer-naissance-1958",
+            "c4.his.republique5.expliquer-pouvoirs-president",
+            "c4.his.republique5.expliquer-alternance-cohabitation"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Rappelle la naissance du régime.",
+            "Cite deux pouvoirs du président.",
+            "Explique la réforme de 1962.",
+            "Montre une limite : la cohabitation."
+          ],
+          "checklist": [
+            "J’ai donné trois dates.",
+            "J’ai cité de Gaulle et Mitterrand ou Chirac.",
+            "J’ai expliqué le mot « cohabitation »."
+          ],
+          "solution": "La Ve République nait en 1958, pendant la guerre d’Algérie. De Gaulle veut un président fort, car les gouvernements précédents tombaient trop souvent. Le président nomme le Premier ministre, peut dissoudre l’Assemblée et commande les armées. Depuis le référendum de 1962, il est élu directement par les citoyens. Il a donc une grande autorité. Mais ce pouvoir a des limites. Pendant une cohabitation, comme entre 1986 et 1988, le Premier ministre vient du camp opposé et conduit la politique du pays."
+        }
+      ]
+    }
+  ]
+}

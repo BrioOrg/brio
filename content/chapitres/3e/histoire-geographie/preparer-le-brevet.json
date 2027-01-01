@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "id": "preparer-le-brevet",
+  "title": "Préparer le brevet en histoire-géographie",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 44,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer dans le temps et dans l’espace les grands repères",
+            "analyser un document pas à pas",
+            "rédiger un développement construit"
+          ]
+        },
+        {
+          "id": "texte-epreuve-histoire-geographie",
+          "type": "prose",
+          "text": "L’épreuve d’histoire-géographie du brevet demande des connaissances et **trois méthodes**. Ce chapitre te montre ces méthodes, puis tu t’entraines."
+        },
+        {
+          "id": "note-epreuve-bref",
+          "type": "callout",
+          "variant": "note",
+          "title": "L’épreuve en bref",
+          "text": "L’épreuve écrite dure **deux heures**, avec l’enseignement moral et civique. En histoire-géographie, on te demande d’analyser un ou plusieurs documents, puis de rédiger un développement construit et de situer des repères. Les détails peuvent changer : ton professeur te donnera les consignes de l’année."
+        },
+        {
+          "id": "ex-veut-dire-analyser-document",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « analyser un document » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-recopier",
+              "text": "Le recopier",
+              "correct": false
+            },
+            {
+              "id": "choix-dire-ou-il-vient",
+              "text": "Dire d’où il vient, ce qu’il montre et ce qu’il ne montre pas",
+              "correct": true
+            },
+            {
+              "id": "choix-apprendre-par-coeur",
+              "text": "L’apprendre par cœur",
+              "correct": false
+            }
+          ],
+          "explanation": "Tu l’as fait dans tous les chapitres, avec des textes, des cartes et des images."
+        },
+        {
+          "id": "ex-sur-frise-ou-se-place",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur une frise, où se place un fait qui a lieu avant un autre ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plus-gauche",
+              "text": "Plus à gauche",
+              "correct": true
+            },
+            {
+              "id": "choix-plus-droite",
+              "text": "Plus à droite",
+              "correct": false
+            }
+          ],
+          "explanation": "Le temps avance de gauche à droite."
+        }
+      ]
+    },
+    {
+      "id": "methode-1-situer-reperes",
+      "title": "Méthode 1 : situer des repères",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-repere-date-ou",
+          "type": "prose",
+          "text": "Un **repère** est une date ou un lieu que tu dois connaitre. Apprends une date **avec** son sens : « 1918 : l’armistice arrête les combats », et non « 1918 » tout seul."
+        },
+        {
+          "id": "frise-reperes",
+          "type": "timeline",
+          "title": "Repères du XXe siècle en France et dans le monde",
+          "from": 1910,
+          "to": 1995,
+          "step": 10,
+          "periods": [
+            {
+              "name": "Grande Guerre",
+              "from": 1914,
+              "to": 1918,
+              "tone": 3
+            },
+            {
+              "name": "Seconde Guerre mondiale",
+              "from": 1939,
+              "to": 1945,
+              "tone": 3
+            },
+            {
+              "name": "Guerre froide",
+              "from": 1947,
+              "to": 1991,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Front populaire",
+              "year": 1936
+            },
+            {
+              "name": "Vote des femmes",
+              "year": 1944
+            },
+            {
+              "name": "Traités de Rome",
+              "year": 1957
+            },
+            {
+              "name": "Ve République",
+              "year": 1958
+            },
+            {
+              "name": "Chute du mur de Berlin",
+              "year": 1989
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-frise-front-populaire-lieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la frise, le Front populaire a lieu…",
+          "competencies": ["c4.his.brevet.situer-reperes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pendant-guerre-froide",
+              "text": "pendant la guerre froide",
+              "correct": false
+            },
+            {
+              "id": "choix-avant-1914",
+              "text": "avant 1914",
+              "correct": false
+            },
+            {
+              "id": "choix-entre-deux-guerres-mondiales",
+              "text": "entre les deux guerres mondiales",
+              "correct": true
+            }
+          ],
+          "explanation": "1936 est entre 1918 et 1939."
+        },
+        {
+          "id": "carte-villes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère. New York est sur la côte est de l’Amérique du Nord. São Paulo est en Amérique du Sud. Paris est en Europe. Lagos est en Afrique, sur le golfe de Guinée. Tokyo est à l’est de l’Asie.",
+          "caption": "Cinq villes à savoir placer",
+          "places": [
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "above"
+            },
+            {
+              "name": "São Paulo",
+              "at": [-46.6, -23.5],
+              "side": "left"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Lagos",
+              "at": [3.4, 6.5],
+              "side": "below"
+            },
+            {
+              "name": "Tokyo",
+              "at": [139.7, 35.7],
+              "side": "below"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-sur-continent-lagos",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, sur quel continent est Lagos ?",
+          "competencies": ["c4.his.brevet.situer-reperes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-sud",
+              "text": "L’Amérique du Sud",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": true
+            }
+          ],
+          "explanation": "Lagos est au Nigeria. C’est une des plus grandes villes du continent."
+        },
+        {
+          "id": "etapes-placer-repere-sans",
+          "type": "steps",
+          "title": "Placer un repère sans se tromper",
+          "steps": [
+            {
+              "text": "**Pour une date**, cherche d’abord la période : est-ce avant, pendant ou après une guerre mondiale ?"
+            },
+            {
+              "text": "**Pour un lieu**, cherche d’abord le continent, puis la mer ou l’océan le plus proche."
+            },
+            {
+              "text": "**Vérifie** : le fait est-il possible à cet endroit, à ce moment ? Un débarquement en 1950 en Normandie serait étrange."
+            }
+          ]
+        },
+        {
+          "id": "ex-facon-apprendre-date-meilleure",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle façon d’apprendre une date est la meilleure ?",
+          "competencies": ["c4.his.brevet.situer-reperes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1989-mur-berlin-s",
+              "text": "« 1989 : le mur de Berlin s’ouvre, c’est le début de la fin du bloc de l’Est. »",
+              "correct": true
+            },
+            {
+              "id": "choix-1989",
+              "text": "« 1989 »",
+              "correct": false
+            },
+            {
+              "id": "choix-vers-fin-siecle",
+              "text": "« Vers la fin du siècle »",
+              "correct": false
+            }
+          ],
+          "explanation": "Une date liée à son sens se retient mieux et sert dans une rédaction."
+        }
+      ]
+    },
+    {
+      "id": "methode-2-analyser-document",
+      "title": "Méthode 2 : analyser un document",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-73",
+          "type": "extract",
+          "layout": "prose",
+          "author": "République française",
+          "work": "Constitution du 4 octobre 1958, article 73 (texte actuel)",
+          "date": "2003",
+          "edition": "Conseil constitutionnel. Extrait",
+          "passages": [
+            {
+              "text": "Dans les départements et les régions d’outre-mer, les lois et règlements sont applicables de plein droit. Ils peuvent faire l’objet d’adaptations tenant aux caractéristiques et contraintes particulières de ces collectivités."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "applicables de plein droit",
+              "definition": "valables sans qu’il faille une décision de plus"
+            },
+            {
+              "term": "contraintes",
+              "definition": "les difficultés que l’on ne choisit pas"
+            },
+            {
+              "term": "collectivités",
+              "definition": "ici, les départements et régions"
+            }
+          ]
+        },
+        {
+          "id": "etapes-cinq-questions-toujours",
+          "type": "steps",
+          "title": "Cinq questions, toujours les mêmes",
+          "steps": [
+            {
+              "text": "**Qui** parle ? Un témoin, un État, un journal, une loi ?"
+            },
+            {
+              "text": "**Quand** et **où** ? Que se passe-t-il à ce moment-là ?"
+            },
+            {
+              "text": "**Pour qui** et **pourquoi** ? Informer, convaincre, commander, se souvenir ?"
+            },
+            {
+              "text": "**Que dit-il** ? Relève deux ou trois mots précis, entre guillemets."
+            },
+            {
+              "text": "**Que ne dit-il pas** ? Quel est son point de vue ? Quelles informations manquent ?"
+            }
+          ]
+        },
+        {
+          "id": "texte-essayons-constitution-loi",
+          "type": "prose",
+          "text": "Essayons. **Qui ?** La Constitution, la loi la plus haute du pays. **Quand ?** La Constitution date de 1958 ; cet article a été réécrit en 2003. **Pourquoi ?** Pour fixer une règle. **Que dit-il ?** Les lois s’appliquent « de plein droit » outre-mer, c’est-à-dire automatiquement, mais elles peuvent être adaptées. **Que ne dit-il pas ?** Il ne montre pas comment les habitants vivent : il faudrait un témoignage, une carte ou des chiffres."
+        },
+        {
+          "id": "astuce-citer-ou-paraphraser",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Citer ou paraphraser ?",
+          "text": "**Paraphraser**, c’est redire le texte avec d’autres mots, sans rien expliquer. Il vaut mieux **citer** quelques mots, puis dire ce qu’ils nous apprennent : « Le texte parle d’“adaptations” : l’État reconnait donc que ces territoires ont des besoins différents. »"
+        },
+        {
+          "id": "ex-apres-extrait-pourquoi-lois-peuvent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’extrait, pourquoi les lois peuvent-elles être adaptées outre-mer ?",
+          "competencies": ["c4.his.brevet.analyser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-73"
+          },
+          "choices": [
+            {
+              "id": "choix-parce-lois-francaises-y",
+              "text": "Parce que les lois françaises y sont interdites",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-ces-territoires-ont",
+              "text": "Parce que ces territoires ont des caractéristiques particulières",
+              "correct": true
+            },
+            {
+              "id": "choix-parce-ils-ne-font",
+              "text": "Parce qu’ils ne font pas partie de la France",
+              "correct": false
+            }
+          ],
+          "explanation": "Le texte parle des « caractéristiques et contraintes particulières de ces collectivités »."
+        },
+        {
+          "id": "ex-affiche-1915-demande-francais-remettre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une affiche de 1915 demande aux Français de remettre leur or à l’État, contre des billets, pour aider le pays en guerre. Quel est son but ?",
+          "competencies": ["c4.his.brevet.analyser-document"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-convaincre",
+              "text": "Convaincre",
+              "correct": true
+            },
+            {
+              "id": "choix-raconter-souvenir",
+              "text": "Raconter un souvenir",
+              "correct": false
+            },
+            {
+              "id": "choix-donner-resultat-scientifique",
+              "text": "Donner un résultat scientifique",
+              "correct": false
+            }
+          ],
+          "explanation": "Une affiche de guerre est de la propagande. Dis-le dans ta copie."
+        },
+        {
+          "id": "ex-phrase-explique-vraiment-document-lieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase explique vraiment un document, au lieu de le répéter ?",
+          "competencies": ["c4.his.brevet.analyser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-texte-parle-adaptations",
+              "text": "« Le texte parle d’adaptations. »",
+              "correct": false
+            },
+            {
+              "id": "choix-mot-adaptations-montre-etat",
+              "text": "« Le mot “adaptations” montre que l’État tient compte des particularités de ces territoires. »",
+              "correct": true
+            },
+            {
+              "id": "choix-texte-dit-il-dit",
+              "text": "« Le texte dit ce qu’il dit. »",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle cite un mot, puis en tire une idée."
+        }
+      ]
+    },
+    {
+      "id": "methode-3-developpement-construit",
+      "title": "Méthode 3 : le développement construit",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "def-developpement-construit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Développement construit",
+          "text": "Un **développement construit** est un texte organisé d’une vingtaine de lignes. Il répond à un sujet avec des connaissances précises, en plusieurs paragraphes."
+        },
+        {
+          "id": "etapes-sujet-copie",
+          "type": "steps",
+          "title": "Du sujet à la copie",
+          "steps": [
+            {
+              "text": "**Lis le sujet.** Entoure le thème, les dates et le lieu. Que dois-tu faire : décrire, expliquer, raconter ?"
+            },
+            {
+              "text": "**Au brouillon**, note vite les mots-clés, les dates, les personnes et les lieux."
+            },
+            {
+              "text": "**Classe** ces idées en deux ou trois paquets. Chaque paquet devient un paragraphe."
+            },
+            {
+              "text": "**Rédige** : une phrase d’introduction, tes paragraphes, une phrase de conclusion."
+            },
+            {
+              "text": "**Relis** : accords, majuscules, dates."
+            }
+          ]
+        },
+        {
+          "id": "tableau-plan-simple",
+          "type": "table",
+          "headers": ["Partie", "Exemple : « Décrivez la vie des soldats dans les tranchées »"],
+          "rows": [
+            [
+              "Introduction",
+              "De la fin de 1914 au début de 1918, à l’ouest, des millions de soldats vivent dans des tranchées."
+            ],
+            ["Paragraphe 1, le quotidien", "Boue, froid, rats, attente, lettres de la famille"],
+            ["Paragraphe 2, la violence", "Obus, gaz, Verdun en 1916"],
+            [
+              "Conclusion",
+              "Cette expérience marque toute une génération : la France compte 1,4 million de morts."
+            ]
+          ],
+          "caption": "Un plan simple"
+        },
+        {
+          "id": "ex-touche-trois-mots-relient-idees",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les trois mots qui relient les idées entre elles.",
+          "competencies": ["c4.his.brevet.rediger-developpement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Premièrement, les soldats vivent dans la boue et le froid. Ensuite, ils subissent des bombardements. Enfin, beaucoup refusent en 1917 des attaques inutiles.",
+          "expected": [0, 10, 15],
+          "explanation": "Ces mots s’appellent des connecteurs. Ils guident le lecteur."
+        },
+        {
+          "id": "ex-sujet-expliquez-comment-republique-retablie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le sujet est : « Expliquez comment la République est rétablie en France en 1944-1946. » Quelle idée est hors sujet ?",
+          "competencies": ["c4.his.brevet.rediger-developpement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vote-femmes",
+              "text": "Le vote des femmes",
+              "correct": false
+            },
+            {
+              "id": "choix-securite-sociale",
+              "text": "La Sécurité sociale",
+              "correct": false
+            },
+            {
+              "id": "choix-bataille-verdun",
+              "text": "La bataille de Verdun",
+              "correct": true
+            }
+          ],
+          "explanation": "Verdun a lieu en 1916. Les dates du sujet te disent ce qu’il faut garder."
+        },
+        {
+          "id": "ex-dans-ordre-travailler",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre travailler ?",
+          "competencies": ["c4.his.brevet.rediger-developpement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-rediger-lire-sujet-relire",
+              "text": "Rédiger, lire le sujet, relire, classer ses idées",
+              "correct": false
+            },
+            {
+              "id": "choix-lire-sujet-noter-ses",
+              "text": "Lire le sujet, noter ses idées, les classer, rédiger, relire",
+              "correct": true
+            },
+            {
+              "id": "choix-relire-rediger-noter-ses",
+              "text": "Relire, rédiger, noter ses idées, lire le sujet",
+              "correct": false
+            }
+          ],
+          "explanation": "Quelques minutes de brouillon en font gagner beaucoup ensuite."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 25,
+      "blocks": [
+        {
+          "id": "ex-dans-ordre-ces-reperes-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces repères se placent-ils ?",
+          "competencies": ["c4.his.brevet.situer-reperes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-front-populaire-armistice-traites",
+              "text": "Front populaire, armistice, traités de Rome, appel du 18 juin, chute du Mur",
+              "correct": false
+            },
+            {
+              "id": "choix-armistice-appel-18-juin",
+              "text": "Armistice, appel du 18 juin, Front populaire, chute du Mur, traités de Rome",
+              "correct": false
+            },
+            {
+              "id": "choix-armistice-front-populaire-appel",
+              "text": "Armistice, Front populaire, appel du 18 juin, traités de Rome, chute du Mur",
+              "correct": true
+            }
+          ],
+          "explanation": "1918, 1936, 1940, 1957, 1989."
+        },
+        {
+          "id": "ex-associe-chaque-repere-sa-date",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque repère à sa date.",
+          "competencies": ["c4.his.brevet.situer-reperes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La Ve République nait en {}. Les Françaises obtiennent le droit de vote en {}. Le mur de Berlin s’ouvre en {}.",
+          "bank": ["1916", "1936", "1944", "1958", "1989"],
+          "expected": ["1958", "1944", "1989"],
+          "explanation": "Trois repères très utiles pour situer les autres."
+        },
+        {
+          "id": "ex-on-te-donne-photographie-congres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "On te donne une photographie d’un congrès nazi prise par le régime. Que dois-tu écrire ?",
+          "competencies": ["c4.his.brevet.analyser-document"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-elle-prouve-tous-allemands",
+              "text": "Elle prouve que tous les Allemands étaient d’accord.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ne-montre-pas",
+              "text": "Elle ne montre pas les opposants.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-inutile",
+              "text": "Elle est inutile.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ete-faite-pour",
+              "text": "Elle a été faite pour impressionner.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un document de propagande reste utile si l’on dit qui l’a fait et dans quel but."
+        },
+        {
+          "id": "ex-phrase-fait-bonne-introduction-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase fait une bonne introduction au sujet « Racontez la crise de Cuba » ?",
+          "competencies": ["c4.his.brevet.rediger-developpement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-octobre-1962-pleine-guerre",
+              "text": "« En octobre 1962, en pleine guerre froide, une crise oppose les États-Unis et l’URSS à propos de Cuba. »",
+              "correct": true
+            },
+            {
+              "id": "choix-je-vais-vous-parler",
+              "text": "« Je vais vous parler de Cuba. »",
+              "correct": false
+            },
+            {
+              "id": "choix-cuba-ile-ou-il",
+              "text": "« Cuba est une ile où il fait chaud. »",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle situe le sujet dans le temps et dans l’espace, et présente les acteurs."
+        },
+        {
+          "id": "ex-document-faudrait-il-ajouter-loi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel document faudrait-il ajouter à une loi pour savoir si elle est appliquée ?",
+          "competencies": ["c4.his.brevet.analyser-document"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-meme-loi-recopiee",
+              "text": "La même loi recopiée",
+              "correct": false
+            },
+            {
+              "id": "choix-affiche-cinema",
+              "text": "Une affiche de cinéma",
+              "correct": false
+            },
+            {
+              "id": "choix-temoignage-ou-enquete",
+              "text": "Un témoignage ou une enquête",
+              "correct": true
+            }
+          ],
+          "explanation": "Une loi dit ce qui doit être. Elle ne dit pas ce qui se passe vraiment."
+        },
+        {
+          "id": "ex-redige-developpement-construit-vingtaine-lignes",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Rédige un développement construit d’une vingtaine de lignes : « Expliquez comment la guerre froide divise l’Europe, de 1947 à 1989. »",
+          "competencies": ["c4.his.brevet.rediger-developpement"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 20,
+          "steps": [
+            "Fais un brouillon : mots-clés, dates, lieux.",
+            "Écris une introduction d’une ou deux phrases.",
+            "Fais un paragraphe sur les deux blocs.",
+            "Fais un paragraphe sur Berlin.",
+            "Conclus."
+          ],
+          "checklist": [
+            "J’ai un début, des paragraphes et une fin.",
+            "J’ai au moins quatre dates.",
+            "J’ai employé des connecteurs.",
+            "Je me suis relu."
+          ],
+          "solution": "Après 1945, les États-Unis et l’URSS deviennent rivaux. De 1947 à 1989, leur guerre froide coupe l’Europe en deux. D’abord, deux blocs se forment. À l’ouest, des pays alliés des États-Unis reçoivent l’aide du plan Marshall et entrent dans l’OTAN en 1949. À l’est, des régimes communistes suivent l’URSS et signent le pacte de Varsovie en 1955. Entre les deux, un « rideau de fer » empêche de passer. Ensuite, Berlin devient le symbole de cette division. En 1948-1949, Staline bloque Berlin-Ouest, que les Alliés ravitaillent par avion. En aout 1961, la RDA construit un mur pour arrêter les départs. Enfin, le 9 novembre 1989, le Mur s’ouvre. Cette date annonce la fin de la guerre froide et la réunification de l’Allemagne, en 1990."
+        }
+      ]
+    }
+  ]
+}

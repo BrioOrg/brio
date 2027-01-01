@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "id": "le-genocide-des-juifs-et-des-tsiganes",
+  "title": "Le génocide des Juifs et des Tsiganes",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter les étapes du génocide des Juifs d’Europe",
+            "expliquer le génocide des Tsiganes et la persécution d’autres groupes",
+            "expliquer les résistances, le sauvetage et le devoir de mémoire"
+          ]
+        },
+        {
+          "id": "texte-entre-1941-1945",
+          "type": "prose",
+          "text": "Entre 1941 et 1945, les nazis et leurs complices assassinent près de **six millions** de Juifs, soit environ deux Juifs d’Europe sur trois. Ce chapitre est difficile. Si une image ou un texte te bouleverse, parles-en à un adulte."
+        },
+        {
+          "id": "ex-genocide",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un génocide ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bataille-entre-deux-armees",
+              "text": "Une bataille entre deux armées",
+              "correct": false
+            },
+            {
+              "id": "choix-election-truquee",
+              "text": "Une élection truquée",
+              "correct": false
+            },
+            {
+              "id": "choix-crime-veut-detruire-peuple",
+              "text": "Un crime qui veut détruire un peuple ou un groupe",
+              "correct": true
+            }
+          ],
+          "explanation": "Le mot a été créé en 1944 par Raphael Lemkin."
+        },
+        {
+          "id": "ex-font-lois-nuremberg-1935",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les lois de Nuremberg, en 1935 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-creent-onu",
+              "text": "Elles créent l’ONU.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-retirent-leur-citoyennete",
+              "text": "Elles retirent leur citoyenneté aux Juifs d’Allemagne.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-protegent-juifs",
+              "text": "Elles protègent les Juifs.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les persécutions commencent dès 1933. Le génocide commence en 1941."
+        }
+      ]
+    },
+    {
+      "id": "etapes-genocide-juifs",
+      "title": "Les étapes du génocide des Juifs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "etapes-enfermement-assassinat-masse",
+          "type": "steps",
+          "title": "De l’enfermement à l’assassinat de masse",
+          "steps": [
+            {
+              "text": "**À partir de 1939, les ghettos.** En Pologne occupée, les Juifs sont enfermés dans des quartiers clos. À **Varsovie**, plus de 400 000 personnes sont entassées. La faim et les maladies tuent des dizaines de milliers d’habitants."
+            },
+            {
+              "text": "**À partir de juin 1941, les fusillades.** En URSS, des unités mobiles, les *Einsatzgruppen*, tuent les hommes, puis les femmes et les enfants. À **Babi Yar**, près de Kiev, plus de 33 000 personnes sont tuées en deux jours."
+            },
+            {
+              "text": "**À partir de la fin de 1941, les centres de mise à mort.** Des convois amènent des Juifs de toute l’Europe. La plupart sont assassinés dans des **chambres à gaz** quelques heures après leur arrivée."
+            }
+          ]
+        },
+        {
+          "id": "texte-20-janvier-1942",
+          "type": "prose",
+          "text": "Le 20 janvier **1942**, à **Wannsee**, près de Berlin, des responsables nazis organisent la déportation de tous les Juifs d’Europe. Ils parlent de « **solution finale** ». Ces mots cachent un assassinat."
+        },
+        {
+          "id": "carte-genocide",
+          "type": "map",
+          "base": "europe-large",
+          "alt": "Carte de l’Europe pendant la guerre. Lieux placés : Drancy, près de Paris ; Wannsee, près de Berlin ; Treblinka et Auschwitz, en Pologne ; Babi Yar, près de Kiev ; Salonique, en Grèce. Trois flèches vont vers Auschwitz : depuis Drancy, depuis Salonique et depuis les Pays-Bas.",
+          "caption": "Quelques lieux du génocide (tracé simplifié)",
+          "places": [
+            {
+              "name": "Drancy",
+              "at": [2.45, 48.9],
+              "side": "below"
+            },
+            {
+              "name": "Wannsee",
+              "at": [13.2, 52.4],
+              "side": "above"
+            },
+            {
+              "name": "Treblinka",
+              "at": [22, 52.6],
+              "side": "right"
+            },
+            {
+              "name": "Auschwitz",
+              "at": [19.2, 50],
+              "side": "right"
+            },
+            {
+              "name": "Babi Yar",
+              "at": [30.5, 50.5],
+              "side": "right"
+            },
+            {
+              "name": "Salonique",
+              "at": [22.9, 40.6],
+              "side": "right"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Convois depuis la France",
+              "tone": 3,
+              "path": [
+                [3, 48.8],
+                [10, 48.8],
+                [18.5, 49.7]
+              ]
+            },
+            {
+              "name": "Convois depuis la Grèce",
+              "tone": 3,
+              "path": [
+                [22.6, 41.2],
+                [20.8, 45],
+                [19.6, 49.4]
+              ]
+            },
+            {
+              "name": "Convois depuis les Pays-Bas",
+              "tone": 3,
+              "path": [
+                [5.6, 52.6],
+                [11.5, 51.4],
+                [18.6, 50.3]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-montrent-fleches",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, que montrent les flèches ?",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-juifs-sont-deportes-vers",
+              "text": "Des Juifs sont déportés vers Auschwitz depuis plusieurs pays.",
+              "correct": true
+            },
+            {
+              "id": "choix-soldats-allies-avancent-vers",
+              "text": "Des soldats alliés avancent vers Berlin.",
+              "correct": false
+            },
+            {
+              "id": "choix-familles-partent-amerique",
+              "text": "Des familles partent en Amérique.",
+              "correct": false
+            }
+          ],
+          "explanation": "De la France à la Grèce, le génocide est organisé à l’échelle de tout le continent."
+        },
+        {
+          "id": "def-centre-mise-mort",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Centre de mise à mort",
+          "text": "Un **centre de mise à mort** est un lieu construit pour assassiner. Les nazis en ont créé six en Pologne occupée : Chelmno, Belzec, Sobibor, Treblinka, Majdanek et **Auschwitz-Birkenau**. Un **camp de concentration**, lui, enferme des prisonniers et les épuise par le travail. Beaucoup y meurent aussi."
+        },
+        {
+          "id": "image-auschwitz",
+          "type": "image",
+          "asset": "images/le-genocide-des-juifs-et-des-tsiganes/auschwitz.webp",
+          "alt": "Photographie en noir et blanc, sous la neige. Des rails de chemin de fer vont vers un long bâtiment bas, percé d’une porte sous une tour. Au premier plan, des objets abandonnés couvrent le sol entre les rails.",
+          "caption": "L’entrée du camp d’Auschwitz-Birkenau, photographiée peu après sa libération, en 1945. Au premier plan, des objets pris aux déportés.",
+          "credit": "Photographie : Stanisław Mucha. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 315
+        },
+        {
+          "id": "texte-printemps-ete-1944",
+          "type": "prose",
+          "text": "Au printemps et à l’été **1944**, plus de 400 000 Juifs de Hongrie sont déportés vers Auschwitz en deux mois. À **Auschwitz**, environ **1,1 million** de personnes sont assassinées, dont près d’un million de Juifs. À l’arrivée, un médecin SS choisit ceux qui travailleront. Les enfants, les personnes âgées et les malades sont presque toujours tués tout de suite."
+        },
+        {
+          "id": "ex-dans-ordre-nazis-emploient-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre les nazis emploient-ils ces moyens ?",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ghettos-fusillades-centres-mise",
+              "text": "Ghettos, fusillades, centres de mise à mort",
+              "correct": true
+            },
+            {
+              "id": "choix-centres-mise-mort-ghettos",
+              "text": "Centres de mise à mort, ghettos, fusillades",
+              "correct": false
+            },
+            {
+              "id": "choix-fusillades-centres-mise-mort",
+              "text": "Fusillades, centres de mise à mort, ghettos",
+              "correct": false
+            }
+          ],
+          "explanation": "1939-1940, puis juin 1941, puis fin 1941-1942. Les trois ont ensuite existé en même temps."
+        },
+        {
+          "id": "ex-pourquoi-nazis-disent-ils-solution",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les nazis disent-ils « solution finale » ?",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-annoncer-fin-guerre",
+              "text": "Pour annoncer la fin de la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-cacher-assassinat-derriere",
+              "text": "Pour cacher un assassinat derrière des mots vagues",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-parler-probleme-transport",
+              "text": "Pour parler d’un problème de transport",
+              "correct": false
+            }
+          ],
+          "explanation": "L’historien doit toujours se demander ce que les mots d’un document cachent."
+        }
+      ]
+    },
+    {
+      "id": "tsiganes-autres-victimes",
+      "title": "Les Tsiganes et d’autres victimes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-on-appelle-tsiganes",
+          "type": "prose",
+          "text": "On appelle **Tsiganes** plusieurs peuples qui se nomment eux-mêmes **Roms**, **Sintis**, **Manouches** ou **Gitans**. Les nazis les déclarent de « race inférieure ». Comme les Juifs, ils sont privés de droits, enfermés, déportés, fusillés ou gazés."
+        },
+        {
+          "id": "image-asperg",
+          "type": "image",
+          "asset": "images/le-genocide-des-juifs-et-des-tsiganes/asperg.webp",
+          "alt": "Photographie en couleurs ancienne. Une trentaine de personnes, hommes, femmes et enfants, attendent debout ou assises le long d’un mur clair. Beaucoup portent un chapeau ou un foulard. Une guitare est posée au sol.",
+          "caption": "Des familles sintis et roms arrêtées à Asperg, en Allemagne, avant leur déportation, le 22 mai 1940.",
+          "credit": "Photographe inconnu. Bundesarchiv, R 165 Bild-244-48. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 323
+        },
+        {
+          "id": "texte-entre-200-000",
+          "type": "prose",
+          "text": "Entre **200 000 et 500 000** Tsiganes sont assassinés en Europe. Le nombre exact reste inconnu. L’Allemagne de l’Ouest n’a reconnu ce génocide qu’en **1982**. En France, des familles dites « nomades » ont été enfermées dans une trentaine de camps par les autorités françaises. Le président de la République a reconnu la responsabilité de la France en **2016**."
+        },
+        {
+          "id": "tableau-autres-groupes-persecutes",
+          "type": "table",
+          "headers": ["Autres victimes des nazis", "Ce qu’elles subissent"],
+          "rows": [
+            [
+              "Personnes handicapées ou malades",
+              "Plus de 200 000 sont assassinées, dès 1939, souvent dans des hôpitaux"
+            ],
+            [
+              "Prisonniers de guerre soviétiques",
+              "Environ trois millions meurent de faim, de froid ou exécutés"
+            ],
+            [
+              "Homosexuels",
+              "Des dizaines de milliers sont condamnés en Allemagne. Des milliers sont envoyés en camp de concentration, où beaucoup meurent"
+            ],
+            ["Témoins de Jéhovah", "Arrêtés parce qu’ils refusent de servir le régime"],
+            [
+              "Opposants et résistants de toute l’Europe",
+              "Exécutés ou envoyés en camp de concentration"
+            ]
+          ],
+          "caption": "D’autres groupes persécutés"
+        },
+        {
+          "id": "ex-comment-se-nomment-peuples-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment se nomment des peuples que l’on a appelés Tsiganes ?",
+          "competencies": ["c4.his.genocide.expliquer-genocide-tsiganes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-slaves",
+              "text": "Les Slaves",
+              "correct": false
+            },
+            {
+              "id": "choix-sintis",
+              "text": "Les Sintis",
+              "correct": true
+            },
+            {
+              "id": "choix-armeniens",
+              "text": "Les Arméniens",
+              "correct": false
+            },
+            {
+              "id": "choix-roms",
+              "text": "Les Roms",
+              "correct": true
+            }
+          ],
+          "explanation": "On peut ajouter les Manouches et les Gitans."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-tsiganes-ont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que les Tsiganes ont été victimes d’un génocide ?",
+          "competencies": ["c4.his.genocide.expliquer-genocide-tsiganes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-ont-perdu-guerre",
+              "text": "Ils ont perdu une guerre contre l’Allemagne.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-tous-ete",
+              "text": "Ils ont tous été tués dans une seule bataille.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-ete-tues",
+              "text": "Ils ont été tués parce qu’ils étaient nés tsiganes, enfants compris.",
+              "correct": true
+            }
+          ],
+          "explanation": "Comme pour les Juifs, les nazis condamnaient des personnes pour leur naissance, et non pour leurs actes."
+        },
+        {
+          "id": "ex-quand-allemagne-t-elle-reconnu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand l’Allemagne a-t-elle reconnu le génocide des Tsiganes ?",
+          "competencies": ["c4.his.genocide.expliquer-genocide-tsiganes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1982",
+              "text": "En 1982",
+              "correct": true
+            },
+            {
+              "id": "choix-1945",
+              "text": "En 1945",
+              "correct": false
+            },
+            {
+              "id": "choix-1918",
+              "text": "En 1918",
+              "correct": false
+            }
+          ],
+          "explanation": "Les survivants ont attendu presque quarante ans. Le silence a prolongé l’injustice."
+        }
+      ]
+    },
+    {
+      "id": "resister-sauver-se-souvenir",
+      "title": "Résister, sauver, se souvenir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-varsovie",
+          "type": "image",
+          "asset": "images/le-genocide-des-juifs-et-des-tsiganes/varsovie.webp",
+          "alt": "Photographie en noir et blanc. Un petit garçon en manteau et casquette lève les mains. Derrière lui, des femmes, des hommes et d’autres enfants sortent d’un immeuble, les mains levées. Des soldats armés les entourent.",
+          "caption": "Varsovie, avril-mai 1943 : des habitants du ghetto sont arrêtés par des SS. La photographie a été prise par les SS eux-mêmes.",
+          "credit": "Photographie prise par les SS, rapport Stroop, 1943. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 909
+        },
+        {
+          "id": "texte-avril-1943-jeunes",
+          "type": "prose",
+          "text": "En avril **1943**, des jeunes du ghetto de **Varsovie** prennent les armes. Ils savent qu’ils n’ont presque aucune chance. Ils tiennent près d’un mois. D’autres résistent sans arme : ils cachent des enfants, tiennent une école secrète ou enterrent des archives pour que l’on sache."
+        },
+        {
+          "id": "texte-dans-toute-europe",
+          "type": "prose",
+          "text": "Dans toute l’Europe, des personnes risquent leur vie pour sauver des Juifs. En France, au **Chambon-sur-Lignon** et dans les villages voisins, des habitants souvent protestants cachent des milliers de personnes."
+        },
+        {
+          "id": "image-chambon",
+          "type": "image",
+          "asset": "images/le-genocide-des-juifs-et-des-tsiganes/chambon.webp",
+          "alt": "Plaque de métal fixée sur un mur de pierre. Le texte rend hommage à la communauté protestante et à tous ceux qui, pendant la guerre, ont caché, protégé et sauvé « par milliers tous les persécutés ».",
+          "caption": "Plaque au Chambon-sur-Lignon (Haute-Loire), posée par des Juifs réfugiés dans ces villages.",
+          "credit": "Photographie : Pensées de Pascal. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 915
+        },
+        {
+          "id": "def-juste-parmi-nations",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Juste parmi les nations",
+          "text": "Un **Juste parmi les nations** est une personne non juive qui a sauvé des Juifs au péril de sa vie. Ce titre est donné depuis 1963 par le mémorial de Yad Vashem, à Jérusalem. Plus de 28 000 personnes l’ont reçu, dont plus de 4 000 en France."
+        },
+        {
+          "id": "texte-on-emploie-aussi",
+          "type": "prose",
+          "text": "On emploie aussi le mot hébreu **Shoah**, « catastrophe », pour nommer le génocide des Juifs. Le **27 janvier**, jour de la libération d’Auschwitz, est une journée internationale de mémoire. Se souvenir, c’est rendre leur nom aux victimes et comprendre comment des gens ordinaires ont pu participer à un tel crime."
+        },
+        {
+          "id": "piege-negationnisme",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le négationnisme",
+          "text": "Certains nient le génocide ou en réduisent l’ampleur. C’est un **mensonge**, démenti par des milliers de documents allemands, de témoignages et de traces. En France, c’est aussi un **délit** puni par la loi depuis 1990."
+        },
+        {
+          "id": "ex-pris-photographie-ghetto-varsovie-pourquoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui a pris la photographie du ghetto de Varsovie, et pourquoi est-ce important de le savoir ?",
+          "competencies": ["c4.his.genocide.expliquer-sauvetage-memoire"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-varsovie"
+          },
+          "choices": [
+            {
+              "id": "choix-habitant-ghetto-pour-garder",
+              "text": "Un habitant du ghetto, pour garder un souvenir",
+              "correct": false
+            },
+            {
+              "id": "choix-journaliste-francais-pour-musee",
+              "text": "Un journaliste français, pour un musée",
+              "correct": false
+            },
+            {
+              "id": "choix-ss-pour-montrer-leur",
+              "text": "Des SS, pour montrer leur « succès ». L’image donne leur point de vue.",
+              "correct": true
+            }
+          ],
+          "explanation": "La même photographie est devenue pour nous la preuve d’un crime et un hommage aux victimes."
+        },
+        {
+          "id": "ex-quelles-actions-sont-formes-resistance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles actions sont des formes de résistance ?",
+          "competencies": ["c4.his.genocide.expliquer-sauvetage-memoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-denoncer-voisin",
+              "text": "Dénoncer un voisin",
+              "correct": false
+            },
+            {
+              "id": "choix-enterrer-archives",
+              "text": "Enterrer des archives",
+              "correct": true
+            },
+            {
+              "id": "choix-appliquer-lois-antijuives",
+              "text": "Appliquer les lois antijuives",
+              "correct": false
+            },
+            {
+              "id": "choix-cacher-enfants",
+              "text": "Cacher des enfants",
+              "correct": true
+            }
+          ],
+          "explanation": "Résister, ce n’est pas seulement se battre avec des armes."
+        },
+        {
+          "id": "ex-titre-recoit-personne-non-juive",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel titre reçoit une personne non juive qui a sauvé des Juifs au péril de sa vie ?",
+          "competencies": ["c4.his.genocide.expliquer-sauvetage-memoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Juste", "Juste parmi les nations", "le titre de Juste", "un Juste"],
+          "caseSensitive": false,
+          "explanation": "Plus de 4 000 Justes sont connus en France. Beaucoup d’autres sont restés anonymes."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Dans les {}, les Juifs sont enfermés et affamés. À l’est, ils sont victimes de {}. Dans les centres de mise à mort, ils sont tués dans des {}.",
+          "bank": ["chambres à gaz", "élections", "fusillades", "ghettos", "tranchées"],
+          "expected": ["ghettos", "fusillades", "chambres à gaz"],
+          "explanation": "Ce sont les trois grandes formes de l’assassinat des Juifs d’Europe."
+        },
+        {
+          "id": "ex-difference-entre-camp-concentration-centre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la différence entre un camp de concentration et un centre de mise à mort ?",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-aucune",
+              "text": "Il n’y en a aucune.",
+              "correct": false
+            },
+            {
+              "id": "choix-centre-mise-mort-sert",
+              "text": "Le centre de mise à mort sert à assassiner dès l’arrivée.",
+              "correct": true
+            },
+            {
+              "id": "choix-camp-concentration-reserve-soldats",
+              "text": "Le camp de concentration est réservé aux soldats.",
+              "correct": false
+            }
+          ],
+          "explanation": "Auschwitz était les deux à la fois : un camp de concentration et un centre de mise à mort."
+        },
+        {
+          "id": "ex-part-juifs-europe-ete-assassinee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle part des Juifs d’Europe a été assassinée ?",
+          "competencies": ["c4.his.genocide.raconter-etapes-genocide"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-sur-cent",
+              "text": "Environ un sur cent",
+              "correct": false
+            },
+            {
+              "id": "choix-tous",
+              "text": "Tous",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-deux-sur-trois",
+              "text": "Environ deux sur trois",
+              "correct": true
+            }
+          ],
+          "explanation": "Près de six millions de personnes. Des communautés entières ont disparu."
+        },
+        {
+          "id": "ex-quelles-sources-permettent-connaitre-ces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sources permettent de connaitre ces crimes ?",
+          "competencies": ["c4.his.genocide.expliquer-sauvetage-memoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-legendes",
+              "text": "Des légendes",
+              "correct": false
+            },
+            {
+              "id": "choix-temoignages-survivants",
+              "text": "Des témoignages de survivants",
+              "correct": true
+            },
+            {
+              "id": "choix-romans-science-fiction",
+              "text": "Des romans de science-fiction",
+              "correct": false
+            },
+            {
+              "id": "choix-documents-nazis",
+              "text": "Des documents des nazis",
+              "correct": true
+            }
+          ],
+          "explanation": "Il y a aussi les lieux, les photographies et les archives cachées par les victimes."
+        },
+        {
+          "id": "ex-parmi-ces-groupes-lesquels-ont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Parmi ces groupes, lesquels ont été persécutés par les nazis ?",
+          "competencies": ["c4.his.genocide.expliquer-genocide-tsiganes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-personnes-handicapees",
+              "text": "Les personnes handicapées",
+              "correct": true
+            },
+            {
+              "id": "choix-membres-ss",
+              "text": "Les membres de la SS",
+              "correct": false
+            },
+            {
+              "id": "choix-homosexuels",
+              "text": "Les homosexuels",
+              "correct": true
+            },
+            {
+              "id": "choix-ministres-hitler",
+              "text": "Les ministres d’Hitler",
+              "correct": false
+            }
+          ],
+          "explanation": "Les raisons et les moyens n’étaient pas les mêmes, mais tous étaient visés par l’idéologie nazie."
+        },
+        {
+          "id": "ex-raconte-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en sept ou huit phrases les étapes du génocide des Juifs d’Europe.",
+          "competencies": [
+            "c4.his.genocide.raconter-etapes-genocide",
+            "c4.his.genocide.expliquer-sauvetage-memoire"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Rappelle qui a commis ce crime, et quand.",
+            "Raconte les trois étapes dans l’ordre.",
+            "Donne deux lieux.",
+            "Termine par un exemple de résistance ou de sauvetage."
+          ],
+          "checklist": [
+            "J’ai employé le mot « génocide ».",
+            "J’ai donné le nombre de victimes.",
+            "J’ai employé des mots justes et respectueux."
+          ],
+          "solution": "Pendant la Seconde Guerre mondiale, les nazis et leurs complices ont assassiné près de six millions de Juifs. C’est un génocide, car ils voulaient faire disparaitre tout un peuple. À partir de 1939, les Juifs de Pologne sont enfermés dans des ghettos, comme à Varsovie. À partir de juin 1941, des unités fusillent des familles entières en URSS, par exemple à Babi Yar. À partir de la fin de 1941, des centres de mise à mort sont construits. À Auschwitz, environ un million de Juifs sont tués, la plupart dans des chambres à gaz. Certains ont résisté, comme les combattants du ghetto de Varsovie en 1943. D’autres personnes, les Justes, ont caché des Juifs au péril de leur vie."
+        }
+      ]
+    }
+  ]
+}

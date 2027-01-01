@@ -799,7 +799,8 @@ Un bloc `map` place des lieux, des zones et des trajets sur un fond de carte du 
 
 - Fonds : `monde`, `europe`, `mediterranee`, `grece`, `proche-orient`, `egypte`, `grece-indus`, `france`,
   `atlantique-indus` (de l’Atlantique à l’Indus), `europe-large` (jusqu’à Moscou), `atlantique`,
-  `etats-unis`, `afrique-de-l-ouest`. Le monde est dessiné à surfaces égales (Equal Earth). Un nouveau fond se fabrique avec `scripts/cartes/build.py`.
+  `etats-unis`, `afrique-de-l-ouest`, `europe-oural` (jusqu’à l’Oural), `europe-nord` (jusqu’au cap Nord),
+  `inde`, `ocean-indien-ouest`, `balkans`, `anatolie`, `bretagne`. Le monde est dessiné à surfaces égales (Equal Earth). Un nouveau fond se fabrique avec `scripts/cartes/build.py`.
 - `kind: "text"` écrit un nom sans point : une mer, un désert. `side` place le nom autour du point.
 - Une zone ou un trajet porte un **numéro**, expliqué dans la légende : la couleur ne suffit jamais. Le
   numéro se pose au milieu de la zone. Sur une petite zone il cache la ville : mettre le nom de la ville

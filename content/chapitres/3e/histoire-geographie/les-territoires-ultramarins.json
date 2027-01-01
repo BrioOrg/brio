@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "id": "les-territoires-ultramarins",
+  "title": "Les territoires ultramarins français : une problématique spécifique",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "localiser les territoires d’outre-mer",
+            "expliquer leurs contraintes et leurs atouts",
+            "expliquer pourquoi leur aménagement est particulier"
+          ]
+        },
+        {
+          "id": "texte-quand-jour-se",
+          "type": "prose",
+          "text": "Quand le jour se lève en Nouvelle-Calédonie, c’est encore l’après-midi de la veille en Guadeloupe. La France est présente dans **trois océans**. Environ **2,8 millions** de Français vivent outre-mer."
+        },
+        {
+          "id": "ex-amenager-territoire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’aménager un territoire ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vendre",
+              "text": "Le vendre",
+              "correct": false
+            },
+            {
+              "id": "choix-transformer-pour-repondre-besoins",
+              "text": "Le transformer pour répondre à des besoins",
+              "correct": true
+            },
+            {
+              "id": "choix-dessiner-sur-carte",
+              "text": "Le dessiner sur une carte",
+              "correct": false
+            }
+          ],
+          "explanation": "Par exemple, construire un port, un hôpital ou une route."
+        },
+        {
+          "id": "ex-dans-ocean-se-trouvent-antilles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel océan se trouvent les Antilles ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ocean-indien",
+              "text": "L’océan Indien",
+              "correct": false
+            },
+            {
+              "id": "choix-ocean-arctique",
+              "text": "L’océan Arctique",
+              "correct": false
+            },
+            {
+              "id": "choix-ocean-atlantique",
+              "text": "L’océan Atlantique",
+              "correct": true
+            }
+          ],
+          "explanation": "Plus précisément, entre la mer des Caraïbes et l’Atlantique."
+        }
+      ]
+    },
+    {
+      "id": "morceaux-france-dans-trois-oceans",
+      "title": "Des morceaux de France dans trois océans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-outremer",
+          "type": "map",
+          "base": "monde",
+          "alt": "Planisphère des principaux territoires français d’outre-mer. Dans l’Atlantique et en Amérique : Saint-Pierre-et-Miquelon, près du Canada, la Guadeloupe et la Martinique, dans les Antilles, et la Guyane. Dans l’océan Indien : Mayotte et La Réunion. Dans le Pacifique : la Nouvelle-Calédonie, près de l’Australie, et la Polynésie française, au centre de l’océan.",
+          "caption": "Les principaux territoires habités d’outre-mer",
+          "places": [
+            {
+              "name": "Antilles",
+              "at": [-61.2, 15.4],
+              "side": "left"
+            },
+            {
+              "name": "Guyane",
+              "at": [-53, 4],
+              "side": "right"
+            },
+            {
+              "name": "Saint-Pierre-et-Miquelon",
+              "at": [-56.3, 46.9],
+              "side": "right"
+            },
+            {
+              "name": "La Réunion",
+              "at": [55.5, -21.1],
+              "side": "below"
+            },
+            {
+              "name": "Mayotte",
+              "at": [45.2, -12.8],
+              "side": "above"
+            },
+            {
+              "name": "Nlle-Calédonie",
+              "at": [165.5, -21.3],
+              "side": "left"
+            },
+            {
+              "name": "Polynésie française",
+              "at": [-149.5, -17.6],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-quels-territoires-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, quels territoires sont dans l’océan Indien ?",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-reunion",
+              "text": "La Réunion",
+              "correct": true
+            },
+            {
+              "id": "choix-martinique",
+              "text": "La Martinique",
+              "correct": false
+            },
+            {
+              "id": "choix-mayotte",
+              "text": "Mayotte",
+              "correct": true
+            },
+            {
+              "id": "choix-nouvelle-caledonie",
+              "text": "La Nouvelle-Calédonie",
+              "correct": false
+            }
+          ],
+          "explanation": "La Martinique est dans les Antilles, la Nouvelle-Calédonie dans le Pacifique."
+        },
+        {
+          "id": "tableau-statuts-differents",
+          "type": "table",
+          "headers": ["Statut", "Territoires", "Ce que cela veut dire"],
+          "rows": [
+            [
+              "**DROM** : départements et régions d’outre-mer",
+              "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte",
+              "Les lois françaises s’y appliquent, avec des adaptations"
+            ],
+            [
+              "**COM** : collectivités d’outre-mer",
+              "Polynésie française, Saint-Pierre-et-Miquelon, Wallis-et-Futuna, Saint-Martin, Saint-Barthélemy",
+              "Chacune a ses propres règles sur certains sujets"
+            ],
+            [
+              "**Statut à part**",
+              "Nouvelle-Calédonie",
+              "Une large autonomie. Son avenir politique est toujours en discussion"
+            ]
+          ],
+          "caption": "Des statuts différents"
+        },
+        {
+          "id": "texte-ces-territoires-viennent",
+          "type": "prose",
+          "text": "Ces territoires viennent de l’**histoire coloniale**. Dans les Antilles, en Guyane et à La Réunion, des hommes et des femmes ont été réduits en **esclavage** jusqu’en **1848**. En **1946**, ces quatre colonies deviennent des départements. En Nouvelle-Calédonie, le peuple **kanak** vivait sur l’archipel bien avant l’arrivée des Français. Lors de trois référendums, de 2018 à 2021, le non à l’indépendance l’a emporté. Les indépendantistes ont contesté le dernier."
+        },
+        {
+          "id": "ex-territoire-outre-mer-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel territoire d’outre-mer se trouve sur le continent américain ?",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guadeloupe",
+              "text": "La Guadeloupe",
+              "correct": false
+            },
+            {
+              "id": "choix-guyane",
+              "text": "La Guyane",
+              "correct": true
+            },
+            {
+              "id": "choix-mayotte",
+              "text": "Mayotte",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle touche le Brésil et le Suriname. La plus longue frontière terrestre de la France est là."
+        },
+        {
+          "id": "ex-difference-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence y a-t-il entre un DROM et une COM ?",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-drom-n-pas-francais",
+              "text": "Un DROM n’est pas français.",
+              "correct": false
+            },
+            {
+              "id": "choix-com-toujours-europe",
+              "text": "Une COM est toujours en Europe.",
+              "correct": false
+            },
+            {
+              "id": "choix-com-davantage-regles-propres",
+              "text": "Une COM a davantage de règles propres.",
+              "correct": true
+            }
+          ],
+          "explanation": "Par exemple, la Polynésie française a son propre gouvernement local."
+        }
+      ]
+    },
+    {
+      "id": "contraintes-atouts",
+      "title": "Des contraintes et des atouts",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "liste-eloignement-reunion-plus",
+          "type": "list",
+          "items": [
+            "**L’éloignement.** La Réunion est à plus de 9 000 km de Paris, soit environ 11 heures d’avion.",
+            "**L’insularité.** Beaucoup de produits arrivent par bateau. La vie est **plus chère** qu’en métropole, surtout pour la nourriture.",
+            "**Les risques.** Selon les territoires : cyclones, séismes, volcans. En **décembre 2024**, le cyclone **Chido** a dévasté Mayotte.",
+            "**Le relief.** À La Réunion, les habitants se concentrent sur une étroite bande de littoral."
+          ]
+        },
+        {
+          "id": "def-insularite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Insularité",
+          "text": "L’**insularité**, c’est la situation d’une ile : isolée par la mer, elle dépend des bateaux et des avions."
+        },
+        {
+          "id": "image-mafate",
+          "type": "image",
+          "asset": "images/les-territoires-ultramarins/mafate.webp",
+          "alt": "Photographie en couleurs. Derrière des fougères et des arbustes, on voit des montagnes vertes aux pentes très raides, avec des nuages accrochés aux sommets.",
+          "caption": "Le cirque de Mafate, à La Réunion. Aucune route n’y mène : on le rejoint à pied ou en hélicoptère.",
+          "credit": "Photographie : Clémenceau Lauret. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 722
+        },
+        {
+          "id": "texte-ces-territoires-ont",
+          "type": "prose",
+          "text": "Ces territoires ont de nombreux atouts. Certains sont très **jeunes** : en Guyane, presque un habitant sur deux a moins de 25 ans. D’autres vieillissent vite, comme la Martinique et la Guadeloupe. Mais l’emploi manque souvent : en **2024**, environ 17 % des actifs sont au chômage en Guyane, contre un peu plus de 7 % en métropole."
+        },
+        {
+          "id": "image-ariane",
+          "type": "image",
+          "asset": "images/les-territoires-ultramarins/ariane.webp",
+          "alt": "Photographie en couleurs. Une fusée blanche se dresse sur son pas de tir, devant un haut bâtiment, entre deux pylônes métalliques. Le ciel est bleu.",
+          "caption": "La fusée Ariane 6 sur son pas de tir, à Kourou, en Guyane, en 2024.",
+          "credit": "Photographie : ESA. Wikimedia Commons, CC BY-SA 3.0 igo",
+          "width": 500,
+          "height": 579
+        },
+        {
+          "id": "tableau-atouts-uniques",
+          "type": "table",
+          "headers": ["Atout", "Exemple"],
+          "rows": [
+            [
+              "**L’espace maritime**",
+              "Plus de 90 % de la zone maritime française est outre-mer. La France a la deuxième du monde"
+            ],
+            [
+              "**La biodiversité**",
+              "La forêt amazonienne de Guyane, les récifs de Nouvelle-Calédonie et de Mayotte"
+            ],
+            [
+              "**La position**",
+              "**Kourou** est près de l’équateur : les fusées y profitent mieux de la rotation de la Terre"
+            ],
+            [
+              "**Les cultures**",
+              "Langues créoles, musiques, cuisines : autant de richesses vivantes"
+            ]
+          ],
+          "caption": "Des atouts uniques"
+        },
+        {
+          "id": "def-zee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "ZEE",
+          "text": "Une **zone économique exclusive** (ZEE) est une bande de mer qui va jusqu’à environ 370 km des côtes. Seul l’État peut y exploiter la pêche et les ressources, ou autoriser d’autres à le faire."
+        },
+        {
+          "id": "ex-pourquoi-base-spatiale-europeenne-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la base spatiale européenne est-elle en Guyane ?",
+          "competencies": ["c4.gph.outremer.expliquer-contraintes-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-ariane"
+          },
+          "choices": [
+            {
+              "id": "choix-proximite-equateur-aide-lancer",
+              "text": "La proximité de l’équateur aide à lancer les fusées.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-fait-froid",
+              "text": "Il y fait froid.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-point-plus-proche",
+              "text": "C’est le point le plus proche de Paris.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Guyane a aussi un vaste océan à l’est : une fusée qui tombe n’y menace pas de ville."
+        },
+        {
+          "id": "ex-quelles-contraintes-insularite-cree-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles contraintes l’insularité crée-t-elle ?",
+          "competencies": ["c4.gph.outremer.expliquer-contraintes-atouts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-manque-littoral",
+              "text": "Un manque de littoral",
+              "correct": false
+            },
+            {
+              "id": "choix-dependance-bateaux-avions",
+              "text": "Une dépendance aux bateaux et aux avions",
+              "correct": true
+            },
+            {
+              "id": "choix-trop-grande-proximite-paris",
+              "text": "Une trop grande proximité de Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-produits-plus-chers",
+              "text": "Des produits plus chers",
+              "correct": true
+            }
+          ],
+          "explanation": "En 2024, des manifestations contre la vie chère ont eu lieu en Martinique."
+        },
+        {
+          "id": "ex-pourquoi-outre-mer-donne-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’outre-mer donne-t-il à la France un immense espace maritime ?",
+          "competencies": ["c4.gph.outremer.expliquer-contraintes-atouts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chaque-ile-sa-propre",
+              "text": "Chaque ile a sa propre zone de mer autour d’elle.",
+              "correct": true
+            },
+            {
+              "id": "choix-france-achete-oceans",
+              "text": "La France a acheté les océans.",
+              "correct": false
+            },
+            {
+              "id": "choix-mer-appartient-pays-plus",
+              "text": "La mer appartient au pays le plus peuplé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Même un ilot sans habitants peut donner droit à une zone de mer."
+        }
+      ]
+    },
+    {
+      "id": "amenager-autrement",
+      "title": "Aménager autrement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-amenager-outre-mer",
+          "type": "prose",
+          "text": "Aménager outre-mer, c’est souvent vouloir **deux choses** : rattraper un retard sur la métropole et trouver des solutions adaptées au lieu."
+        },
+        {
+          "id": "carte-indien",
+          "type": "map",
+          "base": "ocean-indien-ouest",
+          "alt": "Carte de l’ouest de l’océan Indien. Mayotte est entre l’Afrique et Madagascar, tout près des Comores. La Réunion est à l’est de Madagascar, près de Maurice.",
+          "caption": "Mayotte et La Réunion dans leur région",
+          "places": [
+            {
+              "name": "Mayotte",
+              "at": [45.2, -12.8],
+              "side": "right"
+            },
+            {
+              "name": "Comores",
+              "at": [43.3, -11.7],
+              "side": "above"
+            },
+            {
+              "name": "La Réunion",
+              "at": [55.5, -21.1],
+              "side": "left"
+            },
+            {
+              "name": "Maurice",
+              "at": [57.6, -20.2],
+              "side": "above"
+            }
+          ]
+        },
+        {
+          "id": "image-mamoudzou",
+          "type": "image",
+          "asset": "images/les-territoires-ultramarins/mamoudzou.webp",
+          "alt": "Photographie en couleurs. De nombreux petits bateaux sont à l’ancre dans une baie et le long de pontons. Derrière, des maisons et des bâtiments montent sur des collines.",
+          "caption": "Mamoudzou, la plus grande ville de Mayotte, en 2013.",
+          "credit": "Photographie : David Stanley from Nanaimo. Wikimedia Commons, CC BY 2.0",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "id": "texte-mayotte-departement-plus",
+          "type": "prose",
+          "text": "**Mayotte** est le département le plus pauvre de France. Il est devenu département en **2011**. Plus riche que les **Comores** voisines, l’ile attire beaucoup de leurs habitants. Il manque des logements, des classes, de l’eau. Le cyclone Chido a encore aggravé la situation. Une loi de 2025 prévoit la reconstruction."
+        },
+        {
+          "id": "tableau-amenager-outre-mer",
+          "type": "table",
+          "headers": ["Aménagement", "But", "Débat"],
+          "rows": [
+            [
+              "**Nouvelle route du littoral**, à La Réunion",
+              "Remplacer une route menacée par les chutes de pierres et les vagues",
+              "Très cher, et risques pour la vie marine"
+            ],
+            [
+              "**Aides à la continuité territoriale**",
+              "Payer une partie des billets d’avion vers la métropole",
+              "Encourage aussi des jeunes à partir"
+            ],
+            [
+              "**Aides européennes**",
+              "Construire des écoles, des réseaux d’eau, des ports",
+              "Les dossiers sont longs et compliqués"
+            ],
+            [
+              "**Coopération régionale**",
+              "Travailler avec les pays voisins : Brésil, Caraïbes, Comores",
+              "Des relations parfois difficiles"
+            ]
+          ],
+          "caption": "Aménager outre-mer"
+        },
+        {
+          "id": "def-region-ultraperipherique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Région ultrapériphérique",
+          "text": "L’Union européenne nomme **régions ultrapériphériques** (RUP) des territoires très éloignés du continent, comme les cinq DROM, Saint-Martin, Madère ou les Canaries. Ils reçoivent des aides spéciales."
+        },
+        {
+          "id": "ex-pourquoi-mayotte-attire-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Mayotte attire-t-elle des habitants des iles voisines ?",
+          "competencies": ["c4.gph.outremer.expliquer-amenagement-specifique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-n-pas-besoin",
+              "text": "Elle n’a pas besoin d’école.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-pauvre-echelle-france",
+              "text": "Elle est pauvre à l’échelle de la France, mais plus riche que les Comores.",
+              "correct": true
+            },
+            {
+              "id": "choix-climat-y-froid",
+              "text": "Le climat y est froid.",
+              "correct": false
+            }
+          ],
+          "explanation": "La richesse se juge toujours par comparaison : tout dépend de l’échelle."
+        },
+        {
+          "id": "ex-pourquoi-reconstruire-route-littoral-reunion",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi reconstruire la route du littoral à La Réunion ?",
+          "competencies": ["c4.gph.outremer.expliquer-amenagement-specifique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-avait",
+              "text": "Il n’y avait aucune route.",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-relier-ile-madagascar",
+              "text": "Pour relier l’ile à Madagascar.",
+              "correct": false
+            },
+            {
+              "id": "choix-ancienne-menacee-par-chutes",
+              "text": "L’ancienne est menacée par les chutes de pierres et la mer.",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle relie Saint-Denis à l’ouest de l’ile, un trajet que beaucoup font chaque jour."
+        },
+        {
+          "id": "ex-region-ultraperipherique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une région ultrapériphérique ?",
+          "competencies": ["c4.gph.outremer.expliquer-amenagement-specifique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-banlieue-paris",
+              "text": "Une banlieue de Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-voisin-france",
+              "text": "Un pays voisin de la France",
+              "correct": false
+            },
+            {
+              "id": "choix-region-tres-eloignee-aidee",
+              "text": "Une région très éloignée, aidée par l’Union européenne",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Espagne et le Portugal en ont aussi."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-associe-on-y-parle-francais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Associe : « On y parle français et créole, et c’est une ile des Antilles. »",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guyane",
+              "text": "La Guyane",
+              "correct": false
+            },
+            {
+              "id": "choix-martinique",
+              "text": "La Martinique",
+              "correct": true
+            },
+            {
+              "id": "choix-mayotte",
+              "text": "Mayotte",
+              "correct": false
+            }
+          ],
+          "explanation": "La Guadeloupe répond aussi à cette description."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La Réunion se trouve dans l’océan {}. La Polynésie française est dans l’océan {}. La Martinique est dans l’océan {}.",
+          "bank": ["Arctique", "Atlantique", "Indien", "Pacifique"],
+          "expected": ["Indien", "Pacifique", "Atlantique"],
+          "explanation": "La France est présente dans trois océans."
+        },
+        {
+          "id": "ex-sigle-designe-departements-regions-outre",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel sigle désigne les départements et régions d’outre-mer ?",
+          "competencies": ["c4.gph.outremer.localiser-outre-mer"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["DROM", "les DROM", "D.R.O.M."],
+          "caseSensitive": false,
+          "explanation": "Il y en a cinq. On dit aussi parfois DOM, l’ancien nom."
+        },
+        {
+          "id": "ex-reunion-pourquoi-villes-sont-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À La Réunion, pourquoi les villes sont-elles surtout près de la mer ?",
+          "competencies": ["c4.gph.outremer.expliquer-contraintes-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-centre-ile-tres-montagneux",
+              "text": "Le centre de l’ile est très montagneux.",
+              "correct": true
+            },
+            {
+              "id": "choix-centre-desert-sable",
+              "text": "Le centre est un désert de sable.",
+              "correct": false
+            },
+            {
+              "id": "choix-loi-interdit-habiter-centre",
+              "text": "La loi interdit d’habiter au centre.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le piton des Neiges dépasse 3 000 mètres."
+        },
+        {
+          "id": "ex-slogan-resume-mieux-probleme-amenagement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel slogan résume le mieux le problème de l’aménagement outre-mer ?",
+          "competencies": ["c4.gph.outremer.expliquer-amenagement-specifique"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-copier-exactement-paris",
+              "text": "Copier exactement Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-rattraper-retard-avec-solutions",
+              "text": "Rattraper un retard, avec des solutions adaptées",
+              "correct": true
+            },
+            {
+              "id": "choix-ne-rien-changer",
+              "text": "Ne rien changer",
+              "correct": false
+            }
+          ],
+          "explanation": "Une maison pensée pour l’Alsace ne convient pas à un pays de cyclones."
+        },
+        {
+          "id": "ex-presente-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente en sept ou huit phrases un territoire ultramarin : sa situation, ses contraintes, ses atouts et un aménagement.",
+          "competencies": [
+            "c4.gph.outremer.localiser-outre-mer",
+            "c4.gph.outremer.expliquer-contraintes-atouts",
+            "c4.gph.outremer.expliquer-amenagement-specifique"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Situe le territoire.",
+            "Donne deux contraintes.",
+            "Donne deux atouts.",
+            "Présente un aménagement ou un besoin."
+          ],
+          "checklist": [
+            "J’ai nommé l’océan.",
+            "J’ai employé « insularité » ou « éloignement ».",
+            "Je n’ai pas parlé seulement des problèmes."
+          ],
+          "solution": "La Réunion est une ile française de l’océan Indien, à l’est de Madagascar. C’est un département et une région d’outre-mer d’environ 900 000 habitants. Elle est à plus de 9 000 km de Paris, et son insularité rend beaucoup de produits plus chers. Son relief très haut oblige les habitants à vivre surtout sur le littoral. Mais l’ile a de grands atouts : des paysages uniques, comme le cirque de Mafate, une population jeune et une culture créole riche. Pour mieux circuler, une nouvelle route du littoral est construite. Elle doit éviter les chutes de pierres, mais elle coute très cher."
+        }
+      ]
+    }
+  ]
+}

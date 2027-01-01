@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "id": "les-civils-dans-la-grande-guerre",
+  "title": "Les civils dans la Grande Guerre",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer comment la guerre mobilise toute la société",
+            "expliquer le génocide des Arméniens",
+            "raconter la révolution russe de 1917 et ses suites"
+          ]
+        },
+        {
+          "id": "texte-guerre-ne-se",
+          "type": "prose",
+          "text": "La guerre ne se joue pas seulement au front. Les usines, les champs, les écoles et les journaux travaillent pour elle. Et des **civils**, c’est-à-dire des personnes qui ne sont pas soldats, en sont aussi les victimes."
+        },
+        {
+          "id": "ex-dans-phase-guerre-tranchees-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle phase de la guerre les tranchées sont-elles creusées à l’ouest ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-position",
+              "text": "La guerre de position",
+              "correct": true
+            },
+            {
+              "id": "choix-guerre-mouvement",
+              "text": "La guerre de mouvement",
+              "correct": false
+            }
+          ],
+          "explanation": "De la fin de 1914 au printemps 1918."
+        },
+        {
+          "id": "ex-dirige-russie-1914",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui dirige la Russie en 1914 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-president-elu",
+              "text": "Un président élu",
+              "correct": false
+            },
+            {
+              "id": "choix-empereur-tsar",
+              "text": "Un empereur, le tsar",
+              "correct": true
+            },
+            {
+              "id": "choix-roi-choisi-par-parlement",
+              "text": "Un roi choisi par le Parlement",
+              "correct": false
+            }
+          ],
+          "explanation": "Nicolas II règne presque sans partage sur un immense empire."
+        }
+      ]
+    },
+    {
+      "id": "toute-societe-guerre",
+      "title": "Toute la société en guerre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-guerre-totale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Guerre totale",
+          "text": "Une **guerre totale** mobilise toutes les forces d’un pays : les soldats, mais aussi l’économie, l’argent, la science et les esprits. Les civils y participent et peuvent être pris pour cible."
+        },
+        {
+          "id": "image-emballeuses",
+          "type": "image",
+          "asset": "images/les-civils-dans-la-grande-guerre/emballeuses.webp",
+          "alt": "Photographie en noir et blanc. Six femmes en blouse ou en tablier sont penchées sur deux grandes caisses en bois, sur un trottoir, devant un immeuble. Elles les ferment avec des planches.",
+          "caption": "Des femmes emballeuses au travail, en France, en 1917 (agence Rol).",
+          "credit": "Agence Rol. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 914
+        },
+        {
+          "id": "tableau-societe-mobilisee",
+          "type": "table",
+          "headers": ["Ce qui est mobilisé", "Comment ?"],
+          "rows": [
+            [
+              "Les usines",
+              "Elles passent à la fabrication d’obus, de canons, d’avions. L’État commande et répartit les matières premières."
+            ],
+            [
+              "Les femmes",
+              "Elles remplacent des hommes aux champs, dans les transports, les bureaux. Environ 400 000 travaillent dans les usines d’armement françaises en 1918 : les **munitionnettes**."
+            ],
+            [
+              "Les colonies",
+              "Environ 600 000 soldats et 200 000 travailleurs viennent des colonies françaises. Tous n’étaient pas volontaires."
+            ],
+            [
+              "L’argent",
+              "L’État emprunte aux habitants, leur demande d’échanger leur or contre des billets et imprime de la monnaie. Les prix montent."
+            ],
+            [
+              "Les esprits",
+              "La **censure** interdit certaines nouvelles. La **propagande** fait haïr l’ennemi, jusque dans les écoles."
+            ]
+          ],
+          "caption": "Une société mobilisée"
+        },
+        {
+          "id": "image-or",
+          "type": "image",
+          "asset": "images/les-civils-dans-la-grande-guerre/or.webp",
+          "alt": "Affiche ancienne. Une énorme pièce d’or, marquée 1915, porte un coq. Le coq semble sortir de la pièce et s’abat sur un soldat au casque à pointe, qui plie, son fusil à la main. Texte : « Pour la France, versez votre or. L’or combat pour la victoire. »",
+          "caption": "Affiche d’Abel Faivre, 1915. Le coq représente la France, le casque à pointe l’Allemagne.",
+          "credit": "Affiche d’Abel Faivre, 1915. Photographie : Maurice Delécaille. Wikimedia Commons, CC0",
+          "width": 816,
+          "height": 1100
+        },
+        {
+          "id": "texte-civils-souffrent-aussi",
+          "type": "prose",
+          "text": "Les civils souffrent aussi. Dix départements français sont **occupés**, entièrement ou en partie : des habitants y sont forcés de travailler pour l’armée allemande. Partout, la nourriture et le charbon manquent. En Allemagne, le blocus des ports provoque de graves pénuries. À la fin de la guerre, une épidémie mondiale, la **grippe espagnole**, tue des dizaines de millions de personnes."
+        },
+        {
+          "id": "ex-quoi-sert-cette-affiche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert cette affiche ?",
+          "competencies": ["c4.his.civils14.expliquer-mobilisation-arriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-or"
+          },
+          "choices": [
+            {
+              "id": "choix-recruter-soldats-allemands",
+              "text": "À recruter des soldats allemands",
+              "correct": false
+            },
+            {
+              "id": "choix-annoncer-fin-guerre",
+              "text": "À annoncer la fin de la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-convaincre-habitants-echanger-leur",
+              "text": "À convaincre les habitants d’échanger leur or contre des billets, pour aider à payer la guerre",
+              "correct": true
+            }
+          ],
+          "explanation": "« L’or combat pour la victoire » : même sans fusil, chacun peut participer. C’est de la propagande."
+        },
+        {
+          "id": "ex-pourquoi-parle-t-on-guerre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi parle-t-on de guerre totale ?",
+          "competencies": ["c4.his.civils14.expliquer-mobilisation-arriere"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-tous-pays-monde-sont",
+              "text": "Tous les pays du monde sont envahis.",
+              "correct": false
+            },
+            {
+              "id": "choix-civils-participent-effort-guerre",
+              "text": "Les civils participent à l’effort de guerre.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus de soldats.",
+              "correct": false
+            },
+            {
+              "id": "choix-usines-travaillent-pour-armee",
+              "text": "Les usines travaillent pour l’armée.",
+              "correct": true
+            }
+          ],
+          "explanation": "La guerre totale engage toute la société, pas seulement les armées."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-ouvrieres",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on les ouvrières qui fabriquent des obus ?",
+          "competencies": ["c4.his.civils14.expliquer-mobilisation-arriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "munitionnettes",
+            "les munitionnettes",
+            "munitionnette",
+            "des munitionnettes"
+          ],
+          "caseSensitive": false,
+          "explanation": "Le mot vient de « munitions ». Leur travail est long, mal payé et dangereux."
+        }
+      ]
+    },
+    {
+      "id": "1915-genocide-armeniens",
+      "title": "1915 : le génocide des Arméniens",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-armeniens-sont-peuple",
+          "type": "prose",
+          "text": "Les **Arméniens** sont un peuple chrétien. En 1914, environ deux millions d’entre eux vivent dans l’**Empire ottoman**, un État où vivent de nombreux peuples. Les Jeunes-Turcs, un parti nationaliste au pouvoir, veulent un pays dominé par les seuls Turcs. Après des défaites contre la Russie, ils accusent **tous** les Arméniens de trahir."
+        },
+        {
+          "id": "carte-armeniens",
+          "type": "map",
+          "base": "anatolie",
+          "alt": "Carte de l’est de la Méditerranée en 1915. Constantinople est au nord-ouest. À l’est se trouvent Erzurum et Van, où vivent beaucoup d’Arméniens. Deux flèches partent d’Anatolie vers Alep, puis une flèche va d’Alep à Deir ez-Zor, dans le désert de Syrie.",
+          "caption": "Les routes de la déportation des Arméniens (1915-1916, tracé simplifié)",
+          "places": [
+            {
+              "name": "Constantinople",
+              "at": [29, 41],
+              "side": "below"
+            },
+            {
+              "name": "Erzurum",
+              "at": [41.3, 39.9],
+              "side": "above"
+            },
+            {
+              "name": "Van",
+              "at": [43.4, 38.5],
+              "side": "below"
+            },
+            {
+              "name": "Alep",
+              "at": [37.2, 36.2],
+              "side": "left"
+            },
+            {
+              "name": "Deir ez-Zor",
+              "at": [40.1, 35.3],
+              "side": "right"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Déportations vers le désert",
+              "tone": 3,
+              "path": [
+                [41, 39.7],
+                [39.5, 38.2],
+                [37.4, 36.5]
+              ]
+            },
+            {
+              "name": "Déportations depuis l’ouest",
+              "tone": 3,
+              "path": [
+                [31, 39.5],
+                [34, 38],
+                [36.9, 36.4]
+              ]
+            },
+            {
+              "name": "Vers les camps du désert",
+              "tone": 3,
+              "path": [
+                [37.5, 36.1],
+                [38.2, 35.9],
+                [38.85, 35.7],
+                [39.8, 35.4]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-vers-type-lieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, vers quel type de lieu les Arméniens sont-ils déportés ?",
+          "competencies": ["c4.his.civils14.expliquer-genocide-armeniens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ports-mer-noire",
+              "text": "Les ports de la mer Noire",
+              "correct": false
+            },
+            {
+              "id": "choix-desert-syrie",
+              "text": "Le désert de Syrie",
+              "correct": true
+            },
+            {
+              "id": "choix-villes-grece",
+              "text": "Les villes de Grèce",
+              "correct": false
+            }
+          ],
+          "explanation": "Deir ez-Zor est au bord du désert. Rien n’est prévu pour les nourrir."
+        },
+        {
+          "id": "etapes-crime-organise",
+          "type": "steps",
+          "title": "Un crime organisé",
+          "steps": [
+            {
+              "text": "**24 avril 1915.** À Constantinople, la police arrête des centaines d’intellectuels et de responsables arméniens. La plupart sont tués."
+            },
+            {
+              "text": "**Printemps et été 1915.** Les hommes sont souvent massacrés sur place. Les femmes, les enfants et les vieillards sont **déportés** : on les force à marcher vers le désert de Syrie."
+            },
+            {
+              "text": "**1915-1916.** La faim, la soif, les maladies et les massacres tuent les déportés, sur les routes et dans les camps."
+            }
+          ]
+        },
+        {
+          "id": "texte-entre-1-2",
+          "type": "prose",
+          "text": "Entre **1,2 et 1,5 million** d’Arméniens sont assassinés ou meurent pendant les déportations. C’est la majorité des Arméniens de l’Empire."
+        },
+        {
+          "id": "def-genocide",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Génocide",
+          "text": "Un **génocide** est un crime commis avec l’intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux. Le mot a été créé en **1944** par un juriste juif polonais, **Raphael Lemkin**. Il pensait au crime des nazis, et aussi à celui commis contre les Arméniens."
+        },
+        {
+          "id": "image-armeniens",
+          "type": "image",
+          "asset": "images/les-civils-dans-la-grande-guerre/armeniens.webp",
+          "alt": "Photographie en noir et blanc. Une femme en foulard tend la main vers un grand pain rond. Devant elle se tient un petit garçon pieds nus, aux vêtements déchirés. Trois hommes coiffés d’un fez sortent des pains de grands paniers. À droite, des pains sont empilés.",
+          "caption": "Distribution de pain à une femme et à un enfant arméniens réfugiés, vers 1915-1916.",
+          "credit": "Photographe inconnu. Bibliothèque du Congrès, Washington. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 927
+        },
+        {
+          "id": "note-nommer-crime",
+          "type": "callout",
+          "variant": "note",
+          "title": "Nommer le crime",
+          "text": "La France a reconnu ce génocide par une loi en **2001**. De nombreux États et la grande majorité des historiens font de même. L’État turc, aujourd’hui, parle de morts dues à la guerre et refuse le mot « génocide »."
+        },
+        {
+          "id": "ex-pourquoi-genocide-pas-seulement-massacre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi est-ce un génocide, et pas seulement un massacre de guerre ?",
+          "competencies": ["c4.his.civils14.expliquer-genocide-armeniens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-victimes-etaient-toutes-soldats",
+              "text": "Les victimes étaient toutes des soldats.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-y-eu-morts",
+              "text": "Il y a eu des morts dans les deux camps.",
+              "correct": false
+            },
+            {
+              "id": "choix-pouvoir-voulu-detruire-peuple",
+              "text": "Le pouvoir a voulu détruire un peuple, y compris les enfants.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est l’**intention** de détruire un groupe qui définit le génocide."
+        },
+        {
+          "id": "ex-quand-par-mot-genocide-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand et par qui le mot « génocide » est-il créé ?",
+          "competencies": ["c4.his.civils14.expliquer-genocide-armeniens"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1944-par-raphael-lemkin",
+              "text": "En 1944, par Raphael Lemkin",
+              "correct": true
+            },
+            {
+              "id": "choix-1789-par-louis-xvi",
+              "text": "En 1789, par Louis XVI",
+              "correct": false
+            },
+            {
+              "id": "choix-1914-par-lenine",
+              "text": "En 1914, par Lénine",
+              "correct": false
+            }
+          ],
+          "explanation": "Le crime est plus ancien que le mot qui le nomme."
+        }
+      ]
+    },
+    {
+      "id": "1917-revolution-russie",
+      "title": "1917 : la révolution en Russie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-russie-guerre-aggrave",
+          "type": "prose",
+          "text": "En Russie, la guerre aggrave tout : les défaites, la faim, le mépris du tsar pour le peuple. En **1917**, deux révolutions se suivent."
+        },
+        {
+          "id": "etapes-chute-tsar-urss",
+          "type": "steps",
+          "title": "De la chute du tsar à l’URSS",
+          "steps": [
+            {
+              "text": "**Février 1917** (mars dans notre calendrier). Des ouvrières manifestent pour du pain. Les soldats finissent par refuser de tirer. Le tsar **Nicolas II** abdique, c’est-à-dire qu’il quitte le pouvoir. Le nouveau gouvernement continue la guerre."
+            },
+            {
+              "text": "**Octobre 1917** (novembre dans notre calendrier). Les **bolcheviks**, dirigés par **Lénine**, prennent le pouvoir par la force. Ils promettent la **paix** et la **terre** aux paysans."
+            },
+            {
+              "text": "**1918-1921, la guerre civile.** Les Rouges, communistes, combattent les Blancs, leurs adversaires. Les deux camps commettent des massacres. Les Rouges gagnent."
+            },
+            {
+              "text": "**1922.** L’**URSS**, l’Union des républiques socialistes soviétiques, est créée."
+            }
+          ]
+        },
+        {
+          "id": "def-communisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Communisme",
+          "text": "Le **communisme** est une idéologie inspirée de Karl Marx. Il veut une société sans classes sociales, où les terres et les usines n’appartiennent plus à des personnes, mais à tous. En Russie, le **Parti communiste** devient le seul parti autorisé."
+        },
+        {
+          "id": "texte-cette-revolution-donne",
+          "type": "prose",
+          "text": "Cette révolution donne de l’espoir à des ouvriers du monde entier, et fait peur à d’autres. Des révoltes éclatent, par exemple à **Berlin** en janvier **1919** : elles sont écrasées. En France, le **Parti communiste** nait en décembre **1920**, au congrès de Tours."
+        },
+        {
+          "id": "ex-promettent-bolcheviks-octobre-1917",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que promettent les bolcheviks en octobre 1917 ?",
+          "competencies": ["c4.his.civils14.raconter-revolution-russe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-retour-tsar",
+              "text": "Le retour du tsar",
+              "correct": false
+            },
+            {
+              "id": "choix-terre-paysans",
+              "text": "La terre aux paysans",
+              "correct": true
+            },
+            {
+              "id": "choix-conquete-etats-unis",
+              "text": "La conquête des États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-paix",
+              "text": "La paix",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces promesses répondent à ce que demandent les soldats et les paysans."
+        },
+        {
+          "id": "ex-difference-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence y a-t-il entre février et octobre 1917 ?",
+          "competencies": ["c4.his.civils14.raconter-revolution-russe"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fevrier-tsar-tombe-octobre",
+              "text": "En février, le tsar tombe. En octobre, les bolcheviks prennent le pouvoir.",
+              "correct": true
+            },
+            {
+              "id": "choix-fevrier-urss-creee-octobre",
+              "text": "En février, l’URSS est créée. En octobre, le tsar revient.",
+              "correct": false
+            },
+            {
+              "id": "choix-fevrier-lenine-elu-octobre",
+              "text": "En février, Lénine est élu. En octobre, la guerre commence.",
+              "correct": false
+            }
+          ],
+          "explanation": "La première révolution fait tomber la monarchie. La seconde impose un parti."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.civils14.raconter-revolution-russe"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "En octobre 1917, les {} dirigés par {} prennent le pouvoir. En 1922, l’État prend le nom d’{}.",
+          "bank": ["bolcheviks", "Lénine", "munitionnettes", "SDN", "URSS"],
+          "expected": ["bolcheviks", "Lénine", "URSS"],
+          "explanation": "Les bolcheviks prennent ensuite le nom de communistes."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-fait-censure-pendant-guerre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait la censure pendant la guerre ?",
+          "competencies": ["c4.his.civils14.expliquer-mobilisation-arriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-fabrique-obus",
+              "text": "Elle fabrique des obus.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-distribue-courrier-plus",
+              "text": "Elle distribue le courrier plus vite.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-interdit-publier-certaines",
+              "text": "Elle interdit de publier certaines nouvelles.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’État cache des défaites ou le nombre des morts, pour que la population ne perde pas courage."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.civils14.expliquer-genocide-armeniens",
+            "c4.his.civils14.raconter-revolution-russe"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-creation-urss-chute-tsar",
+              "text": "Création de l’URSS, chute du tsar, arrestations du 24 avril, prise du pouvoir par Lénine",
+              "correct": false
+            },
+            {
+              "id": "choix-arrestations-24-avril-chute",
+              "text": "Arrestations du 24 avril, chute du tsar, prise du pouvoir par Lénine, création de l’URSS",
+              "correct": true
+            },
+            {
+              "id": "choix-prise-pouvoir-par-lenine",
+              "text": "Prise du pouvoir par Lénine, chute du tsar, création de l’URSS, arrestations du 24 avril",
+              "correct": false
+            }
+          ],
+          "explanation": "1915, puis février 1917, octobre 1917 et 1922."
+        },
+        {
+          "id": "ex-touche-deux-mots-montrent-deportes",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui montrent que les déportés sont des civils.",
+          "competencies": ["c4.his.civils14.expliquer-genocide-armeniens"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "On force des femmes et des enfants à marcher pendant des semaines vers le désert, sans eau ni nourriture.",
+          "expected": [3, 6],
+          "explanation": "Les victimes ne combattent pas. Elles sont visées parce qu’elles sont arméniennes."
+        },
+        {
+          "id": "ex-eleve-ecrit-apres-guerre-toutes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « Après la guerre, toutes les femmes ont gardé leur emploi à l’usine. » Que lui réponds-tu ?",
+          "competencies": ["c4.his.civils14.expliquer-mobilisation-arriere"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-exact-elles-sont",
+              "text": "C’est exact, elles sont restées.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-ont-laisser-leur",
+              "text": "Beaucoup ont dû laisser leur place aux hommes revenus du front.",
+              "correct": true
+            },
+            {
+              "id": "choix-aucune-femme-n-avait",
+              "text": "Aucune femme n’avait travaillé avant 1914.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les munitionnettes sont renvoyées à la fin de 1918. Et bien avant 1914, des millions de femmes travaillaient déjà."
+        },
+        {
+          "id": "ex-montre-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en six ou sept phrases que les civils sont touchés par la Première Guerre mondiale.",
+          "competencies": [
+            "c4.his.civils14.expliquer-mobilisation-arriere",
+            "c4.his.civils14.expliquer-genocide-armeniens"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Donne un exemple de participation des civils.",
+            "Donne un exemple de souffrance à l’arrière.",
+            "Explique le génocide des Arméniens."
+          ],
+          "checklist": [
+            "J’ai employé l’expression « guerre totale ».",
+            "J’ai donné une date pour le génocide.",
+            "J’ai expliqué ce qu’est un génocide."
+          ],
+          "solution": "La Première Guerre mondiale est une guerre totale : elle mobilise aussi les civils. En France, des femmes fabriquent des obus dans les usines. L’État demande de l’argent aux habitants et contrôle les journaux. Les civils souffrent du manque de nourriture et, dans les régions occupées, du travail forcé. Dans l’Empire ottoman, le gouvernement fait arrêter les responsables arméniens le 24 avril 1915. Il fait ensuite déporter et massacrer plus d’un million d’Arméniens. C’est un génocide, car il voulait détruire ce peuple."
+        }
+      ]
+    }
+  ]
+}

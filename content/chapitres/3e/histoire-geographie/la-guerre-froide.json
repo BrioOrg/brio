@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "id": "la-guerre-froide",
+  "title": "Un monde bipolaire au temps de la guerre froide",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 36,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer comment le monde se divise en deux blocs",
+            "raconter deux crises de la guerre froide",
+            "expliquer la place du tiers-monde et le rôle de la culture"
+          ]
+        },
+        {
+          "id": "texte-1945-etats-unis",
+          "type": "prose",
+          "text": "En 1945, les **États-Unis** et l’**URSS** ont gagné ensemble. Deux ans plus tard, ils sont ennemis. Pendant plus de **quarante ans**, ils s’affrontent partout, sans jamais se faire directement la guerre."
+        },
+        {
+          "id": "ex-quelles-sont-deux-grandes-puissances",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les deux grandes puissances du monde en 1945 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-allemagne",
+              "text": "L’Allemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-urss",
+              "text": "L’URSS",
+              "correct": true
+            },
+            {
+              "id": "choix-japon",
+              "text": "Le Japon",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": true
+            }
+          ],
+          "explanation": "Elles sont alliées contre Hitler, mais leurs idées s’opposent."
+        },
+        {
+          "id": "ex-arme-nouvelle-detruit-hiroshima-1945",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle arme nouvelle a détruit Hiroshima en 1945 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gaz",
+              "text": "Le gaz",
+              "correct": false
+            },
+            {
+              "id": "choix-bombe-atomique",
+              "text": "La bombe atomique",
+              "correct": true
+            },
+            {
+              "id": "choix-mitrailleuse",
+              "text": "La mitrailleuse",
+              "correct": false
+            }
+          ],
+          "explanation": "L’URSS a la sienne dès 1949. Une guerre directe devient trop dangereuse."
+        }
+      ]
+    },
+    {
+      "id": "deux-blocs-face-face",
+      "title": "Deux blocs face à face",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-guerre-froide",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Guerre froide",
+          "text": "La **guerre froide** est l’affrontement entre les États-Unis et l’URSS, de **1947** à **1989-1991**. Elle se fait par la menace, la propagande, l’espionnage, la course aux armes et des guerres dans d’autres pays."
+        },
+        {
+          "id": "tableau-deux-modeles-opposes",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Bloc de l’Ouest", "Bloc de l’Est"],
+          "rows": [
+            ["Chef", "États-Unis", "URSS"],
+            [
+              "Politique",
+              "Le plus souvent, élections libres et plusieurs partis (mais pas au Portugal, une dictature)",
+              "Parti communiste seul au pouvoir"
+            ],
+            [
+              "Économie",
+              "**Capitalisme** : la plupart des entreprises appartiennent à des personnes privées",
+              "**Communisme** : l’État possède les entreprises et fixe des plans"
+            ],
+            [
+              "Aide",
+              "**Plan Marshall** (1947)",
+              "Refusée par l’URSS, pour elle et pour ses alliés"
+            ],
+            ["Alliance militaire", "**OTAN** (1949)", "**Pacte de Varsovie** (1955)"]
+          ],
+          "caption": "Deux modèles opposés"
+        },
+        {
+          "id": "carte-blocs",
+          "type": "map",
+          "base": "europe-large",
+          "alt": "Carte de l’Europe vers 1955, coupée en deux par le rideau de fer, de la mer Baltique à l’Adriatique. À l’ouest, des alliés des États-Unis : Londres, Paris, Bonn, Rome. À l’est, des alliés de l’URSS : Varsovie et Bucarest. Berlin est à l’est du rideau de fer.",
+          "caption": "L’Europe coupée en deux, vers 1955 (zones simplifiées : tous les alliés ne sont pas coloriés)",
+          "places": [
+            {
+              "name": "Londres",
+              "at": [-0.1, 51.5],
+              "side": "left"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Bonn",
+              "at": [7.1, 50.7],
+              "side": "left"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.5],
+              "side": "above"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "left"
+            },
+            {
+              "name": "Varsovie",
+              "at": [21, 52.2],
+              "side": "right"
+            },
+            {
+              "name": "Bucarest",
+              "at": [26.1, 44.4],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Alliés des États-Unis",
+              "tone": 1,
+              "ring": [
+                [-4.5, 48.4],
+                [1.6, 50.9],
+                [5, 53.3],
+                [8.5, 54.8],
+                [10.8, 53.9],
+                [10.6, 51.5],
+                [12.2, 50.3],
+                [13.6, 48.7],
+                [12.9, 47.7],
+                [9.8, 47.4],
+                [10.5, 46.8],
+                [13.5, 46.5],
+                [13.5, 45.7],
+                [12.4, 44.5],
+                [16, 41.8],
+                [18.3, 40],
+                [16, 38.2],
+                [12.3, 41.6],
+                [10.3, 43],
+                [8.8, 44.3],
+                [7.4, 43.8],
+                [3.1, 42.6],
+                [-1.6, 43.4],
+                [-1.2, 46]
+              ]
+            },
+            {
+              "name": "Royaume-Uni, allié des États-Unis",
+              "tone": 1,
+              "ring": [
+                [-5.5, 50.1],
+                [1.3, 51.2],
+                [1.5, 52.8],
+                [-1.6, 55],
+                [-2, 57.5],
+                [-5, 58.5],
+                [-5.2, 56],
+                [-3, 54.5],
+                [-4.7, 52.8],
+                [-5, 51.7]
+              ]
+            },
+            {
+              "name": "Alliés de l’URSS",
+              "tone": 2,
+              "ring": [
+                [11.2, 54],
+                [14.2, 54],
+                [18.5, 54.8],
+                [23, 54.3],
+                [24, 50.8],
+                [27, 48.2],
+                [28.2, 45.5],
+                [28.6, 43.8],
+                [28, 42],
+                [23, 41.4],
+                [22.5, 44.2],
+                [20.3, 46.1],
+                [16.5, 46.6],
+                [16.8, 48],
+                [13.9, 48.8],
+                [12.4, 50.4],
+                [10.9, 51.5]
+              ]
+            },
+            {
+              "name": "Rideau de fer",
+              "tone": 3,
+              "ring": [
+                [10.7, 54],
+                [10.5, 51.4],
+                [12.1, 50.2],
+                [13.6, 48.5],
+                [16.4, 47.8],
+                [16.1, 46.6],
+                [13.6, 45.5],
+                [13.9, 45.9],
+                [16.6, 46.9],
+                [16.9, 48.2],
+                [14, 48.9],
+                [12.5, 50.5],
+                [11, 51.6],
+                [11.2, 54]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-montre-rideau-fer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, que montre le rideau de fer ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-monde-bipolaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-route-plan-marshall",
+              "text": "La route du plan Marshall",
+              "correct": false
+            },
+            {
+              "id": "choix-frontiere-france",
+              "text": "La frontière de la France",
+              "correct": false
+            },
+            {
+              "id": "choix-separation-europe-deux-blocs",
+              "text": "La séparation de l’Europe en deux blocs",
+              "correct": true
+            }
+          ],
+          "explanation": "On la franchit très difficilement de l’est vers l’ouest."
+        },
+        {
+          "id": "texte-1947-president-americain",
+          "type": "prose",
+          "text": "En **1947**, le président américain **Truman** dit vouloir arrêter le communisme. Le **plan Marshall** donne des milliards de dollars à l’Europe de l’Ouest. À l’Est, l’URSS installe des gouvernements communistes. Dès 1946, Winston Churchill parlait d’un « **rideau de fer** » tombé au milieu de l’Europe."
+        },
+        {
+          "id": "ex-quelles-alliances-militaires-s-opposent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles alliances militaires s’opposent ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-monde-bipolaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-otan",
+              "text": "L’OTAN",
+              "correct": true
+            },
+            {
+              "id": "choix-sdn",
+              "text": "La SDN",
+              "correct": false
+            },
+            {
+              "id": "choix-pacte-varsovie",
+              "text": "Le pacte de Varsovie",
+              "correct": true
+            },
+            {
+              "id": "choix-front-populaire",
+              "text": "Le Front populaire",
+              "correct": false
+            }
+          ],
+          "explanation": "La première est dirigée par les États-Unis, la seconde par l’URSS."
+        },
+        {
+          "id": "ex-pourquoi-etats-unis-aident-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les États-Unis aident-ils l’Europe avec le plan Marshall ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-monde-bipolaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-reconstruire-eviter-misere",
+              "text": "Pour la reconstruire et éviter que la misère profite aux communistes",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-punir-guerre",
+              "text": "Pour la punir de la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-aider-urss-s",
+              "text": "Pour aider l’URSS à s’armer",
+              "correct": false
+            }
+          ],
+          "explanation": "L’aide est aussi utile aux entreprises américaines, qui vendent leurs produits."
+        }
+      ]
+    },
+    {
+      "id": "berlin-cuba-deux-crises",
+      "title": "Berlin et Cuba : deux crises",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-berlin-ancienne-capitale",
+          "type": "prose",
+          "text": "**Berlin**, ancienne capitale de l’Allemagne, est dans la zone soviétique, mais partagée entre les vainqueurs. En **1948-1949**, Staline bloque les routes vers Berlin-Ouest. Les Américains et les Britanniques ravitaillent la ville par avion pendant près d’un an. En 1949, l’Allemagne est coupée en deux États : la **RFA** à l’ouest, la **RDA** à l’est."
+        },
+        {
+          "id": "image-mur",
+          "type": "image",
+          "asset": "images/la-guerre-froide/mur.webp",
+          "alt": "Photographie en noir et blanc. Au premier plan, un mur épais fait de dalles de béton empilées barre la vue. Derrière lui se dresse la porte de Brandebourg, un grand monument à colonnes.",
+          "caption": "Le mur de Berlin devant la porte de Brandebourg, le 20 novembre 1961.",
+          "credit": "Photographie : Horst Sturm. Bundesarchiv, Bild 183-88222-0002. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 335
+        },
+        {
+          "id": "texte-entre-1949-1961",
+          "type": "prose",
+          "text": "Entre 1949 et 1961, plus de **2,5 millions** d’Allemands de l’Est fuient vers l’Ouest, souvent par Berlin. Dans la nuit du 12 au **13 aout 1961**, la RDA ferme la frontière et commence à construire le **mur de Berlin**. Des familles sont séparées. Au moins 140 personnes y perdent la vie jusqu’en 1989."
+        },
+        {
+          "id": "etapes-cuba-octobre-1962",
+          "type": "steps",
+          "title": "Cuba, octobre 1962 : treize jours de peur",
+          "steps": [
+            {
+              "text": "Des avions américains photographient des **missiles soviétiques** à **Cuba**, une ile communiste à environ 150 km de la Floride."
+            },
+            {
+              "text": "Le président **Kennedy** refuse de bombarder. Il fait encercler l’ile par des navires : c’est le blocus."
+            },
+            {
+              "text": "Le 28 octobre, le chef de l’URSS, **Khrouchtchev**, accepte de retirer les missiles. En échange, les États-Unis promettent de ne pas envahir Cuba. En secret, ils promettent aussi de retirer des missiles de Turquie."
+            }
+          ]
+        },
+        {
+          "id": "image-missiles",
+          "type": "image",
+          "asset": "images/la-guerre-froide/missiles.webp",
+          "alt": "Photographie en noir et blanc. Dans une salle pleine de monde, des hommes sont assis autour d’une grande table en arc de cercle. Au fond, de grandes photographies sont posées sur un chevalet.",
+          "caption": "Conseil de sécurité de l’ONU, 25 octobre 1962 : les États-Unis montrent des photographies des missiles de Cuba.",
+          "credit": "Gouvernement des États-Unis. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 880
+        },
+        {
+          "id": "def-equilibre-terreur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Équilibre de la terreur",
+          "text": "Chaque camp a assez de bombes atomiques pour détruire l’autre. Attaquer reviendrait à se suicider : c’est l’**équilibre de la terreur**. Il évite la guerre directe, mais le risque d’une catastrophe reste permanent."
+        },
+        {
+          "id": "texte-apres-cuba-telephone",
+          "type": "prose",
+          "text": "Après Cuba, un « téléphone rouge » relie Washington et Moscou : c’est en fait une ligne de messages écrits. On parle de **détente**. Mais des guerres ravagent d’autres pays, comme la **Corée** (1950-1953) ou le **Vietnam** (1955-1975)."
+        },
+        {
+          "id": "ex-pourquoi-rda-construit-elle-mur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la RDA construit-elle le mur en 1961 ?",
+          "competencies": ["c4.his.guerrefroide.raconter-crises"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-mur"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-arreter-armee-francaise",
+              "text": "Pour arrêter l’armée française",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-empecher-ses-habitants",
+              "text": "Pour empêcher ses habitants de partir à l’Ouest",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-proteger-monument",
+              "text": "Pour protéger un monument",
+              "correct": false
+            }
+          ],
+          "explanation": "Le régime l’appelait « mur de protection antifasciste ». Ce nom cachait la vraie raison."
+        },
+        {
+          "id": "ex-comment-crise-cuba-se-termine",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment la crise de Cuba se termine-t-elle ?",
+          "competencies": ["c4.his.guerrefroide.raconter-crises"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-par-guerre-atomique",
+              "text": "Par une guerre atomique",
+              "correct": false
+            },
+            {
+              "id": "choix-par-invasion-ile",
+              "text": "Par l’invasion de l’ile",
+              "correct": false
+            },
+            {
+              "id": "choix-par-compromis-entre-kennedy",
+              "text": "Par un compromis entre Kennedy et Khrouchtchev",
+              "correct": true
+            }
+          ],
+          "explanation": "Chacun cède quelque chose, et le monde évite une guerre nucléaire."
+        },
+        {
+          "id": "ex-veut-dire-equilibre-terreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « équilibre de la terreur » ?",
+          "competencies": ["c4.his.guerrefroide.raconter-crises"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-camps-ont-detruit",
+              "text": "Les deux camps ont détruit leurs bombes.",
+              "correct": false
+            },
+            {
+              "id": "choix-seul-camp-bombe-atomique",
+              "text": "Un seul camp a la bombe atomique.",
+              "correct": false
+            },
+            {
+              "id": "choix-chacun-peur-etre-detruit",
+              "text": "Chacun a peur d’être détruit s’il attaque le premier.",
+              "correct": true
+            }
+          ],
+          "explanation": "La peur des deux côtés empêche la guerre directe."
+        }
+      ]
+    },
+    {
+      "id": "tiers-monde-bataille-esprits",
+      "title": "Le tiers-monde et la bataille des esprits",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-bandung",
+          "type": "image",
+          "asset": "images/la-guerre-froide/bandung.webp",
+          "alt": "Photographie ancienne. Dans une grande salle, des délégués sont assis derrière de très longues tables. Devant eux, des panneaux portent des noms de pays, comme Cambodja, Pakistan ou Laos.",
+          "caption": "La conférence de Bandung, en Indonésie, en avril 1955.",
+          "credit": "Gouvernement de l’Indonésie. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 827
+        },
+        {
+          "id": "texte-avril-1955-vingt",
+          "type": "prose",
+          "text": "En **avril 1955**, vingt-neuf États d’Asie et d’Afrique se réunissent à **Bandung**. Ils condamnent le colonialisme et le racisme. Ils ne veulent pas être de simples pions entre les deux Grands."
+        },
+        {
+          "id": "def-tiers-monde",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Tiers-monde",
+          "text": "Le mot **tiers-monde** est inventé en **1952** par le Français Alfred Sauvy. Il désigne les pays pauvres, souvent d’anciennes colonies, qui n’appartiennent à aucun des deux blocs. En 1961, des États créent le **mouvement des non-alignés** : ils refusent de choisir un camp."
+        },
+        {
+          "id": "texte-deux-grands-veulent",
+          "type": "prose",
+          "text": "Les deux Grands veulent aussi gagner les **esprits**. Chacun veut prouver que son modèle est le meilleur."
+        },
+        {
+          "id": "liste-espace-1957-urss",
+          "type": "list",
+          "items": [
+            "**L’espace.** En 1957, l’URSS lance **Spoutnik**, le premier satellite, et en 1961 elle envoie le premier homme dans l’espace, **Youri Gagarine**. En 1969, les Américains marchent sur la **Lune**.",
+            "**Le sport.** Chaque médaille aux Jeux olympiques devient une victoire politique. En 1980, les États-Unis et d’autres pays refusent d’aller aux Jeux de Moscou.",
+            "**Le cinéma.** Hollywood vend le rêve américain et raconte des histoires d’espions. À l’Est, des films célèbrent les ouvriers et la paix soviétique."
+          ]
+        },
+        {
+          "id": "ex-refusent-pays-reunis-bandung",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que refusent les pays réunis à Bandung ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-tiers-monde-culture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-independance",
+              "text": "L’indépendance",
+              "correct": false
+            },
+            {
+              "id": "choix-colonialisme",
+              "text": "Le colonialisme",
+              "correct": true
+            },
+            {
+              "id": "choix-cooperation-entre-eux",
+              "text": "La coopération entre eux",
+              "correct": false
+            }
+          ],
+          "explanation": "Beaucoup viennent de devenir indépendants. D’autres peuples d’Afrique sont encore colonisés."
+        },
+        {
+          "id": "ex-pourquoi-conquete-espace-elle-combat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la conquête de l’espace est-elle un combat de la guerre froide ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-tiers-monde-culture"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chaque-reussite-sert-montrer",
+              "text": "Chaque réussite sert à montrer la supériorité d’un modèle.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-cherche-terres-cultiver",
+              "text": "On cherche des terres à cultiver sur la Lune.",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-pays-y-envoient",
+              "text": "Les deux pays y envoient leurs armées se battre.",
+              "correct": false
+            }
+          ],
+          "explanation": "De plus, une fusée qui lance un satellite peut aussi lancer une bombe."
+        },
+        {
+          "id": "ex-premier-homme-aller-dans-espace",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Qui est le premier homme à aller dans l’espace, en 1961 ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-tiers-monde-culture"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Gagarine", "Youri Gagarine", "Iouri Gagarine"],
+          "caseSensitive": false,
+          "explanation": "L’URSS en fait un héros et l’envoie en voyage dans le monde entier."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "frise-froide",
+          "type": "timeline",
+          "title": "La guerre froide",
+          "from": 1945,
+          "to": 1993,
+          "step": 4,
+          "periods": [
+            {
+              "name": "Guerre froide",
+              "from": 1947,
+              "to": 1991,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Plan Marshall",
+              "year": 1947
+            },
+            {
+              "name": "Mur de Berlin",
+              "year": 1961
+            },
+            {
+              "name": "Crise de Cuba",
+              "year": 1962
+            },
+            {
+              "name": "Hommes sur la Lune",
+              "year": 1969
+            },
+            {
+              "name": "Chute du Mur",
+              "year": 1989
+            },
+            {
+              "name": "Fin de l’URSS",
+              "year": 1991
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-frise-combien-temps-separe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la frise, combien de temps sépare la construction du mur de Berlin de sa chute ?",
+          "competencies": ["c4.his.guerrefroide.raconter-crises"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-28-ans",
+              "text": "28 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-10-ans",
+              "text": "10 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-50-ans",
+              "text": "50 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "De 1961 à 1989."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.guerrefroide.expliquer-monde-bipolaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le monde est divisé en deux {}. À l’ouest, le chef est {}. À l’est, c’est {}.",
+          "bank": ["blocs", "empires coloniaux", "les États-Unis", "l’ONU", "l’URSS"],
+          "expected": ["blocs", "les États-Unis", "l’URSS"],
+          "explanation": "C’est ce que veut dire « bipolaire » : il y a deux pôles."
+        },
+        {
+          "id": "ex-font-non-alignes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les non-alignés ?",
+          "competencies": [
+            "c4.his.guerrefroide.expliquer-monde-bipolaire",
+            "c4.his.guerrefroide.expliquer-tiers-monde-culture"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-entrent-tous-dans",
+              "text": "Ils entrent tous dans l’OTAN.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-refusent-entrer-dans",
+              "text": "Ils refusent d’entrer dans l’un des deux blocs.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-dirigent-pacte-varsovie",
+              "text": "Ils dirigent le pacte de Varsovie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Nehru, pour l’Inde, Nasser, pour l’Égypte, et Tito, pour la Yougoslavie, en sont des chefs connus."
+        },
+        {
+          "id": "ex-film-americain-1985-montre-heros",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un film américain de 1985 montre un héros américain qui bat un boxeur soviétique froid et brutal. Que peut en dire l’historien ?",
+          "competencies": ["c4.his.guerrefroide.expliquer-tiers-monde-culture"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-prouve-sovietiques-etaient",
+              "text": "Il prouve que les Soviétiques étaient brutaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-aucun-lien",
+              "text": "Il n’a aucun lien avec la guerre froide.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-montre-image-adversaire",
+              "text": "Il montre une image de l’adversaire répandue aux États-Unis.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une fiction renseigne sur les idées de ceux qui la font et de ceux qui la regardent."
+        },
+        {
+          "id": "ex-raconte-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en six ou sept phrases une crise de la guerre froide : Berlin en 1961 ou Cuba en 1962.",
+          "competencies": [
+            "c4.his.guerrefroide.expliquer-monde-bipolaire",
+            "c4.his.guerrefroide.raconter-crises"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Présente les deux blocs.",
+            "Situe la crise : lieu et date.",
+            "Raconte ce qui se passe.",
+            "Explique comment elle finit et ce qu’elle montre."
+          ],
+          "checklist": [
+            "J’ai expliqué la guerre froide.",
+            "J’ai cité un acteur de chaque camp ou chaque État.",
+            "J’ai raconté dans l’ordre."
+          ],
+          "solution": "Pendant la guerre froide, les États-Unis et l’URSS s’affrontent sans se combattre directement. En octobre 1962, des avions américains découvrent des missiles soviétiques à Cuba. Ils peuvent frapper les États-Unis en quelques minutes. Le président Kennedy fait encercler l’ile par des navires. Pendant treize jours, le monde craint une guerre atomique. Le 28 octobre, Khrouchtchev accepte de retirer ses missiles contre des promesses américaines. Cette crise montre l’équilibre de la terreur : aucun des deux n’ose attaquer."
+        }
+      ]
+    }
+  ]
+}

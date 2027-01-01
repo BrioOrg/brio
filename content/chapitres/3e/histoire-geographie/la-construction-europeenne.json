@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "id": "la-construction-europeenne",
+  "title": "Affirmation et mise en œuvre du projet européen",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter les étapes de la construction européenne",
+            "expliquer le projet de ses fondateurs et les débats qu’il provoque",
+            "citer des réalisations concrètes de l’Europe"
+          ]
+        },
+        {
+          "id": "texte-1945-europe-ruine",
+          "type": "prose",
+          "text": "En 1945, l’Europe est en ruine. La France et l’Allemagne se sont fait la guerre trois fois en soixante-quinze ans. Comment rendre une nouvelle guerre impossible ? Des hommes politiques proposent une idée neuve : **partager**."
+        },
+        {
+          "id": "ex-quelles-sont-trois-guerres-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les trois guerres entre la France et l’Allemagne avant 1950 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1789-1799-1848-1914",
+              "text": "1789-1799, 1848, 1914-1918",
+              "correct": false
+            },
+            {
+              "id": "choix-1954-1962-1947-1962",
+              "text": "1954-1962, 1947, 1962",
+              "correct": false
+            },
+            {
+              "id": "choix-1870-1871-1914-1918",
+              "text": "1870-1871, 1914-1918, 1939-1945",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup d’Européens de 1950 ont connu les deux dernières."
+        },
+        {
+          "id": "ex-1950-dans-contexte-mondial-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1950, dans quel contexte mondial se trouve l’Europe ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-froide",
+              "text": "La guerre froide",
+              "correct": true
+            },
+            {
+              "id": "choix-premiere-guerre-mondiale",
+              "text": "La Première Guerre mondiale",
+              "correct": false
+            },
+            {
+              "id": "choix-revolution-francaise",
+              "text": "La Révolution française",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Europe de l’Ouest est alliée aux États-Unis. Elle veut aussi peser par elle-même."
+        }
+      ]
+    },
+    {
+      "id": "projet-paix-par-economie",
+      "title": "Le projet : la paix par l’économie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-schuman",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Robert Schuman",
+          "work": "Déclaration du 9 mai 1950",
+          "date": "1950",
+          "edition": "Site officiel de l’Union européenne. Extrait",
+          "passages": [
+            {
+              "text": "L’Europe ne se fera pas d’un coup, ni dans une construction d’ensemble : elle se fera par des réalisations concrètes créant d’abord une solidarité de fait."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "réalisations concrètes",
+              "definition": "des projets réels, que l’on peut voir"
+            },
+            {
+              "term": "solidarité de fait",
+              "definition": "des liens si forts que chacun a besoin de l’autre"
+            }
+          ]
+        },
+        {
+          "id": "texte-robert-schuman-ministre",
+          "type": "prose",
+          "text": "**Robert Schuman** est ministre français des Affaires étrangères. Né au Luxembourg dans une famille lorraine, il a grandi entre deux pays. Son discours du **9 mai 1950** reprend une idée de **Jean Monnet**. Pourquoi le **charbon** et l’**acier** ? Parce qu’ils servent à faire des canons. Si les deux pays les gèrent ensemble, aucun ne peut préparer la guerre en secret."
+        },
+        {
+          "id": "def-ceca",
+          "type": "callout",
+          "variant": "definition",
+          "title": "CECA",
+          "text": "La **CECA**, la Communauté européenne du charbon et de l’acier, est créée en **1951** par six pays : la France, la RFA (l’Allemagne de l’Ouest), l’Italie, la Belgique, les Pays-Bas et le Luxembourg."
+        },
+        {
+          "id": "ex-apres-schuman-comment-europe-va",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après Schuman, comment l’Europe va-t-elle se faire ?",
+          "competencies": ["c4.his.europe.expliquer-projet-europeen"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-schuman"
+          },
+          "choices": [
+            {
+              "id": "choix-seul-coup",
+              "text": "D’un seul coup",
+              "correct": false
+            },
+            {
+              "id": "choix-peu-peu-par-realisations",
+              "text": "Peu à peu, par des réalisations concrètes",
+              "correct": true
+            },
+            {
+              "id": "choix-par-guerre",
+              "text": "Par une guerre",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est la « méthode des petits pas » : on commence par l’économie."
+        },
+        {
+          "id": "ex-pourquoi-mettre-commun-charbon-acier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi mettre en commun le charbon et l’acier ?",
+          "competencies": ["c4.his.europe.expliquer-projet-europeen"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parce-ils-sont-inutiles",
+              "text": "Parce qu’ils sont inutiles",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-etats-unis-interdisent",
+              "text": "Parce que les États-Unis les interdisent",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-ils-sont-necessaires",
+              "text": "Parce qu’ils sont nécessaires pour fabriquer des armes",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils servent aussi à reconstruire les maisons, les trains et les usines."
+        },
+        {
+          "id": "ex-quels-pays-creent-ceca-avec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels pays créent la CECA avec l’Italie, la Belgique, les Pays-Bas et le Luxembourg ?",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-royaume-uni",
+              "text": "Le Royaume-Uni",
+              "correct": false
+            },
+            {
+              "id": "choix-rfa-allemagne-ouest",
+              "text": "La RFA (Allemagne de l’Ouest)",
+              "correct": true
+            },
+            {
+              "id": "choix-espagne",
+              "text": "L’Espagne",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Royaume-Uni attend 1973. L’Espagne, encore une dictature en 1951, entre en 1986."
+        }
+      ]
+    },
+    {
+      "id": "six-vingt-sept",
+      "title": "De six à vingt-sept",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-rome",
+          "type": "image",
+          "asset": "images/la-construction-europeenne/rome.webp",
+          "alt": "Photographie en noir et blanc. Trois hommes en costume sont assis côte à côte à une longue table. Devant eux, des documents et des micros. D’autres hommes se tiennent derrière.",
+          "caption": "Signature des traités de Rome, le 25 mars 1957. Au premier rang, l’Allemand Konrad Adenauer et l’Italien Antonio Segni.",
+          "credit": "Photographe inconnu. Bundesarchiv, Bild 183-45653-0001. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 365
+        },
+        {
+          "id": "frise-europe",
+          "type": "timeline",
+          "title": "La construction européenne",
+          "from": 1950,
+          "to": 2025,
+          "step": 10,
+          "periods": [
+            {
+              "name": "CECA, puis CEE",
+              "from": 1951,
+              "to": 1993,
+              "tone": 1
+            },
+            {
+              "name": "Union européenne",
+              "from": 1993,
+              "to": 2025,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Discours de Schuman",
+              "year": 1950
+            },
+            {
+              "name": "Traités de Rome",
+              "year": 1957
+            },
+            {
+              "name": "Parlement élu par les citoyens",
+              "year": 1979
+            },
+            {
+              "name": "Traité de Maastricht",
+              "year": 1992
+            },
+            {
+              "name": "Pièces et billets en euro",
+              "year": 2002
+            },
+            {
+              "name": "Dix pays de plus",
+              "year": 2004
+            },
+            {
+              "name": "Le Royaume-Uni sort",
+              "year": 2020
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-frise-depuis-quand-citoyens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la frise, depuis quand les citoyens élisent-ils le Parlement européen ?",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1957",
+              "text": "1957",
+              "correct": false
+            },
+            {
+              "id": "choix-1979",
+              "text": "1979",
+              "correct": true
+            },
+            {
+              "id": "choix-2002",
+              "text": "2002",
+              "correct": false
+            }
+          ],
+          "explanation": "Sa première présidente élue de cette façon est une Française, Simone Veil."
+        },
+        {
+          "id": "etapes-quatre-grandes-etapes",
+          "type": "steps",
+          "title": "Quatre grandes étapes",
+          "steps": [
+            {
+              "text": "**1957.** Les **traités de Rome** créent la **CEE**, la Communauté économique européenne. Les droits de douane entre les Six disparaissent peu à peu. C’est le **marché commun**."
+            },
+            {
+              "text": "**1973-1986.** La CEE s’élargit : Royaume-Uni, Irlande et Danemark, puis Grèce, Espagne et Portugal, sortis de la dictature."
+            },
+            {
+              "text": "**1992.** Le **traité de Maastricht** crée l’**Union européenne** (UE), une citoyenneté européenne et prévoit une monnaie unique. Il s’applique en 1993. En France, le « oui » gagne de peu au référendum : 51 %."
+            },
+            {
+              "text": "**1995-2013.** L’Autriche, la Finlande et la Suède entrent en 1995. Après la fin du bloc de l’Est, l’UE accueille, de 2004 à 2013, onze pays d’Europe centrale et orientale, ainsi que Chypre et Malte. En **2020**, le Royaume-Uni quitte l’Union : c’est le **Brexit**."
+            }
+          ]
+        },
+        {
+          "id": "texte-aujourd-hui-union",
+          "type": "prose",
+          "text": "Aujourd’hui, l’Union compte **27 États** et environ **450 millions** d’habitants."
+        },
+        {
+          "id": "ex-cree-traite-maastricht-1992",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que crée le traité de Maastricht, en 1992 ?",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-union-europeenne",
+              "text": "L’Union européenne",
+              "correct": true
+            },
+            {
+              "id": "choix-ceca",
+              "text": "La CECA",
+              "correct": false
+            },
+            {
+              "id": "choix-citoyennete-europeenne",
+              "text": "Une citoyenneté européenne",
+              "correct": true
+            },
+            {
+              "id": "choix-otan",
+              "text": "L’OTAN",
+              "correct": false
+            }
+          ],
+          "explanation": "On est citoyen européen en plus d’être citoyen de son pays."
+        },
+        {
+          "id": "ex-pourquoi-pays-europe-entrent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des pays d’Europe de l’Est entrent-ils dans l’UE seulement à partir de 2004 ?",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-etaient-guerre-contre",
+              "text": "Ils étaient en guerre contre la France.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-etaient-trop-loin",
+              "text": "Ils étaient trop loin de l’Europe.",
+              "correct": false
+            },
+            {
+              "id": "choix-avant-1989-ils-etaient",
+              "text": "Avant 1989, ils étaient dans le bloc soviétique.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils ont dû ensuite changer leur régime, leur économie et leurs lois."
+        }
+      ]
+    },
+    {
+      "id": "realisations-debats",
+      "title": "Des réalisations et des débats",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "tableau-europe-dans-vie",
+          "type": "table",
+          "headers": ["Réalisation", "Ce que cela change"],
+          "rows": [
+            [
+              "**La PAC**, politique agricole commune (1962)",
+              "Elle aide les agriculteurs et a permis à l’Europe de se nourrir"
+            ],
+            [
+              "**Erasmus** (1987)",
+              "Des millions de jeunes ont étudié ou se sont formés dans un autre pays"
+            ],
+            ["**L’espace Schengen** (1995)", "On passe la plupart des frontières sans contrôle"],
+            [
+              "**L’euro** (1999, puis 2002 pour les pièces et billets)",
+              "Une même monnaie, utilisée par la grande majorité des pays de l’UE"
+            ]
+          ],
+          "caption": "L’Europe dans la vie de tous les jours"
+        },
+        {
+          "id": "image-hemicycle",
+          "type": "image",
+          "asset": "images/la-construction-europeenne/hemicycle.webp",
+          "alt": "Photographie panoramique en couleurs. Dans une immense salle, des rangées de sièges forment des arcs de cercle. Au fond, une tribune, des drapeaux et deux écrans. La salle est presque vide.",
+          "caption": "L’hémicycle du Parlement européen, à Strasbourg.",
+          "credit": "Photographie : CherryX. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 413
+        },
+        {
+          "id": "texte-projet-fait-toujours",
+          "type": "prose",
+          "text": "Le projet fait toujours **débat**. Certains veulent une Europe **fédérale**, avec plus de décisions communes. D’autres, les **souverainistes**, veulent que chaque État garde la maitrise de ses choix. En **2005**, les Français et les Néerlandais disent non à un projet de Constitution européenne."
+        },
+        {
+          "id": "def-souverainete",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Souveraineté",
+          "text": "La **souveraineté** est le pouvoir de décider soi-même, sans obéir à un autre. Dans l’UE, les États partagent une partie de leur souveraineté, par exemple pour la monnaie."
+        },
+        {
+          "id": "ex-quelles-realisations-europeennes-habitant-peut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles réalisations européennes un habitant peut-il utiliser en voyage ?",
+          "competencies": ["c4.his.europe.citer-realisations-europeennes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-plan-marshall",
+              "text": "Le plan Marshall",
+              "correct": false
+            },
+            {
+              "id": "choix-libre-circulation-dans-espace",
+              "text": "La libre circulation dans l’espace Schengen",
+              "correct": true
+            },
+            {
+              "id": "choix-pacte-varsovie",
+              "text": "Le pacte de Varsovie",
+              "correct": false
+            },
+            {
+              "id": "choix-euro",
+              "text": "L’euro",
+              "correct": true
+            }
+          ],
+          "explanation": "Attention : tous les pays de l’UE n’ont pas l’euro, et des contrôles peuvent revenir pour un temps."
+        },
+        {
+          "id": "ex-programme-europeen-permet-etudiants-suivre",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel programme européen permet à des étudiants de suivre des cours dans un autre pays ?",
+          "competencies": ["c4.his.europe.citer-realisations-europeennes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Erasmus", "Erasmus+", "le programme Erasmus"],
+          "caseSensitive": false,
+          "explanation": "Il s’appelle Erasmus+ depuis 2014. Il concerne aussi des élèves, des apprentis et des professeurs."
+        },
+        {
+          "id": "ex-veut-souverainiste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut un souverainiste ?",
+          "competencies": ["c4.his.europe.expliquer-projet-europeen"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seul-etat-europeen",
+              "text": "Un seul État européen",
+              "correct": false
+            },
+            {
+              "id": "choix-chaque-etat-garde-maitrise",
+              "text": "Que chaque État garde la maitrise de ses décisions",
+              "correct": true
+            },
+            {
+              "id": "choix-retour-guerre",
+              "text": "Le retour de la guerre",
+              "correct": false
+            }
+          ],
+          "explanation": "Une même personne peut aimer certaines politiques européennes et en refuser d’autres."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "En 1951, six pays créent la {}. En 1957, les traités de {} créent la CEE. En 1992, le traité de {} crée l’Union européenne.",
+          "bank": ["CECA", "Maastricht", "Rome", "SDN", "Versailles"],
+          "expected": ["CECA", "Rome", "Maastricht"],
+          "explanation": "Chaque étape ajoute des domaines gérés ensemble."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": ["c4.his.europe.raconter-etapes-construction"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-discours-schuman-traites-rome",
+              "text": "Discours de Schuman, traités de Rome, traité de Maastricht, Brexit",
+              "correct": true
+            },
+            {
+              "id": "choix-traites-rome-discours-schuman",
+              "text": "Traités de Rome, discours de Schuman, Brexit, traité de Maastricht",
+              "correct": false
+            },
+            {
+              "id": "choix-traite-maastricht-discours-schuman",
+              "text": "Traité de Maastricht, discours de Schuman, traités de Rome, Brexit",
+              "correct": false
+            }
+          ],
+          "explanation": "1950, 1957, 1992, 2020."
+        },
+        {
+          "id": "ex-politique-europeenne-aide-agriculteurs-depuis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle politique européenne aide les agriculteurs depuis les années 1960 ?",
+          "competencies": ["c4.his.europe.citer-realisations-europeennes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-otan",
+              "text": "L’OTAN",
+              "correct": false
+            },
+            {
+              "id": "choix-pac",
+              "text": "La PAC",
+              "correct": true
+            },
+            {
+              "id": "choix-erasmus",
+              "text": "Erasmus",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle a longtemps été la plus grosse dépense de l’Europe."
+        },
+        {
+          "id": "ex-etait-premier-but-fondateurs-ceca",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel était le premier but des fondateurs de la CECA ?",
+          "competencies": ["c4.his.europe.expliquer-projet-europeen"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-creer-equipe-sport",
+              "text": "Créer une équipe de sport",
+              "correct": false
+            },
+            {
+              "id": "choix-conquerir-europe",
+              "text": "Conquérir l’Europe de l’Est",
+              "correct": false
+            },
+            {
+              "id": "choix-empecher-nouvelle-guerre-entre",
+              "text": "Empêcher une nouvelle guerre entre la France et l’Allemagne",
+              "correct": true
+            }
+          ],
+          "explanation": "L’économie est le moyen, la paix est le but."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases pourquoi et comment l’Europe s’est construite depuis 1950.",
+          "competencies": [
+            "c4.his.europe.raconter-etapes-construction",
+            "c4.his.europe.expliquer-projet-europeen",
+            "c4.his.europe.citer-realisations-europeennes"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Explique la situation après 1945.",
+            "Présente l’idée de Schuman et la CECA.",
+            "Cite deux autres étapes.",
+            "Donne une réalisation concrète."
+          ],
+          "checklist": [
+            "J’ai donné trois dates.",
+            "J’ai expliqué le but : la paix.",
+            "J’ai parlé d’un débat."
+          ],
+          "solution": "En 1945, l’Europe sort ruinée d’une guerre terrible. En 1950, Robert Schuman propose que la France et l’Allemagne gèrent ensemble leur charbon et leur acier. Une guerre entre elles deviendrait impossible. Six pays créent la CECA en 1951, puis la CEE en 1957. En 1992, le traité de Maastricht crée l’Union européenne, qui compte aujourd’hui 27 États. Les habitants peuvent circuler plus librement, et beaucoup utilisent l’euro. Mais les Européens débattent encore : certains veulent plus de décisions communes, d’autres moins."
+        }
+      ]
+    }
+  ]
+}

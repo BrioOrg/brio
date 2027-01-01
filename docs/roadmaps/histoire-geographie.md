@@ -35,16 +35,16 @@ timeline) with their teacher editors, two tools students can play with, then the
 | 6e    | Cycle 3, arrêté of 22 April 2026, BO n°22 of 28 May 2026, annexe 4      | September 2027 | Written now |
 | 5e    | Cycle 4, BOEN n°31 of 30 July 2020                                      | In force       | Written now |
 | 4e    | Same text                                                               | In force       | Written now |
-| 3e    | Same text; a new cycle 4 programme is being prepared, not published yet | In force       | Not started |
+| 3e    | Same text; a new cycle 4 programme is being prepared, not published yet | In force       | Written now |
 
 Writing 6e on the 2026 text rather than the one it replaces follows the choice already made for 4e in
 maths and French: chapters are written once. **Until September 2027, 6e classes still follow the 2020
 programme**: Celtic worlds, demographic dynamics and projections are new, and part of the older
 programme (Rome, the beginnings of Christianity, the Silk Road) is not covered here.
 
-**5e and 4e are written on the 2020 programme** (ADR 0067, decision 5 as amended). A draft of the new cycle 4
-was put out for consultation in spring 2026, but no text was published on 31 December 2026. The draft
-changes the geography themes most: the eight geography chapters of each level are the first to compare
+**5e, 4e and 3e are written on the 2020 programme** (ADR 0067, decision 5 as amended). A draft of the new cycle 4
+was put out for consultation in spring 2026, but no text was published on 1 January 2027. The draft
+changes the geography themes most: the geography chapters of each level are the first to compare
 with the final text.
 
 EMC is a separate subject (`emc`) and is not part of this work.
@@ -66,24 +66,25 @@ instead of names; slides keep the two together. No new exercise type was needed.
 
 ## 5. Lots
 
-| Lot | Content                                                             | State       |
-| --- | ------------------------------------------------------------------- | ----------- |
-| 0.1 | ADR 0067, referential, headings, globe character                    | ✅          |
-| 0.2 | Editor menu and templates for the subject                           | ✅          |
-| 1.1 | Map block: base maps, reader, tutor text, checks, editor (ADR 0068) | ✅          |
-| 1.2 | Timeline block: same (ADR 0068)                                     | ✅          |
-| 2.1 | Tool « Le planisphère » (ADR 0069)                                  | ✅          |
-| 2.2 | Tool « La frise du temps » (ADR 0069)                               | ✅          |
-| 3.1 | Authoring guide and chapter-writing method                          | ✅          |
-| 3.2 | 6e: 12 history chapters, 10 geography chapters                      | ✅          |
-| 4   | Opening check, below                                                | partly      |
-| 5.1 | 5e: 14 history chapters, 8 geography chapters (#592)                | ✅          |
-| 5.2 | 4e: 15 history chapters, 8 geography chapters (#594)                | ✅          |
-| 5.3 | 3e                                                                  | not started |
+| Lot | Content                                                                | State  |
+| --- | ---------------------------------------------------------------------- | ------ |
+| 0.1 | ADR 0067, referential, headings, globe character                       | ✅     |
+| 0.2 | Editor menu and templates for the subject                              | ✅     |
+| 1.1 | Map block: base maps, reader, tutor text, checks, editor (ADR 0068)    | ✅     |
+| 1.2 | Timeline block: same (ADR 0068)                                        | ✅     |
+| 2.1 | Tool « Le planisphère » (ADR 0069)                                     | ✅     |
+| 2.2 | Tool « La frise du temps » (ADR 0069)                                  | ✅     |
+| 3.1 | Authoring guide and chapter-writing method                             | ✅     |
+| 3.2 | 6e: 12 history chapters, 10 geography chapters                         | ✅     |
+| 4   | Opening check, below                                                   | partly |
+| 5.1 | 5e: 14 history chapters, 8 geography chapters (#592)                   | ✅     |
+| 5.2 | 4e: 15 history chapters, 8 geography chapters (#594)                   | ✅     |
+| 5.3 | 3e: 15 history chapters, 1 for the brevet, 7 geography chapters (#597) | ✅     |
 
 Year plans: [6e](../../content/chapitres/6e/histoire-geographie/README.md),
 [5e](../../content/chapitres/5e/histoire-geographie/README.md),
-[4e](../../content/chapitres/4e/histoire-geographie/README.md).
+[4e](../../content/chapitres/4e/histoire-geographie/README.md),
+[3e](../../content/chapitres/3e/histoire-geographie/README.md).
 
 **Lot 4, state of the opening check for 6e**:
 
@@ -126,6 +127,19 @@ Year plans: [6e](../../content/chapitres/6e/histoire-geographie/README.md),
       at 320 px.
 - [ ] Review by a history-geography teacher, screen reader, tutor evaluation, rights: as for 6e.
 
+**The same check for 3e**:
+
+- [x] Exercises solved blind by agents before they opened the answers: all 354 graded ones of the first
+      draft matched. The review found errors of fact, imprecise wording on genocide and colonisation, and
+      map zones that coloured neutral countries; they were corrected. The exercises reworded after it were
+      only checked by their author.
+- [x] Quoted texts compared with the edition named under each of them.
+- [x] Every map, timeline and picture looked at on a phone screen, next to its text alternative.
+- [x] Accessibility scan (axe) of the 23 chapters, light and dark: nothing found. No sideways scrolling
+      at 320 px.
+- [ ] Review by a history-geography teacher, screen reader, tutor evaluation, rights: as for 6e. The
+      chapters on genocide, collaboration and the Algerian war come first.
+
 The chapters are published under the development exception of `content/AUTHORING.md` (rule 3). The
 unchecked lines remain due before real students join.
 
@@ -134,13 +148,13 @@ unchecked lines remain due before real students join.
 - Tools as course blocks, as the French ones are.
 - Placing names on a blank map or events on a frieze as a graded exercise. It needs a new exercise
   type, so a decision, and an equivalent for keyboard and screen reader users.
-- Repères of the brevet and past papers, with 3e.
+- Brevet past papers. The 3e chapter « Préparer le brevet » teaches the method, not the papers.
 
 ## Sources
 
 - 6e programme: arrêté of 22 April 2026, BO n°22 of 28 May 2026, annexe 4, read in the
   [copy hosted by Les Clionautes](https://www.clionautes.org/wp-content/uploads/clionautes/2026/08/annexe-4-programme-d-histoire-geographie-cycle-3-516779.pdf)
-- 5e and 4e programme: BOEN n°31 of 30 July 2020, read in the
+- 5e, 4e and 3e programme: BOEN n°31 of 30 July 2020, read in the
   [copy hosted by the académie de Bordeaux](https://ent2d.ac-bordeaux.fr/disciplines/histoire-geographie/wp-content/uploads/sites/18/2025/02/Programmes-de-cycle-4.-HG-pages-78-a-92.pdf)
 - Base maps: [Natural Earth](https://www.naturalearthdata.com/), public domain
 - Each chapter credits its texts, pictures and figures

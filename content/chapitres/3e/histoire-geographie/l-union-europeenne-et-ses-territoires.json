@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "id": "l-union-europeenne-et-ses-territoires",
+  "title": "L’Union européenne, un nouveau territoire de référence et d’appartenance",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire le territoire de l’Union européenne",
+            "expliquer comment ses politiques agissent sur les territoires",
+            "analyser une région transfrontalière"
+          ]
+        },
+        {
+          "id": "texte-ton-territoire-c",
+          "type": "prose",
+          "text": "Ton territoire, c’est ta commune, ta région, la France, et aussi l’**Union européenne**. On passe souvent ses frontières sans s’arrêter. Mais ce territoire est loin d’être uni partout de la même façon."
+        },
+        {
+          "id": "ex-traite-cree-union-europeenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel traité a créé l’Union européenne ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-traite-versailles-1919",
+              "text": "Le traité de Versailles, en 1919",
+              "correct": false
+            },
+            {
+              "id": "choix-traite-rome-1957",
+              "text": "Le traité de Rome, en 1957",
+              "correct": false
+            },
+            {
+              "id": "choix-traite-maastricht-1992",
+              "text": "Le traité de Maastricht, en 1992",
+              "correct": true
+            }
+          ],
+          "explanation": "Le traité de Rome avait créé la CEE, l’ancêtre de l’Union."
+        },
+        {
+          "id": "ex-combien-etats-union-europeenne-compte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien d’États l’Union européenne compte-t-elle depuis le départ du Royaume-Uni ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-6",
+              "text": "6",
+              "correct": false
+            },
+            {
+              "id": "choix-27",
+              "text": "27",
+              "correct": true
+            },
+            {
+              "id": "choix-50",
+              "text": "50",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Europe, le continent, en compte bien plus : la Suisse, la Norvège ou l’Ukraine n’en sont pas membres."
+        }
+      ]
+    },
+    {
+      "id": "territoire-vaste-inegal",
+      "title": "Un territoire vaste et inégal",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-ue",
+          "type": "map",
+          "base": "europe-nord",
+          "alt": "Carte de l’Europe. Sept capitales sont placées : Dublin, Paris, Bruxelles, Berlin, Varsovie, Rome et Sofia. Une zone allongée va du sud-est de l’Angleterre au nord de l’Italie, en passant par les Pays-Bas et la vallée du Rhin : c’est la dorsale européenne.",
+          "caption": "Quelques capitales de l’Union et la dorsale européenne (zone simplifiée)",
+          "places": [
+            {
+              "name": "Dublin",
+              "at": [-6.3, 53.3],
+              "side": "below"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Bruxelles",
+              "at": [4.35, 50.85],
+              "side": "left"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.5],
+              "side": "above"
+            },
+            {
+              "name": "Varsovie",
+              "at": [21, 52.2],
+              "side": "right"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "left"
+            },
+            {
+              "name": "Sofia",
+              "at": [23.3, 42.7],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Dorsale européenne",
+              "tone": 3,
+              "ring": [
+                [-0.6, 52.2],
+                [1, 52.4],
+                [4, 53],
+                [7.6, 52],
+                [9.3, 50],
+                [9.4, 47.8],
+                [10.3, 45.9],
+                [9.8, 44.9],
+                [8.2, 45],
+                [7.4, 47.3],
+                [7, 49],
+                [5.6, 50.3],
+                [3.5, 51.1],
+                [0.5, 51.1]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-ou-se-trouve-dorsale-europeenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouve la dorsale européenne ?",
+          "competencies": ["c4.gph.ue.decrire-territoire-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sud-angleterre-nord-italie",
+              "text": "Du sud-est de l’Angleterre au nord de l’Italie",
+              "correct": true
+            },
+            {
+              "id": "choix-dublin-sofia",
+              "text": "De Dublin à Sofia",
+              "correct": false
+            },
+            {
+              "id": "choix-autour-mer-baltique",
+              "text": "Autour de la mer Baltique",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle suit en partie la vallée du Rhin, un grand axe de transport."
+        },
+        {
+          "id": "def-dorsale-europeenne",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Dorsale européenne",
+          "text": "La **dorsale européenne** est une grande zone très peuplée, très urbaine et riche, du sud-est de l’**Angleterre** au nord de l’**Italie**. Le Royaume-Uni n’est plus dans l’UE, mais Londres reste liée au continent."
+        },
+        {
+          "id": "graphique-richesse-produite-par",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Richesse produite par habitant en 2023 (moyenne de l’Union = 100)",
+          "yLabel": "Indice",
+          "series": [
+            {
+              "label": "Indice",
+              "data": [
+                {
+                  "label": "Luxembourg",
+                  "value": 237
+                },
+                {
+                  "label": "Région de Prague",
+                  "value": 193
+                },
+                {
+                  "label": "Centre-sud de la Bulgarie",
+                  "value": 41
+                },
+                {
+                  "label": "Mayotte (France)",
+                  "value": 28
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, moyenne de l’Union égale à 100. Luxembourg : 237. Région de Prague : 193. Centre-sud de la Bulgarie : 41. Mayotte : 28.",
+          "caption": "Source : Eurostat. Les prix de chaque pays sont pris en compte. Au Luxembourg, une partie de cette richesse est produite par des travailleurs qui habitent dans les pays voisins."
+        },
+        {
+          "id": "ex-apres-graphique-quelles-regions-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, quelles régions sont au-dessous de la moyenne de l’Union ?",
+          "competencies": ["c4.gph.ue.decrire-territoire-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-mayotte",
+              "text": "Mayotte",
+              "correct": true
+            },
+            {
+              "id": "choix-luxembourg",
+              "text": "Le Luxembourg",
+              "correct": false
+            },
+            {
+              "id": "choix-centre-sud-bulgarie",
+              "text": "Le centre-sud de la Bulgarie",
+              "correct": true
+            },
+            {
+              "id": "choix-region-prague",
+              "text": "La région de Prague",
+              "correct": false
+            }
+          ],
+          "explanation": "La moyenne vaut 100. Mayotte est à 28."
+        },
+        {
+          "id": "ex-nous-apprend-region-prague",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend la région de Prague ?",
+          "competencies": ["c4.gph.ue.decrire-territoire-ue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tout-plus-riche-ouest",
+              "text": "Tout l’est est plus riche que l’ouest.",
+              "correct": false
+            },
+            {
+              "id": "choix-capitale-union-peut-etre",
+              "text": "Une capitale de l’est de l’Union peut être très riche.",
+              "correct": true
+            },
+            {
+              "id": "choix-prague-france",
+              "text": "Prague est en France.",
+              "correct": false
+            }
+          ],
+          "explanation": "Attention aux moyennes et aux idées toutes faites : il faut regarder région par région."
+        },
+        {
+          "id": "texte-union-compte-27",
+          "type": "prose",
+          "text": "L’Union compte **27 États** et plus de **450 millions** d’habitants. Les écarts sont forts **entre** les pays, mais aussi **à l’intérieur** d’un même pays. En général, le nord-ouest est plus riche que l’est et le sud. Mais l’est rattrape vite son retard."
+        }
+      ]
+    },
+    {
+      "id": "politiques-changent-territoires",
+      "title": "Des politiques qui changent les territoires",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-174",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Union européenne",
+          "work": "Traité sur le fonctionnement de l’Union européenne, article 174",
+          "date": "2009",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "(…) l’Union vise à réduire l’écart entre les niveaux de développement des diverses régions et le retard des régions les moins favorisées."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "écart",
+              "definition": "la différence"
+            },
+            {
+              "term": "les moins favorisées",
+              "definition": "les plus pauvres ou les plus isolées"
+            }
+          ]
+        },
+        {
+          "id": "tableau-politiques-europeennes-sur",
+          "type": "table",
+          "headers": ["Politique", "Ce qu’elle fait", "Exemple"],
+          "rows": [
+            [
+              "**Cohésion**",
+              "Aide les régions les moins riches",
+              "Des routes en Pologne, des écoles à Mayotte"
+            ],
+            [
+              "**Agriculture** (PAC)",
+              "Aide les agriculteurs",
+              "Des primes aux éleveurs de montagne"
+            ],
+            [
+              "**Transports**",
+              "Relie les pays entre eux",
+              "La ligne Lyon-Turin, sous les Alpes, en construction"
+            ],
+            ["**Environnement**", "Protège des espaces naturels", "Le réseau Natura 2000"],
+            [
+              "**Libre circulation**",
+              "Supprime la plupart des contrôles aux frontières",
+              "L’espace **Schengen**"
+            ]
+          ],
+          "caption": "Des politiques européennes sur le terrain"
+        },
+        {
+          "id": "texte-ces-aides-representent",
+          "type": "prose",
+          "text": "Ces aides représentent chaque année des dizaines de milliards d’euros. Les régions doivent en général payer une part du projet. Certains trouvent l’Union trop lointaine, ou trop compliquée. D’autres voudraient qu’elle aide davantage."
+        },
+        {
+          "id": "piege-trois-ensembles-ne-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Trois ensembles à ne pas confondre",
+          "text": "L’**Union européenne** (27 États), la **zone euro** (les pays qui ont la même monnaie) et l’**espace Schengen** (les pays sans contrôle à leurs frontières communes) ne se superposent pas. La **Suisse**, par exemple, est dans Schengen, mais pas dans l’Union."
+        },
+        {
+          "id": "ex-apres-article-174-quelles-regions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’article 174, quelles régions l’Union veut-elle aider ?",
+          "competencies": ["c4.gph.ue.expliquer-politiques-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-174"
+          },
+          "choices": [
+            {
+              "id": "choix-plus-riches",
+              "text": "Les plus riches",
+              "correct": false
+            },
+            {
+              "id": "choix-seulement-capitales",
+              "text": "Seulement les capitales",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-favorisees",
+              "text": "Les moins favorisées",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Union veut « réduire l’écart » entre les régions."
+        },
+        {
+          "id": "ex-pays-dans-espace-schengen-sans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays est dans l’espace Schengen sans être dans l’Union ?",
+          "competencies": ["c4.gph.ue.expliquer-politiques-ue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pologne",
+              "text": "La Pologne",
+              "correct": false
+            },
+            {
+              "id": "choix-suisse",
+              "text": "La Suisse",
+              "correct": true
+            },
+            {
+              "id": "choix-chine",
+              "text": "La Chine",
+              "correct": false
+            }
+          ],
+          "explanation": "La Norvège et l’Islande sont aussi dans ce cas."
+        },
+        {
+          "id": "ex-exemple-montre-action-union-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel exemple montre l’action de l’Union sur un territoire ?",
+          "competencies": ["c4.gph.ue.expliquer-politiques-ue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-mairie-payee-par-seul",
+              "text": "Une mairie payée par un seul village",
+              "correct": false
+            },
+            {
+              "id": "choix-ecole-construite-mayotte-avec",
+              "text": "Une école construite à Mayotte avec des fonds européens",
+              "correct": true
+            },
+            {
+              "id": "choix-stade-etats-unis",
+              "text": "Un stade aux États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-ligne-lyon-turin",
+              "text": "La ligne Lyon-Turin",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Union paie rarement tout : elle ajoute son argent à celui des États et des régions."
+        }
+      ]
+    },
+    {
+      "id": "vivre-frontiere-strasbourg-kehl",
+      "title": "Vivre à la frontière : Strasbourg et Kehl",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-region-transfrontaliere",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Région transfrontalière",
+          "text": "Une **région transfrontalière** est un espace situé des deux côtés d’une frontière, où les habitants et les activités sont liés."
+        },
+        {
+          "id": "image-kehl",
+          "type": "image",
+          "asset": "images/l-union-europeenne-et-ses-territoires/kehl.webp",
+          "alt": "Photographie panoramique en couleurs, prise de haut. Au centre, une petite rivière passe entre des arbres et les maisons aux toits rouges de Kehl. À gauche, derrière les arbres, on voit une large étendue d’eau. Au loin, une grande ville s’étend sous un ciel bleu.",
+          "caption": "Vue depuis Kehl, en Allemagne, en 2020. Le Rhin, à gauche, sépare Kehl de Strasbourg, en France, que l’on voit au loin.",
+          "credit": "Photographie : Karthoo. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 351
+        },
+        {
+          "id": "carte-frontaliers",
+          "type": "map",
+          "base": "france",
+          "alt": "Croquis de l’est de la France. Strasbourg touche la frontière allemande. Lille est près de la Belgique. Thionville est près du Luxembourg. Mulhouse est près de la Suisse et de l’Allemagne. Annecy est près de Genève.",
+          "caption": "Des villes d’où partent chaque jour des travailleurs frontaliers (exemples)",
+          "places": [
+            {
+              "name": "Lille",
+              "at": [3.06, 50.63],
+              "side": "left"
+            },
+            {
+              "name": "Thionville",
+              "at": [6.17, 49.36],
+              "side": "left"
+            },
+            {
+              "name": "Strasbourg",
+              "at": [7.75, 48.58],
+              "side": "left"
+            },
+            {
+              "name": "Mulhouse",
+              "at": [7.34, 47.75],
+              "side": "left"
+            },
+            {
+              "name": "Annecy",
+              "at": [6.13, 45.9],
+              "side": "left"
+            },
+            {
+              "name": "Belgique",
+              "at": [4.9, 50.75],
+              "kind": "text"
+            },
+            {
+              "name": "Luxembourg",
+              "at": [6.9, 49.85],
+              "kind": "text"
+            },
+            {
+              "name": "Allemagne",
+              "at": [9.4, 48.9],
+              "kind": "text"
+            },
+            {
+              "name": "Suisse",
+              "at": [8.4, 46.9],
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "texte-chaque-jour-centaines",
+          "type": "prose",
+          "text": "Chaque jour, des centaines de milliers d’habitants de la France vont travailler dans un pays voisin, surtout en **Suisse**, au **Luxembourg**, en **Allemagne** et en **Belgique**. Ce sont des **travailleurs frontaliers**. Les salaires y sont souvent plus élevés."
+        },
+        {
+          "id": "liste-tram-depuis-2017",
+          "type": "list",
+          "items": [
+            "**Un tram.** Depuis **2017**, une ligne de Strasbourg traverse le Rhin jusqu’à **Kehl**.",
+            "**Un jardin et une passerelle.** Le jardin des Deux-Rives, ouvert en 2004, est des deux côtés du fleuve.",
+            "**Des services communs.** Une crèche accueille des enfants français et allemands. Un **eurodistrict** aide les deux rives à travailler ensemble."
+          ]
+        },
+        {
+          "id": "texte-tout-n-pas",
+          "type": "prose",
+          "text": "Tout n’est pas effacé. Les langues, les impôts et les écoles restent différents. Au printemps **2020**, pendant l’épidémie de Covid-19, la frontière a été presque refermée : des familles ont été séparées du jour au lendemain. En 2024, l’Allemagne a aussi rétabli des contrôles à ses frontières. Et certaines villes françaises proches du Luxembourg manquent de soignants, partis travailler de l’autre côté."
+        },
+        {
+          "id": "ex-amenagement-relie-strasbourg-kehl-depuis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel aménagement relie Strasbourg à Kehl depuis 2017 ?",
+          "competencies": ["c4.gph.ue.analyser-region-transfrontaliere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ligne-tram",
+              "text": "Une ligne de tram",
+              "correct": true
+            },
+            {
+              "id": "choix-aeroport",
+              "text": "Un aéroport",
+              "correct": false
+            },
+            {
+              "id": "choix-mur",
+              "text": "Un mur",
+              "correct": false
+            }
+          ],
+          "explanation": "Traverser la frontière devient aussi simple que changer de quartier."
+        },
+        {
+          "id": "ex-pourquoi-habitants-france-travaillent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des habitants de la France travaillent-ils au Luxembourg ou en Suisse ?",
+          "competencies": ["c4.gph.ue.analyser-region-transfrontaliere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-travail-interdit-france",
+              "text": "Le travail est interdit en France.",
+              "correct": false
+            },
+            {
+              "id": "choix-ces-pays-n-ont",
+              "text": "Ces pays n’ont pas de frontière avec la France.",
+              "correct": false
+            },
+            {
+              "id": "choix-salaires-y-sont-souvent",
+              "text": "Les salaires y sont souvent plus élevés.",
+              "correct": true
+            }
+          ],
+          "explanation": "Mais les logements français proches de la frontière deviennent plus chers."
+        },
+        {
+          "id": "ex-montre-fermeture-frontiere-2020",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la fermeture de la frontière en 2020 ?",
+          "competencies": ["c4.gph.ue.analyser-region-transfrontaliere"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-union-europeenne-avait-disparu",
+              "text": "L’Union européenne avait disparu.",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-rives-dependaient-beaucoup",
+              "text": "Les deux rives dépendaient beaucoup l’une de l’autre.",
+              "correct": true
+            },
+            {
+              "id": "choix-frontiere-n-avait-plus",
+              "text": "La frontière n’avait plus aucun rôle depuis 1945.",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-gardent-pouvoir-controler",
+              "text": "Les États gardent le pouvoir de contrôler leurs frontières.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une frontière ouverte peut se refermer vite."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.ue.decrire-territoire-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Union européenne compte {} États et plus de {} millions d’habitants.",
+          "bank": ["27", "45", "450", "6"],
+          "expected": ["27", "450"],
+          "explanation": "Chaque Français est aussi citoyen européen."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-espace",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on l’espace où l’on passe les frontières en général sans contrôle ?",
+          "competencies": ["c4.gph.ue.expliquer-politiques-ue"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Schengen", "espace Schengen", "l’espace Schengen"],
+          "caseSensitive": false,
+          "explanation": "Schengen est un village du Luxembourg, où l’accord a été signé en 1985."
+        },
+        {
+          "id": "ex-eleve-ecrit-tous-pays-union",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « Tous les pays de l’Union ont l’euro. » Que lui réponds-tu ?",
+          "competencies": ["c4.gph.ue.expliquer-politiques-ue"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-certains-ont-garde",
+              "text": "Non, certains ont gardé leur monnaie, comme la Pologne.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-exact",
+              "text": "C’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-euro-n-existe",
+              "text": "Non, l’euro n’existe plus.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Suède et le Danemark ont aussi gardé leur monnaie."
+        },
+        {
+          "id": "ex-travailleur-frontalier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui est un travailleur frontalier ?",
+          "competencies": ["c4.gph.ue.analyser-region-transfrontaliere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-douanier",
+              "text": "Un douanier",
+              "correct": false
+            },
+            {
+              "id": "choix-personne-vit-dans-pays",
+              "text": "Une personne qui vit dans un pays et travaille dans le pays voisin",
+              "correct": true
+            },
+            {
+              "id": "choix-touriste",
+              "text": "Un touriste",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle rentre chez elle chaque jour ou chaque semaine."
+        },
+        {
+          "id": "ex-parmi-ces-villes-lesquelles-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Parmi ces villes, lesquelles sont proches d’une frontière ?",
+          "competencies": ["c4.gph.ue.analyser-region-transfrontaliere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-bordeaux",
+              "text": "Bordeaux",
+              "correct": false
+            },
+            {
+              "id": "choix-lille",
+              "text": "Lille",
+              "correct": true
+            },
+            {
+              "id": "choix-nantes",
+              "text": "Nantes",
+              "correct": false
+            },
+            {
+              "id": "choix-strasbourg",
+              "text": "Strasbourg",
+              "correct": true
+            }
+          ],
+          "explanation": "Strasbourg touche l’Allemagne, Lille est à côté de la Belgique."
+        },
+        {
+          "id": "ex-montre-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en six ou sept phrases que l’Union européenne change la vie des habitants d’une région frontalière.",
+          "competencies": [
+            "c4.gph.ue.expliquer-politiques-ue",
+            "c4.gph.ue.analyser-region-transfrontaliere"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Situe l’exemple.",
+            "Décris deux aménagements ou services communs.",
+            "Explique le travail des frontaliers.",
+            "Donne une limite."
+          ],
+          "checklist": [
+            "J’ai défini « région transfrontalière ».",
+            "J’ai cité un lieu précis.",
+            "J’ai montré que la frontière existe encore."
+          ],
+          "solution": "Strasbourg, en France, et Kehl, en Allemagne, se font face, de chaque côté du Rhin. C’est une région transfrontalière : les habitants des deux rives sont liés. Grâce à l’espace Schengen, on passe en général la frontière sans contrôle. Depuis 2017, un tram relie les deux villes. Une crèche accueille des enfants des deux pays. Des Français travaillent en Allemagne, et d’autres font leurs courses à Kehl. Mais les langues et les lois restent différentes, et la frontière a été presque fermée au printemps 2020."
+        }
+      ]
+    }
+  ]
+}

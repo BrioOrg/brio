@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "id": "le-monde-apres-1989",
+  "title": "Enjeux et conflits dans le monde après 1989",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter la fin du bloc de l’Est et le monde qui suit",
+            "expliquer un conflit récent : la guerre en Bosnie",
+            "expliquer comment les États coopèrent face au changement climatique"
+          ]
+        },
+        {
+          "id": "texte-soir-9-novembre",
+          "type": "prose",
+          "text": "Le soir du **9 novembre 1989**, des Berlinois montent sur le Mur et s’embrassent. Beaucoup croient à un avenir de paix. Le monde change vite, mais de nouvelles guerres et de nouveaux problèmes apparaissent."
+        },
+        {
+          "id": "ex-quels-sont-deux-chefs-blocs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels sont les deux chefs des blocs pendant la guerre froide ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": true
+            },
+            {
+              "id": "choix-chine",
+              "text": "La Chine",
+              "correct": false
+            },
+            {
+              "id": "choix-urss",
+              "text": "L’URSS",
+              "correct": true
+            },
+            {
+              "id": "choix-allemagne",
+              "text": "L’Allemagne",
+              "correct": false
+            }
+          ],
+          "explanation": "Leur affrontement commence en 1947."
+        },
+        {
+          "id": "ex-quand-mur-berlin-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand le mur de Berlin a-t-il été construit ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1945",
+              "text": "1945",
+              "correct": false
+            },
+            {
+              "id": "choix-1961",
+              "text": "1961",
+              "correct": true
+            },
+            {
+              "id": "choix-1989",
+              "text": "1989",
+              "correct": false
+            }
+          ],
+          "explanation": "Il empêchait les Allemands de l’Est de passer à l’Ouest."
+        }
+      ]
+    },
+    {
+      "id": "fin-bloc",
+      "title": "La fin du bloc de l’Est",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "etapes-tout-bascule-deux",
+          "type": "steps",
+          "title": "Tout bascule en deux ans",
+          "steps": [
+            {
+              "text": "**1985.** **Mikhaïl Gorbatchev** dirige l’URSS. L’économie va mal, la guerre en Afghanistan coute cher. Il lance des réformes et laisse plus de liberté."
+            },
+            {
+              "text": "**1989.** Il ne fait pas intervenir l’armée soviétique. Les Polonais votent. Les Hongrois ouvrent leur frontière. Le **9 novembre**, le mur de Berlin s’ouvre. Les régimes communistes d’Europe de l’Est tombent les uns après les autres."
+            },
+            {
+              "text": "**3 octobre 1990.** L’Allemagne est **réunifiée**."
+            },
+            {
+              "text": "**Décembre 1991.** L’**URSS disparait**. Quinze États prennent sa place, dont la Russie, l’Ukraine et la Géorgie."
+            }
+          ]
+        },
+        {
+          "id": "texte-etats-unis-semblent",
+          "type": "prose",
+          "text": "Les États-Unis semblent alors la seule grande puissance. On parle d’**hyperpuissance**. Mais ce moment ne dure pas :"
+        },
+        {
+          "id": "liste-11-septembre-2001",
+          "type": "list",
+          "items": [
+            "Le **11 septembre 2001**, l’organisation terroriste **Al-Qaïda** lance des avions contre des tours à New York et contre le ministère de la Défense américain. Près de **3 000** personnes meurent. Les États-Unis font ensuite la guerre en Afghanistan. En 2003, ils envahissent aussi l’Irak, qui n’avait pas organisé ces attentats.",
+            "La **Chine** devient la deuxième économie du monde. L’Inde et le Brésil, entre autres, pèsent davantage. On parle de monde **multipolaire**, c’est-à-dire à plusieurs centres de pouvoir.",
+            "En 2014, la **Russie** annexe la Crimée. En **février 2022**, elle envahit l’**Ukraine** : c’est la plus grande guerre en Europe depuis 1945."
+          ]
+        },
+        {
+          "id": "frise-monde",
+          "type": "timeline",
+          "title": "Le monde depuis 1989",
+          "from": 1985,
+          "to": 2025,
+          "step": 5,
+          "periods": [
+            {
+              "name": "Fin de la guerre froide",
+              "from": 1985,
+              "to": 1991,
+              "tone": 1
+            },
+            {
+              "name": "Un monde à réorganiser",
+              "from": 1991,
+              "to": 2025,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Chute du Mur",
+              "year": 1989
+            },
+            {
+              "name": "Fin de l’URSS",
+              "year": 1991
+            },
+            {
+              "name": "Guerre en Bosnie",
+              "year": 1992
+            },
+            {
+              "name": "Attentats du 11 Septembre",
+              "year": 2001
+            },
+            {
+              "name": "Accord de Paris",
+              "year": 2015
+            },
+            {
+              "name": "Invasion de l’Ukraine",
+              "year": 2022
+            }
+          ]
+        },
+        {
+          "id": "ex-pourquoi-bloc-s-effondre-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le bloc de l’Est s’effondre-t-il si vite en 1989 ?",
+          "competencies": ["c4.his.apres1989.raconter-fin-bloc-est"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-populations-reclament-liberte",
+              "text": "Les populations réclament la liberté.",
+              "correct": true
+            },
+            {
+              "id": "choix-etats-unis-envahissent-pologne",
+              "text": "Les États-Unis envahissent la Pologne.",
+              "correct": false
+            },
+            {
+              "id": "choix-mur-berlin-agrandi",
+              "text": "Le mur de Berlin est agrandi.",
+              "correct": false
+            },
+            {
+              "id": "choix-gorbatchev-n-envoie-pas",
+              "text": "Gorbatchev n’envoie pas l’armée.",
+              "correct": true
+            }
+          ],
+          "explanation": "En 1956 en Hongrie et en 1968 à Prague, l’armée soviétique avait écrasé les révoltes."
+        },
+        {
+          "id": "ex-se-passe-t-il-decembre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en décembre 1991 ?",
+          "competencies": ["c4.his.apres1989.raconter-fin-bloc-est"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-allemagne-coupee-deux",
+              "text": "L’Allemagne est coupée en deux.",
+              "correct": false
+            },
+            {
+              "id": "choix-otan-creee",
+              "text": "L’OTAN est créée.",
+              "correct": false
+            },
+            {
+              "id": "choix-urss-disparait",
+              "text": "L’URSS disparait.",
+              "correct": true
+            }
+          ],
+          "explanation": "Quinze États la remplacent. C’est la fin de la guerre froide."
+        },
+        {
+          "id": "ex-veut-dire-monde-multipolaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « monde multipolaire » ?",
+          "competencies": ["c4.his.apres1989.raconter-fin-bloc-est"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seul-pays-decide-tout",
+              "text": "Un seul pays décide de tout.",
+              "correct": false
+            },
+            {
+              "id": "choix-plusieurs-puissances-comptent-dans",
+              "text": "Plusieurs puissances comptent dans le monde.",
+              "correct": true
+            },
+            {
+              "id": "choix-deux-blocs-s-affrontent",
+              "text": "Deux blocs s’affrontent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avec un seul pôle, on dit « unipolaire ». Avec deux, « bipolaire »."
+        }
+      ]
+    },
+    {
+      "id": "conflit-bosnie-1992-1995",
+      "title": "Un conflit : la Bosnie, 1992-1995",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-yougoslavie-etait-etat",
+          "type": "prose",
+          "text": "La **Yougoslavie** était un État communiste qui réunissait plusieurs peuples. Après 1989, des chefs **nationalistes** dressent ces peuples les uns contre les autres. Le pays éclate. En **Bosnie**, des Bosniaques (musulmans), des Serbes (orthodoxes) et des Croates (catholiques) vivaient souvent dans les mêmes villages."
+        },
+        {
+          "id": "carte-yougoslavie",
+          "type": "map",
+          "base": "balkans",
+          "alt": "Carte du sud-est de l’Europe. La Bosnie est colorée, à l’est de l’Italie. Autour d’elle, Zagreb, capitale de la Croatie, est au nord-ouest, et Belgrade, capitale de la Serbie, au nord-est. En Bosnie, Srebrenica est à l’est de Sarajevo.",
+          "caption": "La Bosnie, au cœur de l’ancienne Yougoslavie (zone simplifiée)",
+          "places": [
+            {
+              "name": "Zagreb",
+              "at": [16, 45.8],
+              "side": "left"
+            },
+            {
+              "name": "Belgrade",
+              "at": [20.5, 44.8],
+              "side": "right"
+            },
+            {
+              "name": "Sarajevo",
+              "at": [18.4, 43.9],
+              "side": "right"
+            },
+            {
+              "name": "Srebrenica",
+              "at": [19.3, 44.15],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Bosnie",
+              "tone": 2,
+              "ring": [
+                [15.8, 45.2],
+                [17, 45.2],
+                [19, 45],
+                [19.4, 44.2],
+                [19.5, 43.5],
+                [18.9, 43.2],
+                [18.5, 42.5],
+                [17.5, 43],
+                [16.4, 43.9],
+                [15.8, 44.6]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "image-sarajevo",
+          "type": "image",
+          "asset": "images/le-monde-apres-1989/sarajevo.webp",
+          "alt": "Photographie en couleurs. Des habitants, debout ou assis sur un talus, attendent au bord d’une rivière avec des bidons en plastique. Au fond, une longue file de personnes traverse un pont.",
+          "caption": "Sarajevo, été 1992 : pendant le siège, des habitants font la queue pour de l’eau.",
+          "credit": "Photographie : Mikhail Evstafiev. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 500,
+          "height": 329
+        },
+        {
+          "id": "liste-siege-pendant-pres",
+          "type": "list",
+          "items": [
+            "**Un siège.** Pendant près de **quatre ans**, d’avril 1992 à février 1996, des forces serbes de Bosnie encerclent **Sarajevo**. Elles tirent sur les rues, les marchés, les files d’attente. Plus de 11 000 personnes y meurent.",
+            "**Le nettoyage ethnique.** On chasse ou on tue les habitants d’un autre peuple pour prendre leur territoire.",
+            "**Srebrenica.** En **juillet 1995**, plus de **8 000** hommes et garçons bosniaques sont assassinés par les forces serbes de Bosnie, dans une zone pourtant sous la protection de l’ONU. La justice internationale a jugé que c’était un **génocide**."
+          ]
+        },
+        {
+          "id": "texte-onu-envoye-casques",
+          "type": "prose",
+          "text": "L’ONU a envoyé des **Casques bleus**, mais ils ont peu de moyens et peu le droit de tirer. L’OTAN bombarde ensuite les positions serbes. Les **accords de Dayton**, à la fin de **1995**, mettent fin à la guerre. Elle a fait environ **100 000** morts. Un tribunal international a jugé des responsables des trois camps."
+        },
+        {
+          "id": "tableau-cinq-questions-pour",
+          "type": "table",
+          "headers": ["Question à se poser sur un conflit", "Réponse pour la Bosnie"],
+          "rows": [
+            ["Qui se bat ?", "Des armées et des milices serbes, croates et bosniaques"],
+            ["Pour quoi ?", "Le contrôle d’un territoire, au nom de la nation"],
+            [
+              "Qui souffre ?",
+              "Les soldats, mais aussi les civils : des dizaines de milliers de morts et environ deux millions de personnes chassées de chez elles"
+            ],
+            ["Qui intervient ?", "L’ONU, puis l’OTAN et les États-Unis"],
+            ["Comment cela finit-il ?", "Par un accord de paix qui laisse un pays très divisé"]
+          ],
+          "caption": "Cinq questions pour comprendre une guerre"
+        },
+        {
+          "id": "ex-sur-photographie-font-habitants-sarajevo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie, que font les habitants de Sarajevo ?",
+          "competencies": ["c4.his.apres1989.expliquer-conflit-contemporain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-sarajevo"
+          },
+          "choices": [
+            {
+              "id": "choix-ils-attendent-eau",
+              "text": "Ils attendent de l’eau.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-partent-vacances",
+              "text": "Ils partent en vacances.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-votent",
+              "text": "Ils votent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le siège prive la ville d’eau, d’électricité et de chauffage."
+        },
+        {
+          "id": "ex-nettoyage-ethnique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que le nettoyage ethnique ?",
+          "competencies": ["c4.his.apres1989.expliquer-conflit-contemporain"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nettoyer-ville-apres-guerre",
+              "text": "Nettoyer une ville après la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-aider-refugies-rentrer",
+              "text": "Aider des réfugiés à rentrer",
+              "correct": false
+            },
+            {
+              "id": "choix-chasser-ou-tuer-peuple",
+              "text": "Chasser ou tuer un peuple pour prendre son territoire",
+              "correct": true
+            }
+          ],
+          "explanation": "L’expression vient des criminels eux-mêmes. Elle cache la violence derrière un mot banal."
+        },
+        {
+          "id": "ex-dans-ville-plus-8-000",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Dans quelle ville plus de 8 000 hommes et garçons bosniaques sont-ils assassinés en juillet 1995 ?",
+          "competencies": ["c4.his.apres1989.expliquer-conflit-contemporain"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Srebrenica"],
+          "caseSensitive": false,
+          "explanation": "La Cour internationale de justice a parlé de génocide en 2007."
+        }
+      ]
+    },
+    {
+      "id": "cooperer-climat",
+      "title": "Coopérer : le climat",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-certains-problemes-depassent",
+          "type": "prose",
+          "text": "Certains problèmes dépassent les frontières. C’est le cas du **changement climatique**. Les activités humaines rejettent des **gaz à effet de serre**, surtout en brulant du charbon, du pétrole et du gaz. La Terre s’est déjà réchauffée de plus de **1 °C** depuis la fin du XIXe siècle."
+        },
+        {
+          "id": "image-cop21",
+          "type": "image",
+          "asset": "images/le-monde-apres-1989/cop21.webp",
+          "alt": "Photographie en couleurs. Sur une estrade, quatre responsables debout lèvent leurs mains jointes. Derrière eux, d’autres applaudissent. On lit sur le mur « Paris, France ».",
+          "caption": "Le 12 décembre 2015, au Bourget, près de Paris : l’accord vient d’être adopté.",
+          "credit": "Photographie : UNclimatechange. Wikimedia Commons, CC BY 2.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "texte-paris",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Accord de Paris",
+          "work": "Article 2",
+          "date": "12 décembre 2015",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "en poursuivant l’action menée pour limiter l’élévation de la température à 1,5 °C par rapport aux niveaux préindustriels"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "niveaux préindustriels",
+              "definition": "les températures d’avant le grand essor de l’industrie ; les scientifiques prennent comme repère la période 1850-1900"
+            }
+          ]
+        },
+        {
+          "id": "etapes-plus-vingt-ans",
+          "type": "steps",
+          "title": "Plus de vingt ans de réunions",
+          "steps": [
+            {
+              "text": "**1992, Rio.** Les États signent une convention sur le climat."
+            },
+            {
+              "text": "**1997, Kyoto.** Des pays riches promettent de réduire leurs rejets."
+            },
+            {
+              "text": "**2015, Paris.** Presque tous les États s’engagent, riches et pauvres. Ils veulent rester nettement sous **2 °C** de hausse. Chacun fixe son propre objectif."
+            }
+          ]
+        },
+        {
+          "id": "texte-accord-paris-reussite",
+          "type": "prose",
+          "text": "L’**accord de Paris** est une réussite de la diplomatie. Mais il a des **limites** : aucun État n’est puni s’il ne tient pas ses promesses. Les États-Unis en sont sortis, y sont revenus, puis ont décidé d’en sortir à nouveau en 2025. Et les engagements actuels ne suffisent pas à rester sous 2 °C."
+        },
+        {
+          "id": "ex-apres-extrait-combien-etats-veulent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’extrait, à combien les États veulent-ils essayer de limiter la hausse des températures ?",
+          "competencies": ["c4.his.apres1989.expliquer-cooperation-climat"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-paris"
+          },
+          "choices": [
+            {
+              "id": "choix-1-5-c",
+              "text": "1,5 °C",
+              "correct": true
+            },
+            {
+              "id": "choix-5-c",
+              "text": "5 °C",
+              "correct": false
+            },
+            {
+              "id": "choix-0-c",
+              "text": "0 °C",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette hausse se mesure par rapport aux températures de 1850-1900. Les États veulent rester nettement sous 2 °C."
+        },
+        {
+          "id": "ex-pourquoi-seul-etat-ne-peut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un seul État ne peut-il pas régler le problème du climat ?",
+          "competencies": ["c4.his.apres1989.expliquer-cooperation-climat"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-climat-ne-change-dans",
+              "text": "Le climat ne change que dans les pays riches.",
+              "correct": false
+            },
+            {
+              "id": "choix-gaz-rejetes-par-pays",
+              "text": "Les gaz rejetés par un pays réchauffent toute la planète.",
+              "correct": true
+            },
+            {
+              "id": "choix-onu-interdit",
+              "text": "L’ONU l’interdit.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est pourquoi il faut un accord entre presque tous les pays."
+        },
+        {
+          "id": "ex-quelles-sont-limites-accord-paris",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles sont les limites de l’accord de Paris ?",
+          "competencies": ["c4.his.apres1989.expliquer-cooperation-climat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-seuls-deux-pays-ont",
+              "text": "Seuls deux pays l’ont signé.",
+              "correct": false
+            },
+            {
+              "id": "choix-engagements-sont-insuffisants",
+              "text": "Les engagements sont insuffisants.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-interdit-aider-pays",
+              "text": "Il interdit d’aider les pays pauvres.",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune-punition-n-prevue",
+              "text": "Aucune punition n’est prévue.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il oblige les États à rendre des comptes, pas à réussir."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.apres1989.raconter-fin-bloc-est"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le {} s’ouvre le 9 novembre 1989. En 1991, l’{} disparait, et la {} prend fin.",
+          "bank": ["guerre froide", "mur de Berlin", "ONU", "URSS", "Yougoslavie"],
+          "expected": ["mur de Berlin", "URSS", "guerre froide"],
+          "explanation": "L’Allemagne, elle, est réunifiée entre les deux, en 1990."
+        },
+        {
+          "id": "ex-evenement-2001-pousse-etats-unis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement de 2001 pousse les États-Unis à la guerre en Afghanistan ?",
+          "competencies": ["c4.his.apres1989.raconter-fin-bloc-est"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chute-mur",
+              "text": "La chute du Mur",
+              "correct": false
+            },
+            {
+              "id": "choix-accord-paris",
+              "text": "L’accord de Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-attentats-11-septembre",
+              "text": "Les attentats du 11 Septembre",
+              "correct": true
+            }
+          ],
+          "explanation": "Le régime des talibans y protégeait le chef d’Al-Qaïda, Oussama ben Laden."
+        },
+        {
+          "id": "ex-pourquoi-casques-bleus-n-ont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les Casques bleus n’ont-ils pas empêché le massacre de Srebrenica ?",
+          "competencies": ["c4.his.apres1989.expliquer-conflit-contemporain"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-etaient-peu-nombreux",
+              "text": "Ils étaient peu nombreux et n’avaient presque pas le droit de tirer.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-n-etaient-pas",
+              "text": "Ils n’étaient pas en Bosnie.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-etaient-allies-serbes",
+              "text": "Ils étaient alliés des Serbes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Cet échec a beaucoup marqué l’ONU et les Pays-Bas, dont les soldats étaient sur place."
+        },
+        {
+          "id": "ex-difference-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence y a-t-il entre Kyoto et Paris ?",
+          "competencies": ["c4.his.apres1989.expliquer-cooperation-climat"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-paris-lieu-avant-kyoto",
+              "text": "Paris a lieu avant Kyoto.",
+              "correct": false
+            },
+            {
+              "id": "choix-kyoto-parle-paix-pas",
+              "text": "Kyoto parle de la paix, pas du climat.",
+              "correct": false
+            },
+            {
+              "id": "choix-paris-presque-tous-etats",
+              "text": "À Paris, presque tous les États s’engagent, pas seulement des pays riches.",
+              "correct": true
+            }
+          ],
+          "explanation": "En 1997, des pays comme la Chine ou l’Inde n’avaient pas d’objectif à respecter."
+        },
+        {
+          "id": "ex-montre-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en six ou sept phrases que le monde d’après 1989 connait à la fois des conflits et des coopérations.",
+          "competencies": [
+            "c4.his.apres1989.raconter-fin-bloc-est",
+            "c4.his.apres1989.expliquer-conflit-contemporain",
+            "c4.his.apres1989.expliquer-cooperation-climat"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Rappelle ce qui se passe entre 1989 et 1991.",
+            "Présente un conflit.",
+            "Présente une coopération.",
+            "Montre ses limites."
+          ],
+          "checklist": [
+            "J’ai donné trois dates.",
+            "J’ai dit qui souffre dans le conflit.",
+            "J’ai cité un accord."
+          ],
+          "solution": "En 1989, le mur de Berlin tombe, et en 1991 l’URSS disparait. La guerre froide est finie, mais la paix n’est pas générale. De 1992 à 1995, la Bosnie connait une guerre provoquée par des chefs nationalistes. Sarajevo est assiégée, et plus de 8 000 Bosniaques sont assassinés à Srebrenica. Les États savent pourtant coopérer. En 2015, presque tous adoptent l’accord de Paris contre le changement climatique. Mais aucun n’est puni s’il ne tient pas ses promesses."
+        }
+      ]
+    }
+  ]
+}

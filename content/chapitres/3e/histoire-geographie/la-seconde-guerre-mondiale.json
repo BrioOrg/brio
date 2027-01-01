@@ -1,0 +1,774 @@
+{
+  "schemaVersion": 1,
+  "id": "la-seconde-guerre-mondiale",
+  "title": "La Seconde Guerre mondiale",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer et raconter les grandes phases de la guerre",
+            "expliquer pourquoi c’est une guerre d’anéantissement",
+            "dresser le bilan de la guerre en 1945"
+          ]
+        },
+        {
+          "id": "texte-1939-1945-guerre",
+          "type": "prose",
+          "text": "De **1939** à **1945**, la guerre touche l’Europe, l’Asie, l’Afrique et les océans. Elle tue au moins **cinquante millions** de personnes, dont une majorité de **civils**. C’est le conflit le plus meurtrier de l’histoire."
+        },
+        {
+          "id": "ex-dirige-allemagne-depuis-1933",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui dirige l’Allemagne depuis 1933 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guillaume-ii",
+              "text": "Guillaume II",
+              "correct": false
+            },
+            {
+              "id": "choix-adolf-hitler",
+              "text": "Adolf Hitler",
+              "correct": true
+            },
+            {
+              "id": "choix-leon-blum",
+              "text": "Léon Blum",
+              "correct": false
+            }
+          ],
+          "explanation": "Il prépare la guerre : il réarme le pays et annexe l’Autriche, puis une partie de la Tchécoslovaquie, en 1938."
+        },
+        {
+          "id": "ex-guerre-totale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une guerre totale ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-sans-morts",
+              "text": "Une guerre sans morts",
+              "correct": false
+            },
+            {
+              "id": "choix-guerre-entre-deux-villes",
+              "text": "Une guerre entre deux villes",
+              "correct": false
+            },
+            {
+              "id": "choix-guerre-mobilise-toute-societe",
+              "text": "Une guerre qui mobilise toute la société",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est déjà le cas en 1914-1918. Cela l’est plus encore ici."
+        }
+      ]
+    },
+    {
+      "id": "grandes-phases-guerre",
+      "title": "Les grandes phases de la guerre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "frise-guerre",
+          "type": "timeline",
+          "title": "Six ans de guerre",
+          "from": 1939,
+          "to": 1946,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Victoires de l’Axe",
+              "from": 1939,
+              "to": 1942,
+              "tone": 2
+            },
+            {
+              "name": "Tournant",
+              "from": 1942,
+              "to": 1943,
+              "tone": 3
+            },
+            {
+              "name": "Victoires des Alliés",
+              "from": 1943,
+              "to": 1945,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "Invasion de la Pologne",
+              "year": 1939
+            },
+            {
+              "name": "Défaite de la France",
+              "year": 1940
+            },
+            {
+              "name": "Attaque de l’URSS, Pearl Harbor",
+              "year": 1941
+            },
+            {
+              "name": "Stalingrad",
+              "year": 1943
+            },
+            {
+              "name": "Débarquement de Normandie",
+              "year": 1944
+            },
+            {
+              "name": "Capitulations",
+              "year": 1945
+            }
+          ]
+        },
+        {
+          "id": "tableau-deux-camps",
+          "type": "table",
+          "headers": ["L’Axe", "Les Alliés"],
+          "rows": [
+            [
+              "Allemagne, Italie, Japon",
+              "Pologne, France (jusqu’en 1940), Royaume-Uni et son empire, puis URSS et États-Unis (1941), France libre, Chine…"
+            ],
+            [
+              "Des régimes qui veulent conquérir un « espace » à dominer",
+              "Des régimes très différents, dont des démocraties et une dictature communiste, unis contre l’Axe"
+            ]
+          ],
+          "caption": "Les deux camps"
+        },
+        {
+          "id": "etapes-camp-autre",
+          "type": "steps",
+          "title": "D’un camp à l’autre",
+          "steps": [
+            {
+              "text": "**1939-1942.** L’Allemagne envahit la **Pologne** le 1er septembre 1939. L’URSS, qui a signé un pacte avec Hitler, en occupe l’est. Le Royaume-Uni et la France lui déclarent la guerre. En mai-juin **1940**, la France est battue. Le 22 juin **1941**, Hitler attaque l’**URSS**. Le 7 décembre 1941, le Japon bombarde la base américaine de **Pearl Harbor** : les États-Unis entrent en guerre."
+            },
+            {
+              "text": "**1942-1943, le tournant.** Les Alliés gagnent à **Midway**, dans le Pacifique, à **El-Alamein**, en Égypte, et surtout à **Stalingrad**, en URSS, en février 1943."
+            },
+            {
+              "text": "**1943-1945.** Les Soviétiques avancent à l’est. Le **6 juin 1944**, les Alliés débarquent en **Normandie**. L’Allemagne capitule le **8 mai 1945**. Après deux bombes atomiques, le Japon signe sa capitulation le **2 septembre 1945**."
+            }
+          ]
+        },
+        {
+          "id": "carte-guerre",
+          "type": "map",
+          "base": "europe-oural",
+          "alt": "Carte de l’Europe de 1942 à 1945. Une grande zone va de l’Atlantique à l’ouest de l’URSS : c’est l’Europe dominée par l’Axe à la fin de 1942. Une flèche part de Stalingrad vers Berlin, à l’ouest. Une autre part de Normandie et s’arrête sur l’Elbe, à l’ouest de Berlin. La Norvège est aussi occupée. Une troisième remonte l’Italie.",
+          "caption": "La défaite de l’Allemagne, 1942-1945 (tracé simplifié ; la Suisse, neutre, n’est pas dominée par l’Axe)",
+          "places": [
+            {
+              "name": "Stalingrad",
+              "at": [44.5, 48.7],
+              "side": "right"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.5],
+              "side": "above"
+            },
+            {
+              "name": "Normandie",
+              "at": [-0.5, 49.3],
+              "side": "below"
+            },
+            {
+              "name": "Leningrad",
+              "at": [30.3, 59.9],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Europe dominée par l’Axe (fin 1942)",
+              "tone": 2,
+              "ring": [
+                [-4.5, 48.4],
+                [1.6, 50.9],
+                [5, 53],
+                [8, 57],
+                [10.5, 57.6],
+                [11.5, 54.5],
+                [18.5, 54.8],
+                [21, 57.5],
+                [28, 59.5],
+                [31, 59],
+                [37, 55],
+                [38, 51],
+                [43.5, 48.5],
+                [41, 44.5],
+                [36, 45.5],
+                [30.5, 46.3],
+                [28, 43],
+                [26, 40.8],
+                [23, 37],
+                [20, 40],
+                [16, 38.3],
+                [12.5, 42],
+                [9, 44.3],
+                [3.5, 43.3],
+                [-1.6, 43.4],
+                [-1.2, 46]
+              ]
+            },
+            {
+              "name": "Norvège occupée",
+              "tone": 2,
+              "ring": [
+                [5, 58.8],
+                [5, 62],
+                [11, 64.8],
+                [13, 66.5],
+                [15, 66.5],
+                [12.5, 63],
+                [12, 60],
+                [11, 59],
+                [7, 58]
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "name": "Avance soviétique",
+              "tone": 1,
+              "path": [
+                [43.5, 49],
+                [33, 51.3],
+                [22, 52.3],
+                [14.5, 52.6]
+              ]
+            },
+            {
+              "name": "Avance des Alliés de l’ouest",
+              "tone": 1,
+              "path": [
+                [-0.2, 49.2],
+                [3, 49.6],
+                [7, 50.8],
+                [11.4, 51.8]
+              ]
+            },
+            {
+              "name": "Avance en Italie",
+              "tone": 1,
+              "path": [
+                [14.8, 37.6],
+                [16, 39.5],
+                [12.8, 42],
+                [11.3, 44]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-ou-viennent-armees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, d’où viennent les armées qui avancent vers l’Allemagne en 1944-1945 ?",
+          "competencies": ["c4.his.guerre39.raconter-phases-guerre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ouest",
+              "text": "De l’est et de l’ouest",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-ouest",
+              "text": "Seulement de l’ouest",
+              "correct": false
+            },
+            {
+              "id": "choix-seulement-nord",
+              "text": "Seulement du nord",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Allemagne est prise en tenaille. Ce sont les Soviétiques qui prennent Berlin, en mai 1945."
+        },
+        {
+          "id": "image-debarquement",
+          "type": "image",
+          "asset": "images/la-seconde-guerre-mondiale/debarquement.webp",
+          "alt": "Photographie en noir et blanc prise depuis un bateau dont la porte avant est baissée. Des soldats casqués et chargés avancent dans l’eau vers une plage. Le ciel est sombre.",
+          "caption": "6 juin 1944 : des soldats américains débarquent à Omaha Beach, en Normandie.",
+          "credit": "Photographie : Robert F. Sargent, garde-côtes des États-Unis. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 1030
+        },
+        {
+          "id": "ex-quels-evenements-se-passent-1941",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels évènements se passent en 1941 ?",
+          "competencies": ["c4.his.guerre39.raconter-phases-guerre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-france-battue",
+              "text": "La France est battue.",
+              "correct": false
+            },
+            {
+              "id": "choix-japon-attaque-pearl-harbor",
+              "text": "Le Japon attaque Pearl Harbor.",
+              "correct": true
+            },
+            {
+              "id": "choix-allies-debarquent-normandie",
+              "text": "Les Alliés débarquent en Normandie.",
+              "correct": false
+            },
+            {
+              "id": "choix-allemagne-attaque-urss",
+              "text": "L’Allemagne attaque l’URSS.",
+              "correct": true
+            }
+          ],
+          "explanation": "À la fin de 1941, la guerre est vraiment mondiale."
+        },
+        {
+          "id": "ex-bataille-gagnee-par-sovietiques-fevrier",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quelle bataille, gagnée par les Soviétiques en février 1943, marque le tournant à l’est ?",
+          "competencies": ["c4.his.guerre39.raconter-phases-guerre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Stalingrad", "la bataille de Stalingrad", "bataille de Stalingrad"],
+          "caseSensitive": false,
+          "explanation": "Après plusieurs mois de combats dans la ville et autour, une armée allemande entière est détruite ou capturée."
+        }
+      ]
+    },
+    {
+      "id": "guerre-aneantissement",
+      "title": "Une guerre d’anéantissement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-guerre-aneantissement",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Guerre d’anéantissement",
+          "text": "Une **guerre d’anéantissement** ne cherche pas seulement la victoire. Elle veut **détruire** l’adversaire, sa population et sa culture."
+        },
+        {
+          "id": "texte-hitler-mene-guerre",
+          "type": "prose",
+          "text": "Hitler mène une guerre **raciste**. Il veut que les Allemands s’installent à l’est. Pour lui, les **Slaves**, comme les Polonais et les Russes, sont des « sous-hommes » à chasser ou à faire travailler de force, et les Juifs doivent disparaitre."
+        },
+        {
+          "id": "tableau-civils-pris-pour",
+          "type": "table",
+          "headers": ["Exemple", "Ce qui se passe"],
+          "rows": [
+            [
+              "**Les prisonniers soviétiques**",
+              "Environ 3 millions meurent dans les camps allemands : on les laisse mourir de faim et de froid, ou on les fusille"
+            ],
+            [
+              "**Le siège de Leningrad** (1941-1944)",
+              "La ville est encerclée presque 900 jours. Au moins 800 000 civils environ meurent, surtout de faim"
+            ],
+            [
+              "**Les bombardements**",
+              "Les deux camps bombardent des villes : Londres, Varsovie, Hambourg, Tokyo…"
+            ],
+            [
+              "**Les massacres de l’armée japonaise**",
+              "À Nankin, en Chine, à partir de décembre 1937, des civils et des prisonniers sont massacrés : de plusieurs dizaines de milliers à 300 000 morts selon les estimations"
+            ],
+            [
+              "**Les génocides**",
+              "Près de six millions de Juifs et des centaines de milliers de Tsiganes sont assassinés"
+            ]
+          ],
+          "caption": "Des civils pris pour cible"
+        },
+        {
+          "id": "texte-toutes-forces-servent",
+          "type": "prose",
+          "text": "Toutes les forces servent à détruire. Aux États-Unis, les usines sortent des milliers d’avions. Des savants mettent au point la **bombe atomique**. Dans l’Europe occupée, les nazis prennent la nourriture et forcent des millions de personnes à travailler en Allemagne."
+        },
+        {
+          "id": "image-hiroshima",
+          "type": "image",
+          "asset": "images/la-seconde-guerre-mondiale/hiroshima.webp",
+          "alt": "Photographie en noir et blanc prise d’un toit. À perte de vue, une ville rasée : des débris, quelques murs, des troncs d’arbres brulés. Au loin, des collines.",
+          "caption": "Hiroshima après la bombe atomique du 6 aout 1945.",
+          "credit": "Gouvernement des États-Unis. Wikimedia Commons, domaine public",
+          "width": 1100,
+          "height": 1100
+        },
+        {
+          "id": "texte-6-9-aout",
+          "type": "prose",
+          "text": "Les 6 et 9 aout 1945, les États-Unis lancent une bombe atomique sur **Hiroshima**, puis sur **Nagasaki**. À la fin de l’année, **entre 110 000 et 210 000** personnes sont mortes. Le président Truman dit vouloir finir la guerre vite. Ce choix est toujours **débattu** : le Japon était presque vaincu, mais ses chefs refusaient encore de capituler."
+        },
+        {
+          "id": "ex-distingue-guerre-aneantissement-autre-guerre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui distingue une guerre d’anéantissement d’une autre guerre ?",
+          "competencies": ["c4.his.guerre39.expliquer-guerre-aneantissement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-se-deroule-seulement",
+              "text": "Elle se déroule seulement en mer.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-vise-detruire-populations",
+              "text": "Elle vise à détruire des populations entières.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-dure-moins-an",
+              "text": "Elle dure moins d’un an.",
+              "correct": false
+            }
+          ],
+          "explanation": "La guerre d’Hitler à l’est en est un exemple : il veut vider des régions de leurs habitants."
+        },
+        {
+          "id": "ex-pourquoi-tant-civils-meurent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi tant de civils meurent-ils à Leningrad ?",
+          "competencies": ["c4.his.guerre39.expliquer-guerre-aneantissement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-encerclee-n-presque",
+              "text": "La ville encerclée n’a presque plus de nourriture.",
+              "correct": true
+            },
+            {
+              "id": "choix-bombe-atomique-tombe-sur",
+              "text": "Une bombe atomique tombe sur la ville.",
+              "correct": false
+            },
+            {
+              "id": "choix-epidemie-arrive-par-bateau",
+              "text": "Une épidémie arrive par bateau.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’armée allemande a choisi d’affamer la ville au lieu de la prendre d’assaut."
+        },
+        {
+          "id": "ex-montre-photographie-hiroshima",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la photographie d’Hiroshima ?",
+          "competencies": ["c4.his.guerre39.expliquer-guerre-aneantissement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-hiroshima"
+          },
+          "choices": [
+            {
+              "id": "choix-seules-usines-ont-ete",
+              "text": "Seules des usines ont été touchées.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-ete-evacuee-puis",
+              "text": "La ville a été évacuée puis démolie.",
+              "correct": false
+            },
+            {
+              "id": "choix-seule-bombe-peut-detruire",
+              "text": "Une seule bombe peut détruire une ville entière.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est une arme nouvelle. Elle pèsera sur toute la deuxième moitié du siècle."
+        }
+      ]
+    },
+    {
+      "id": "monde-1945",
+      "title": "Le monde en 1945",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "graphique-morts-guerre-dans",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Morts de la guerre dans quatre pays, civils et soldats, ordre de grandeur",
+          "yLabel": "Morts (en millions)",
+          "series": [
+            {
+              "label": "Morts (en millions)",
+              "data": [
+                {
+                  "label": "URSS",
+                  "value": 27
+                },
+                {
+                  "label": "Chine",
+                  "value": 15
+                },
+                {
+                  "label": "Pologne",
+                  "value": 6
+                },
+                {
+                  "label": "France",
+                  "value": 0.6
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. URSS : environ 27 millions de morts. Chine : environ 15 millions, peut-être plus. Pologne : environ 6 millions. France : environ 0,6 million.",
+          "caption": "Estimations. Pour la Chine, les chiffres vont de 15 à 20 millions."
+        },
+        {
+          "id": "ex-lis-graphique-pays-compte-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lis le graphique : quel pays compte le plus de morts ?",
+          "competencies": ["c4.his.guerre39.dresser-bilan-1945"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-urss",
+              "text": "L’URSS",
+              "correct": true
+            },
+            {
+              "id": "choix-pologne",
+              "text": "La Pologne",
+              "correct": false
+            }
+          ],
+          "explanation": "Environ 27 millions. Mais la Pologne, bien moins peuplée, perd presque un habitant sur cinq."
+        },
+        {
+          "id": "liste-vies-moins-cinquante",
+          "type": "list",
+          "items": [
+            "**Les vies.** Au moins cinquante millions de morts, et sans doute plus de soixante. Plus de la moitié sont des civils.",
+            "**Les villes.** Varsovie, Dresde, Le Havre ou Caen sont en ruine.",
+            "**Les déplacés.** Des dizaines de millions de personnes sont chassées ou ne peuvent pas rentrer chez elles.",
+            "**Les consciences.** La découverte des camps bouleverse le monde."
+          ]
+        },
+        {
+          "id": "texte-pour-juger-chefs",
+          "type": "prose",
+          "text": "Pour juger les chefs nazis, un tribunal international siège à **Nuremberg** en 1945-1946. Il utilise une notion nouvelle : le **crime contre l’humanité**. Pour éviter une autre guerre, cinquante États signent en juin 1945 la charte de l’**ONU**, l’Organisation des Nations unies."
+        },
+        {
+          "id": "def-crime-contre-humanite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Crime contre l’humanité",
+          "text": "Un **crime contre l’humanité** est une attaque organisée contre une population civile : assassinats, déportation, esclavage, persécutions. En France, on peut le juger toute la vie des coupables, même très longtemps après."
+        },
+        {
+          "id": "ex-pourquoi-cree-t-on-onu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi crée-t-on l’ONU ?",
+          "competencies": ["c4.his.guerre39.dresser-bilan-1945"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-diriger-allemagne",
+              "text": "Pour diriger l’Allemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-remplacer-union-europeenne",
+              "text": "Pour remplacer l’Union européenne",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-maintenir-paix-entre",
+              "text": "Pour maintenir la paix entre les États",
+              "correct": true
+            }
+          ],
+          "explanation": "La SDN, créée après 1918, n’avait pas empêché la guerre."
+        },
+        {
+          "id": "ex-notion-nouvelle-utilise-tribunal-nuremberg",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle notion nouvelle utilise le tribunal de Nuremberg ?",
+          "competencies": ["c4.his.guerre39.dresser-bilan-1945"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-crime-contre-humanite",
+              "text": "Le crime contre l’humanité",
+              "correct": true
+            },
+            {
+              "id": "choix-crime-trahison",
+              "text": "Le crime de trahison",
+              "correct": false
+            },
+            {
+              "id": "choix-vol",
+              "text": "Le vol",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle permet de juger des crimes commis contre des civils, même par un gouvernement."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.guerre39.raconter-phases-guerre"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les Alliés débarquent en {} le 6 juin {}. L’Allemagne capitule le 8 mai {}.",
+          "bank": ["1940", "1944", "1945", "Normandie", "Pologne"],
+          "expected": ["Normandie", "1944", "1945"],
+          "explanation": "Onze mois séparent le Débarquement de la victoire en Europe."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": ["c4.his.guerre39.raconter-phases-guerre"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-stalingrad-pologne-debarquement-defaite",
+              "text": "Stalingrad, Pologne, Débarquement, défaite de la France, Hiroshima",
+              "correct": false
+            },
+            {
+              "id": "choix-pologne-defaite-france-stalingrad",
+              "text": "Pologne, défaite de la France, Stalingrad, Débarquement, Hiroshima",
+              "correct": true
+            },
+            {
+              "id": "choix-defaite-france-pologne-hiroshima",
+              "text": "Défaite de la France, Pologne, Hiroshima, Stalingrad, Débarquement",
+              "correct": false
+            }
+          ],
+          "explanation": "1939, 1940, 1943, juin 1944, aout 1945."
+        },
+        {
+          "id": "ex-eleve-ecrit-guerre-finit-partout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « La guerre finit partout le 8 mai 1945. » Que lui réponds-tu ?",
+          "competencies": [
+            "c4.his.guerre39.raconter-phases-guerre",
+            "c4.his.guerre39.dresser-bilan-1945"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-continue-asie-jusqu",
+              "text": "Elle continue en Asie jusqu’en aout-septembre 1945.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-exact",
+              "text": "C’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-finit-juin-1944",
+              "text": "Elle finit en juin 1944.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le 8 mai 1945 est la fin de la guerre en Europe. Le Japon signe le 2 septembre."
+        },
+        {
+          "id": "ex-montre-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en sept ou huit phrases que la Seconde Guerre mondiale est une guerre d’anéantissement.",
+          "competencies": [
+            "c4.his.guerre39.raconter-phases-guerre",
+            "c4.his.guerre39.expliquer-guerre-aneantissement",
+            "c4.his.guerre39.dresser-bilan-1945"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Situe la guerre et les deux camps.",
+            "Explique l’idéologie des nazis.",
+            "Donne trois exemples de violences contre les civils.",
+            "Termine par le bilan."
+          ],
+          "checklist": [
+            "J’ai défini « guerre d’anéantissement ».",
+            "J’ai donné des lieux et des dates.",
+            "J’ai donné un chiffre du bilan."
+          ],
+          "solution": "De 1939 à 1945, l’Axe et les Alliés se combattent dans le monde entier. Cette guerre est une guerre d’anéantissement : elle vise à détruire des populations. Hitler veut conquérir l’est de l’Europe, asservir les Slaves et assassiner tous les Juifs. De 1941 à 1944, l’armée allemande affame Leningrad, où des centaines de milliers de civils meurent. Environ trois millions de prisonniers soviétiques meurent dans les camps allemands. Près de six millions de Juifs sont assassinés. En aout 1945, deux bombes atomiques détruisent Hiroshima et Nagasaki. Au total, la guerre tue plus de cinquante millions de personnes, en majorité des civils."
+        }
+      ]
+    }
+  ]
+}

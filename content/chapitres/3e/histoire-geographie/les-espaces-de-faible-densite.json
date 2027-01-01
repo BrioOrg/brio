@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "id": "les-espaces-de-faible-densite",
+  "title": "Les espaces de faible densité et leurs atouts",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "localiser les espaces de faible densité en France",
+            "expliquer pourquoi ils ne se ressemblent pas",
+            "identifier leurs atouts et leurs difficultés"
+          ]
+        },
+        {
+          "id": "texte-on-dit-parfois",
+          "type": "prose",
+          "text": "On les dit parfois « vides » ou « oubliés ». Pourtant, des gens y vivent, y travaillent et s’y installent. Que se passe-t-il vraiment dans les campagnes et les montagnes les moins peuplées ?"
+        },
+        {
+          "id": "ex-comment-calcule-t-on-densite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment calcule-t-on une densité de population ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-ajoute-habitants-surface",
+              "text": "On ajoute les habitants et la surface.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-divise-nombre-habitants",
+              "text": "On divise le nombre d’habitants par la surface.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-compte-seulement-maisons",
+              "text": "On compte seulement les maisons.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle se donne en habitants par kilomètre carré."
+        },
+        {
+          "id": "ex-commune-40-km-compte-800",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une commune de 40 km² compte 800 habitants (exemple inventé). Quelle est sa densité, en habitants par km² ?",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 20,
+          "tolerance": 0,
+          "explanation": "800 ÷ 40 = 20. La moyenne en France métropolitaine est d’environ 120 habitants par km²."
+        }
+      ]
+    },
+    {
+      "id": "ou-population-elle-rare",
+      "title": "Où la population est-elle rare ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-espace-faible-densite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Espace de faible densité",
+          "text": "Un **espace de faible densité** compte peu d’habitants par km² : ici, moins de **30** environ. Il comprend des campagnes, des forêts et la plupart des hautes montagnes."
+        },
+        {
+          "id": "carte-densites",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte des principales zones de faible densité en France. Une longue bande va des Ardennes, au nord-est, aux Landes, au sud-ouest, en passant par le Massif central. D’autres zones se trouvent dans les Alpes du Sud et les Pyrénées. Mende, en Lozère, est au sud du Massif central.",
+          "caption": "De grandes zones de faible densité (formes simplifiées)",
+          "places": [
+            {
+              "name": "Mende",
+              "at": [3.5, 44.52],
+              "side": "right"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Lyon",
+              "at": [4.85, 45.76],
+              "side": "right"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.57, 44.84],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Du nord-est au Massif central",
+              "tone": 3,
+              "ring": [
+                [4.3, 49.6],
+                [5.5, 49],
+                [5.6, 47.9],
+                [4.7, 46.9],
+                [3.9, 46],
+                [4.3, 44.4],
+                [3.2, 43.8],
+                [2.1, 44.2],
+                [1.3, 45],
+                [1.7, 46],
+                [2.6, 47],
+                [3.7, 48]
+              ]
+            },
+            {
+              "name": "Landes et Gascogne",
+              "tone": 3,
+              "ring": [
+                [-0.9, 44.3],
+                [0, 44.3],
+                [0.8, 43.9],
+                [0.6, 43.3],
+                [0, 43.6],
+                [-0.9, 43.9]
+              ]
+            },
+            {
+              "name": "Alpes du Sud",
+              "tone": 3,
+              "ring": [
+                [5.7, 44.9],
+                [6.7, 44.9],
+                [6.9, 44.1],
+                [6.2, 43.8],
+                [5.6, 44.3]
+              ]
+            },
+            {
+              "name": "Pyrénées",
+              "tone": 3,
+              "ring": [
+                [-0.9, 43],
+                [1, 43],
+                [2.3, 42.75],
+                [1.8, 42.5],
+                [0.6, 42.7],
+                [-0.7, 42.85]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-dans-massif-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, dans quel massif se trouve la plus grande zone de faible densité ?",
+          "competencies": ["c4.gph.faibledensite.localiser-faibles-densites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-massif-central",
+              "text": "Le Massif central",
+              "correct": true
+            },
+            {
+              "id": "choix-vosges",
+              "text": "Les Vosges",
+              "correct": false
+            },
+            {
+              "id": "choix-jura",
+              "text": "Le Jura",
+              "correct": false
+            }
+          ],
+          "explanation": "Mende, la préfecture de la Lozère, se trouve dans le sud de ce massif."
+        },
+        {
+          "id": "texte-on-longtemps-parle",
+          "type": "prose",
+          "text": "On a longtemps parlé d’une « **diagonale du vide** », des Ardennes aux Landes. Beaucoup de géographes évitent ce mot : ces régions ne sont **pas vides**. La **Lozère**, avec environ **15 habitants par km²**, est le département métropolitain le moins dense."
+        },
+        {
+          "id": "liste-raisons-naturelles-relief",
+          "type": "list",
+          "items": [
+            "**Des raisons naturelles.** Le relief, le froid ou les sols pauvres rendent l’agriculture et les transports difficiles.",
+            "**Des raisons historiques.** Aux XIXe et XXe siècles, des millions de personnes ont quitté la campagne pour travailler en ville : c’est l’**exode rural**.",
+            "**L’éloignement.** Il faut parfois plus d’une heure pour rejoindre une grande ville."
+          ]
+        },
+        {
+          "id": "ex-pourquoi-expression-diagonale-vide-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’expression « diagonale du vide » est-elle critiquée ?",
+          "competencies": ["c4.gph.faibledensite.localiser-faibles-densites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cette-zone-realite-tres",
+              "text": "Cette zone est en réalité très peuplée.",
+              "correct": false
+            },
+            {
+              "id": "choix-cette-zone-n-pas",
+              "text": "Cette zone n’est pas en France.",
+              "correct": false
+            },
+            {
+              "id": "choix-gens-y-vivent-y",
+              "text": "Des gens y vivent et y ont des projets.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les mots donnent une image. Un territoire que l’on dit vide attire moins."
+        },
+        {
+          "id": "ex-exode-rural",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que l’exode rural ?",
+          "competencies": ["c4.gph.faibledensite.localiser-faibles-densites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-arrivee-citadins-campagne",
+              "text": "L’arrivée de citadins à la campagne",
+              "correct": false
+            },
+            {
+              "id": "choix-voyage-vacances",
+              "text": "Un voyage de vacances",
+              "correct": false
+            },
+            {
+              "id": "choix-depart-massif-habitants-campagnes",
+              "text": "Le départ massif des habitants des campagnes vers les villes",
+              "correct": true
+            }
+          ],
+          "explanation": "Il ralentit beaucoup après les années 1970."
+        }
+      ]
+    },
+    {
+      "id": "campagnes-tres-differentes",
+      "title": "Des campagnes très différentes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "tableau-quatre-visages-faible",
+          "type": "table",
+          "headers": ["Type d’espace", "Ce qui s’y passe", "Exemple"],
+          "rows": [
+            [
+              "**Campagnes agricoles**",
+              "De grandes fermes, peu d’emplois, une population qui vieillit",
+              "Plaines de Champagne"
+            ],
+            [
+              "**Montagnes touristiques**",
+              "Peu d’habitants hors saison, beaucoup de monde en hiver ou en été",
+              "Hautes vallées des Alpes"
+            ],
+            [
+              "**Campagnes attirantes**",
+              "De nouveaux habitants arrivent : retraités, familles, télétravailleurs",
+              "Drôme, Lot"
+            ],
+            [
+              "**Campagnes fragiles**",
+              "Des écoles et des commerces ferment",
+              "Une partie du Massif central et des Ardennes"
+            ]
+          ],
+          "caption": "Quatre visages de la faible densité"
+        },
+        {
+          "id": "image-plagne",
+          "type": "image",
+          "asset": "images/les-espaces-de-faible-densite/plagne.webp",
+          "alt": "Photographie en couleurs. De grandes pentes couvertes de neige, avec quelques sapins, des pistes et des pylônes de remontées mécaniques. Au fond, des sommets sous un ciel bleu.",
+          "caption": "Le domaine skiable de La Plagne, en Savoie, en 2018.",
+          "credit": "Photographie : DimiTalen. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 851
+        },
+        {
+          "id": "texte-station-comme-plagne",
+          "type": "prose",
+          "text": "Une station comme **La Plagne** compte peu d’habitants à l’année, mais des dizaines de milliers de touristes en février. La densité moyenne ne dit donc pas tout : il faut aussi regarder les **saisons**."
+        },
+        {
+          "id": "image-nasbinals",
+          "type": "image",
+          "asset": "images/les-espaces-de-faible-densite/nasbinals.webp",
+          "alt": "Photographie en couleurs. Une grande prairie fleurie occupe le premier plan. Au loin, quelques bâtiments de ferme, puis des collines couvertes de bois, sous un ciel bleu pâle.",
+          "caption": "Paysage près de Nasbinals, sur le plateau de l’Aubrac, en Lozère, en 2023.",
+          "credit": "Photographie : Rémih. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-depuis-trentaine-annees",
+          "type": "prose",
+          "text": "Depuis une trentaine d’années, beaucoup de campagnes gagnent à nouveau des habitants. Ce ne sont pas toutes les mêmes : celles qui sont près d’une ville, de la mer ou sous un climat agréable attirent le plus."
+        },
+        {
+          "id": "ex-pourquoi-densite-moyenne-ne-suffit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la densité moyenne ne suffit-elle pas pour décrire une station de ski ?",
+          "competencies": ["c4.gph.faibledensite.expliquer-diversite-dynamiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-change-beaucoup-selon",
+              "text": "La population change beaucoup selon la saison.",
+              "correct": true
+            },
+            {
+              "id": "choix-personne-n-y-va",
+              "text": "Personne n’y va jamais.",
+              "correct": false
+            },
+            {
+              "id": "choix-surface-change-hiver",
+              "text": "La surface change en hiver.",
+              "correct": false
+            }
+          ],
+          "explanation": "En février, une station peut devenir aussi peuplée qu’une ville."
+        },
+        {
+          "id": "ex-quels-espaces-faible-densite-attirent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels espaces de faible densité attirent le plus de nouveaux habitants ?",
+          "competencies": ["c4.gph.faibledensite.expliquer-diversite-dynamiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-ceux-n-ont-ni",
+              "text": "Ceux qui n’ont ni route ni commerce",
+              "correct": false
+            },
+            {
+              "id": "choix-ceux-sont-proches-ville",
+              "text": "Ceux qui sont proches d’une ville",
+              "correct": true
+            },
+            {
+              "id": "choix-ceux-ou-ecoles-ferment",
+              "text": "Ceux où les écoles ferment",
+              "correct": false
+            },
+            {
+              "id": "choix-ceux-ont-climat-agreable",
+              "text": "Ceux qui ont un climat agréable",
+              "correct": true
+            }
+          ],
+          "explanation": "Le télétravail a renforcé ce choix, pour ceux dont le métier le permet."
+        },
+        {
+          "id": "ex-difficulte-rencontre-campagne-dont-population",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle difficulté rencontre une campagne dont la population vieillit ?",
+          "competencies": ["c4.gph.faibledensite.expliquer-diversite-dynamiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-trop-eleves",
+              "text": "Il y a trop d’élèves.",
+              "correct": false
+            },
+            {
+              "id": "choix-ecole-commerces-risquent-fermer",
+              "text": "L’école et les commerces risquent de fermer.",
+              "correct": true
+            },
+            {
+              "id": "choix-logements-manquent-pour-etudiants",
+              "text": "Les logements manquent pour les étudiants.",
+              "correct": false
+            }
+          ],
+          "explanation": "Moins de clients, moins de services, donc encore moins d’habitants : c’est un cercle difficile à casser."
+        }
+      ]
+    },
+    {
+      "id": "atouts-faire-valoir",
+      "title": "Des atouts à faire valoir",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "liste-agriculture-qualite-fromage",
+          "type": "list",
+          "items": [
+            "**L’agriculture de qualité.** Le fromage de Laguiole ou l’agneau de Lozère se vendent grâce à leur nom et à leur gout.",
+            "**Le tourisme vert.** Randonnée, parcs naturels, gites. Le parc national des **Cévennes** protège des paysages habités.",
+            "**L’énergie.** Barrages, éoliennes, panneaux solaires, bois.",
+            "**L’espace et le calme.** Des artisans, des artistes et des télétravailleurs s’y installent."
+          ]
+        },
+        {
+          "id": "def-desert-medical",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Désert médical",
+          "text": "Un **désert médical** est un territoire où il est difficile de trouver un médecin. Il en existe à la campagne, mais aussi dans des villes moyennes et des banlieues."
+        },
+        {
+          "id": "tableau-habitants-elus-cherchent",
+          "type": "table",
+          "headers": ["Difficulté", "Réponse possible"],
+          "rows": [
+            [
+              "Plus de médecin",
+              "Une **maison de santé**, où plusieurs soignants travaillent ensemble"
+            ],
+            ["Plus d’épicerie", "Un commerce aidé par la mairie ou un camion-magasin"],
+            [
+              "Internet trop lent",
+              "La pose de la **fibre optique** avec l’aide de l’État et de la région"
+            ],
+            ["Pas de bus", "Du covoiturage, du transport à la demande"]
+          ],
+          "caption": "Des habitants et des élus qui cherchent des solutions"
+        },
+        {
+          "id": "piege-proteger-ou-developper",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Protéger ou développer ?",
+          "text": "Une piste de ski, une éolienne ou une mine créent des revenus, mais changent le paysage et la nature. Les habitants ne sont pas toujours d’accord entre eux."
+        },
+        {
+          "id": "ex-quels-atouts-espaces-faible-densite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels atouts les espaces de faible densité possèdent-ils ?",
+          "competencies": ["c4.gph.faibledensite.identifier-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-nombreux-sieges-grandes-entreprises",
+              "text": "De nombreux sièges de grandes entreprises",
+              "correct": false
+            },
+            {
+              "id": "choix-place-pour-produire-energie",
+              "text": "De la place pour produire de l’énergie",
+              "correct": true
+            },
+            {
+              "id": "choix-lignes-metro",
+              "text": "Des lignes de métro",
+              "correct": false
+            },
+            {
+              "id": "choix-paysages-attirent-touristes",
+              "text": "Des paysages qui attirent des touristes",
+              "correct": true
+            }
+          ],
+          "explanation": "Ces atouts ne profitent pas toujours aux habitants : il faut des projets locaux."
+        },
+        {
+          "id": "ex-quoi-sert-maison-sante",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert une maison de santé ?",
+          "competencies": ["c4.gph.faibledensite.identifier-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-loger-touristes",
+              "text": "À loger des touristes",
+              "correct": false
+            },
+            {
+              "id": "choix-vendre-produits-ferme",
+              "text": "À vendre des produits de la ferme",
+              "correct": false
+            },
+            {
+              "id": "choix-reunir-plusieurs-soignants-meme",
+              "text": "À réunir plusieurs soignants au même endroit",
+              "correct": true
+            }
+          ],
+          "explanation": "Un jeune médecin s’installe plus volontiers s’il n’est pas seul."
+        },
+        {
+          "id": "ex-pourquoi-fibre-optique-elle-importante",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la fibre optique est-elle importante pour ces territoires ?",
+          "competencies": ["c4.gph.faibledensite.identifier-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-remplace-routes-pour",
+              "text": "Elle remplace les routes pour les camions.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-permet-travailler-etudier",
+              "text": "Elle permet de travailler, d’étudier et de vendre à distance.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-fait-baisser-nombre",
+              "text": "Elle fait baisser le nombre d’habitants.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans une bonne connexion, le télétravail et les démarches en ligne sont difficiles."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 14,
+      "blocks": [
+        {
+          "id": "ex-departement-metropolitain-moins-dense",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le département métropolitain le moins dense ?",
+          "competencies": ["c4.gph.faibledensite.localiser-faibles-densites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-lozere",
+              "text": "La Lozère",
+              "correct": true
+            },
+            {
+              "id": "choix-nord",
+              "text": "Le Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-rhone",
+              "text": "Le Rhône",
+              "correct": false
+            }
+          ],
+          "explanation": "Environ 15 habitants par km². Le Nord en compte plus de 400."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.faibledensite.localiser-faibles-densites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Dans les espaces de faible densité, on compte moins de {} habitants par km² environ. Ils vont des Ardennes aux {}, en passant par le Massif {}.",
+          "bank": ["30", "300", "central", "Flandres", "Landes"],
+          "expected": ["30", "Landes", "central"],
+          "explanation": "Il y en a aussi dans les Alpes du Sud, les Pyrénées et en Corse."
+        },
+        {
+          "id": "ex-associe-pistes-hotels-sont-pleins",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Associe : « Les pistes et les hôtels sont pleins en février, presque vides en novembre. »",
+          "competencies": ["c4.gph.faibledensite.expliquer-diversite-dynamiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-campagne-agricole",
+              "text": "Une campagne agricole",
+              "correct": false
+            },
+            {
+              "id": "choix-montagne-touristique",
+              "text": "Une montagne touristique",
+              "correct": true
+            },
+            {
+              "id": "choix-metropole",
+              "text": "Une métropole",
+              "correct": false
+            }
+          ],
+          "explanation": "L’activité y est saisonnière."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-territoire",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on un territoire où il est difficile de trouver un médecin ?",
+          "competencies": ["c4.gph.faibledensite.identifier-atouts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["désert médical", "un désert médical", "desert medical"],
+          "caseSensitive": false,
+          "explanation": "Des villes moyennes et des banlieues sont aussi touchées."
+        },
+        {
+          "id": "ex-commune-300-habitants-veut-garder",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une commune de 300 habitants veut garder son école (exemple inventé). Quelle idée peut l’aider ?",
+          "competencies": ["c4.gph.faibledensite.identifier-atouts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-proposer-logements-pour-attirer",
+              "text": "Proposer des logements pour attirer des familles",
+              "correct": true
+            },
+            {
+              "id": "choix-fermer-route",
+              "text": "Fermer la route",
+              "correct": false
+            },
+            {
+              "id": "choix-supprimer-connexion-internet",
+              "text": "Supprimer la connexion internet",
+              "correct": false
+            }
+          ],
+          "explanation": "Une école a besoin d’élèves, donc de logements et d’emplois proches."
+        },
+        {
+          "id": "ex-presente-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente en six ou sept phrases un espace de faible densité : ses difficultés et ses atouts.",
+          "competencies": [
+            "c4.gph.faibledensite.localiser-faibles-densites",
+            "c4.gph.faibledensite.expliquer-diversite-dynamiques",
+            "c4.gph.faibledensite.identifier-atouts"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Nomme-le et situe-le.",
+            "Donne une raison de la faible densité.",
+            "Cite deux difficultés.",
+            "Cite deux atouts ou projets."
+          ],
+          "checklist": [
+            "J’ai donné un chiffre ou un ordre de grandeur.",
+            "J’ai évité de dire que c’est « vide ».",
+            "J’ai donné un exemple précis."
+          ],
+          "solution": "La Lozère est un département du sud du Massif central. Elle compte environ 15 habitants par km², car le relief est difficile et beaucoup d’habitants sont partis pendant l’exode rural. Les villes sont loin, et il est parfois dur de trouver un médecin. Certaines écoles manquent d’élèves. Mais ce territoire a des atouts. Les touristes viennent marcher dans les Cévennes et sur l’Aubrac. Les éleveurs vendent des produits de qualité, et la fibre permet à des personnes de travailler à distance."
+        }
+      ]
+    }
+  ]
+}

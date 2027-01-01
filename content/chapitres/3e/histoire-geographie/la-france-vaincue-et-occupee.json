@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 1,
+  "id": "la-france-vaincue-et-occupee",
+  "title": "La France vaincue et occupée",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 39,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire la France vaincue et occupée",
+            "expliquer le régime de Vichy et la collaboration",
+            "décrire la Résistance et la France libre"
+          ]
+        },
+        {
+          "id": "texte-mai-juin-1940",
+          "type": "prose",
+          "text": "En **mai et juin 1940**, la France s’effondre en six semaines. Huit millions de personnes fuient sur les routes : c’est l’**exode**. Faut-il arrêter le combat ? Deux hommes répondent le contraire l’un de l’autre : le maréchal **Pétain** et le général **de Gaulle**."
+        },
+        {
+          "id": "ex-armistice",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un armistice ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-accord-arrete-combats",
+              "text": "Un accord qui arrête les combats",
+              "correct": true
+            },
+            {
+              "id": "choix-traite-paix-definitif",
+              "text": "Un traité de paix définitif",
+              "correct": false
+            },
+            {
+              "id": "choix-nouvelle-alliance",
+              "text": "Une nouvelle alliance",
+              "correct": false
+            }
+          ],
+          "explanation": "Celui de 1940 est signé le 22 juin, dans le même wagon que celui de 1918."
+        },
+        {
+          "id": "ex-regime-politique-france-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime politique la France a-t-elle au début de 1940 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire",
+              "text": "L’Empire",
+              "correct": false
+            },
+            {
+              "id": "choix-dictature",
+              "text": "Une dictature",
+              "correct": false
+            },
+            {
+              "id": "choix-troisieme-republique",
+              "text": "La Troisième République",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle disparait en juillet 1940."
+        }
+      ]
+    },
+    {
+      "id": "pays-vaincu-occupe",
+      "title": "Un pays vaincu et occupé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-zones",
+          "type": "map",
+          "base": "france",
+          "alt": "Carte de la France de 1940 à 1942. Zone 1 : la zone occupée, au nord et le long de l’Atlantique. Zone 2 : la zone non occupée, au sud, avec la ville de Vichy. Zone 3 : l’Alsace et la Moselle, annexées par l’Allemagne. Paris est dans la zone occupée, Lyon dans la zone non occupée.",
+          "caption": "La France coupée en morceaux, 1940-1942 (zones simplifiées)",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Vichy",
+              "at": [3.42, 46.12],
+              "side": "below"
+            },
+            {
+              "name": "Lyon",
+              "at": [4.85, 45.76],
+              "side": "right"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.57, 44.84],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Zone occupée",
+              "tone": 2,
+              "ring": [
+                [-4.5, 48.4],
+                [-1.5, 48.7],
+                [1.6, 50.9],
+                [5, 49.6],
+                [6, 49.4],
+                [6.9, 48.3],
+                [6.9, 47.4],
+                [6.1, 46.4],
+                [4.9, 46.8],
+                [3.3, 46.7],
+                [2.1, 47.1],
+                [0.7, 47.2],
+                [0.3, 45.7],
+                [-0.1, 44.4],
+                [-0.6, 43.6],
+                [-1.2, 43.1],
+                [-1.6, 43.4],
+                [-1.2, 46]
+              ]
+            },
+            {
+              "name": "Zone non occupée",
+              "tone": 1,
+              "ring": [
+                [6.1, 46.1],
+                [4.9, 46.5],
+                [3.3, 46.4],
+                [2.1, 46.8],
+                [0.9, 46.9],
+                [0.6, 45.7],
+                [0.2, 44.4],
+                [-0.3, 43.6],
+                [-0.8, 43],
+                [3.1, 42.5],
+                [4.5, 43.4],
+                [7.4, 43.7],
+                [7, 45]
+              ]
+            },
+            {
+              "name": "Alsace-Moselle annexée",
+              "tone": 3,
+              "ring": [
+                [6.2, 49.5],
+                [8.1, 49],
+                [7.5, 47.6],
+                [7.1, 47.7],
+                [7.1, 48.5],
+                [6.3, 49]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-ou-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, où se trouve Vichy ?",
+          "competencies": ["c4.his.occupation.decrire-france-occupee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-zone-occupee",
+              "text": "Dans la zone occupée",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-zone-non-occupee",
+              "text": "Dans la zone non occupée",
+              "correct": true
+            },
+            {
+              "id": "choix-dans-zone-annexee",
+              "text": "Dans la zone annexée",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est pour cela que le gouvernement s’y installe. La ville a aussi beaucoup d’hôtels pour loger les ministères."
+        },
+        {
+          "id": "texte-armistice-coupe-pays",
+          "type": "prose",
+          "text": "L’armistice coupe le pays en deux grandes zones, séparées par la **ligne de démarcation**. Il faut un laissez-passer pour la franchir. L’Allemagne **annexe** aussi l’Alsace et la Moselle, sans traité : leurs hommes seront enrôlés de force dans l’armée allemande. En **novembre 1942**, les Allemands envahissent la zone sud. **Toute** la France est alors occupée, en partie par les Italiens au sud-est."
+        },
+        {
+          "id": "liste-absents-plus-1",
+          "type": "list",
+          "items": [
+            "**Les absents.** Plus de 1,5 million de soldats sont prisonniers en Allemagne.",
+            "**Le pillage.** La France paie chaque jour une somme énorme à l’occupant, et lui livre du blé, de la viande, du charbon.",
+            "**Les pénuries.** Il faut des **tickets** pour le pain, le savon, les chaussures. Le **marché noir**, la vente interdite et chère, se développe.",
+            "**La peur.** L’occupant impose un couvre-feu, arrête, prend des otages et fusille."
+          ]
+        },
+        {
+          "id": "ex-se-passe-t-il-novembre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en novembre 1942 ?",
+          "competencies": ["c4.his.occupation.decrire-france-occupee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-armee-allemande-quitte-paris",
+              "text": "L’armée allemande quitte Paris.",
+              "correct": false
+            },
+            {
+              "id": "choix-ligne-demarcation-creee",
+              "text": "La ligne de démarcation est créée.",
+              "correct": false
+            },
+            {
+              "id": "choix-armee-allemande-envahit-zone",
+              "text": "L’armée allemande envahit la zone sud.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les Alliés viennent de débarquer en Afrique du Nord."
+        },
+        {
+          "id": "ex-quelles-difficultes-francais-connaissent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles difficultés les Français connaissent-ils chaque jour ?",
+          "competencies": ["c4.his.occupation.decrire-france-occupee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-interdiction-parler-francais-paris",
+              "text": "L’interdiction de parler français à Paris",
+              "correct": false
+            },
+            {
+              "id": "choix-couvre-feu",
+              "text": "Le couvre-feu",
+              "correct": true
+            },
+            {
+              "id": "choix-retour-tranchees",
+              "text": "Le retour des tranchées",
+              "correct": false
+            },
+            {
+              "id": "choix-rationnement",
+              "text": "Le rationnement",
+              "correct": true
+            }
+          ],
+          "explanation": "Trouver à manger occupe une grande partie des journées, surtout en ville."
+        }
+      ]
+    },
+    {
+      "id": "vichy-collaboration",
+      "title": "Vichy et la collaboration",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "texte-10-juillet-1940",
+          "type": "prose",
+          "text": "Le **10 juillet 1940**, réunis à **Vichy**, les députés et les sénateurs votent les pleins pouvoirs à **Philippe Pétain**, 84 ans, célèbre depuis Verdun. Seuls **80** votent non. La République est remplacée par l’**État français**. Le maréchal a presque tous les pouvoirs. Les partis, les syndicats libres et les élections sont supprimés."
+        },
+        {
+          "id": "image-revolution-nationale",
+          "type": "image",
+          "asset": "images/la-france-vaincue-et-occupee/revolution-nationale.webp",
+          "alt": "Affiche en deux parties. À gauche, sur fond rouge, une maison « France et Cie » penche sur un tas de pierres. On y lit : paresse, démagogie, parlement, communisme, juiverie… Une étoile à six branches est dessinée au-dessus. À droite, une maison jaune « France », bien droite, avec un drapeau. Elle repose sur les mots travail, famille, patrie.",
+          "caption": "« Révolution nationale », affiche de propagande de Vichy, vers 1940-1942. C’est un document antisémite.",
+          "credit": "Affiche de R. Vachet, vers 1940-1942. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 941
+        },
+        {
+          "id": "texte-cette-affiche-ment",
+          "type": "prose",
+          "text": "Cette affiche ment. Elle accuse la démocratie, les communistes et les Juifs de la défaite. À droite, « **Travail, Famille, Patrie** » remplace « Liberté, Égalité, Fraternité »."
+        },
+        {
+          "id": "texte-statut",
+          "type": "extract",
+          "layout": "prose",
+          "author": "État français (régime de Vichy)",
+          "work": "Loi portant statut des Juifs, article 2",
+          "date": "3 octobre 1940",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "L’accès et l’exercice des fonctions publiques et mandats énumérés ci-après sont interdits aux Juifs"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "fonctions publiques",
+              "definition": "les métiers au service de l’État : juge, professeur, policier…"
+            },
+            {
+              "term": "mandats",
+              "definition": "les charges confiées par une élection"
+            }
+          ]
+        },
+        {
+          "id": "texte-statut-juifs-loi",
+          "type": "prose",
+          "text": "Le **statut des Juifs** est une loi **française**. Vichy l’a décidée sans que les Allemands l’exigent."
+        },
+        {
+          "id": "image-montoire",
+          "type": "image",
+          "asset": "images/la-france-vaincue-et-occupee/montoire.webp",
+          "alt": "Photographie en noir et blanc. Un vieil homme en képi, le maréchal Pétain, serre la main d’Adolf Hitler, en uniforme. Entre eux et derrière eux, des hommes en uniforme allemand.",
+          "caption": "Montoire, 24 octobre 1940 : Pétain serre la main d’Hitler. L’image a été diffusée par la propagande allemande.",
+          "credit": "Photographie : Heinrich Hoffmann. Bundesarchiv, Bild 183-H25217. Wikimedia Commons, CC BY-SA 3.0 de",
+          "width": 500,
+          "height": 331
+        },
+        {
+          "id": "def-collaboration",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Collaboration",
+          "text": "La **collaboration** est le choix de travailler avec l’occupant nazi. Pétain l’annonce lui-même à la radio, quelques jours après Montoire."
+        },
+        {
+          "id": "liste-police-francaise-arrete",
+          "type": "list",
+          "items": [
+            "**La police française arrête des Juifs.** Les 16 et 17 juillet **1942**, à Paris, la **rafle du Vél’ d’Hiv** fait environ 13 000 victimes, dont plus de 4 000 enfants.",
+            "**Des travailleurs pour l’Allemagne.** En février 1943, le **Service du travail obligatoire** (STO) envoie de force des jeunes hommes dans les usines allemandes.",
+            "**La Milice.** Créée en janvier 1943, cette organisation française traque les Juifs et les résistants."
+          ]
+        },
+        {
+          "id": "texte-environ-76-000",
+          "type": "prose",
+          "text": "Environ **76 000** Juifs sont déportés de France. Un peu moins de 4 000 reviennent. Environ trois quarts des Juifs de France survivent, souvent grâce à des habitants. En **1995**, le président Jacques Chirac reconnait que la folie criminelle de l’occupant a été « secondée par des Français, par l’État français »."
+        },
+        {
+          "id": "ex-par-quoi-vichy-remplace-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par quoi Vichy remplace-t-il « Liberté, Égalité, Fraternité » ?",
+          "competencies": ["c4.his.occupation.expliquer-vichy-collaboration"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-revolution-nationale"
+          },
+          "choices": [
+            {
+              "id": "choix-pain-paix-liberte",
+              "text": "« Le pain, la paix, la liberté »",
+              "correct": false
+            },
+            {
+              "id": "choix-travail-famille-patrie",
+              "text": "« Travail, Famille, Patrie »",
+              "correct": true
+            },
+            {
+              "id": "choix-peuple-chef",
+              "text": "« Un peuple, un chef »",
+              "correct": false
+            }
+          ],
+          "explanation": "Changer la devise montre que le régime rejette les valeurs de la République."
+        },
+        {
+          "id": "ex-decide-statut-juifs-octobre-1940",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui décide du statut des Juifs d’octobre 1940 ?",
+          "competencies": ["c4.his.occupation.expliquer-vichy-collaboration"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-statut"
+          },
+          "choices": [
+            {
+              "id": "choix-gouvernement-francais-vichy",
+              "text": "Le gouvernement français de Vichy",
+              "correct": true
+            },
+            {
+              "id": "choix-general-gaulle",
+              "text": "Le général de Gaulle",
+              "correct": false
+            },
+            {
+              "id": "choix-parlement-elu",
+              "text": "Le Parlement élu",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Allemands ne l’avaient pas exigé. Vichy est antisémite par lui-même."
+        },
+        {
+          "id": "ex-quels-faits-montrent-collaboration-etat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels faits montrent la collaboration de l’État français ?",
+          "competencies": ["c4.his.occupation.expliquer-vichy-collaboration"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-appel-18-juin",
+              "text": "L’appel du 18 juin",
+              "correct": false
+            },
+            {
+              "id": "choix-service-travail-obligatoire",
+              "text": "Le Service du travail obligatoire",
+              "correct": true
+            },
+            {
+              "id": "choix-creation-maquis",
+              "text": "La création des maquis",
+              "correct": false
+            },
+            {
+              "id": "choix-rafle-vel-hiv-par",
+              "text": "La rafle du Vél’ d’Hiv par la police française",
+              "correct": true
+            }
+          ],
+          "explanation": "Collaborer, c’est mettre la police et l’administration françaises au service de l’occupant."
+        }
+      ]
+    },
+    {
+      "id": "refuser-france-libre-resistance",
+      "title": "Refuser : la France libre et la Résistance",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "texte-appel",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Charles de Gaulle",
+          "work": "Appel du 18 juin",
+          "date": "18 juin 1940",
+          "edition": "Texte donné par Wikipédia, d’après l’édition officielle. Extrait",
+          "passages": [
+            {
+              "text": "Quoi qu’il arrive, la flamme de la résistance française ne doit pas s’éteindre et ne s’éteindra pas."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "flamme",
+              "definition": "ici, image : la volonté de continuer le combat"
+            }
+          ]
+        },
+        {
+          "id": "texte-18-juin-1940",
+          "type": "prose",
+          "text": "Le 18 juin 1940, à la radio de **Londres**, la BBC, un général presque inconnu refuse l’armistice. Peu de gens l’entendent ce jour-là. **Charles de Gaulle** réunit peu à peu les **Forces françaises libres**. Des colonies d’Afrique le rejoignent dès 1940, comme le Tchad, dirigé par **Félix Éboué**."
+        },
+        {
+          "id": "tableau-resister-plusieurs-facons",
+          "type": "table",
+          "headers": ["Forme de résistance", "Exemple"],
+          "rows": [
+            ["Informer", "Imprimer des journaux clandestins, c’est-à-dire secrets et interdits"],
+            ["Renseigner", "Envoyer à Londres des informations sur l’armée allemande"],
+            ["Sauver", "Cacher des Juifs, des aviateurs alliés, des jeunes qui refusent le STO"],
+            [
+              "Combattre",
+              "Saboter des voies ferrées, rejoindre un **maquis**, un groupe armé caché dans les bois ou la montagne"
+            ]
+          ],
+          "caption": "Résister de plusieurs façons"
+        },
+        {
+          "id": "texte-ces-groupes-sont",
+          "type": "prose",
+          "text": "Ces groupes sont divisés. De Gaulle envoie **Jean Moulin** pour les unir. Le **27 mai 1943**, il réunit à Paris le **Conseil national de la Résistance** (CNR). Arrêté en juin, torturé par la Gestapo, il meurt sans parler. Des femmes jouent un grand rôle, comme **Lucie Aubrac** ou **Germaine Tillion**."
+        },
+        {
+          "id": "image-affiche-rouge",
+          "type": "image",
+          "asset": "images/la-france-vaincue-et-occupee/affiche-rouge.webp",
+          "alt": "Affiche rouge. En haut : « Des libérateurs ? » Dix visages d’hommes sont placés dans des cercles noirs, avec leur nom et des mots comme « juif polonais » ou « communiste italien ». En bas, des photographies de trains détruits et de victimes, et le texte : « La libération par l’armée du crime ! »",
+          "caption": "L’« Affiche rouge », propagande allemande, février 1944. Elle veut faire passer des résistants étrangers pour des criminels.",
+          "credit": "Affiche de propagande allemande, 1944. Wikimedia Commons, domaine public",
+          "width": 818,
+          "height": 1100
+        },
+        {
+          "id": "texte-ces-hommes-groupe",
+          "type": "prose",
+          "text": "Ces hommes, du groupe de **Missak Manouchian**, un ouvrier et poète arménien, sont fusillés le **21 février 1944**. L’affiche a parfois produit l’effet inverse : des passants y ont vu des héros. Missak et Mélinée Manouchian sont entrés au **Panthéon** en 2024."
+        },
+        {
+          "id": "image-oradour",
+          "type": "image",
+          "asset": "images/la-france-vaincue-et-occupee/oradour.webp",
+          "alt": "Photographie en couleurs sous un ciel sombre. Une grande place vide. Autour, des murs de maisons en ruine, sans toit. Un échafaudage soutient une façade. Au milieu, la carcasse rouillée d’une voiture ancienne.",
+          "caption": "Les ruines d’Oradour-sur-Glane, conservées telles quelles. Le 10 juin 1944, des SS y ont tué 643 habitants.",
+          "credit": "Photographie : Mathis Loiseau. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 825,
+          "height": 1100
+        },
+        {
+          "id": "texte-1944-resistance-aide",
+          "type": "prose",
+          "text": "En 1944, la Résistance aide les Alliés après les débarquements de **Normandie** (6 juin) et de **Provence** (15 aout). Paris est libéré le **25 aout 1944**."
+        },
+        {
+          "id": "piege-ni-tous-resistants-ni",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ni tous résistants, ni tous collaborateurs",
+          "text": "Une petite partie des Français résiste, une autre collabore. Beaucoup essaient surtout de survivre. Les choix changent aussi entre 1940 et 1944."
+        },
+        {
+          "id": "ex-demande-gaulle-dans-son-appel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que demande de Gaulle dans son appel ?",
+          "competencies": ["c4.his.occupation.decrire-resistance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-appel"
+          },
+          "choices": [
+            {
+              "id": "choix-obeir-petain",
+              "text": "D’obéir à Pétain",
+              "correct": false
+            },
+            {
+              "id": "choix-signer-paix",
+              "text": "De signer la paix",
+              "correct": false
+            },
+            {
+              "id": "choix-continuer-combat",
+              "text": "De continuer le combat",
+              "correct": true
+            }
+          ],
+          "explanation": "« La flamme de la résistance française ne doit pas s’éteindre ». L’appel vise d’abord les militaires et les ingénieurs."
+        },
+        {
+          "id": "ex-unifie-groupes-resistance-preside-cnr",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Qui unifie les groupes de la Résistance et préside le CNR en mai 1943 ?",
+          "competencies": ["c4.his.occupation.decrire-resistance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Jean Moulin", "Moulin"],
+          "caseSensitive": false,
+          "explanation": "De Gaulle l’avait envoyé en France, où il a été parachuté en janvier 1942."
+        },
+        {
+          "id": "ex-but-affiche-rouge",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but de l’Affiche rouge ?",
+          "competencies": ["c4.his.occupation.decrire-resistance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-affiche-rouge"
+          },
+          "choices": [
+            {
+              "id": "choix-rendre-hommage-heros",
+              "text": "Rendre hommage à des héros",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-peur-salir-resistants",
+              "text": "Faire peur et salir des résistants, parce qu’ils sont étrangers ou juifs",
+              "correct": true
+            },
+            {
+              "id": "choix-annoncer-debarquement",
+              "text": "Annoncer le Débarquement",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est l’occupant qui l’a fait imprimer à des milliers d’exemplaires."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.occupation.expliquer-vichy-collaboration",
+            "c4.his.occupation.decrire-resistance"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Depuis Vichy, {} choisit la collaboration. Depuis Londres, {} appelle à continuer le combat.",
+          "bank": ["Blum", "de Gaulle", "Pétain", "Staline"],
+          "expected": ["Pétain", "de Gaulle"],
+          "explanation": "Deux réponses opposées à la même défaite."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.occupation.decrire-france-occupee",
+            "c4.his.occupation.expliquer-vichy-collaboration",
+            "c4.his.occupation.decrire-resistance"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-appel-18-juin-pleins",
+              "text": "Appel du 18 juin, pleins pouvoirs à Pétain, rafle du Vél’ d’Hiv, réunion du CNR",
+              "correct": true
+            },
+            {
+              "id": "choix-reunion-cnr-appel-18",
+              "text": "Réunion du CNR, appel du 18 juin, rafle du Vél’ d’Hiv, pleins pouvoirs à Pétain",
+              "correct": false
+            },
+            {
+              "id": "choix-rafle-vel-hiv-pleins",
+              "text": "Rafle du Vél’ d’Hiv, pleins pouvoirs à Pétain, réunion du CNR, appel du 18 juin",
+              "correct": false
+            }
+          ],
+          "explanation": "18 juin 1940, 10 juillet 1940, juillet 1942, mai 1943."
+        },
+        {
+          "id": "ex-boulangere-donne-pain-sans-ticket",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une boulangère donne du pain sans ticket à des enfants juifs cachés. Est-ce de la résistance ?",
+          "competencies": ["c4.his.occupation.decrire-resistance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-elle-prend-risque",
+              "text": "Oui, elle prend un risque pour aider des personnes persécutées.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-seules-armes-comptent",
+              "text": "Non, seules les armes comptent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les historiens étudient aussi ces gestes discrets, sans lesquels beaucoup n’auraient pas survécu."
+        },
+        {
+          "id": "ex-explique-sept-ou-huit-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en sept ou huit phrases comment des Français ont réagi différemment à la défaite de 1940.",
+          "competencies": [
+            "c4.his.occupation.expliquer-vichy-collaboration",
+            "c4.his.occupation.decrire-resistance"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Situe la défaite et l’armistice.",
+            "Explique le régime de Vichy et la collaboration.",
+            "Explique la France libre et la Résistance.",
+            "Termine en parlant des autres Français."
+          ],
+          "checklist": [
+            "J’ai cité Pétain, de Gaulle et Jean Moulin.",
+            "J’ai donné trois dates.",
+            "J’ai donné un exemple d’action de chaque camp."
+          ],
+          "solution": "En juin 1940, la France est battue et signe un armistice avec l’Allemagne. Le 10 juillet, Pétain reçoit les pleins pouvoirs et installe un régime autoritaire à Vichy. Il choisit de collaborer : sa police arrête des Juifs, comme lors de la rafle du Vél’ d’Hiv en juillet 1942. Le général de Gaulle, lui, lance un appel à la radio de Londres le 18 juin 1940. Il fonde la France libre. En France, des résistants impriment des journaux, cachent des persécutés et sabotent des trains. Jean Moulin les unit en 1943 dans le Conseil national de la Résistance. Beaucoup d’autres Français essaient surtout de survivre aux pénuries et à la peur."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "id": "la-societe-francaise-de-1950-a-1990",
+  "title": "Femmes et hommes dans la société des années 1950 aux années 1980",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer comment la place des femmes change",
+            "décrire la jeunesse et les évènements de mai 1968",
+            "expliquer l’immigration et les effets de la crise économique"
+          ]
+        },
+        {
+          "id": "texte-entre-1950-1990",
+          "type": "prose",
+          "text": "Entre 1950 et 1990, la vie des Français change très vite. Tes grands-parents ou tes arrière-grands-parents l’ont peut-être vécu. Tu peux leur poser des questions : leurs souvenirs sont aussi des **sources**."
+        },
+        {
+          "id": "ex-quand-francaises-obtiennent-elles-droit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand les Françaises obtiennent-elles le droit de vote ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1789",
+              "text": "1789",
+              "correct": false
+            },
+            {
+              "id": "choix-1968",
+              "text": "1968",
+              "correct": false
+            },
+            {
+              "id": "choix-1944",
+              "text": "1944",
+              "correct": true
+            }
+          ],
+          "explanation": "Mais dans le couple et au travail, elles n’ont pas encore les mêmes droits que les hommes."
+        },
+        {
+          "id": "ex-dirige-france-1968",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui dirige la France en 1968 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-francois-mitterrand",
+              "text": "François Mitterrand",
+              "correct": false
+            },
+            {
+              "id": "choix-charles-gaulle",
+              "text": "Charles de Gaulle",
+              "correct": true
+            },
+            {
+              "id": "choix-leon-blum",
+              "text": "Léon Blum",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est président depuis 1959."
+        }
+      ]
+    },
+    {
+      "id": "trente-glorieuses-place-femmes",
+      "title": "Les Trente Glorieuses et la place des femmes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "def-trente-glorieuses",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Trente Glorieuses",
+          "text": "On appelle **Trente Glorieuses** la période de forte croissance qui va de la fin de la guerre à **1973** environ. L’expression vient de l’économiste **Jean Fourastié**, en 1979. Le chômage est alors très faible et le niveau de vie monte."
+        },
+        {
+          "id": "image-quatre-cv",
+          "type": "image",
+          "asset": "images/la-societe-francaise-de-1950-a-1990/quatre-cv.webp",
+          "alt": "Photographie en couleurs. Une petite voiture bleu foncé aux formes arrondies est garée sur l’herbe. Sa plaque porte « 4CV 1948 ».",
+          "caption": "Une Renault 4CV de 1948. C’est l’une des premières voitures françaises achetées par un large public.",
+          "credit": "Photographie : Lars-Göran Lindgren. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 500,
+          "height": 277
+        },
+        {
+          "id": "texte-familles-s-equipent",
+          "type": "prose",
+          "text": "Les familles s’équipent : réfrigérateur, machine à laver, télévision, voiture. C’est la **société de consommation**. Beaucoup quittent la campagne pour la ville et les **grands ensembles**, de hauts immeubles neufs. Mais tout le monde n’en profite pas : des bidonvilles existent encore près de Paris."
+        },
+        {
+          "id": "texte-entre-1946-milieu",
+          "type": "prose",
+          "text": "Entre 1946 et le milieu des années 1960, il nait plus de 800 000 enfants par an : c’est le **baby-boom**. Le travail des femmes, lui, change surtout de forme : elles sont de plus en plus nombreuses à être **salariées**, dans les bureaux, les écoles et les hôpitaux."
+        },
+        {
+          "id": "frise-femmes",
+          "type": "timeline",
+          "title": "Les droits des femmes",
+          "from": 1944,
+          "to": 1994,
+          "step": 5,
+          "events": [
+            {
+              "name": "Droit de vote",
+              "year": 1944
+            },
+            {
+              "name": "Travailler sans l’accord du mari",
+              "year": 1965
+            },
+            {
+              "name": "Contraception autorisée",
+              "year": 1967
+            },
+            {
+              "name": "Autorité parentale partagée",
+              "year": 1970
+            },
+            {
+              "name": "Loi Veil",
+              "year": 1975
+            },
+            {
+              "name": "Loi sur l’égalité au travail",
+              "year": 1983
+            }
+          ]
+        },
+        {
+          "id": "image-veil",
+          "type": "image",
+          "asset": "images/la-societe-francaise-de-1950-a-1990/veil.webp",
+          "alt": "Portrait photographique en noir et blanc d’une femme aux cheveux foncés relevés. Elle porte une veste sombre, un foulard à motifs et un collier.",
+          "caption": "Simone Veil en 1984. Déportée à Auschwitz à 16 ans parce que juive, elle est ministre de la Santé de 1974 à 1979.",
+          "credit": "Photographie : Rob Croes, Anefo. Wikimedia Commons, CC0",
+          "width": 825,
+          "height": 1100
+        },
+        {
+          "id": "texte-jusqu-1965-mari",
+          "type": "prose",
+          "text": "Jusqu’en **1965**, un mari peut s’opposer au travail de sa femme. En **1967**, la loi Neuwirth autorise la **contraception**. Des femmes se battent ensuite pour le droit à l’avortement, avec le **MLF**, le Mouvement de libération des femmes. En **1975**, la loi défendue par **Simone Veil** autorise l’**IVG**, l’interruption volontaire de grossesse. À l’Assemblée, la ministre subit des insultes violentes."
+        },
+        {
+          "id": "graphique-part-femmes-25",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Part des femmes de 25 à 49 ans qui travaillent ou cherchent un emploi, ordre de grandeur",
+          "yLabel": "Part des femmes (en %)",
+          "series": [
+            {
+              "label": "Part des femmes (en %)",
+              "data": [
+                {
+                  "label": "1962",
+                  "value": 42
+                },
+                {
+                  "label": "1975",
+                  "value": 58
+                },
+                {
+                  "label": "1990",
+                  "value": 76
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. 1962 : environ 42 pour cent. 1975 : environ 58 pour cent. 1990 : environ 76 pour cent.",
+          "caption": "Ordres de grandeur, d’après les recensements et enquêtes de l’Insee."
+        },
+        {
+          "id": "ex-apres-graphique-devient-activite-femmes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, que devient l’activité des femmes entre 1962 et 1990 ?",
+          "competencies": ["c4.his.societe50.expliquer-place-femmes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-diminue",
+              "text": "Elle diminue.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-augmente-fortement",
+              "text": "Elle augmente fortement.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-ne-change-pas",
+              "text": "Elle ne change pas.",
+              "correct": false
+            }
+          ],
+          "explanation": "De 42 % environ à 76 % environ. Mais les salaires restent inégaux, et les tâches de la maison aussi."
+        },
+        {
+          "id": "ex-peut-faire-femme-mariee-partir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut faire une femme mariée à partir de 1965 ?",
+          "competencies": ["c4.his.societe50.expliquer-place-femmes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-travailler-sans-son-mari",
+              "text": "Travailler sans que son mari puisse s’y opposer",
+              "correct": true
+            },
+            {
+              "id": "choix-voter-pour-premiere-fois",
+              "text": "Voter pour la première fois",
+              "correct": false
+            },
+            {
+              "id": "choix-devenir-chef-etat-par",
+              "text": "Devenir chef d’État par héritage",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle peut aussi ouvrir un compte en banque à son nom."
+        },
+        {
+          "id": "ex-fait-loi-defendue-par-simone",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait la loi défendue par Simone Veil en 1975 ?",
+          "competencies": ["c4.his.societe50.expliquer-place-femmes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-autorise-interruption-volontaire",
+              "text": "Elle autorise l’interruption volontaire de grossesse.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-donne-droit-vote",
+              "text": "Elle donne le droit de vote aux femmes.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-interdit-travail-femmes",
+              "text": "Elle interdit le travail des femmes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant cette loi, des femmes avortaient en secret et risquaient leur vie."
+        }
+      ]
+    },
+    {
+      "id": "jeunesse-nouvelle-mai-68",
+      "title": "Une jeunesse nouvelle, et Mai 68",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-enfants-baby-boom",
+          "type": "prose",
+          "text": "Les enfants du baby-boom ont quinze ou vingt ans dans les **années 1960**. Ils vont plus longtemps à l’école : elle devient obligatoire jusqu’à **16 ans** par une décision de **1959**. Les étudiants passent d’environ 200 000 en 1960 à plus de 500 000 en 1968."
+        },
+        {
+          "id": "liste-ils-ont-leur",
+          "type": "list",
+          "items": [
+            "Ils ont **leur culture** : le rock, la musique « yéyé », la radio, les transistors, le jean, *Salut les copains*.",
+            "Ils ont **moins de liberté** qu’aujourd’hui : la majorité est à **21 ans**. Beaucoup d’écoles séparent les filles et les garçons.",
+            "Ils ont **des idées** : certains protestent contre la guerre du Vietnam ou l’autorité des adultes."
+          ]
+        },
+        {
+          "id": "etapes-mai-1968",
+          "type": "steps",
+          "title": "Mai 1968",
+          "steps": [
+            {
+              "text": "**3 mai.** La police évacue des étudiants réunis à la Sorbonne, à Paris. Des affrontements éclatent. Des barricades sont dressées dans la nuit du 10 au 11 mai."
+            },
+            {
+              "text": "**À partir du 13 mai.** Les ouvriers et les employés se mettent en grève. Ils sont entre sept et dix millions : c’est la plus grande grève de l’histoire de France."
+            },
+            {
+              "text": "**27 mai.** Les négociations de **Grenelle** augmentent le salaire minimum de 35 %."
+            },
+            {
+              "text": "**30 mai.** De Gaulle dissout l’Assemblée. Une énorme manifestation le soutient. Ses partisans gagnent largement les élections de juin."
+            }
+          ]
+        },
+        {
+          "id": "texte-pouvoir-ne-tombe",
+          "type": "prose",
+          "text": "Le pouvoir ne tombe pas, mais la société change : les rapports entre parents et enfants, entre professeurs et élèves, entre hommes et femmes deviennent moins autoritaires. En **1974**, la majorité passe à **18 ans**."
+        },
+        {
+          "id": "ex-pourquoi-y-t-il-beaucoup",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi y a-t-il beaucoup de jeunes dans les années 1960 ?",
+          "competencies": ["c4.his.societe50.decrire-jeunesse-1968"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cause-baisse-naissances",
+              "text": "À cause de la baisse des naissances",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-majorite-passe-18",
+              "text": "Parce que la majorité passe à 18 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-cause-baby-boom-apres",
+              "text": "À cause du baby-boom d’après-guerre",
+              "correct": true
+            }
+          ],
+          "explanation": "Les enfants nés vers 1946-1950 ont alors entre dix et vingt-quatre ans."
+        },
+        {
+          "id": "ex-participe-mouvement-mai-68",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui participe au mouvement de Mai 68 ?",
+          "competencies": ["c4.his.societe50.decrire-jeunesse-1968"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-seulement-soldats",
+              "text": "Seulement des soldats",
+              "correct": false
+            },
+            {
+              "id": "choix-ouvriers-employes",
+              "text": "Des ouvriers et des employés",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-deputes",
+              "text": "Seulement des députés",
+              "correct": false
+            },
+            {
+              "id": "choix-etudiants",
+              "text": "Des étudiants",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la rencontre des deux qui donne sa force au mouvement."
+        },
+        {
+          "id": "ex-mai-68-il-echec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Mai 68 est-il un échec ?",
+          "competencies": ["c4.his.societe50.decrire-jeunesse-1968"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-rien-n-change",
+              "text": "Oui, rien n’a changé.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-gaulle-renverse-mai",
+              "text": "Non, de Gaulle est renversé en mai.",
+              "correct": false
+            },
+            {
+              "id": "choix-pouvoir-reste-place-mais",
+              "text": "Le pouvoir reste en place, mais la société change.",
+              "correct": true
+            }
+          ],
+          "explanation": "On distingue l’effet politique, faible sur le moment, et l’effet social, profond."
+        }
+      ]
+    },
+    {
+      "id": "immigration-crise",
+      "title": "Immigration et crise",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-pendant-trente-glorieuses",
+          "type": "prose",
+          "text": "Pendant les Trente Glorieuses, les usines et les chantiers manquent de bras. L’État et les entreprises font venir des travailleurs d’**Italie**, d’**Espagne**, du **Portugal**, d’**Algérie**, du **Maroc**, de **Tunisie**, puis d’Afrique subsaharienne. Ils construisent des logements, des routes, des voitures. Beaucoup logent dans des foyers ou des bidonvilles."
+        },
+        {
+          "id": "tableau-pays-bascule",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Trente Glorieuses", "Après 1973"],
+          "rows": [
+            ["Croissance", "Forte", "Faible"],
+            ["Chômage", "Environ 2 % ou moins", "Plus de 8 % vers 1985"],
+            [
+              "Immigration",
+              "Encouragée pour le travail",
+              "Arrêtée pour le travail en **1974**, mais les familles peuvent venir"
+            ],
+            ["Usines", "Elles embauchent", "Beaucoup ferment : mines, acier, textile"]
+          ],
+          "caption": "Un pays qui bascule"
+        },
+        {
+          "id": "texte-1973-prix-petrole",
+          "type": "prose",
+          "text": "En **1973**, le prix du pétrole est multiplié par quatre en quelques mois : c’est le **choc pétrolier**. La croissance ralentit, le chômage s’installe."
+        },
+        {
+          "id": "texte-crise-touche-usines",
+          "type": "prose",
+          "text": "La crise touche des usines entières. Dès le printemps 1973, avant même le choc pétrolier, l’usine de montres **Lip**, à Besançon, est menacée. Ses ouvriers l’occupent, fabriquent et vendent eux-mêmes des montres, et se paient avec l’argent des ventes. Tout le pays les soutient, mais l’usine finit par fermer quelques années plus tard."
+        },
+        {
+          "id": "texte-avec-crise-racisme",
+          "type": "prose",
+          "text": "Avec la crise, le **racisme** augmente. Des immigrés sont accusés de prendre le travail des autres. En **1983**, après des crimes et des violences racistes, des jeunes, souvent enfants d’immigrés, et des militants antiracistes traversent le pays à pied, de Marseille à Paris. À l’arrivée, le 3 décembre, environ **100 000** personnes défilent : c’est la **Marche pour l’égalité et contre le racisme**."
+        },
+        {
+          "id": "ex-pourquoi-france-fait-elle-venir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la France fait-elle venir des travailleurs étrangers dans les années 1960 ?",
+          "competencies": ["c4.his.societe50.expliquer-immigration-crise"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-manque-main-oeuvre",
+              "text": "Elle manque de main-d’œuvre.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-trop-chomeurs",
+              "text": "Elle a trop de chômeurs.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-veut-vider-ses",
+              "text": "Elle veut vider ses usines.",
+              "correct": false
+            }
+          ],
+          "explanation": "La croissance crée plus d’emplois qu’il n’y a de travailleurs."
+        },
+        {
+          "id": "ex-quels-changements-suivent-choc-petrolier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels changements suivent le choc pétrolier de 1973 ?",
+          "competencies": ["c4.his.societe50.expliquer-immigration-crise"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-croissance-devient-plus-forte",
+              "text": "La croissance devient plus forte.",
+              "correct": false
+            },
+            {
+              "id": "choix-immigration-travail-arretee",
+              "text": "L’immigration de travail est arrêtée.",
+              "correct": true
+            },
+            {
+              "id": "choix-mines-embauchent-partout",
+              "text": "Les mines embauchent partout.",
+              "correct": false
+            },
+            {
+              "id": "choix-chomage-augmente",
+              "text": "Le chômage augmente.",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la fin des Trente Glorieuses."
+        },
+        {
+          "id": "ex-font-ouvriers-lip-1973",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les ouvriers de Lip en 1973 ?",
+          "competencies": ["c4.his.societe50.expliquer-immigration-crise"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-demandent-fermeture-usine",
+              "text": "Ils demandent la fermeture de l’usine.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-fabriquent-vendent-eux",
+              "text": "Ils fabriquent et vendent eux-mêmes des montres.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-partent-travailler-etranger",
+              "text": "Ils partent travailler à l’étranger.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils veulent garder leur emploi. Leur lutte devient un symbole."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.societe50.expliquer-place-femmes",
+            "c4.his.societe50.expliquer-immigration-crise"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "De 1945 à {} environ, la croissance est forte : ce sont les {}. Ensuite, le {} augmente.",
+          "bank": ["1936", "1973", "baby-boom", "chômage", "Trente Glorieuses"],
+          "expected": ["1973", "Trente Glorieuses", "chômage"],
+          "explanation": "Le choc pétrolier marque le tournant."
+        },
+        {
+          "id": "ex-age-devient-on-majeur-france",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quel âge devient-on majeur en France à partir de 1974 ?",
+          "competencies": ["c4.his.societe50.decrire-jeunesse-1968"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-18-ans",
+              "text": "18 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-16-ans",
+              "text": "16 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-21-ans",
+              "text": "21 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette loi donne le droit de vote à plus de deux millions de jeunes."
+        },
+        {
+          "id": "ex-dans-ordre-femmes-obtiennent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre les femmes obtiennent-elles ces droits ?",
+          "competencies": ["c4.his.societe50.expliquer-place-femmes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-recourir-ivg-voter-utiliser",
+              "text": "Recourir à l’IVG, voter, utiliser la contraception, travailler sans l’accord du mari",
+              "correct": false
+            },
+            {
+              "id": "choix-voter-travailler-sans-accord",
+              "text": "Voter, travailler sans l’accord du mari, utiliser la contraception, recourir à l’IVG",
+              "correct": true
+            },
+            {
+              "id": "choix-utiliser-contraception-recourir-ivg",
+              "text": "Utiliser la contraception, recourir à l’IVG, travailler sans l’accord du mari, voter",
+              "correct": false
+            }
+          ],
+          "explanation": "1944, 1965, 1967, 1975."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-forte",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on la forte hausse des naissances après la guerre ?",
+          "competencies": ["c4.his.societe50.decrire-jeunesse-1968"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["baby-boom", "le baby-boom", "baby boom", "le baby boom"],
+          "caseSensitive": false,
+          "explanation": "Plus de 800 000 naissances par an pendant une vingtaine d’années."
+        },
+        {
+          "id": "ex-ta-grand-mere-raconte-ses",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Ta grand-mère raconte ses souvenirs de Mai 68. Que vaut ce témoignage pour l’historien ?",
+          "competencies": [
+            "c4.his.societe50.decrire-jeunesse-1968",
+            "c4.his.societe50.expliquer-immigration-crise"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ne-vaut-rien",
+              "text": "Il ne vaut rien, car elle peut se tromper.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-suffit-pour-tout",
+              "text": "Il suffit pour tout savoir.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-precieux-mais-il",
+              "text": "Il est précieux, mais il faut le comparer avec d’autres sources.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un souvenir dit ce qu’une personne a vécu et ressenti. Il peut aussi changer avec le temps."
+        },
+        {
+          "id": "ex-montre-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Montre en six ou sept phrases que la société française change beaucoup entre 1950 et 1990.",
+          "competencies": [
+            "c4.his.societe50.expliquer-place-femmes",
+            "c4.his.societe50.decrire-jeunesse-1968",
+            "c4.his.societe50.expliquer-immigration-crise"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Explique les Trente Glorieuses.",
+            "Donne un exemple sur les femmes.",
+            "Donne un exemple sur les jeunes ou les immigrés.",
+            "Explique le tournant de 1973."
+          ],
+          "checklist": [
+            "J’ai donné trois dates.",
+            "J’ai cité une personne ou une loi.",
+            "J’ai parlé des limites de ces progrès."
+          ],
+          "solution": "De 1945 à 1973, la France connait une forte croissance, les Trente Glorieuses. Les familles achètent des voitures et des machines. Les femmes gagnent des droits : en 1965, elles peuvent travailler sans l’accord de leur mari, et en 1975 la loi Veil autorise l’IVG. Les jeunes, très nombreux, font entendre leur voix en mai 1968. Des travailleurs immigrés participent à la construction du pays, mais beaucoup sont mal logés. Après 1973, la croissance ralentit et le chômage augmente. Le racisme progresse, et une grande marche pour l’égalité traverse le pays en 1983."
+        }
+      ]
+    }
+  ]
+}

@@ -33,6 +33,8 @@ test('maps, timelines, charts and pictures fit a narrow screen', async ({ page }
     '5e/histoire-geographie/l-energie',
     '4e/histoire-geographie/la-revolution-francaise',
     '4e/histoire-geographie/l-afrique-de-l-ouest',
+    '3e/histoire-geographie/la-premiere-guerre-mondiale',
+    '3e/histoire-geographie/les-territoires-ultramarins',
   ]) {
     await page.goto(`/${path}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()

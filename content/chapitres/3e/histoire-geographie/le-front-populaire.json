@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "id": "le-front-populaire",
+  "title": "Le Front populaire",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer la crise de la démocratie française dans les années 1930",
+            "raconter la victoire du Front populaire et les grèves de 1936",
+            "citer ses réformes et ses limites"
+          ]
+        },
+        {
+          "id": "texte-dans-annees-1930",
+          "type": "prose",
+          "text": "Dans les années 1930, la France a pour voisines des dictatures : l’Italie de **Mussolini**, au pouvoir depuis 1922, et l’Allemagne d’**Hitler**, depuis 1933. La République française, elle aussi, est attaquée. En **1935**, des partis de gauche s’unissent pour la défendre et pour améliorer la vie des ouvriers. Ils gagnent les élections de **1936**."
+        },
+        {
+          "id": "ex-regime-politique-france-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime politique la France a-t-elle depuis 1870 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-monarchie",
+              "text": "Une monarchie",
+              "correct": false
+            },
+            {
+              "id": "choix-empire",
+              "text": "Un empire",
+              "correct": false
+            },
+            {
+              "id": "choix-republique",
+              "text": "Une république",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la Troisième République. En 1936, elle a plus de soixante ans."
+        },
+        {
+          "id": "ex-evenement-1929-declenche-crise-mondiale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement de 1929 déclenche une crise mondiale ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-effondrement-bourse-new-york",
+              "text": "L’effondrement de la Bourse de New York",
+              "correct": true
+            },
+            {
+              "id": "choix-armistice",
+              "text": "L’armistice",
+              "correct": false
+            },
+            {
+              "id": "choix-revolution-russe",
+              "text": "La révolution russe",
+              "correct": false
+            }
+          ],
+          "explanation": "Des banques et des usines ferment, le commerce recule fortement."
+        }
+      ]
+    },
+    {
+      "id": "democratie-crise",
+      "title": "Une démocratie en crise",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-democratie-parlementaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Démocratie parlementaire",
+          "text": "Dans une **démocratie parlementaire**, les citoyens élisent des députés. Le gouvernement ne peut rester en place que si les députés le soutiennent."
+        },
+        {
+          "id": "liste-crise-economique-elle",
+          "type": "list",
+          "items": [
+            "**La crise économique.** Elle touche la France à partir de **1931**. Le chômage monte, les salaires et les prix agricoles baissent.",
+            "**Des gouvernements fragiles.** La plupart ne durent que quelques mois. Ils semblent incapables d’agir.",
+            "**Des scandales.** Fin 1933, on découvre que l’escroc **Stavisky** a volé des millions, avec l’aide d’hommes politiques."
+          ]
+        },
+        {
+          "id": "texte-ligues-extreme-droite",
+          "type": "prose",
+          "text": "Des **ligues** d’extrême droite, comme l’Action française, en profitent. Beaucoup rejettent la République parlementaire, les étrangers et les Juifs. Le **6 février 1934**, elles manifestent à Paris, près de la Chambre des députés. La manifestation tourne à l’**émeute** : il y a une quinzaine de morts."
+        },
+        {
+          "id": "def-ligue",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ligue",
+          "text": "Une **ligue** est une organisation politique qui ne cherche pas d’abord à gagner des élections. Elle agit dans la rue, avec des défilés et parfois des bagarres."
+        },
+        {
+          "id": "texte-historiens-discutent-encore",
+          "type": "prose",
+          "text": "Les historiens discutent encore : la République était-elle vraiment près de tomber ce soir-là ? Ce qui est sûr, c’est que la gauche a eu **peur**. Le 12 février, des socialistes et des communistes, jusque-là adversaires, défilent ensemble."
+        },
+        {
+          "id": "ex-se-passe-t-il-6",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il le 6 février 1934 ?",
+          "competencies": ["c4.his.frontpopulaire.expliquer-crise-democratie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-hitler-visite-paris",
+              "text": "Hitler visite Paris.",
+              "correct": false
+            },
+            {
+              "id": "choix-manifestation-ligues-tourne-emeute",
+              "text": "Une manifestation des ligues tourne à l’émeute à Paris.",
+              "correct": true
+            },
+            {
+              "id": "choix-leon-blum-devient-chef",
+              "text": "Léon Blum devient chef du gouvernement.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des manifestants essaient d’approcher la Chambre des députés. La police tire."
+        },
+        {
+          "id": "ex-affaiblit-democratie-francaise-dans-annees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui affaiblit la démocratie française dans les années 1930 ?",
+          "competencies": ["c4.his.frontpopulaire.expliquer-crise-democratie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-perte-alsace-lorraine",
+              "text": "La perte de l’Alsace-Lorraine",
+              "correct": false
+            },
+            {
+              "id": "choix-scandales-politiques",
+              "text": "Des scandales politiques",
+              "correct": true
+            },
+            {
+              "id": "choix-interdiction-partis",
+              "text": "L’interdiction des partis",
+              "correct": false
+            },
+            {
+              "id": "choix-chomage",
+              "text": "Le chômage",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Alsace-Moselle est revenue à la France en 1919, et les partis restent libres."
+        },
+        {
+          "id": "ex-effet-6-fevrier-1934-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel effet le 6 février 1934 a-t-il sur la gauche ?",
+          "competencies": ["c4.his.frontpopulaire.expliquer-crise-democratie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-pousse-s-unir",
+              "text": "Il la pousse à s’unir.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-pousse-quitter-france",
+              "text": "Il la pousse à quitter la France.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-fait-disparaitre",
+              "text": "Il la fait disparaitre.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’exemple de l’Allemagne, où la gauche divisée n’a pas réussi à arrêter Hitler, a marqué les esprits."
+        }
+      ]
+    },
+    {
+      "id": "victoire-1936",
+      "title": "La victoire de 1936",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-front-populaire-reunit",
+          "type": "prose",
+          "text": "Le **Front populaire** réunit trois partis : les **socialistes** (SFIO), les **radicaux** et les **communistes**. Leur slogan : « Le pain, la paix, la liberté ». Ils gagnent les élections législatives d’**avril-mai 1936**."
+        },
+        {
+          "id": "image-blum",
+          "type": "image",
+          "asset": "images/le-front-populaire/blum.webp",
+          "alt": "Portrait photographique en noir et blanc d’un homme d’âge mûr. Il porte de petites lunettes rondes, une grosse moustache, une cravate et un manteau sombre.",
+          "caption": "Léon Blum en 1927. En juin 1936, il devient le premier socialiste à diriger un gouvernement en France.",
+          "credit": "Agence Meurisse. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 850,
+          "height": 1100
+        },
+        {
+          "id": "texte-leon-blum-devient",
+          "type": "prose",
+          "text": "**Léon Blum** devient président du Conseil, c’est-à-dire chef du gouvernement. Les communistes soutiennent son gouvernement, mais n’y entrent pas. Comme Blum est juif et socialiste, il est la cible de violentes attaques **antisémites** dans la presse et même à la Chambre."
+        },
+        {
+          "id": "image-greve",
+          "type": "image",
+          "asset": "images/le-front-populaire/greve.webp",
+          "alt": "Photographie sépia. Une trentaine d’ouvriers, souvent en casquette, posent devant un bâtiment de briques. Deux d’entre eux tiennent un accordéon. Devant eux, un grand panneau : « C.G.T. Tours à cylindres. Grève 1936. Tout va très bien. »",
+          "caption": "Des ouvriers en grève à Amnéville (Moselle), en 1936.",
+          "credit": "Photographe inconnu. Mise en ligne : Daniel Malys. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 870
+        },
+        {
+          "id": "texte-avant-meme-blum",
+          "type": "prose",
+          "text": "Avant même que Blum prenne ses fonctions, des **grèves** éclatent. Environ **deux millions** de salariés cessent le travail. Fait nouveau, beaucoup **occupent** leur usine : ils y dorment, y mangent et y dansent. Ils veulent que la victoire change vraiment leur vie."
+        },
+        {
+          "id": "ex-quels-partis-forment-front-populaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels partis forment le Front populaire ?",
+          "competencies": ["c4.his.frontpopulaire.raconter-victoire-1936"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-communistes",
+              "text": "Les communistes",
+              "correct": true
+            },
+            {
+              "id": "choix-ligues-extreme-droite",
+              "text": "Les ligues d’extrême droite",
+              "correct": false
+            },
+            {
+              "id": "choix-parti-nazi",
+              "text": "Le parti nazi",
+              "correct": false
+            },
+            {
+              "id": "choix-socialistes",
+              "text": "Les socialistes",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut y ajouter les radicaux, un parti du centre gauche."
+        },
+        {
+          "id": "ex-sur-photographie-greve-detail-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de la grève, quel détail montre une ambiance de fête ?",
+          "competencies": ["c4.his.frontpopulaire.raconter-victoire-1936"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-greve"
+          },
+          "choices": [
+            {
+              "id": "choix-casquettes",
+              "text": "Des casquettes",
+              "correct": false
+            },
+            {
+              "id": "choix-accordeons",
+              "text": "Des accordéons",
+              "correct": true
+            },
+            {
+              "id": "choix-mur-briques",
+              "text": "Un mur de briques",
+              "correct": false
+            }
+          ],
+          "explanation": "Les grévistes organisent des bals et des concerts dans les usines occupées."
+        },
+        {
+          "id": "ex-y-t-il-nouveau-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’y a-t-il de nouveau dans les grèves de 1936 ?",
+          "competencies": ["c4.his.frontpopulaire.raconter-victoire-1936"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ouvriers-n-ont-jamais",
+              "text": "Les ouvriers n’ont jamais fait grève avant.",
+              "correct": false
+            },
+            {
+              "id": "choix-patrons-font-greve",
+              "text": "Les patrons font grève.",
+              "correct": false
+            },
+            {
+              "id": "choix-ouvriers-occupent-leur-usine",
+              "text": "Les ouvriers occupent leur usine.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ainsi, le patron ne peut pas remplacer les grévistes. Le droit de grève existe, lui, depuis 1864."
+        }
+      ]
+    },
+    {
+      "id": "reformes-leurs-limites",
+      "title": "Des réformes, et leurs limites",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-blum",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Léon Blum",
+          "work": "Déclaration à la radio",
+          "date": "5 juin 1936",
+          "edition": "Publiée dans L’Exercice du pouvoir, Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "La semaine de 40 heures, Les contrats collectifs, Les congés payés. C’est-à-dire les principales réformes réclamées par le monde ouvrier."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "contrats collectifs",
+              "definition": "des accords entre patrons et syndicats, valables pour tous les ouvriers d’un métier"
+            },
+            {
+              "term": "congés payés",
+              "definition": "des vacances pendant lesquelles on touche son salaire"
+            }
+          ]
+        },
+        {
+          "id": "texte-dans-nuit-7",
+          "type": "prose",
+          "text": "Dans la nuit du 7 au 8 juin 1936, patrons et syndicats signent les **accords Matignon**. Les salaires augmentent de **7 à 15 %**. Les ouvriers peuvent élire des **délégués**. Puis le Parlement vote plusieurs lois."
+        },
+        {
+          "id": "tableau-grandes-reformes",
+          "type": "table",
+          "headers": ["Réforme de 1936", "Ce que cela change"],
+          "rows": [
+            [
+              "**Deux semaines de congés payés**",
+              "Des salariés ont pour la première fois des vacances sans perdre leur salaire"
+            ],
+            [
+              "**Semaine de 40 heures**, au lieu de 48",
+              "Plus de temps libre, et l’espoir de créer des emplois"
+            ],
+            [
+              "École obligatoire jusqu’à **14 ans**, au lieu de 13",
+              "Une année d’étude de plus pour tous"
+            ],
+            [
+              "Trois femmes au gouvernement",
+              "Une première, alors que les femmes ne votent pas encore"
+            ]
+          ],
+          "caption": "Les grandes réformes"
+        },
+        {
+          "id": "texte-billet-train-prix",
+          "type": "prose",
+          "text": "Un billet de train à prix réduit est créé pour les vacances. Dès l’été 1936, environ **600 000** personnes l’utilisent. Beaucoup d’autres restent chez elles ou aident leur famille à la ferme. Mais l’idée que **tout le monde a droit aux vacances** est née."
+        },
+        {
+          "id": "liste-economie-prix-montent",
+          "type": "list",
+          "items": [
+            "**L’économie.** Les prix montent et mangent une partie de la hausse des salaires. Blum annonce une « pause » dans les réformes en février 1937.",
+            "**La politique.** Le patronat et la droite s’opposent à lui. Ses alliés se divisent. Blum démissionne en juin **1937**. L’union éclate en 1938.",
+            "**La guerre.** En Espagne, le général **Franco** se soulève contre la République en juillet 1936. Blum décide officiellement de ne pas intervenir, ce que les communistes lui reprochent."
+          ]
+        },
+        {
+          "id": "ex-apres-extrait-reclamait-ces-reformes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’extrait, qui réclamait ces réformes ?",
+          "competencies": ["c4.his.frontpopulaire.citer-reformes-1936"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-blum"
+          },
+          "choices": [
+            {
+              "id": "choix-ligues",
+              "text": "Les ligues",
+              "correct": false
+            },
+            {
+              "id": "choix-armee",
+              "text": "L’armée",
+              "correct": false
+            },
+            {
+              "id": "choix-monde-ouvrier",
+              "text": "Le monde ouvrier",
+              "correct": true
+            }
+          ],
+          "explanation": "Blum rappelle que son gouvernement répond aux demandes des travailleurs."
+        },
+        {
+          "id": "ex-comment-s-appellent-vacances-pendant",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment s’appellent les vacances pendant lesquelles on touche son salaire ?",
+          "competencies": ["c4.his.frontpopulaire.citer-reformes-1936"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["congés payés", "les congés payés", "des congés payés", "congé payé"],
+          "caseSensitive": false,
+          "explanation": "Deux semaines en 1936. Aujourd’hui, cinq semaines."
+        },
+        {
+          "id": "ex-quelles-limites-rencontre-front-populaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles limites rencontre le Front populaire ?",
+          "competencies": ["c4.his.frontpopulaire.citer-reformes-1936"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-absence-electeurs",
+              "text": "L’absence d’électeurs",
+              "correct": false
+            },
+            {
+              "id": "choix-divisions-entre-ses-partis",
+              "text": "Les divisions entre ses partis",
+              "correct": true
+            },
+            {
+              "id": "choix-refus-conges-par-ouvriers",
+              "text": "Le refus des congés par les ouvriers",
+              "correct": false
+            },
+            {
+              "id": "choix-hausse-prix",
+              "text": "La hausse des prix",
+              "correct": true
+            }
+          ],
+          "explanation": "Blum gouverne environ un an, mais ses lois sociales marquent durablement le pays."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 13,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.frontpopulaire.raconter-victoire-1936"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "En {}, le Front populaire gagne les élections. Léon {} devient chef du gouvernement.",
+          "bank": ["1929", "1936", "Blum", "Franco"],
+          "expected": ["1936", "Blum"],
+          "explanation": "Le gouvernement se forme le 4 juin 1936."
+        },
+        {
+          "id": "ex-dans-ordre-ces-faits-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces faits se passent-ils ?",
+          "competencies": [
+            "c4.his.frontpopulaire.expliquer-crise-democratie",
+            "c4.his.frontpopulaire.raconter-victoire-1936"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-emeute-6-fevrier-elections",
+              "text": "Émeute du 6 février, élections, grèves, démission de Blum",
+              "correct": true
+            },
+            {
+              "id": "choix-greves-emeute-6-fevrier",
+              "text": "Grèves, émeute du 6 février, démission de Blum, élections",
+              "correct": false
+            },
+            {
+              "id": "choix-elections-demission-blum-emeute",
+              "text": "Élections, démission de Blum, émeute du 6 février, grèves",
+              "correct": false
+            }
+          ],
+          "explanation": "1934, avril-mai 1936, mai-juin 1936, juin 1937."
+        },
+        {
+          "id": "ex-pourquoi-presence-trois-femmes-gouvernement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la présence de trois femmes au gouvernement est-elle étonnante en 1936 ?",
+          "competencies": ["c4.his.frontpopulaire.citer-reformes-1936"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-femmes-votent-depuis-1848",
+              "text": "Les femmes votent depuis 1848.",
+              "correct": false
+            },
+            {
+              "id": "choix-femmes-n-ont-alors",
+              "text": "Les femmes n’ont alors ni le droit de voter, ni celui d’être élues à la Chambre.",
+              "correct": true
+            },
+            {
+              "id": "choix-femmes-n-ont-pas",
+              "text": "Les femmes n’ont pas le droit de travailler.",
+              "correct": false
+            }
+          ],
+          "explanation": "Irène Joliot-Curie, Suzanne Lacore et Cécile Brunschvicg sont sous-secrétaires d’État. Le droit de vote viendra en 1944."
+        },
+        {
+          "id": "ex-journal-1936-ecrit-tous-francais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un journal de 1936 écrit que « tous les Français partent à la mer ». Que peux-tu répondre ?",
+          "competencies": ["c4.his.frontpopulaire.citer-reformes-1936"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-exact",
+              "text": "C’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-salaries-ne-partent",
+              "text": "Beaucoup de salariés ne partent pas encore, faute d’argent.",
+              "correct": true
+            },
+            {
+              "id": "choix-personne-n-parti-1936",
+              "text": "Personne n’est parti en 1936.",
+              "correct": false
+            }
+          ],
+          "explanation": "Environ 600 000 billets spéciaux sont vendus. Le tourisme de masse vient surtout après la guerre."
+        },
+        {
+          "id": "ex-presente-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente en six ou sept phrases le Front populaire.",
+          "competencies": [
+            "c4.his.frontpopulaire.expliquer-crise-democratie",
+            "c4.his.frontpopulaire.raconter-victoire-1936",
+            "c4.his.frontpopulaire.citer-reformes-1936"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 9,
+          "steps": [
+            "Explique la situation de la France avant 1936.",
+            "Raconte la victoire et les grèves.",
+            "Cite deux réformes et une limite."
+          ],
+          "checklist": [
+            "J’ai cité Léon Blum.",
+            "J’ai donné deux dates.",
+            "J’ai expliqué ce que changent les réformes."
+          ],
+          "solution": "Au début des années 1930, la France connait le chômage et des scandales. Le 6 février 1934, des ligues d’extrême droite manifestent violemment à Paris. Inquiets pour la République, les partis de gauche s’unissent dans le Front populaire. Ils gagnent les élections de 1936 et Léon Blum devient chef du gouvernement. Environ deux millions de salariés font grève et occupent souvent leur usine. Ils obtiennent des hausses de salaire, deux semaines de congés payés et la semaine de 40 heures. Mais les prix montent, la coalition se divise, et Blum démissionne en 1937."
+        }
+      ]
+    }
+  ]
+}

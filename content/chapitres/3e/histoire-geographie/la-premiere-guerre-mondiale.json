@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "id": "la-premiere-guerre-mondiale",
+  "title": "La Première Guerre mondiale",
+  "subject": "histoire-geographie",
+  "level": "3e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 40,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer et raconter les grandes phases de la guerre",
+            "décrire la vie et la violence dans les tranchées",
+            "dresser le bilan de la guerre et expliquer les traités de paix"
+          ]
+        },
+        {
+          "id": "texte-ete-1914-beaucoup",
+          "type": "prose",
+          "text": "À l’été **1914**, beaucoup de soldats pensent que la guerre sera courte. Elle dure plus de **quatre ans**. Elle tue environ **dix millions** de soldats. Comment un conflit européen est-il devenu une guerre mondiale ?"
+        },
+        {
+          "id": "ex-vers-1914-possedent-royaume-uni",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vers 1914, que possèdent le Royaume-Uni et la France hors d’Europe ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grands-empires-coloniaux",
+              "text": "De grands empires coloniaux",
+              "correct": true
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-aucun-territoire",
+              "text": "Aucun territoire",
+              "correct": false
+            }
+          ],
+          "explanation": "Des soldats et des travailleurs d’Afrique, d’Inde et d’Indochine seront donc entrainés dans la guerre."
+        },
+        {
+          "id": "ex-territoire-france-t-elle-perdu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel territoire la France a-t-elle perdu en 1871, après sa défaite contre la Prusse ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bretagne",
+              "text": "La Bretagne",
+              "correct": false
+            },
+            {
+              "id": "choix-corse",
+              "text": "La Corse",
+              "correct": false
+            },
+            {
+              "id": "choix-alsace-partie-lorraine",
+              "text": "L’Alsace et une partie de la Lorraine",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce souvenir reste vif en 1914."
+        }
+      ]
+    },
+    {
+      "id": "1914-1918-quatre-ans-guerre",
+      "title": "1914-1918 : quatre ans de guerre",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-28-juin-1914",
+          "type": "prose",
+          "text": "Le 28 juin 1914, l’héritier d’Autriche-Hongrie est assassiné à **Sarajevo** par un jeune nationaliste serbe de Bosnie. L’Autriche-Hongrie attaque la Serbie. Par le jeu des **alliances**, presque toute l’Europe entre en guerre en quelques jours."
+        },
+        {
+          "id": "carte-camps",
+          "type": "map",
+          "base": "europe-large",
+          "alt": "Carte de l’Europe en aout 1914. D’un côté : la France, le Royaume-Uni et l’Empire russe. De l’autre : l’Allemagne, l’Autriche-Hongrie et l’Empire ottoman, qui entre en guerre à l’automne. Trois lieux sont placés : Sarajevo, la Marne et Verdun.",
+          "caption": "Les principales puissances des deux camps en 1914 (zones simplifiées ; la Serbie et la Belgique, alliées de la France, ne sont pas coloriées)",
+          "places": [
+            {
+              "name": "Sarajevo",
+              "at": [18.4, 43.9],
+              "side": "right"
+            },
+            {
+              "name": "Marne",
+              "at": [3.6, 48.95],
+              "side": "left"
+            },
+            {
+              "name": "Verdun",
+              "at": [5.4, 49.2],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "France",
+              "tone": 1,
+              "ring": [
+                [-4.5, 48.4],
+                [-1.5, 48.7],
+                [1.6, 50.9],
+                [5, 49.6],
+                [7, 48.2],
+                [6.2, 46.3],
+                [7.4, 43.8],
+                [3.1, 42.6],
+                [-1.6, 43.4],
+                [-1.2, 46]
+              ]
+            },
+            {
+              "name": "Royaume-Uni",
+              "tone": 1,
+              "ring": [
+                [-5.5, 50.1],
+                [1.3, 51.2],
+                [1.5, 52.8],
+                [-1.6, 55],
+                [-2, 57.5],
+                [-5, 58.5],
+                [-5.2, 56],
+                [-3, 54.5],
+                [-4.7, 52.8],
+                [-5, 51.7]
+              ]
+            },
+            {
+              "name": "Empire russe",
+              "tone": 1,
+              "ring": [
+                [21.2, 56],
+                [24, 59.2],
+                [30, 60.5],
+                [44.5, 60.8],
+                [44.5, 47.5],
+                [39, 47],
+                [33, 46.2],
+                [28.5, 45.5],
+                [26.5, 48.5],
+                [22.5, 50.5],
+                [18.5, 51],
+                [19, 53.2],
+                [22.7, 54.5]
+              ]
+            },
+            {
+              "name": "Allemagne",
+              "tone": 2,
+              "ring": [
+                [6.2, 51.5],
+                [7, 53.5],
+                [9, 54.8],
+                [14, 54],
+                [19.5, 54.4],
+                [22.5, 55],
+                [22.3, 53.8],
+                [18.6, 53],
+                [17.8, 51],
+                [18.5, 50],
+                [14.8, 50.9],
+                [12.3, 50.2],
+                [13.7, 48.8],
+                [12.8, 47.7],
+                [7.6, 47.6],
+                [7.2, 49],
+                [6.2, 49.6]
+              ]
+            },
+            {
+              "name": "Autriche-Hongrie",
+              "tone": 2,
+              "ring": [
+                [10.5, 47.3],
+                [13, 47.9],
+                [14, 48.9],
+                [12.6, 50.2],
+                [15, 50.7],
+                [19, 49.8],
+                [23, 50.3],
+                [26, 48.3],
+                [26.3, 46],
+                [22.5, 44.7],
+                [19, 44.6],
+                [18.5, 42.6],
+                [15.2, 44.4],
+                [13.8, 45.2],
+                [11, 46]
+              ]
+            },
+            {
+              "name": "Empire ottoman",
+              "tone": 2,
+              "ring": [
+                [26.5, 41.3],
+                [29, 41],
+                [35, 42],
+                [41, 41.2],
+                [44.3, 39.5],
+                [44.6, 37.3],
+                [41, 36.8],
+                [36.2, 36.2],
+                [32, 36.2],
+                [28.2, 36.9],
+                [26.4, 39.3]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-quels-etats-combattent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, quels États combattent du même côté en aout 1914 ?",
+          "competencies": ["c4.his.grandeguerre.raconter-phases"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-allemagne",
+              "text": "L’Allemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-russe",
+              "text": "L’Empire russe",
+              "correct": true
+            },
+            {
+              "id": "choix-autriche-hongrie",
+              "text": "L’Autriche-Hongrie",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": true
+            }
+          ],
+          "explanation": "La France, le Royaume-Uni et la Russie forment la Triple-Entente."
+        },
+        {
+          "id": "texte-france-royaume-uni",
+          "type": "prose",
+          "text": "La France, le Royaume-Uni et la Russie forment la **Triple-Entente**. En face, l’Allemagne et l’Autriche-Hongrie sont les **Empires centraux**. L’Italie, alliée de l’Allemagne avant la guerre, reste d’abord neutre. En 1915, elle rejoint l’Entente."
+        },
+        {
+          "id": "etapes-trois-grandes-phases",
+          "type": "steps",
+          "title": "Trois grandes phases",
+          "steps": [
+            {
+              "text": "**1914, la guerre de mouvement.** L’armée allemande traverse la Belgique et approche de Paris. Elle est arrêtée sur la **Marne**, en septembre."
+            },
+            {
+              "text": "**Fin 1914-début 1918, la guerre de position.** À l’ouest, les soldats creusent des **tranchées**, de la mer du Nord à la Suisse. Chaque camp essaie de percer les lignes de l’autre, sans y arriver. En **1916**, la bataille de **Verdun** dure dix mois."
+            },
+            {
+              "text": "**1918, le retour du mouvement.** L’Allemagne attaque au printemps, puis recule. Elle signe l’**armistice** le **11 novembre 1918**."
+            }
+          ]
+        },
+        {
+          "id": "def-armistice",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Armistice",
+          "text": "Un **armistice** est un accord qui arrête les combats. Ce n’est pas encore la paix : il faut ensuite signer un **traité**."
+        },
+        {
+          "id": "texte-1917-annee-bascule",
+          "type": "prose",
+          "text": "**1917** est une année de bascule. Les **États-Unis** entrent en guerre aux côtés de l’Entente. La **Russie**, en pleine révolution, arrête de combattre à la fin de l’année."
+        },
+        {
+          "id": "frise-guerre",
+          "type": "timeline",
+          "title": "La Grande Guerre, année par année",
+          "from": 1914,
+          "to": 1919,
+          "step": 1,
+          "periods": [
+            {
+              "name": "Mouvement",
+              "from": 1914,
+              "to": 1915,
+              "tone": 1
+            },
+            {
+              "name": "Guerre de position",
+              "from": 1915,
+              "to": 1918,
+              "tone": 2
+            },
+            {
+              "name": "Mouvement",
+              "from": 1918,
+              "to": 1919,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "Marne",
+              "year": 1914
+            },
+            {
+              "name": "Verdun",
+              "year": 1916
+            },
+            {
+              "name": "Entrée des États-Unis",
+              "year": 1917
+            },
+            {
+              "name": "Armistice",
+              "year": 1918
+            },
+            {
+              "name": "Traité de Versailles",
+              "year": 1919
+            }
+          ]
+        },
+        {
+          "id": "ex-comment-appelle-t-on-phase",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment appelle-t-on la phase où les armées ne bougent presque plus ?",
+          "competencies": ["c4.his.grandeguerre.raconter-phases"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-mouvement",
+              "text": "La guerre de mouvement",
+              "correct": false
+            },
+            {
+              "id": "choix-guerre-position",
+              "text": "La guerre de position",
+              "correct": true
+            },
+            {
+              "id": "choix-guerre-froide",
+              "text": "La guerre froide",
+              "correct": false
+            }
+          ],
+          "explanation": "Les lignes bougent de quelques kilomètres, pour des centaines de milliers de morts."
+        },
+        {
+          "id": "ex-se-passe-t-il-1917",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en 1917 ?",
+          "competencies": ["c4.his.grandeguerre.raconter-phases"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-armistice-signe",
+              "text": "L’armistice est signé.",
+              "correct": false
+            },
+            {
+              "id": "choix-russie-arrete-combattre",
+              "text": "La Russie arrête de combattre.",
+              "correct": true
+            },
+            {
+              "id": "choix-bataille-marne-commence",
+              "text": "La bataille de la Marne commence.",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis-entrent-guerre",
+              "text": "Les États-Unis entrent en guerre.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Entente perd un allié et en gagne un autre, très puissant par ses usines et sa population."
+        }
+      ]
+    },
+    {
+      "id": "dans-tranchees",
+      "title": "Dans les tranchées",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-tranchee",
+          "type": "image",
+          "asset": "images/la-premiere-guerre-mondiale/tranchee.webp",
+          "alt": "Photographie ancienne. Des soldats casqués sont assis au fond d’un trou creusé dans une terre pleine de pierres. D’autres casques dépassent plus haut. Autour d’eux, le sol est entièrement retourné.",
+          "caption": "Des soldats français du 87e régiment dans leur tranchée, à la cote 304, près de Verdun, en 1916.",
+          "credit": "Photographe inconnu, 1916. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 360
+        },
+        {
+          "id": "texte-barbusse",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Henri Barbusse",
+          "work": "Le Feu. Journal d’une escouade, chapitre 2",
+          "date": "1916",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "On distingue de longs fossés en lacis où le résidu de nuit s’accumule. C’est la tranchée. Le fond en est tapissé d’une couche visqueuse d’où le pied se décolle à chaque pas avec bruit (…)."
+            },
+            {
+              "text": "Je vois des ombres émerger de ces puits latéraux, et se mouvoir, masses énormes et difformes : des espèces d’ours qui pataugent et grognent. C’est nous."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "en lacis",
+              "definition": "qui se croisent comme un labyrinthe"
+            },
+            {
+              "term": "visqueuse",
+              "definition": "épaisse et collante"
+            },
+            {
+              "term": "difformes",
+              "definition": "qui n’ont pas une forme normale"
+            },
+            {
+              "term": "puits latéraux",
+              "definition": "ici : les abris creusés sur les côtés de la tranchée"
+            }
+          ]
+        },
+        {
+          "id": "texte-henri-barbusse-s",
+          "type": "prose",
+          "text": "**Henri Barbusse** s’est engagé comme soldat en 1914, à 41 ans. Il publie *Le Feu* en pleine guerre. C’est un **roman**, mais il s’appuie sur ce qu’il a vécu. Il compare les soldats à des **ours** : la boue, le froid et les couvertures leur font perdre leur allure d’hommes."
+        },
+        {
+          "id": "liste-armes-industrielles-verdun",
+          "type": "list",
+          "items": [
+            "**Les armes industrielles.** À Verdun, les deux camps tirent des dizaines de millions d’**obus**. L’artillerie, c’est-à-dire les gros canons, tue le plus. La mitrailleuse arrête les attaques. Les **gaz** de combat sont utilisés en masse à partir de 1915.",
+            "**La vie quotidienne.** Les soldats ont froid, ils attendent, ils vivent avec les rats et les poux. Ils se relaient en première ligne.",
+            "**Les liens.** Les lettres, les colis et les camarades aident à tenir. Des milliards de lettres circulent pendant la guerre."
+          ]
+        },
+        {
+          "id": "def-violence-masse",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Violence de masse",
+          "text": "On parle de **violence de masse** quand des armes puissantes tuent et blessent un très grand nombre de personnes, souvent sans que l’on voie l’ennemi."
+        },
+        {
+          "id": "texte-printemps-1917-apres",
+          "type": "prose",
+          "text": "Au printemps **1917**, après l’échec d’une offensive très meurtrière au **Chemin des Dames**, des soldats français refusent de remonter à l’assaut. Ce sont les **mutineries**. La plupart ne veulent pas déserter : ils refusent des attaques qu’ils jugent inutiles. Environ 500 condamnations à mort sont prononcées. Une trentaine de mutins ou un peu plus sont **fusillés**."
+        },
+        {
+          "id": "ex-dans-extrait-montre-comparaison-avec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans l’extrait, que montre la comparaison avec des ours ?",
+          "competencies": ["c4.his.grandeguerre.decrire-vie-tranchees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-barbusse"
+          },
+          "choices": [
+            {
+              "id": "choix-soldats-chassent-animaux",
+              "text": "Les soldats chassent des animaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-soldats-ne-ressemblent-plus",
+              "text": "Les soldats ne ressemblent plus à des hommes, sous la boue et les couvertures.",
+              "correct": true
+            },
+            {
+              "id": "choix-soldats-sont-devenus-plus",
+              "text": "Les soldats sont devenus plus forts.",
+              "correct": false
+            }
+          ],
+          "explanation": "Barbusse parle d’« espèces d’ours qui pataugent et grognent », puis il ajoute : « C’est nous. »"
+        },
+        {
+          "id": "ex-arme-tue-plus-pendant-cette",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle arme tue le plus pendant cette guerre ?",
+          "competencies": ["c4.his.grandeguerre.decrire-vie-tranchees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-artillerie",
+              "text": "L’artillerie",
+              "correct": true
+            },
+            {
+              "id": "choix-sabre",
+              "text": "Le sabre",
+              "correct": false
+            },
+            {
+              "id": "choix-char-assaut",
+              "text": "Le char d’assaut",
+              "correct": false
+            }
+          ],
+          "explanation": "Les obus causent la majorité des morts et des blessures."
+        },
+        {
+          "id": "ex-roman-ecrit-par-ancien-soldat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un roman écrit par un ancien soldat peut-il servir à l’historien ?",
+          "competencies": ["c4.his.grandeguerre.decrire-vie-tranchees"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-roman-toujours-faux",
+              "text": "Non, un roman est toujours faux",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-tout-y-forcement",
+              "text": "Oui, tout y est forcément exact",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-condition-comparer-avec",
+              "text": "Oui, à condition de le comparer avec d’autres sources",
+              "correct": true
+            }
+          ],
+          "explanation": "Il apprend beaucoup sur ce que les soldats ont ressenti. Mais l’auteur choisit et arrange ce qu’il raconte."
+        }
+      ]
+    },
+    {
+      "id": "bilan-paix",
+      "title": "Le bilan et la paix",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "graphique-soldats-morts-pendant",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Soldats morts pendant la guerre, ordre de grandeur",
+          "yLabel": "Morts (en millions)",
+          "series": [
+            {
+              "label": "Morts (en millions)",
+              "data": [
+                {
+                  "label": "Allemagne",
+                  "value": 2
+                },
+                {
+                  "label": "Russie",
+                  "value": 1.8
+                },
+                {
+                  "label": "France",
+                  "value": 1.4
+                },
+                {
+                  "label": "Autriche-Hongrie",
+                  "value": 1.2
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres. Allemagne : environ 2 millions de soldats morts. Russie : 1,8 million. France : 1,4 million. Autriche-Hongrie : 1,2 million.",
+          "caption": "Ordres de grandeur : les chiffres varient un peu selon les historiens."
+        },
+        {
+          "id": "ex-lis-graphique-pays-perd-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lis le graphique : quel pays perd le plus de soldats ?",
+          "competencies": ["c4.his.grandeguerre.expliquer-bilan-paix"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-autriche-hongrie",
+              "text": "L’Autriche-Hongrie",
+              "correct": false
+            },
+            {
+              "id": "choix-allemagne",
+              "text": "L’Allemagne",
+              "correct": true
+            }
+          ],
+          "explanation": "Environ 2 millions. Mais la France, moins peuplée, perd une plus grande part de ses jeunes hommes."
+        },
+        {
+          "id": "texte-france-40-millions",
+          "type": "prose",
+          "text": "Une France de 40 millions d’habitants perd **1,4 million** d’hommes, souvent jeunes. Des millions d’autres reviennent blessés. Les plus gravement touchés au visage sont appelés les **gueules cassées**. Presque chaque commune élève un **monument aux morts**."
+        },
+        {
+          "id": "image-traite",
+          "type": "image",
+          "asset": "images/la-premiere-guerre-mondiale/traite.webp",
+          "alt": "Peinture d’une immense salle dorée, avec de hautes arcades de miroirs. Tout en bas, des hommes en costume sombre sont assis derrière une longue table. Devant eux, un homme vu de dos se penche pour signer un papier.",
+          "caption": "*La Signature de la paix dans la galerie des Glaces*, par William Orpen (1919).",
+          "credit": "William Orpen. Imperial War Museum, Londres. Wikimedia Commons, domaine public",
+          "width": 918,
+          "height": 1100
+        },
+        {
+          "id": "texte-231",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Traité de Versailles",
+          "work": "Article 231",
+          "date": "28 juin 1919",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "(…) l’Allemagne reconnaît que l’Allemagne et ses alliés sont responsables, pour les avoir causés, de toutes les pertes et de tous les dommages subis par les Gouvernements (…)"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "dommages",
+              "definition": "les destructions et les pertes causées par la guerre"
+            }
+          ]
+        },
+        {
+          "id": "texte-traite-versailles-signe",
+          "type": "prose",
+          "text": "Le **traité de Versailles** est signé le **28 juin 1919**. Les vainqueurs en ont fixé les conditions. L’Allemagne :"
+        },
+        {
+          "id": "liste-declaree-responsable-guerre",
+          "type": "list",
+          "items": [
+            "est déclarée **responsable** de la guerre et doit payer des **réparations**, c’est-à-dire de très grosses sommes ;",
+            "rend l’**Alsace-Moselle** à la France et perd environ un septième de son territoire ;",
+            "ne peut garder qu’une armée de 100 000 hommes."
+          ]
+        },
+        {
+          "id": "texte-beaucoup-allemands-parlent",
+          "type": "prose",
+          "text": "Beaucoup d’Allemands parlent d’un *Diktat*, une paix imposée. L’**Autriche-Hongrie** s’est effondrée à la fin de 1918. D’autres traités confirment sa disparition et démembrent l’**Empire ottoman**. De nouveaux États naissent ou renaissent, comme la **Pologne**, la **Tchécoslovaquie** et la **Yougoslavie**. La **Société des Nations** (SDN) est créée pour éviter une nouvelle guerre. Les États-Unis n’y entrent pas."
+        },
+        {
+          "id": "ex-apres-article-231-responsable-dommages",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’article 231, qui est responsable des dommages de la guerre ?",
+          "competencies": ["c4.his.grandeguerre.expliquer-bilan-paix"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-231"
+          },
+          "choices": [
+            {
+              "id": "choix-france-ses-allies",
+              "text": "La France et ses alliés",
+              "correct": false
+            },
+            {
+              "id": "choix-allemagne-ses-allies",
+              "text": "L’Allemagne et ses alliés",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-pays-egalite",
+              "text": "Tous les pays, à égalité",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est cet article qui justifie les réparations. Il choque beaucoup d’Allemands."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-cette-paix",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que cette paix est fragile ?",
+          "competencies": ["c4.his.grandeguerre.expliquer-bilan-paix"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-beaucoup-allemands-trouvent-injuste",
+              "text": "Beaucoup d’Allemands la trouvent injuste.",
+              "correct": true
+            },
+            {
+              "id": "choix-allemagne-garde-tout-son",
+              "text": "L’Allemagne garde tout son territoire.",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis-n-entrent",
+              "text": "Les États-Unis n’entrent pas dans la SDN.",
+              "correct": true
+            },
+            {
+              "id": "choix-aucun-etat-nouveau-n",
+              "text": "Aucun État nouveau n’est créé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une paix est plus solide quand les vaincus l’acceptent et quand de grands États la protègent."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 15,
+      "blocks": [
+        {
+          "id": "ex-bataille-commence-fevrier-1916-dure",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quelle bataille commence en février 1916 et dure dix mois ?",
+          "competencies": ["c4.his.grandeguerre.raconter-phases"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Verdun", "la bataille de Verdun", "bataille de Verdun"],
+          "caseSensitive": false,
+          "explanation": "Environ 300 000 soldats français et allemands y meurent ou disparaissent."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.grandeguerre.raconter-phases"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’{} du 11 novembre 1918 arrête les combats. Le {} de Versailles est signé en {}.",
+          "bank": ["1914", "1919", "armistice", "assaut", "traité"],
+          "expected": ["armistice", "traité", "1919"],
+          "explanation": "D’abord on arrête de se battre, ensuite on négocie la paix."
+        },
+        {
+          "id": "ex-font-mutins-1917",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les mutins de 1917 ?",
+          "competencies": ["c4.his.grandeguerre.decrire-vie-tranchees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-refusent-attaques-ils",
+              "text": "Ils refusent des attaques qu’ils jugent inutiles.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-rejoignent-armee-allemande",
+              "text": "Ils rejoignent l’armée allemande.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-reclament-poursuite-assauts",
+              "text": "Ils réclament la poursuite des assauts.",
+              "correct": false
+            }
+          ],
+          "explanation": "Après le Chemin des Dames, ils n’acceptent plus d’être envoyés à la mort sans résultat."
+        },
+        {
+          "id": "ex-touche-deux-mots-montrent-tranchee",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui montrent que la tranchée est un lieu sale.",
+          "competencies": ["c4.his.grandeguerre.decrire-vie-tranchees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "passage": "Le fond de la tranchée est couvert d’une boue profonde, et l’abri est plein de rats qui courent la nuit.",
+          "expected": [9, 17],
+          "explanation": "La saleté, le froid et l’attente usent les soldats autant que les combats."
+        },
+        {
+          "id": "ex-devient-autriche-hongrie-apres-guerre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que devient l’Autriche-Hongrie après la guerre ?",
+          "competencies": ["c4.his.grandeguerre.expliquer-bilan-paix"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-annexe-allemagne",
+              "text": "Elle annexe l’Allemagne.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-disparait-plusieurs-etats",
+              "text": "Elle disparait, et plusieurs États la remplacent.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-garde-ses-frontieres",
+              "text": "Elle garde ses frontières de 1914.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Autriche et la Hongrie deviennent deux petits États. La Tchécoslovaquie et la Yougoslavie apparaissent."
+        },
+        {
+          "id": "ex-explique-six-ou-sept-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en six ou sept phrases pourquoi les soldats de la Première Guerre mondiale ont connu une violence nouvelle.",
+          "competencies": [
+            "c4.his.grandeguerre.raconter-phases",
+            "c4.his.grandeguerre.decrire-vie-tranchees"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 10,
+          "steps": [
+            "Situe la guerre : dates et camps.",
+            "Décris deux armes ou deux formes de violence.",
+            "Décris la vie dans les tranchées.",
+            "Termine par le bilan."
+          ],
+          "checklist": [
+            "J’ai donné au moins deux dates.",
+            "J’ai cité un lieu précis.",
+            "J’ai donné un chiffre du bilan."
+          ],
+          "solution": "La Première Guerre mondiale oppose, de 1914 à 1918, l’Entente et les Empires centraux. À partir de la fin de 1914, les soldats de l’ouest vivent dans des tranchées, dans la boue et le froid. Ils subissent des armes fabriquées en masse par les usines : les obus, les mitrailleuses et les gaz. À Verdun, en 1916, la bataille dure dix mois et tue environ 300 000 hommes. Souvent, le soldat meurt sans voir l’ennemi. En 1917, des mutins refusent des attaques qu’ils jugent inutiles. En tout, environ dix millions de soldats meurent, dont 1,4 million de Français."
+        }
+      ]
+    }
+  ]
+}

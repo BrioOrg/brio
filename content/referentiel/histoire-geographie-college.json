@@ -2245,6 +2245,765 @@
       "domaine": "geographie",
       "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 4e, géographie, Thème 3",
       "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.grandeguerre.raconter-phases",
+      "intitule": "Situer et raconter les grandes phases de la Première Guerre mondiale",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.grandeguerre.decrire-vie-tranchees",
+      "intitule": "Décrire la vie et la violence des combats dans les tranchées",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.grandeguerre.expliquer-bilan-paix",
+      "intitule": "Dresser le bilan de la guerre et expliquer les traités de paix",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.civils14.expliquer-mobilisation-arriere",
+      "intitule": "Expliquer comment la guerre mobilise toute la société",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.civils14.expliquer-genocide-armeniens",
+      "intitule": "Expliquer le génocide des Arméniens",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.civils14.raconter-revolution-russe",
+      "intitule": "Raconter la révolution russe de 1917 et ses suites",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.urss.raconter-prise-pouvoir-staline",
+      "intitule": "Raconter comment Staline prend tout le pouvoir",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.urss.expliquer-economie-collectivisee",
+      "intitule": "Expliquer la collectivisation et la planification, et leurs effets",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.urss.decrire-terreur-propagande",
+      "intitule": "Décrire la propagande et la terreur staliniennes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.nazisme.expliquer-arrivee-hitler",
+      "intitule": "Expliquer l’arrivée d’Hitler au pouvoir",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.nazisme.decrire-regime-nazi",
+      "intitule": "Décrire la dictature nazie et l’encadrement de la société",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.nazisme.expliquer-antisemitisme-nazi",
+      "intitule": "Expliquer l’idéologie nazie et les persécutions des Juifs avant la guerre",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.frontpopulaire.expliquer-crise-democratie",
+      "intitule": "Expliquer la crise de la démocratie française dans les années 1930",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.frontpopulaire.raconter-victoire-1936",
+      "intitule": "Raconter la victoire du Front populaire et les grèves de 1936",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.frontpopulaire.citer-reformes-1936",
+      "intitule": "Citer les réformes du Front populaire et leurs limites",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerre39.raconter-phases-guerre",
+      "intitule": "Situer et raconter les grandes phases de la Seconde Guerre mondiale",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerre39.expliquer-guerre-aneantissement",
+      "intitule": "Expliquer pourquoi cette guerre est une guerre d’anéantissement",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerre39.dresser-bilan-1945",
+      "intitule": "Dresser le bilan de la guerre en 1945",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.genocide.raconter-etapes-genocide",
+      "intitule": "Raconter les étapes du génocide des Juifs d’Europe",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.genocide.expliquer-genocide-tsiganes",
+      "intitule": "Expliquer le génocide des Tsiganes et la persécution d’autres groupes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.genocide.expliquer-sauvetage-memoire",
+      "intitule": "Expliquer les résistances, le sauvetage et le devoir de mémoire",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.occupation.decrire-france-occupee",
+      "intitule": "Décrire la France vaincue et occupée",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.occupation.expliquer-vichy-collaboration",
+      "intitule": "Expliquer le régime de Vichy et la collaboration",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.occupation.decrire-resistance",
+      "intitule": "Décrire la Résistance et la France libre",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decolonisations.expliquer-causes-independances",
+      "intitule": "Expliquer pourquoi les empires coloniaux s’effondrent après 1945",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decolonisations.raconter-independance-inde",
+      "intitule": "Raconter l’indépendance de l’Inde",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.decolonisations.comparer-chemins-independance",
+      "intitule": "Comparer deux chemins vers l’indépendance et les défis des nouveaux États",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerrefroide.expliquer-monde-bipolaire",
+      "intitule": "Expliquer la formation des deux blocs",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerrefroide.raconter-crises",
+      "intitule": "Raconter une crise de la guerre froide",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.guerrefroide.expliquer-tiers-monde-culture",
+      "intitule": "Expliquer la guerre des idées et la naissance du Tiers-Monde",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.europe.raconter-etapes-construction",
+      "intitule": "Raconter les étapes de la construction européenne",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.europe.expliquer-projet-europeen",
+      "intitule": "Expliquer les buts du projet européen",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.europe.citer-realisations-europeennes",
+      "intitule": "Citer des réalisations concrètes et des débats de la construction européenne",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.apres1989.raconter-fin-bloc-est",
+      "intitule": "Raconter la fin du bloc de l’Est",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.apres1989.expliquer-conflit-contemporain",
+      "intitule": "Expliquer un conflit né après 1989",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.apres1989.expliquer-cooperation-climat",
+      "intitule": "Expliquer comment les États négocient sur le climat",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.liberation.raconter-retour-republique",
+      "intitule": "Raconter le retour de la République en 1944-1946",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.liberation.expliquer-vote-femmes",
+      "intitule": "Expliquer l’entrée des femmes dans la vie politique",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.liberation.expliquer-programme-cnr",
+      "intitule": "Expliquer les réformes nées du programme du CNR",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.republique5.expliquer-naissance-1958",
+      "intitule": "Expliquer la naissance de la Ve République",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.republique5.expliquer-pouvoirs-president",
+      "intitule": "Expliquer les pouvoirs du président et l’élection au suffrage universel direct",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.republique5.expliquer-alternance-cohabitation",
+      "intitule": "Expliquer l’alternance et la cohabitation",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.societe50.expliquer-place-femmes",
+      "intitule": "Expliquer comment la place des femmes change de 1950 à 1990",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.societe50.decrire-jeunesse-1968",
+      "intitule": "Décrire la nouvelle place de la jeunesse et Mai 68",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.societe50.expliquer-immigration-crise",
+      "intitule": "Expliquer les transformations du travail et de l’immigration",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, histoire, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.brevet.situer-reperes",
+      "intitule": "Associer les grands repères historiques à leur date",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Compétences travaillées",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.brevet.analyser-document",
+      "intitule": "Analyser un document : le présenter, y prendre des informations, le critiquer",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Compétences travaillées",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.his.brevet.rediger-developpement",
+      "intitule": "Organiser et rédiger un développement construit",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "histoire",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Compétences travaillées",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.aires.decrire-aire-urbaine",
+      "intitule": "Décrire l’organisation d’une aire urbaine",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.aires.expliquer-periurbanisation",
+      "intitule": "Expliquer l’étalement urbain et les mobilités quotidiennes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.aires.localiser-metropoles",
+      "intitule": "Localiser les grandes métropoles françaises et leur rôle",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.productifs.distinguer-espaces-productifs",
+      "intitule": "Distinguer les types d’espaces productifs",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.productifs.expliquer-mutations-industrie",
+      "intitule": "Expliquer les mutations des espaces industriels et des services",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.productifs.expliquer-mutations-agriculture-tourisme",
+      "intitule": "Expliquer les mutations des espaces agricoles et touristiques",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.faibledensite.localiser-faibles-densites",
+      "intitule": "Localiser les espaces de faible densité en France",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.faibledensite.expliquer-diversite-dynamiques",
+      "intitule": "Expliquer leurs difficultés et la diversité de leurs dynamiques",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.faibledensite.identifier-atouts",
+      "intitule": "Identifier les atouts de ces espaces",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 1",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.amenagement.expliquer-inegalites-territoires",
+      "intitule": "Expliquer les inégalités entre les territoires français",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.amenagement.identifier-acteurs-amenagement",
+      "intitule": "Identifier les acteurs et les outils de l’aménagement",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.amenagement.analyser-amenagement",
+      "intitule": "Analyser un aménagement et le débat qu’il suscite",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.outremer.localiser-outre-mer",
+      "intitule": "Localiser les territoires ultramarins français",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.outremer.expliquer-contraintes-atouts",
+      "intitule": "Expliquer les contraintes et les atouts de ces territoires",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.outremer.expliquer-amenagement-specifique",
+      "intitule": "Expliquer pourquoi leur aménagement est spécifique",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 2",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ue.decrire-territoire-ue",
+      "intitule": "Décrire le territoire de l’Union européenne et ses contrastes",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ue.expliquer-politiques-ue",
+      "intitule": "Expliquer comment l’Union européenne agit sur les territoires",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.ue.analyser-region-transfrontaliere",
+      "intitule": "Analyser une région transfrontalière",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.puissance.decrire-influence-france",
+      "intitule": "Décrire la présence et l’influence de la France dans le monde",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.puissance.expliquer-puissance-ue",
+      "intitule": "Expliquer la puissance économique de l’Union européenne",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
+    },
+    {
+      "code": "c4.gph.puissance.montrer-limites-puissance",
+      "intitule": "Montrer les limites de cette puissance",
+      "cycle": 4,
+      "niveaux": [
+        "3e"
+      ],
+      "domaine": "geographie",
+      "referenceOfficielle": "BOEN n°31 du 30 juillet 2020, programme d'histoire-géographie du cycle 4, Classe de 3e, géographie, Thème 3",
+      "programme": "cycle4-2020"
     }
   ]
 }
