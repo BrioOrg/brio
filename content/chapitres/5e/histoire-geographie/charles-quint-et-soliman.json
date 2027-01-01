@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "id": "charles-quint-et-soliman",
+  "title": "Charles Quint et Soliman",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer l’empire de Charles Quint et l’Empire ottoman",
+            "comparer les pouvoirs des deux souverains",
+            "expliquer leur rivalité en Méditerranée"
+          ]
+        },
+        {
+          "id": "texte-xvie-siecle-deux",
+          "type": "prose",
+          "text": "Au XVIe siècle, deux souverains dominent la Méditerranée. À l’ouest, **Charles Quint**, empereur chrétien. À l’est, **Soliman le Magnifique**, sultan musulman. Tous deux se présentent comme maitres du monde. Qui sont-ils ?"
+        },
+        {
+          "id": "ex-1453-constantinople-prise-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1453, Constantinople est prise par…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-croises",
+              "text": "les croisés",
+              "correct": false
+            },
+            {
+              "id": "choix-mongols",
+              "text": "les Mongols",
+              "correct": false
+            },
+            {
+              "id": "choix-turcs-ottomans",
+              "text": "les Turcs ottomans",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est la fin de l’Empire byzantin. Les croisés avaient pillé la ville en 1204. Les Mongols ont pris Bagdad en 1258."
+        },
+        {
+          "id": "ex-xvie-siecle-commence",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le XVIe siècle commence en…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1601",
+              "text": "1601",
+              "correct": false
+            },
+            {
+              "id": "choix-1501",
+              "text": "1501",
+              "correct": true
+            },
+            {
+              "id": "choix-1401",
+              "text": "1401",
+              "correct": false
+            }
+          ],
+          "explanation": "Le XVIe siècle va de 1501 à 1600."
+        }
+      ]
+    },
+    {
+      "id": "deux-empires-immenses",
+      "title": "Deux empires immenses",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-charles-nait-1500",
+          "type": "prose",
+          "text": "**Charles** nait en **1500**. Par ses parents et ses grands-parents, il hérite de l’**Espagne**, des **Pays-Bas**, de l’**Autriche**, d’une partie de l’**Italie** et des terres espagnoles d’**Amérique**. En **1519**, il est élu empereur du **Saint-Empire**, un ensemble de centaines d’États allemands. Il devient **Charles Quint** (« Charles le cinquième »)."
+        },
+        {
+          "id": "texte-ottomans-sont-dynastie",
+          "type": "prose",
+          "text": "Les **Ottomans** sont une dynastie turque et musulmane. En **1453**, ils prennent Constantinople, qu’on appelle peu à peu **Istanbul**. En 1517, ils prennent l’Égypte. **Soliman** devient sultan en **1520**."
+        },
+        {
+          "id": "carte-deux-empires",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la Méditerranée vers 1550. À l’ouest, les possessions de Charles Quint : l’Espagne, le sud de l’Italie, la Sardaigne, et le Saint-Empire au nord. À l’est, l’Empire ottoman : l’Asie Mineure, les Balkans, la Syrie, l’Égypte et, plus à l’ouest, la région d’Alger.",
+          "caption": "Deux puissances autour de la Méditerranée vers 1550 (limites simplifiées). Les Pays-Bas de Charles Quint, plus au nord, ne sont pas sur la carte",
+          "places": [
+            {
+              "name": "Istanbul",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "Madrid",
+              "at": [-3.7, 40.42],
+              "side": "above"
+            },
+            {
+              "name": "Vienne",
+              "at": [16.37, 48.0],
+              "side": "below"
+            },
+            {
+              "name": "Tunis",
+              "at": [10.18, 36.8],
+              "side": "right"
+            },
+            {
+              "name": "Le Caire",
+              "at": [31.25, 30.05],
+              "side": "below"
+            },
+            {
+              "name": "Lépante",
+              "at": [21.83, 38.39],
+              "side": "left"
+            },
+            {
+              "name": "Naples",
+              "at": [14.25, 40.85],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Terres de Charles Quint",
+              "tone": 4,
+              "ring": [
+                [-8.8, 42],
+                [-8.8, 43.2],
+                [-1.8, 43.3],
+                [3.2, 42.4],
+                [0.4, 40.5],
+                [0, 38.6],
+                [-2.2, 36.8],
+                [-6, 36.2],
+                [-7.3, 37.4],
+                [-7, 41.8]
+              ]
+            },
+            {
+              "name": "Italie du Sud",
+              "tone": 4,
+              "ring": [
+                [12.6, 38],
+                [15.2, 38.3],
+                [15.7, 40],
+                [13.6, 41.4],
+                [14.8, 42.2],
+                [18.3, 40],
+                [16.8, 39],
+                [15.4, 36.8]
+              ]
+            },
+            {
+              "name": "Sardaigne",
+              "tone": 4,
+              "ring": [
+                [8.2, 39],
+                [8.2, 41.1],
+                [9.7, 41.1],
+                [9.7, 39.2]
+              ]
+            },
+            {
+              "name": "Saint-Empire",
+              "tone": 1,
+              "ring": [
+                [6.4, 47.9],
+                [17, 47.9],
+                [16.6, 46.6],
+                [13.8, 45.7],
+                [10.8, 45.9],
+                [9.8, 45],
+                [8.2, 45],
+                [7.2, 46.6]
+              ]
+            },
+            {
+              "name": "Empire ottoman",
+              "tone": 2,
+              "ring": [
+                [17, 46.2],
+                [19, 47.8],
+                [28.8, 47.8],
+                [28.6, 42.4],
+                [31, 41.4],
+                [36, 42],
+                [41.6, 41.4],
+                [41.6, 28.4],
+                [28.5, 28.4],
+                [25, 29.2],
+                [25, 31.5],
+                [29, 31],
+                [32, 31.4],
+                [34.4, 31.6],
+                [35.8, 34],
+                [36, 36.2],
+                [30.5, 36.4],
+                [27, 37],
+                [26.2, 39.4],
+                [24, 40.4],
+                [24.2, 38],
+                [22.8, 36.6],
+                [21.2, 37.4],
+                [19.4, 40.6],
+                [19.2, 42.4],
+                [16.4, 44.2]
+              ]
+            },
+            {
+              "name": "Alger, sous l’autorité du sultan",
+              "tone": 2,
+              "ring": [
+                [-1.5, 35.2],
+                [0.5, 36],
+                [5, 36.9],
+                [8.4, 36.9],
+                [8, 35],
+                [2, 34.6]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-controle-istanbul-caire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Qui contrôle Istanbul et Le Caire vers 1550 ?",
+          "competencies": ["c4.his.monde.situer-deux-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soliman",
+              "text": "Soliman",
+              "correct": true
+            },
+            {
+              "id": "choix-charles-quint",
+              "text": "Charles Quint",
+              "correct": false
+            },
+            {
+              "id": "choix-pape",
+              "text": "Le pape",
+              "correct": false
+            }
+          ],
+          "explanation": "Istanbul est la capitale ottomane. L’Égypte est ottomane depuis 1517."
+        },
+        {
+          "id": "texte-deux-empires-reunissent",
+          "type": "prose",
+          "text": "Les deux empires réunissent des peuples, des langues et des religions très différents. Avec l’Amérique, celui de Charles Quint s’étend sur plusieurs continents. On dira que « le soleil ne s’y couche jamais »."
+        },
+        {
+          "id": "frise-deux-regnes",
+          "type": "timeline",
+          "title": "Le temps de Charles Quint et de Soliman",
+          "from": 1500,
+          "to": 1580,
+          "step": 10,
+          "periods": [
+            {
+              "name": "Charles Quint empereur",
+              "from": 1519,
+              "to": 1556,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Soliman devient sultan",
+              "year": 1520
+            },
+            {
+              "name": "Siège de Vienne",
+              "year": 1529
+            },
+            {
+              "name": "Prise de Tunis par Charles Quint",
+              "year": 1535
+            },
+            {
+              "name": "Mort de Soliman",
+              "year": 1566
+            },
+            {
+              "name": "Bataille de Lépante",
+              "year": 1571
+            }
+          ]
+        },
+        {
+          "id": "ex-comment-charles-quint-obtient-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Charles Quint obtient-il l’Espagne ?",
+          "competencies": ["c4.his.monde.situer-deux-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-par-croisade",
+              "text": "Par une croisade",
+              "correct": false
+            },
+            {
+              "id": "choix-par-heritage",
+              "text": "Par héritage",
+              "correct": true
+            },
+            {
+              "id": "choix-achetant-sultan",
+              "text": "En l’achetant au sultan",
+              "correct": false
+            }
+          ],
+          "explanation": "Ses grands-parents maternels sont Isabelle de Castille et Ferdinand d’Aragon. Pour le Saint-Empire, il est élu."
+        },
+        {
+          "id": "ex-pourquoi-empire-charles-quint-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’empire de Charles Quint est-il difficile à défendre ?",
+          "competencies": ["c4.his.monde.situer-deux-empires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ses-territoires-sont-disperses",
+              "text": "Ses territoires sont dispersés.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-ne-contient-aucune",
+              "text": "Il ne contient aucune ville.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-pas-cotes",
+              "text": "Il n’a pas de côtes.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Espagne, les Pays-Bas, l’Autriche et l’Italie du Sud ne se touchent pas. Le royaume de France est au milieu."
+        }
+      ]
+    },
+    {
+      "id": "deux-souverains",
+      "title": "Deux souverains",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-charles-quint",
+          "type": "image",
+          "asset": "images/charles-quint-et-soliman/charles-quint.webp",
+          "alt": "Portrait. Un homme à la barbe courte est debout, en armure sombre décorée d’or. Il tient un bâton de commandement. Son casque à plumes rouges est posé à côté de lui.",
+          "caption": "Charles Quint en armure. Copie faite vers 1605 d’un portrait de Titien aujourd’hui perdu.",
+          "credit": "Juan Pantoja de la Cruz, d’après Titien. Musée du Prado, Madrid. Wikimedia Commons, domaine public",
+          "width": 1082,
+          "height": 1100
+        },
+        {
+          "id": "image-soliman",
+          "type": "image",
+          "asset": "images/charles-quint-et-soliman/soliman.webp",
+          "alt": "Portrait de profil. Un homme mince à la moustache fine porte un très grand turban blanc et un vêtement rouge au col de fourrure.",
+          "caption": "Soliman le Magnifique, peint dans l’entourage de Titien, à Venise, vers 1530. Le peintre ne l’a sans doute jamais vu.",
+          "credit": "Entourage de Titien. Kunsthistorisches Museum, Vienne. Wikimedia Commons, domaine public",
+          "width": 941,
+          "height": 1100
+        },
+        {
+          "id": "tableau-deux-pouvoirs-compares",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Charles Quint", "Soliman"],
+          "rows": [
+            ["Titre", "empereur, roi d’Espagne", "sultan"],
+            [
+              "Arrivée au pouvoir",
+              "héritage, puis élection dans l’Empire",
+              "succède à son père Sélim"
+            ],
+            [
+              "Religion",
+              "catholique, il protège l’Église de Rome",
+              "musulman sunnite, il protège les villes saintes"
+            ],
+            [
+              "Limites du pouvoir",
+              "les princes allemands, les assemblées, le manque d’argent",
+              "les gouverneurs lointains, l’armée, la loi religieuse"
+            ],
+            ["Surnom", "« César »", "« le Magnifique » en Europe, « le Législateur » chez lui"]
+          ],
+          "caption": "Deux pouvoirs comparés"
+        },
+        {
+          "id": "texte-soliman-gouverne-depuis",
+          "type": "prose",
+          "text": "Soliman gouverne depuis le palais de **Topkapi**, avec un **grand vizir**. Son armée a des soldats d’élite, les **janissaires**. Beaucoup sont des enfants chrétiens pris à leur famille dans les Balkans, convertis à l’islam et formés pour le sultan."
+        },
+        {
+          "id": "texte-femmes-comptent-aussi",
+          "type": "prose",
+          "text": "Des femmes comptent aussi au pouvoir. **Isabelle de Portugal**, épouse de Charles Quint, gouverne l’Espagne quand il est absent. **Roxelane** (Hürrem), ancienne esclave devenue l’épouse de Soliman, le conseille et finance des écoles et un hôpital."
+        },
+        {
+          "id": "ex-cherche-charles-quint-avec-portrait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que cherche Charles Quint avec ce portrait en armure ?",
+          "competencies": ["c4.his.monde.comparer-deux-souverains"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-charles-quint"
+          },
+          "choices": [
+            {
+              "id": "choix-montrer-il-pauvre",
+              "text": "À montrer qu’il est pauvre",
+              "correct": false
+            },
+            {
+              "id": "choix-cacher-son-visage",
+              "text": "À cacher son visage",
+              "correct": false
+            },
+            {
+              "id": "choix-apparaitre-comme-chef-guerre",
+              "text": "À apparaitre comme un chef de guerre puissant",
+              "correct": true
+            }
+          ],
+          "explanation": "L’armure, le casque et le bâton de commandement parlent de victoires. Un portrait de souverain est toujours un message."
+        },
+        {
+          "id": "ex-point-commun-entre-deux-souverains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le point commun entre les deux souverains ?",
+          "competencies": ["c4.his.monde.comparer-deux-souverains"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chacun-elu-par-princes",
+              "text": "Chacun est élu par des princes allemands.",
+              "correct": false
+            },
+            {
+              "id": "choix-chacun-se-dit-protecteur",
+              "text": "Chacun se dit protecteur de sa religion.",
+              "correct": true
+            },
+            {
+              "id": "choix-chacun-musulman",
+              "text": "Chacun est musulman.",
+              "correct": false
+            }
+          ],
+          "explanation": "Charles Quint défend l’Église catholique, Soliman l’islam sunnite."
+        },
+        {
+          "id": "ex-sont-janissaires",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui sont les janissaires ?",
+          "competencies": ["c4.his.monde.comparer-deux-souverains"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soldats-elite-sultan",
+              "text": "Des soldats d’élite du sultan",
+              "correct": true
+            },
+            {
+              "id": "choix-marchands-venise",
+              "text": "Des marchands de Venise",
+              "correct": false
+            },
+            {
+              "id": "choix-princes-allemands",
+              "text": "Des princes allemands",
+              "correct": false
+            }
+          ],
+          "explanation": "Beaucoup ont été enlevés enfants à des familles chrétiennes des Balkans. Ils dépendent entièrement du sultan."
+        }
+      ]
+    },
+    {
+      "id": "rivaux-parfois-partenaires",
+      "title": "Rivaux… et parfois partenaires",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-1526-soliman-bat",
+          "type": "prose",
+          "text": "En **1526**, Soliman bat le roi de Hongrie à **Mohács**. En **1529**, il assiège **Vienne**, sans la prendre. En Méditerranée, son amiral **Barberousse** attaque les côtes de l’Espagne et de l’Italie. En **1535**, Charles Quint lui prend **Tunis**."
+        },
+        {
+          "id": "texte-guerre-entre-chretiens",
+          "type": "prose",
+          "text": "Est-ce une guerre entre chrétiens et musulmans ? Pas seulement. Le roi de France **François Ier**, catholique, est encerclé par les terres de Charles Quint. Il **s’allie à Soliman** ! En 1543, la flotte ottomane passe l’hiver dans le port de **Toulon**."
+        },
+        {
+          "id": "texte-commerce-continue-sultan",
+          "type": "prose",
+          "text": "Le commerce continue. Le sultan accorde à des marchands étrangers des droits spéciaux, les **capitulations**. Dans l’Empire ottoman, juifs et chrétiens peuvent pratiquer leur religion en payant un impôt, sans avoir les mêmes droits que les musulmans. Des **juifs chassés d’Espagne** en 1492 s’y réfugient."
+        },
+        {
+          "id": "image-lepante",
+          "type": "image",
+          "asset": "images/charles-quint-et-soliman/lepante.webp",
+          "alt": "Peinture. Des dizaines de galères aux longues rames se heurtent sur une mer couverte de navires. De la fumée monte entre les mâts.",
+          "caption": "La bataille de Lépante, le 7 octobre 1571. Peinture anonyme de la fin du XVIe siècle.",
+          "credit": "National Maritime Museum, Londres. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 687
+        },
+        {
+          "id": "texte-1571-apres-mort",
+          "type": "prose",
+          "text": "En **1571**, après la mort des deux souverains, l’Espagne, Venise et le pape battent la flotte ottomane à **Lépante**, en Grèce. Les Ottomans reconstruisent leurs navires en un an. Aucun des deux camps ne domine toute la Méditerranée."
+        },
+        {
+          "id": "ex-pourquoi-francois-ier-s-allie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi François Ier s’allie-t-il à Soliman ?",
+          "competencies": ["c4.his.monde.expliquer-rivalite-mediterranee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-ont-meme-religion",
+              "text": "Ils ont la même religion.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-sont-cousins",
+              "text": "Ils sont cousins.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ont-meme-ennemi",
+              "text": "Ils ont le même ennemi : Charles Quint.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les terres de Charles Quint entourent la France. L’intérêt politique passe avant la religion."
+        },
+        {
+          "id": "ex-s-il-passe-1529",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que s’est-il passé en 1529 ?",
+          "competencies": ["c4.his.monde.expliquer-rivalite-mediterranee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soliman-pris-madrid",
+              "text": "Soliman a pris Madrid.",
+              "correct": false
+            },
+            {
+              "id": "choix-charles-quint-pris-istanbul",
+              "text": "Charles Quint a pris Istanbul.",
+              "correct": false
+            },
+            {
+              "id": "choix-soliman-assiege-vienne-sans",
+              "text": "Soliman a assiégé Vienne sans la prendre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Vienne est la limite de l’avancée ottomane en Europe à cette date."
+        },
+        {
+          "id": "ex-fait-montre-contacts-entre-chretiens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel fait montre que les contacts entre chrétiens et musulmans ne sont pas que guerriers ?",
+          "competencies": ["c4.his.monde.expliquer-rivalite-mediterranee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-barberousse-attaque-cotes-italie",
+              "text": "Barberousse attaque les côtes d’Italie.",
+              "correct": false
+            },
+            {
+              "id": "choix-sultan-accorde-droits-marchands",
+              "text": "Le sultan accorde des droits à des marchands européens.",
+              "correct": true
+            },
+            {
+              "id": "choix-flottes-se-battent-lepante",
+              "text": "Les flottes se battent à Lépante.",
+              "correct": false
+            }
+          ],
+          "explanation": "Commerce, alliances et accueil des réfugiés existent à côté des combats."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.monde.situer-deux-empires",
+            "c4.his.monde.comparer-deux-souverains"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Soliman dirige l’Empire {} et porte le titre de {}. Charles Quint est élu empereur en 1519.",
+          "bank": ["calife de Cordoue", "ottoman", "romain", "sultan"],
+          "expected": ["ottoman", "sultan"],
+          "explanation": "Le sultan ottoman gouverne depuis Istanbul."
+        },
+        {
+          "id": "ex-lequel-ces-territoires-n-appartient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces territoires n’appartient pas à Charles Quint ?",
+          "competencies": ["c4.his.monde.situer-deux-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-royaume-france",
+              "text": "Le royaume de France",
+              "correct": true
+            },
+            {
+              "id": "choix-espagne",
+              "text": "L’Espagne",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-bas",
+              "text": "Les Pays-Bas",
+              "correct": false
+            }
+          ],
+          "explanation": "François Ier règne en France. Il est l’un des grands rivaux de Charles Quint."
+        },
+        {
+          "id": "ex-obstacle-propre-charles-quint",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel obstacle est propre à Charles Quint ?",
+          "competencies": ["c4.his.monde.comparer-deux-souverains"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-princes-allemands-lui-resistent",
+              "text": "Les princes allemands lui résistent.",
+              "correct": true
+            },
+            {
+              "id": "choix-janissaires-se-revoltent-contre",
+              "text": "Les janissaires se révoltent contre lui.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ne-croit-pas",
+              "text": "Il ne croit pas en Dieu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans le Saint-Empire, chaque prince est maitre chez lui. Beaucoup deviennent protestants contre sa volonté."
+        },
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": [
+            "c4.his.monde.expliquer-rivalite-mediterranee",
+            "c4.his.monde.situer-deux-empires"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-siege-vienne-prise-constantinople",
+              "text": "Siège de Vienne, prise de Constantinople, bataille de Lépante",
+              "correct": false
+            },
+            {
+              "id": "choix-bataille-lepante-siege-vienne",
+              "text": "Bataille de Lépante, siège de Vienne, prise de Constantinople",
+              "correct": false
+            },
+            {
+              "id": "choix-prise-constantinople-siege-vienne",
+              "text": "Prise de Constantinople, siège de Vienne, bataille de Lépante",
+              "correct": true
+            }
+          ],
+          "explanation": "1453, puis 1529, puis 1571."
+        },
+        {
+          "id": "ex-pourquoi-peintre-venise-fait-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un peintre de Venise fait-il le portrait de Soliman, qu’il n’a sans doute jamais vu ?",
+          "competencies": ["c4.his.monde.comparer-deux-souverains"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soliman-lui-servi-modele",
+              "text": "Soliman lui a servi de modèle à Venise.",
+              "correct": false
+            },
+            {
+              "id": "choix-sultan-celebre-europe-on",
+              "text": "Le sultan est célèbre en Europe et on veut connaitre son visage.",
+              "correct": true
+            },
+            {
+              "id": "choix-tableau-montre-realite-charles",
+              "text": "Le tableau montre en réalité Charles Quint.",
+              "correct": false
+            }
+          ],
+          "explanation": "Venise commerce avec Istanbul. Dessins et médailles circulent, et le peintre s’en sert."
+        },
+        {
+          "id": "ex-deux-souverains-se-disent-maitres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les deux souverains se disent maitres du monde. Que répond un historien ?",
+          "competencies": [
+            "c4.his.monde.comparer-deux-souverains",
+            "c4.his.monde.expliquer-rivalite-mediterranee"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chacun-rencontre-limites",
+              "text": "Chacun a rencontré des limites.",
+              "correct": true
+            },
+            {
+              "id": "choix-charles-quint-conquis-empire",
+              "text": "Charles Quint a conquis l’Empire ottoman.",
+              "correct": false
+            },
+            {
+              "id": "choix-soliman-conquis-amerique",
+              "text": "Soliman a conquis l’Amérique.",
+              "correct": false
+            }
+          ],
+          "explanation": "Vienne résiste à Soliman. Charles Quint ne contrôle ni les princes allemands, ni la France, ni l’est de la Méditerranée."
+        }
+      ]
+    }
+  ]
+}

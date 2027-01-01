@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "id": "l-empire-byzantin",
+  "title": "L’Empire byzantin",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer l’Empire byzantin dans le temps et dans l’espace",
+            "expliquer les pouvoirs du basileus",
+            "comparer les chrétiens d’Orient et ceux d’Occident"
+          ]
+        },
+        {
+          "id": "texte-476-dernier-empereur",
+          "type": "prose",
+          "text": "En 476, le dernier empereur romain d’**Occident** perd son trône. On raconte souvent que l’Empire romain disparait ce jour-là. C’est faux : à l’**est**, il continue pendant presque **mille ans**. Les historiens l’appellent l’**Empire byzantin**."
+        },
+        {
+          "id": "ex-empire-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un empire, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grand-territoire-ou-meme",
+              "text": "un grand territoire où un même pouvoir gouverne des peuples différents",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-se-gouverne-seule",
+              "text": "une ville qui se gouverne seule",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-entoure-eau",
+              "text": "un pays entouré d’eau",
+              "correct": false
+            }
+          ],
+          "explanation": "Une ville qui se gouverne seule est une cité-État, comme Athènes. Un empire réunit beaucoup de villes et de peuples."
+        },
+        {
+          "id": "ex-an-476-appartient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’an 476 appartient au…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ive-siecle",
+              "text": "IVe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-vie-siecle",
+              "text": "VIe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-ve-siecle",
+              "text": "Ve siècle",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Ve siècle va de 401 à 500."
+        }
+      ]
+    },
+    {
+      "id": "empire-romain-continue",
+      "title": "L’Empire romain continue à l’est",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-330-empereur-romain",
+          "type": "prose",
+          "text": "En **330**, l’empereur romain Constantin inaugure une nouvelle capitale à la place de l’ancienne ville grecque de **Byzance**. Elle prend son nom : **Constantinople**. Aujourd’hui, c’est **Istanbul**, en Turquie. En **395**, l’Empire est partagé en deux. Celui d’Orient garde Constantinople."
+        },
+        {
+          "id": "frise-byzance",
+          "type": "timeline",
+          "title": "L’Empire byzantin",
+          "from": 300,
+          "to": 1500,
+          "step": 100,
+          "periods": [
+            {
+              "name": "Empire byzantin",
+              "from": 395,
+              "to": 1453,
+              "tone": 3
+            }
+          ],
+          "events": [
+            {
+              "name": "Constantinople, capitale",
+              "year": 330
+            },
+            {
+              "name": "Fin de l’Empire d’Occident",
+              "year": 476
+            },
+            {
+              "name": "Début du règne de Justinien",
+              "year": 527
+            },
+            {
+              "name": "Séparation des Églises",
+              "year": 1054
+            },
+            {
+              "name": "Prise par les Ottomans",
+              "year": 1453
+            }
+          ]
+        },
+        {
+          "id": "texte-empereur-justinien-regne",
+          "type": "prose",
+          "text": "L’empereur **Justinien** règne de **527 à 565**. Ses armées reprennent l’Afrique du Nord, l’Italie et une partie de l’Espagne. Après lui, l’Empire perd peu à peu presque toutes ces terres."
+        },
+        {
+          "id": "carte-byzance",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la Méditerranée. À la mort de Justinien, l’Empire byzantin occupe les Balkans, l’Asie Mineure, la Syrie, l’Égypte, l’Italie, l’Afrique du Nord et le sud-est de l’Espagne. Sa capitale, Constantinople, est entre la Méditerranée et la mer Noire.",
+          "caption": "L’Empire byzantin à la mort de Justinien, vers 565 (limites simplifiées)",
+          "places": [
+            {
+              "name": "Constantinople",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "left"
+            },
+            {
+              "name": "Ravenne",
+              "at": [12.2, 44.42],
+              "side": "above"
+            },
+            {
+              "name": "Alexandrie",
+              "at": [29.9, 31.2],
+              "side": "below"
+            },
+            {
+              "name": "Antioche",
+              "at": [36.16, 36.2],
+              "side": "left"
+            },
+            {
+              "name": "Carthage",
+              "at": [10.32, 36.85],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire byzantin vers 565",
+              "tone": 3,
+              "ring": [
+                [7.8, 44.2],
+                [10, 45.5],
+                [13.6, 45.7],
+                [15.5, 43.8],
+                [19, 44.8],
+                [23, 44.2],
+                [28.8, 45],
+                [28.3, 42.5],
+                [31, 41.4],
+                [36, 42],
+                [41.5, 41.4],
+                [41, 38],
+                [38.5, 35],
+                [36, 31.5],
+                [34.5, 29.3],
+                [33, 28.2],
+                [29, 28.5],
+                [28.5, 30.4],
+                [22, 31.8],
+                [19, 30.3],
+                [15, 32.3],
+                [11, 32.4],
+                [8.5, 34.5],
+                [4, 35.4],
+                [4, 36.9],
+                [10, 37.5],
+                [12.4, 37.9],
+                [8.2, 39],
+                [8.2, 41],
+                [9.4, 43.2]
+              ]
+            },
+            {
+              "name": "Empire byzantin en Espagne",
+              "tone": 3,
+              "ring": [
+                [-5.8, 36.1],
+                [-5, 37.4],
+                [-1.4, 38.4],
+                [-0.6, 37.7],
+                [-2.2, 36.7]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-constantinople-plus-grandes",
+          "type": "prose",
+          "text": "Constantinople est l’une des plus grandes villes du monde de son époque. Elle surveille le passage entre la **Méditerranée** et la **mer Noire**, et la route entre l’**Europe** et l’**Asie**. De hautes murailles la protègent."
+        },
+        {
+          "id": "piege-personne-ne-se-disait",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Personne ne se disait « byzantin »",
+          "text": "Les habitants de l’Empire se disaient **Romains**, même s’ils parlaient surtout **grec**. Le mot « byzantin » a été répandu par des savants après la fin de l’Empire."
+        },
+        {
+          "id": "carte-muette-byzance",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la Méditerranée sans noms. A est au centre de l’Italie. B est au passage entre la Méditerranée et la mer Noire. C est sur la côte de l’Égypte.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [12.5, 41.9],
+              "side": "left"
+            },
+            {
+              "name": "B",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "C",
+              "at": [29.9, 31.2],
+              "side": "below"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre Constantinople ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": true
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": false
+            }
+          ],
+          "explanation": "Constantinople est au passage entre la Méditerranée et la mer Noire. A est Rome, C est Alexandrie."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-empire-byzantin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que l’Empire byzantin prolonge l’Empire romain ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sa-capitale-toujours-rome",
+              "text": "Sa capitale est toujours Rome.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-y-parle-surtout",
+              "text": "On y parle surtout latin.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ne-partage-empire",
+              "text": "Il est né du partage de l’Empire romain et ses habitants se disent Romains.",
+              "correct": true
+            }
+          ],
+          "explanation": "En 395, l’Empire romain est partagé. La partie orientale continue après 476. Sa capitale est Constantinople et on y parle surtout grec."
+        },
+        {
+          "id": "ex-avantage-constantinople-tire-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel avantage Constantinople tire-t-elle de sa position ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-controle-passage-entre",
+              "text": "Elle contrôle le passage entre deux mers et entre deux continents.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-centre-empire-romain",
+              "text": "Elle est au centre de l’Empire romain d’Occident.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-loin-toutes-routes",
+              "text": "Elle est loin de toutes les routes marchandes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les bateaux qui vont de la Méditerranée à la mer Noire passent devant la ville. Les marchands d’Europe et d’Asie s’y rencontrent."
+        }
+      ]
+    },
+    {
+      "id": "basileus-empereur-chef-chretiens",
+      "title": "Le basileus, empereur et chef des chrétiens",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-basileus",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Basileus",
+          "text": "Le **basileus** est l’empereur byzantin. C’est un mot grec qui veut dire « roi »."
+        },
+        {
+          "id": "texte-basileus-dit-il",
+          "type": "prose",
+          "text": "Le basileus dit qu’il tient son pouvoir de **Dieu**. Il commande l’armée, il fait les lois et il nomme les grands fonctionnaires. Il intervient aussi dans la vie de l’**Église** : il choisit le plus souvent le **patriarche** de Constantinople, le chef religieux de la capitale."
+        },
+        {
+          "id": "liste-pouvoir-militaire-il",
+          "type": "list",
+          "items": [
+            "**Pouvoir militaire** : il dirige l’armée et décide la guerre ou la paix.",
+            "**Pouvoir politique** : il fait la loi. Justinien fait réunir les lois romaines dans un grand recueil, le **Code Justinien**.",
+            "**Pouvoir religieux** : il protège l’Église et réunit les évêques en **conciles**."
+          ]
+        },
+        {
+          "id": "image-justinien",
+          "type": "image",
+          "asset": "images/l-empire-byzantin/justinien.webp",
+          "alt": "Mosaïque sur fond d’or. Au centre, un homme couronné, vêtu d’un manteau pourpre, la tête entourée d’un cercle doré, tient un grand plat. À sa gauche et à sa droite se tiennent des hommes en blanc, des soldats avec un bouclier, et des hommes d’Église avec une croix et un livre.",
+          "caption": "L’empereur Justinien et sa cour. Mosaïque de l’église San Vitale, à Ravenne (Italie), vers 547.",
+          "credit": "Basilique San Vitale, Ravenne. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 942
+        },
+        {
+          "id": "texte-centre-cette-mosaique",
+          "type": "prose",
+          "text": "Au centre de cette mosaïque, Justinien porte un manteau **pourpre**, la couleur des empereurs. Un cercle de lumière, le **nimbe**, entoure sa tête. À gauche, ses soldats. À droite, l’évêque de Ravenne et des prêtres. L’image dit tout son pouvoir sans un mot."
+        },
+        {
+          "id": "texte-sa-femme-theodora",
+          "type": "prose",
+          "text": "Sa femme, **Théodora**, a sa propre mosaïque, juste en face. Ancienne comédienne devenue impératrice, elle conseille Justinien. En 532, une révolte brule une partie de la capitale. L’historien Procope raconte que c’est elle qui le convainc de ne pas fuir."
+        },
+        {
+          "id": "ex-sur-mosaique-montre-pouvoir-religieux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la mosaïque, qu’est-ce qui montre le pouvoir religieux de Justinien ?",
+          "competencies": ["c4.his.empires.expliquer-pouvoir-basileus"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-justinien"
+          },
+          "choices": [
+            {
+              "id": "choix-bouclier-soldats",
+              "text": "Le bouclier des soldats",
+              "correct": false
+            },
+            {
+              "id": "choix-nimbe-autour-sa-tete",
+              "text": "Le nimbe autour de sa tête et les hommes d’Église près de lui",
+              "correct": true
+            },
+            {
+              "id": "choix-couleur-murs-eglise",
+              "text": "La couleur des murs de l’église",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nimbe est un signe sacré. L’évêque et les prêtres marchent à côté de l’empereur. Les soldats montrent, eux, son pouvoir militaire."
+        },
+        {
+          "id": "ex-choisit-plus-souvent-patriarche-constantinople",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui choisit le plus souvent le patriarche de Constantinople ?",
+          "competencies": ["c4.his.empires.expliquer-pouvoir-basileus"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pape",
+              "text": "Le pape",
+              "correct": false
+            },
+            {
+              "id": "choix-soldats",
+              "text": "Les soldats",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus",
+              "text": "Le basileus",
+              "correct": true
+            }
+          ],
+          "explanation": "Le basileus se mêle des affaires de l’Église. Le pape est l’évêque de Rome."
+        },
+        {
+          "id": "ex-justinien-fait-reunir-lois-romaines",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Justinien fait réunir les lois romaines dans un code. De quel pouvoir s’agit-il ?",
+          "competencies": ["c4.his.empires.expliquer-pouvoir-basileus"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-pouvoir-politique-faire",
+              "text": "De son pouvoir politique : faire la loi",
+              "correct": true
+            },
+            {
+              "id": "choix-son-pouvoir-militaire",
+              "text": "De son pouvoir militaire",
+              "correct": false
+            },
+            {
+              "id": "choix-son-pouvoir-marchand",
+              "text": "De son pouvoir de marchand",
+              "correct": false
+            }
+          ],
+          "explanation": "Réunir et publier les lois, c’est gouverner. Le Code Justinien a servi de modèle à des juristes d’Europe pendant des siècles."
+        }
+      ]
+    },
+    {
+      "id": "deux-facons-etre-chretien",
+      "title": "Deux façons d’être chrétien",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-vie-siecle-presque",
+          "type": "prose",
+          "text": "Au VIe siècle, presque tous les habitants de l’Empire sont chrétiens. À Constantinople, Justinien fait construire une église immense : **Sainte-Sophie**, terminée en **537**. Sa coupole monte à environ **55 mètres**."
+        },
+        {
+          "id": "image-sainte-sophie",
+          "type": "image",
+          "asset": "images/l-empire-byzantin/sainte-sophie.webp",
+          "alt": "Un très grand bâtiment aux murs roses, couvert de coupoles grises. La plus haute est au centre. Quatre tours fines et pointues l’entourent.",
+          "caption": "Sainte-Sophie, à Istanbul. Les quatre minarets ont été ajoutés après 1453, quand l’église est devenue une mosquée.",
+          "credit": "Photographie : Arild Vågen. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 854
+        },
+        {
+          "id": "texte-peu-peu-chretiens",
+          "type": "prose",
+          "text": "Peu à peu, les chrétiens d’**Orient** et d’**Occident** s’éloignent. Ils ne parlent pas la même langue et ne prient pas de la même façon. Surtout, le **pape**, évêque de Rome, veut être le chef de tous les chrétiens. Le patriarche de Constantinople refuse."
+        },
+        {
+          "id": "tableau-deux-chretientes",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Chrétiens d’Orient", "Chrétiens d’Occident"],
+          "rows": [
+            ["Grande ville religieuse", "Constantinople", "Rome"],
+            ["Chef religieux", "des patriarches, dont celui de Constantinople", "le pape"],
+            ["Langue des prières", "surtout le grec", "le latin"],
+            ["Mariage des prêtres", "un homme marié peut devenir prêtre", "interdit peu à peu"],
+            ["Images", "des icônes", "des statues, des vitraux, des peintures"]
+          ],
+          "caption": "Deux chrétientés"
+        },
+        {
+          "id": "def-schisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Schisme",
+          "text": "Un **schisme** est une séparation entre des croyants d’une même religion. En **1054**, des envoyés du pape et le patriarche s’excluent de l’Église les uns les autres. On distingue ensuite les **catholiques** (Occident) et les **orthodoxes** (Orient)."
+        },
+        {
+          "id": "piege-rupture-prend-temps",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une rupture qui prend du temps",
+          "text": "En 1054, la plupart des chrétiens ne remarquent rien. La séparation devient profonde plus tard, surtout en **1204**, quand des croisés venus d’Occident pillent Constantinople. En **1453**, les **Turcs ottomans** prennent la ville : c’est la fin de l’Empire byzantin."
+        },
+        {
+          "id": "ex-point-commun-ont-chretiens-orient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel point commun ont les chrétiens d’Orient et d’Occident ?",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-obeissent-tous-pape",
+              "text": "Ils obéissent tous au pape.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-croient-meme-dieu",
+              "text": "Ils croient au même Dieu et lisent la Bible.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-prient-tous-latin",
+              "text": "Ils prient tous en latin.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils partagent la même religion. Ils se séparent sur le rôle du pape, la langue et certaines pratiques."
+        },
+        {
+          "id": "ex-principal-desaccord-entre-pape-patriarche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le principal désaccord entre le pape et le patriarche ?",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pape-veut-interdire-bible",
+              "text": "Le pape veut interdire la Bible.",
+              "correct": false
+            },
+            {
+              "id": "choix-patriarche-veut-habiter-rome",
+              "text": "Le patriarche veut habiter à Rome.",
+              "correct": false
+            },
+            {
+              "id": "choix-pape-veut-diriger-tous",
+              "text": "Le pape veut diriger tous les chrétiens, le patriarche refuse.",
+              "correct": true
+            }
+          ],
+          "explanation": "La question est : qui commande dans l’Église ? La langue et les coutumes aggravent la dispute."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.empires.situer-empire-byzantin",
+            "c4.his.empires.expliquer-pouvoir-basileus"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Empire byzantin a pour capitale {}. Son empereur, le {}, dit tenir son pouvoir de Dieu.",
+          "bank": ["basileus", "Constantinople", "pape", "Rome"],
+          "expected": ["Constantinople", "basileus"],
+          "explanation": "Constantinople est la capitale de l’Empire d’Orient. Le basileus est l’empereur ; le pape est l’évêque de Rome."
+        },
+        {
+          "id": "ex-evenement-se-passe-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement se passe en premier ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fin-empire-romain-occident",
+              "text": "La fin de l’Empire romain d’Occident",
+              "correct": true
+            },
+            {
+              "id": "choix-regne-justinien",
+              "text": "Le règne de Justinien",
+              "correct": false
+            },
+            {
+              "id": "choix-schisme-entre-rome-constantinople",
+              "text": "Le schisme entre Rome et Constantinople",
+              "correct": false
+            }
+          ],
+          "explanation": "476, puis 527-565, puis 1054."
+        },
+        {
+          "id": "ex-on-fait-souvent-commencer-empire",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "On fait souvent commencer l’Empire byzantin en 395. Il se termine en 1453. Combien d’années a-t-il duré ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 1058,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "1453 − 395 = 1058. L’Empire byzantin a duré plus de mille ans."
+        },
+        {
+          "id": "ex-eglise-italie-aujourd-hui-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une église de l’Italie d’aujourd’hui montre une mosaïque de Justinien. Pourquoi ?",
+          "competencies": ["c4.his.empires.situer-empire-byzantin"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parce-justinien-etait-pape",
+              "text": "Parce que Justinien était pape.",
+              "correct": false
+            },
+            {
+              "id": "choix-parce-justinien-reconquis-partie",
+              "text": "Parce que Justinien a reconquis une partie de l’Italie.",
+              "correct": true
+            },
+            {
+              "id": "choix-parce-italie-toujours-ete",
+              "text": "Parce que l’Italie a toujours été gouvernée depuis Constantinople.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ravenne est reprise par l’armée byzantine en 540. L’image rappelle aux habitants qui les gouverne. L’empereur n’y est sans doute jamais venu."
+        },
+        {
+          "id": "ex-touche-deux-mots-nomment-chefs",
+          "type": "exercise",
+          "exerciseType": "pick-words",
+          "prompt": "Touche les deux mots qui nomment des chefs religieux.",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "passage": "En 1054, le pape et le patriarche se séparent, mais le basileus voudrait garder la paix.",
+          "expected": [3, 6],
+          "explanation": "Le pape dirige l’Église de Rome, le patriarche celle de Constantinople. Le basileus est d’abord un empereur, même s’il intervient dans l’Église."
+        },
+        {
+          "id": "ex-occident-prieres-se-disent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En Occident, les prières se disent en…",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-latin",
+              "text": "latin",
+              "correct": true
+            },
+            {
+              "id": "choix-grec",
+              "text": "grec",
+              "correct": false
+            },
+            {
+              "id": "choix-arabe",
+              "text": "arabe",
+              "correct": false
+            }
+          ],
+          "explanation": "Le latin est la langue de l’Église en Occident. En Orient, on prie surtout en grec."
+        },
+        {
+          "id": "ex-pourquoi-pape-supporte-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le pape supporte-t-il mal le pouvoir du basileus ?",
+          "competencies": [
+            "c4.his.empires.expliquer-pouvoir-basileus",
+            "c4.his.empires.comparer-chretientes"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-basileus-refuse-etre-chretien",
+              "text": "Le basileus refuse d’être chrétien.",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus-prie-latin",
+              "text": "Le basileus prie en latin.",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus-veut-diriger-aussi",
+              "text": "Le basileus veut diriger aussi les affaires de l’Église.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le basileus se voit comme le protecteur de tous les chrétiens. Le pape pense que ce rôle lui revient."
+        }
+      ]
+    }
+  ]
+}

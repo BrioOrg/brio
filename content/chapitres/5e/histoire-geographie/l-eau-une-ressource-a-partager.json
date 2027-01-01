@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "id": "l-eau-une-ressource-a-partager",
+  "title": "L’eau, une ressource à partager",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer les régions riches et pauvres en eau",
+            "expliquer pourquoi l’accès à l’eau potable est inégal",
+            "dire à quoi sert l’eau et pourquoi on se la dispute"
+          ]
+        },
+        {
+          "id": "texte-vue-espace-terre",
+          "type": "prose",
+          "text": "Vue de l’espace, la Terre est bleue. Pourtant, **plus de 2 milliards** de personnes n’ont pas chez elles une eau saine et disponible à tout moment. Comment est-ce possible ?"
+        },
+        {
+          "id": "ex-eau-oceans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’eau des océans est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-douce",
+              "text": "douce",
+              "correct": false
+            },
+            {
+              "id": "choix-salee",
+              "text": "salée",
+              "correct": true
+            },
+            {
+              "id": "choix-toujours-glacee",
+              "text": "toujours glacée",
+              "correct": false
+            }
+          ],
+          "explanation": "On ne peut ni la boire ni arroser avec, sauf si on enlève le sel, ce qui demande beaucoup d’énergie."
+        },
+        {
+          "id": "ex-ou-pleut-il-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où pleut-il le plus ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pres-equateur",
+              "text": "Près de l’équateur",
+              "correct": true
+            },
+            {
+              "id": "choix-sahara",
+              "text": "Au Sahara",
+              "correct": false
+            },
+            {
+              "id": "choix-pole-sud",
+              "text": "Au pôle Sud",
+              "correct": false
+            }
+          ],
+          "explanation": "Les zones proches de l’équateur sont chaudes et humides. Le Sahara et l’Antarctique sont très secs."
+        }
+      ]
+    },
+    {
+      "id": "ressource-mal-repartie",
+      "title": "Une ressource mal répartie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-sur-100-litres",
+          "type": "prose",
+          "text": "Sur 100 litres d’eau de la Terre, environ **97** sont salés. L’eau **douce** est surtout prise dans les **glaces**. Le reste est sous terre, dans les **nappes**, ou en surface : fleuves et lacs."
+        },
+        {
+          "id": "graphique-eau-douce-renouvelee",
+          "type": "chart",
+          "kind": "bar",
+          "title": "L’eau douce renouvelée chaque année par habitant",
+          "xLabel": "Pays",
+          "yLabel": "Milliers de m³ par habitant",
+          "yMax": 30,
+          "yStep": 5,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Milliers de m³ par habitant",
+              "data": [
+                {
+                  "label": "Niger",
+                  "value": 0.1
+                },
+                {
+                  "label": "Maroc",
+                  "value": 0.8
+                },
+                {
+                  "label": "Inde",
+                  "value": 1
+                },
+                {
+                  "label": "France",
+                  "value": 2.9
+                },
+                {
+                  "label": "États-Unis",
+                  "value": 8.4
+                },
+                {
+                  "label": "Brésil",
+                  "value": 26.9
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en milliers de mètres cubes par habitant. Niger 0,1 ; Maroc 0,8 ; Inde 1 ; France 2,9 ; États-Unis 8,4 ; Brésil 26,9.",
+          "caption": "Source : FAO et Banque mondiale, 2022. Eau née dans le pays, sans les fleuves venus d’ailleurs."
+        },
+        {
+          "id": "ex-regarde-graphique-pays-moins-eau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde le graphique. Quel pays a le moins d’eau douce par habitant ?",
+          "competencies": ["c4.gph.ressources.localiser-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-niger",
+              "text": "Le Niger",
+              "correct": true
+            },
+            {
+              "id": "choix-bresil",
+              "text": "Le Brésil",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            }
+          ],
+          "explanation": "Seulement 0,1 millier, soit environ 100 m³ par habitant et par an, sans compter le fleuve Niger, qui vient d’ailleurs."
+        },
+        {
+          "id": "carte-eau",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Des zones très sèches s’étendent du Sahara à l’Asie centrale en passant par l’Arabie, et couvrent aussi le centre de l’Australie. Des zones très humides entourent l’équateur : Amazonie, bassin du Congo, Asie du Sud-Est.",
+          "caption": "L’eau inégalement répartie (zones simplifiées)",
+          "areas": [
+            {
+              "name": "Désert : du Sahara à l’Asie centrale",
+              "tone": 4,
+              "ring": [
+                [-16, 17],
+                [-14, 28],
+                [-5, 32],
+                [10, 33],
+                [25, 31.5],
+                [35, 32],
+                [45, 34],
+                [55, 38],
+                [65, 46],
+                [78, 44],
+                [76, 38],
+                [66, 30],
+                [58, 24],
+                [52, 17],
+                [44, 14],
+                [36, 18],
+                [20, 17],
+                [0, 17]
+              ]
+            },
+            {
+              "name": "Désert australien",
+              "tone": 4,
+              "ring": [
+                [116, -22],
+                [128, -19],
+                [140, -22],
+                [141, -29],
+                [130, -31],
+                [118, -29]
+              ]
+            },
+            {
+              "name": "Très humide : Amazonie",
+              "tone": 2,
+              "ring": [
+                [-76, 4],
+                [-60, 7],
+                [-50, 0],
+                [-55, -9],
+                [-68, -11],
+                [-77, -5]
+              ]
+            },
+            {
+              "name": "Très humide : bassin du Congo",
+              "tone": 2,
+              "ring": [
+                [10, 4],
+                [25, 4],
+                [29, -2],
+                [22, -6],
+                [11, -4]
+              ]
+            },
+            {
+              "name": "Très humide : Asie du Sud-Est",
+              "tone": 2,
+              "ring": [
+                [96, 6],
+                [104, 10],
+                [118, 7],
+                [124, 1],
+                [140, -3],
+                [138, -7],
+                [115, -6],
+                [101, -4]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-grande-zone-tres-seche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle grande zone est très sèche ?",
+          "competencies": ["c4.gph.ressources.localiser-eau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amazonie",
+              "text": "L’Amazonie",
+              "correct": false
+            },
+            {
+              "id": "choix-bassin-congo",
+              "text": "Le bassin du Congo",
+              "correct": false
+            },
+            {
+              "id": "choix-sahara-asie-centrale",
+              "text": "Du Sahara à l’Asie centrale",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Amazonie et le Congo sont proches de l’équateur : il y pleut beaucoup."
+        },
+        {
+          "id": "def-stress-hydrique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Stress hydrique",
+          "text": "Il y a **stress hydrique** quand un territoire manque d’eau douce par rapport à ses besoins. Le changement climatique et la croissance de la population peuvent l’aggraver."
+        },
+        {
+          "id": "ex-ou-se-trouve-plus-grande",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où se trouve la plus grande partie de l’eau douce de la planète ?",
+          "competencies": ["c4.gph.ressources.localiser-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-rivieres",
+              "text": "Dans les rivières",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-robinets",
+              "text": "Dans les robinets",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-glaces",
+              "text": "Dans les glaces",
+              "correct": true
+            }
+          ],
+          "explanation": "Les calottes de l’Antarctique et du Groenland en gardent la plus grande part. Rivières et lacs n’en ont qu’une toute petite partie."
+        }
+      ]
+    },
+    {
+      "id": "eau-potable-acces-inegal",
+      "title": "L’eau potable, un accès inégal",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-avoir-eau-dans",
+          "type": "prose",
+          "text": "Avoir de l’eau dans son pays ne suffit pas. Il faut la **pomper**, la **nettoyer** et l’**apporter** chez les gens. Cela coute cher. L’**Éthiopie** reçoit beaucoup de pluie dans ses montagnes, mais environ **quatre habitants sur dix** n’ont pas d’eau potable à proximité."
+        },
+        {
+          "id": "tableau-grands-progres-source",
+          "type": "table",
+          "headers": ["Part des habitants qui ont une eau potable proche", "En 2000", "En 2024"],
+          "rows": [
+            ["Éthiopie", "19 %", "56 %"],
+            ["Niger", "37 %", "53 %"],
+            ["Inde", "80 %", "96 %"],
+            ["France", "100 %", "100 %"]
+          ],
+          "caption": "De grands progrès. Source : OMS et UNICEF, nombres arrondis"
+        },
+        {
+          "id": "ex-progres-montre-tableau-pour-ethiopie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel progrès montre le tableau pour l’Éthiopie ?",
+          "competencies": ["c4.gph.ressources.expliquer-acces-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tout-monde-eau-potable",
+              "text": "Tout le monde a l’eau potable.",
+              "correct": false
+            },
+            {
+              "id": "choix-situation-pire-2000",
+              "text": "La situation est pire qu’en 2000.",
+              "correct": false
+            },
+            {
+              "id": "choix-part-habitants-avec-eau",
+              "text": "La part des habitants avec une eau potable proche a presque triplé.",
+              "correct": true
+            }
+          ],
+          "explanation": "De 19 % à 56 %. Il reste pourtant beaucoup à faire."
+        },
+        {
+          "id": "texte-quand-point-eau",
+          "type": "prose",
+          "text": "Quand le point d’eau est loin, ce sont le plus souvent les **femmes** et les **filles** qui vont chercher l’eau. Elles y passent des heures. L’eau sale transmet des maladies, comme le **choléra**. En France, dans les départements d’**outre-mer** comme **Mayotte**, certains habitants subissent aussi de longues coupures."
+        },
+        {
+          "id": "piege-droit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un droit",
+          "text": "En 2010, l’ONU a reconnu l’accès à l’eau potable comme un **droit humain**. C’est aussi le 6e objectif de développement durable."
+        },
+        {
+          "id": "ex-pourquoi-ethiopiens-manquent-ils-eau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des Éthiopiens manquent-ils d’eau potable alors qu’il pleut dans les montagnes ?",
+          "competencies": ["c4.gph.ressources.expliquer-acces-eau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ne-pleut-jamais",
+              "text": "Il ne pleut jamais en Éthiopie.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-manque-puits-canalisations",
+              "text": "Il manque des puits, des canalisations et des stations de traitement.",
+              "correct": true
+            },
+            {
+              "id": "choix-eau-pluie-salee",
+              "text": "L’eau de pluie est salée.",
+              "correct": false
+            }
+          ],
+          "explanation": "La ressource existe, mais les équipements coutent cher. C’est une question de moyens, pas seulement de climat."
+        },
+        {
+          "id": "ex-consequence-eloignement-point-eau-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle conséquence a l’éloignement d’un point d’eau pour beaucoup de filles ?",
+          "competencies": ["c4.gph.ressources.expliquer-acces-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-apprennent-nager",
+              "text": "Elles apprennent à nager.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-manquent-ecole-pour",
+              "text": "Elles manquent l’école pour aller chercher l’eau.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-deviennent-agricultrices-france",
+              "text": "Elles deviennent agricultrices en France.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un puits proche fait donc progresser la santé et l’école."
+        }
+      ]
+    },
+    {
+      "id": "quoi-sert-eau-usages-conflits",
+      "title": "À quoi sert l’eau ? Usages et conflits",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-dans-monde-environ",
+          "type": "prose",
+          "text": "Dans le monde, environ **70 %** de l’eau prélevée sert à l’**agriculture**. Le reste va à l’industrie, à l’énergie et aux usages de la maison. Pour cultiver des plantes dans un lieu sec, il faut **irriguer**."
+        },
+        {
+          "id": "texte-mer-aral-asie",
+          "type": "prose",
+          "text": "**La mer d’Aral**, en Asie centrale, était l’un des plus grands lacs du monde. À partir des années 1960, l’Union soviétique détourne ses deux fleuves pour irriguer le **coton**. Le lac a perdu environ **neuf dixièmes** de sa surface."
+        },
+        {
+          "id": "image-aral",
+          "type": "image",
+          "asset": "images/l-eau-une-ressource-a-partager/aral.webp",
+          "alt": "Deux images satellites côte à côte. À gauche, un grand lac sombre. À droite, le même endroit : il ne reste que quelques bandes d’eau et une grande étendue claire.",
+          "caption": "La mer d’Aral vue de l’espace, en 1989 (à gauche) et en 2014 (à droite).",
+          "credit": "NASA. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 816
+        },
+        {
+          "id": "image-aral-bateau",
+          "type": "image",
+          "asset": "images/l-eau-une-ressource-a-partager/aral-bateau.webp",
+          "alt": "Un bateau rouillé est posé sur du sable sec, avec quelques buissons, sans eau autour de lui.",
+          "caption": "Un bateau abandonné sur l’ancien fond de la mer d’Aral, au Kazakhstan, en 2003.",
+          "credit": "Photographie : Staecker. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-pecheurs-ont-perdu",
+          "type": "prose",
+          "text": "Les pêcheurs ont perdu leur travail. Le vent soulève du sel et des pesticides. Au nord, le Kazakhstan a construit en 2005 une **digue** : la petite partie nord du lac remonte et la pêche reprend."
+        },
+        {
+          "id": "texte-nil-traverse-plusieurs",
+          "type": "prose",
+          "text": "Le **Nil** traverse plusieurs pays. L’**Égypte** en dépend presque entièrement. En amont, l’**Éthiopie** a construit le **Grand barrage de la Renaissance**, inauguré en **2025**, pour produire de l’électricité. L’Égypte craint d’avoir moins d’eau. Ces deux pays et le **Soudan** négocient depuis des années, sans accord complet."
+        },
+        {
+          "id": "image-gerd",
+          "type": "image",
+          "asset": "images/l-eau-une-ressource-a-partager/gerd.webp",
+          "alt": "Vue du ciel. Un très grand barrage de béton barre une vallée verte. Derrière lui, un immense lac et des montagnes. Devant, un fleuve coule entre des rives rocheuses.",
+          "caption": "Le Grand barrage de la Renaissance, sur le Nil Bleu, en Éthiopie.",
+          "credit": "Bureau du Premier ministre d’Éthiopie. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 281
+        },
+        {
+          "id": "ex-s-il-passe-entre-deux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que s’est-il passé entre les deux images de la mer d’Aral ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-aral"
+          },
+          "choices": [
+            {
+              "id": "choix-lac-presque-disparu",
+              "text": "Le lac a presque disparu.",
+              "correct": true
+            },
+            {
+              "id": "choix-lac-grandi",
+              "text": "Le lac a grandi.",
+              "correct": false
+            },
+            {
+              "id": "choix-lac-gele",
+              "text": "Le lac a gelé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ses deux fleuves ont été détournés pour irriguer des champs de coton. L’eau n’arrive plus en quantité suffisante."
+        },
+        {
+          "id": "ex-pourquoi-egypte-s-inquiete-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Égypte s’inquiète-t-elle du barrage éthiopien ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-pollue-mer-rouge",
+              "text": "Il pollue la mer Rouge.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-fait-fondre-glaciers",
+              "text": "Il fait fondre des glaciers.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-peut-retenir-eau",
+              "text": "Il peut retenir l’eau du Nil, dont elle dépend.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Éthiopie est en amont, l’Égypte en aval. L’Éthiopie, elle, a besoin d’électricité."
+        },
+        {
+          "id": "ex-activite-utilise-plus-eau-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle activité utilise le plus d’eau dans le monde ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-douches",
+              "text": "Les douches",
+              "correct": false
+            },
+            {
+              "id": "choix-agriculture",
+              "text": "L’agriculture",
+              "correct": true
+            },
+            {
+              "id": "choix-piscines",
+              "text": "Les piscines",
+              "correct": false
+            }
+          ],
+          "explanation": "Environ 70 % de l’eau prélevée. Un arrosage au goutte à goutte en consomme beaucoup moins qu’un arrosage par canaux ouverts."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.ressources.localiser-eau",
+            "c4.gph.ressources.expliquer-usages-eau"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La plus grande partie de l’eau de la Terre est {}. L’eau douce sert surtout à l’{}.",
+          "bank": ["agriculture", "industrie", "potable", "salée"],
+          "expected": ["salée", "agriculture"],
+          "explanation": "Environ 97 % de l’eau est salée. L’agriculture utilise environ 70 % de l’eau douce prélevée."
+        },
+        {
+          "id": "ex-pays-amont-sur-nil-bleu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays est en amont sur le Nil Bleu ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ethiopie",
+              "text": "L’Éthiopie",
+              "correct": true
+            },
+            {
+              "id": "choix-egypte",
+              "text": "L’Égypte",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            }
+          ],
+          "explanation": "En amont, c’est du côté de la source. Le Nil Bleu nait en Éthiopie, puis coule vers le Soudan et l’Égypte."
+        },
+        {
+          "id": "ex-bresil-beaucoup-eau-tous-ses",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Brésil a beaucoup d’eau. Tous ses habitants ont-ils la même facilité d’accès ?",
+          "competencies": [
+            "c4.gph.ressources.expliquer-acces-eau",
+            "c4.gph.ressources.localiser-eau"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-il-suffit-il",
+              "text": "Oui, il suffit qu’il pleuve.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-cela-depend-aussi",
+              "text": "Non, cela dépend aussi des tuyaux, des revenus et de la région.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-car-bresil-n",
+              "text": "Non, car le Brésil n’a pas de fleuve.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le nord-est du Brésil est sec, et des quartiers pauvres sont mal raccordés. L’Amazonie est loin des grandes villes."
+        },
+        {
+          "id": "ex-solution-economise-eau-agriculture",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle solution économise l’eau en agriculture ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-arroser-plein-soleil-midi",
+              "text": "Arroser en plein soleil à midi",
+              "correct": false
+            },
+            {
+              "id": "choix-cultiver-coton-dans-desert",
+              "text": "Cultiver du coton dans le désert",
+              "correct": false
+            },
+            {
+              "id": "choix-arroser-pied-plantes-goutte",
+              "text": "Arroser au pied des plantes, goutte à goutte",
+              "correct": true
+            }
+          ],
+          "explanation": "Au goutte à goutte, presque toute l’eau arrive aux racines. Choisir des plantes adaptées au climat aide aussi."
+        },
+        {
+          "id": "ex-famille-utilise-400-litres-eau",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une famille utilise 400 litres d’eau par jour. Combien de litres utilise-t-elle en 30 jours ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 12000,
+          "tolerance": 0,
+          "unit": "litres",
+          "explanation": "400 × 30 = 12 000 litres, soit 12 mètres cubes."
+        },
+        {
+          "id": "ex-nous-apprend-histoire-mer-aral",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend l’histoire de la mer d’Aral ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-choix-economique-peut-detruire",
+              "text": "Un choix économique peut détruire un milieu en quelques dizaines d’années.",
+              "correct": true
+            },
+            {
+              "id": "choix-lacs-disparaissent-toujours-tout",
+              "text": "Les lacs disparaissent toujours tout seuls.",
+              "correct": false
+            },
+            {
+              "id": "choix-coton-pousse-sans-eau",
+              "text": "Le coton pousse sans eau.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le détournement des fleuves a été décidé par des humains. La remontée au nord montre qu’on peut réparer une partie des dégâts."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-eau-peut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que l’eau peut rapprocher des pays autant que les opposer ?",
+          "competencies": ["c4.gph.ressources.expliquer-usages-eau"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-partager-fleuve-ils",
+              "text": "Pour partager un fleuve, ils doivent négocier.",
+              "correct": true
+            },
+            {
+              "id": "choix-eau-n-pas-valeur",
+              "text": "L’eau n’a pas de valeur.",
+              "correct": false
+            },
+            {
+              "id": "choix-chaque-fleuve-n-seul",
+              "text": "Chaque fleuve n’a qu’un seul pays.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des États se partagent le Rhin, le Sénégal ou le Mékong grâce à des accords. Sur le Nil, la discussion est plus difficile."
+        }
+      ]
+    }
+  ]
+}

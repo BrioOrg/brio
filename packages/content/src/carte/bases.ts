@@ -41,6 +41,18 @@ export const MAP_BASES = {
     "projection": "plate",
     "frame": [14, 20, 78, 46],
     "rivers": ["Nile", "Tigris", "Euphrates", "Indus"]
+  },
+  "france": {
+    "label": "La France",
+    "projection": "plate",
+    "frame": [-6, 41, 11, 52],
+    "rivers": ["Seine", "Loire", "Rhône", "Garonne", "Rhine"]
+  },
+  "atlantique-indus": {
+    "label": "De l’Atlantique à l’Indus",
+    "projection": "plate",
+    "frame": [-14, 10, 78, 50],
+    "rivers": ["Nile", "Tigris", "Euphrates", "Indus"]
   }
 } as const satisfies Record<string, MapBase>
 

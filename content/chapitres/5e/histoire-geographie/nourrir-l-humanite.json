@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "id": "nourrir-l-humanite",
+  "title": "Nourrir l’humanité",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "dire où l’on a faim dans le monde, et pourquoi",
+            "comparer deux agricultures",
+            "expliquer comment produire et manger de façon plus durable"
+          ]
+        },
+        {
+          "id": "texte-planete-produit-assez",
+          "type": "prose",
+          "text": "La planète produit assez de nourriture pour **8 milliards** de personnes. Pourtant, en 2025, environ **645 millions** de personnes ont souffert de la **faim**, selon l’ONU. Pourquoi ? Et pourrons-nous nourrir 10 milliards d’humains ?"
+        },
+        {
+          "id": "ex-agriculture-utilise-part-eau-prelevee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’agriculture utilise quelle part de l’eau prélevée dans le monde ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-10",
+              "text": "Environ 10 %",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-1",
+              "text": "Environ 1 %",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-70",
+              "text": "Environ 70 %",
+              "correct": true
+            }
+          ],
+          "explanation": "Irriguer les champs demande énormément d’eau."
+        },
+        {
+          "id": "ex-pays-moins-avance-se-trouve",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un pays « moins avancé » se trouve le plus souvent…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique-subsaharienne",
+              "text": "en Afrique subsaharienne",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "en Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-oceanie",
+              "text": "en Océanie",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est la région qui réunit le plus de pays parmi les plus pauvres."
+        }
+      ]
+    },
+    {
+      "id": "faim",
+      "title": "Qui a faim ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-sous-alimentation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sous-alimentation",
+          "text": "Une personne est **sous-alimentée** quand elle ne mange pas assez, pendant longtemps, pour avoir l’énergie dont son corps a besoin."
+        },
+        {
+          "id": "def-securite-alimentaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sécurité alimentaire",
+          "text": "Il y a **sécurité alimentaire** quand tous les habitants peuvent se procurer, **chaque jour**, une nourriture suffisante, saine et variée."
+        },
+        {
+          "id": "graphique-personnes-sous-alimentees",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les personnes sous-alimentées en 2025",
+          "xLabel": "Région",
+          "yLabel": "Millions de personnes",
+          "yMax": 350,
+          "yStep": 50,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions de personnes",
+              "data": [
+                {
+                  "label": "Afrique",
+                  "value": 309
+                },
+                {
+                  "label": "Asie",
+                  "value": 292
+                },
+                {
+                  "label": "Amérique latine",
+                  "value": 32
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions de personnes. Afrique 309, Asie 292, Amérique latine et Caraïbes 32.",
+          "caption": "Source : ONU, rapport SOFI 2026. Estimations. Amérique latine : avec les Caraïbes."
+        },
+        {
+          "id": "texte-afrique-environ-personne",
+          "type": "prose",
+          "text": "En Afrique, environ **une personne sur cinq** est sous-alimentée. L’Asie est bien plus peuplée : la part y est plus faible. Dans le monde, c’est environ **8 personnes sur 100**."
+        },
+        {
+          "id": "carte-faim",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. La faim touche surtout l’Afrique subsaharienne et l’Asie du Sud. Des lieux touchés par des guerres ou des violences armées sont indiqués : Soudan, Yémen, Gaza, Haïti.",
+          "caption": "Les deux régions où la faim est la plus répandue. Les points : des guerres ou des violences armées",
+          "places": [
+            {
+              "name": "Soudan",
+              "at": [30, 15.5],
+              "side": "above"
+            },
+            {
+              "name": "Yémen",
+              "at": [47.5, 15.5],
+              "side": "below"
+            },
+            {
+              "name": "Haïti",
+              "at": [-72.5, 19],
+              "side": "above"
+            },
+            {
+              "name": "Gaza",
+              "at": [34.4, 31.4],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Afrique subsaharienne",
+              "tone": 4,
+              "ring": [
+                [-16, 16],
+                [-12, 20],
+                [10, 20],
+                [24, 18],
+                [36, 18],
+                [43, 12],
+                [51, 11.5],
+                [46, 2],
+                [40, -3],
+                [40, -15],
+                [35, -22],
+                [31, -22],
+                [25, -18],
+                [12, -17],
+                [13, -5],
+                [9, 2],
+                [9, 4.5],
+                [2, 6.5],
+                [-8, 4.8],
+                [-16, 12]
+              ]
+            },
+            {
+              "name": "Asie du Sud",
+              "tone": 4,
+              "ring": [
+                [62, 25],
+                [67, 25],
+                [70, 21],
+                [73, 16],
+                [77, 8.5],
+                [80, 13],
+                [86, 20],
+                [91, 22],
+                [92, 26],
+                [88, 28],
+                [80, 30],
+                [74, 35],
+                [66, 31]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "liste-pauvrete-nourriture-existe",
+          "type": "list",
+          "items": [
+            "**La pauvreté** : la nourriture existe, mais elle est trop chère.",
+            "**Les guerres** : champs détruits, routes coupées, familles en fuite.",
+            "**Le climat** : sécheresses et inondations détruisent les récoltes."
+          ]
+        },
+        {
+          "id": "texte-autre-visage-malnutrition",
+          "type": "prose",
+          "text": "L’autre visage de la **malnutrition**, c’est de manger trop, ou mal. Plus d’**un milliard** de personnes vivent avec une **obésité**, une maladie liée à l’alimentation, au manque d’activité, mais aussi aux gènes et aux revenus. Elle augmente dans les pays riches **et** dans les pays émergents."
+        },
+        {
+          "id": "piege-attention-cliches",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Attention aux clichés",
+          "text": "L’obésité n’est pas une question de volonté, et on ne se moque pas du corps des autres. Souvent, les aliments les moins chers sont les plus gras et les plus sucrés."
+        },
+        {
+          "id": "ex-cause-principale-faim-dans-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la cause principale de la faim dans le monde ?",
+          "competencies": ["c4.gph.alimentation.situer-faim"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-terre-ne-produit-pas",
+              "text": "La Terre ne produit pas assez pour tous.",
+              "correct": false
+            },
+            {
+              "id": "choix-personnes-trop-pauvres-ou",
+              "text": "Des personnes trop pauvres ou prises dans une guerre ne peuvent pas se nourrir.",
+              "correct": true
+            },
+            {
+              "id": "choix-gens-preferent-ne-pas",
+              "text": "Les gens préfèrent ne pas manger.",
+              "correct": false
+            }
+          ],
+          "explanation": "La production mondiale suffirait. Le problème est l’accès à la nourriture."
+        },
+        {
+          "id": "ex-sur-100-personnes-dans-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur 100 personnes dans le monde, combien sont sous-alimentées en 2025 ?",
+          "competencies": ["c4.gph.alimentation.situer-faim"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-50",
+              "text": "Environ 50",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-1",
+              "text": "Moins de 1",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-8",
+              "text": "Environ 8",
+              "correct": true
+            }
+          ],
+          "explanation": "645 millions sur un peu plus de 8 milliards. C’est environ 8 pour 100."
+        },
+        {
+          "id": "ex-pourquoi-faim-obesite-peuvent-elles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la faim et l’obésité peuvent-elles exister dans le même pays ?",
+          "competencies": ["c4.gph.alimentation.situer-faim"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-climat-y-froid",
+              "text": "Le climat y est froid.",
+              "correct": false
+            },
+            {
+              "id": "choix-revenus-acces-bons-aliments",
+              "text": "Les revenus et l’accès aux bons aliments sont inégaux.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-mange-meme",
+              "text": "On y mange la même chose partout.",
+              "correct": false
+            }
+          ],
+          "explanation": "On les trouve parfois dans la même ville, et même dans la même famille. Les deux sont des formes de malnutrition."
+        }
+      ]
+    },
+    {
+      "id": "agricultures-tres-differentes",
+      "title": "Des agricultures très différentes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-comparons-deux-exploitations",
+          "type": "prose",
+          "text": "Comparons deux exploitations. **Au Brésil**, dans le Mato Grosso, une ferme cultive du **soja** sur des milliers d’hectares. **En Afrique de l’Ouest**, une famille cultive du **riz** et des légumes sur un ou deux hectares. Ces fermes sont des exemples inventés à partir de situations réelles."
+        },
+        {
+          "id": "image-soja",
+          "type": "image",
+          "asset": "images/nourrir-l-humanite/soja.webp",
+          "alt": "Une grosse moissonneuse jaune coupe un champ de plantes brunes et sèches et soulève de la poussière. Au loin, une deuxième machine travaille.",
+          "caption": "La récolte du soja dans l’État du Mato Grosso, au Brésil, en 2009.",
+          "credit": "Photographie : Roosevelt Pinheiro, Agência Brasil. Wikimedia Commons, CC BY 3.0 br",
+          "width": 1280,
+          "height": 915
+        },
+        {
+          "id": "image-riz",
+          "type": "image",
+          "asset": "images/nourrir-l-humanite/riz.webp",
+          "alt": "Un homme penché en avant, les pieds dans l’eau, repique à la main de jeunes plants de riz dans une parcelle inondée.",
+          "caption": "Un agriculteur repique du riz à la main, en 2025. Beaucoup de familles d’Afrique et d’Asie travaillent encore ainsi.",
+          "credit": "Photographie : Aminucrus. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "id": "tableau-agriculture-commerciale-agriculture",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Grande ferme de soja", "Ferme familiale"],
+          "rows": [
+            ["Surface", "des milliers d’hectares", "un ou deux hectares"],
+            ["Travail", "peu de salariés, de grosses machines", "la famille, des outils simples"],
+            [
+              "Produits",
+              "du soja, pour nourrir des animaux",
+              "du riz, des légumes, quelques volailles"
+            ],
+            ["Destination", "exportation, surtout vers la Chine", "la famille et le marché voisin"],
+            [
+              "Risques",
+              "sols abimés, forêt détruite, prix mondiaux",
+              "sécheresse, peu d’argent pour s’équiper"
+            ]
+          ],
+          "caption": "Agriculture commerciale et agriculture vivrière"
+        },
+        {
+          "id": "def-agriculture-vivriere-agriculture-commerciale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Agriculture vivrière, agriculture commerciale",
+          "text": "L’agriculture **vivrière** nourrit d’abord la famille qui cultive. L’agriculture **commerciale** produit pour vendre, souvent très loin."
+        },
+        {
+          "id": "texte-petites-fermes-familiales",
+          "type": "prose",
+          "text": "Les petites fermes familiales sont **de loin les plus nombreuses** dans le monde. Elles fournissent environ un tiers de la nourriture. Paradoxe : beaucoup de personnes qui ont faim sont… des **paysans**."
+        },
+        {
+          "id": "ex-ou-va-surtout-soja-produit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où va surtout le soja produit au Brésil ?",
+          "competencies": ["c4.gph.alimentation.comparer-agricultures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etranger-pour-nourrir-animaux",
+              "text": "À l’étranger, pour nourrir des animaux d’élevage",
+              "correct": true
+            },
+            {
+              "id": "choix-dans-assiette-famille-cultive",
+              "text": "Dans l’assiette de la famille qui le cultive",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-moteurs-moissonneuses-seulement",
+              "text": "Dans les moteurs des moissonneuses seulement",
+              "correct": false
+            }
+          ],
+          "explanation": "La Chine est le premier acheteur. Une partie sert aussi à nourrir des volailles et des porcs en Europe."
+        },
+        {
+          "id": "ex-famille-cultive-mil-haricots-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une famille cultive du mil et des haricots pour se nourrir. C’est une agriculture…",
+          "competencies": ["c4.gph.alimentation.comparer-agricultures"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vivriere",
+              "text": "vivrière",
+              "correct": true
+            },
+            {
+              "id": "choix-commerciale",
+              "text": "commerciale",
+              "correct": false
+            },
+            {
+              "id": "choix-industrielle",
+              "text": "industrielle",
+              "correct": false
+            }
+          ],
+          "explanation": "Vivrière : qui sert à vivre, à se nourrir. Un petit surplus peut être vendu au marché."
+        },
+        {
+          "id": "ex-risque-pour-ferme-ne-cultive",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est un risque pour une ferme qui ne cultive que du soja ?",
+          "competencies": ["c4.gph.alimentation.comparer-agricultures"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-ne-peut-utiliser",
+              "text": "Elle ne peut utiliser aucune machine.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-n-pas-besoin",
+              "text": "Elle n’a pas besoin de sol.",
+              "correct": false
+            },
+            {
+              "id": "choix-si-prix-mondial-baisse",
+              "text": "Si le prix mondial baisse, tous ses revenus baissent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Dépendre d’un seul produit est risqué. Un parasite ou un mauvais prix touche toute la récolte."
+        }
+      ]
+    },
+    {
+      "id": "produire-manger-autrement",
+      "title": "Produire et manger autrement",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-depuis-1960-production",
+          "type": "prose",
+          "text": "Depuis 1960, la production agricole a plus que triplé, grâce aux machines, aux **engrais**, aux semences choisies et à l’irrigation. Des famines ont été évitées. Mais il y a un cout : eau polluée, sols fatigués, insectes moins nombreux, forêts coupées."
+        },
+        {
+          "id": "liste-proteger-sols-alterner",
+          "type": "list",
+          "items": [
+            "**Protéger les sols** : alterner les cultures, planter des arbres au milieu des champs (**agroforesterie**).",
+            "**Économiser l’eau** : arroser goutte à goutte.",
+            "**Réduire les pesticides** : agriculture **biologique** ou **raisonnée**.",
+            "**Raccourcir le trajet** : vendre près de la ferme, en **circuit court**."
+          ]
+        },
+        {
+          "id": "image-rizieres",
+          "type": "image",
+          "asset": "images/nourrir-l-humanite/rizieres.webp",
+          "alt": "Des centaines de petites rizières en escalier suivent les courbes d’une montagne. L’eau reflète des couleurs vertes, bleues et blanches.",
+          "caption": "Des rizières en terrasses au Yunnan, en Chine. Le peuple hani les entretient depuis plus de mille ans.",
+          "credit": "Photographie : Jialiang Gao. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 829
+        },
+        {
+          "id": "texte-agir-c-aussi",
+          "type": "prose",
+          "text": "Agir, c’est aussi **moins gaspiller**. En 2022, environ **un cinquième** de la nourriture proposée aux consommateurs a été jeté, dans les maisons, les restaurants et les magasins. Manger un peu moins de viande aide aussi : il faut plusieurs kilos de céréales pour produire un kilo de bœuf."
+        },
+        {
+          "id": "piege-pas-solution-unique",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pas de solution unique",
+          "text": "L’agriculture biologique pollue moins, mais produit souvent un peu moins par hectare. Une ferme qui n’est pas biologique peut aussi faire des progrès. Géographes, agriculteurs et citoyens discutent des bons choix, selon les lieux."
+        },
+        {
+          "id": "ex-quoi-servent-arbres-plantes-milieu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent des arbres plantés au milieu d’un champ ?",
+          "competencies": ["c4.gph.alimentation.expliquer-production-durable"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-cacher-recoltes",
+              "text": "À cacher les récoltes",
+              "correct": false
+            },
+            {
+              "id": "choix-abriter-oiseaux-insectes-utiles",
+              "text": "À abriter des oiseaux et des insectes utiles",
+              "correct": true
+            },
+            {
+              "id": "choix-remplacer-eau",
+              "text": "À remplacer l’eau",
+              "correct": false
+            },
+            {
+              "id": "choix-proteger-sol",
+              "text": "À protéger le sol",
+              "correct": true
+            }
+          ],
+          "explanation": "Leurs racines retiennent la terre, leur ombre garde l’humidité. C’est l’agroforesterie."
+        },
+        {
+          "id": "ex-geste-reduit-gaspillage-alimentaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel geste réduit le gaspillage alimentaire ?",
+          "competencies": ["c4.gph.alimentation.expliquer-production-durable"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-jeter-legumes-tordus",
+              "text": "Jeter les légumes tordus",
+              "correct": false
+            },
+            {
+              "id": "choix-cuisiner-restes",
+              "text": "Cuisiner les restes",
+              "correct": true
+            },
+            {
+              "id": "choix-acheter-plus-necessaire",
+              "text": "Acheter plus que nécessaire",
+              "correct": false
+            }
+          ],
+          "explanation": "Un légume tordu a le même gout. Bien prévoir ses courses aide aussi."
+        },
+        {
+          "id": "ex-pourquoi-manger-peu-moins-viande",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi manger un peu moins de viande peut-il aider à nourrir plus de monde ?",
+          "competencies": ["c4.gph.alimentation.expliquer-production-durable"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-viande-interdite",
+              "text": "La viande est interdite.",
+              "correct": false
+            },
+            {
+              "id": "choix-partie-cereales-sert-nourrir",
+              "text": "Une partie des céréales sert à nourrir les animaux.",
+              "correct": true
+            },
+            {
+              "id": "choix-vaches-ne-mangent-rien",
+              "text": "Les vaches ne mangent rien.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ces céréales ou ces terres pourraient nourrir directement des humains. Certains élevages utilisent pourtant des prairies où rien d’autre ne pousse."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.alimentation.situer-faim",
+            "c4.gph.alimentation.comparer-agricultures"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand chacun peut bien manger chaque jour, on parle de {} alimentaire. L’agriculture {} nourrit d’abord la famille.",
+          "bank": ["commerciale", "production", "sécurité", "vivrière"],
+          "expected": ["sécurité", "vivrière"],
+          "explanation": "L’agriculture commerciale produit pour vendre."
+        },
+        {
+          "id": "ex-dans-region-faim-touche-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle région la faim touche-t-elle environ une personne sur cinq ?",
+          "competencies": ["c4.gph.alimentation.situer-faim"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": false
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": true
+            }
+          ],
+          "explanation": "En nombre de personnes, l’Afrique et l’Asie sont proches. Mais l’Asie est trois fois plus peuplée."
+        },
+        {
+          "id": "ex-guerre-eclate-dans-pays-agricole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une guerre éclate dans un pays agricole. Pourquoi la faim y augmente-t-elle ?",
+          "competencies": ["c4.gph.alimentation.situer-faim"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-ne-peut-plus",
+              "text": "On ne peut plus cultiver, transporter ni vendre la nourriture.",
+              "correct": true
+            },
+            {
+              "id": "choix-soldats-plantent-arbres",
+              "text": "Les soldats plantent des arbres.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-pleut-davantage",
+              "text": "Il pleut davantage.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les guerres sont aujourd’hui la première cause des grandes crises alimentaires. La nourriture y est parfois utilisée comme une arme."
+        },
+        {
+          "id": "ex-ferme-cherche-plus-produire-facon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ferme cherche le plus à produire de façon durable ?",
+          "competencies": ["c4.gph.alimentation.expliquer-production-durable"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-brule-foret-pour",
+              "text": "Elle brule la forêt pour agrandir ses champs.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-alterne-ses-cultures",
+              "text": "Elle alterne ses cultures et arrose au goutte à goutte.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-verse-pesticides-pres",
+              "text": "Elle verse des pesticides près de la rivière.",
+              "correct": false
+            }
+          ],
+          "explanation": "Durable : qui répond aux besoins d’aujourd’hui sans empêcher les générations futures de se nourrir."
+        },
+        {
+          "id": "ex-pourquoi-paysans-ont-ils-faim",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des paysans ont-ils faim, alors qu’ils produisent de la nourriture ?",
+          "competencies": [
+            "c4.gph.alimentation.comparer-agricultures",
+            "c4.gph.alimentation.situer-faim"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-leur-terre-petite-mauvaise",
+              "text": "Leur terre est petite et une mauvaise récolte suffit à tout perdre.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-refusent-manger-ils",
+              "text": "Ils refusent de manger ce qu’ils cultivent.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-exportent-tout-vers",
+              "text": "Ils exportent tout vers la Lune.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans argent de côté, sans matériel ni assurance, une sécheresse les prive à la fois de repas et de revenus."
+        },
+        {
+          "id": "ex-il-suffit-produire-plus-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il suffit de produire plus pour supprimer la faim. » Que réponds-tu ?",
+          "competencies": [
+            "c4.gph.alimentation.situer-faim",
+            "c4.gph.alimentation.expliquer-production-durable"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-vrai-car-terre",
+              "text": "C’est vrai, car la Terre manque de nourriture.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-vrai-car-personne",
+              "text": "C’est vrai, car personne ne gaspille.",
+              "correct": false
+            },
+            {
+              "id": "choix-n-pas-suffisant-il",
+              "text": "Ce n’est pas suffisant : il faut aussi réduire la pauvreté, les guerres et le gaspillage.",
+              "correct": true
+            }
+          ],
+          "explanation": "La production suffit déjà. C’est surtout le partage et l’accès qui posent problème."
+        },
+        {
+          "id": "ex-famille-achete-40-kilos-nourriture",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Une famille achète 40 kilos de nourriture dans le mois et en jette un dixième. Combien de kilos jette-t-elle ?",
+          "competencies": ["c4.gph.alimentation.expliquer-production-durable"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 4,
+          "tolerance": 0,
+          "unit": "kg",
+          "explanation": "40 ÷ 10 = 4 kilos."
+        }
+      ]
+    }
+  ]
+}

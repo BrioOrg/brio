@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "id": "les-reformes-religieuses",
+  "title": "Les réformes religieuses",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce que Luther reproche à l’Église",
+            "comparer catholiques et protestants",
+            "raconter les guerres de Religion en France"
+          ]
+        },
+        {
+          "id": "texte-debut-xvie-siecle",
+          "type": "prose",
+          "text": "Au début du XVIe siècle, presque tous les chrétiens d’Occident obéissent au pape. Cinquante ans plus tard, ils sont divisés. En France, ils se font la guerre. Que s’est-il passé ?"
+        },
+        {
+          "id": "ex-1054-separation-y-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1054, quelle séparation y a-t-il déjà eu entre chrétiens ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-entre-sunnites-chiites",
+              "text": "Entre sunnites et chiites",
+              "correct": false
+            },
+            {
+              "id": "choix-entre-catholiques-orthodoxes",
+              "text": "Entre catholiques et orthodoxes",
+              "correct": true
+            },
+            {
+              "id": "choix-entre-laics-clercs",
+              "text": "Entre laïcs et clercs",
+              "correct": false
+            }
+          ],
+          "explanation": "Le pape et le patriarche de Constantinople se séparent. Sunnites et chiites sont des musulmans."
+        },
+        {
+          "id": "ex-invention-fait-circuler-idees-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle invention fait circuler les idées plus vite après 1450 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-imprimerie",
+              "text": "L’imprimerie",
+              "correct": true
+            },
+            {
+              "id": "choix-boussole",
+              "text": "La boussole",
+              "correct": false
+            },
+            {
+              "id": "choix-charrue",
+              "text": "La charrue",
+              "correct": false
+            }
+          ],
+          "explanation": "Des textes courts et des images sont imprimés par milliers."
+        }
+      ]
+    },
+    {
+      "id": "critique-luther",
+      "title": "La critique de Luther",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-eglise-critiquee-eveques",
+          "type": "prose",
+          "text": "L’Église est critiquée. Des évêques vivent dans le luxe. Certains prêtres connaissent mal la religion. Surtout, on vend des **indulgences**."
+        },
+        {
+          "id": "def-indulgence",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Indulgence",
+          "text": "Pour l’Église catholique, une **indulgence** réduit la peine que l’âme devra subir après la mort pour ses péchés. Au début du XVIe siècle, on peut l’obtenir en donnant de l’argent."
+        },
+        {
+          "id": "image-luther",
+          "type": "image",
+          "asset": "images/les-reformes-religieuses/luther.webp",
+          "alt": "Portrait d’un homme de face, au regard sérieux. Il porte un grand vêtement noir et un béret noir, sur un fond bleu-vert.",
+          "caption": "Martin Luther par Lucas Cranach l’Ancien, 1528.",
+          "credit": "Lucas Cranach l’Ancien. Forteresse de Cobourg. Wikimedia Commons, domaine public",
+          "width": 695,
+          "height": 1100
+        },
+        {
+          "id": "texte-martin-luther-moine",
+          "type": "prose",
+          "text": "**Martin Luther** est un moine et professeur allemand. En **1517**, il écrit **95 thèses** contre les indulgences : on n’achète pas son salut. L’imprimerie les répand en quelques semaines. Le pape l’excommunie en **1521**. Charles Quint le condamne, mais des princes allemands le protègent. Luther traduit la **Bible en allemand**."
+        },
+        {
+          "id": "liste-foi-seule-sauve",
+          "type": "list",
+          "items": [
+            "**La foi seule sauve** : ni l’argent ni les bonnes actions n’achètent le salut.",
+            "**La Bible seule** fait autorité, pas le pape.",
+            "**Chaque chrétien** peut lire la Bible lui-même, dans sa langue."
+          ]
+        },
+        {
+          "id": "piege-pourquoi-princes-suivent-ils",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Pourquoi des princes suivent-ils Luther ?",
+          "text": "Certains sont convaincus. D’autres y voient aussi leur intérêt : ils prennent les terres de l’Église et résistent mieux à l’empereur."
+        },
+        {
+          "id": "ex-reproche-luther-vente-indulgences",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que reproche Luther à la vente des indulgences ?",
+          "competencies": ["c4.his.reformes.expliquer-critiques-luther"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-ne-coutent-pas",
+              "text": "Elles ne coutent pas assez cher.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-sont-ecrites-allemand",
+              "text": "Elles sont écrites en allemand.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-ne-peut-pas",
+              "text": "On ne peut pas acheter son salut.",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour lui, seule la foi compte. L’argent sert en plus à payer de grands chantiers, comme la basilique Saint-Pierre à Rome."
+        },
+        {
+          "id": "ex-pourquoi-idees-luther-se-repandent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les idées de Luther se répandent-elles si vite ?",
+          "competencies": ["c4.his.reformes.expliquer-critiques-luther"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pape-fait-lire-dans",
+              "text": "Le pape les fait lire dans les églises.",
+              "correct": false
+            },
+            {
+              "id": "choix-charles-quint-impose",
+              "text": "Charles Quint les impose.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-sont-imprimees-princes",
+              "text": "Elles sont imprimées et des princes les soutiennent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un siècle plus tôt, d’autres critiques, comme Jean Hus, avaient fini sur le bucher. L’imprimerie change tout."
+        },
+        {
+          "id": "ex-pourquoi-luther-traduit-il-bible",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Luther traduit-il la Bible en allemand ?",
+          "competencies": ["c4.his.reformes.expliquer-critiques-luther"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parce-il-ne-connait",
+              "text": "Parce qu’il ne connait pas le latin",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-chacun-puisse-lire",
+              "text": "Pour que chacun puisse la lire",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-vendre-sultan",
+              "text": "Pour la vendre au sultan",
+              "correct": false
+            }
+          ],
+          "explanation": "En Occident, la Bible était surtout lue en latin par le clergé. Luther, professeur, connait très bien le latin."
+        }
+      ]
+    },
+    {
+      "id": "catholiques-protestants",
+      "title": "Catholiques et protestants",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-ceux-suivent-luther",
+          "type": "prose",
+          "text": "Ceux qui suivent Luther et d’autres réformateurs sont appelés **protestants**. À **Genève**, le Français **Jean Calvin** organise une Église réformée. En Angleterre, le roi **Henri VIII** se sépare du pape en **1534** et devient chef de l’Église **anglicane**."
+        },
+        {
+          "id": "tableau-catholiques-protestants-xvie",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Catholiques", "Protestants"],
+          "rows": [
+            [
+              "Qui guide les fidèles ?",
+              "le pape, les évêques, les prêtres",
+              "un pasteur ; pas de pape"
+            ],
+            ["Autorité", "la Bible et la tradition de l’Église", "la Bible"],
+            ["Sacrements", "sept", "deux : baptême et cène"],
+            ["Langue du culte au XVIe siècle", "latin", "langue du pays"],
+            ["Marie et les saints", "on les prie", "on ne les prie pas"],
+            [
+              "Lieu de culte",
+              "église décorée, statues, autel",
+              "temple simple, chaire pour lire et parler"
+            ]
+          ],
+          "caption": "Catholiques et protestants au XVIe siècle"
+        },
+        {
+          "id": "texte-tableau-decrit-surtout",
+          "type": "prose",
+          "text": "Ce tableau décrit surtout les **calvinistes**. Les luthériens gardent souvent des images, et les anglicans des évêques."
+        },
+        {
+          "id": "def-pasteur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Pasteur",
+          "text": "Un **pasteur** dirige le culte protestant et explique la Bible. Au contraire du prêtre catholique, il peut se marier."
+        },
+        {
+          "id": "texte-eglise-catholique-repond",
+          "type": "prose",
+          "text": "L’Église catholique répond. Le **concile de Trente** (1545-1563) garde les sept sacrements et l’autorité du pape. Mais il combat les abus : les prêtres seront mieux formés dans des **séminaires**. C’est la **Réforme catholique**, ou Contre-Réforme. Les **jésuites** ouvrent des collèges et partent en mission jusqu’en Asie."
+        },
+        {
+          "id": "ex-dans-piece-claire-sans-statues",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une pièce claire et sans statues, un homme explique la Bible en français. Où est-on, au XVIe siècle ?",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-temple-protestant",
+              "text": "Dans un temple protestant",
+              "correct": true
+            },
+            {
+              "id": "choix-dans-cathedrale-catholique",
+              "text": "Dans une cathédrale catholique",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-mosquee",
+              "text": "Dans une mosquée",
+              "correct": false
+            }
+          ],
+          "explanation": "Pas de statue, une chaire, la langue du pays : ce sont des signes du culte protestant."
+        },
+        {
+          "id": "ex-combien-sacrements-gardent-plupart-protestants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien de sacrements gardent la plupart des protestants ?",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sept",
+              "text": "Sept",
+              "correct": false
+            },
+            {
+              "id": "choix-aucun",
+              "text": "Aucun",
+              "correct": false
+            },
+            {
+              "id": "choix-deux",
+              "text": "Deux",
+              "correct": true
+            }
+          ],
+          "explanation": "Le baptême et la cène, car ils les lisent dans les Évangiles. Les catholiques en gardent sept."
+        },
+        {
+          "id": "ex-fait-concile-trente",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait le concile de Trente ?",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-supprime-pape",
+              "text": "Il supprime le pape.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-confirme-doctrine-catholique",
+              "text": "Il confirme la doctrine catholique et combat les abus.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-adopte-idees-luther",
+              "text": "Il adopte les idées de Luther.",
+              "correct": false
+            }
+          ],
+          "explanation": "Mieux former les prêtres est l’une de ses grandes décisions. Sur la foi, il refuse les idées protestantes."
+        },
+        {
+          "id": "carte-religions",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe vers 1600. Le nord de l’Allemagne et la Scandinavie sont surtout luthériens. L’Angleterre est anglicane. L’Écosse et les Provinces-Unies sont calvinistes, comme la ville de Genève. L’Espagne, l’Italie, la plus grande partie de la France et la Pologne sont catholiques.",
+          "caption": "Pays surtout protestants vers 1600 (zones simplifiées). Les minorités, comme les huguenots en France, ne sont pas dessinées",
+          "places": [
+            {
+              "name": "Genève",
+              "at": [6.14, 46.2],
+              "side": "left"
+            },
+            {
+              "name": "Wittemberg",
+              "at": [12.65, 51.87],
+              "side": "right"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "right"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Londres",
+              "at": [-0.12, 51.5],
+              "side": "left"
+            },
+            {
+              "name": "Trente",
+              "at": [11.12, 46.07],
+              "side": "right"
+            },
+            {
+              "name": "Édimbourg",
+              "at": [-3.19, 55.95],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Surtout luthérien",
+              "tone": 2,
+              "ring": [
+                [8.6, 54],
+                [8.2, 56.8],
+                [14, 56.8],
+                [20, 56.8],
+                [20, 54.8],
+                [14.5, 53.5],
+                [15, 51.2],
+                [12, 50.4],
+                [9.4, 50.6],
+                [8.2, 52.6]
+              ]
+            },
+            {
+              "name": "Anglican",
+              "tone": 3,
+              "ring": [
+                [-5.4, 50.1],
+                [1.3, 51.1],
+                [1.6, 52.8],
+                [0, 53.6],
+                [-1.6, 55],
+                [-3, 54.6],
+                [-3, 53.4],
+                [-4.6, 53],
+                [-5, 51.8],
+                [-3, 51.4]
+              ]
+            },
+            {
+              "name": "Surtout calviniste",
+              "tone": 4,
+              "ring": [
+                [3.6, 51.5],
+                [4.6, 53],
+                [6.8, 53.4],
+                [6.8, 52.2],
+                [5.8, 51.6]
+              ]
+            },
+            {
+              "name": "Calviniste en Écosse",
+              "tone": 4,
+              "ring": [
+                [-3, 54.8],
+                [-1.8, 55.6],
+                [-2.2, 56.9],
+                [-5.6, 56.9],
+                [-5, 55.2]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-phrase-juste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Quelle phrase est juste ?",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-protestantisme-surtout-present-dans",
+              "text": "Le protestantisme est surtout présent dans le nord de l’Europe.",
+              "correct": true
+            },
+            {
+              "id": "choix-protestantisme-domine-italie",
+              "text": "Le protestantisme domine l’Italie.",
+              "correct": false
+            },
+            {
+              "id": "choix-toute-europe-devenue-protestante",
+              "text": "Toute l’Europe est devenue protestante.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Italie et l’Espagne restent catholiques. L’Allemagne est divisée."
+        }
+      ]
+    },
+    {
+      "id": "guerres-religion-france",
+      "title": "Les guerres de Religion en France",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-france-protestants-suivent",
+          "type": "prose",
+          "text": "En France, les protestants suivent surtout Calvin. On les appelle **huguenots**. Vers 1560, ils sont peut-être un habitant sur dix, et beaucoup de grands nobles. Les rois sont catholiques et leur pouvoir est affaibli."
+        },
+        {
+          "id": "frise-religion",
+          "type": "timeline",
+          "title": "Les guerres de Religion",
+          "from": 1555,
+          "to": 1605,
+          "step": 5,
+          "periods": [
+            {
+              "name": "Huit guerres",
+              "from": 1562,
+              "to": 1598,
+              "tone": 3
+            }
+          ],
+          "events": [
+            {
+              "name": "Massacre de Wassy",
+              "year": 1562
+            },
+            {
+              "name": "Saint-Barthélemy",
+              "year": 1572
+            },
+            {
+              "name": "Henri IV devient roi",
+              "year": 1589
+            },
+            {
+              "name": "Édit de Nantes",
+              "year": 1598
+            }
+          ]
+        },
+        {
+          "id": "texte-entre-1562-1598",
+          "type": "prose",
+          "text": "Entre **1562** et **1598**, huit guerres se succèdent. Les deux camps commettent des massacres. Le pire commence à Paris dans la nuit du **23 au 24 aout 1572**, à la **Saint-Barthélemy**. Le roi **Charles IX** et son conseil décident de faire tuer des chefs protestants. Puis la foule massacre des milliers d’hommes, de femmes et d’enfants, à Paris et dans d’autres villes."
+        },
+        {
+          "id": "image-barthelemy",
+          "type": "image",
+          "asset": "images/les-reformes-religieuses/barthelemy.webp",
+          "alt": "Peinture d’une ville. Dans les rues et devant un palais, des hommes armés attaquent des habitants. Des corps sont au sol et près d’un fleuve rougi.",
+          "caption": "Le massacre de la Saint-Barthélemy, par François Dubois, peintre protestant réfugié en Suisse, vers 1572-1584.",
+          "credit": "Musée cantonal des Beaux-Arts, Lausanne. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 769
+        },
+        {
+          "id": "texte-1589-protestant-henri",
+          "type": "prose",
+          "text": "En **1589**, le protestant **Henri de Navarre** devient le roi **Henri IV**. Pour être accepté, il devient catholique en 1593. En **1598**, il signe l’**édit de Nantes**."
+        },
+        {
+          "id": "texte-nantes",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Henri IV",
+          "work": "Édit de Nantes, article VI",
+          "date": "1598",
+          "edition": "Wikisource, orthographe modernisée. Extrait",
+          "passages": [
+            {
+              "text": "Et pour ne laisser aucune occasion de troubles et différends entre nos sujets, avons permis et permettons à ceux de ladite religion prétendue réformée vivre et demeurer par toutes les villes et lieux de cetui notre royaume et pays de notre obéissance, sans être enquis, vexés, molestés, ni astreints à faire chose, pour le fait de la religion, contre leur conscience."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "ladite religion prétendue réformée",
+              "definition": "le nom donné par les catholiques au protestantisme"
+            },
+            {
+              "term": "cetui",
+              "definition": "ce"
+            },
+            {
+              "term": "enquis, vexés, molestés",
+              "definition": "interrogés, tourmentés, maltraités"
+            },
+            {
+              "term": "astreints",
+              "definition": "obligés"
+            }
+          ]
+        },
+        {
+          "id": "texte-catholicisme-reste-religion",
+          "type": "prose",
+          "text": "Le catholicisme reste la religion du royaume. Mais les protestants peuvent vivre partout, prier dans certains lieux, étudier et exercer un métier. Ils gardent aussi des villes fortifiées. C’est rare en Europe à cette époque."
+        },
+        {
+          "id": "ex-permet-cet-article-protestants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que permet cet article aux protestants ?",
+          "competencies": ["c4.his.reformes.raconter-guerres-religion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-nantes"
+          },
+          "choices": [
+            {
+              "id": "choix-habiter-partout-dans-royaume",
+              "text": "Habiter partout dans le royaume sans être forcés contre leur conscience",
+              "correct": true
+            },
+            {
+              "id": "choix-interdire-religion-catholique",
+              "text": "Interdire la religion catholique",
+              "correct": false
+            },
+            {
+              "id": "choix-choisir-roi",
+              "text": "Choisir le roi",
+              "correct": false
+            }
+          ],
+          "explanation": "« Vivre et demeurer par toutes les villes et lieux […] sans être […] astreints à faire chose […] contre leur conscience. »"
+        },
+        {
+          "id": "ex-pourquoi-faut-il-savoir-peintre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi faut-il savoir que le peintre François Dubois est protestant ?",
+          "competencies": ["c4.his.reformes.raconter-guerres-religion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-son-tableau-donc-faux",
+              "text": "Son tableau est donc faux.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ne-savait-donc",
+              "text": "Il ne savait donc pas peindre.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-cote-victimes-influence",
+              "text": "Il est du côté des victimes, ce qui influence ce qu’il montre.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un témoignage engagé reste utile. L’historien le compare à d’autres documents."
+        },
+        {
+          "id": "ex-se-passe-t-il-24",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il le 24 aout 1572 ?",
+          "competencies": ["c4.his.reformes.raconter-guerres-religion"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-henri-iv-signe-edit",
+              "text": "Henri IV signe l’édit de Nantes.",
+              "correct": false
+            },
+            {
+              "id": "choix-massacre-protestants-paris-commence",
+              "text": "Le massacre de protestants à Paris commence.",
+              "correct": true
+            },
+            {
+              "id": "choix-luther-publie-ses-theses",
+              "text": "Luther publie ses thèses.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’édit de Nantes date de 1598 et les 95 thèses de 1517."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": [
+            "c4.his.reformes.expliquer-critiques-luther",
+            "c4.his.reformes.raconter-guerres-religion"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-95-theses-luther-saint",
+              "text": "95 thèses de Luther, Saint-Barthélemy, édit de Nantes",
+              "correct": true
+            },
+            {
+              "id": "choix-saint-barthelemy-95-theses",
+              "text": "Saint-Barthélemy, 95 thèses de Luther, édit de Nantes",
+              "correct": false
+            },
+            {
+              "id": "choix-edit-nantes-95-theses",
+              "text": "Édit de Nantes, 95 thèses de Luther, Saint-Barthélemy",
+              "correct": false
+            }
+          ],
+          "explanation": "1517, puis 1572, puis 1598."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le culte protestant est dirigé par un {}. Les catholiques obéissent au {}, évêque de Rome.",
+          "bank": ["bailli", "pape", "pasteur", "sultan"],
+          "expected": ["pasteur", "pape"],
+          "explanation": "Les protestants refusent l’autorité du pape."
+        },
+        {
+          "id": "ex-voyageur-entre-dans-eglise-statues",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un voyageur entre dans une église : statues de saints, autel doré, messe en latin. Il est chez des…",
+          "competencies": ["c4.his.reformes.comparer-catholiques-protestants"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-protestants",
+              "text": "protestants",
+              "correct": false
+            },
+            {
+              "id": "choix-catholiques",
+              "text": "catholiques",
+              "correct": true
+            },
+            {
+              "id": "choix-musulmans",
+              "text": "musulmans",
+              "correct": false
+            }
+          ],
+          "explanation": "Statues, autel et latin sont des signes catholiques au XVIe siècle."
+        },
+        {
+          "id": "ex-laquelle-ces-idees-n-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Laquelle de ces idées n’est pas de Luther ?",
+          "competencies": ["c4.his.reformes.expliquer-critiques-luther"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-foi-seule-sauve",
+              "text": "La foi seule sauve.",
+              "correct": false
+            },
+            {
+              "id": "choix-chacun-doit-pouvoir-lire",
+              "text": "Chacun doit pouvoir lire la Bible.",
+              "correct": false
+            },
+            {
+              "id": "choix-pape-raison-tout",
+              "text": "Le pape a raison en tout.",
+              "correct": true
+            }
+          ],
+          "explanation": "Luther refuse l’autorité du pape. C’est pourquoi il est excommunié."
+        },
+        {
+          "id": "ex-pourquoi-henri-iv-devient-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Henri IV devient-il catholique ?",
+          "competencies": ["c4.his.reformes.raconter-guerres-religion"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grande-partie-francais-refusait",
+              "text": "Une grande partie des Français refusait un roi protestant.",
+              "correct": true
+            },
+            {
+              "id": "choix-pape-lui-demande-reve",
+              "text": "Le pape le lui a demandé en rêve.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-voulait-devenir-eveque",
+              "text": "Il voulait devenir évêque.",
+              "correct": false
+            }
+          ],
+          "explanation": "Paris lui résistait. En 1593, il change de religion, puis il est sacré en 1594."
+        },
+        {
+          "id": "ex-edit-nantes-donne-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’édit de Nantes donne-t-il les mêmes droits à tous ?",
+          "competencies": ["c4.his.reformes.raconter-guerres-religion"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-toutes-religions-deviennent",
+              "text": "Oui, toutes les religions deviennent égales.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-il-protege-protestants",
+              "text": "Non, il protège les protestants, mais le catholicisme garde la première place.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-il-interdit-protestantisme",
+              "text": "Non, il interdit le protestantisme.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le culte protestant n’est permis que dans certains lieux. Les juifs ne sont pas concernés. C’est un compromis pour la paix."
+        }
+      ]
+    }
+  ]
+}

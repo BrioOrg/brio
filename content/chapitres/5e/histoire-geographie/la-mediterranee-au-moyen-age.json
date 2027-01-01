@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "id": "la-mediterranee-au-moyen-age",
+  "title": "La Méditerranée au Moyen Âge",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "repérer les trois ensembles qui bordent la Méditerranée",
+            "distinguer les guerres, le commerce et les échanges de savoirs",
+            "expliquer comment des idées et des techniques voyagent"
+          ]
+        },
+        {
+          "id": "texte-moyen-age-trois",
+          "type": "prose",
+          "text": "Au Moyen Âge, trois mondes bordent la Méditerranée : l’**Empire byzantin**, l’**Occident chrétien** et le **monde musulman**. Ils se font la guerre. Mais leurs marins, leurs marchands et leurs savants se rencontrent aussi. Ennemis ou voisins ?"
+        },
+        {
+          "id": "ex-chef-eglise-occident",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le chef de l’Église en Occident ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-calife",
+              "text": "Le calife",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus",
+              "text": "Le basileus",
+              "correct": false
+            },
+            {
+              "id": "choix-pape",
+              "text": "Le pape",
+              "correct": true
+            }
+          ],
+          "explanation": "Le calife dirige la communauté des musulmans. Le basileus est l’empereur byzantin."
+        },
+        {
+          "id": "ex-ville-capitale-empire-byzantin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ville est la capitale de l’Empire byzantin ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bagdad",
+              "text": "Bagdad",
+              "correct": false
+            },
+            {
+              "id": "choix-constantinople",
+              "text": "Constantinople",
+              "correct": true
+            },
+            {
+              "id": "choix-aix-chapelle",
+              "text": "Aix-la-Chapelle",
+              "correct": false
+            }
+          ],
+          "explanation": "Bagdad est la capitale des Abbassides. Aix-la-Chapelle est la résidence de Charlemagne."
+        }
+      ]
+    },
+    {
+      "id": "trois-mondes-autour-mer",
+      "title": "Trois mondes autour d’une mer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "carte-trois-mondes",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la Méditerranée vers 1090. Au nord-ouest, l’Occident chrétien. Au nord-est, l’Empire byzantin. Au sud et à l’est, le monde musulman, qui occupe aussi le sud de l’Espagne.",
+          "caption": "Les trois ensembles de la Méditerranée vers 1090 (limites simplifiées)",
+          "places": [
+            {
+              "name": "Cordoue",
+              "at": [-4.78, 37.88],
+              "side": "below"
+            },
+            {
+              "name": "Venise",
+              "at": [12.33, 45.44],
+              "side": "above"
+            },
+            {
+              "name": "Gênes",
+              "at": [8.93, 44.41],
+              "side": "left"
+            },
+            {
+              "name": "Palerme",
+              "at": [13.36, 38.12],
+              "side": "below"
+            },
+            {
+              "name": "Constantinople",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "Alexandrie",
+              "at": [29.9, 31.2],
+              "side": "below"
+            },
+            {
+              "name": "Jérusalem",
+              "at": [35.22, 31.78],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Occident chrétien",
+              "tone": 4,
+              "ring": [
+                [-9, 41],
+                [-9, 43.3],
+                [-2, 43.5],
+                [-1.4, 46],
+                [-3, 47.8],
+                [17, 47.8],
+                [18, 45],
+                [13.8, 45.2],
+                [12.5, 44.2],
+                [14, 42.3],
+                [18.3, 40],
+                [16.5, 38],
+                [15.5, 36.7],
+                [12.4, 37.8],
+                [15.5, 40],
+                [12, 41.8],
+                [10, 43.5],
+                [8, 44],
+                [5, 43.2],
+                [3.2, 42.2],
+                [2, 41.2],
+                [1, 41.8],
+                [-1.5, 42.4],
+                [-3.2, 41.4],
+                [-4.2, 40]
+              ]
+            },
+            {
+              "name": "Empire byzantin",
+              "tone": 3,
+              "ring": [
+                [19.5, 42],
+                [20, 45],
+                [28, 44.5],
+                [28.5, 42],
+                [31, 41.4],
+                [30, 40],
+                [27, 40],
+                [26.5, 37.5],
+                [24.5, 35],
+                [21.5, 36.6]
+              ]
+            },
+            {
+              "name": "Monde musulman",
+              "tone": 2,
+              "ring": [
+                [-9, 38.8],
+                [-4, 39.8],
+                [-3, 41.2],
+                [-1.5, 42.2],
+                [0.6, 41.6],
+                [0.8, 40.7],
+                [-0.3, 38.5],
+                [-2, 36.8],
+                [-5.5, 36],
+                [-6.5, 34],
+                [0, 36],
+                [10, 37.3],
+                [11, 34],
+                [20, 31.5],
+                [32, 31.6],
+                [35.5, 34],
+                [36, 36.5],
+                [30, 38],
+                [33, 41],
+                [41.5, 41],
+                [41.5, 28.5],
+                [-9.5, 28.5],
+                [-9.5, 34]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piege-frontieres-bougent",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des frontières qui bougent",
+          "text": "Cette carte montre **un moment**. La Sicile, par exemple, est byzantine, puis musulmane, puis prise par des Normands chrétiens au XIe siècle."
+        },
+        {
+          "id": "texte-aucun-ces-trois",
+          "type": "prose",
+          "text": "Aucun de ces trois ensembles n’est vraiment uni. Des princes musulmans se combattent entre eux. Des rois chrétiens aussi. Et il arrive qu’un chrétien s’allie à un musulman contre un autre chrétien."
+        },
+        {
+          "id": "ex-sur-cette-carte-controle-alexandrie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, qui contrôle Alexandrie ?",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-monde-musulman",
+              "text": "Le monde musulman",
+              "correct": true
+            },
+            {
+              "id": "choix-occident-chretien",
+              "text": "L’Occident chrétien",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-byzantin",
+              "text": "L’Empire byzantin",
+              "correct": false
+            }
+          ],
+          "explanation": "Alexandrie est en Égypte, au sud-est. L’Égypte est musulmane depuis le VIIe siècle."
+        }
+      ]
+    },
+    {
+      "id": "guerre-croisades-reconquista",
+      "title": "La guerre : croisades et Reconquista",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-1095-pape-urbain",
+          "type": "prose",
+          "text": "En **1095**, le pape **Urbain II** appelle les chrétiens à partir pour **Jérusalem**, ville sainte des juifs, des chrétiens et des musulmans. C’est le début des **croisades**. En **1099**, les croisés prennent la ville et massacrent une grande partie des habitants. Ils fondent des **États latins** en Orient."
+        },
+        {
+          "id": "def-croisade",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Croisade",
+          "text": "Une **croisade** est une expédition militaire lancée par le pape, présentée comme un **pèlerinage** en armes. Les croisés portent une croix sur leur vêtement."
+        },
+        {
+          "id": "frise-croisades",
+          "type": "timeline",
+          "title": "Chrétiens et musulmans en Méditerranée",
+          "from": 1000,
+          "to": 1300,
+          "step": 50,
+          "periods": [
+            {
+              "name": "États latins d’Orient",
+              "from": 1098,
+              "to": 1291,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Prise de Tolède",
+              "year": 1085
+            },
+            {
+              "name": "Appel du pape",
+              "year": 1095
+            },
+            {
+              "name": "Prise de Jérusalem par les croisés",
+              "year": 1099
+            },
+            {
+              "name": "Saladin reprend Jérusalem",
+              "year": 1187
+            },
+            {
+              "name": "Croisés à Constantinople",
+              "year": 1204
+            },
+            {
+              "name": "Fin des États latins",
+              "year": 1291
+            }
+          ]
+        },
+        {
+          "id": "texte-1187-sultan-saladin",
+          "type": "prose",
+          "text": "En **1187**, le sultan **Saladin** reprend Jérusalem. D’autres croisades échouent. En **1204**, des croisés attaquent même une ville chrétienne : Constantinople. En **1291**, les derniers territoires des croisés tombent."
+        },
+        {
+          "id": "texte-espagne-rois-chretiens",
+          "type": "prose",
+          "text": "En Espagne, les rois chrétiens du Nord conquièrent peu à peu les terres musulmanes. Cette conquête s’appelle la **Reconquista**. **Tolède** tombe en **1085**, **Cordoue** en **1236**, et **Grenade**, la dernière, en **1492**."
+        },
+        {
+          "id": "ex-but-annonce-premiere-croisade",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but annoncé de la première croisade ?",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prendre-bagdad",
+              "text": "Prendre Bagdad",
+              "correct": false
+            },
+            {
+              "id": "choix-prendre-jerusalem",
+              "text": "Prendre Jérusalem",
+              "correct": true
+            },
+            {
+              "id": "choix-decouvrir-amerique",
+              "text": "Découvrir l’Amérique",
+              "correct": false
+            }
+          ],
+          "explanation": "Jérusalem est la ville où, selon les Évangiles, Jésus est mort. Le pape promet aux croisés le pardon de leurs péchés."
+        },
+        {
+          "id": "ex-pourquoi-prise-constantinople-1204-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la prise de Constantinople en 1204 est-elle surprenante ?",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-croises-chretiens-attaquent-ville",
+              "text": "Des croisés chrétiens attaquent une ville chrétienne.",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-alors-musulmane",
+              "text": "La ville est alors musulmane.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-n-pas-murailles",
+              "text": "La ville n’a pas de murailles.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les croisés devaient combattre en Orient. Le pillage de la ville rend la rupture entre catholiques et orthodoxes encore plus profonde."
+        },
+        {
+          "id": "ex-1085-tolede-passe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1085, Tolède passe…",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chretiens-musulmans",
+              "text": "des chrétiens aux musulmans",
+              "correct": false
+            },
+            {
+              "id": "choix-byzantins-normands",
+              "text": "des Byzantins aux Normands",
+              "correct": false
+            },
+            {
+              "id": "choix-musulmans-chretiens",
+              "text": "des musulmans aux chrétiens",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est une étape de la Reconquista, la conquête de l’Espagne musulmane par des rois chrétiens."
+        }
+      ]
+    },
+    {
+      "id": "commerce-marchands-partout",
+      "title": "Le commerce : des marchands partout",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-meme-temps-guerre",
+          "type": "prose",
+          "text": "Même en temps de guerre, on fait des affaires. Les bateaux de **Venise**, de **Gênes** ou de Pise vont chercher à **Alexandrie** et à **Constantinople** des produits venus de très loin."
+        },
+        {
+          "id": "carte-routes",
+          "type": "map",
+          "base": "mediterranee",
+          "alt": "Carte de la Méditerranée. Des routes maritimes relient Venise à Constantinople et à Alexandrie, et Gênes à Alexandrie et à Tunis.",
+          "caption": "Quelques routes des marchands italiens au XIIIe siècle",
+          "places": [
+            {
+              "name": "Venise",
+              "at": [12.33, 45.44],
+              "side": "above"
+            },
+            {
+              "name": "Gênes",
+              "at": [8.93, 44.41],
+              "side": "above"
+            },
+            {
+              "name": "Constantinople",
+              "at": [28.95, 41.0],
+              "side": "above"
+            },
+            {
+              "name": "Alexandrie",
+              "at": [29.9, 31.2],
+              "side": "below"
+            },
+            {
+              "name": "Tunis",
+              "at": [10.18, 36.8],
+              "side": "left"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Venise-Constantinople",
+              "tone": 2,
+              "path": [
+                [12.5, 45.2],
+                [14.5, 43.4],
+                [18.4, 40.6],
+                [19.6, 38.5],
+                [21.4, 36.3],
+                [23.3, 36],
+                [25.2, 37.6],
+                [26, 40],
+                [28.6, 40.8]
+              ]
+            },
+            {
+              "name": "Gênes-Alexandrie",
+              "tone": 4,
+              "path": [
+                [8.9, 44.2],
+                [10, 42],
+                [12.6, 39.2],
+                [15.6, 38],
+                [17.5, 36.4],
+                [24, 34],
+                [29.6, 31.5]
+              ]
+            },
+            {
+              "name": "Venise-Alexandrie",
+              "tone": 2,
+              "path": [
+                [12.7, 45.1],
+                [15.2, 43],
+                [18.9, 40],
+                [20, 37],
+                [22.5, 35.4],
+                [24.5, 34],
+                [27, 32.6],
+                [28.4, 32],
+                [29.7, 31.5]
+              ]
+            },
+            {
+              "name": "Gênes-Tunis",
+              "tone": 4,
+              "path": [
+                [8.9, 44.2],
+                [7.8, 41.5],
+                [8, 39],
+                [9.6, 37.8],
+                [10.3, 37]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tableau-produits-voyagent",
+          "type": "table",
+          "headers": ["D’où vient le produit ?", "Produits"],
+          "rows": [
+            ["Asie (par le monde musulman)", "épices, soie, pierres précieuses"],
+            ["Afrique", "or, ivoire, esclaves"],
+            ["Occident", "bois, fer, armes, draps de laine, esclaves"],
+            ["Empire byzantin", "soieries, objets précieux"]
+          ],
+          "caption": "Des produits qui voyagent"
+        },
+        {
+          "id": "texte-dans-ports-etrangers",
+          "type": "prose",
+          "text": "Dans les ports étrangers, les marchands ont leur quartier, avec des entrepôts et des chambres : le **fondouk**. On signe des contrats, et un homme peut prêter l’argent du voyage contre une part des bénéfices."
+        },
+        {
+          "id": "piege-etres-humains-vendus",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des êtres humains vendus",
+          "text": "Le commerce de la Méditerranée est aussi un commerce d’**esclaves**. Des chrétiens et des musulmans vendent et achètent des prisonniers. Le mot « esclave » vient de « **Slaves** », des peuples d’Europe de l’Est souvent capturés."
+        },
+        {
+          "id": "ex-vont-chercher-venitiens-alexandrie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que vont chercher les Vénitiens à Alexandrie ?",
+          "competencies": ["c4.his.contacts.decrire-echanges-marchands"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bois-fer",
+              "text": "Du bois et du fer",
+              "correct": false
+            },
+            {
+              "id": "choix-draps-laine",
+              "text": "Des draps de laine",
+              "correct": false
+            },
+            {
+              "id": "choix-epices-soie-asie",
+              "text": "Des épices et de la soie d’Asie",
+              "correct": true
+            }
+          ],
+          "explanation": "Les épices arrivent d’Asie par la mer Rouge. Le bois, le fer et les draps sont au contraire vendus par l’Occident."
+        },
+        {
+          "id": "ex-pape-interdit-plusieurs-fois-vendre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le pape interdit plusieurs fois de vendre du bois et du fer aux musulmans. Que peut-on en déduire ?",
+          "competencies": [
+            "c4.his.contacts.decrire-echanges-marchands",
+            "c4.his.contacts.identifier-formes-contacts"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-musulmans-n-voulaient-pas",
+              "text": "Les musulmans n’en voulaient pas.",
+              "correct": false
+            },
+            {
+              "id": "choix-marchands-chretiens-vendaient",
+              "text": "Des marchands chrétiens en vendaient.",
+              "correct": true
+            },
+            {
+              "id": "choix-commerce-avait-cesse",
+              "text": "Le commerce avait cessé.",
+              "correct": false
+            }
+          ],
+          "explanation": "On interdit rarement ce que personne ne fait. Répéter l’interdiction montre qu’elle n’est pas respectée."
+        },
+        {
+          "id": "ex-quoi-sert-fondouk",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert un fondouk ?",
+          "competencies": ["c4.his.contacts.decrire-echanges-marchands"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-loger-marchands-etrangers-leurs",
+              "text": "À loger les marchands étrangers et leurs marchandises",
+              "correct": true
+            },
+            {
+              "id": "choix-prier",
+              "text": "À prier",
+              "correct": false
+            },
+            {
+              "id": "choix-soigner-blesses",
+              "text": "À soigner les blessés",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est à la fois une auberge et un entrepôt. Venise en a un à Alexandrie."
+        },
+        {
+          "id": "ex-ou-vient-or-circule-mediterranee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’où vient l’or qui circule en Méditerranée ?",
+          "competencies": ["c4.his.contacts.decrire-echanges-marchands"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-surtout-afrique-sud-sahara",
+              "text": "Surtout d’Afrique, au sud du Sahara",
+              "correct": true
+            },
+            {
+              "id": "choix-surtout-france",
+              "text": "Surtout de France",
+              "correct": false
+            },
+            {
+              "id": "choix-surtout-amerique",
+              "text": "Surtout d’Amérique",
+              "correct": false
+            }
+          ],
+          "explanation": "Des caravanes traversent le Sahara avec l’or d’Afrique de l’Ouest. L’Amérique n’est pas encore connue des Européens."
+        }
+      ]
+    },
+    {
+      "id": "savoirs-voyagent-aussi",
+      "title": "Les savoirs voyagent aussi",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-tolede-surtout-xiie",
+          "type": "prose",
+          "text": "À **Tolède**, surtout au XIIe siècle, des savants, le plus souvent chrétiens et juifs, travaillent ensemble. Ils traduisent en **latin** des livres arabes de médecine, de mathématiques, de philosophie. L’Occident redécouvre ainsi des auteurs grecs, comme **Aristote**, et découvre les savants du monde musulman."
+        },
+        {
+          "id": "texte-sicile-roi-chretien",
+          "type": "prose",
+          "text": "En **Sicile**, le roi chrétien **Roger II** (1130-1154) parle avec des savants arabes. Le géographe **al-Idrisi** dessine pour lui l’une des meilleures cartes du monde de son temps."
+        },
+        {
+          "id": "image-idrisi",
+          "type": "image",
+          "asset": "images/la-mediterranee-au-moyen-age/idrisi.webp",
+          "alt": "Une carte ancienne et ronde, entourée d’un anneau bleu. Les mers sont bleues. On voit des montagnes et des fleuves. Les noms sont écrits en arabe.",
+          "caption": "Carte ronde du monde, dans une copie plus tardive du livre qu’al-Idrisi a terminé en 1154 pour Roger II. Le sud est en haut.",
+          "credit": "Bodleian Library, Oxford. Wikimedia Commons, domaine public",
+          "width": 1009,
+          "height": 1100
+        },
+        {
+          "id": "texte-manteau-roger-ii",
+          "type": "prose",
+          "text": "Le **manteau** de Roger II montre ce mélange : il est brodé d’or par des artisans de Palerme, avec des lions, des chameaux et une inscription **en arabe**."
+        },
+        {
+          "id": "image-manteau-roger",
+          "type": "image",
+          "asset": "images/la-mediterranee-au-moyen-age/manteau-roger.webp",
+          "alt": "Un grand manteau rouge en demi-cercle, brodé d’or. Un palmier est au centre. De chaque côté, un lion attaque un chameau. Une inscription en lettres arabes court le long du bord.",
+          "caption": "Le manteau de Roger II de Sicile, fabriqué à Palerme en 1133-1134.",
+          "credit": "Kunsthistorisches Museum, Vienne. Photographie : Gryffindor. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 521
+        },
+        {
+          "id": "liste-chiffres-0-1",
+          "type": "list",
+          "items": [
+            "**Chiffres** : 0, 1, 2, 3… viennent d’Inde. Ils arrivent en Europe par le monde musulman.",
+            "**Papier** : inventé en Chine, il passe par Bagdad puis par l’Espagne.",
+            "**Mots** : sucre, coton, orange, magasin et zéro viennent de l’arabe, souvent par l’italien ou l’espagnol."
+          ]
+        },
+        {
+          "id": "ex-prouve-inscription-manteau-roger-ii",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que prouve l’inscription du manteau de Roger II ?",
+          "competencies": ["c4.his.contacts.expliquer-transmission-savoirs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-manteau-roger"
+          },
+          "choices": [
+            {
+              "id": "choix-roger-ii-etait-calife",
+              "text": "Roger II était calife.",
+              "correct": false
+            },
+            {
+              "id": "choix-artisans-langue-arabe-travaillaient",
+              "text": "Des artisans de langue arabe travaillaient pour un roi chrétien.",
+              "correct": true
+            },
+            {
+              "id": "choix-manteau-ete-fabrique-bagdad",
+              "text": "Le manteau a été fabriqué à Bagdad.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’inscription est en arabe et le manteau vient de Palerme. Le roi chrétien garde à son service des artisans et des savants musulmans."
+        },
+        {
+          "id": "ex-role-traducteurs-tolede",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le rôle des traducteurs de Tolède ?",
+          "competencies": ["c4.his.contacts.expliquer-transmission-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ecrire-lois-calife",
+              "text": "Écrire les lois du calife",
+              "correct": false
+            },
+            {
+              "id": "choix-copier-bible-grec",
+              "text": "Copier la Bible en grec",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-passer-livres-arabe",
+              "text": "Faire passer des livres de l’arabe au latin",
+              "correct": true
+            }
+          ],
+          "explanation": "Grâce à eux, l’Occident lit des auteurs grecs et des savants du monde musulman."
+        },
+        {
+          "id": "ex-chiffres-tu-utilises-viennent-abord",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Les chiffres que tu utilises viennent d’abord…",
+          "competencies": ["c4.his.contacts.expliquer-transmission-savoirs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "de France",
+              "correct": false
+            },
+            {
+              "id": "choix-rome",
+              "text": "de Rome",
+              "correct": false
+            },
+            {
+              "id": "choix-inde",
+              "text": "d’Inde",
+              "correct": true
+            }
+          ],
+          "explanation": "On les appelle « chiffres arabes » parce que l’Europe les a reçus des Arabes. Ils ont été inventés en Inde. Rome utilisait I, V, X."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-situation-contact-pacifique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle situation est un contact pacifique ?",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-saladin-assiege-jerusalem",
+              "text": "Saladin assiège Jérusalem.",
+              "correct": false
+            },
+            {
+              "id": "choix-genois-signe-contrat-avec",
+              "text": "Un Génois signe un contrat avec un marchand d’Alexandrie.",
+              "correct": true
+            },
+            {
+              "id": "choix-croises-pillent-constantinople",
+              "text": "Des croisés pillent Constantinople.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le commerce est un échange. Un siège et un pillage sont des violences."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.contacts.identifier-formes-contacts",
+            "c4.his.contacts.expliquer-transmission-savoirs"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "En 1099, les croisés prennent {}. En Espagne, des savants traduisent des livres arabes à {}.",
+          "bank": ["Bagdad", "Jérusalem", "Tolède", "Venise"],
+          "expected": ["Jérusalem", "Tolède"],
+          "explanation": "Jérusalem est le but de la première croisade. Tolède, prise par les chrétiens en 1085, devient un centre de traduction."
+        },
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": ["c4.his.contacts.identifier-formes-contacts"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prise-jerusalem-par-croises",
+              "text": "Prise de Jérusalem par les croisés, victoire de Saladin, pillage de Constantinople",
+              "correct": true
+            },
+            {
+              "id": "choix-victoire-saladin-prise-jerusalem",
+              "text": "Victoire de Saladin, prise de Jérusalem par les croisés, pillage de Constantinople",
+              "correct": false
+            },
+            {
+              "id": "choix-pillage-constantinople-prise-jerusalem",
+              "text": "Pillage de Constantinople, prise de Jérusalem par les croisés, victoire de Saladin",
+              "correct": false
+            }
+          ],
+          "explanation": "1099, puis 1187, puis 1204."
+        },
+        {
+          "id": "ex-comment-livre-medecine-ecrit-bagdad",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment un livre de médecine écrit à Bagdad peut-il être lu à Paris au XIIIe siècle ?",
+          "competencies": ["c4.his.contacts.expliquer-transmission-savoirs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ete-traduit-latin",
+              "text": "Il a été traduit en latin, par exemple en Espagne.",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-parisiens-lisent-arabe",
+              "text": "Tous les Parisiens lisent l’arabe.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ete-imprime-rome",
+              "text": "Il a été imprimé à Rome.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les traducteurs de Tolède et de Sicile font passer les savoirs. L’imprimerie n’existe pas encore en Europe."
+        },
+        {
+          "id": "ex-phrase-resume-mieux-mediterranee-moyen",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase résume le mieux la Méditerranée au Moyen Âge ?",
+          "competencies": [
+            "c4.his.contacts.identifier-formes-contacts",
+            "c4.his.contacts.decrire-echanges-marchands"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-y-vit-toujours",
+              "text": "On y vit toujours en paix.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-s-y-combat",
+              "text": "On s’y combat, et on y échange aussi des produits et des idées.",
+              "correct": true
+            },
+            {
+              "id": "choix-chretiens-musulmans-n-y",
+              "text": "Chrétiens et musulmans n’y ont aucun contact.",
+              "correct": false
+            }
+          ],
+          "explanation": "Guerre, commerce et savoirs existent en même temps. C’est tout le sujet du chapitre."
+        }
+      ]
+    }
+  ]
+}

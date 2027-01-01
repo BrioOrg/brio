@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "id": "seigneurs-et-paysans",
+  "title": "Seigneurs et paysans",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qu’est une seigneurie",
+            "décrire le travail et la vie des paysans",
+            "comprendre comment on gagne de nouvelles terres",
+            "expliquer le lien entre un seigneur et son vassal"
+          ]
+        },
+        {
+          "id": "texte-vers-an-1000",
+          "type": "prose",
+          "text": "Vers l’an 1000, en France, **neuf personnes sur dix** environ vivent à la campagne. La plupart cultivent la terre d’un maitre : le **seigneur**. Qui sont ces seigneurs, et que leur doivent les paysans ?"
+        },
+        {
+          "id": "ex-moyen-age-commence-fin-antiquite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le Moyen Âge commence à la fin de l’Antiquité, au Ve siècle. Quand se termine-t-il ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fin-xe-siecle",
+              "text": "à la fin du Xe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-xxe-siecle",
+              "text": "au XXe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-fin-xve-siecle",
+              "text": "à la fin du XVe siècle",
+              "correct": true
+            }
+          ],
+          "explanation": "On choisit souvent 1453, la chute de Constantinople, ou 1492, le premier voyage de Christophe Colomb."
+        },
+        {
+          "id": "ex-843-empire-charlemagne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 843, l’Empire de Charlemagne…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-double-taille",
+              "text": "double de taille",
+              "correct": false
+            },
+            {
+              "id": "choix-partage-trois",
+              "text": "est partagé en trois",
+              "correct": true
+            },
+            {
+              "id": "choix-devient-musulman",
+              "text": "devient musulman",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le traité de Verdun. Les rois s’affaiblissent, et les habitants comptent sur les seigneurs proches."
+        }
+      ]
+    },
+    {
+      "id": "seigneurie",
+      "title": "La seigneurie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-seigneurie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Seigneurie",
+          "text": "Une **seigneurie** est l’ensemble des terres et des droits d’un **seigneur**. Il commande aux personnes qui y vivent."
+        },
+        {
+          "id": "texte-seigneur-peut-etre",
+          "type": "prose",
+          "text": "Le seigneur peut être un **laïc** (un chevalier, un comte, le roi) ou un homme ou une femme d’**Église** (un évêque, l’abbé ou l’abbesse d’un monastère). Une **dame** peut diriger une seigneurie, surtout si elle est veuve ou héritière."
+        },
+        {
+          "id": "tableau-deux-parties-seigneurie",
+          "type": "table",
+          "headers": ["La réserve", "Les tenures"],
+          "rows": [
+            [
+              "terres que le seigneur garde pour lui",
+              "petites terres prêtées aux familles de paysans"
+            ],
+            [
+              "les paysans y travaillent gratuitement certains jours",
+              "les paysans y cultivent de quoi se nourrir"
+            ],
+            ["la récolte va au seigneur", "le paysan garde la récolte, mais paie des taxes"]
+          ],
+          "caption": "Les deux parties d’une seigneurie"
+        },
+        {
+          "id": "liste-cens-somme-argent",
+          "type": "list",
+          "items": [
+            "**Le cens** : une somme d’argent payée chaque année pour la tenure.",
+            "**Le champart** : une part de la récolte.",
+            "**Les corvées** : des jours de travail gratuit sur la réserve ou pour réparer le château.",
+            "**Les banalités** : une taxe pour utiliser le moulin, le four ou le pressoir du seigneur. C’est obligatoire."
+          ]
+        },
+        {
+          "id": "texte-seigneur-juge-aussi",
+          "type": "prose",
+          "text": "Le seigneur juge aussi les disputes et punit les coupables. En échange, il doit **protéger** les habitants. Son **château** sert d’abri et montre son pouvoir. Les premiers sont souvent en bois, sur une butte de terre. À partir du XIe siècle, on en bâtit de plus en plus en pierre."
+        },
+        {
+          "id": "ex-famille-paysans-cultive-petite-terre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une famille de paysans cultive une petite terre prêtée par le seigneur. Comment s’appelle cette terre ?",
+          "competencies": ["c4.his.feodal.definir-seigneurie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tenure",
+              "text": "Une tenure",
+              "correct": true
+            },
+            {
+              "id": "choix-reserve",
+              "text": "La réserve",
+              "correct": false
+            },
+            {
+              "id": "choix-fief",
+              "text": "Un fief",
+              "correct": false
+            }
+          ],
+          "explanation": "La réserve est gardée par le seigneur. Un fief est donné à un vassal, qui est un noble."
+        },
+        {
+          "id": "ex-paysan-apporte-son-ble-moulin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le paysan apporte son blé au moulin du seigneur et laisse une part de la farine. Qu’est-ce que c’est ?",
+          "competencies": ["c4.his.feodal.definir-seigneurie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-corvee",
+              "text": "Une corvée",
+              "correct": false
+            },
+            {
+              "id": "choix-cens",
+              "text": "Le cens",
+              "correct": false
+            },
+            {
+              "id": "choix-banalite",
+              "text": "Une banalité",
+              "correct": true
+            }
+          ],
+          "explanation": "On paie pour utiliser le moulin. La corvée est du travail gratuit. Le cens est payé pour la tenure."
+        },
+        {
+          "id": "ex-doit-seigneur-habitants-seigneurie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que doit le seigneur aux habitants de la seigneurie ?",
+          "competencies": ["c4.his.feodal.definir-seigneurie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-protection-justice",
+              "text": "La protection et la justice",
+              "correct": true
+            },
+            {
+              "id": "choix-salaire",
+              "text": "Un salaire",
+              "correct": false
+            },
+            {
+              "id": "choix-ecole",
+              "text": "Une école",
+              "correct": false
+            }
+          ],
+          "explanation": "Il doit les défendre en cas d’attaque et juger les disputes. Il tire aussi de l’argent de la justice, grâce aux amendes."
+        }
+      ]
+    },
+    {
+      "id": "travail-vie-paysans",
+      "title": "Le travail et la vie des paysans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-juin",
+          "type": "image",
+          "asset": "images/seigneurs-et-paysans/juin.webp",
+          "alt": "Page d’un livre peint. Au premier plan, deux femmes en robe ratissent et rassemblent l’herbe coupée. Derrière, trois hommes avancent en ligne et coupent le foin à la faux. Au fond, une ville aux toits bleus et une chapelle.",
+          "caption": "Le mois de juin dans *Les Très Riches Heures du duc de Berry*, vers 1412-1416 et plus tard au XVe siècle.",
+          "credit": "Musée Condé, Chantilly. Wikimedia Commons, domaine public",
+          "width": 681,
+          "height": 1100
+        },
+        {
+          "id": "texte-image-montre-fenaison",
+          "type": "prose",
+          "text": "L’image montre la **fenaison** : on coupe l’herbe pour nourrir les bêtes l’hiver. Femmes et hommes travaillent ensemble, mais pas aux mêmes gestes. Attention : ce livre a été peint pour un **duc**. Les paysans y sont propres et calmes, et le travail parait facile."
+        },
+        {
+          "id": "texte-paysans-mangent-surtout",
+          "type": "prose",
+          "text": "Les paysans mangent surtout du **pain**, de la bouillie de céréales et des légumes. La maison n’a souvent qu’une pièce. La vie suit les saisons et les fêtes de l’Église. Une mauvaise récolte peut suffire à provoquer une **famine**."
+        },
+        {
+          "id": "def-serf-vilain",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Serf, vilain",
+          "text": "Un **vilain** est un paysan libre : il peut quitter la seigneurie. Un **serf** ou une **serve** n’est pas libre : il ne peut ni partir ni se marier hors de la seigneurie sans l’accord du seigneur."
+        },
+        {
+          "id": "piege-serf-n-pas-esclave",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un serf n’est pas un esclave",
+          "text": "Un esclave est la propriété de son maitre. Un serf a une tenure et des droits. Mais il est attaché à la terre : si elle change de seigneur, il en change aussi. Le servage recule beaucoup en France à partir du XIIe siècle."
+        },
+        {
+          "id": "image-moissons",
+          "type": "image",
+          "asset": "images/seigneurs-et-paysans/moissons.webp",
+          "alt": "Peinture. Un homme debout tend un bâton au-dessus de trois hommes courbés, qui coupent des épis avec une faucille.",
+          "caption": "La moisson sous les ordres d’un surveillant. Psautier de la reine Marie, Angleterre, vers 1310.",
+          "credit": "British Library, Londres. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 288
+        },
+        {
+          "id": "ex-sur-cette-image-moisson-homme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette image de moisson, qui est l’homme debout ?",
+          "competencies": ["c4.his.feodal.decrire-vie-paysans"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-moissons"
+          },
+          "choices": [
+            {
+              "id": "choix-pretre-benit-champs",
+              "text": "Un prêtre qui bénit les champs",
+              "correct": false
+            },
+            {
+              "id": "choix-surveillant-commande-moissonneurs",
+              "text": "Un surveillant qui commande les moissonneurs",
+              "correct": true
+            },
+            {
+              "id": "choix-paysan-se-repose",
+              "text": "Un paysan qui se repose",
+              "correct": false
+            }
+          ],
+          "explanation": "Il tend un bâton et donne des ordres. Les hommes courbés font sans doute une corvée."
+        },
+        {
+          "id": "ex-pourquoi-faut-il-se-mefier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi faut-il se méfier de l’image du mois de juin ?",
+          "competencies": ["c4.his.feodal.decrire-vie-paysans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-juin"
+          },
+          "choices": [
+            {
+              "id": "choix-elle-ete-peinte-par",
+              "text": "Elle a été peinte par des paysans.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-ete-peinte-pour",
+              "text": "Elle a été peinte pour plaire à un duc.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-ete-prise-photo",
+              "text": "Elle a été prise en photo.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une image dit autant sur celui qui la commande que sur ce qu’elle montre. Le duc aime voir des terres bien tenues."
+        },
+        {
+          "id": "ex-paysan-veut-se-marier-avec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un paysan veut se marier avec une femme d’une autre seigneurie. Il doit demander l’accord de son seigneur. C’est…",
+          "competencies": ["c4.his.feodal.decrire-vie-paysans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-serf",
+              "text": "un serf",
+              "correct": true
+            },
+            {
+              "id": "choix-vilain",
+              "text": "un vilain",
+              "correct": false
+            },
+            {
+              "id": "choix-vassal",
+              "text": "un vassal",
+              "correct": false
+            }
+          ],
+          "explanation": "Le vilain est libre. Le vassal est un noble. Le serf ne peut pas se marier hors de la seigneurie sans accord."
+        }
+      ]
+    },
+    {
+      "id": "gagner-terres",
+      "title": "Gagner des terres",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-entre-an-1000",
+          "type": "prose",
+          "text": "Entre l’an 1000 et 1300, la population du royaume de France passe d’environ **6 millions** à plus de **15 millions** d’habitants, selon des estimations. Il faut nourrir tout ce monde. On **défriche** : on coupe des forêts, on assèche des marais, on plante."
+        },
+        {
+          "id": "liste-charrue-roues-retourne",
+          "type": "list",
+          "items": [
+            "**La charrue** à roues retourne la terre en profondeur. L’ancien **araire** la grattait seulement.",
+            "**Le collier d’épaule** permet au cheval de tirer plus fort.",
+            "**Le moulin à eau**, puis **à vent**, moud le grain plus vite.",
+            "**L’assolement triennal** : on divise les terres en trois. Chaque année, une seule partie se repose, au lieu de la moitié."
+          ]
+        },
+        {
+          "id": "tableau-assolement-triennal",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Champ 1", "Champ 2", "Champ 3"],
+          "rows": [
+            ["1re année", "blé", "avoine ou pois", "repos (jachère)"],
+            ["2e année", "avoine ou pois", "repos (jachère)", "blé"],
+            ["3e année", "repos (jachère)", "blé", "avoine ou pois"]
+          ],
+          "caption": "L’assolement triennal"
+        },
+        {
+          "id": "texte-nouveaux-villages-naissent",
+          "type": "prose",
+          "text": "De nouveaux villages naissent. Leur nom le rappelle parfois : **Villeneuve**, **Les Essarts** (« terres défrichées »), **Bourgneuf**. Les moines, les seigneurs et les paysans y ont intérêt. Les paysages changent : la forêt recule fortement. Vers 1300, il ne reste presque plus de terres faciles à défricher."
+        },
+        {
+          "id": "piege-foret-utile-tous",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une forêt utile à tous",
+          "text": "La forêt donne le bois, le miel, les glands pour les porcs. Quand elle recule, les seigneurs la surveillent davantage et limitent les droits des paysans."
+        },
+        {
+          "id": "ex-pourquoi-defriche-t-on-autant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi défriche-t-on autant entre l’an 1000 et 1300 ?",
+          "competencies": ["c4.his.feodal.expliquer-conquete-terres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-climat-empeche-vivre-ville",
+              "text": "Le climat empêche de vivre en ville.",
+              "correct": false
+            },
+            {
+              "id": "choix-pape-interdit-forets",
+              "text": "Le pape interdit les forêts.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-augmente-il-faut",
+              "text": "La population augmente et il faut plus de nourriture.",
+              "correct": true
+            }
+          ],
+          "explanation": "Plus de bouches à nourrir, donc plus de champs. En retour, de meilleures récoltes permettent à la population de grandir."
+        },
+        {
+          "id": "ex-avantage-assolement-triennal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’avantage de l’assolement triennal ?",
+          "competencies": ["c4.his.feodal.expliquer-conquete-terres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-n-plus-besoin",
+              "text": "On n’a plus besoin de charrue.",
+              "correct": false
+            },
+            {
+              "id": "choix-plus-grande-partie-terres",
+              "text": "Une plus grande partie des terres produit chaque année.",
+              "correct": true
+            },
+            {
+              "id": "choix-terre-ne-se-repose",
+              "text": "La terre ne se repose jamais.",
+              "correct": false
+            }
+          ],
+          "explanation": "Deux champs sur trois produisent, au lieu d’un sur deux. Le troisième se repose."
+        },
+        {
+          "id": "ex-avec-assolement-triennal-seigneurie-90",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Avec l’assolement triennal, une seigneurie a 90 hectares de champs. Combien d’hectares se reposent chaque année ?",
+          "competencies": ["c4.his.feodal.expliquer-conquete-terres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 30,
+          "tolerance": 0,
+          "unit": "hectares",
+          "explanation": "90 ÷ 3 = 30. Un tiers des terres est en jachère, les deux tiers sont cultivés."
+        },
+        {
+          "id": "ex-village-s-appelle-essarts-peut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un village s’appelle « Les Essarts ». Que peut-on supposer ?",
+          "competencies": ["c4.his.feodal.expliquer-conquete-terres"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ne-sur-foret",
+              "text": "Il est né sur une forêt défrichée.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-ne-autour-port",
+              "text": "Il est né autour d’un port.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ete-fonde-par",
+              "text": "Il a été fondé par des Romains.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un essart est une terre gagnée sur la forêt. Le nom d’un lieu garde souvent la mémoire de son histoire."
+        }
+      ]
+    },
+    {
+      "id": "seigneur-son-vassal",
+      "title": "Le seigneur et son vassal",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-entre-eux-nobles",
+          "type": "prose",
+          "text": "Entre eux, les nobles se lient aussi par des promesses. Un seigneur puissant, le **suzerain**, cherche des guerriers. Un seigneur moins puissant cherche un protecteur : il devient son **vassal**."
+        },
+        {
+          "id": "etapes-ceremonie-hommage",
+          "type": "steps",
+          "title": "La cérémonie de l’hommage",
+          "steps": [
+            {
+              "text": "Le vassal se met à genoux et place ses mains jointes dans celles du suzerain."
+            },
+            {
+              "text": "Il jure sa **fidélité** sur la Bible ou sur des reliques."
+            },
+            {
+              "text": "Le suzerain lui remet un objet, par exemple une motte de terre. Elle représente le **fief**."
+            }
+          ]
+        },
+        {
+          "id": "def-fief",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Fief",
+          "text": "Un **fief** est une terre donnée par un suzerain à son vassal, en échange de sa fidélité et de ses services. S’il trahit son serment, il peut le perdre."
+        },
+        {
+          "id": "tableau-devoirs-deux-cotes",
+          "type": "table",
+          "headers": ["Le vassal doit", "Le suzerain doit"],
+          "rows": [
+            ["combattre à ses côtés", "le protéger"],
+            ["le conseiller", "lui donner un fief"],
+            ["l’aider avec de l’argent dans certains cas", "lui rendre justice"]
+          ],
+          "caption": "Des devoirs des deux côtés"
+        },
+        {
+          "id": "texte-meme-homme-peut",
+          "type": "prose",
+          "text": "Un même homme peut être le vassal d’un comte et le suzerain d’un chevalier. Au sommet se trouve le **roi**, qui n’est le vassal de personne. On appelle **société féodale** cette société où des nobles sont liés par des fiefs."
+        },
+        {
+          "id": "ex-recoit-vassal-pendant-ceremonie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que reçoit le vassal pendant la cérémonie ?",
+          "competencies": ["c4.his.feodal.expliquer-lien-vassal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tenure",
+              "text": "Une tenure",
+              "correct": false
+            },
+            {
+              "id": "choix-corvee",
+              "text": "Une corvée",
+              "correct": false
+            },
+            {
+              "id": "choix-fief",
+              "text": "Un fief",
+              "correct": true
+            }
+          ],
+          "explanation": "Le fief est une terre donnée à un noble. La tenure est prêtée à un paysan."
+        },
+        {
+          "id": "ex-difference-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle différence y a-t-il entre un vassal et un paysan ?",
+          "competencies": [
+            "c4.his.feodal.expliquer-lien-vassal",
+            "c4.his.feodal.definir-seigneurie"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vassal-noble-combat-paysan",
+              "text": "Le vassal est un noble qui combat, le paysan cultive et paie des taxes.",
+              "correct": true
+            },
+            {
+              "id": "choix-vassal-esclave-paysan-libre",
+              "text": "Le vassal est un esclave, le paysan est libre.",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune-sont-deux-mots",
+              "text": "Aucune, ce sont deux mots pour la même chose.",
+              "correct": false
+            }
+          ],
+          "explanation": "Tous deux dépendent d’un seigneur. Mais le vassal prête hommage et reçoit un fief, avec des paysans qui travaillent pour lui."
+        },
+        {
+          "id": "ex-vassal-refuse-aller-combat-avec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un vassal refuse d’aller au combat avec son suzerain. Que risque-t-il ?",
+          "competencies": ["c4.his.feodal.expliquer-lien-vassal"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-devenir-roi",
+              "text": "De devenir roi",
+              "correct": false
+            },
+            {
+              "id": "choix-perdre-son-fief",
+              "text": "De perdre son fief",
+              "correct": true
+            },
+            {
+              "id": "choix-payer-banalites",
+              "text": "De payer les banalités",
+              "correct": false
+            }
+          ],
+          "explanation": "Il a rompu son serment. Le suzerain peut reprendre la terre… s’il en a la force."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.feodal.definir-seigneurie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le seigneur garde pour lui la {}. Il prête les {} aux paysans, qui lui doivent des jours de travail, les {}.",
+          "bank": ["corvées", "fiefs", "réserve", "tenures"],
+          "expected": ["réserve", "tenures", "corvées"],
+          "explanation": "La réserve et les tenures forment les terres de la seigneurie. Les fiefs sont donnés à des vassaux."
+        },
+        {
+          "id": "ex-outil-retourne-terre-profondeur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel outil retourne la terre en profondeur ?",
+          "competencies": ["c4.his.feodal.expliquer-conquete-terres"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-araire",
+              "text": "L’araire",
+              "correct": false
+            },
+            {
+              "id": "choix-faucille",
+              "text": "La faucille",
+              "correct": false
+            },
+            {
+              "id": "choix-charrue",
+              "text": "La charrue",
+              "correct": true
+            }
+          ],
+          "explanation": "L’araire gratte la surface. La faucille coupe les épis."
+        },
+        {
+          "id": "ex-comte-s-agenouille-devant-roi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un comte s’agenouille devant le roi et met ses mains dans les siennes. Que fait-il ?",
+          "competencies": ["c4.his.feodal.expliquer-lien-vassal"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-demande-mariage",
+              "text": "Il demande le mariage.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-paie-cens",
+              "text": "Il paie le cens.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-prete-hommage",
+              "text": "Il prête hommage.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il devient le vassal du roi, son suzerain. Le cens est payé par les paysans."
+        },
+        {
+          "id": "ex-taxe-part-recolte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle taxe est une part de la récolte ?",
+          "competencies": ["c4.his.feodal.definir-seigneurie", "c4.his.feodal.decrire-vie-paysans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cens",
+              "text": "Le cens",
+              "correct": false
+            },
+            {
+              "id": "choix-champart",
+              "text": "Le champart",
+              "correct": true
+            },
+            {
+              "id": "choix-fidelite",
+              "text": "La fidélité",
+              "correct": false
+            }
+          ],
+          "explanation": "Le champart est une part de la récolte. Le cens est le plus souvent payé en argent."
+        },
+        {
+          "id": "ex-peut-manger-famille-paysans-jour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que peut manger une famille de paysans, un jour ordinaire du XIIIe siècle ?",
+          "competencies": ["c4.his.feodal.decrire-vie-paysans"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pain-soupe-legumes",
+              "text": "Du pain et une soupe de légumes",
+              "correct": true
+            },
+            {
+              "id": "choix-pommes-terre-tomates",
+              "text": "Des pommes de terre et des tomates",
+              "correct": false
+            },
+            {
+              "id": "choix-riz-chocolat",
+              "text": "Du riz et du chocolat",
+              "correct": false
+            }
+          ],
+          "explanation": "Pommes de terre, tomates et cacao viennent d’Amérique : ils n’arrivent en Europe qu’après 1492."
+        },
+        {
+          "id": "ex-seigneur-ecrit-ceux-viendront-s",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un seigneur écrit : « Que ceux qui viendront s’installer ici ne paient pas de corvée. » Que cherche-t-il ?",
+          "competencies": [
+            "c4.his.feodal.expliquer-conquete-terres",
+            "c4.his.feodal.definir-seigneurie"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-attirer-paysans-pour-defricher",
+              "text": "À attirer des paysans pour défricher",
+              "correct": true
+            },
+            {
+              "id": "choix-chasser-habitants",
+              "text": "À chasser les habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-devenir-vassal-roi",
+              "text": "À devenir vassal du roi",
+              "correct": false
+            }
+          ],
+          "explanation": "Pour peupler un village neuf, on promet des taxes plus légères. Le seigneur y gagne ensuite, car de nouvelles terres rapportent."
+        }
+      ]
+    }
+  ]
+}

@@ -25,16 +25,18 @@ test('a student finds a city on a blank map', async ({ page }) => {
 
 test('maps, timelines, charts and pictures fit a narrow screen', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 })
-  for (const slug of [
-    'alexandre-le-grand',
-    'vivre-avec-les-risques',
-    'les-grandes-metropoles-du-monde',
+  for (const path of [
+    '6e/histoire-geographie/alexandre-le-grand',
+    '6e/histoire-geographie/vivre-avec-les-risques',
+    '6e/histoire-geographie/les-grandes-metropoles-du-monde',
+    '5e/histoire-geographie/les-rois-de-france',
+    '5e/histoire-geographie/l-energie',
   ]) {
-    await page.goto(`/6e/histoire-geographie/${slug}`)
+    await page.goto(`/${path}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth - document.documentElement.clientWidth
     )
-    expect(overflow, slug).toBeLessThanOrEqual(0)
+    expect(overflow, path).toBeLessThanOrEqual(0)
   }
 })

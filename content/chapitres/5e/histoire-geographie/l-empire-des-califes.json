@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "id": "l-empire-des-califes",
+  "title": "L’empire des califes",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "suivre les conquêtes et les capitales des califes",
+            "expliquer ce qu’est un calife et pourquoi son pouvoir se morcelle",
+            "décrire une grande ville et les savoirs du monde musulman"
+          ]
+        },
+        {
+          "id": "texte-632-mahomet-meurt",
+          "type": "prose",
+          "text": "En **632**, Mahomet meurt. Qui doit lui succéder ? Les musulmans ne sont pas d’accord. Des compagnons choisissent un chef : le **calife**. Cent ans plus tard, l’empire des califes va de l’**Atlantique** à l’**Indus**."
+        },
+        {
+          "id": "ex-annee-mahomet-meurt-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quelle année Mahomet meurt-il ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-632",
+              "text": "632",
+              "correct": true
+            },
+            {
+              "id": "choix-622",
+              "text": "622",
+              "correct": false
+            },
+            {
+              "id": "choix-800",
+              "text": "800",
+              "correct": false
+            }
+          ],
+          "explanation": "622 est l’hégire. 800 est le couronnement de Charlemagne."
+        },
+        {
+          "id": "ex-ou-nait-islam",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où nait l’islam ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-perse",
+              "text": "En Perse",
+              "correct": false
+            },
+            {
+              "id": "choix-espagne",
+              "text": "En Espagne",
+              "correct": false
+            },
+            {
+              "id": "choix-arabie",
+              "text": "En Arabie",
+              "correct": true
+            }
+          ],
+          "explanation": "La Mecque et Médine sont dans l’ouest de l’Arabie."
+        }
+      ]
+    },
+    {
+      "id": "conquetes-rapides",
+      "title": "Des conquêtes rapides",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-armees-arabes-attaquent",
+          "type": "prose",
+          "text": "Les armées arabes attaquent deux empires affaiblis par des années de guerre l’un contre l’autre : l’Empire **byzantin** et l’Empire **perse**. Elles prennent Damas, Jérusalem et l’Égypte. L’Empire perse disparait. En **711**, des armées arabes et berbères passent en Espagne : la partie qu’elles dominent s’appellera **al-Andalus**."
+        },
+        {
+          "id": "carte-califes",
+          "type": "map",
+          "base": "atlantique-indus",
+          "alt": "Carte de l’Afrique du Nord et de l’Asie de l’Ouest. Vers 750, l’empire des califes va de l’Espagne à l’ouest jusqu’à l’Indus à l’est, en passant par l’Afrique du Nord, l’Égypte, l’Arabie, la Syrie et la Perse.",
+          "caption": "L’empire des califes vers 750 (limites simplifiées)",
+          "places": [
+            {
+              "name": "Médine",
+              "at": [39.61, 24.47],
+              "side": "left"
+            },
+            {
+              "name": "Damas",
+              "at": [36.3, 33.5],
+              "side": "left"
+            },
+            {
+              "name": "Bagdad (762)",
+              "at": [44.37, 33.31],
+              "side": "right"
+            },
+            {
+              "name": "Cordoue",
+              "at": [-4.78, 37.88],
+              "side": "above"
+            },
+            {
+              "name": "Constantinople",
+              "at": [28.95, 41.0],
+              "side": "above"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire des califes vers 750",
+              "tone": 3,
+              "ring": [
+                [-9.5, 30],
+                [-6, 35.6],
+                [-9.5, 37],
+                [-9, 43],
+                [-4, 43.2],
+                [0, 42.6],
+                [3.2, 42.5],
+                [0.5, 39.5],
+                [-0.5, 37.5],
+                [-3, 36.2],
+                [0, 36.2],
+                [10, 37.6],
+                [11, 34],
+                [15, 32.6],
+                [20, 31.5],
+                [25, 31.9],
+                [32, 31.6],
+                [35, 33],
+                [36, 36.8],
+                [41, 38.5],
+                [42, 41.5],
+                [49, 41.5],
+                [49.5, 38],
+                [54, 37.5],
+                [58, 40],
+                [62, 43],
+                [70, 42.5],
+                [72, 38],
+                [70, 33],
+                [72, 29],
+                [69, 24.5],
+                [62, 25],
+                [57, 26.5],
+                [51.5, 27.5],
+                [50, 27],
+                [52, 24.3],
+                [56, 25],
+                [59.5, 22.5],
+                [55, 17.5],
+                [45, 12.8],
+                [42.8, 15],
+                [39, 21],
+                [35, 28],
+                [33.5, 28.5],
+                [33, 24],
+                [29, 24.5],
+                [22, 28],
+                [12, 29.5],
+                [3, 31.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "frise-califes",
+          "type": "timeline",
+          "title": "Les califes",
+          "from": 600,
+          "to": 1300,
+          "step": 100,
+          "periods": [
+            {
+              "name": "Quatre premiers califes",
+              "from": 632,
+              "to": 661,
+              "tone": 2
+            },
+            {
+              "name": "Omeyyades, à Damas",
+              "from": 661,
+              "to": 750,
+              "tone": 3
+            },
+            {
+              "name": "Abbassides",
+              "from": 750,
+              "to": 1258,
+              "tone": 4
+            }
+          ],
+          "events": [
+            {
+              "name": "Prise de Jérusalem",
+              "year": 638
+            },
+            {
+              "name": "Entrée en Espagne",
+              "year": 711
+            },
+            {
+              "name": "Fondation de Bagdad",
+              "year": 762
+            },
+            {
+              "name": "Prise de Bagdad par les Mongols",
+              "year": 1258
+            }
+          ]
+        },
+        {
+          "id": "texte-vaincus-ne-sont",
+          "type": "prose",
+          "text": "Les vaincus ne sont pas tous obligés de changer de religion. **Juifs** et **chrétiens** peuvent garder la leur, mais ils paient un **impôt spécial** et n’ont pas les mêmes droits que les musulmans. Beaucoup d’habitants deviennent musulmans peu à peu, au fil des siècles."
+        },
+        {
+          "id": "def-dynastie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Dynastie",
+          "text": "Une **dynastie** est une suite de souverains d’une même famille. Les **Omeyyades** puis les **Abbassides** sont deux dynasties de califes."
+        },
+        {
+          "id": "carte-muette-califes",
+          "type": "map",
+          "base": "atlantique-indus",
+          "alt": "Carte de l’Afrique du Nord et de l’Asie de l’Ouest sans noms de villes. A est dans le sud de l’Espagne. B est en Syrie, près de la Méditerranée. C est entre le Tigre et l’Euphrate, en Irak.",
+          "legend": false,
+          "places": [
+            {
+              "name": "A",
+              "at": [-4.78, 37.88],
+              "side": "above"
+            },
+            {
+              "name": "B",
+              "at": [36.3, 33.5],
+              "side": "left"
+            },
+            {
+              "name": "C",
+              "at": [44.37, 33.31],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-cette-carte-lettre-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette carte, quelle lettre montre Bagdad ?",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-x",
+              "text": "A",
+              "correct": false
+            },
+            {
+              "id": "choix-b",
+              "text": "B",
+              "correct": false
+            },
+            {
+              "id": "choix-c",
+              "text": "C",
+              "correct": true
+            }
+          ],
+          "explanation": "Bagdad est en Irak, sur le Tigre. A est Cordoue, en Espagne. B est Damas, en Syrie."
+        },
+        {
+          "id": "ex-capitale-omeyyades-661-750",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la capitale des Omeyyades de 661 à 750 ?",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-bagdad",
+              "text": "Bagdad",
+              "correct": false
+            },
+            {
+              "id": "choix-damas",
+              "text": "Damas",
+              "correct": true
+            },
+            {
+              "id": "choix-mecque",
+              "text": "La Mecque",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Omeyyades gouvernent depuis Damas, en Syrie. Les Abbassides fondent Bagdad en 762."
+        },
+        {
+          "id": "ex-comment-expliquer-conquetes-aussi-rapides",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment expliquer des conquêtes aussi rapides ?",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-regions-conquises-etaient-vides",
+              "text": "Les régions conquises étaient vides.",
+              "correct": false
+            },
+            {
+              "id": "choix-empires-byzantin-perse-se",
+              "text": "Les empires byzantin et perse se sont épuisés en se combattant.",
+              "correct": true
+            },
+            {
+              "id": "choix-charlemagne-aidait-armees-arabes",
+              "text": "Charlemagne aidait les armées arabes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux grands empires sortent d’une longue guerre. Des habitants, mécontents de leurs maitres, résistent peu."
+        },
+        {
+          "id": "ex-situation-chretien-ou-juif-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la situation d’un chrétien ou d’un juif dans l’empire des califes ?",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-peut-garder-sa",
+              "text": "Il peut garder sa religion, mais paie un impôt spécial.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-doit-quitter-empire",
+              "text": "Il doit quitter l’empire aussitôt.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-exactement-memes-droits",
+              "text": "Il a exactement les mêmes droits qu’un musulman.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est toléré et protégé, sans être l’égal d’un musulman. La situation change selon les lieux et les époques."
+        }
+      ]
+    },
+    {
+      "id": "calife-pouvoir-se-morcelle",
+      "title": "Le calife, un pouvoir qui se morcelle",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-calife",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Calife",
+          "text": "**Calife** vient d’un mot arabe qui veut dire « successeur ». Le calife succède à Mahomet comme chef de la communauté des musulmans. Il n’est **pas un prophète**."
+        },
+        {
+          "id": "liste-il-protege-religion",
+          "type": "list",
+          "items": [
+            "Il protège la religion et dirige la prière du vendredi, ou la fait diriger en son nom.",
+            "Il commande l’armée.",
+            "Il gouverne avec des ministres, les **vizirs**, et des gouverneurs, les **émirs**. La justice est rendue par des juges, les **cadis**."
+          ]
+        },
+        {
+          "id": "texte-doit-etre-calife",
+          "type": "prose",
+          "text": "Qui doit être calife ? La question divise vite les musulmans. Les **chiites** pensent que Mahomet avait choisi **Ali**, son cousin et gendre : le chef doit être Ali, puis l’un de ses descendants. Les **sunnites**, plus nombreux, acceptent d’autres familles."
+        },
+        {
+          "id": "texte-empire-trop-vaste",
+          "type": "prose",
+          "text": "L’empire est trop vaste pour obéir longtemps à un seul homme. En **929**, un prince omeyyade de **Cordoue** se proclame calife. Au même siècle, les **Fatimides**, chiites, ont leur propre calife en Afrique du Nord, puis au **Caire**. Il y a alors **trois califes** à la fois !"
+        },
+        {
+          "id": "texte-bagdad-calife-abbasside",
+          "type": "prose",
+          "text": "À Bagdad, le calife abbasside perd peu à peu son pouvoir réel. Des chefs militaires, comme les **Turcs seldjoukides**, commandent à sa place. En **1258**, les **Mongols** prennent Bagdad, tuent le calife et une grande partie des habitants."
+        },
+        {
+          "id": "ex-veut-dire-mot-calife",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire le mot « calife » ?",
+          "competencies": ["c4.his.islam.expliquer-pouvoir-calife"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-prophete",
+              "text": "Prophète",
+              "correct": false
+            },
+            {
+              "id": "choix-successeur",
+              "text": "Successeur",
+              "correct": true
+            },
+            {
+              "id": "choix-marchand",
+              "text": "Marchand",
+              "correct": false
+            }
+          ],
+          "explanation": "Le calife succède à Mahomet à la tête de la communauté. Pour les musulmans, il n’y a plus de prophète après Mahomet."
+        },
+        {
+          "id": "ex-oppose-abord-sunnites-chiites",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui oppose d’abord sunnites et chiites ?",
+          "competencies": ["c4.his.islam.expliquer-pouvoir-calife"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-langue-coran",
+              "text": "La langue du Coran",
+              "correct": false
+            },
+            {
+              "id": "choix-lieu-pelerinage",
+              "text": "Le lieu du pèlerinage",
+              "correct": false
+            },
+            {
+              "id": "choix-choix-chef-communaute",
+              "text": "Le choix du chef de la communauté",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour les chiites, le chef doit être Ali, puis l’un de ses descendants. Les deux groupes lisent le même Coran et vont en pèlerinage à La Mecque."
+        },
+        {
+          "id": "ex-xe-siecle-il-y-calife",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au Xe siècle, il y a un calife à Bagdad, un à Cordoue et un en Afrique du Nord. Que montre ce fait ?",
+          "competencies": ["c4.his.islam.expliquer-pouvoir-calife"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pouvoir-calife-s-morcele",
+              "text": "Le pouvoir du calife s’est morcelé.",
+              "correct": true
+            },
+            {
+              "id": "choix-empire-plus-uni-jamais",
+              "text": "L’empire est plus uni que jamais.",
+              "correct": false
+            },
+            {
+              "id": "choix-religion-musulmane-disparu",
+              "text": "La religion musulmane a disparu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Trois califes se disent chefs de tous les musulmans. L’unité politique est perdue, même si la religion et la langue arabe restent des liens."
+        },
+        {
+          "id": "ex-se-passe-t-il-bagdad",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il à Bagdad en 1258 ?",
+          "competencies": [
+            "c4.his.islam.expliquer-pouvoir-calife",
+            "c4.his.islam.localiser-empires-dynasties"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-omeyyades-y-fondent-leur",
+              "text": "Les Omeyyades y fondent leur capitale.",
+              "correct": false
+            },
+            {
+              "id": "choix-mahomet-y-meurt",
+              "text": "Mahomet y meurt.",
+              "correct": false
+            },
+            {
+              "id": "choix-mongols-prennent-ville-tuent",
+              "text": "Les Mongols prennent la ville et tuent le calife.",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette date marque la fin du califat abbasside de Bagdad."
+        }
+      ]
+    },
+    {
+      "id": "villes-societes-savoirs",
+      "title": "Villes, sociétés et savoirs",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-bagdad-fondee-762",
+          "type": "prose",
+          "text": "**Bagdad**, fondée en 762, devient l’une des plus grandes villes du monde. **Cordoue** et **Le Caire** sont aussi immenses pour l’époque. Dans une grande ville, on trouve la **grande mosquée**, le palais, les **souks** (les marchés), des bains publics, les **hammams**, et des écoles, les **madrasas**."
+        },
+        {
+          "id": "image-cordoue",
+          "type": "image",
+          "asset": "images/l-empire-des-califes/cordoue.webp",
+          "alt": "L’intérieur d’une très grande salle. Des rangées de colonnes portent des arcs superposés, où alternent des pierres blanches et des briques rouges.",
+          "caption": "La salle de prière de la grande mosquée de Cordoue (Espagne), commencée en 785. Une cathédrale a été bâtie en son centre au XVIe siècle.",
+          "credit": "Photographie : Timor Espallargas. Wikimedia Commons, CC BY-SA 2.5",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-marchands-artisans-savants",
+          "type": "prose",
+          "text": "Des marchands, des artisans, des savants, des musulmans, des chrétiens et des juifs s’y croisent. On y trouve aussi des **esclaves**, achetés en Europe, en Afrique ou en Asie. Les femmes ont le droit de posséder des biens ; quelques-unes sont poétesses ou financent des écoles. La vie publique est surtout tenue par les hommes."
+        },
+        {
+          "id": "texte-bagdad-savants-traduisent",
+          "type": "prose",
+          "text": "À Bagdad, des savants **traduisent en arabe** des livres grecs, perses et indiens. Ils les discutent et les complètent. Le **papier**, venu de Chine, rend les livres moins chers."
+        },
+        {
+          "id": "image-bibliotheque-maqamat",
+          "type": "image",
+          "asset": "images/l-empire-des-califes/bibliotheque-maqamat.webp",
+          "alt": "Peinture. Des hommes en turban sont assis et discutent. Derrière eux, des livres sont posés à plat, en piles, dans les cases d’un grand meuble.",
+          "caption": "Une bibliothèque, peinte par Yahya al-Wasiti pour un livre d’al-Hariri, Bagdad, 1237.",
+          "credit": "Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 975
+        },
+        {
+          "id": "tableau-savants-monde-musulman",
+          "type": "table",
+          "headers": ["Domaine", "Un savant", "Ce qu’il apporte"],
+          "rows": [
+            [
+              "Mathématiques",
+              "al-Khwarizmi (IXe siècle)",
+              "un livre qui a donné le mot « algèbre » ; il explique les chiffres indiens"
+            ],
+            [
+              "Médecine",
+              "Avicenne (Xe-XIe siècle)",
+              "un livre utilisé pendant des siècles, y compris en Europe"
+            ],
+            ["Optique", "Alhazen (Xe-XIe siècle)", "des expériences sur la lumière et la vision"],
+            [
+              "Géographie",
+              "al-Idrisi (XIIe siècle)",
+              "une carte du monde faite pour le roi chrétien de Sicile"
+            ]
+          ],
+          "caption": "Des savants du monde musulman"
+        },
+        {
+          "id": "ex-sur-cette-peinture-montre-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur cette peinture, qu’est-ce qui montre qu’on est dans un lieu de savoir ?",
+          "competencies": ["c4.his.islam.decrire-ville-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-bibliotheque-maqamat"
+          },
+          "choices": [
+            {
+              "id": "choix-livres-ranges-dans-cases",
+              "text": "Les livres rangés dans les cases",
+              "correct": true
+            },
+            {
+              "id": "choix-turbans",
+              "text": "Les turbans",
+              "correct": false
+            },
+            {
+              "id": "choix-tapis-priere",
+              "text": "Les tapis de prière",
+              "correct": false
+            }
+          ],
+          "explanation": "Les livres sont posés à plat, comme on les rangeait alors. Des hommes lisent et discutent. Un turban ne dit rien du métier."
+        },
+        {
+          "id": "ex-apport-savants-bagdad",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est l’apport des savants de Bagdad ?",
+          "competencies": ["c4.his.islam.decrire-ville-savoirs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-recopient-sans-rien",
+              "text": "Ils recopient sans rien changer.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-traduisent-livres-anciens",
+              "text": "Ils traduisent des livres anciens et y ajoutent leurs découvertes.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-inventent-imprimerie",
+              "text": "Ils inventent l’imprimerie.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils partent des savoirs grecs, perses et indiens, puis ils corrigent et vont plus loin. L’imprimerie européenne date du XVe siècle."
+        },
+        {
+          "id": "ex-dans-ville-monde-musulman-souk",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une ville du monde musulman, le souk est…",
+          "competencies": ["c4.his.islam.decrire-ville-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ecole",
+              "text": "l’école",
+              "correct": false
+            },
+            {
+              "id": "choix-marche",
+              "text": "le marché",
+              "correct": true
+            },
+            {
+              "id": "choix-palais-calife",
+              "text": "le palais du calife",
+              "correct": false
+            }
+          ],
+          "explanation": "L’école est la madrasa. Le souk réunit les boutiques, souvent groupées par métier."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Les Omeyyades gouvernent depuis {}. En 762, les Abbassides fondent une nouvelle capitale, {}.",
+          "bank": ["Bagdad", "Cordoue", "Damas", "Médine"],
+          "expected": ["Damas", "Bagdad"],
+          "explanation": "Damas est en Syrie, Bagdad en Irak. Un Omeyyade règne plus tard à Cordoue, en Espagne."
+        },
+        {
+          "id": "ex-associe-chaque-personne-son-role",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Associe chaque personne à son rôle.",
+          "competencies": ["c4.his.islam.expliquer-pouvoir-calife"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "template": "Le {} rend la justice. Le {} est le ministre du calife. L’{} gouverne une province.",
+          "bank": ["basileus", "cadi", "émir", "vizir"],
+          "expected": ["cadi", "vizir", "émir"],
+          "explanation": "Le cadi est un juge, le vizir un ministre, l’émir un gouverneur. Le basileus est l’empereur byzantin."
+        },
+        {
+          "id": "ex-lequel-ces-mots-francais-vient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces mots français vient de l’arabe et rappelle un savant de Bagdad ?",
+          "competencies": ["c4.his.islam.decrire-ville-savoirs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire",
+              "text": "Empire",
+              "correct": false
+            },
+            {
+              "id": "choix-eglise",
+              "text": "Église",
+              "correct": false
+            },
+            {
+              "id": "choix-algebre",
+              "text": "Algèbre",
+              "correct": true
+            }
+          ],
+          "explanation": "« Algèbre » vient d’al-jabr, un mot du titre d’un livre d’al-Khwarizmi. « Empire » vient du latin, « église » du grec."
+        },
+        {
+          "id": "ex-vers-750-laquelle-ces-regions",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vers 750, laquelle de ces régions n’est pas dans l’empire des califes ?",
+          "competencies": ["c4.his.islam.localiser-empires-dynasties"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-region-constantinople",
+              "text": "La région de Constantinople",
+              "correct": true
+            },
+            {
+              "id": "choix-egypte",
+              "text": "L’Égypte",
+              "correct": false
+            },
+            {
+              "id": "choix-espagne",
+              "text": "L’Espagne",
+              "correct": false
+            }
+          ],
+          "explanation": "Les armées arabes ont assiégé Constantinople deux fois sans la prendre. Elle reste la capitale byzantine."
+        },
+        {
+          "id": "ex-point-commun-entre-calife-basileus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le point commun entre le calife et le basileus ?",
+          "competencies": ["c4.his.islam.expliquer-pouvoir-calife"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-sont-tous-deux",
+              "text": "Ils sont tous deux chrétiens.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-sont-elus-chaque",
+              "text": "Ils sont élus chaque année.",
+              "correct": false
+            },
+            {
+              "id": "choix-leur-pouvoir-role-politique",
+              "text": "Leur pouvoir a un rôle politique et un rôle religieux.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le calife protège l’islam, le basileus protège l’Église. Tous deux commandent l’armée et gouvernent un empire."
+        },
+        {
+          "id": "ex-pourquoi-livre-coute-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un livre coute-t-il moins cher à Bagdad qu’en Occident au IXe siècle ?",
+          "competencies": ["c4.his.islam.decrire-ville-savoirs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-y-imprime-livres",
+              "text": "On y imprime les livres à la machine.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-y-utilise-papier",
+              "text": "On y utilise le papier plutôt que des peaux d’animaux.",
+              "correct": true
+            },
+            {
+              "id": "choix-livres-y-sont-argile",
+              "text": "Les livres y sont en argile.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un livre de parchemin demande la peau de nombreux animaux. Le papier se fabrique avec de vieux tissus."
+        }
+      ]
+    }
+  ]
+}

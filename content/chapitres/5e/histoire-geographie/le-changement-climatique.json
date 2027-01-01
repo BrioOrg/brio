@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "id": "le-changement-climatique",
+  "title": "Le changement climatique",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 35,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qu’est le changement climatique et ce qui le cause",
+            "décrire ses effets dans des régions différentes",
+            "distinguer les actions qui le limitent et celles qui nous y adaptent"
+          ]
+        },
+        {
+          "id": "texte-annees-2015-2025",
+          "type": "prose",
+          "text": "Les années 2015 à 2025 sont les **onze plus chaudes** mesurées depuis 1850. Le climat change vite. Que sait-on ? Qu’est-ce que cela change ici et ailleurs ? Et que peut-on faire ?"
+        },
+        {
+          "id": "ex-temps-il-fait-aujourd-hui",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le temps qu’il fait aujourd’hui et le climat, est-ce la même chose ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-sont-deux-mots",
+              "text": "Oui, ce sont deux mots pareils.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-climat-change-chaque",
+              "text": "Non, le climat change chaque jour.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-climat-se-mesure",
+              "text": "Non, le climat se mesure sur une trentaine d’années.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une semaine froide n’empêche pas le climat de se réchauffer. On compare des moyennes sur une longue durée."
+        },
+        {
+          "id": "ex-gaz-se-degage-quand-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel gaz se dégage quand on brule du charbon ou de l’essence ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oxygene",
+              "text": "De l’oxygène",
+              "correct": false
+            },
+            {
+              "id": "choix-co",
+              "text": "Du CO₂",
+              "correct": true
+            },
+            {
+              "id": "choix-helium",
+              "text": "De l’hélium",
+              "correct": false
+            }
+          ],
+          "explanation": "Le CO₂, ou dioxyde de carbone, est un gaz à effet de serre."
+        }
+      ]
+    },
+    {
+      "id": "on-sait",
+      "title": "Ce que l’on sait",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-effet-serre",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Effet de serre",
+          "text": "L’**effet de serre** est un phénomène **naturel** : des gaz de l’air gardent une partie de la chaleur du Soleil. Sans lui, la Terre serait glacée, vers −18 °C en moyenne."
+        },
+        {
+          "id": "texte-probleme-c-nous",
+          "type": "prose",
+          "text": "Le problème, c’est que nous **ajoutons** des gaz à effet de serre. Le **CO₂** vient surtout des énergies fossiles et de la destruction des forêts. Le **méthane** vient en partie des élevages, des rizières et du gaz."
+        },
+        {
+          "id": "texte-selon-organisation-meteorologique",
+          "type": "prose",
+          "text": "Selon l’**Organisation météorologique mondiale** (ONU), l’année **2025** a été plus chaude d’environ **1,4 °C** que la moyenne de 1850-1900. Cela parait peu. Mais entre la dernière période glaciaire et aujourd’hui, l’écart n’était que de 5 à 7 °C environ."
+        },
+        {
+          "id": "graphique-emissions-co-par",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les émissions de CO₂ par habitant en 2024",
+          "xLabel": "Pays",
+          "yLabel": "Tonnes de CO₂ par habitant",
+          "yMax": 16,
+          "yStep": 2,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Tonnes de CO₂ par habitant",
+              "data": [
+                {
+                  "label": "Éthiopie",
+                  "value": 0.1
+                },
+                {
+                  "label": "Inde",
+                  "value": 2.2
+                },
+                {
+                  "label": "France",
+                  "value": 3.9
+                },
+                {
+                  "label": "Monde",
+                  "value": 4.7
+                },
+                {
+                  "label": "Chine",
+                  "value": 8.7
+                },
+                {
+                  "label": "États-Unis",
+                  "value": 14.2
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en tonnes par habitant. Éthiopie 0,1 ; Inde 2,2 ; France 3,9 ; monde 4,7 ; Chine 8,7 ; États-Unis 14,2.",
+          "caption": "Source : Global Carbon Project. CO₂ produit dans le pays, sans les objets importés."
+        },
+        {
+          "id": "ex-montre-graphique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le graphique ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-habitant-etats-unis-emet",
+              "text": "Un habitant des États-Unis émet beaucoup plus qu’un habitant de l’Inde.",
+              "correct": true
+            },
+            {
+              "id": "choix-ethiopie-pays-emet-plus",
+              "text": "L’Éthiopie est le pays qui émet le plus.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-pays-emettent-meme",
+              "text": "Tous les pays émettent la même quantité.",
+              "correct": false
+            }
+          ],
+          "explanation": "14,2 tonnes contre 2,2 : plus de six fois plus."
+        },
+        {
+          "id": "texte-responsabilites-ne-sont",
+          "type": "prose",
+          "text": "Les responsabilités ne sont pas égales. La **Chine** émet le plus de CO₂ au total. Mais un habitant des **États-Unis** en émet bien plus qu’un Chinois. Et les pays riches en émettent depuis le XIXe siècle."
+        },
+        {
+          "id": "piege-comment-sait-on",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Comment le sait-on ?",
+          "text": "Des milliers de scientifiques du monde entier comparent leurs mesures : stations, bateaux, satellites, bulles d’air emprisonnées dans la glace. Le **GIEC** résume leurs travaux pour les États. Pour lui, il est **sans équivoque** que les activités humaines ont réchauffé la planète."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-effet-serre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que l’effet de serre est utile ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sans-lui-terre-serait",
+              "text": "Sans lui, la Terre serait trop froide pour nous.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-fait-pousser-tomates",
+              "text": "Il fait pousser des tomates.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-supprime-pluie",
+              "text": "Il supprime la pluie.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est son renforcement par les humains qui pose problème, pas son existence."
+        },
+        {
+          "id": "ex-cause-principale-rechauffement-actuel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la cause principale du réchauffement actuel ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-volcans",
+              "text": "Les volcans",
+              "correct": false
+            },
+            {
+              "id": "choix-distance-entre-terre-lune",
+              "text": "La distance entre la Terre et la Lune",
+              "correct": false
+            },
+            {
+              "id": "choix-gaz-effet-serre-emis",
+              "text": "Les gaz à effet de serre émis par les activités humaines",
+              "correct": true
+            }
+          ],
+          "explanation": "Les scientifiques ont étudié les causes naturelles, comme le Soleil et les volcans. Elles n’expliquent pas la hausse actuelle."
+        }
+      ]
+    },
+    {
+      "id": "effets-differents-selon-lieux",
+      "title": "Des effets différents selon les lieux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-changement-climatique-ne",
+          "type": "prose",
+          "text": "Le changement climatique ne veut pas dire « un peu plus chaud partout ». Il dérègle les pluies, fait fondre les glaces et monter la mer."
+        },
+        {
+          "id": "carte-effets",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. L’Arctique se réchauffe plus vite que le reste du monde. Des glaciers reculent dans les Alpes et l’Himalaya. Le Bangladesh, le delta du Nil et de petites iles du Pacifique sont menacés par la montée de la mer. Autour de la Méditerranée, les sécheresses sont plus fortes.",
+          "caption": "Des effets variés (zones simplifiées)",
+          "places": [
+            {
+              "name": "Alpes",
+              "at": [9, 46.3],
+              "side": "above"
+            },
+            {
+              "name": "Himalaya",
+              "at": [86, 29],
+              "side": "above"
+            },
+            {
+              "name": "Bangladesh",
+              "at": [90.3, 22.5],
+              "side": "below"
+            },
+            {
+              "name": "Tuvalu",
+              "at": [179, -8],
+              "side": "left"
+            },
+            {
+              "name": "Delta du Nil",
+              "at": [31, 31.2],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Arctique : réchauffement très rapide",
+              "tone": 4,
+              "ring": [
+                [-60, 83],
+                [-60, 76],
+                [-20, 74],
+                [20, 72],
+                [60, 72],
+                [60, 83]
+              ]
+            },
+            {
+              "name": "Méditerranée : sécheresses plus fortes",
+              "tone": 3,
+              "ring": [
+                [-9, 36],
+                [-9, 43],
+                [3, 43.5],
+                [14, 44],
+                [26, 40.5],
+                [36, 37],
+                [34, 32],
+                [10, 34]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titre-premier-cas-mer",
+          "type": "heading",
+          "level": 2,
+          "text": "Premier cas : la mer de Glace, dans les Alpes"
+        },
+        {
+          "id": "texte-mer-glace-plus",
+          "type": "prose",
+          "text": "La **mer de Glace** est le plus grand glacier français, près de Chamonix. Depuis 1850, elle a reculé de **plus de deux kilomètres** et perdu beaucoup d’épaisseur. Pour visiter sa grotte, il a fallu ajouter des marches presque chaque année : on en comptait plus de 500. Moins de glace, c’est aussi moins d’eau l’été dans certaines vallées."
+        },
+        {
+          "id": "titre-deuxieme-cas-bangladesh",
+          "type": "heading",
+          "level": 2,
+          "text": "Deuxième cas : le Bangladesh"
+        },
+        {
+          "id": "texte-bangladesh-pays-tres",
+          "type": "prose",
+          "text": "Le **Bangladesh** est un pays très plat et très peuplé, au bord de l’océan Indien. Il émet très peu de CO₂. Pourtant, la mer qui monte y sale les champs, et les cyclones y sont dangereux. Des familles partent vers **Dacca**, la capitale."
+        },
+        {
+          "id": "texte-mais-pays-s",
+          "type": "prose",
+          "text": "Mais le pays **s’adapte**. En 1970, un cyclone y a tué **au moins 300 000** personnes. En **2020**, avant le cyclone Amphan, plus de **deux millions** d’habitants ont été mis à l’abri. Il y a eu quelques dizaines de morts. Entre les deux : des alertes, des bénévoles et des **abris** en béton sur pilotis."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-bangladesh-subit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que le Bangladesh subit une injustice ?",
+          "competencies": ["c4.gph.climat.decrire-effets-regionaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-pollue-plus-etats",
+              "text": "Il pollue plus que les États-Unis.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-emet-peu-co",
+              "text": "Il émet peu de CO₂ mais il est très touché.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-n-pas-cotes",
+              "text": "Il n’a pas de côtes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Moins d’une tonne de CO₂ par habitant et par an, contre plus de 14 aux États-Unis."
+        },
+        {
+          "id": "ex-nous-apprend-comparaison-entre-1970",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprend la comparaison entre 1970 et 2020 ?",
+          "competencies": ["c4.gph.climat.decrire-effets-regionaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cyclones-ont-disparu",
+              "text": "Les cyclones ont disparu.",
+              "correct": false
+            },
+            {
+              "id": "choix-personne-n-habite-plus",
+              "text": "Personne n’habite plus la côte.",
+              "correct": false
+            },
+            {
+              "id": "choix-se-preparer-sauve-enormement",
+              "text": "Se préparer sauve énormément de vies.",
+              "correct": true
+            }
+          ],
+          "explanation": "Alertes et abris ont tout changé. Le danger existe encore, mais il tue beaucoup moins."
+        },
+        {
+          "id": "ex-effet-rechauffement-t-il-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel effet le réchauffement a-t-il sur la mer de Glace ?",
+          "competencies": ["c4.gph.climat.decrire-effets-regionaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-s-allonge",
+              "text": "Elle s’allonge.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-recule-s-amincit",
+              "text": "Elle recule et s’amincit.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-devient-salee",
+              "text": "Elle devient salée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle fond plus l’été qu’elle ne grossit l’hiver. Malgré son nom, c’est un glacier d’eau douce."
+        },
+        {
+          "id": "ex-habitant-etats-unis-emet-environ",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un habitant des États-Unis émet environ 14 tonnes de CO₂ par an, un habitant de l’Inde environ 2 tonnes. Combien de fois plus ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 7,
+          "tolerance": 0,
+          "unit": "fois",
+          "explanation": "14 ÷ 2 = 7. Avec les nombres précis (14,2 et 2,2) on trouve un peu plus de 6."
+        }
+      ]
+    },
+    {
+      "id": "agir-limiter-s-adapter",
+      "title": "Agir : limiter et s’adapter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-attenuer",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Atténuer",
+          "text": "**Atténuer** le changement climatique, c’est **réduire les émissions** de gaz à effet de serre, ou en retirer de l’air. On agit sur la **cause**."
+        },
+        {
+          "id": "def-s-adapter",
+          "type": "callout",
+          "variant": "definition",
+          "title": "S’adapter",
+          "text": "**S’adapter**, c’est changer notre façon de vivre pour mieux **supporter les effets** déjà présents."
+        },
+        {
+          "id": "tableau-deux-facons-agir",
+          "type": "table",
+          "headers": ["Atténuer (agir sur la cause)", "S’adapter (vivre avec les effets)"],
+          "rows": [
+            [
+              "prendre le train plutôt que l’avion",
+              "planter des arbres pour rafraichir une cour d’école"
+            ],
+            ["remplacer le charbon par le vent ou le soleil", "construire des digues ou des abris"],
+            ["isoler les bâtiments", "choisir des plantes qui résistent à la sécheresse"],
+            ["protéger les forêts", "prévoir un plan pour les canicules"]
+          ],
+          "caption": "Deux façons d’agir"
+        },
+        {
+          "id": "texte-2015-paris-presque",
+          "type": "prose",
+          "text": "En **2015**, à **Paris**, presque tous les États ont promis de rester nettement **sous 2 °C** de réchauffement, et si possible à 1,5 °C. Les efforts sont encore insuffisants. Mais chaque dixième de degré évité compte : ce n’est **jamais tout ou rien**."
+        },
+        {
+          "id": "texte-agit-etats-font",
+          "type": "prose",
+          "text": "Qui agit ? Les **États** font des lois. Les **villes** créent des pistes cyclables. Les **entreprises** changent leurs machines. Les **citoyens** votent, s’organisent et modifient leurs habitudes. Un élève seul ne porte pas le climat sur ses épaules : les plus grandes décisions sont collectives."
+        },
+        {
+          "id": "ex-ville-plante-arbres-pour-avoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville plante des arbres pour avoir moins chaud l’été. C’est surtout…",
+          "competencies": ["c4.gph.climat.distinguer-actions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-adaptation",
+              "text": "une adaptation",
+              "correct": true
+            },
+            {
+              "id": "choix-attenuation",
+              "text": "une atténuation",
+              "correct": false
+            },
+            {
+              "id": "choix-emission",
+              "text": "une émission",
+              "correct": false
+            }
+          ],
+          "explanation": "On se protège d’un effet, la chaleur. Les arbres absorbent aussi un peu de CO₂, mais ce n’est pas ici le but principal."
+        },
+        {
+          "id": "ex-remplacer-centrale-charbon-par-eoliennes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Remplacer une centrale à charbon par des éoliennes, c’est…",
+          "competencies": ["c4.gph.climat.distinguer-actions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-s-adapter",
+              "text": "s’adapter",
+              "correct": false
+            },
+            {
+              "id": "choix-prevoir-temps",
+              "text": "prévoir le temps",
+              "correct": false
+            },
+            {
+              "id": "choix-attenuer",
+              "text": "atténuer",
+              "correct": true
+            }
+          ],
+          "explanation": "On réduit les émissions de CO₂ : on agit sur la cause."
+        },
+        {
+          "id": "ex-pourquoi-faut-il-fois-attenuer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi faut-il à la fois atténuer et s’adapter ?",
+          "competencies": ["c4.gph.climat.distinguer-actions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deux-suffit-toujours",
+              "text": "L’une des deux suffit toujours.",
+              "correct": false
+            },
+            {
+              "id": "choix-climat-deja-change-il",
+              "text": "Le climat a déjà changé, et il faut éviter qu’il change davantage.",
+              "correct": true
+            },
+            {
+              "id": "choix-deux-mots-veulent-dire",
+              "text": "Les deux mots veulent dire la même chose.",
+              "correct": false
+            }
+          ],
+          "explanation": "S’adapter protège aujourd’hui. Atténuer évite que la situation devienne trop difficile demain."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.climat.expliquer-changement",
+            "c4.gph.climat.distinguer-actions"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le CO₂ est un gaz à effet de {}. Réduire ses émissions, c’est {} le changement climatique.",
+          "bank": ["atténuer", "serre", "subir", "terre"],
+          "expected": ["serre", "atténuer"],
+          "explanation": "S’adapter, c’est se préparer aux effets. Atténuer, c’est agir sur la cause."
+        },
+        {
+          "id": "ex-il-neige-hier-donc-climat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Il a neigé hier, donc le climat ne se réchauffe pas. » Que réponds-tu ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-meteo-jour-ne-dit",
+              "text": "La météo d’un jour ne dit rien du climat, qui se mesure sur des années.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-vrai-neige-prouve",
+              "text": "C’est vrai, la neige prouve que tout va bien.",
+              "correct": false
+            },
+            {
+              "id": "choix-neige-n-existe-plus",
+              "text": "La neige n’existe plus.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le climat est une moyenne sur une trentaine d’années. Il peut neiger dans un monde qui se réchauffe."
+        },
+        {
+          "id": "ex-deux-pays-emettent-meme-quantite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Deux pays émettent la même quantité totale de CO₂. Le premier a dix fois plus d’habitants. Dans lequel chaque habitant émet-il le plus ?",
+          "competencies": ["c4.gph.climat.expliquer-changement"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-plus-peuple",
+              "text": "Dans le plus peuplé",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-moins-peuple",
+              "text": "Dans le moins peuplé",
+              "correct": true
+            },
+            {
+              "id": "choix-c-pareil-dans-deux",
+              "text": "C’est pareil dans les deux",
+              "correct": false
+            }
+          ],
+          "explanation": "On partage la même quantité entre moins de personnes. C’est pourquoi on regarde aussi les émissions par habitant."
+        },
+        {
+          "id": "ex-abris-contre-cyclones-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Des abris contre les cyclones sont…",
+          "competencies": ["c4.gph.climat.distinguer-actions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-adaptation",
+              "text": "une adaptation",
+              "correct": true
+            },
+            {
+              "id": "choix-cause-rechauffement",
+              "text": "une cause du réchauffement",
+              "correct": false
+            },
+            {
+              "id": "choix-attenuation",
+              "text": "une atténuation",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils protègent des effets, mais ne réduisent pas les émissions."
+        },
+        {
+          "id": "ex-lieu-menace-par-montee-mer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lieu est menacé par la montée de la mer ?",
+          "competencies": ["c4.gph.climat.decrire-effets-regionaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chamonix-dans-alpes",
+              "text": "Chamonix, dans les Alpes",
+              "correct": false
+            },
+            {
+              "id": "choix-paz-dans-andes",
+              "text": "La Paz, dans les Andes",
+              "correct": false
+            },
+            {
+              "id": "choix-tuvalu-archipel-tres-bas",
+              "text": "Tuvalu, un archipel très bas du Pacifique",
+              "correct": true
+            }
+          ],
+          "explanation": "Les plus hautes terres de Tuvalu sont à quelques mètres au-dessus de la mer. Chamonix et La Paz sont en altitude."
+        },
+        {
+          "id": "ex-pourquoi-effets-changement-climatique-dependent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les effets du changement climatique dépendent-ils aussi de la richesse d’un pays ?",
+          "competencies": [
+            "c4.gph.climat.decrire-effets-regionaux",
+            "c4.gph.climat.distinguer-actions"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-soleil-evite-pays-riches",
+              "text": "Le Soleil évite les pays riches.",
+              "correct": false
+            },
+            {
+              "id": "choix-pays-riche-peut-plus",
+              "text": "Un pays riche peut plus facilement payer des digues, des hôpitaux et des alertes.",
+              "correct": true
+            },
+            {
+              "id": "choix-pays-pauvres-n-ont",
+              "text": "Les pays pauvres n’ont pas de climat.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un même cyclone fait des dégâts différents selon les moyens de se protéger. Le Bangladesh montre qu’on peut agir même avec peu d’argent."
+        },
+        {
+          "id": "ex-explique-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en cinq ou six phrases, à un élève plus jeune, ce qu’est le changement climatique et ce que l’on peut faire.",
+          "competencies": [
+            "c4.gph.climat.expliquer-changement",
+            "c4.gph.climat.distinguer-actions"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis ce qui cause le réchauffement.",
+            "Donne un effet, dans un lieu précis.",
+            "Donne une action pour atténuer et une pour s’adapter."
+          ],
+          "checklist": [
+            "J’ai parlé des gaz à effet de serre.",
+            "J’ai nommé un lieu.",
+            "J’ai donné deux actions différentes."
+          ],
+          "solution": "Le climat de la Terre se réchauffe. La cause principale est le CO₂, un gaz qui se dégage quand on brule du pétrole, du charbon ou du gaz. Dans les Alpes, la mer de Glace a reculé de plus de deux kilomètres. Pour limiter le réchauffement, on peut remplacer le charbon par le vent ou le soleil. Pour s’adapter, on peut planter des arbres dans les villes. Les États, les villes et les habitants peuvent agir ensemble."
+        }
+      ]
+    }
+  ]
+}

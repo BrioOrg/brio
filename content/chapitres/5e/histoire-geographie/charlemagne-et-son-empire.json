@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "id": "charlemagne-et-son-empire",
+  "title": "Charlemagne et son empire",
+  "subject": "histoire-geographie",
+  "level": "5e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter comment Charlemagne devient empereur",
+            "expliquer comment il gouverne un territoire immense",
+            "dire pourquoi son empire est partagé"
+          ]
+        },
+        {
+          "id": "texte-occident-empire-romain",
+          "type": "prose",
+          "text": "En Occident, l’Empire romain a disparu depuis plus de trois siècles. Pourtant, le jour de **Noël de l’an 800**, à Rome, le pape pose une couronne sur la tête d’un roi venu du nord. Qui est ce nouvel empereur ?"
+        },
+        {
+          "id": "ex-empire-continue-apres-476",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel empire continue à l’est après 476 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-empire-byzantin",
+              "text": "L’Empire byzantin",
+              "correct": true
+            },
+            {
+              "id": "choix-empire-perse",
+              "text": "L’Empire perse",
+              "correct": false
+            },
+            {
+              "id": "choix-empire-alexandre",
+              "text": "L’Empire d’Alexandre",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Empire romain d’Orient a pour capitale Constantinople."
+        },
+        {
+          "id": "ex-an-800-derniere-annee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’an 800 est la dernière année du…",
+          "competencies": [],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ixe-siecle",
+              "text": "IXe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-viiie-siecle",
+              "text": "VIIIe siècle",
+              "correct": true
+            },
+            {
+              "id": "choix-viie-siecle",
+              "text": "VIIe siècle",
+              "correct": false
+            }
+          ],
+          "explanation": "Le VIIIe siècle va de 701 à 800. Le IXe commence en 801."
+        }
+      ]
+    },
+    {
+      "id": "roi-franc-devient-empereur",
+      "title": "Un roi franc devient empereur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "texte-francs-sont-peuple",
+          "type": "prose",
+          "text": "Les **Francs** sont un peuple installé en Gaule depuis la fin de l’Antiquité. En **768**, **Charles** devient leur roi avec son frère, puis règne seul à partir de 771. On l’appellera **Charlemagne**, « Charles le Grand ». Sa famille est celle des **Carolingiens**, du latin *Carolus*, « Charles »."
+        },
+        {
+          "id": "texte-charles-fait-guerre",
+          "type": "prose",
+          "text": "Charles fait la guerre presque chaque année. Il bat les **Lombards** en Italie et prend la Bavière. Il lui faut plus de **trente ans** pour vaincre les **Saxons**, qu’il force à devenir chrétiens. En Espagne, il échoue devant Saragosse, puis l’arrière de son armée est battu à **Roncevaux** en 778."
+        },
+        {
+          "id": "carte-carolingiens",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe. L’Empire carolingien occupe la France actuelle sauf la Bretagne, l’ouest de l’Allemagne, les Alpes et le nord de l’Italie. Aix-la-Chapelle, au nord, est la résidence préférée de Charlemagne.",
+          "caption": "L’Empire carolingien vers 814 (limites simplifiées)",
+          "places": [
+            {
+              "name": "Aix-la-Chapelle",
+              "at": [6.08, 50.78],
+              "side": "above"
+            },
+            {
+              "name": "Rome",
+              "at": [12.5, 41.9],
+              "side": "right"
+            },
+            {
+              "name": "Roncevaux",
+              "at": [-1.32, 43.01],
+              "side": "left"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Empire de Charlemagne",
+              "tone": 2,
+              "ring": [
+                [-1.6, 43.3],
+                [-1.2, 46],
+                [-2, 47.3],
+                [-1.6, 48.6],
+                [0.2, 49.7],
+                [2.5, 51.1],
+                [5, 53.3],
+                [8.8, 53.9],
+                [10.5, 54.2],
+                [11.2, 52.6],
+                [12, 50.8],
+                [13.5, 48.6],
+                [16.4, 48.2],
+                [16, 46.4],
+                [13.8, 45.2],
+                [12.4, 44.4],
+                [13.8, 42.6],
+                [13.6, 41.2],
+                [12, 41.8],
+                [10.3, 43.2],
+                [8.8, 44.3],
+                [6.6, 43.1],
+                [3.8, 43.3],
+                [3.1, 42.2],
+                [1.8, 41.4],
+                [0.7, 42.2]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-799-pape-leon",
+          "type": "prose",
+          "text": "En 799, le pape **Léon III** est attaqué par des ennemis à Rome. Charlemagne le protège. L’année suivante, le pape le couronne **empereur**. Chacun y gagne : le pape a un défenseur puissant, et le roi des Francs peut se dire l’égal du basileus."
+        },
+        {
+          "id": "texte-eginhard",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Éginhard",
+          "work": "Vie de Charlemagne",
+          "date": "vers 830",
+          "edition": "Traduction de Louis Halphen (Wikisource)",
+          "passages": [
+            {
+              "text": "Venant donc à Rome pour rétablir la situation de l’Église, fort compromise par ces incidents, il y passa tout l’hiver. C’est alors qu’il reçut le titre d’empereur et « auguste ». Et il s’en montra d’abord si mécontent qu’il aurait renoncé, affirmait-il, à entrer dans l’église ce jour-là, bien que ce fût jour de grande fête, s’il avait pu connaître d’avance le dessein du pontife."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "le titre d’empereur et « auguste »",
+              "definition": "le titre des empereurs romains"
+            },
+            {
+              "term": "dessein",
+              "definition": "projet"
+            },
+            {
+              "term": "pontife",
+              "definition": "pape"
+            }
+          ]
+        },
+        {
+          "id": "piege-savait-charlemagne",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Que savait Charlemagne ?",
+          "text": "Éginhard écrit que Charles ne serait pas entré dans l’église s’il avait connu le projet du pape. Beaucoup d’historiens en doutent : un couronnement se prépare. Éginhard admirait Charlemagne et voulait le montrer modeste."
+        },
+        {
+          "id": "ex-selon-eginhard-comment-charles-reagit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Selon Éginhard, comment Charles réagit-il d’abord à son nouveau titre ?",
+          "competencies": ["c4.his.empires.raconter-conquetes-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-eginhard"
+          },
+          "choices": [
+            {
+              "id": "choix-il-demande-lui-meme",
+              "text": "Il l’a demandé lui-même au pape.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-eclate-rire",
+              "text": "Il éclate de rire.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-mecontent",
+              "text": "Il en est mécontent.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le texte dit qu’il s’en montra d’abord mécontent. Éginhard veut faire voir un roi modeste."
+        },
+        {
+          "id": "ex-pourquoi-pape-leon-iii-couronne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le pape Léon III couronne-t-il Charlemagne ?",
+          "competencies": ["c4.his.empires.raconter-conquetes-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-charlemagne-son-fils",
+              "text": "Charlemagne est son fils.",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus-lui-ordonne",
+              "text": "Le basileus le lui a ordonné.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-besoin-protecteur-puissant",
+              "text": "Il a besoin d’un protecteur puissant.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le pape a été attaqué à Rome un an plus tôt. Charlemagne l’a défendu. À Constantinople, on est au contraire très mécontent."
+        },
+        {
+          "id": "ex-peuple-charlemagne-met-il-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel peuple Charlemagne met-il plus de trente ans à vaincre ?",
+          "competencies": ["c4.his.empires.raconter-conquetes-charlemagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-saxons",
+              "text": "Les Saxons",
+              "correct": true
+            },
+            {
+              "id": "choix-lombards",
+              "text": "Les Lombards",
+              "correct": false
+            },
+            {
+              "id": "choix-romains",
+              "text": "Les Romains",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Saxons vivaient dans le nord de l’Allemagne actuelle. Charlemagne les a forcés à se faire baptiser, avec une grande violence."
+        },
+        {
+          "id": "ex-800-il-y-donc-deux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 800, il y a donc deux empereurs chrétiens. Lesquels ?",
+          "competencies": [
+            "c4.his.empires.comparer-chretientes",
+            "c4.his.empires.raconter-conquetes-charlemagne"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pape-charlemagne",
+              "text": "Le pape et Charlemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-charlemagne-occident-empereur-constantinople",
+              "text": "Charlemagne en Occident et l’empereur de Constantinople en Orient",
+              "correct": true
+            },
+            {
+              "id": "choix-charlemagne-constantin",
+              "text": "Charlemagne et Constantin",
+              "correct": false
+            }
+          ],
+          "explanation": "En 800, l’Empire byzantin est gouverné par une femme, l’impératrice Irène. Constantin est mort en 337. Le pape est un chef religieux."
+        }
+      ]
+    },
+    {
+      "id": "gouverner-empire-immense",
+      "title": "Gouverner un empire immense",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-il-faut-semaines",
+          "type": "prose",
+          "text": "Il faut des semaines pour traverser l’Empire à cheval. Charlemagne se déplace beaucoup. À la fin de sa vie, il réside surtout à **Aix-la-Chapelle**, où il fait bâtir un palais et une **chapelle**."
+        },
+        {
+          "id": "image-chapelle-aix",
+          "type": "image",
+          "asset": "images/charlemagne-et-son-empire/chapelle-aix.webp",
+          "alt": "Intérieur d’une église à huit côtés. De grandes arches de pierre blanche et sombre s’élèvent sur deux étages, avec des colonnes. Un grand lustre rond est suspendu au centre, sous une coupole couverte de mosaïques.",
+          "caption": "La chapelle du palais de Charlemagne, à Aix-la-Chapelle (Allemagne). Les mosaïques ont été refaites au XIXe siècle.",
+          "credit": "Photographie : Velvet. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 806,
+          "height": 1100
+        },
+        {
+          "id": "etapes-palais-village",
+          "type": "steps",
+          "title": "Du palais au village",
+          "steps": [
+            {
+              "text": "L’empereur décide avec ses conseillers. Ses ordres sont écrits : ce sont les **capitulaires**."
+            },
+            {
+              "text": "L’Empire est divisé en plusieurs centaines de **comtés**. Un **comte** y rend la justice, lève l’impôt et réunit les soldats."
+            },
+            {
+              "text": "Des envoyés, les **missi dominici**, vont par deux contrôler les comtes : souvent un comte et un homme d’Église."
+            }
+          ]
+        },
+        {
+          "id": "def-missi-dominici",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Missi dominici",
+          "text": "Expression latine : « les envoyés du maitre ». Ils surveillent les comtes et rapportent à l’empereur ce qu’ils ont vu."
+        },
+        {
+          "id": "texte-charlemagne-s-appuie",
+          "type": "prose",
+          "text": "Charlemagne s’appuie aussi sur l’**Église**. Il nomme les évêques, protège les monastères et demande d’ouvrir des **écoles** près des églises. Des moines copient les livres avec une écriture plus claire : la **minuscule caroline**. Nos lettres minuscules viennent d’elle."
+        },
+        {
+          "id": "piege-charlemagne-n-pas-invente",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Charlemagne n’a pas inventé l’école",
+          "text": "Il existait des écoles en Mésopotamie, en Grèce et à Rome. Charlemagne en a fait ouvrir pour mieux former les prêtres et ses fonctionnaires. La plupart des enfants n’y allaient pas."
+        },
+        {
+          "id": "ex-role-missi-dominici",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le rôle des *missi dominici* ?",
+          "competencies": ["c4.his.empires.expliquer-gouvernement-charlemagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-commander-armee-saxons",
+              "text": "Commander l’armée des Saxons",
+              "correct": false
+            },
+            {
+              "id": "choix-couronner-empereur",
+              "text": "Couronner l’empereur",
+              "correct": false
+            },
+            {
+              "id": "choix-controler-travail-comtes",
+              "text": "Contrôler le travail des comtes",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils parcourent l’Empire pour vérifier que les comtes obéissent et jugent honnêtement."
+        },
+        {
+          "id": "ex-pourquoi-envoyes-vont-ils-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les envoyés vont-ils par deux, un comte et un homme d’Église ?",
+          "competencies": ["c4.his.empires.expliquer-gouvernement-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-parce-routes-sont-interdites",
+              "text": "Parce que les routes sont interdites aux nobles",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-controler-fois-affaires",
+              "text": "Pour contrôler à la fois les affaires du royaume et celles de l’Église",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-choisir-nouvel-empereur",
+              "text": "Pour choisir un nouvel empereur",
+              "correct": false
+            }
+          ],
+          "explanation": "L’un connait la justice et l’armée, l’autre l’Église. Ils peuvent aussi se surveiller l’un l’autre."
+        },
+        {
+          "id": "ex-pourquoi-charlemagne-veut-il-pretres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Charlemagne veut-il des prêtres instruits ?",
+          "competencies": ["c4.his.empires.expliquer-gouvernement-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-eglise-aide-gouverner-unir",
+              "text": "L’Église l’aide à gouverner et à unir ses peuples.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-veut-supprimer-comtes",
+              "text": "Il veut supprimer les comtes.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-veut-tout-monde",
+              "text": "Il veut que tout le monde parle grec.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans un empire aux langues nombreuses, la religion chrétienne et le latin de l’Église sont des liens entre les habitants."
+        }
+      ]
+    },
+    {
+      "id": "empire-partage",
+      "title": "Un empire partagé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-charlemagne-meurt-814",
+          "type": "prose",
+          "text": "Charlemagne meurt en **814**. Son fils **Louis le Pieux** garde l’Empire uni avec difficulté. À sa mort, ses trois fils se font la guerre. En **843**, ils signent le **traité de Verdun** : l’Empire est coupé en trois."
+        },
+        {
+          "id": "carte-verdun",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe. En 843, l’Empire est partagé en trois bandes du nord au sud. À l’ouest, la Francie occidentale de Charles le Chauve. Au centre, la part de Lothaire, de la mer du Nord à l’Italie. À l’est, la Francie orientale de Louis le Germanique.",
+          "caption": "Le partage de Verdun, en 843 (limites simplifiées)",
+          "places": [
+            {
+              "name": "Verdun",
+              "at": [5.38, 49.16],
+              "side": "left"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Charles le Chauve",
+              "tone": 4,
+              "ring": [
+                [-1.6, 43.3],
+                [-1.2, 46],
+                [-2, 47.3],
+                [-1.6, 48.6],
+                [0.2, 49.7],
+                [2.8, 51.2],
+                [4.2, 50.2],
+                [4.9, 48.4],
+                [4.6, 46.2],
+                [4.3, 44.4],
+                [4, 43.4],
+                [3.1, 42.2],
+                [1.8, 41.4],
+                [0.7, 42.2]
+              ]
+            },
+            {
+              "name": "Lothaire",
+              "tone": 2,
+              "ring": [
+                [2.8, 51.2],
+                [4.6, 53],
+                [7, 53.5],
+                [6.6, 51.5],
+                [7.6, 49.2],
+                [7.8, 47.6],
+                [9.4, 46.4],
+                [12.2, 46.4],
+                [13.8, 45.2],
+                [12.4, 44.4],
+                [13.8, 42.6],
+                [13.6, 41.2],
+                [12, 41.8],
+                [10.3, 43.2],
+                [8.8, 44.3],
+                [6.6, 43.1],
+                [4, 43.4],
+                [4.3, 44.4],
+                [4.6, 46.2],
+                [4.9, 48.4],
+                [4.2, 50.2]
+              ]
+            },
+            {
+              "name": "Louis le Germanique",
+              "tone": 3,
+              "ring": [
+                [7, 53.5],
+                [8.8, 53.9],
+                [10.5, 54.2],
+                [11.2, 52.6],
+                [12, 50.8],
+                [13.5, 48.6],
+                [16.4, 48.2],
+                [16, 46.6],
+                [13.8, 45.9],
+                [12.2, 46.5],
+                [9.4, 46.5],
+                [7.9, 47.6],
+                [7.7, 49.2],
+                [6.7, 51.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texte-francie-occidentale-deviendra",
+          "type": "prose",
+          "text": "La **Francie occidentale** deviendra peu à peu le royaume de France. La **Francie orientale** sera l’une des bases de l’Allemagne. La part du milieu se morcelle vite."
+        },
+        {
+          "id": "texte-pourquoi-empire-se",
+          "type": "prose",
+          "text": "Pourquoi l’Empire se défait-il ?"
+        },
+        {
+          "id": "liste-coutume-roi-franc",
+          "type": "list",
+          "items": [
+            "**La coutume** : un roi franc partage ses terres entre ses fils.",
+            "**L’ambition** : chaque fils veut sa part, et les grands choisissent leur camp.",
+            "**Les attaques** : les Vikings et des pirates de la Méditerranée, puis les Hongrois, font des raids. Les habitants comptent sur le seigneur le plus proche, plus que sur un empereur lointain."
+          ]
+        },
+        {
+          "id": "ex-decide-traite-verdun-843",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que décide le traité de Verdun, en 843 ?",
+          "competencies": ["c4.his.empires.expliquer-partage-empire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-partager-empire-entre-trois",
+              "text": "De partager l’Empire entre les trois petits-fils de Charlemagne",
+              "correct": true
+            },
+            {
+              "id": "choix-donner-tout-empire-pape",
+              "text": "De donner tout l’Empire au pape",
+              "correct": false
+            },
+            {
+              "id": "choix-reunir-empire-constantinople",
+              "text": "De réunir l’Empire et Constantinople",
+              "correct": false
+            }
+          ],
+          "explanation": "Les trois fils de Louis le Pieux sont les petits-fils de Charlemagne. Chacun reçoit un royaume."
+        },
+        {
+          "id": "ex-part-deviendra-peu-peu-royaume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle part deviendra peu à peu le royaume de France ?",
+          "competencies": ["c4.his.empires.expliquer-partage-empire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-celle-lothaire-centre",
+              "text": "Celle de Lothaire, au centre",
+              "correct": false
+            },
+            {
+              "id": "choix-celle-charles-chauve-ouest",
+              "text": "Celle de Charles le Chauve, à l’ouest",
+              "correct": true
+            },
+            {
+              "id": "choix-celle-louis-germanique",
+              "text": "Celle de Louis le Germanique, à l’est",
+              "correct": false
+            }
+          ],
+          "explanation": "La Francie occidentale est à l’ouest. Regarde la carte : elle va des Pyrénées à la mer du Nord."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": [
+            "c4.his.empires.raconter-conquetes-charlemagne",
+            "c4.his.empires.expliquer-partage-empire"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-traite-verdun-puis-couronnement",
+              "text": "Le traité de Verdun, puis le couronnement, puis la mort de Charlemagne",
+              "correct": false
+            },
+            {
+              "id": "choix-mort-charlemagne-puis-traite",
+              "text": "La mort de Charlemagne, puis le traité de Verdun, puis le couronnement",
+              "correct": false
+            },
+            {
+              "id": "choix-couronnement-puis-mort-charlemagne",
+              "text": "Le couronnement, puis la mort de Charlemagne, puis le traité de Verdun",
+              "correct": true
+            }
+          ],
+          "explanation": "Couronnement : 800. Mort : 814. Verdun : 843."
+        },
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.empires.expliquer-gouvernement-charlemagne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Empire est divisé en comtés. Dans chacun, un {} rend la justice. Des envoyés de l’empereur, les {}, viennent le contrôler.",
+          "bank": ["comte", "Lombards", "missi dominici", "pape"],
+          "expected": ["comte", "missi dominici"],
+          "explanation": "Le comte représente l’empereur dans son comté. Les missi dominici le surveillent."
+        },
+        {
+          "id": "ex-comte-garde-pour-lui-partie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un comte garde pour lui une partie des impôts. Qui peut le dire à l’empereur ?",
+          "competencies": ["c4.his.empires.expliquer-gouvernement-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vikings",
+              "text": "Les Vikings",
+              "correct": false
+            },
+            {
+              "id": "choix-basileus",
+              "text": "Le basileus",
+              "correct": false
+            },
+            {
+              "id": "choix-missi-dominici",
+              "text": "Les missi dominici",
+              "correct": true
+            }
+          ],
+          "explanation": "Leur mission est justement de contrôler les comtes et de faire un rapport à l’empereur."
+        },
+        {
+          "id": "ex-lequel-ces-faits-rapproche-charlemagne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces faits rapproche Charlemagne et le basileus ?",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-deux-interviennent-dans",
+              "text": "Tous deux interviennent dans les affaires de l’Église.",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-deux-vivent-constantinople",
+              "text": "Tous deux vivent à Constantinople.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-deux-obeissent-patriarche",
+              "text": "Tous deux obéissent au patriarche.",
+              "correct": false
+            }
+          ],
+          "explanation": "Charlemagne nomme les évêques de son empire. Le basileus choisit le plus souvent le patriarche. L’un vit en Occident, l’autre en Orient."
+        },
+        {
+          "id": "ex-difference-entre-deux-empereurs-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la différence entre les deux empereurs vers 800 ?",
+          "competencies": ["c4.his.empires.comparer-chretientes"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chretien-autre-ne-pas",
+              "text": "L’un est chrétien, l’autre ne l’est pas.",
+              "correct": false
+            },
+            {
+              "id": "choix-couronne-par-pape-autre",
+              "text": "L’un est couronné par le pape, l’autre règne sans lui.",
+              "correct": true
+            },
+            {
+              "id": "choix-fait-guerre-autre-jamais",
+              "text": "L’un fait la guerre, l’autre jamais.",
+              "correct": false
+            }
+          ],
+          "explanation": "À Constantinople, l’empereur ne reçoit pas sa couronne du pape. Les deux empires sont chrétiens et font la guerre."
+        },
+        {
+          "id": "ex-pourquoi-empire-charlemagne-n-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’Empire de Charlemagne n’a-t-il pas duré ?",
+          "competencies": ["c4.his.empires.expliquer-partage-empire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-byzantins-ont-conquis",
+              "text": "Les Byzantins l’ont conquis.",
+              "correct": false
+            },
+            {
+              "id": "choix-coutume-partage-rivalites-ont",
+              "text": "La coutume du partage et les rivalités l’ont divisé.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-n-avait-pas",
+              "text": "Il n’avait pas de lois.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’Empire tient surtout par la force de l’empereur. Quand les héritiers se disputent, il se défait."
+        },
+        {
+          "id": "ex-raconte-couronnement-an-800-cinq",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte le couronnement de l’an 800 en cinq ou six phrases.",
+          "competencies": ["c4.his.empires.raconter-conquetes-charlemagne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis où et quand la scène se passe.",
+            "Nomme les deux personnages et ce que chacun fait.",
+            "Explique ce que chacun y gagne."
+          ],
+          "checklist": [
+            "J’ai donné la date et le lieu.",
+            "J’ai nommé Charlemagne et Léon III.",
+            "J’ai expliqué pourquoi le pape couronne le roi."
+          ],
+          "solution": "Le 25 décembre 800, jour de Noël, Charles, roi des Francs, est à Rome. Il prie dans l’église Saint-Pierre. Le pape Léon III pose une couronne sur sa tête, et la foule l’acclame comme empereur. Le pape gagne un protecteur, car il a été attaqué un an plus tôt. Charles peut se dire l’égal du basileus. L’Occident a de nouveau un empereur, plus de trois siècles après la fin de l’Empire romain."
+        }
+      ]
+    }
+  ]
+}
