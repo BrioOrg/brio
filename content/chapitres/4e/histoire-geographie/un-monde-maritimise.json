@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "id": "un-monde-maritimise",
+  "title": "Un monde maritimisé",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire le commerce maritime mondial",
+            "localiser les grandes routes, les ports et les passages stratégiques",
+            "expliquer le rôle du conteneur"
+          ]
+        },
+        {
+          "id": "texte-regarde-etiquette-ton",
+          "type": "prose",
+          "text": "Regarde l’étiquette de ton tee-shirt ou de ton téléphone. Il a sans doute voyagé sur un **bateau**. Environ **80 %** des marchandises échangées dans le monde passent par la mer, en volume. Comment ce trafic géant est-il organisé ?"
+        },
+        {
+          "id": "ex-part-surface-terre-couverte-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle part de la surface de la Terre est couverte par les océans ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-70",
+              "text": "Environ 70 %",
+              "correct": true
+            },
+            {
+              "id": "choix-environ-30",
+              "text": "Environ 30 %",
+              "correct": false
+            },
+            {
+              "id": "choix-environ-50",
+              "text": "Environ 50 %",
+              "correct": false
+            }
+          ],
+          "explanation": "On surnomme la Terre la « planète bleue »."
+        },
+        {
+          "id": "ex-xviiie-siecle-quels-ports-francais",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XVIIIe siècle, quels ports français s’enrichissent grâce à l’Atlantique ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-lyon",
+              "text": "Lyon",
+              "correct": false
+            },
+            {
+              "id": "choix-nantes",
+              "text": "Nantes",
+              "correct": true
+            },
+            {
+              "id": "choix-strasbourg",
+              "text": "Strasbourg",
+              "correct": false
+            },
+            {
+              "id": "choix-bordeaux",
+              "text": "Bordeaux",
+              "correct": true
+            }
+          ],
+          "explanation": "Lyon et Strasbourg sont loin de la mer. Le commerce maritime n’est pas nouveau, mais il a changé d’échelle."
+        }
+      ]
+    },
+    {
+      "id": "mer-route-principale-commerce",
+      "title": "La mer, route principale du commerce",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-maritimisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Maritimisation",
+          "text": "La **maritimisation** est la place de plus en plus grande des mers et des océans dans l’économie mondiale."
+        },
+        {
+          "id": "texte-navires-transportent-plus",
+          "type": "prose",
+          "text": "Les navires transportent plus de **12 milliards de tonnes** par an. En 1970, c’était moins de **3 milliards**. Le bateau est lent, mais il emporte d’énormes quantités pour un prix très bas."
+        },
+        {
+          "id": "tableau-chaque-marchandise-son",
+          "type": "table",
+          "headers": ["Type de navire", "Ce qu’il transporte"],
+          "rows": [
+            ["**Pétrolier, méthanier**", "Pétrole, gaz"],
+            ["**Vraquier**", "Minerai de fer, charbon, blé, en vrac"],
+            ["**Porte-conteneurs**", "Vêtements, téléphones, jouets, meubles… dans des boites"]
+          ],
+          "caption": "À chaque marchandise son navire"
+        },
+        {
+          "id": "texte-mer-fait-aussi",
+          "type": "prose",
+          "text": "La mer fait aussi circuler l’**information**. Presque toutes les données échangées entre les continents, films, messages ou appels, passent par des **câbles sous-marins**, et non par des satellites."
+        },
+        {
+          "id": "ex-pourquoi-transporte-t-on-tant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi transporte-t-on tant de marchandises par bateau ?",
+          "competencies": ["c4.gph.oceans.decrire-commerce-maritime"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-moyen-plus-rapide",
+              "text": "C’est le moyen le plus rapide.",
+              "correct": false
+            },
+            {
+              "id": "choix-avions-ne-peuvent-rien",
+              "text": "Les avions ne peuvent rien transporter.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-peu-cher-pour",
+              "text": "C’est peu cher pour de grandes quantités.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’avion sert pour ce qui est cher, léger ou urgent : des médicaments, des fleurs, des pièces électroniques."
+        },
+        {
+          "id": "ex-navire-transporte-ble-vrac",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel navire transporte du blé en vrac ?",
+          "competencies": ["c4.gph.oceans.decrire-commerce-maritime"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-porte-conteneurs",
+              "text": "Un porte-conteneurs",
+              "correct": false
+            },
+            {
+              "id": "choix-vraquier",
+              "text": "Un vraquier",
+              "correct": true
+            },
+            {
+              "id": "choix-methanier",
+              "text": "Un méthanier",
+              "correct": false
+            }
+          ],
+          "explanation": "« En vrac » : versé directement dans la cale, sans emballage."
+        },
+        {
+          "id": "ex-par-ou-passent-presque-toutes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Par où passent presque toutes les données Internet entre l’Europe et l’Amérique ?",
+          "competencies": ["c4.gph.oceans.decrire-commerce-maritime"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-par-satellites",
+              "text": "Par des satellites",
+              "correct": false
+            },
+            {
+              "id": "choix-par-cables-fond-ocean",
+              "text": "Par des câbles au fond de l’océan",
+              "correct": true
+            },
+            {
+              "id": "choix-par-bateaux",
+              "text": "Par des bateaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Si des câbles sont coupés, par une ancre par exemple, Internet ralentit dans des pays entiers."
+        }
+      ]
+    },
+    {
+      "id": "conteneur-boite-change-monde",
+      "title": "Le conteneur, une boite qui a changé le monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-porte-conteneurs",
+          "type": "image",
+          "asset": "images/un-monde-maritimise/porte-conteneurs.webp",
+          "alt": "Photographie d’un très long navire bleu marqué « CMA CGM ». Des centaines de conteneurs de toutes les couleurs sont empilés sur le pont. De grandes grues sont visibles derrière lui. Le ciel est gris.",
+          "caption": "Le *CMA CGM Jacques Saadé* dans le port de Rotterdam, en novembre 2020. Il mesure 400 mètres de long.",
+          "credit": "Photographie : Kees Torn. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 589
+        },
+        {
+          "id": "def-conteneur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Conteneur",
+          "text": "Un **conteneur** est une boite de métal aux dimensions standard. Il passe du bateau au train ou au camion **sans être ouvert**. Inventé en **1956** aux États-Unis, il mesure souvent 6 ou 12 mètres de long."
+        },
+        {
+          "id": "etapes-voyage-tee-shirt",
+          "type": "steps",
+          "title": "Le voyage d’un tee-shirt",
+          "steps": [
+            {
+              "text": "Il est cousu au **Bangladesh** et rangé dans un conteneur."
+            },
+            {
+              "text": "Un petit bateau le porte à **Singapour**. Une grue le pose sur un très grand navire."
+            },
+            {
+              "text": "Le navire gagne l’Europe en trois à cinq semaines."
+            },
+            {
+              "text": "Au **Havre**, une grue pose le conteneur sur un camion, qui va jusqu’à un entrepôt."
+            }
+          ]
+        },
+        {
+          "id": "graphique-trafic-quelques-ports",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Le trafic de quelques ports en 2025",
+          "xLabel": "Port",
+          "yLabel": "Millions de conteneurs",
+          "yMax": 60,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions de conteneurs",
+              "data": [
+                {
+                  "label": "Shanghai",
+                  "value": 55
+                },
+                {
+                  "label": "Singapour",
+                  "value": 45
+                },
+                {
+                  "label": "Rotterdam",
+                  "value": 14
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions de conteneurs standard. Shanghai 55 ; Singapour 45 ; Rotterdam 14.",
+          "caption": "L’unité est le conteneur de 20 pieds (6 mètres). Chiffres arrondis."
+        },
+        {
+          "id": "ex-apres-graphique-sur-continent-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, sur quel continent sont les deux plus grands ports ?",
+          "competencies": ["c4.gph.oceans.expliquer-role-conteneur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-asie",
+              "text": "L’Asie",
+              "correct": true
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique",
+              "text": "L’Amérique",
+              "correct": false
+            }
+          ],
+          "explanation": "Shanghai est en Chine, Singapour en Asie du Sud-Est. Rotterdam est le plus grand port d’Europe."
+        },
+        {
+          "id": "texte-conteneur-fait-chuter",
+          "type": "prose",
+          "text": "Le conteneur a fait chuter le **cout** du transport. Décharger un navire prenait des jours à des centaines de **dockers**, les ouvriers qui chargent et déchargent les navires. Aujourd’hui, quelques grues suffisent. Des entreprises peuvent donc fabriquer loin, là où les salaires sont bas."
+        },
+        {
+          "id": "ex-principal-avantage-conteneur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le principal avantage du conteneur ?",
+          "competencies": ["c4.gph.oceans.expliquer-role-conteneur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-flotte-tout-seul",
+              "text": "Il flotte tout seul.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-carton-donc-leger",
+              "text": "Il est en carton, donc léger.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-passe-transport-autre",
+              "text": "Il passe d’un transport à l’autre sans être ouvert.",
+              "correct": true
+            }
+          ],
+          "explanation": "On gagne du temps, on a moins de casse et moins de vols."
+        },
+        {
+          "id": "ex-effet-conteneur-t-il-eu",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel effet le conteneur a-t-il eu sur le travail dans les ports ?",
+          "competencies": ["c4.gph.oceans.expliquer-role-conteneur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-faut-beaucoup-moins",
+              "text": "Il faut beaucoup moins de dockers.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-faut-beaucoup-plus",
+              "text": "Il faut beaucoup plus de dockers.",
+              "correct": false
+            },
+            {
+              "id": "choix-rien-n-change",
+              "text": "Rien n’a changé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les quartiers de dockers, comme à Londres, ont perdu leur activité. Le progrès technique a eu un cout social."
+        }
+      ]
+    },
+    {
+      "id": "routes-passages-strategiques",
+      "title": "Des routes et des passages stratégiques",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-routes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde avec les grandes routes maritimes. Une route va de Shanghai à Rotterdam par Singapour, le détroit de Malacca, le détroit de Bab el-Mandeb, le canal de Suez et le détroit de Gibraltar. Une route passe par le cap de Bonne-Espérance. Une route traverse le Pacifique. Passages nommés : Malacca, Ormuz, Suez, Panama, Gibraltar.",
+          "caption": "Quelques grandes routes et passages (tracés simplifiés)",
+          "places": [
+            {
+              "name": "Malacca",
+              "at": [100.5, 3.5],
+              "side": "below"
+            },
+            {
+              "name": "Ormuz",
+              "at": [56.5, 26.5],
+              "side": "right"
+            },
+            {
+              "name": "Suez",
+              "at": [32.5, 30],
+              "side": "above"
+            },
+            {
+              "name": "Panama",
+              "at": [-79.6, 9],
+              "side": "below"
+            },
+            {
+              "name": "Gibraltar",
+              "at": [-5.6, 36],
+              "side": "left"
+            },
+            {
+              "name": "Shanghai",
+              "at": [121.5, 31.2],
+              "side": "right"
+            },
+            {
+              "name": "Rotterdam",
+              "at": [4.5, 52],
+              "side": "above"
+            },
+            {
+              "name": "Los Angeles",
+              "at": [-118.3, 33.7],
+              "side": "below"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Asie – Europe par Suez",
+              "tone": 1,
+              "path": [
+                [123, 30],
+                [119, 22],
+                [111, 12],
+                [105, 2],
+                [100, 4],
+                [95, 6],
+                [80, 4.5],
+                [62, 10],
+                [51, 13],
+                [43.5, 12.3],
+                [38, 21],
+                [32.8, 29.5],
+                [32.3, 31.8],
+                [24, 34],
+                [11.5, 37.6],
+                [3, 37.8],
+                [-5.6, 35.95],
+                [-10, 37],
+                [-10, 44],
+                [-5, 49],
+                [1.3, 51],
+                [3.5, 52]
+              ]
+            },
+            {
+              "name": "Détour par le cap de Bonne-Espérance",
+              "tone": 2,
+              "path": [
+                [80, 4.5],
+                [55, -25],
+                [30, -36],
+                [17, -36],
+                [5, -15],
+                [-13, 5],
+                [-19, 17],
+                [-14, 32],
+                [-10, 37]
+              ]
+            },
+            {
+              "name": "Traversée du Pacifique",
+              "tone": 3,
+              "path": [
+                [-178, 42],
+                [-150, 42],
+                [-124, 35]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-canal-permet-aller-asie-europe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel canal permet d’aller d’Asie en Europe sans faire le tour de l’Afrique ?",
+          "competencies": ["c4.gph.oceans.localiser-routes-passages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-canal-panama",
+              "text": "Le canal de Panama",
+              "correct": false
+            },
+            {
+              "id": "choix-canal-suez",
+              "text": "Le canal de Suez",
+              "correct": true
+            },
+            {
+              "id": "choix-canal-midi",
+              "text": "Le canal du Midi",
+              "correct": false
+            }
+          ],
+          "explanation": "Ouvert en 1869, il relie la mer Rouge et la Méditerranée."
+        },
+        {
+          "id": "def-passage-strategique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Passage stratégique",
+          "text": "Un **détroit** est un passage naturel étroit entre deux terres. Un **canal** est creusé par les humains. Quand beaucoup de navires y passent, on parle de **passage stratégique** : le bloquer gêne le monde entier."
+        },
+        {
+          "id": "image-suez",
+          "type": "image",
+          "asset": "images/un-monde-maritimise/suez.webp",
+          "alt": "Photographie prise de l’espace. Un long navire chargé de conteneurs est coincé en travers d’un canal étroit. De petits bateaux l’entourent. À gauche, des champs et des maisons ; à droite, le désert.",
+          "caption": "Le porte-conteneurs *Ever Given* bloque le canal de Suez, en mars 2021. Photographie de la Station spatiale internationale.",
+          "credit": "NASA. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 886
+        },
+        {
+          "id": "tableau-quand-passage-se",
+          "type": "table",
+          "headers": ["Passage", "Pourquoi est-il important ?"],
+          "rows": [
+            [
+              "**Canal de Suez** (Égypte)",
+              "Il évite de faire le tour de l’Afrique. En mars **2021**, l’*Ever Given* l’a bloqué six jours"
+            ],
+            [
+              "**Détroit de Bab el-Mandeb**",
+              "L’entrée sud de la mer Rouge. Depuis la fin de **2023**, des attaques venues du Yémen poussent des navires à passer par le cap de Bonne-Espérance"
+            ],
+            [
+              "**Détroit d’Ormuz**",
+              "Environ un cinquième du pétrole mondial y passait. À partir de février **2026**, une guerre au Moyen-Orient y a presque arrêté le trafic pendant des mois"
+            ],
+            [
+              "**Canal de Panama**",
+              "Il relie l’Atlantique et le Pacifique. En **2023**, une sècheresse a obligé à réduire le nombre de navires"
+            ]
+          ],
+          "caption": "Quand un passage se bloque"
+        },
+        {
+          "id": "ex-font-compagnies-quand-mer-rouge",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les compagnies quand la mer Rouge est dangereuse ?",
+          "competencies": ["c4.gph.oceans.localiser-routes-passages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elles-transportent-tout-par",
+              "text": "Elles transportent tout par avion.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-passent-par-pole",
+              "text": "Elles passent par le pôle Nord.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-passent-par-cap",
+              "text": "Elles passent par le cap de Bonne-Espérance.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le détour dure environ dix jours de plus. Il coute plus de carburant, et les prix peuvent monter."
+        },
+        {
+          "id": "ex-pourquoi-blocage-suez-peut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un blocage à Suez peut-il gêner un magasin en France ?",
+          "competencies": [
+            "c4.gph.oceans.localiser-routes-passages",
+            "c4.gph.oceans.decrire-commerce-maritime"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ses-marchandises-arrivent-retard",
+              "text": "Ses marchandises arrivent en retard.",
+              "correct": true
+            },
+            {
+              "id": "choix-magasin-se-trouve-egypte",
+              "text": "Le magasin se trouve en Égypte.",
+              "correct": false
+            },
+            {
+              "id": "choix-canal-lui-fournit-eau",
+              "text": "Le canal lui fournit l’eau.",
+              "correct": false
+            }
+          ],
+          "explanation": "Tout est lié : une usine ou un magasin qui a peu de stock dépend de l’heure d’arrivée du navire."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.oceans.localiser-routes-passages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Un passage naturel entre deux terres est un {}. Un passage creusé par les humains est un {}.",
+          "bank": ["canal", "cap", "détroit", "port"],
+          "expected": ["détroit", "canal"],
+          "explanation": "Gibraltar est un détroit. Suez est un canal."
+        },
+        {
+          "id": "ex-porte-conteneurs-transporte-20-000",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un porte-conteneurs transporte 20 000 conteneurs. Un camion en transporte 2. Combien de camions faudrait-il ?",
+          "competencies": ["c4.gph.oceans.expliquer-role-conteneur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 10000,
+          "tolerance": 0,
+          "unit": "camions",
+          "explanation": "20 000 ÷ 2 = 10 000 camions. Voilà pourquoi le bateau coute si peu par objet."
+        },
+        {
+          "id": "ex-bon-ordre-shanghai-rotterdam",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le bon ordre, de Shanghai à Rotterdam ?",
+          "competencies": ["c4.gph.oceans.localiser-routes-passages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gibraltar-suez-malacca",
+              "text": "Gibraltar, Suez, Malacca",
+              "correct": false
+            },
+            {
+              "id": "choix-malacca-suez-gibraltar",
+              "text": "Malacca, Suez, Gibraltar",
+              "correct": true
+            },
+            {
+              "id": "choix-suez-malacca-gibraltar",
+              "text": "Suez, Malacca, Gibraltar",
+              "correct": false
+            }
+          ],
+          "explanation": "On quitte l’Asie par Malacca, on entre en Méditerranée par Suez, on en sort par Gibraltar."
+        },
+        {
+          "id": "ex-veut-dire-maritimisation",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « maritimisation » ?",
+          "competencies": ["c4.gph.oceans.decrire-commerce-maritime"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mer-recouvre-villes",
+              "text": "La mer recouvre les villes.",
+              "correct": false
+            },
+            {
+              "id": "choix-tout-monde-part-croisiere",
+              "text": "Tout le monde part en croisière.",
+              "correct": false
+            },
+            {
+              "id": "choix-economie-depend-plus-plus",
+              "text": "L’économie dépend de plus en plus de la mer.",
+              "correct": true
+            }
+          ],
+          "explanation": "Commerce, énergie, données : la mer est au cœur de la mondialisation."
+        },
+        {
+          "id": "ex-raconte-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Raconte en cinq ou six phrases le voyage d’un jouet, de l’usine de Shanghai à ta chambre.",
+          "competencies": [
+            "c4.gph.oceans.localiser-routes-passages",
+            "c4.gph.oceans.expliquer-role-conteneur"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Commence dans l’usine.",
+            "Nomme au moins deux passages.",
+            "Termine par le camion et le magasin."
+          ],
+          "checklist": [
+            "J’ai parlé du conteneur.",
+            "J’ai nommé deux passages dans le bon ordre.",
+            "J’ai nommé un port d’Europe."
+          ],
+          "solution": "Je suis un robot fabriqué dans une usine de Shanghai. On m’a mis dans un carton, puis dans un conteneur rouge. Une grue a posé mon conteneur sur un immense navire. Nous avons passé le détroit de Malacca, puis le canal de Suez et Gibraltar. Un mois plus tard, une autre grue m’a posé sur un camion au Havre. Personne n’avait ouvert ma boite avant le magasin !"
+        }
+      ]
+    }
+  ]
+}

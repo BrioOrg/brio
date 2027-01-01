@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "id": "quitter-l-europe-au-xixe-siecle",
+  "title": "Quitter l’Europe au XIXe siècle",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi des millions d’Européens partent",
+            "décrire leur voyage et leur installation",
+            "lire une carte et un graphique de ces migrations"
+          ]
+        },
+        {
+          "id": "texte-entre-1815-1914",
+          "type": "prose",
+          "text": "Entre 1815 et 1914, plus de **50 millions** d’Européens quittent leur continent. Aujourd’hui, l’Europe accueille des migrants. Au XIXe siècle, c’est elle qui les voyait partir. Pourquoi ? Et pour aller où ?"
+        },
+        {
+          "id": "ex-emigrer-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Émigrer, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-partir-vacances",
+              "text": "partir en vacances",
+              "correct": false
+            },
+            {
+              "id": "choix-quitter-son-pays-pour",
+              "text": "quitter son pays pour vivre dans un autre",
+              "correct": true
+            },
+            {
+              "id": "choix-changer-quartier",
+              "text": "changer de quartier",
+              "correct": false
+            }
+          ],
+          "explanation": "On est **émigrant** pour le pays que l’on quitte, et **immigrant** pour le pays où l’on arrive."
+        },
+        {
+          "id": "ex-invention-rend-voyages-plus-rapides",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle invention rend les voyages plus rapides au XIXe siècle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-machine-vapeur",
+              "text": "La machine à vapeur",
+              "correct": true
+            },
+            {
+              "id": "choix-avion",
+              "text": "L’avion",
+              "correct": false
+            },
+            {
+              "id": "choix-voiture-electrique",
+              "text": "La voiture électrique",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle fait avancer les trains, puis les bateaux."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-partir",
+      "title": "Pourquoi partir ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "tableau-raisons-s-additionnent",
+          "type": "table",
+          "headers": ["Ce qui pousse à partir", "Ce qui attire ailleurs"],
+          "rows": [
+            ["La faim et la pauvreté des campagnes", "Des terres à cultiver en Amérique"],
+            [
+              "Trop d’habitants pour trop peu de terres",
+              "Des usines qui embauchent, des salaires plus élevés"
+            ],
+            [
+              "Des persécutions, comme celles des Juifs dans l’Empire russe",
+              "La liberté de religion et d’opinion"
+            ],
+            ["Les échecs des révolutions de 1848", "Des lettres de parents déjà installés"]
+          ],
+          "caption": "Des raisons qui s’additionnent"
+        },
+        {
+          "id": "titre-irlande-fuir-famine",
+          "type": "heading",
+          "level": 2,
+          "text": "L’Irlande : fuir la famine"
+        },
+        {
+          "id": "texte-1845-maladie-detruit",
+          "type": "prose",
+          "text": "En **1845**, une maladie détruit les **pommes de terre**, la nourriture principale des paysans irlandais. La **Grande Famine** dure jusque vers 1852. Environ **un million** de personnes meurent. Plus d’un million d’autres s’en vont. Pourtant, l’ile, gouvernée par Londres, continue d’exporter du blé et du bétail."
+        },
+        {
+          "id": "image-irlande",
+          "type": "image",
+          "asset": "images/quitter-l-europe-au-xixe-siecle/irlande.webp",
+          "alt": "Gravure en noir et blanc. Sur un rivage, une famille fait ses adieux. Un vieil homme lève les mains, une femme agite un mouchoir, une autre cache son visage. Un petit enfant montre du doigt un grand navire à voiles.",
+          "caption": "Des Irlandais au départ d’un navire d’émigrants. Gravure de Henry Doyle, 1868.",
+          "credit": "Henry Edward Doyle. Wikimedia Commons, domaine public",
+          "width": 825,
+          "height": 1100
+        },
+        {
+          "id": "graphique-population-ile-irlande",
+          "type": "chart",
+          "kind": "bar",
+          "title": "La population de l’ile d’Irlande",
+          "xLabel": "Année",
+          "yLabel": "Millions d’habitants",
+          "yMax": 10,
+          "yStep": 2,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions d’habitants",
+              "data": [
+                {
+                  "label": "1841",
+                  "value": 8.2
+                },
+                {
+                  "label": "1851",
+                  "value": 6.6
+                },
+                {
+                  "label": "1881",
+                  "value": 5.2
+                },
+                {
+                  "label": "1911",
+                  "value": 4.4
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions d’habitants. 1841 : 8,2 ; 1851 : 6,6 ; 1881 : 5,2 ; 1911 : 4,4.",
+          "caption": "D’après les recensements. Chiffres arrondis."
+        },
+        {
+          "id": "ex-montre-graphique-sur-irlande",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le graphique sur l’Irlande ?",
+          "competencies": ["c4.his.emigration.lire-flux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-baisse-fortement-apres",
+              "text": "La population baisse fortement après 1841.",
+              "correct": true
+            },
+            {
+              "id": "choix-population-double-70-ans",
+              "text": "La population double en 70 ans.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-ne-change-pas",
+              "text": "La population ne change pas.",
+              "correct": false
+            }
+          ],
+          "explanation": "De 8,2 à 4,4 millions : presque la moitié en moins, à cause des morts et surtout des départs."
+        },
+        {
+          "id": "titre-italie-chercher-travail",
+          "type": "heading",
+          "level": 2,
+          "text": "L’Italie : chercher du travail"
+        },
+        {
+          "id": "texte-entre-1876-1914",
+          "type": "prose",
+          "text": "Entre 1876 et 1914, on compte environ **14 millions** de départs d’Italie. Des paysans du nord, puis surtout du sud, fuient la misère. Ils vont en **France**, en Argentine, au Brésil, aux États-Unis. Beaucoup partent pour quelques années et **reviennent**."
+        },
+        {
+          "id": "ex-cause-directe-famine-irlandaise",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la cause directe de la famine irlandaise ?",
+          "competencies": ["c4.his.emigration.expliquer-causes-depart"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-guerre-contre-france",
+              "text": "Une guerre contre la France",
+              "correct": false
+            },
+            {
+              "id": "choix-tremblement-terre",
+              "text": "Un tremblement de terre",
+              "correct": false
+            },
+            {
+              "id": "choix-maladie-pommes-terre",
+              "text": "Une maladie des pommes de terre",
+              "correct": true
+            }
+          ],
+          "explanation": "Mais la pauvreté des paysans et la politique de Londres ont beaucoup aggravé la catastrophe."
+        },
+        {
+          "id": "ex-quelles-raisons-poussent-italiens-partir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles raisons poussent des Italiens à partir ?",
+          "competencies": ["c4.his.emigration.expliquer-causes-depart"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-froid-polaire",
+              "text": "Le froid polaire",
+              "correct": false
+            },
+            {
+              "id": "choix-manque-terres",
+              "text": "Le manque de terres",
+              "correct": true
+            },
+            {
+              "id": "choix-interdiction-manger-pain",
+              "text": "L’interdiction de manger du pain",
+              "correct": false
+            },
+            {
+              "id": "choix-pauvrete",
+              "text": "La pauvreté",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils cherchent un travail mieux payé. Certains envoient de l’argent à leur famille restée au village."
+        }
+      ]
+    },
+    {
+      "id": "traverser-ocean",
+      "title": "Traverser l’océan",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "carte-emigration",
+          "type": "map",
+          "base": "atlantique",
+          "alt": "Carte de l’Atlantique avec les routes des émigrants. Une route part de Liverpool et passe au sud de l’Irlande vers New York. Une autre part de Naples, passe par le détroit de Gibraltar, puis se partage vers New York et vers Buenos Aires.",
+          "caption": "Deux grands points de départ et leurs destinations (routes simplifiées)",
+          "places": [
+            {
+              "name": "Liverpool",
+              "at": [-3, 53.4],
+              "side": "above"
+            },
+            {
+              "name": "Naples",
+              "at": [14.25, 40.85],
+              "side": "above"
+            },
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "left"
+            },
+            {
+              "name": "Buenos Aires",
+              "at": [-58.4, -34.6],
+              "side": "above"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Depuis Liverpool et l’Irlande",
+              "tone": 1,
+              "path": [
+                [-3.3, 53.5],
+                [-5.3, 53.2],
+                [-6, 51.7],
+                [-9, 50.9],
+                [-35, 47.5],
+                [-52, 44.5],
+                [-68, 41],
+                [-73.6, 40.4]
+              ]
+            },
+            {
+              "name": "Depuis Naples vers les États-Unis",
+              "tone": 2,
+              "path": [
+                [14, 40.5],
+                [11.5, 38.6],
+                [6, 38],
+                [0.5, 37.1],
+                [-2.5, 36.2],
+                [-5.7, 35.95],
+                [-12, 36.5],
+                [-40, 39],
+                [-68, 39.8],
+                [-73.3, 40]
+              ]
+            },
+            {
+              "name": "Depuis Naples vers l’Argentine",
+              "tone": 3,
+              "path": [
+                [-5.7, 35.95],
+                [-12, 35],
+                [-20, 25],
+                [-24, 6],
+                [-32, -9],
+                [-37.5, -22],
+                [-47, -30],
+                [-54, -35.2],
+                [-57.5, -34.9]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-par-passage-bateau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, par quel passage un bateau venant de Naples sort-il de la Méditerranée ?",
+          "competencies": ["c4.his.emigration.lire-flux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-canal-panama",
+              "text": "Le canal de Panama",
+              "correct": false
+            },
+            {
+              "id": "choix-manche",
+              "text": "La Manche",
+              "correct": false
+            },
+            {
+              "id": "choix-detroit-gibraltar",
+              "text": "Le détroit de Gibraltar",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce détroit sépare l’Espagne du Maroc. C’est la seule sortie naturelle vers l’Atlantique."
+        },
+        {
+          "id": "texte-vers-1850-voyage",
+          "type": "prose",
+          "text": "Vers 1850, le voyage à la **voile** dure un mois ou plus. Les maladies tuent beaucoup de passagers : on surnomme ces navires des « bateaux-cercueils ». Après 1870, les **bateaux à vapeur** traversent en une dizaine de jours. Les plus pauvres voyagent en **troisième classe**, au fond du navire."
+        },
+        {
+          "id": "image-emigranti",
+          "type": "image",
+          "asset": "images/quitter-l-europe-au-xixe-siecle/emigranti.webp",
+          "alt": "Peinture d’un quai de port. Une foule attend, avec des paniers et des valises. Des femmes sont assises par terre avec des enfants. Un homme est couché. Une femme enceinte en robe rose se tient debout. Au fond, des mâts et des cheminées de bateaux.",
+          "caption": "*Les émigrants*, d’Angiolo Tommasi, 1896 : des Italiens attendent le départ dans le port de Livourne.",
+          "credit": "Angiolo Tommasi. Galerie nationale d’art moderne, Rome. Photographie : Sailko. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 856
+        },
+        {
+          "id": "image-ellis",
+          "type": "image",
+          "asset": "images/quitter-l-europe-au-xixe-siecle/ellis.webp",
+          "alt": "Photographie en noir et blanc prise d’en haut. Dans une très grande salle, des centaines de personnes en manteau attendent entre des barrières de métal qui forment des couloirs.",
+          "caption": "La grande salle d’Ellis Island, à New York, au début du XXe siècle.",
+          "credit": "Photographie : Underwood & Underwood. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 514
+        },
+        {
+          "id": "texte-new-york-passagers",
+          "type": "prose",
+          "text": "À New York, les passagers de troisième classe arrivent à partir de **1892** à **Ellis Island**. Des médecins les examinent. Des agents leur posent une trentaine de questions. Environ **2 %** sont refusés. Les autres entrent aux États-Unis le jour même, le plus souvent."
+        },
+        {
+          "id": "ex-ellis-island",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’Ellis Island ?",
+          "competencies": ["c4.his.emigration.decrire-voyage-installation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-usine-bateaux-irlande",
+              "text": "Une usine de bateaux en Irlande",
+              "correct": false
+            },
+            {
+              "id": "choix-centre-controle-immigrants-new",
+              "text": "Un centre de contrôle des immigrants à New York",
+              "correct": true
+            },
+            {
+              "id": "choix-prison-italienne",
+              "text": "Une prison italienne",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus de 12 millions de personnes y passent entre 1892 et 1954. C’est aujourd’hui un musée."
+        },
+        {
+          "id": "ex-montre-tableau-tommasi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le tableau de Tommasi ?",
+          "competencies": ["c4.his.emigration.decrire-voyage-installation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-emigranti"
+          },
+          "choices": [
+            {
+              "id": "choix-attente-fatigue-familles-entieres",
+              "text": "L’attente et la fatigue de familles entières",
+              "correct": true
+            },
+            {
+              "id": "choix-fete-village",
+              "text": "Une fête de village",
+              "correct": false
+            },
+            {
+              "id": "choix-arrivee-roi",
+              "text": "L’arrivée d’un roi",
+              "correct": false
+            }
+          ],
+          "explanation": "Le peintre montre des visages graves et des bagages modestes. Partir est une décision difficile."
+        },
+        {
+          "id": "ex-sur-1-000-personnes-arrivent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur 1 000 personnes qui arrivent à Ellis Island, environ 2 % sont refusées. Combien cela fait-il de personnes ?",
+          "competencies": ["c4.his.emigration.decrire-voyage-installation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "personnes",
+          "explanation": "2 % de 1 000, c’est 1 000 × 2 ÷ 100 = 20."
+        }
+      ]
+    },
+    {
+      "id": "nouvelle-vie",
+      "title": "Une nouvelle vie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-celui-quitte-son",
+          "type": "prose",
+          "text": "Celui qui quitte son pays est un **émigrant** ; dans le pays où il arrive, c’est un **immigrant**. Beaucoup s’installent près de gens de leur pays : on voit naitre des « Little Italy » à New York, des quartiers irlandais à Boston. Ils y gardent leur langue, leur cuisine, leurs églises. Ils travaillent dans les **mines**, les **usines**, sur les **chantiers** de chemin de fer, ou comme domestiques."
+        },
+        {
+          "id": "piege-mal-accueillis",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Mal accueillis",
+          "text": "On accuse les nouveaux venus de prendre le travail des autres ou d’être dangereux. En **1893**, à **Aigues-Mortes**, dans le sud de la France, une foule tue au moins huit ouvriers italiens. Aux États-Unis, une loi de **1882** interdit l’entrée des travailleurs chinois."
+        },
+        {
+          "id": "texte-cette-immigration-augmente",
+          "type": "prose",
+          "text": "Cette immigration augmente beaucoup la population de l’Amérique et l’enrichit. Mais l’arrivée des colons a aussi un cout terrible pour les **Amérindiens**, chassés de leurs terres et enfermés dans des réserves."
+        },
+        {
+          "id": "ex-pourquoi-immigrants-italiens-vivent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les immigrants italiens vivent-ils souvent dans le même quartier ?",
+          "competencies": ["c4.his.emigration.decrire-voyage-installation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-loi-empeche-sortir",
+              "text": "La loi les empêche de sortir.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-attendent-prochain-bateau",
+              "text": "Ils attendent le prochain bateau.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-s-entraident-gardent",
+              "text": "Ils s’entraident et gardent leur langue.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un cousin ou un voisin déjà installé aide à trouver un logement et un emploi."
+        },
+        {
+          "id": "ex-s-il-passe-aigues-mortes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que s’est-il passé à Aigues-Mortes en 1893 ?",
+          "competencies": ["c4.his.emigration.decrire-voyage-installation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-italiens-ont-construit-port",
+              "text": "Des Italiens ont construit un port.",
+              "correct": false
+            },
+            {
+              "id": "choix-ouvriers-italiens-ont-ete",
+              "text": "Des ouvriers italiens ont été tués par une foule.",
+              "correct": true
+            },
+            {
+              "id": "choix-famine-commence",
+              "text": "Une famine a commencé.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ces violences sont nourries par la peur de la concurrence et par le rejet des étrangers."
+        },
+        {
+          "id": "ex-pourquoi-dire-amerique-n-etait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dire que l’Amérique n’était pas « vide » ?",
+          "competencies": [
+            "c4.his.emigration.decrire-voyage-installation",
+            "c4.his.emigration.lire-flux"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-y-trouvait-deja",
+              "text": "On y trouvait déjà des usines romaines.",
+              "correct": false
+            },
+            {
+              "id": "choix-amerindiens-y-vivaient-ont",
+              "text": "Les Amérindiens y vivaient et ont perdu leurs terres.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-etait-couverte-villes",
+              "text": "Elle était couverte de villes françaises.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce qui est une chance pour les uns est une catastrophe pour les autres. L’historien raconte les deux."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.emigration.expliquer-causes-depart"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Une personne qui quitte son pays est un {}. Dans le pays où elle arrive, on dit qu’elle est une {}.",
+          "bank": ["colonie", "émigrant", "immigrante", "touriste"],
+          "expected": ["émigrant", "immigrante"],
+          "explanation": "« É- » comme « extérieur » : on sort. « Im- » comme « intérieur » : on entre."
+        },
+        {
+          "id": "ex-ile-irlande-8-2-millions",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "L’ile d’Irlande a 8,2 millions d’habitants en 1841 et 4,4 millions en 1911. Combien de millions en a-t-elle perdu ?",
+          "competencies": ["c4.his.emigration.lire-flux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 3.8,
+          "tolerance": 0,
+          "unit": "millions",
+          "explanation": "8,2 − 4,4 = 3,8 millions."
+        },
+        {
+          "id": "ex-destination-ne-fait-pas-traverser",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle destination ne fait pas traverser l’Atlantique à un Italien ?",
+          "competencies": ["c4.his.emigration.lire-flux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-argentine",
+              "text": "L’Argentine",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": true
+            }
+          ],
+          "explanation": "La France accueille des centaines de milliers d’Italiens, dans les usines, les mines et les champs du Midi."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-histoire-ces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que l’histoire de ces migrants ressemble à des histoires d’aujourd’hui ?",
+          "competencies": ["c4.his.emigration.expliquer-causes-depart"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-part-encore-pour",
+              "text": "On part encore pour fuir la misère, la guerre ou les persécutions.",
+              "correct": true
+            },
+            {
+              "id": "choix-bateaux-voile-sont-toujours",
+              "text": "Les bateaux à voile sont toujours utilisés par tous.",
+              "correct": false
+            },
+            {
+              "id": "choix-ellis-island-fonctionne-encore",
+              "text": "Ellis Island fonctionne encore.",
+              "correct": false
+            }
+          ],
+          "explanation": "Comparer deux époques aide à mieux comprendre chacune, à condition de voir aussi les différences."
+        },
+        {
+          "id": "ex-ecris-lettre-emigrant-italien-sa",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Écris la lettre d’un émigrant italien à sa famille, en six ou sept phrases, après son arrivée à New York.",
+          "competencies": [
+            "c4.his.emigration.expliquer-causes-depart",
+            "c4.his.emigration.decrire-voyage-installation"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Rappelle pourquoi il est parti.",
+            "Raconte le voyage et l’arrivée.",
+            "Décris son travail et son quartier."
+          ],
+          "checklist": [
+            "J’ai donné une raison du départ.",
+            "J’ai parlé d’Ellis Island.",
+            "J’ai dit une joie et une difficulté."
+          ],
+          "solution": "Chère maman, je suis arrivé à New York après douze jours de mer. Tu sais pourquoi je suis parti : notre champ était trop petit pour nous tous. En troisième classe, nous étions serrés et beaucoup étaient malades. À Ellis Island, un médecin a regardé mes yeux, puis on m’a laissé entrer. Je loge chez notre cousin, dans un quartier où tout le monde parle italien. Je travaille sur un chantier, c’est dur et certains nous insultent. Mais je t’enverrai bientôt de l’argent. Ton fils, Pietro."
+        }
+      ]
+    }
+  ]
+}

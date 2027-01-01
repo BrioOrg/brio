@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "id": "l-afrique-de-l-ouest",
+  "title": "L’Afrique de l’Ouest",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer l’Afrique de l’Ouest et ses contrastes",
+            "expliquer comment elle s’intègre à la mondialisation",
+            "expliquer ses atouts et ses fragilités"
+          ]
+        },
+        {
+          "id": "texte-cacao-ton-chocolat",
+          "type": "prose",
+          "text": "Le cacao de ton chocolat vient peut-être de **Côte d’Ivoire**. Des films nigérians sont vus sur tout un continent. L’**Afrique de l’Ouest** compte environ **450 millions** d’habitants, et la moitié ont moins de **19 ans**. Quelle place occupe-t-elle dans le monde ?"
+        },
+        {
+          "id": "ex-afrique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’Afrique est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-continent-54-etats",
+              "text": "un continent de 54 États",
+              "correct": true
+            },
+            {
+              "id": "choix-pays",
+              "text": "un pays",
+              "correct": false
+            },
+            {
+              "id": "choix-ile",
+              "text": "une ile",
+              "correct": false
+            }
+          ],
+          "explanation": "Il n’y a pas « une » Afrique : climats, langues, niveaux de vie y sont très divers."
+        },
+        {
+          "id": "ex-matiere-premiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une matière première ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-objet-fini",
+              "text": "Un objet fini",
+              "correct": false
+            },
+            {
+              "id": "choix-service",
+              "text": "Un service",
+              "correct": false
+            },
+            {
+              "id": "choix-produit-non-transforme",
+              "text": "Un produit non transformé",
+              "correct": true
+            }
+          ],
+          "explanation": "Le cacao, le coton, l’or ou le pétrole brut, par exemple."
+        }
+      ]
+    },
+    {
+      "id": "region-contrastes",
+      "title": "Une région de contrastes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-aof",
+          "type": "map",
+          "base": "afrique-de-l-ouest",
+          "alt": "Carte de l’Afrique de l’Ouest. Au nord, le Sahara ; au milieu, le Sahel ; au sud, la côte humide. Le fleuve Niger traverse la région. Des villes : Dakar, Bamako, Abidjan, Accra, Lomé, Lagos, Niamey, Ouagadougou, Kano.",
+          "caption": "Trois grands milieux, du désert à la côte",
+          "places": [
+            {
+              "name": "Dakar",
+              "at": [-17.4, 14.7],
+              "side": "right"
+            },
+            {
+              "name": "Bamako",
+              "at": [-8, 12.6],
+              "side": "left"
+            },
+            {
+              "name": "Abidjan",
+              "at": [-4, 5.3],
+              "side": "left"
+            },
+            {
+              "name": "Accra",
+              "at": [-0.2, 5.6],
+              "side": "below"
+            },
+            {
+              "name": "Lomé",
+              "at": [1.2, 6.1],
+              "side": "above"
+            },
+            {
+              "name": "Lagos",
+              "at": [3.4, 6.5],
+              "side": "below"
+            },
+            {
+              "name": "Niamey",
+              "at": [2.1, 13.5],
+              "side": "right"
+            },
+            {
+              "name": "Ouagadougou",
+              "at": [-1.5, 12.4],
+              "side": "below"
+            },
+            {
+              "name": "Kano",
+              "at": [8.5, 12],
+              "side": "below"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Sahara, désert",
+              "tone": 1,
+              "ring": [
+                [-16, 19],
+                [15.5, 19],
+                [15.5, 26.5],
+                [-13.5, 26.5],
+                [-16, 23]
+              ]
+            },
+            {
+              "name": "Sahel, semi-aride",
+              "tone": 2,
+              "ring": [
+                [-16.3, 17],
+                [14.5, 17],
+                [13.5, 12.8],
+                [-16, 13.2]
+              ]
+            },
+            {
+              "name": "Littoral humide",
+              "tone": 3,
+              "ring": [
+                [-14.5, 11],
+                [-8, 8.5],
+                [8.5, 8],
+                [8.3, 4.8],
+                [5.5, 4.6],
+                [4, 6.5],
+                [1.3, 6.2],
+                [-2, 5],
+                [-7.5, 4.6],
+                [-13, 8.6]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-milieu-se-trouve-entre-sahara",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel milieu se trouve entre le Sahara et la côte humide ?",
+          "competencies": ["c4.gph.afrique.situer-afrique-ouest"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sahel",
+              "text": "Le Sahel",
+              "correct": true
+            },
+            {
+              "id": "choix-toundra",
+              "text": "La toundra",
+              "correct": false
+            },
+            {
+              "id": "choix-mediterranee",
+              "text": "La Méditerranée",
+              "correct": false
+            }
+          ],
+          "explanation": "« Sahel » vient d’un mot arabe qui veut dire « rivage » : celui du désert."
+        },
+        {
+          "id": "texte-nord-sud-on",
+          "type": "prose",
+          "text": "Du nord au sud, on passe du **Sahara** au **Sahel**, une bande semi-aride (il y pleut peu), puis à des savanes et enfin à une **côte** chaude et humide. Les pays de la côte ont des ports. Trois grands pays, le **Mali**, le **Burkina Faso** et le **Niger**, sont **enclavés** : ils n’ont pas d’accès à la mer."
+        },
+        {
+          "id": "tableau-pays-tres-differents",
+          "type": "table",
+          "headers": ["Pays", "Habitants (millions)", "Part des urbains", "Richesse par habitant"],
+          "rows": [
+            ["**Nigeria**", "228", "64 %", "8 000 dollars"],
+            ["**Ghana**", "34", "59 %", "7 100 dollars"],
+            ["**Côte d’Ivoire**", "31", "55 %", "6 700 dollars"],
+            ["**Sénégal**", "18", "56 %", "4 500 dollars"],
+            ["**Niger**", "26", "18 %", "1 800 dollars"]
+          ],
+          "caption": "Des pays très différents"
+        },
+        {
+          "id": "ex-apres-tableau-pays-plus-peuple",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le tableau, quel pays est le plus peuplé ?",
+          "competencies": ["c4.gph.afrique.situer-afrique-ouest"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-niger",
+              "text": "Le Niger",
+              "correct": false
+            },
+            {
+              "id": "choix-nigeria",
+              "text": "Le Nigeria",
+              "correct": true
+            },
+            {
+              "id": "choix-senegal",
+              "text": "Le Sénégal",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est le pays le plus peuplé d’Afrique. Ne confonds pas Nigeria et Niger : ce sont deux voisins très différents."
+        },
+        {
+          "id": "note-lire-tableau",
+          "type": "callout",
+          "variant": "note",
+          "title": "Lire le tableau",
+          "text": "Habitants en 2023, part des urbains en 2025, richesse en 2024. La **richesse par habitant** est une moyenne, corrigée des différences de prix entre pays. En France, elle est d’environ 55 000 dollars. Sources : ONU, Banque mondiale."
+        },
+        {
+          "id": "ex-veut-dire-enclave",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « enclavé » ?",
+          "competencies": ["c4.gph.afrique.situer-afrique-ouest"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-entoure-montagnes",
+              "text": "Entouré de montagnes",
+              "correct": false
+            },
+            {
+              "id": "choix-tres-peuple",
+              "text": "Très peuplé",
+              "correct": false
+            },
+            {
+              "id": "choix-sans-acces-mer",
+              "text": "Sans accès à la mer",
+              "correct": true
+            }
+          ],
+          "explanation": "Les marchandises du Mali ou du Burkina Faso passent par les ports d’Abidjan, de Dakar, de Tema ou de Lomé."
+        }
+      ]
+    },
+    {
+      "id": "region-reliee-monde",
+      "title": "Une région reliée au monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "liste-cacao-cote-ivoire",
+          "type": "list",
+          "items": [
+            "**Le cacao** : la Côte d’Ivoire en est le premier producteur mondial, le **Ghana** l’un des suivants. Mais le chocolat est surtout fabriqué et vendu en Europe.",
+            "**Le pétrole et le gaz** du Nigeria, l’**or** du Ghana et du Mali, l’**uranium** du Niger.",
+            "**La culture** : **Nollywood**, le cinéma du Nigeria, produit plus de mille films par an. L’**afrobeats** remplit des stades à Londres et à Paris.",
+            "**Les migrants et l’argent** : les émigrés envoient chaque année des milliards d’euros à leur famille."
+          ]
+        },
+        {
+          "id": "image-abidjan",
+          "type": "image",
+          "asset": "images/l-afrique-de-l-ouest/abidjan.webp",
+          "alt": "Photographie d’un quai de port, prise d’en haut. Des camions attendent, des hommes discutent ou travaillent. Des chariots élévateurs circulent entre des tas de sacs couverts de bâches et de gros rouleaux de métal. Un entrepôt est au fond.",
+          "caption": "Le port d’Abidjan, en Côte d’Ivoire, en 2009. Il sert aussi au Burkina Faso et au Mali.",
+          "credit": "Photographie : RomainSeaf. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 962
+        },
+        {
+          "id": "def-economie-rente",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Économie de rente",
+          "text": "Une **économie de rente** dépend de la vente d’une ou deux matières premières. Quand leur prix baisse sur le marché mondial, tout le pays souffre."
+        },
+        {
+          "id": "texte-abidjan-lagos-route",
+          "type": "prose",
+          "text": "D’**Abidjan** à **Lagos**, une route longe la côte et relie cinq pays. Environ **1 000 km** de villes, de marchés et de ports : c’est l’un des grands **corridors** du continent, un axe où circulent beaucoup de personnes et de marchandises. Une **autoroute** est en projet. Les **investisseurs** viennent d’Europe, mais aussi de **Chine**, d’Inde, de Turquie ou du Liban."
+        },
+        {
+          "id": "ex-pourquoi-cote-ivoire-gagne-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Côte d’Ivoire gagne-t-elle peu sur une tablette de chocolat ?",
+          "competencies": ["c4.gph.afrique.expliquer-integration-mondialisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-ne-produit-pas",
+              "text": "Elle ne produit pas de cacao.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-vend-surtout-feves",
+              "text": "Elle vend surtout des fèves, et l’usine est ailleurs.",
+              "correct": true
+            },
+            {
+              "id": "choix-chocolat-gratuit-europe",
+              "text": "Le chocolat est gratuit en Europe.",
+              "correct": false
+            }
+          ],
+          "explanation": "La transformation et la marque rapportent le plus. Le pays construit des usines pour transformer davantage sur place."
+        },
+        {
+          "id": "ex-exemple-montre-influence-culturelle-nigeria",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel exemple montre l’influence culturelle du Nigeria ?",
+          "competencies": ["c4.gph.afrique.expliquer-integration-mondialisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-films-nollywood",
+              "text": "Les films de Nollywood",
+              "correct": true
+            },
+            {
+              "id": "choix-barils-petrole",
+              "text": "Les barils de pétrole",
+              "correct": false
+            },
+            {
+              "id": "choix-desert-sahara",
+              "text": "Le désert du Sahara",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est une forme de soft power : la région exporte aussi des images et des sons."
+        },
+        {
+          "id": "ex-se-passe-t-il-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il si le prix mondial du pétrole chute ?",
+          "competencies": ["c4.gph.afrique.expliquer-integration-mondialisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-nigeria-devient-plus-riche",
+              "text": "Le Nigeria devient plus riche.",
+              "correct": false
+            },
+            {
+              "id": "choix-etat-nigerian-moins-argent",
+              "text": "L’État nigérian a moins d’argent pour les écoles et les routes.",
+              "correct": true
+            },
+            {
+              "id": "choix-rien-ne-change-nigeria",
+              "text": "Rien ne change au Nigeria.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est la fragilité d’une économie de rente."
+        }
+      ]
+    },
+    {
+      "id": "lagos-geante-sud",
+      "title": "Lagos, géante du sud",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-lagos",
+          "type": "image",
+          "asset": "images/l-afrique-de-l-ouest/lagos.webp",
+          "alt": "Photographie d’une route à plusieurs voies, presque vide, bordée d’immeubles de bureaux modernes et de tours plus anciennes en béton. Le ciel est clair.",
+          "caption": "Le centre d’affaires de Lagos, au Nigeria, en 2015.",
+          "credit": "Photographie : Clara Sanchiz. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 677
+        },
+        {
+          "id": "image-makoko",
+          "type": "image",
+          "asset": "images/l-afrique-de-l-ouest/makoko.webp",
+          "alt": "Photographie aérienne. Un très long pont chargé de voitures traverse une lagune. À droite, au bord de l’eau, des centaines de petites maisons aux toits de tôle sont serrées les unes contre les autres.",
+          "caption": "Le quartier de Makoko et le pont Third Mainland, à Lagos, en 2018.",
+          "credit": "Photographie : S.aderogba. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 859
+        },
+        {
+          "id": "texte-lagos-plus-grande",
+          "type": "prose",
+          "text": "**Lagos** est la plus grande ville de la région : sans doute plus de **15 millions** d’habitants, mais les estimations varient beaucoup. Banques, studios, entreprises d’Internet : elle est le cœur économique du Nigeria. Près de là, le port en eau profonde de **Lekki** a ouvert en **2023**."
+        },
+        {
+          "id": "texte-mais-beaucoup-habitants",
+          "type": "prose",
+          "text": "Mais beaucoup d’habitants vivent dans des quartiers comme **Makoko**, en partie bâti sur l’eau. Ils travaillent souvent dans l’**économie informelle**, des activités non déclarées et sans contrat : vente de rue, transport, réparation. Embouteillages, coupures d’électricité et inondations compliquent la vie."
+        },
+        {
+          "id": "ex-montrent-ensemble-ces-deux-photographies",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montrent ensemble ces deux photographies de Lagos ?",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-makoko"
+          },
+          "choices": [
+            {
+              "id": "choix-lagos-petite-ville-campagne",
+              "text": "Lagos est une petite ville de campagne.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-habitants-vivent-meme",
+              "text": "Tous les habitants vivent de la même façon.",
+              "correct": false
+            },
+            {
+              "id": "choix-richesse-pauvrete-se-cotoient",
+              "text": "La richesse et la pauvreté se côtoient dans la même ville.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le contraste entre le centre d’affaires et Makoko est un exemple de ségrégation : riches et pauvres vivent dans des quartiers séparés."
+        },
+        {
+          "id": "ex-economie-informelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que l’économie informelle ?",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-activites-non-declarees-sans",
+              "text": "Des activités non déclarées, sans contrat de travail",
+              "correct": true
+            },
+            {
+              "id": "choix-industrie-automobile",
+              "text": "L’industrie automobile",
+              "correct": false
+            },
+            {
+              "id": "choix-travail-ministres",
+              "text": "Le travail des ministres",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans la région, la majorité des travailleurs en vit. Elle fait vivre des familles, mais sans protection."
+        }
+      ]
+    },
+    {
+      "id": "atouts-fragilites",
+      "title": "Des atouts et des fragilités",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "tableau-deux-colonnes-lire",
+          "type": "table",
+          "headers": ["Des atouts", "Des fragilités"],
+          "rows": [
+            [
+              "Une population **jeune** et de plus en plus instruite",
+              "Des millions d’emplois à créer chaque année"
+            ],
+            [
+              "Des **ressources** : soleil, terres, minerais",
+              "Le **changement climatique** : sècheresses au Sahel, côtes qui reculent"
+            ],
+            [
+              "Des villes et des entreprises **dynamiques**",
+              "De fortes **inégalités**, des écoles et des hôpitaux insuffisants"
+            ],
+            [
+              "Des **organisations régionales**, comme la **CEDEAO**",
+              "Des groupes armés au Sahel et des coups d’État"
+            ]
+          ],
+          "caption": "Deux colonnes à lire ensemble"
+        },
+        {
+          "id": "texte-cedeao-communaute-economique",
+          "type": "prose",
+          "text": "La **CEDEAO** (Communauté économique des États de l’Afrique de l’Ouest), créée en **1975**, permet aux habitants de circuler et de commercer entre pays membres. Après des coups d’État militaires, le **Mali**, le **Burkina Faso** et le **Niger** l’ont quittée en janvier **2025**. Ils ont formé leur propre alliance. La CEDEAO compte désormais **12** membres."
+        },
+        {
+          "id": "piege-ni-misere-partout-ni",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ni misère partout, ni miracle",
+          "text": "Des images de guerre ou de faim ne résument pas une région de 450 millions de personnes. Et une forte croissance ne profite pas à tous. Le géographe regarde **plusieurs** lieux et **plusieurs** chiffres."
+        },
+        {
+          "id": "ex-quels-pays-ont-quitte-cedeao",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels pays ont quitté la CEDEAO en 2025 ?",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-ghana",
+              "text": "Le Ghana",
+              "correct": false
+            },
+            {
+              "id": "choix-niger",
+              "text": "Le Niger",
+              "correct": true
+            },
+            {
+              "id": "choix-nigeria",
+              "text": "Le Nigeria",
+              "correct": false
+            },
+            {
+              "id": "choix-mali",
+              "text": "Le Mali",
+              "correct": true
+            }
+          ],
+          "explanation": "Le Burkina Faso l’a quittée le même jour."
+        },
+        {
+          "id": "ex-population-tres-jeune-elle-chance",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une population très jeune est-elle une chance ou une difficulté ?",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seulement-chance",
+              "text": "Seulement une chance",
+              "correct": false
+            },
+            {
+              "id": "choix-deux-tout-depend-ecoles",
+              "text": "Les deux : tout dépend des écoles et des emplois.",
+              "correct": true
+            },
+            {
+              "id": "choix-seulement-difficulte",
+              "text": "Seulement une difficulté",
+              "correct": false
+            }
+          ],
+          "explanation": "Des jeunes bien formés créent des richesses. Sans école ni emploi, leurs talents sont perdus pour le pays."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.afrique.situer-afrique-ouest"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Un pays sans accès à la mer est {}. La bande semi-aride au sud du Sahara est le {}.",
+          "bank": ["enclavé", "insulaire", "Maghreb", "Sahel"],
+          "expected": ["enclavé", "Sahel"],
+          "explanation": "Le Mali, le Burkina Faso et le Niger sont enclavés. Le Maghreb est au nord du Sahara."
+        },
+        {
+          "id": "ex-regarde-carte-ville-n-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Quelle ville n’a pas de port de mer ?",
+          "competencies": ["c4.gph.afrique.situer-afrique-ouest"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dakar",
+              "text": "Dakar",
+              "correct": false
+            },
+            {
+              "id": "choix-lagos",
+              "text": "Lagos",
+              "correct": false
+            },
+            {
+              "id": "choix-bamako",
+              "text": "Bamako",
+              "correct": true
+            }
+          ],
+          "explanation": "Bamako, capitale du Mali, est sur le fleuve Niger, à plus de 700 km de l’océan."
+        },
+        {
+          "id": "ex-secheresse-frappe-cote-ivoire-pourquoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une sècheresse frappe la Côte d’Ivoire. Pourquoi le chocolat peut-il devenir plus cher en France ?",
+          "competencies": ["c4.gph.afrique.expliquer-integration-mondialisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-moins-cacao",
+              "text": "Il y a moins de cacao, donc son prix mondial monte.",
+              "correct": true
+            },
+            {
+              "id": "choix-chocolat-fond-cote-ivoire",
+              "text": "Le chocolat fond en Côte d’Ivoire.",
+              "correct": false
+            },
+            {
+              "id": "choix-france-interdit-chocolat",
+              "text": "La France interdit le chocolat.",
+              "correct": false
+            }
+          ],
+          "explanation": "En 2024, de mauvaises récoltes ont fait bondir le prix du cacao. Un évènement local a un effet mondial."
+        },
+        {
+          "id": "ex-cedeao-avait-15-membres-trois",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La CEDEAO avait 15 membres. Trois pays l’ont quittée en 2025. Combien en reste-t-il ?",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "membres",
+          "explanation": "15 − 3 = 12."
+        },
+        {
+          "id": "ex-presente-afrique-ouest-ami-n",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente l’Afrique de l’Ouest à un ami qui n’en a qu’une image négative, en six phrases.",
+          "competencies": ["c4.gph.afrique.expliquer-atouts-fragilites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Situe la région.",
+            "Donne deux atouts avec un exemple.",
+            "Donne une difficulté, sans exagérer."
+          ],
+          "checklist": [
+            "J’ai donné un chiffre.",
+            "J’ai nommé des pays ou des villes.",
+            "J’ai évité les généralités."
+          ],
+          "solution": "L’Afrique de l’Ouest s’étend du Sahara au golfe de Guinée et compte environ 450 millions d’habitants. Sa population est très jeune : la moitié a moins de 19 ans. À Lagos, au Nigeria, des studios tournent des centaines de films et de jeunes entreprises créent des applications. La Côte d’Ivoire est le premier producteur mondial de cacao. Il y a aussi de vraies difficultés : au Sahel, des groupes armés font fuir des habitants. Mais ces problèmes ne résument pas toute la région."
+        }
+      ]
+    }
+  ]
+}

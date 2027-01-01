@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "id": "la-premiere-republique",
+  "title": "De la chute du roi à la République",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 31,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter la chute de la monarchie",
+            "expliquer la guerre et la Terreur",
+            "citer ce que la Révolution change, et ses limites"
+          ]
+        },
+        {
+          "id": "texte-1789-beaucoup-francais",
+          "type": "prose",
+          "text": "En 1789, beaucoup de Français veulent une monarchie limitée. Trois ans plus tard, ils ont une **république**, et le roi est en prison. Comment en est-on arrivé là ? Et à quel prix ?"
+        },
+        {
+          "id": "ex-dit-declaration-droits-1789",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que dit la Déclaration des droits de 1789 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-dessus-lois",
+              "text": "Le roi est au-dessus des lois.",
+              "correct": false
+            },
+            {
+              "id": "choix-esclavage-supprime",
+              "text": "L’esclavage est supprimé.",
+              "correct": false
+            },
+            {
+              "id": "choix-souverainete-dans-nation",
+              "text": "La souveraineté est dans la Nation.",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce texte sert de base à tous les débats qui suivent."
+        },
+        {
+          "id": "ex-dans-republique-chef-etat-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une république, le chef de l’État est-il un roi ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non",
+              "text": "Non",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-toujours",
+              "text": "Oui, toujours",
+              "correct": false
+            }
+          ],
+          "explanation": "« République » vient du latin *res publica*, « la chose de tous »."
+        }
+      ]
+    },
+    {
+      "id": "fin-monarchie",
+      "title": "La fin de la monarchie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "frise-republique",
+          "type": "timeline",
+          "title": "De la monarchie limitée au coup d’État",
+          "from": 1789,
+          "to": 1804,
+          "step": 3,
+          "periods": [
+            {
+              "name": "Monarchie limitée",
+              "from": 1789,
+              "to": 1792,
+              "tone": 1
+            },
+            {
+              "name": "Première République",
+              "from": 1792,
+              "to": 1804,
+              "tone": 2
+            }
+          ],
+          "events": [
+            {
+              "name": "Fuite du roi",
+              "year": 1791
+            },
+            {
+              "name": "République",
+              "year": 1792
+            },
+            {
+              "name": "Mort du roi",
+              "year": 1793
+            },
+            {
+              "name": "Chute de Robespierre",
+              "year": 1794
+            },
+            {
+              "name": "Coup d’État de Bonaparte",
+              "year": 1799
+            }
+          ]
+        },
+        {
+          "id": "etapes-trois-annees-decisives",
+          "type": "steps",
+          "title": "Trois années décisives",
+          "steps": [
+            {
+              "text": "**Juin 1791.** Louis XVI s’enfuit avec sa famille. On le reconnait à **Varennes**, et il est ramené à Paris. Beaucoup de Français ne lui font plus confiance."
+            },
+            {
+              "text": "**Avril 1792.** La France déclare la **guerre** à l’Autriche. La Prusse rejoint l’Autriche. Les armées ennemies avancent."
+            },
+            {
+              "text": "**10 aout 1792.** À Paris, le peuple attaque le palais des **Tuileries**. Le roi est emprisonné."
+            },
+            {
+              "text": "**21 et 22 septembre 1792.** Une nouvelle assemblée, la **Convention**, abolit la royauté et proclame la **République**."
+            },
+            {
+              "text": "**21 janvier 1793.** Jugé pour trahison, Louis XVI est **guillotiné**."
+            }
+          ]
+        },
+        {
+          "id": "texte-20-septembre-1792",
+          "type": "prose",
+          "text": "Le 20 septembre 1792, l’armée française arrête les Prussiens à **Valmy**. Les soldats crient « Vive la Nation ! ». Pour les révolutionnaires, c’est la preuve qu’un peuple libre peut vaincre des rois."
+        },
+        {
+          "id": "ex-pourquoi-fuite-1791-change-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la fuite de 1791 change-t-elle l’opinion ?",
+          "competencies": ["c4.his.republique1.raconter-chute-roi"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-perd-memoire",
+              "text": "Le roi perd la mémoire.",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-semble-trahir-revolution",
+              "text": "Le roi semble trahir la Révolution.",
+              "correct": true
+            },
+            {
+              "id": "choix-roi-abolit-impots",
+              "text": "Le roi abolit les impôts.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il avait laissé un texte critiquant la Révolution. Beaucoup pensent qu’il allait rejoindre des armées étrangères."
+        },
+        {
+          "id": "ex-jour-peuple-paris-fait-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel jour le peuple de Paris fait-il tomber la monarchie ?",
+          "competencies": ["c4.his.republique1.raconter-chute-roi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-14-juillet-1789",
+              "text": "Le 14 juillet 1789",
+              "correct": false
+            },
+            {
+              "id": "choix-21-janvier-1793",
+              "text": "Le 21 janvier 1793",
+              "correct": false
+            },
+            {
+              "id": "choix-10-aout-1792",
+              "text": "Le 10 aout 1792",
+              "correct": true
+            }
+          ],
+          "explanation": "Le 14 juillet 1789, le roi garde son trône. Le 21 janvier 1793, il est exécuté."
+        },
+        {
+          "id": "ex-comment-s-appelle-assemblee-proclame",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment s’appelle l’assemblée qui proclame la République ?",
+          "competencies": ["c4.his.republique1.raconter-chute-roi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "Convention",
+            "la Convention",
+            "Convention nationale",
+            "la Convention nationale"
+          ],
+          "caseSensitive": false,
+          "explanation": "Elle est élue en septembre 1792 par des hommes de toutes les conditions, mais beaucoup n’osent pas ou ne veulent pas voter."
+        }
+      ]
+    },
+    {
+      "id": "republique-danger-terreur",
+      "title": "La République en danger et la Terreur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-sansculotte",
+          "type": "image",
+          "asset": "images/la-premiere-republique/sansculotte.webp",
+          "alt": "Peinture d’un homme debout, en plein air, qui porte un grand drapeau tricolore. Il a un chapeau sombre, une veste brune, un pantalon large, une pipe à la bouche et des sabots remplis de paille.",
+          "caption": "Le chanteur Simon Chenard en costume de sans-culotte, peint par Louis-Léopold Boilly en 1792.",
+          "credit": "Louis-Léopold Boilly. Musée Carnavalet, Paris. Wikimedia Commons, domaine public",
+          "width": 800,
+          "height": 1100
+        },
+        {
+          "id": "def-sans-culotte",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Sans-culotte",
+          "text": "Les **sans-culottes** sont des artisans, des boutiquiers et des ouvriers très engagés dans la Révolution. Ils portent un **pantalon**, et non la culotte courte des nobles et des riches."
+        },
+        {
+          "id": "texte-1793-republique-attaquee",
+          "type": "prose",
+          "text": "En 1793, la République est attaquée de partout. Presque toute l’Europe lui fait la guerre. En **Vendée**, des paysans se soulèvent contre la levée de 300 000 soldats et pour défendre leurs prêtres. Le pain manque."
+        },
+        {
+          "id": "def-terreur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La Terreur",
+          "text": "La **Terreur** (1793-1794) est une période où le gouvernement suspend des libertés et punit durement ceux qu’il soupçonne d’être des ennemis de la Révolution. Un petit groupe de députés gouverne : le **Comité de salut public**. **Robespierre** est le plus connu."
+        },
+        {
+          "id": "tableau-terreur-ses-effets",
+          "type": "table",
+          "headers": ["Ce que fait le gouvernement", "Ce que cela produit"],
+          "rows": [
+            [
+              "Il appelle tous les hommes jeunes et célibataires à l’armée",
+              "Les armées ennemies reculent en 1794"
+            ],
+            ["Il fixe un prix maximum pour le pain", "Le peuple des villes est un peu soulagé"],
+            [
+              "Il fait arrêter les « suspects »",
+              "Des centaines de milliers de personnes sont emprisonnées"
+            ],
+            [
+              "Il crée des tribunaux qui jugent très vite",
+              "Environ **17 000** condamnations à mort, et beaucoup d’autres morts sans jugement ou en prison"
+            ],
+            [
+              "Il envoie l’armée en Vendée",
+              "La guerre y fait sans doute plus de 150 000 morts, dont beaucoup de civils massacrés"
+            ]
+          ],
+          "caption": "La Terreur et ses effets"
+        },
+        {
+          "id": "texte-juillet-1794-deputes",
+          "type": "prose",
+          "text": "En juillet 1794, des députés qui ont peur à leur tour font arrêter **Robespierre**. Il est guillotiné. La Terreur s’arrête peu à peu. Un nouveau régime commence en 1795 : le **Directoire**."
+        },
+        {
+          "id": "piege-historiens-debattent-encore",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Les historiens débattent encore",
+          "text": "Pour les uns, la Terreur s’explique surtout par la guerre et la peur. Pour d’autres, par les idées et la violence des dirigeants eux-mêmes. Expliquer n’est pas excuser."
+        },
+        {
+          "id": "ex-quoi-reconnait-on-sans-culotte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi reconnait-on un sans-culotte sur ce tableau ?",
+          "competencies": ["c4.his.republique1.expliquer-terreur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-sansculotte"
+          },
+          "choices": [
+            {
+              "id": "choix-son-pantalon-ses-sabots",
+              "text": "À son pantalon et à ses sabots",
+              "correct": true
+            },
+            {
+              "id": "choix-sa-couronne",
+              "text": "À sa couronne",
+              "correct": false
+            },
+            {
+              "id": "choix-sa-perruque-poudree",
+              "text": "À sa perruque poudrée",
+              "correct": false
+            }
+          ],
+          "explanation": "Son habit imite celui des travailleurs. Le drapeau tricolore montre son engagement."
+        },
+        {
+          "id": "ex-quels-dangers-menacent-republique-1793",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels dangers menacent la République en 1793 ?",
+          "competencies": ["c4.his.republique1.expliquer-terreur"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-attaque-etats-unis",
+              "text": "Une attaque des États-Unis",
+              "correct": false
+            },
+            {
+              "id": "choix-revolte-vendee",
+              "text": "La révolte de la Vendée",
+              "correct": true
+            },
+            {
+              "id": "choix-retour-louis-xiv",
+              "text": "Le retour de Louis XIV",
+              "correct": false
+            },
+            {
+              "id": "choix-guerre-contre-rois-europe",
+              "text": "La guerre contre des rois d’Europe",
+              "correct": true
+            }
+          ],
+          "explanation": "À la guerre extérieure s’ajoute une guerre civile : des Français contre des Français."
+        },
+        {
+          "id": "ex-pourquoi-peut-on-dire-terreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi peut-on dire que la Terreur contredit la Déclaration de 1789 ?",
+          "competencies": [
+            "c4.his.republique1.expliquer-terreur",
+            "c4.his.republique1.citer-apports"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-retablit-royaute",
+              "text": "Elle rétablit la royauté.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-supprime-libertes-garanties",
+              "text": "Elle supprime des libertés et des garanties de justice.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-rend-privileges-nobles",
+              "text": "Elle rend les privilèges aux nobles.",
+              "correct": false
+            }
+          ],
+          "explanation": "La Déclaration interdit d’arrêter quelqu’un sans règle. La « loi des suspects » permet d’arrêter sur un simple soupçon."
+        }
+      ]
+    },
+    {
+      "id": "revolution-change",
+      "title": "Ce que la Révolution change",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "liste-citoyen-pas-sujet",
+          "type": "list",
+          "items": [
+            "**Un citoyen, pas un sujet.** Les Français n’obéissent plus à un roi, mais à la loi. *La Marseillaise*, écrite en 1792, devient le chant national en 1795.",
+            "**L’état civil.** Avant, c’était le curé. Depuis 1792, la mairie enregistre les naissances, les mariages et les décès. Le **divorce** est permis.",
+            "**Les mêmes mesures partout.** Le **mètre** et le **kilogramme** commencent à remplacer des centaines de mesures locales.",
+            "**Les départements.** Créés en 1790, ils ont tous les mêmes règles.",
+            "**L’abolition de l’esclavage**, le 4 février **1794**. Elle est obtenue par la révolte de Saint-Domingue, puis annulée en 1802."
+          ]
+        },
+        {
+          "id": "texte-gouges",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Olympe de Gouges",
+          "work": "Déclaration des droits de la femme et de la citoyenne",
+          "date": "1791",
+          "edition": "Wikisource. Extraits",
+          "passages": [
+            {
+              "text": "Article premier. La Femme naît libre et demeure égale à l’homme en droits."
+            },
+            {
+              "text": "la femme a le droit de monter sur l’échafaud ; elle doit avoir également celui de monter à la Tribune"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "échafaud",
+              "definition": "l’estrade où l’on exécute les condamnés"
+            },
+            {
+              "term": "Tribune",
+              "definition": "l’endroit d’où l’on parle devant une assemblée"
+            }
+          ]
+        },
+        {
+          "id": "texte-olympe-gouges-reprend",
+          "type": "prose",
+          "text": "**Olympe de Gouges** reprend la Déclaration de 1789 et y fait entrer les femmes. Opposée à Robespierre, elle est guillotinée en novembre **1793**. La même année, la Convention interdit les **clubs de femmes**. La République reste une affaire d’hommes."
+        },
+        {
+          "id": "ex-demande-olympe-gouges",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que demande Olympe de Gouges ?",
+          "competencies": ["c4.his.republique1.citer-apports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-gouges"
+          },
+          "choices": [
+            {
+              "id": "choix-memes-droits-pour-femmes",
+              "text": "Les mêmes droits pour les femmes que pour les hommes",
+              "correct": true
+            },
+            {
+              "id": "choix-retour-roi",
+              "text": "Le retour du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-fin-guerre",
+              "text": "La fin de la guerre",
+              "correct": false
+            }
+          ],
+          "explanation": "Si une femme peut être condamnée pour ses idées, elle doit aussi pouvoir les exprimer en public."
+        },
+        {
+          "id": "ex-lesquelles-ces-creations-revolution-existent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lesquelles de ces créations de la Révolution existent encore aujourd’hui ?",
+          "competencies": ["c4.his.republique1.citer-apports"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-guillotine",
+              "text": "La guillotine",
+              "correct": false
+            },
+            {
+              "id": "choix-departements",
+              "text": "Les départements",
+              "correct": true
+            },
+            {
+              "id": "choix-comite-salut-public",
+              "text": "Le Comité de salut public",
+              "correct": false
+            },
+            {
+              "id": "choix-metre",
+              "text": "Le mètre",
+              "correct": true
+            }
+          ],
+          "explanation": "Une grande partie de ce que la Révolution a créé fait partie de notre vie quotidienne."
+        },
+        {
+          "id": "ex-avant-1792-enregistre-naissances",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Avant 1792, qui enregistre les naissances ?",
+          "competencies": ["c4.his.republique1.citer-apports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-maire",
+              "text": "Le maire",
+              "correct": false
+            },
+            {
+              "id": "choix-cure-paroisse",
+              "text": "Le curé de la paroisse",
+              "correct": true
+            },
+            {
+              "id": "choix-medecin",
+              "text": "Le médecin",
+              "correct": false
+            }
+          ],
+          "explanation": "Désormais, tous les Français sont inscrits à la mairie, quelle que soit leur religion."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.republique1.raconter-chute-roi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La République est proclamée en {}. Le roi est exécuté en {}.",
+          "bank": ["1789", "1792", "1793", "1799"],
+          "expected": ["1792", "1793"],
+          "explanation": "Entre les deux, la Convention a jugé Louis XVI."
+        },
+        {
+          "id": "ex-dans-ordre-ces-evenements-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre ces évènements se passent-ils ?",
+          "competencies": ["c4.his.republique1.raconter-chute-roi"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-mort-roi-fuite-varennes",
+              "text": "Mort du roi, fuite à Varennes, prise des Tuileries",
+              "correct": false
+            },
+            {
+              "id": "choix-prise-tuileries-mort-roi",
+              "text": "Prise des Tuileries, mort du roi, fuite à Varennes",
+              "correct": false
+            },
+            {
+              "id": "choix-fuite-varennes-prise-tuileries",
+              "text": "Fuite à Varennes, prise des Tuileries, mort du roi",
+              "correct": true
+            }
+          ],
+          "explanation": "Juin 1791, aout 1792, janvier 1793."
+        },
+        {
+          "id": "ex-terreur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que la Terreur ?",
+          "competencies": ["c4.his.republique1.expliquer-terreur"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-maladie",
+              "text": "Une maladie",
+              "correct": false
+            },
+            {
+              "id": "choix-periode-repression-decidee-par",
+              "text": "Une période de répression décidée par le gouvernement",
+              "correct": true
+            },
+            {
+              "id": "choix-attaque-prussiens-paris",
+              "text": "Une attaque des Prussiens à Paris",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle dure surtout de l’automne 1793 à l’été 1794."
+        },
+        {
+          "id": "ex-eleve-ecrit-revolution-donne-memes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un élève écrit : « La Révolution a donné les mêmes droits à tous. » Que lui réponds-tu ?",
+          "competencies": ["c4.his.republique1.citer-apports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-exact-sans-exception",
+              "text": "C’est exact, sans exception.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-n-rien-change",
+              "text": "Elle n’a rien changé du tout.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-donne-droits-nouveaux",
+              "text": "Elle a donné des droits nouveaux, mais les femmes ne votent pas.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut dire à la fois l’avancée et sa limite."
+        },
+        {
+          "id": "ex-presente-cinq-phrases-avancee-limite",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Présente en cinq phrases une avancée et une limite de la Révolution, entre 1792 et 1799.",
+          "competencies": ["c4.his.republique1.citer-apports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Choisis une avancée et explique-la.",
+            "Choisis une limite et explique-la.",
+            "Termine par une phrase qui relie les deux."
+          ],
+          "checklist": [
+            "J’ai donné une date ou un nom.",
+            "J’ai expliqué les deux exemples.",
+            "J’ai utilisé « mais » ou « cependant »."
+          ],
+          "solution": "En 1794, la Convention abolit l’esclavage dans les colonies. C’est une avancée immense, obtenue par la révolte des esclaves de Saint-Domingue. Mais les femmes ne votent pas, et leurs clubs sont interdits en 1793. Olympe de Gouges, qui demandait l’égalité, est guillotinée. La Révolution proclame donc des droits pour tous, mais ne les donne pas encore à tous."
+        }
+      ]
+    }
+  ]
+}

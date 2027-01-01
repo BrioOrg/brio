@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "id": "un-monde-de-migrants",
+  "title": "Un monde de migrants",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire les grands flux migratoires",
+            "distinguer les raisons de migrer",
+            "expliquer leurs effets sur les territoires"
+          ]
+        },
+        {
+          "id": "texte-environ-304-millions",
+          "type": "prose",
+          "text": "Environ **304 millions** de personnes vivent dans un autre pays que celui où elles sont nées. Cela parait beaucoup. C’est moins de **quatre humains sur cent**. Qui sont ces migrants ? Où vont-ils ? Et qu’est-ce que cela change ?"
+        },
+        {
+          "id": "ex-xixe-siecle-emigrait-surtout-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Au XIXe siècle, qui émigrait surtout vers l’Amérique ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europeens",
+              "text": "Des Européens",
+              "correct": true
+            },
+            {
+              "id": "choix-australiens",
+              "text": "Des Australiens",
+              "correct": false
+            },
+            {
+              "id": "choix-japonais-seulement",
+              "text": "Des Japonais seulement",
+              "correct": false
+            }
+          ],
+          "explanation": "Irlandais, Allemands, Italiens… Les sens de circulation changent au cours de l’histoire."
+        },
+        {
+          "id": "ex-touriste-passe-deux-semaines-grece",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un touriste qui passe deux semaines en Grèce est-il un migrant ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui",
+              "text": "Oui",
+              "correct": false
+            },
+            {
+              "id": "choix-non",
+              "text": "Non",
+              "correct": true
+            }
+          ],
+          "explanation": "Il rentre chez lui. Un migrant s’installe, pour l’ONU, au moins un an."
+        }
+      ]
+    },
+    {
+      "id": "mots-precis",
+      "title": "Des mots précis",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-migrant-international",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Migrant international",
+          "text": "Un **migrant international** est une personne qui vit, depuis un certain temps, dans un autre pays que le sien."
+        },
+        {
+          "id": "tableau-ne-pas-confondre",
+          "type": "table",
+          "headers": ["Mot", "Ce qu’il veut dire"],
+          "rows": [
+            ["**Émigré**", "Il a quitté son pays (vu du pays de départ)"],
+            ["**Immigré**", "Il s’est installé dans un pays (vu du pays d’arrivée)"],
+            [
+              "**Réfugié**",
+              "Il a fui la guerre ou des persécutions. Un État ou l’ONU reconnait son droit à être protégé"
+            ],
+            ["**Demandeur d’asile**", "Il a demandé cette protection et attend la réponse"],
+            ["**Sans-papiers**", "Il vit dans un pays sans autorisation de séjour"]
+          ],
+          "caption": "Ne pas confondre"
+        },
+        {
+          "id": "liste-travailler-c-premiere",
+          "type": "list",
+          "items": [
+            "**Travailler** : c’est la première raison dans le monde.",
+            "**Rejoindre sa famille** ou **étudier**.",
+            "**Fuir** une guerre, une dictature, des violences.",
+            "**Quitter** une région abimée par la sècheresse ou les inondations. Dans ce cas, on se déplace le plus souvent dans son propre pays."
+          ]
+        },
+        {
+          "id": "texte-raisons-se-melangent",
+          "type": "prose",
+          "text": "Les raisons se **mélangent** souvent. Un jeune peut partir à la fois pour trouver un emploi et pour échapper à l’insécurité."
+        },
+        {
+          "id": "ex-journaliste-menacee-mort-dans-son",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une journaliste menacée de mort dans son pays demande à être protégée en France. Elle est…",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-touriste",
+              "text": "touriste",
+              "correct": false
+            },
+            {
+              "id": "choix-deja-reconnue-refugiee",
+              "text": "déjà reconnue réfugiée",
+              "correct": false
+            },
+            {
+              "id": "choix-demandeuse-asile",
+              "text": "demandeuse d’asile",
+              "correct": true
+            }
+          ],
+          "explanation": "Si la France accepte sa demande, elle devient réfugiée."
+        },
+        {
+          "id": "ex-premiere-raison-migrer-dans-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle est la première raison de migrer dans le monde ?",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-trouver-travail",
+              "text": "Trouver du travail",
+              "correct": true
+            },
+            {
+              "id": "choix-visiter-musees",
+              "text": "Visiter des musées",
+              "correct": false
+            },
+            {
+              "id": "choix-fuir-guerre",
+              "text": "Fuir une guerre",
+              "correct": false
+            }
+          ],
+          "explanation": "Les réfugiés sont très présents dans les médias, mais ils sont minoritaires parmi les migrants."
+        },
+        {
+          "id": "ex-vu-france-senegalais-installe-lyon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Vu de France, un Sénégalais installé à Lyon est un…",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-emigre",
+              "text": "émigré",
+              "correct": false
+            },
+            {
+              "id": "choix-exile-fiscal",
+              "text": "exilé fiscal",
+              "correct": false
+            },
+            {
+              "id": "choix-immigre",
+              "text": "immigré",
+              "correct": true
+            }
+          ],
+          "explanation": "Vu du Sénégal, le même homme est un émigré. Le mot dépend du pays d’où l’on regarde."
+        }
+      ]
+    },
+    {
+      "id": "ou-vers-ou",
+      "title": "D’où, et vers où ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-migrations",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde avec trois grands flux de migrants : de l’Amérique latine vers l’Amérique du Nord, de l’Asie du Sud vers le golfe Persique, de l’Afrique du Nord et du Proche-Orient vers l’Europe.",
+          "caption": "Trois des plus grands flux. Nombre de migrants installés en 2024 (source : ONU)",
+          "places": [
+            {
+              "name": "Amérique du Nord",
+              "at": [-100, 52],
+              "kind": "text"
+            },
+            {
+              "name": "Europe",
+              "at": [5, 61],
+              "kind": "text"
+            },
+            {
+              "name": "Golfe Persique",
+              "at": [52, 8],
+              "kind": "text"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Amérique latine → Amérique du Nord : 27 millions",
+              "tone": 1,
+              "path": [
+                [-62, -2],
+                [-78, 10],
+                [-98, 22],
+                [-101, 38]
+              ]
+            },
+            {
+              "name": "Asie du Sud → golfe Persique et pays voisins : 20 millions",
+              "tone": 2,
+              "path": [
+                [90, 25],
+                [72, 21],
+                [49, 24]
+              ]
+            },
+            {
+              "name": "Afrique du Nord et Proche-Orient → Europe : 13 millions",
+              "tone": 3,
+              "path": [
+                [38, 31],
+                [28, 40],
+                [6, 50]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "graphique-pays-comptent-plus",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les pays qui comptent le plus d’immigrés",
+          "xLabel": "Pays",
+          "yLabel": "Millions d’immigrés",
+          "yMax": 60,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions d’immigrés",
+              "data": [
+                {
+                  "label": "États-Unis",
+                  "value": 52
+                },
+                {
+                  "label": "Allemagne",
+                  "value": 17
+                },
+                {
+                  "label": "Arabie saoudite",
+                  "value": 14
+                },
+                {
+                  "label": "Royaume-Uni",
+                  "value": 12
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions d’immigrés. États-Unis 52 ; Allemagne 17 ; Arabie saoudite 14 ; Royaume-Uni 12.",
+          "caption": "La France en compte 9 millions. Source : ONU, 2024. Chiffres arrondis."
+        },
+        {
+          "id": "ex-pays-accueille-plus-immigres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays accueille le plus d’immigrés ?",
+          "competencies": ["c4.gph.migrations.decrire-flux-mondiaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": true
+            },
+            {
+              "id": "choix-arabie-saoudite",
+              "text": "L’Arabie saoudite",
+              "correct": false
+            }
+          ],
+          "explanation": "52 millions, soit environ un migrant sur six dans le monde."
+        },
+        {
+          "id": "piege-image-corriger",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une image à corriger",
+          "text": "On imagine souvent des migrants qui vont des pays pauvres vers l’Europe. En réalité, près de **la moitié** des migrants restent dans leur **région**. Parmi les migrants nés en Afrique subsaharienne, près de **deux sur trois** vivent dans un autre pays d’Afrique subsaharienne. On parle de migrations **Sud-Sud** : d’un pays en développement vers un autre."
+        },
+        {
+          "id": "texte-peu-pres-moitie",
+          "type": "prose",
+          "text": "À peu près la moitié des migrants sont des **femmes** (48 %). Le voyage peut être simple, avec un visa et un avion. Il peut aussi être mortel : depuis 2014, plus de **30 000** personnes sont mortes ou ont disparu en **Méditerranée**."
+        },
+        {
+          "id": "ex-migration-sud-sud",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une migration Sud-Sud ?",
+          "competencies": ["c4.gph.migrations.decrire-flux-mondiaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-passage-pays-developpement-autre",
+              "text": "Le passage d’un pays en développement à un autre",
+              "correct": true
+            },
+            {
+              "id": "choix-voyage-paris-marseille",
+              "text": "Un voyage de Paris à Marseille",
+              "correct": false
+            },
+            {
+              "id": "choix-depart-pole-sud",
+              "text": "Un départ du pôle Sud",
+              "correct": false
+            }
+          ],
+          "explanation": "Exemple : une Burkinabè qui va travailler en Côte d’Ivoire."
+        },
+        {
+          "id": "ex-sur-300-millions-migrants-48",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur 300 millions de migrants, 48 % environ sont des femmes. Combien de millions cela fait-il ?",
+          "competencies": ["c4.gph.migrations.decrire-flux-mondiaux"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 144,
+          "tolerance": 0,
+          "unit": "millions",
+          "explanation": "300 × 48 ÷ 100 = 144 millions."
+        }
+      ]
+    },
+    {
+      "id": "fuir-refugies",
+      "title": "Fuir : les réfugiés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "texte-fin-2025-environ",
+          "type": "prose",
+          "text": "Fin **2025**, environ **118 millions** de personnes dans le monde avaient été forcées de quitter leur logement. La plupart restent **dans leur propre pays** : ce sont des **déplacés internes**. Les autres ont passé une frontière."
+        },
+        {
+          "id": "tableau-quatre-grands-pays",
+          "type": "table",
+          "headers": ["Pays d’accueil, fin 2025", "Réfugiés accueillis", "Venus surtout de"],
+          "rows": [
+            ["**Colombie**", "2,8 millions", "Venezuela"],
+            ["**Allemagne**", "2,7 millions", "Ukraine, Syrie"],
+            ["**Turquie**", "2,4 millions", "Syrie"],
+            ["**Ouganda**", "1,9 million", "Soudan du Sud, RD Congo"]
+          ],
+          "caption": "Quatre grands pays d’accueil, souvent voisins du pays en crise"
+        },
+        {
+          "id": "image-zaatari",
+          "type": "image",
+          "asset": "images/un-monde-de-migrants/zaatari.webp",
+          "alt": "Photographie aérienne d’un désert. Des milliers de tentes et de petites cabanes blanches ou beiges s’étendent à perte de vue. Une longue rue droite, pleine de monde, traverse le camp.",
+          "caption": "Le camp de Zaatari, en Jordanie, en juillet 2013. Des Syriens fuyant la guerre y vivaient sous des tentes et dans des préfabriqués.",
+          "credit": "Département d’État des États-Unis. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 785
+        },
+        {
+          "id": "texte-guerre-syrie-commence",
+          "type": "prose",
+          "text": "La guerre en **Syrie** commence en **2011**. Des millions de Syriens fuient, d’abord vers la Turquie, le Liban et la **Jordanie**. À **Zaatari**, le camp devient une vraie ville, avec des écoles et une rue commerçante. Après la chute du régime, en décembre **2024**, beaucoup commencent à rentrer."
+        },
+        {
+          "id": "ex-ou-vont-plupart-personnes-fuient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où vont la plupart des personnes qui fuient une guerre ?",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-amerique-nord",
+              "text": "En Amérique du Nord",
+              "correct": false
+            },
+            {
+              "id": "choix-australie",
+              "text": "En Australie",
+              "correct": false
+            },
+            {
+              "id": "choix-ailleurs-dans-leur-pays",
+              "text": "Ailleurs dans leur pays, ou dans un pays voisin",
+              "correct": true
+            }
+          ],
+          "explanation": "Partir loin coute cher. Et beaucoup espèrent rentrer bientôt."
+        },
+        {
+          "id": "ex-sur-photographie-zaatari-detail-montre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la photographie de Zaatari, quel détail montre que le camp est devenu une sorte de ville ?",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-zaatari"
+          },
+          "choices": [
+            {
+              "id": "choix-gratte-ciels",
+              "text": "Des gratte-ciels",
+              "correct": false
+            },
+            {
+              "id": "choix-longue-rue-pleine-monde",
+              "text": "Une longue rue pleine de monde",
+              "correct": true
+            },
+            {
+              "id": "choix-grand-port",
+              "text": "Un grand port",
+              "correct": false
+            }
+          ],
+          "explanation": "Les habitants y ont ouvert des boutiques. On la surnomme les « Champs-Élysées »."
+        }
+      ]
+    },
+    {
+      "id": "migrations-changent",
+      "title": "Ce que les migrations changent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "tableau-effets-deux-cotes",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Effets positifs", "Difficultés"],
+          "rows": [
+            [
+              "**Pays de départ**",
+              "De l’argent envoyé aux familles, des idées, des projets au village",
+              "Départ de jeunes et de diplômés : médecins, ingénieurs"
+            ],
+            [
+              "**Pays d’arrivée**",
+              "Des travailleurs, des créateurs d’entreprise, une population plus jeune",
+              "Logement, apprentissage de la langue, racisme et exploitation"
+            ]
+          ],
+          "caption": "Des effets des deux côtés"
+        },
+        {
+          "id": "texte-2024-migrants-ont",
+          "type": "prose",
+          "text": "En 2024, les migrants ont envoyé près de **700 milliards de dollars** vers des pays pauvres ou moyens : c’est plus que l’**aide** des pays riches. L’Inde et le Mexique en reçoivent le plus. Cet argent paie la nourriture, l’école, une maison."
+        },
+        {
+          "id": "texte-qatar-emirats-arabes",
+          "type": "prose",
+          "text": "Au **Qatar** et aux **Émirats arabes unis**, deux pays du **golfe Persique**, la grande majorité des habitants sont des étrangers. Beaucoup d’ouvriers du Népal, d’Inde ou du Bangladesh y construisent les tours, avec des droits très limités."
+        },
+        {
+          "id": "ex-quoi-servent-transferts-argent-migrants",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent les transferts d’argent des migrants ?",
+          "competencies": ["c4.gph.migrations.expliquer-effets-migrations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-financer-armee-francaise",
+              "text": "À financer l’armée française",
+              "correct": false
+            },
+            {
+              "id": "choix-payer-ecole",
+              "text": "À payer l’école",
+              "correct": true
+            },
+            {
+              "id": "choix-payer-impots-pays-arrivee",
+              "text": "À payer les impôts du pays d’arrivée",
+              "correct": false
+            },
+            {
+              "id": "choix-nourrir-soigner-famille",
+              "text": "À nourrir et soigner la famille",
+              "correct": true
+            }
+          ],
+          "explanation": "Pour certains petits pays, c’est une part énorme de la richesse nationale."
+        },
+        {
+          "id": "ex-pourquoi-depart-medecins-il-probleme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le départ des médecins est-il un problème pour un pays pauvre ?",
+          "competencies": ["c4.gph.migrations.expliquer-effets-migrations"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-paye-leurs-etudes",
+              "text": "Il a payé leurs études et manque ensuite de soignants.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-alors-trop",
+              "text": "Il y a alors trop d’hôpitaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-malades-partent-avec-eux",
+              "text": "Les malades partent avec eux.",
+              "correct": false
+            }
+          ],
+          "explanation": "On parle de « fuite des cerveaux ». Mais certains reviennent, ou aident leur pays à distance."
+        },
+        {
+          "id": "ex-migrants-ne-font-couter-pays",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les migrants ne font que couter aux pays d’arrivée. » Que réponds-tu ?",
+          "competencies": ["c4.gph.migrations.expliquer-effets-migrations"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-toujours-vrai",
+              "text": "C’est toujours vrai.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-n-ont-aucun",
+              "text": "Ils n’ont aucun effet.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-travaillent-paient-impots",
+              "text": "Ils travaillent, paient des impôts et créent des entreprises : il faut regarder tous les effets.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un géographe compare des faits, avec des sources, avant de conclure."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.migrations.expliquer-causes-migrations"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Une personne protégée parce qu’elle a fui des persécutions est une {}. Tant qu’elle attend la réponse, elle est demandeuse d’{}.",
+          "bank": ["asile", "emploi", "réfugiée", "touriste"],
+          "expected": ["réfugiée", "asile"],
+          "explanation": "Ce droit est fixé par la convention de Genève de 1951."
+        },
+        {
+          "id": "ex-environ-combien-humains-sur-100",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Environ combien d’humains sur 100 sont des migrants internationaux ?",
+          "competencies": ["c4.gph.migrations.decrire-flux-mondiaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-environ-20",
+              "text": "Environ 20",
+              "correct": false
+            },
+            {
+              "id": "choix-moins-4",
+              "text": "Moins de 4",
+              "correct": true
+            },
+            {
+              "id": "choix-plus-50",
+              "text": "Plus de 50",
+              "correct": false
+            }
+          ],
+          "explanation": "304 millions sur 8,2 milliards, soit 3,7 %. L’immense majorité vit dans son pays de naissance."
+        },
+        {
+          "id": "ex-classe-flux-mexicain-va-vivre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Classe ce flux : un Mexicain va vivre au Texas.",
+          "competencies": ["c4.gph.migrations.decrire-flux-mondiaux"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sud-sud-afrique",
+              "text": "Sud-Sud en Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-asie-sud-vers-golfe",
+              "text": "De l’Asie du Sud vers le Golfe",
+              "correct": false
+            },
+            {
+              "id": "choix-amerique-latine-vers-amerique",
+              "text": "De l’Amérique latine vers l’Amérique du Nord",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est l’un des plus grands flux du monde."
+        },
+        {
+          "id": "ex-aicha-quitte-mali-pour-travailler",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Aïcha quitte le Mali pour travailler à Abidjan. Raconte son histoire en six phrases.",
+          "competencies": [
+            "c4.gph.migrations.expliquer-causes-migrations",
+            "c4.gph.migrations.expliquer-effets-migrations"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Donne une ou deux raisons de partir.",
+            "Raconte ce qu’elle trouve à l’arrivée.",
+            "Explique ce qui change pour sa famille au Mali."
+          ],
+          "checklist": [
+            "J’ai donné des raisons précises.",
+            "J’ai montré une difficulté.",
+            "J’ai parlé de l’argent envoyé."
+          ],
+          "solution": "Aïcha a 22 ans et vit dans un village du Mali. La récolte a été mauvaise et elle ne trouve pas de travail. Elle prend le car pour Abidjan, en Côte d’Ivoire, où sa tante habite déjà. C’est une migration Sud-Sud. Au début, elle partage une petite chambre à quatre, puis elle est engagée dans un restaurant. Chaque mois, elle envoie de l’argent à ses parents, qui paient l’école de son petit frère."
+        }
+      ]
+    }
+  ]
+}

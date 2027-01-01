@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "l-europe-des-lumieres",
+  "title": "L’Europe des Lumières",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "présenter les idées des Lumières",
+            "expliquer comment elles circulent",
+            "expliquer ce qu’est un despote éclairé"
+          ]
+        },
+        {
+          "id": "texte-xviiie-siecle-ecrivains",
+          "type": "prose",
+          "text": "Au XVIIIe siècle, des écrivains et des savants veulent éclairer le monde par la **raison**. On les appelle les philosophes des **Lumières**. Ils critiquent les injustices de leur temps. Mais comment leurs idées ont-elles voyagé ? Et les rois les ont-ils écoutés ?"
+        },
+        {
+          "id": "ex-dans-monarchie-absolue-fait-loi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une monarchie absolue, qui fait la loi ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-assemblee-elue",
+              "text": "Une assemblée élue",
+              "correct": false
+            },
+            {
+              "id": "choix-roi",
+              "text": "Le roi",
+              "correct": true
+            },
+            {
+              "id": "choix-juges",
+              "text": "Les juges",
+              "correct": false
+            }
+          ],
+          "explanation": "Louis XIV puis Louis XV gouvernent sans partager leur pouvoir. Ils disent le tenir de Dieu."
+        },
+        {
+          "id": "ex-invention-xve-siecle-permet-diffuser",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle invention du XVe siècle permet de diffuser vite des textes ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-telephone",
+              "text": "Le téléphone",
+              "correct": false
+            },
+            {
+              "id": "choix-machine-vapeur",
+              "text": "La machine à vapeur",
+              "correct": false
+            },
+            {
+              "id": "choix-imprimerie",
+              "text": "L’imprimerie",
+              "correct": true
+            }
+          ],
+          "explanation": "Gutenberg la met au point en Europe vers 1450."
+        }
+      ]
+    },
+    {
+      "id": "idees-nouvelles",
+      "title": "Des idées nouvelles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-lumieres",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Les Lumières",
+          "text": "Les **Lumières** sont un mouvement d’idées du XVIIIe siècle, présent dans toute l’Europe. Ses penseurs font confiance à la **raison** et à l’expérience. Ils veulent la **liberté**, la **tolérance** et le **progrès**."
+        },
+        {
+          "id": "tableau-quelques-grands-noms",
+          "type": "table",
+          "headers": ["Philosophe", "Une idée", "Une œuvre"],
+          "rows": [
+            [
+              "**Montesquieu**",
+              "Séparer les pouvoirs, pour qu’aucun ne soit tout-puissant",
+              "*De l’esprit des lois*, 1748"
+            ],
+            [
+              "**Voltaire**",
+              "Combattre l’intolérance religieuse et l’injustice",
+              "*Traité sur la tolérance*, 1763"
+            ],
+            ["**Rousseau**", "Le pouvoir appartient au peuple", "*Du contrat social*, 1762"],
+            ["**Diderot**", "Partager toutes les connaissances", "*L’Encyclopédie*, 1751-1772"],
+            [
+              "**Émilie du Châtelet**",
+              "Comprendre le monde par la science",
+              "Traduction de Newton, publiée en 1759"
+            ]
+          ],
+          "caption": "Quelques grands noms"
+        },
+        {
+          "id": "texte-ces-penseurs-ne",
+          "type": "prose",
+          "text": "Ces penseurs ne sont pas d’accord sur tout. Voltaire veut un roi fort mais juste. Rousseau veut que le peuple fasse les lois. Beaucoup critiquent l’**Église**, mais la plupart croient en Dieu. Et certains parlent de liberté sans dénoncer clairement l’**esclavage**, ou pensent que les femmes sont faites pour obéir."
+        },
+        {
+          "id": "texte-candide",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Voltaire",
+          "work": "Candide, chapitre 19",
+          "date": "1759",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "On nous donne un caleçon de toile pour tout vêtement deux fois l’année. Quand nous travaillons aux sucreries, et que la meule nous attrape le doigt, on nous coupe la main ; quand nous voulons nous enfuir, on nous coupe la jambe : je me suis trouvé dans les deux cas. C’est à ce prix que vous mangez du sucre en Europe."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "sucreries",
+              "definition": "les bâtiments où l’on fabrique le sucre"
+            },
+            {
+              "term": "meule",
+              "definition": "la grosse pierre du moulin qui écrase la canne"
+            }
+          ]
+        },
+        {
+          "id": "texte-dans-conte-candide",
+          "type": "prose",
+          "text": "Dans ce conte, *Candide*, le héros rencontre au Suriname un esclave mutilé par son maitre. Voltaire n’explique pas : il fait **parler** la victime. Le lecteur d’Europe, qui mange du sucre, se sent concerné."
+        },
+        {
+          "id": "ex-denonce-voltaire-dans-texte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que dénonce Voltaire dans ce texte ?",
+          "competencies": ["c4.his.lumieres.definir-idees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-candide"
+          },
+          "choices": [
+            {
+              "id": "choix-esclavage-dans-plantations-sucre",
+              "text": "L’esclavage dans les plantations de sucre",
+              "correct": true
+            },
+            {
+              "id": "choix-prix-trop-eleve-sucre",
+              "text": "Le prix trop élevé du sucre",
+              "correct": false
+            },
+            {
+              "id": "choix-voyages-bateau",
+              "text": "Les voyages en bateau",
+              "correct": false
+            }
+          ],
+          "explanation": "« À ce prix » veut dire : au prix de ces souffrances."
+        },
+        {
+          "id": "ex-montesquieu-veut-separer-pouvoirs-pourquoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Montesquieu veut séparer les pouvoirs. Pourquoi ?",
+          "competencies": ["c4.his.lumieres.definir-idees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pour-donner-tout-pouvoir",
+              "text": "Pour donner tout le pouvoir au roi",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-supprimer-lois",
+              "text": "Pour supprimer les lois",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-eviter-seule-personne",
+              "text": "Pour éviter qu’une seule personne décide de tout",
+              "correct": true
+            }
+          ],
+          "explanation": "Faire la loi, l’appliquer, juger : trois pouvoirs, dans trois mains différentes. Beaucoup de pays suivent encore cette idée."
+        },
+        {
+          "id": "ex-tous-philosophes-pensent-ils-meme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tous les philosophes pensent-ils la même chose ?",
+          "competencies": ["c4.his.lumieres.definir-idees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-ils-signent-memes",
+              "text": "Oui, ils signent les mêmes livres.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-ils-debattent-par",
+              "text": "Non, ils débattent, par exemple sur le rôle du roi.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-ils-veulent-tous",
+              "text": "Oui, ils veulent tous la république.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils partagent la confiance dans la raison, mais pas les mêmes solutions."
+        }
+      ]
+    },
+    {
+      "id": "comment-idees-voyagent",
+      "title": "Comment les idées voyagent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-opinion-publique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Opinion publique",
+          "text": "L’**opinion publique** est ce que pensent, discutent et font savoir les gens, en dehors du pouvoir du roi."
+        },
+        {
+          "id": "liste-livres-journaux-encyclopedie",
+          "type": "list",
+          "items": [
+            "**Les livres et les journaux.** L’*Encyclopédie* compte 17 volumes de textes et 11 de planches. Elle est chère et plusieurs fois interdite, mais se vend à des milliers d’exemplaires.",
+            "**Les salons.** Des femmes cultivées, comme **Madame Geoffrin**, reçoivent écrivains, savants et étrangers.",
+            "**Les cafés, les académies, les bibliothèques.** On y lit et on y débat.",
+            "**Les lettres et les voyages.** Voltaire écrit dans sa vie plus de 15 000 lettres, dans toute l’Europe."
+          ]
+        },
+        {
+          "id": "image-geoffrin",
+          "type": "image",
+          "asset": "images/l-europe-des-lumieres/geoffrin.webp",
+          "alt": "Peinture d’un grand salon aux murs couverts de tableaux. Plus de quarante personnes en habits du XVIIIe siècle, surtout des hommes, sont assises en demi-cercle. Près d’une table, un homme en rouge lit un texte. Un buste est posé au fond.",
+          "caption": "Une lecture chez Madame Geoffrin, peinte par Lemonnier vers 1812 : une scène imaginée après coup.",
+          "credit": "Anicet Charles Gabriel Lemonnier. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 632
+        },
+        {
+          "id": "texte-censure-roi-surveille",
+          "type": "prose",
+          "text": "La **censure** du roi surveille les livres. Des auteurs vont en prison : Voltaire à la **Bastille**, Diderot à Vincennes. Alors on imprime en **Suisse** ou aux **Pays-Bas**, et les livres passent la frontière en cachette."
+        },
+        {
+          "id": "texte-ces-idees-touchent",
+          "type": "prose",
+          "text": "Ces idées touchent surtout les nobles, les prêtres instruits et les bourgeois des villes. Mais plus de gens savent lire : vers 1780, près d’**un homme sur deux** et d’**une femme sur quatre** signent leur acte de mariage. Des almanachs et des chansons parlent aux autres."
+        },
+        {
+          "id": "piege-tableau-n-pas-photographie",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ce tableau n’est pas une photographie",
+          "text": "Lemonnier peint plus de cinquante ans après. Il réunit des gens célèbres qui ne se sont pas tous trouvés là le même jour. Le tableau montre l’**idée** que l’on se faisait des Lumières vers 1812."
+        },
+        {
+          "id": "ex-fait-on-dans-salon-xviiie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait-on dans un salon du XVIIIe siècle ?",
+          "competencies": ["c4.his.lumieres.expliquer-circulation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-discute-livres-sciences",
+              "text": "On discute de livres, de sciences et de politique.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-vote-lois",
+              "text": "On vote les lois.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-y-juge-criminels",
+              "text": "On y juge des criminels.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une femme cultivée invite et dirige la conversation. C’est un lieu où l’on teste des idées nouvelles."
+        },
+        {
+          "id": "ex-pourquoi-faut-il-etre-prudent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi faut-il être prudent avec ce tableau ?",
+          "competencies": ["c4.his.lumieres.expliquer-circulation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-geoffrin"
+          },
+          "choices": [
+            {
+              "id": "choix-madame-geoffrin-n-jamais",
+              "text": "Madame Geoffrin n’a jamais existé.",
+              "correct": false
+            },
+            {
+              "id": "choix-peintre-n-represente-inconnus",
+              "text": "Le peintre n’a représenté que des inconnus.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ete-peint-longtemps",
+              "text": "Il a été peint longtemps après et réunit des gens qui n’étaient pas tous là.",
+              "correct": true
+            }
+          ],
+          "explanation": "Comme tout document, un tableau a une date, un auteur et un but."
+        },
+        {
+          "id": "ex-comment-livres-interdits-arrivent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment des livres interdits arrivent-ils quand même en France ?",
+          "competencies": ["c4.his.lumieres.expliquer-circulation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-imprimes-etranger-ils-passent",
+              "text": "Imprimés à l’étranger, ils passent la frontière en cachette.",
+              "correct": true
+            },
+            {
+              "id": "choix-roi-distribue",
+              "text": "Le roi les distribue.",
+              "correct": false
+            },
+            {
+              "id": "choix-ecoles-vendent",
+              "text": "Les écoles les vendent.",
+              "correct": false
+            }
+          ],
+          "explanation": "La censure existe, mais elle ne réussit pas à tout arrêter."
+        }
+      ]
+    },
+    {
+      "id": "rois-eclaires",
+      "title": "Des rois éclairés ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-despotisme-eclaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Despotisme éclairé",
+          "text": "Un **despote éclairé** est un souverain absolu qui s’inspire de certaines idées des Lumières pour moderniser son royaume, **sans partager son pouvoir**. Certains suppriment le **servage**, qui oblige des paysans à rester sur la terre d’un seigneur et à travailler pour lui."
+        },
+        {
+          "id": "carte-lumieres",
+          "type": "map",
+          "base": "europe-large",
+          "alt": "Carte de l’Europe vers 1780. Des villes où des souverains s’inspirent des Lumières : Berlin en Prusse, Vienne en Autriche, Saint-Pétersbourg en Russie. Des villes où l’on imprime ou publie les philosophes : Paris, Londres, Amsterdam, Genève.",
+          "caption": "Quelques villes de l’Europe des Lumières",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Londres",
+              "at": [-0.12, 51.5],
+              "side": "left"
+            },
+            {
+              "name": "Amsterdam",
+              "at": [4.9, 52.37],
+              "side": "above"
+            },
+            {
+              "name": "Genève",
+              "at": [6.14, 46.2],
+              "side": "below"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.52],
+              "side": "above"
+            },
+            {
+              "name": "Vienne",
+              "at": [16.37, 48.2],
+              "side": "below"
+            },
+            {
+              "name": "Saint-Pétersbourg",
+              "at": [30.3, 59.93],
+              "side": "below"
+            }
+          ]
+        },
+        {
+          "id": "tableau-trois-despotes-eclaires",
+          "type": "table",
+          "headers": ["Souverain", "Ce qu’il fait", "Ce qu’il garde"],
+          "rows": [
+            [
+              "**Frédéric II** de Prusse",
+              "invite Voltaire, abolit la torture, tolère plusieurs religions",
+              "un pouvoir absolu et une grande armée"
+            ],
+            [
+              "**Joseph II** d’Autriche",
+              "supprime le servage, accorde la tolérance aux protestants et aux juifs",
+              "tout le pouvoir : il impose ses réformes sans demander l’avis de personne"
+            ],
+            [
+              "**Catherine II** de Russie",
+              "achète la bibliothèque de Diderot, ouvre des écoles pour filles",
+              "le servage, qu’elle étend même à de nouvelles régions"
+            ]
+          ],
+          "caption": "Trois despotes éclairés"
+        },
+        {
+          "id": "texte-france-louis-xv",
+          "type": "prose",
+          "text": "En France, **Louis XV** et **Louis XVI** font quelques réformes, mais reculent devant les privilégiés. De grands tribunaux, les **parlements**, s’opposent au roi. Des écrivains demandent des impôts plus justes. Au même moment, les colonies anglaises d’**Amérique** se révoltent : en **1776**, elles proclament leur indépendance au nom de la liberté."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-frederic-ii",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que Frédéric II est un « despote » éclairé ?",
+          "competencies": ["c4.his.lumieres.expliquer-despotisme-eclaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-partage-pouvoir-avec",
+              "text": "Il partage le pouvoir avec le peuple.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-reforme-son-royaume",
+              "text": "Il réforme son royaume, mais garde tout le pouvoir.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-interdit-livres-voltaire",
+              "text": "Il interdit les livres de Voltaire.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Éclairé » pour ses réformes, « despote » parce qu’il gouverne seul."
+        },
+        {
+          "id": "ex-catherine-ii-admire-diderot-fait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Catherine II admire Diderot. Que fait-elle du servage ?",
+          "competencies": ["c4.his.lumieres.expliquer-despotisme-eclaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-supprime",
+              "text": "Elle le supprime.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-garde-etend",
+              "text": "Elle le garde et l’étend.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-ne-sait-pas",
+              "text": "Elle ne sait pas qu’il existe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des souverains prennent dans les Lumières ce qui les arrange. Diderot lui-même a fini déçu."
+        },
+        {
+          "id": "ex-se-passe-t-il-amerique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en Amérique en 1776 ?",
+          "competencies": ["c4.his.lumieres.expliquer-despotisme-eclaire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-christophe-colomb-arrive",
+              "text": "Christophe Colomb arrive.",
+              "correct": false
+            },
+            {
+              "id": "choix-france-vend-louisiane",
+              "text": "La France vend la Louisiane.",
+              "correct": false
+            },
+            {
+              "id": "choix-colonies-anglaises-se-declarent",
+              "text": "Des colonies anglaises se déclarent indépendantes.",
+              "correct": true
+            }
+          ],
+          "explanation": "La Déclaration d’indépendance affirme que les hommes ont des droits. Elle montre que des idées peuvent devenir un régime."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.lumieres.definir-idees",
+            "c4.his.lumieres.expliquer-circulation"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les philosophes font confiance à la {}. Le contrôle des livres par le roi s’appelle la {}.",
+          "bank": ["censure", "force", "raison", "tolérance"],
+          "expected": ["raison", "censure"],
+          "explanation": "La tolérance, c’est accepter que d’autres croient ou pensent autrement."
+        },
+        {
+          "id": "ex-associe-pouvoir-appartient-peuple-idee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Associe : « le pouvoir appartient au peuple » est une idée de…",
+          "competencies": ["c4.his.lumieres.definir-idees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-rousseau",
+              "text": "Rousseau",
+              "correct": true
+            },
+            {
+              "id": "choix-frederic-ii",
+              "text": "Frédéric II",
+              "correct": false
+            },
+            {
+              "id": "choix-louis-xiv",
+              "text": "Louis XIV",
+              "correct": false
+            }
+          ],
+          "explanation": "Il la défend dans *Du contrat social*, en 1762."
+        },
+        {
+          "id": "ex-lieu-aide-plus-idees-nouvelles",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lieu aide le plus les idées nouvelles à circuler ?",
+          "competencies": ["c4.his.lumieres.expliquer-circulation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cafe-ou-on-lit",
+              "text": "Un café où l’on lit les journaux",
+              "correct": true
+            },
+            {
+              "id": "choix-prison",
+              "text": "Une prison",
+              "correct": false
+            },
+            {
+              "id": "choix-champ-bataille",
+              "text": "Un champ de bataille",
+              "correct": false
+            }
+          ],
+          "explanation": "On y lit à plusieurs et on discute. Un journal est entendu par bien plus de gens que ses acheteurs."
+        },
+        {
+          "id": "ex-roi-lit-voltaire-mais-refuse",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un roi lit Voltaire, mais refuse toute assemblée élue. Que penses-tu de lui ?",
+          "competencies": ["c4.his.lumieres.expliquer-despotisme-eclaire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-roi-elu",
+              "text": "C’est un roi élu.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-applique-toutes-idees",
+              "text": "Il applique toutes les idées des Lumières.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ressemble-despote-eclaire",
+              "text": "Il ressemble à un despote éclairé.",
+              "correct": true
+            }
+          ],
+          "explanation": "Lire les philosophes ne suffit pas : la liberté politique manque."
+        },
+        {
+          "id": "ex-but-encyclopedie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but de l’*Encyclopédie* ?",
+          "competencies": [
+            "c4.his.lumieres.definir-idees",
+            "c4.his.lumieres.expliquer-circulation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-raconter-vie-rois",
+              "text": "Raconter la vie des rois",
+              "correct": false
+            },
+            {
+              "id": "choix-reunir-diffuser-connaissances-y",
+              "text": "Réunir et diffuser les connaissances, y compris les techniques",
+              "correct": true
+            },
+            {
+              "id": "choix-apprendre-seule-religion",
+              "text": "Apprendre une seule religion",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus de 140 auteurs y participent. Des planches montrent le travail des artisans, ce qui est nouveau."
+        },
+        {
+          "id": "ex-tu-vis-paris-1765-ecris",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Tu vis à Paris en 1765. Écris à un ami de province, en cinq ou six phrases, ce que tu as vu et entendu dans un salon.",
+          "competencies": [
+            "c4.his.lumieres.definir-idees",
+            "c4.his.lumieres.expliquer-circulation"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis où tu étais et qui recevait.",
+            "Nomme un philosophe et une de ses idées.",
+            "Dis pourquoi cette idée peut déplaire au roi."
+          ],
+          "checklist": [
+            "J’ai nommé un lieu et une personne.",
+            "J’ai expliqué une idée des Lumières.",
+            "J’ai écrit une lettre."
+          ],
+          "solution": "Mon cher ami, hier, je suis allé chez Madame Geoffrin. Des écrivains et des savants étaient assis autour d’elle. Un invité a parlé de Montesquieu, qui veut séparer les pouvoirs. Selon lui, un seul homme ne doit pas à la fois faire la loi, l’appliquer et juger. Tu comprends que cela ne plait pas au roi ! Ne montre pas cette lettre à n’importe qui. Ton ami fidèle."
+        }
+      ]
+    }
+  ]
+}

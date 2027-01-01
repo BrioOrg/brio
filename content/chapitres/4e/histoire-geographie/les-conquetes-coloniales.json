@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "id": "les-conquetes-coloniales",
+  "title": "Conquérir des colonies",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 25,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "localiser les grands empires coloniaux",
+            "expliquer pourquoi des États conquièrent des colonies",
+            "décrire la conquête et les résistances"
+          ]
+        },
+        {
+          "id": "texte-1800-europeens-tiennent",
+          "type": "prose",
+          "text": "En 1800, les Européens tiennent surtout des ports et des comptoirs sur les côtes d’**Afrique**, et la région du Cap. En **1914**, ils dominent presque tout le continent. Comment ont-ils fait ? Et comment les peuples conquis ont-ils réagi ?"
+        },
+        {
+          "id": "ex-metropole-dans-empire-colonial",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une métropole, dans un empire colonial, est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pays-possede-colonies",
+              "text": "le pays qui possède les colonies",
+              "correct": true
+            },
+            {
+              "id": "choix-plus-grande-colonie",
+              "text": "la plus grande colonie",
+              "correct": false
+            },
+            {
+              "id": "choix-moyen-transport",
+              "text": "un moyen de transport",
+              "correct": false
+            }
+          ],
+          "explanation": "La France est la métropole de l’Algérie coloniale."
+        },
+        {
+          "id": "ex-quels-produits-industrie-europeenne-cherche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels produits l’industrie européenne cherche-t-elle au XIXe siècle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-neige",
+              "text": "De la neige",
+              "correct": false
+            },
+            {
+              "id": "choix-caoutchouc",
+              "text": "Du caoutchouc",
+              "correct": true
+            },
+            {
+              "id": "choix-locomotives",
+              "text": "Des locomotives",
+              "correct": false
+            },
+            {
+              "id": "choix-coton",
+              "text": "Du coton",
+              "correct": true
+            }
+          ],
+          "explanation": "Les usines ont besoin de **matières premières**, c’est-à-dire de produits non transformés."
+        }
+      ]
+    },
+    {
+      "id": "monde-partage",
+      "title": "Le monde partagé",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-empires",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde vers 1914. Des zones de l’empire français : Afrique du Nord, Afrique de l’Ouest et du centre, Indochine. Des zones de l’empire britannique : Inde, Canada, Australie, Afrique australe.",
+          "caption": "Quelques grands territoires des deux plus grands empires coloniaux vers 1914 (limites très simplifiées)",
+          "areas": [
+            {
+              "name": "Empire français : Maghreb",
+              "tone": 1,
+              "ring": [
+                [-9, 32],
+                [-2, 35.2],
+                [10, 37.2],
+                [11, 33],
+                [9, 27],
+                [2, 21.5],
+                [-3, 25],
+                [-8.5, 28.5]
+              ]
+            },
+            {
+              "name": "Empire français : Afrique de l’Ouest et du centre",
+              "tone": 1,
+              "ring": [
+                [-16.5, 20.5],
+                [3, 19.5],
+                [22, 20],
+                [23.5, 11],
+                [26, 6],
+                [18, 3.5],
+                [16, -1],
+                [13.5, -4.5],
+                [9.5, -1],
+                [10, 1.8],
+                [13.5, 2],
+                [15.2, 4],
+                [15, 8],
+                [15, 12.5],
+                [13.6, 13.8],
+                [3.5, 13],
+                [2.5, 6.4],
+                [1.7, 6.3],
+                [1, 10.8],
+                [-2.7, 10.8],
+                [-2.9, 5.2],
+                [-7.3, 4.5],
+                [-8, 8],
+                [-11, 9.5],
+                [-13.2, 9.2],
+                [-15, 11],
+                [-16.5, 12.6]
+              ]
+            },
+            {
+              "name": "Empire français : Indochine",
+              "tone": 1,
+              "ring": [
+                [102.5, 21.5],
+                [107.5, 21.3],
+                [106, 18],
+                [109, 13],
+                [106.5, 9.6],
+                [103.5, 11],
+                [101.5, 15]
+              ]
+            },
+            {
+              "name": "Empire britannique : Inde",
+              "tone": 2,
+              "ring": [
+                [62, 26],
+                [74, 35.5],
+                [81, 29.5],
+                [97, 27.5],
+                [92, 21.5],
+                [87, 21],
+                [80, 13.5],
+                [77.5, 8.3],
+                [73, 18],
+                [69, 22.5]
+              ]
+            },
+            {
+              "name": "Empire britannique : Canada",
+              "tone": 2,
+              "ring": [
+                [-128, 52],
+                [-135, 68],
+                [-95, 68],
+                [-60, 54],
+                [-66, 46],
+                [-83, 44],
+                [-96, 49.5],
+                [-122, 49.5]
+              ]
+            },
+            {
+              "name": "Empire britannique : Australie",
+              "tone": 2,
+              "ring": [
+                [114.5, -22],
+                [131, -12.5],
+                [142, -12],
+                [152.5, -26],
+                [150, -37],
+                [139, -35.5],
+                [129, -32],
+                [116, -34.5]
+              ]
+            },
+            {
+              "name": "Empire britannique : Afrique australe",
+              "tone": 2,
+              "ring": [
+                [18.5, -33.5],
+                [26, -33.5],
+                [32, -28],
+                [33, -16],
+                [30, -9],
+                [24, -14],
+                [20, -26]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-indochine-appartient-empire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. L’Indochine appartient à l’empire…",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-britannique",
+              "text": "britannique",
+              "correct": false
+            },
+            {
+              "id": "choix-espagnol",
+              "text": "espagnol",
+              "correct": false
+            },
+            {
+              "id": "choix-francais",
+              "text": "français",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle correspond aujourd’hui au Vietnam, au Laos et au Cambodge."
+        },
+        {
+          "id": "tableau-empires-tailles-tres",
+          "type": "table",
+          "headers": ["Empire vers 1914", "Habitants des colonies", "Quelques territoires"],
+          "rows": [
+            [
+              "**Britannique**",
+              "environ 400 millions",
+              "Inde, Nigeria, Égypte ; Canada et Australie, des **dominions** qui se gouvernent déjà en grande partie eux-mêmes"
+            ],
+            [
+              "**Français**",
+              "environ 50 millions",
+              "Algérie, Tunisie, Maroc, Afrique de l’Ouest, Madagascar, Indochine"
+            ],
+            [
+              "**Néerlandais, belge, portugais, allemand, italien**",
+              "de 2 à 50 millions chacun",
+              "Indes néerlandaises, Congo, Angola, Cameroun, Libye"
+            ]
+          ],
+          "caption": "Des empires de tailles très différentes"
+        },
+        {
+          "id": "texte-1884-1885-diplomates",
+          "type": "prose",
+          "text": "En **1884-1885**, des diplomates de quatorze pays se réunissent à **Berlin**. Ils fixent des règles pour que les Européens ne se fassent pas la guerre en Afrique. **Aucun Africain** n’est invité."
+        },
+        {
+          "id": "image-berlin",
+          "type": "image",
+          "asset": "images/les-conquetes-coloniales/berlin.webp",
+          "alt": "Gravure d’une grande salle. Des hommes en costume sombre sont assis autour d’une table en fer à cheval ; d’autres sont debout. Derrière eux, une immense carte de l’Afrique est accrochée au mur. Un homme la montre du doigt.",
+          "caption": "La conférence de Berlin. Gravure d’un journal allemand, 1884.",
+          "credit": "Adalbert von Rössler. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 738
+        },
+        {
+          "id": "ex-pays-possede-plus-grand-empire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays possède le plus grand empire colonial en 1914 ?",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-royaume-uni",
+              "text": "Le Royaume-Uni",
+              "correct": true
+            },
+            {
+              "id": "choix-allemagne",
+              "text": "L’Allemagne",
+              "correct": false
+            }
+          ],
+          "explanation": "Il domine près d’un quart des habitants du monde. L’empire français est le deuxième par la surface."
+        },
+        {
+          "id": "ex-manque-autour-table-berlin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui manque autour de la table à Berlin ?",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-berlin"
+          },
+          "choices": [
+            {
+              "id": "choix-allemands",
+              "text": "Des Allemands",
+              "correct": false
+            },
+            {
+              "id": "choix-africains",
+              "text": "Des Africains",
+              "correct": true
+            },
+            {
+              "id": "choix-hommes-politiques",
+              "text": "Des hommes politiques",
+              "correct": false
+            }
+          ],
+          "explanation": "Les participants décident du sort d’un continent devant une simple carte, sans consulter ses habitants."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-conquerir",
+      "title": "Pourquoi conquérir ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "liste-pour-economie-acheter",
+          "type": "list",
+          "items": [
+            "**Pour l’économie** : acheter des matières premières peu chères et vendre les produits des usines.",
+            "**Pour la puissance** : avoir des ports, des soldats, et plus de prestige que les voisins. Après sa défaite de 1871, la France veut retrouver son rang.",
+            "**Pour la « mission civilisatrice »** : des Européens se croient supérieurs et disent apporter le progrès. Des **missionnaires** veulent aussi convertir à leur religion."
+          ]
+        },
+        {
+          "id": "image-colosse",
+          "type": "image",
+          "asset": "images/les-conquetes-coloniales/colosse.webp",
+          "alt": "Caricature en noir et blanc. Un géant en costume d’explorateur, fusil dans le dos, se tient debout sur l’Afrique, un pied au sud, l’autre au nord. Il tend un fil entre ses deux mains écartées.",
+          "caption": "« Le colosse de Rhodes », dessin du journal anglais *Punch*, 1892. Cecil Rhodes voulait relier Le Cap au Caire par le télégraphe.",
+          "credit": "Edward Linley Sambourne, Punch. Wikimedia Commons, domaine public",
+          "width": 849,
+          "height": 1100
+        },
+        {
+          "id": "texte-france-conquete-fait",
+          "type": "prose",
+          "text": "En France, la conquête fait **débat**. Le 28 juillet **1885**, devant les députés, **Jules Ferry** défend les colonies. Il donne des raisons économiques et militaires, puis affirme que les « races supérieures » ont des droits et des devoirs envers les autres. Le 30 juillet, **Georges Clemenceau** lui répond : pour lui, cette idée sert d’excuse à la violence."
+        },
+        {
+          "id": "piege-racisme-colonial",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le racisme colonial",
+          "text": "L’idée de « races supérieures » est **fausse**. Elle a servi à justifier la domination. Aujourd’hui, la science montre qu’il n’existe qu’une seule espèce humaine, sans hiérarchie."
+        },
+        {
+          "id": "ex-argument-jules-ferry-economique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel argument de Jules Ferry est économique ?",
+          "competencies": ["c4.his.colonies.expliquer-motifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-colonies-serviront-abri-nos",
+              "text": "Les colonies serviront d’abri à nos navires.",
+              "correct": false
+            },
+            {
+              "id": "choix-nous-devons-diffuser-notre",
+              "text": "Nous devons diffuser notre civilisation.",
+              "correct": false
+            },
+            {
+              "id": "choix-colonies-acheteront-produits-nos",
+              "text": "Les colonies achèteront les produits de nos usines.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’abri pour les navires est un argument militaire. Diffuser « notre civilisation » repose sur l’idée fausse d’une supériorité."
+        },
+        {
+          "id": "ex-pourquoi-dessinateur-fait-il-rhodes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le dessinateur fait-il de Rhodes un géant ?",
+          "competencies": ["c4.his.colonies.expliquer-motifs"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-colosse"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-montrer-il-veut",
+              "text": "Pour montrer qu’il veut dominer toute l’Afrique",
+              "correct": true
+            },
+            {
+              "id": "choix-parce-rhodes-etait-plus",
+              "text": "Parce que Rhodes était le plus grand homme du monde",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-faire-peur-enfants",
+              "text": "Pour faire peur aux enfants",
+              "correct": false
+            }
+          ],
+          "explanation": "Ses pieds touchent Le Cap et Le Caire : du sud au nord du continent."
+        },
+        {
+          "id": "ex-tous-francais-sont-ils-favorables",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Tous les Français sont-ils favorables aux colonies en 1885 ?",
+          "competencies": ["c4.his.colonies.expliquer-motifs"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-deputes-comme-clemenceau",
+              "text": "Non, des députés comme Clemenceau s’y opposent.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-sans-exception",
+              "text": "Oui, sans exception.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-personne-n-veut",
+              "text": "Non, personne n’en veut.",
+              "correct": false
+            }
+          ],
+          "explanation": "Certains critiquent la violence. D’autres préfèrent préparer la reprise de l’Alsace-Lorraine, perdue en 1871."
+        }
+      ]
+    },
+    {
+      "id": "conquerir-resister",
+      "title": "Conquérir et résister",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-armees-europeennes-ont",
+          "type": "prose",
+          "text": "Les armées européennes ont des **fusils à tir rapide** et des mitrailleuses. Elles recrutent aussi beaucoup de soldats dans les colonies, comme les **tirailleurs sénégalais**, recrutés dans toute l’Afrique de l’Ouest. Les médecins ont de la **quinine**, un médicament contre le paludisme, une maladie transmise par des moustiques. Et les conquérants jouent sur les rivalités entre royaumes."
+        },
+        {
+          "id": "tableau-resistances-algerie-namibie",
+          "type": "table",
+          "headers": ["Qui résiste ?", "Où et quand ?", "Que se passe-t-il ?"],
+          "rows": [
+            [
+              "**Abd el-Kader**",
+              "Algérie, 1832-1847",
+              "Il crée un État et combat les Français quinze ans. Il se rend et il est emprisonné en France"
+            ],
+            [
+              "**Samory Touré**",
+              "Afrique de l’Ouest, 1882-1898",
+              "Il tient tête à l’armée française pendant seize ans. Il est capturé et exilé au Gabon"
+            ],
+            [
+              "**Menelik II**",
+              "Éthiopie, 1896",
+              "Il bat l’armée italienne à **Adoua**. Son pays reste indépendant"
+            ],
+            [
+              "**Les Hereros et les Namas**",
+              "Actuelle Namibie, 1904-1908",
+              "Ils se révoltent contre les Allemands, qui en tuent des dizaines de milliers : un génocide"
+            ]
+          ],
+          "caption": "Des résistances, de l’Algérie à la Namibie"
+        },
+        {
+          "id": "def-genocide",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Génocide",
+          "text": "Un **génocide** est un crime qui vise à détruire, en tout ou en partie, un peuple ou un groupe humain."
+        },
+        {
+          "id": "image-samory",
+          "type": "image",
+          "asset": "images/les-conquetes-coloniales/samory.webp",
+          "alt": "Photographie ancienne. Un homme âgé, vêtu de blanc, la tête couverte, est debout, appuyé sur un long bâton. À côté de lui, un officier en casque clair, les mains sur les hanches. D’autres soldats et des villageois les entourent.",
+          "caption": "Samory Touré prisonnier, à côté du capitaine Gouraud, en octobre 1898.",
+          "credit": "Photographie : Henri Gaden. Wikimedia Commons, domaine public",
+          "width": 960,
+          "height": 913
+        },
+        {
+          "id": "texte-conquete-algerie-commence",
+          "type": "prose",
+          "text": "La conquête de l’**Algérie** commence en **1830**. Elle est très violente : récoltes brulées, villages détruits. En **1845**, dans le Dahra, des soldats français enfument des grottes où des familles se sont réfugiées : plusieurs centaines de morts. Avec la famine et les maladies, l’Algérie perd une grande partie de ses habitants entre 1830 et 1872."
+        },
+        {
+          "id": "ex-pourquoi-samory-toure-il-debout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Samory Touré est-il debout, entouré de soldats, sur cette photographie ?",
+          "competencies": ["c4.his.colonies.decrire-conquete-resistances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-samory"
+          },
+          "choices": [
+            {
+              "id": "choix-il-commande-armee-francaise",
+              "text": "Il commande l’armée française.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-pose-pour-tableau",
+              "text": "Il pose pour un tableau de famille.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-vient-etre-capture",
+              "text": "Il vient d’être capturé.",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette image a été prise par les vainqueurs. Elle sert à montrer leur succès."
+        },
+        {
+          "id": "ex-pays-africain-bat-armee-europeenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays africain bat une armée européenne en 1896 ?",
+          "competencies": ["c4.his.colonies.decrire-conquete-resistances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-algerie",
+              "text": "L’Algérie",
+              "correct": false
+            },
+            {
+              "id": "choix-ethiopie",
+              "text": "L’Éthiopie",
+              "correct": true
+            },
+            {
+              "id": "choix-congo",
+              "text": "Le Congo",
+              "correct": false
+            }
+          ],
+          "explanation": "À Adoua, l’armée de Menelik II est nombreuse et bien équipée en fusils modernes."
+        },
+        {
+          "id": "ex-aide-armees-europeennes-conquerir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qui aide les armées européennes à conquérir ?",
+          "competencies": ["c4.his.colonies.decrire-conquete-resistances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-accord-tous-habitants",
+              "text": "L’accord de tous les habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-soldats-recrutes-sur-place",
+              "text": "Des soldats recrutés sur place",
+              "correct": true
+            },
+            {
+              "id": "choix-leurs-avions-chasse",
+              "text": "Leurs avions de chasse",
+              "correct": false
+            },
+            {
+              "id": "choix-armes-plus-modernes",
+              "text": "Des armes plus modernes",
+              "correct": true
+            }
+          ],
+          "explanation": "Les avions de guerre n’existent pas encore. Et les habitants, souvent, résistent."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’Inde appartient à l’empire {}. L’Algérie appartient à l’empire {}.",
+          "bank": ["allemand", "belge", "britannique", "français"],
+          "expected": ["britannique", "français"],
+          "explanation": "Ce sont les deux plus grands empires. L’Inde est souvent appelée le « joyau » de l’empire britannique."
+        },
+        {
+          "id": "ex-but-conference-berlin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but de la conférence de Berlin ?",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-rendre-afrique-africains",
+              "text": "Rendre l’Afrique aux Africains",
+              "correct": false
+            },
+            {
+              "id": "choix-organiser-conquete-afrique-entre",
+              "text": "Organiser la conquête de l’Afrique entre Européens",
+              "correct": true
+            },
+            {
+              "id": "choix-abolir-frontieres-europe",
+              "text": "Abolir les frontières en Europe",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle fixe des règles. Le partage lui-même se fait ensuite, par des traités et des conquêtes."
+        },
+        {
+          "id": "ex-nous-apportons-civilisation-mot-critique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Nous apportons la civilisation. » Quel mot critique peux-tu utiliser pour analyser cette phrase ?",
+          "competencies": ["c4.his.colonies.expliquer-motifs"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-preuve-scientifique",
+              "text": "Une preuve scientifique",
+              "correct": false
+            },
+            {
+              "id": "choix-loi-physique",
+              "text": "Une loi physique",
+              "correct": false
+            },
+            {
+              "id": "choix-justification",
+              "text": "Une justification",
+              "correct": true
+            }
+          ],
+          "explanation": "Une justification est une raison donnée pour rendre acceptable ce que l’on fait. Il faut la confronter aux faits."
+        },
+        {
+          "id": "ex-combien-temps-abd-el-kader",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien de temps Abd el-Kader résiste-t-il, de 1832 à 1847 ?",
+          "competencies": ["c4.his.colonies.decrire-conquete-resistances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-15-ans",
+              "text": "15 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-5-ans",
+              "text": "5 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-50-ans",
+              "text": "50 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "1847 − 1832 = 15. Il est admiré même par certains de ses ennemis. Il meurt à Damas en 1883."
+        },
+        {
+          "id": "ex-continent-presque-entierement-colonise-entre",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel continent est presque entièrement colonisé entre 1880 et 1914 ?",
+          "competencies": ["c4.his.colonies.localiser-empires"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["Afrique", "l’Afrique", "Afrique."],
+          "caseSensitive": false,
+          "explanation": "En 1914, seuls l’Éthiopie et le Liberia sont indépendants."
+        }
+      ]
+    }
+  ]
+}

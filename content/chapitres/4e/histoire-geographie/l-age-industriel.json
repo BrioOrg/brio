@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "id": "l-age-industriel",
+  "title": "L’Europe de la révolution industrielle",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 26,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer la révolution des énergies et des machines",
+            "décrire les paysages et les transports nouveaux",
+            "expliquer comment la science change le regard sur le monde"
+          ]
+        },
+        {
+          "id": "texte-1800-on-voyage",
+          "type": "prose",
+          "text": "En 1800, on voyage à pied, à cheval ou à la voile. En 1900, on prend le train, on envoie des télégrammes et on allume l’électricité. Que s’est-il passé en **un siècle** ?"
+        },
+        {
+          "id": "ex-avant-machines-ou-vient-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Avant les machines, d’où vient surtout l’énergie ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-petrole",
+              "text": "Du pétrole",
+              "correct": false
+            },
+            {
+              "id": "choix-vent-eau",
+              "text": "Du vent et de l’eau",
+              "correct": true
+            },
+            {
+              "id": "choix-centrales-nucleaires",
+              "text": "Des centrales nucléaires",
+              "correct": false
+            },
+            {
+              "id": "choix-muscles",
+              "text": "Des muscles",
+              "correct": true
+            }
+          ],
+          "explanation": "Hommes, chevaux, moulins à vent, moulins à eau et bois pour le feu."
+        },
+        {
+          "id": "ex-ou-fabrique-t-on-plupart",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où fabrique-t-on la plupart des objets vers 1750 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-dans-grandes-usines",
+              "text": "Dans de grandes usines",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-entrepots-automatiques",
+              "text": "Dans des entrepôts automatiques",
+              "correct": false
+            },
+            {
+              "id": "choix-dans-petits-ateliers-ou",
+              "text": "Dans de petits ateliers ou à la maison",
+              "correct": true
+            }
+          ],
+          "explanation": "Un artisan et quelques aides, souvent avec des outils à main."
+        }
+      ]
+    },
+    {
+      "id": "energies-machines-nouvelles",
+      "title": "Des énergies et des machines nouvelles",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-industrialisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Industrialisation",
+          "text": "L’**industrialisation** est le passage d’une économie dominée par l’agriculture et l’artisanat à une économie où l’**usine** et les **machines** prennent une grande place. On parle souvent de **révolution industrielle**."
+        },
+        {
+          "id": "texte-tout-commence-grande",
+          "type": "prose",
+          "text": "Tout commence en **Grande-Bretagne**, à la fin du XVIIIe siècle. Le pays a du **charbon**, des capitaux, des colonies et des inventeurs. Il achète du coton, souvent cultivé par des esclaves en Amérique. **James Watt** améliore la **machine à vapeur** à partir de 1769. Elle brule du charbon, chauffe de l’eau, et la vapeur fait tourner des roues."
+        },
+        {
+          "id": "tableau-deux-vagues-inventions",
+          "type": "table",
+          "headers": [
+            "Ce que l’on compare",
+            "Première industrialisation",
+            "Seconde industrialisation"
+          ],
+          "rows": [
+            [
+              "Quand ?",
+              "à partir des années 1780 en Grande-Bretagne, plus tard ailleurs",
+              "à partir des années 1880"
+            ],
+            ["Énergies", "charbon et vapeur", "on ajoute l’**électricité** et le **pétrole**"],
+            ["Industries", "textile, fer", "acier, chimie, automobile"],
+            ["Inventions", "métier mécanique, locomotive", "ampoule, téléphone, moteur à essence"]
+          ],
+          "caption": "Deux vagues d’inventions"
+        },
+        {
+          "id": "piege-revolution-lente",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une révolution lente",
+          "text": "Une nouvelle énergie ne remplace pas l’ancienne : elle **s’ajoute**. En 1900, on utilise encore beaucoup de bois, de chevaux et de moulins. Et en France, plus de la moitié des habitants vivent encore à la campagne."
+        },
+        {
+          "id": "texte-entreprise-change-aussi",
+          "type": "prose",
+          "text": "L’entreprise change aussi. Construire une usine coute cher. Des banques prêtent de l’argent. Des milliers de personnes achètent des **actions**, c’est-à-dire de petites parts d’une société. Ce système où des propriétaires privés investissent pour faire du profit s’appelle le **capitalisme**."
+        },
+        {
+          "id": "ex-energie-fait-tourner-premieres-machines",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle énergie fait tourner les premières machines à vapeur ?",
+          "competencies": ["c4.his.industrie.expliquer-revolution-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-charbon",
+              "text": "Le charbon",
+              "correct": true
+            },
+            {
+              "id": "choix-petrole",
+              "text": "Le pétrole",
+              "correct": false
+            },
+            {
+              "id": "choix-electricite",
+              "text": "L’électricité",
+              "correct": false
+            }
+          ],
+          "explanation": "Le charbon chauffe l’eau, qui devient vapeur. Le pétrole et l’électricité se répandent à la fin du siècle."
+        },
+        {
+          "id": "ex-pourquoi-industrialisation-commence-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’industrialisation commence-t-elle en Grande-Bretagne ?",
+          "competencies": ["c4.his.industrie.expliquer-revolution-energetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-elle-n-aucune-colonie",
+              "text": "Elle n’a aucune colonie.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-beaucoup-charbon",
+              "text": "Elle a beaucoup de charbon.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-interdit-inventions",
+              "text": "Elle interdit les inventions.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-capitaux-investir",
+              "text": "Elle a des capitaux à investir.",
+              "correct": true
+            }
+          ],
+          "explanation": "Plusieurs causes se combinent. Le commerce colonial a aussi apporté du coton et des profits."
+        },
+        {
+          "id": "ex-veut-dire-energie-s-ajoute",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « une énergie s’ajoute aux autres » ?",
+          "competencies": ["c4.his.industrie.expliquer-revolution-energetique"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ancienne-energie-disparait-aussitot",
+              "text": "L’ancienne énergie disparait aussitôt.",
+              "correct": false
+            },
+            {
+              "id": "choix-ancienne-energie-encore-utilisee",
+              "text": "L’ancienne énergie est encore utilisée.",
+              "correct": true
+            },
+            {
+              "id": "choix-deux-energies-sont-melangees",
+              "text": "Deux énergies sont mélangées dans un moteur.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le charbon n’a pas supprimé le bois. De même, le pétrole n’a pas fait disparaitre le charbon."
+        }
+      ]
+    },
+    {
+      "id": "paysages-transformes",
+      "title": "Des paysages transformés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-coalbrookdale",
+          "type": "image",
+          "asset": "images/l-age-industriel/coalbrookdale.webp",
+          "alt": "Peinture d’une vallée, la nuit. Derrière des maisons et des cheminées sombres, d’immenses flammes et des fumées orange éclairent le ciel. Au premier plan, des chevaux tirent un chariot sur un chemin encombré de grosses pièces de métal.",
+          "caption": "Les hauts-fourneaux de Coalbrookdale, en Angleterre, la nuit. Tableau de Loutherbourg, 1801.",
+          "credit": "Philippe-Jacques de Loutherbourg. Science Museum, Londres. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 818
+        },
+        {
+          "id": "texte-regions-entieres-changent",
+          "type": "prose",
+          "text": "Des régions entières changent de visage : les **pays noirs**, où l’on extrait le charbon. On y voit des puits de mine, des **terrils** (collines de déchets), des cheminées et des rangées de maisons d’ouvriers. C’est le cas du Nord de la France, de la **Ruhr** en Allemagne ou du centre de l’Angleterre."
+        },
+        {
+          "id": "carte-industrie",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe industrielle vers 1900. Des zones industrielles sont placées au centre de l’Angleterre, dans le nord de la France et en Belgique, et dans la Ruhr, en Allemagne. Des villes : Londres, Manchester, Paris, Lille, Le Creusot, Berlin.",
+          "caption": "Quelques grandes régions industrielles vers 1900",
+          "places": [
+            {
+              "name": "Manchester",
+              "at": [-2.24, 53.48],
+              "side": "above"
+            },
+            {
+              "name": "Londres",
+              "at": [-0.12, 51.5],
+              "side": "left"
+            },
+            {
+              "name": "Lille",
+              "at": [3.06, 50.63],
+              "side": "left"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Le Creusot",
+              "at": [4.43, 46.8],
+              "side": "below"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.52],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Centre de l’Angleterre",
+              "tone": 1,
+              "ring": [
+                [-3.1, 53.9],
+                [-1.1, 53.9],
+                [-1, 52.2],
+                [-2.9, 52.2]
+              ]
+            },
+            {
+              "name": "Nord de la France et Belgique",
+              "tone": 2,
+              "ring": [
+                [2.6, 50.9],
+                [6.1, 50.9],
+                [6.1, 50.2],
+                [3.2, 50.1]
+              ]
+            },
+            {
+              "name": "Ruhr",
+              "tone": 3,
+              "ring": [
+                [6.5, 51.7],
+                [7.9, 51.7],
+                [7.9, 51.2],
+                [6.5, 51.2]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "image-gare",
+          "type": "image",
+          "asset": "images/l-age-industriel/gare.webp",
+          "alt": "Peinture d’une gare. Sous une grande verrière de métal et de verre, deux locomotives avancent vers nous. Des nuages de vapeur blanche et bleue remplissent l’espace. De petites silhouettes attendent au bord des voies.",
+          "caption": "La gare Saint-Lazare, à Paris, peinte par Claude Monet en 1877.",
+          "credit": "Claude Monet. Harvard Art Museums. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 1035
+        },
+        {
+          "id": "graphique-reseau-chemins-fer",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Le réseau de chemins de fer en France",
+          "xLabel": "Année",
+          "yLabel": "Milliers de kilomètres",
+          "yMax": 50,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Milliers de kilomètres",
+              "data": [
+                {
+                  "label": "1850",
+                  "value": 3
+                },
+                {
+                  "label": "1870",
+                  "value": 17
+                },
+                {
+                  "label": "1890",
+                  "value": 33
+                },
+                {
+                  "label": "1910",
+                  "value": 40
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en milliers de kilomètres. 1850 : 3 ; 1870 : 17 ; 1890 : 33 ; 1910 : 40.",
+          "caption": "Ordres de grandeur arrondis, lignes principales."
+        },
+        {
+          "id": "ex-apres-graphique-combien-milliers-kilometres",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D’après le graphique, de combien de milliers de kilomètres le réseau s’allonge-t-il entre 1850 et 1910 ?",
+          "competencies": ["c4.his.industrie.decrire-paysages-transformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 37,
+          "tolerance": 0,
+          "unit": "milliers de km",
+          "explanation": "40 − 3 = 37, donc 37 000 km de plus en 60 ans."
+        },
+        {
+          "id": "texte-chemin-fer-bouleverse",
+          "type": "prose",
+          "text": "Le **chemin de fer** bouleverse la vie. Vers 1830, il faut plus de trois jours en voiture à chevaux pour aller de Paris à Marseille. En 1860, le train met moins de 20 heures. Les villes grossissent autour des gares. Les journaux et les marchandises arrivent partout. En **1891**, toute la France adopte la même heure."
+        },
+        {
+          "id": "ex-sur-tableau-loutherbourg-ou-vient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur le tableau de Loutherbourg, d’où vient la lumière ?",
+          "competencies": ["c4.his.industrie.decrire-paysages-transformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-coalbrookdale"
+          },
+          "choices": [
+            {
+              "id": "choix-soleil-midi",
+              "text": "Du soleil de midi",
+              "correct": false
+            },
+            {
+              "id": "choix-feu-artifice",
+              "text": "D’un feu d’artifice",
+              "correct": false
+            },
+            {
+              "id": "choix-fourneaux-ou-on-fabrique",
+              "text": "Des fourneaux où l’on fabrique le fer",
+              "correct": true
+            }
+          ],
+          "explanation": "L’usine travaille jour et nuit. Le peintre la montre à la fois belle et effrayante."
+        },
+        {
+          "id": "ex-pourquoi-pays-noirs-s-appellent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les « pays noirs » s’appellent-ils ainsi ?",
+          "competencies": ["c4.his.industrie.decrire-paysages-transformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cause-charbon-fumees",
+              "text": "À cause du charbon et des fumées",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-fait-nuit",
+              "text": "Il y fait nuit toute l’année.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-y-cultive-ble",
+              "text": "On y cultive du blé noir.",
+              "correct": false
+            }
+          ],
+          "explanation": "La poussière de charbon se dépose partout. Dans le Nord, certains terrils sont aujourd’hui protégés comme patrimoine."
+        }
+      ]
+    },
+    {
+      "id": "science-change-regard-sur-monde",
+      "title": "La science change le regard sur le monde",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-savants-observent-mesurent",
+          "type": "prose",
+          "text": "Les savants observent, mesurent et font des **expériences**. Peu à peu, la science se sépare de la religion : elle cherche des causes **naturelles**, que l’on peut vérifier."
+        },
+        {
+          "id": "image-pasteur",
+          "type": "image",
+          "asset": "images/l-age-industriel/pasteur.webp",
+          "alt": "Peinture d’un homme à la barbe grise dans un laboratoire. Il regarde avec attention un flacon de verre où pend un petit morceau de matière. Dans l’autre main, il tient une feuille. Autour de lui, des flacons, des tubes et des livres.",
+          "caption": "Louis Pasteur dans son laboratoire, peint par Albert Edelfelt en 1885.",
+          "credit": "Albert Edelfelt. Musée d’Orsay, Paris. Wikimedia Commons, domaine public",
+          "width": 904,
+          "height": 1100
+        },
+        {
+          "id": "liste-louis-pasteur-montre",
+          "type": "list",
+          "items": [
+            "**Louis Pasteur** montre que des **microbes** causent des maladies. En **1885**, il vaccine avec succès un enfant mordu par un chien enragé.",
+            "**Charles Darwin** publie *L’Origine des espèces* en **1859**. Il explique que les espèces **évoluent** au cours du temps. Des croyants y voient une attaque contre le récit biblique de la Création ; d’autres acceptent ses idées.",
+            "**Marie Curie** étudie la radioactivité. Elle reçoit le prix Nobel en **1903**, puis en **1911**."
+          ]
+        },
+        {
+          "id": "texte-beaucoup-pensent-alors",
+          "type": "prose",
+          "text": "Beaucoup pensent alors que la science apportera un progrès sans fin. Cette confiance a aussi un côté sombre : certains détournent l’idée d’évolution pour classer les êtres humains en « races » supérieures et inférieures. C’est **faux** : tous les êtres humains appartiennent à une seule espèce."
+        },
+        {
+          "id": "ex-montre-pasteur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre Pasteur ?",
+          "competencies": ["c4.his.industrie.expliquer-progres-scientifiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-maladies-viennent-toujours-froid",
+              "text": "Les maladies viennent toujours du froid.",
+              "correct": false
+            },
+            {
+              "id": "choix-vaccins-sont-inutiles",
+              "text": "Les vaccins sont inutiles.",
+              "correct": false
+            },
+            {
+              "id": "choix-microbes-peuvent-causer-maladies",
+              "text": "Des microbes peuvent causer des maladies.",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette découverte change la médecine : on se lave les mains, on stérilise les instruments, on vaccine."
+        },
+        {
+          "id": "ex-pourquoi-livre-darwin-provoque-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le livre de Darwin provoque-t-il un grand débat ?",
+          "competencies": ["c4.his.industrie.expliquer-progres-scientifiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-affirme-terre-plate",
+              "text": "Il affirme que la Terre est plate.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-semble-contredire-recit",
+              "text": "Il semble contredire le récit de la Création dans la Bible.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-defend-esclavage",
+              "text": "Il défend l’esclavage.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il explique la diversité des espèces par des causes naturelles. La science ne s’appuie plus sur un texte religieux."
+        },
+        {
+          "id": "ex-sur-portrait-quels-objets-montrent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur le portrait, quels objets montrent la méthode de Pasteur ?",
+          "competencies": ["c4.his.industrie.expliquer-progres-scientifiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-pasteur"
+          },
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-epee",
+              "text": "L’épée",
+              "correct": false
+            },
+            {
+              "id": "choix-livres-feuille-il-tient",
+              "text": "Les livres et la feuille qu’il tient",
+              "correct": true
+            },
+            {
+              "id": "choix-croix",
+              "text": "La croix",
+              "correct": false
+            },
+            {
+              "id": "choix-flacons-verre",
+              "text": "Les flacons de verre",
+              "correct": true
+            }
+          ],
+          "explanation": "Il observe, il essaie, il note. Le peintre le montre au travail, pas en costume de cérémonie."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.industrie.expliquer-revolution-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La première industrialisation utilise surtout le {}. La seconde ajoute le pétrole et l’{}.",
+          "bank": ["charbon", "eau", "électricité", "uranium"],
+          "expected": ["charbon", "électricité"],
+          "explanation": "Les deux vagues se suivent, mais l’ancienne énergie reste très utilisée."
+        },
+        {
+          "id": "ex-element-ne-fait-pas-partie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel élément ne fait pas partie d’un paysage industriel de 1880 ?",
+          "competencies": ["c4.his.industrie.decrire-paysages-transformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-aeroport",
+              "text": "Un aéroport",
+              "correct": true
+            },
+            {
+              "id": "choix-terril",
+              "text": "Un terril",
+              "correct": false
+            },
+            {
+              "id": "choix-cheminee-usine",
+              "text": "Une cheminée d’usine",
+              "correct": false
+            }
+          ],
+          "explanation": "Le premier vol d’un avion à moteur des frères Wright date de 1903."
+        },
+        {
+          "id": "ex-effet-chemin-fer-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel effet le chemin de fer a-t-il sur la vie des Français ?",
+          "competencies": ["c4.his.industrie.decrire-paysages-transformes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-villes-se-vident",
+              "text": "Les villes se vident.",
+              "correct": false
+            },
+            {
+              "id": "choix-journaux-arrivent-partout",
+              "text": "Les journaux arrivent partout.",
+              "correct": true
+            },
+            {
+              "id": "choix-chaque-ville-garde-sa",
+              "text": "Chaque ville garde sa propre heure.",
+              "correct": false
+            },
+            {
+              "id": "choix-on-voyage-plus-vite",
+              "text": "On voyage plus vite.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un train a besoin d’horaires communs : il fallait la même heure dans toutes les gares."
+        },
+        {
+          "id": "ex-savant-annonce-decouverte-doit-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un savant annonce une découverte. Que doit-il faire pour convaincre les autres ?",
+          "competencies": ["c4.his.industrie.expliquer-progres-scientifiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-demander-roi-signer",
+              "text": "Demander au roi de signer",
+              "correct": false
+            },
+            {
+              "id": "choix-montrer-experiences-on-peut",
+              "text": "Montrer des expériences que l’on peut refaire",
+              "correct": true
+            },
+            {
+              "id": "choix-dire-il-certain",
+              "text": "Dire qu’il en est certain",
+              "correct": false
+            }
+          ],
+          "explanation": "Une connaissance scientifique se vérifie. C’est ce qui la distingue d’une opinion ou d’une croyance."
+        },
+        {
+          "id": "ex-dans-pays-industrialisation-commence-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel pays l’industrialisation commence-t-elle ?",
+          "competencies": ["c4.his.industrie.expliquer-revolution-energetique"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "En France",
+              "correct": false
+            },
+            {
+              "id": "choix-russie",
+              "text": "En Russie",
+              "correct": false
+            },
+            {
+              "id": "choix-grande-bretagne",
+              "text": "En Grande-Bretagne",
+              "correct": true
+            }
+          ],
+          "explanation": "Puis viennent la Belgique, la France, l’Allemagne et les États-Unis."
+        }
+      ]
+    }
+  ]
+}

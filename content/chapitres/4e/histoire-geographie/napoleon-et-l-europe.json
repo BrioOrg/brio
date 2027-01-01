@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "id": "napoleon-et-l-europe",
+  "title": "Napoléon Bonaparte, la France et l’Europe",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter comment Bonaparte prend le pouvoir",
+            "expliquer ses grandes réformes",
+            "décrire l’Europe de Napoléon et ceux qui lui résistent"
+          ]
+        },
+        {
+          "id": "texte-1789-napoleon-bonaparte",
+          "type": "prose",
+          "text": "En 1789, **Napoléon Bonaparte** est un jeune officier né en Corse, sans fortune. Quinze ans plus tard, il est **empereur des Français**. A-t-il sauvé la Révolution, ou l’a-t-il arrêtée ?"
+        },
+        {
+          "id": "ex-regime-proclame-france-septembre-1792",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime est proclamé en France en septembre 1792 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-republique",
+              "text": "La République",
+              "correct": true
+            },
+            {
+              "id": "choix-empire",
+              "text": "L’Empire",
+              "correct": false
+            },
+            {
+              "id": "choix-monarchie-absolue",
+              "text": "La monarchie absolue",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est la Première République. Elle est affaiblie par la guerre et les divisions."
+        },
+        {
+          "id": "ex-veut-dire-coup-etat",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « coup d’État » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-gagner-election",
+              "text": "Gagner une élection",
+              "correct": false
+            },
+            {
+              "id": "choix-prendre-pouvoir-par-force",
+              "text": "Prendre le pouvoir par la force, contre les règles",
+              "correct": true
+            },
+            {
+              "id": "choix-heriter-trone",
+              "text": "Hériter du trône",
+              "correct": false
+            }
+          ],
+          "explanation": "Un coup d’État est illégal : il ne respecte pas la constitution."
+        }
+      ]
+    },
+    {
+      "id": "general-empereur",
+      "title": "Du général à l’empereur",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "etapes-prise-pouvoir",
+          "type": "steps",
+          "title": "La prise du pouvoir",
+          "steps": [
+            {
+              "text": "**1796-1799.** Ses victoires en **Italie**, puis son expédition en **Égypte**, le rendent célèbre."
+            },
+            {
+              "text": "**9 et 10 novembre 1799.** Il prend le pouvoir par un **coup d’État**, avec l’aide de soldats. On l’appelle le **18 Brumaire**, d’après le calendrier de la Révolution."
+            },
+            {
+              "text": "**1799-1804, le Consulat.** Bonaparte est **Premier consul**. Il décide de presque tout."
+            },
+            {
+              "text": "**2 décembre 1804.** Il se fait sacrer empereur sous le nom de **Napoléon Ier**."
+            }
+          ]
+        },
+        {
+          "id": "image-sacre",
+          "type": "image",
+          "asset": "images/napoleon-et-l-europe/sacre.webp",
+          "alt": "Très grand tableau dans une église. Au centre, Napoléon, en habit rouge et blanc, lève une couronne au-dessus d’une femme agenouillée. Derrière lui, le pape est assis. Une foule de gens richement vêtus les entoure.",
+          "caption": "Le sacre de Napoléon à Notre-Dame de Paris, peint par Jacques-Louis David entre 1805 et 1807.",
+          "credit": "Jacques-Louis David. Musée du Louvre, Paris. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "id": "texte-pape-mais-napoleon",
+          "type": "prose",
+          "text": "Le pape est là, mais Napoléon se **couronne lui-même**, puis couronne sa femme **Joséphine**. Il montre qu’il ne doit son pouvoir à personne. Le peintre, lui, travaille pour l’empereur. Il a même peint la mère de Napoléon au centre, alors qu’elle était **absente** ce jour-là."
+        },
+        {
+          "id": "def-propagande",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Propagande",
+          "text": "La **propagande** est l’ensemble des moyens utilisés pour faire admirer un pouvoir ou faire croire à une idée : tableaux, journaux, fêtes, monuments."
+        },
+        {
+          "id": "texte-napoleon-demande-avis",
+          "type": "prose",
+          "text": "Napoléon demande l’avis des Français par **plébiscite** : on répond oui ou non à une question déjà prête. Mais le vote n’est pas secret, et les résultats sont parfois **truqués**. Les journaux sont censurés, et la police surveille les opposants."
+        },
+        {
+          "id": "ex-comment-bonaparte-arrive-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment Bonaparte arrive-t-il au pouvoir en 1799 ?",
+          "competencies": ["c4.his.empire.raconter-prise-pouvoir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-par-election-libre",
+              "text": "Par une élection libre",
+              "correct": false
+            },
+            {
+              "id": "choix-heritant-louis-xvi",
+              "text": "En héritant de Louis XVI",
+              "correct": false
+            },
+            {
+              "id": "choix-par-coup-etat",
+              "text": "Par un coup d’État",
+              "correct": true
+            }
+          ],
+          "explanation": "Des soldats chassent des députés de leur salle. C’est la fin du Directoire."
+        },
+        {
+          "id": "ex-pourquoi-david-peint-il-mere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi David peint-il la mère de Napoléon alors qu’elle était absente ?",
+          "competencies": ["c4.his.empire.raconter-prise-pouvoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-sacre"
+          },
+          "choices": [
+            {
+              "id": "choix-il-ne-connaissait-pas",
+              "text": "Il ne connaissait pas la famille.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-arrivee-retard",
+              "text": "Elle est arrivée en retard.",
+              "correct": false
+            },
+            {
+              "id": "choix-tableau-doit-montrer-image",
+              "text": "Le tableau doit montrer une image idéale du pouvoir.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un tableau officiel est un outil de propagande. Il ne dit pas toujours la vérité."
+        },
+        {
+          "id": "ex-pourquoi-plebiscite-n-il-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un plébiscite n’est-il pas une vraie élection ?",
+          "competencies": ["c4.his.empire.raconter-prise-pouvoir"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-on-ne-choisit-pas",
+              "text": "On ne choisit pas entre plusieurs personnes ou projets.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-vote-12",
+              "text": "On y vote à 12 ans.",
+              "correct": false
+            },
+            {
+              "id": "choix-seuls-etrangers-votent",
+              "text": "Seuls les étrangers votent.",
+              "correct": false
+            }
+          ],
+          "explanation": "On dit oui ou non à celui qui gouverne déjà, sous les yeux de ses agents."
+        }
+      ]
+    },
+    {
+      "id": "reorganiser-france",
+      "title": "Réorganiser la France",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-cabinet",
+          "type": "image",
+          "asset": "images/napoleon-et-l-europe/cabinet.webp",
+          "alt": "Portrait en pied de Napoléon, debout dans un bureau, la main dans son gilet. Une bougie presque finie est posée derrière lui. L’horloge marque quatre heures passées. Un rouleau de papier et une épée sont posés près de lui.",
+          "caption": "Napoléon dans son cabinet de travail, peint par David en 1812. La bougie et l’horloge disent qu’il a travaillé toute la nuit.",
+          "credit": "Jacques-Louis David. National Gallery of Art, Washington. Wikimedia Commons, domaine public",
+          "width": 659,
+          "height": 1100
+        },
+        {
+          "id": "tableau-reformes-durent",
+          "type": "table",
+          "headers": ["Réforme", "À quoi elle sert"],
+          "rows": [
+            [
+              "**Les préfets** (1800)",
+              "Dans chaque département, un préfet nommé par le chef de l’État fait appliquer ses ordres"
+            ],
+            [
+              "**La Banque de France** (1800)",
+              "Prêter de l’argent et émettre des billets ; le **franc** devient une monnaie stable en 1803"
+            ],
+            [
+              "**Le Concordat** (1801)",
+              "Un accord avec le pape : l’Église catholique retrouve sa place, mais l’État nomme les évêques et paie les prêtres"
+            ],
+            [
+              "**Les lycées** (1802)",
+              "Former des officiers et des fonctionnaires, garçons seulement"
+            ],
+            ["**Le Code civil** (1804)", "Les mêmes lois pour tous les Français"]
+          ],
+          "caption": "Des réformes qui durent"
+        },
+        {
+          "id": "def-code-civil",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Le Code civil",
+          "text": "Le **Code civil** rassemble en un livre les lois sur la famille, la propriété et les contrats. Il garde des acquis de la Révolution : l’**égalité devant la loi**, la fin des privilèges, le mariage à la mairie."
+        },
+        {
+          "id": "texte-mais-code-place",
+          "type": "prose",
+          "text": "Mais ce code place la femme mariée sous l’autorité de son mari. Une loi de 1803 interdit aussi aux ouvriers de s’unir pour défendre leur salaire. Et en **1802**, Bonaparte **rétablit l’esclavage** dans les colonies. Une partie des promesses de 1789 recule."
+        },
+        {
+          "id": "ex-role-prefet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le rôle d’un préfet ?",
+          "competencies": ["c4.his.empire.expliquer-reformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-diriger-lycee",
+              "text": "Diriger un lycée",
+              "correct": false
+            },
+            {
+              "id": "choix-faire-appliquer-decisions-pouvoir",
+              "text": "Faire appliquer les décisions du pouvoir dans un département",
+              "correct": true
+            },
+            {
+              "id": "choix-celebrer-messe",
+              "text": "Célébrer la messe",
+              "correct": false
+            }
+          ],
+          "explanation": "Il est nommé par le chef de l’État. La fonction existe toujours aujourd’hui."
+        },
+        {
+          "id": "ex-acquis-revolution-code-civil-garde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel acquis de la Révolution le Code civil garde-t-il ?",
+          "competencies": ["c4.his.empire.expliquer-reformes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-egalite-entre-mari-femme",
+              "text": "L’égalité entre mari et femme",
+              "correct": false
+            },
+            {
+              "id": "choix-egalite-hommes-devant-loi",
+              "text": "L’égalité des hommes devant la loi",
+              "correct": true
+            },
+            {
+              "id": "choix-abolition-esclavage",
+              "text": "L’abolition de l’esclavage",
+              "correct": false
+            }
+          ],
+          "explanation": "L’égalité a des limites : l’épouse doit obéir, et l’esclavage est rétabli dans les colonies."
+        },
+        {
+          "id": "ex-quels-details-portrait-montrent-chef",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels détails du portrait montrent un chef qui travaille beaucoup ?",
+          "competencies": ["c4.his.empire.expliquer-reformes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-cabinet"
+          },
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-couronne-sur-tete",
+              "text": "La couronne sur la tête",
+              "correct": false
+            },
+            {
+              "id": "choix-horloge",
+              "text": "L’horloge",
+              "correct": true
+            },
+            {
+              "id": "choix-cheval-blanc",
+              "text": "Le cheval blanc",
+              "correct": false
+            },
+            {
+              "id": "choix-bougie-presque-finie",
+              "text": "La bougie presque finie",
+              "correct": true
+            }
+          ],
+          "explanation": "Le tableau ne montre ni couronne ni cheval. Il veut donner l’image d’un homme sérieux, au service de son pays."
+        }
+      ]
+    },
+    {
+      "id": "europe-dominee-peuples-resistent",
+      "title": "Une Europe dominée, des peuples qui résistent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "carte-empire",
+          "type": "map",
+          "base": "europe-large",
+          "alt": "Carte de l’Europe de Napoléon. Victoires : Austerlitz et Iéna. Défaites : Trafalgar, Leipzig, Waterloo. Révolte à Madrid. Une route va du fleuve Niémen, à la frontière russe, jusqu’à Moscou en 1812.",
+          "caption": "Les guerres de Napoléon",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Austerlitz, 1805",
+              "at": [16.76, 49.13],
+              "side": "below"
+            },
+            {
+              "name": "Iéna, 1806",
+              "at": [11.6, 50.93],
+              "side": "below"
+            },
+            {
+              "name": "Trafalgar, 1805",
+              "at": [-6, 36.2],
+              "side": "right"
+            },
+            {
+              "name": "Madrid, 1808",
+              "at": [-3.7, 40.4],
+              "side": "above"
+            },
+            {
+              "name": "Leipzig, 1813",
+              "at": [12.37, 51.34],
+              "side": "above"
+            },
+            {
+              "name": "Waterloo, 1815",
+              "at": [4.4, 50.7],
+              "side": "left"
+            },
+            {
+              "name": "Moscou, 1812",
+              "at": [37.6, 55.75],
+              "side": "above"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Campagne de Russie, 1812",
+              "tone": 2,
+              "path": [
+                [23.9, 54.9],
+                [25.3, 54.7],
+                [32, 54.8],
+                [37.2, 55.6]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-bataille-defaite-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Quelle bataille est une défaite sur mer, au sud de l’Espagne ?",
+          "competencies": ["c4.his.empire.decrire-europe-napoleonienne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-austerlitz",
+              "text": "Austerlitz",
+              "correct": false
+            },
+            {
+              "id": "choix-waterloo",
+              "text": "Waterloo",
+              "correct": false
+            },
+            {
+              "id": "choix-trafalgar",
+              "text": "Trafalgar",
+              "correct": true
+            }
+          ],
+          "explanation": "Après Trafalgar, Napoléon ne peut plus envahir l’Angleterre."
+        },
+        {
+          "id": "texte-napoleon-fait-guerre",
+          "type": "prose",
+          "text": "Napoléon fait la guerre presque sans arrêt. Il bat l’Autriche et la Russie à **Austerlitz** (1805), puis la Prusse à **Iéna** (1806). Sur mer, l’Angleterre gagne à **Trafalgar** (1805). En **1811**, l’Empire compte **130 départements**, de Rome à Hambourg. Des frères de Napoléon sont rois de pays voisins."
+        },
+        {
+          "id": "texte-dans-pays-conquis",
+          "type": "prose",
+          "text": "Dans les pays conquis, les Français suppriment des privilèges et appliquent le Code civil. Mais ils lèvent aussi des impôts, prennent des soldats et des œuvres d’art. Le **sentiment national**, l’attachement à son peuple et à son pays, grandit contre eux."
+        },
+        {
+          "id": "image-mayo",
+          "type": "image",
+          "asset": "images/napoleon-et-l-europe/mayo.webp",
+          "alt": "Peinture sombre, la nuit. À droite, une rangée de soldats vus de dos vise des hommes avec leurs fusils. Au centre, éclairé par une lanterne, un homme en chemise blanche lève les bras. Des morts sont étendus au sol.",
+          "caption": "*Le 3 mai 1808*, de Francisco de Goya, 1814. Des soldats français fusillent des habitants de Madrid révoltés la veille.",
+          "credit": "Francisco de Goya. Musée du Prado, Madrid. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 989
+        },
+        {
+          "id": "texte-1812-napoleon-entre",
+          "type": "prose",
+          "text": "En **1812**, Napoléon entre en **Russie** avec plus de 500 000 soldats venus de toute l’Europe. Les combats, la faim, les maladies et le froid détruisent cette armée. Il **abdique** (il renonce au trône) en **1814**, revient au pouvoir de mars à juin 1815 (les **Cent-Jours**), puis perd à **Waterloo** le 18 juin **1815**. Ces guerres ont fait des **millions de morts** en Europe."
+        },
+        {
+          "id": "ex-dans-3-mai-1808-cote",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans *Le 3 mai 1808*, de quel côté est le peintre ?",
+          "competencies": ["c4.his.empire.decrire-europe-napoleonienne"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-mayo"
+          },
+          "choices": [
+            {
+              "id": "choix-cote-espagnols-fusilles",
+              "text": "Du côté des Espagnols fusillés",
+              "correct": true
+            },
+            {
+              "id": "choix-cote-soldats-francais",
+              "text": "Du côté des soldats français",
+              "correct": false
+            },
+            {
+              "id": "choix-aucun-cote",
+              "text": "D’aucun côté",
+              "correct": false
+            }
+          ],
+          "explanation": "La lumière tombe sur les victimes, et on voit leurs visages. Les soldats, eux, n’ont pas de visage."
+        },
+        {
+          "id": "ex-pourquoi-peuples-liberes-privileges-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des peuples libérés de privilèges se révoltent-ils contre Napoléon ?",
+          "competencies": ["c4.his.empire.decrire-europe-napoleonienne"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-veulent-payer-plus",
+              "text": "Ils veulent payer plus d’impôts.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ne-connaissent-pas",
+              "text": "Ils ne connaissent pas la liberté.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-subissent-impots-armee",
+              "text": "Ils subissent des impôts, l’armée et une domination étrangère.",
+              "correct": true
+            }
+          ],
+          "explanation": "On peut apprécier une réforme et refuser l’occupation de son pays."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.empire.raconter-prise-pouvoir"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Bonaparte prend le pouvoir en {}. Il devient empereur en {}.",
+          "bank": ["1789", "1799", "1804", "1815"],
+          "expected": ["1799", "1804"],
+          "explanation": "Entre les deux, il gouverne avec le titre de Premier consul."
+        },
+        {
+          "id": "ex-dans-ordre-se-suivent-ces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre se suivent ces régimes ?",
+          "competencies": ["c4.his.empire.raconter-prise-pouvoir"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-premiere-republique-consulat-empire",
+              "text": "Première République, Consulat, Empire",
+              "correct": true
+            },
+            {
+              "id": "choix-empire-consulat-premiere-republique",
+              "text": "Empire, Consulat, Première République",
+              "correct": false
+            },
+            {
+              "id": "choix-consulat-premiere-republique-empire",
+              "text": "Consulat, Première République, Empire",
+              "correct": false
+            }
+          ],
+          "explanation": "1792, 1799, 1804. Le Consulat fait officiellement encore partie de la République."
+        },
+        {
+          "id": "ex-livre-1804-donne-memes-lois",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Quel livre de 1804 donne les mêmes lois à tous les Français ?",
+          "competencies": ["c4.his.empire.expliquer-reformes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": [
+            "Code civil",
+            "le Code civil",
+            "Code Napoléon",
+            "le Code Napoléon",
+            "Code civil des Français",
+            "le Code civil des Français"
+          ],
+          "caseSensitive": false,
+          "explanation": "Il a beaucoup changé depuis, mais il existe toujours."
+        },
+        {
+          "id": "ex-bataille-met-fin-pouvoir-napoleon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle bataille met fin au pouvoir de Napoléon ?",
+          "competencies": ["c4.his.empire.decrire-europe-napoleonienne"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-austerlitz",
+              "text": "Austerlitz",
+              "correct": false
+            },
+            {
+              "id": "choix-waterloo",
+              "text": "Waterloo",
+              "correct": true
+            },
+            {
+              "id": "choix-iena",
+              "text": "Iéna",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle se passe en 1815, dans l’actuelle Belgique. Napoléon meurt en exil, à Sainte-Hélène, en 1821."
+        },
+        {
+          "id": "ex-napoleon-continue-revolution-es-tu",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "« Napoléon a continué la Révolution. » Es-tu d’accord ? Réponds en six ou sept phrases.",
+          "competencies": [
+            "c4.his.empire.raconter-prise-pouvoir",
+            "c4.his.empire.expliquer-reformes"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Cherche un argument pour : une réforme.",
+            "Cherche un argument contre : une liberté perdue.",
+            "Donne ton avis dans la dernière phrase."
+          ],
+          "checklist": [
+            "J’ai donné un argument pour et un contre.",
+            "J’ai utilisé une date ou un exemple précis.",
+            "Ma conclusion répond à la question."
+          ],
+          "solution": "Napoléon garde une partie de la Révolution. Son Code civil, en 1804, maintient l’égalité devant la loi et la fin des privilèges. Mais il prend le pouvoir par un coup d’État en 1799. Il censure les journaux et gouverne seul. En 1802, il rétablit l’esclavage dans les colonies. Je pense donc qu’il a gardé l’égalité devant la loi pour les citoyens, mais supprimé la liberté politique."
+        }
+      ]
+    }
+  ]
+}

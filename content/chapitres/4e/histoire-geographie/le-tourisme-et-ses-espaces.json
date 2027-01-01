@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "id": "le-tourisme-et-ses-espaces",
+  "title": "Le tourisme et ses espaces",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "localiser les grands foyers et flux touristiques",
+            "expliquer l’essor du tourisme",
+            "évaluer ses effets sur un territoire"
+          ]
+        },
+        {
+          "id": "texte-1950-on-comptait",
+          "type": "prose",
+          "text": "En **1950**, on comptait **25 millions** d’arrivées de touristes internationaux. En **2025**, c’est plus de **1,5 milliard**. Qui voyage ? Où ? Et que devient un lieu que tout le monde veut voir ?"
+        },
+        {
+          "id": "ex-touriste-personne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un touriste est une personne qui…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-demenage-pour-toujours",
+              "text": "déménage pour toujours",
+              "correct": false
+            },
+            {
+              "id": "choix-traverse-rue",
+              "text": "traverse la rue",
+              "correct": false
+            },
+            {
+              "id": "choix-dort-moins-nuit-hors",
+              "text": "dort au moins une nuit hors de chez elle, et pour moins d’un an",
+              "correct": true
+            }
+          ],
+          "explanation": "Un visiteur qui rentre le soir même s’appelle un **excursionniste**."
+        },
+        {
+          "id": "ex-transport-rendu-voyages-lointains-rapides",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel transport a rendu les voyages lointains rapides ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-velo",
+              "text": "Le vélo",
+              "correct": false
+            },
+            {
+              "id": "choix-avion",
+              "text": "L’avion",
+              "correct": true
+            },
+            {
+              "id": "choix-charrette",
+              "text": "La charrette",
+              "correct": false
+            }
+          ],
+          "explanation": "En 1900, il fallait une semaine en bateau pour aller de France à New York. En avion, huit heures suffisent."
+        }
+      ]
+    },
+    {
+      "id": "essor-spectaculaire",
+      "title": "Un essor spectaculaire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "graphique-arrivees-touristes-internationaux",
+          "type": "chart",
+          "kind": "line",
+          "title": "Les arrivées de touristes internationaux dans le monde",
+          "xLabel": "Année",
+          "yLabel": "Millions d’arrivées",
+          "yMax": 1600,
+          "yStep": 400,
+          "series": [
+            {
+              "label": "Millions d’arrivées",
+              "data": [
+                {
+                  "label": "1950",
+                  "value": 25
+                },
+                {
+                  "label": "1980",
+                  "value": 280
+                },
+                {
+                  "label": "2000",
+                  "value": 670
+                },
+                {
+                  "label": "2019",
+                  "value": 1460
+                },
+                {
+                  "label": "2020",
+                  "value": 400
+                },
+                {
+                  "label": "2025",
+                  "value": 1520
+                }
+              ]
+            }
+          ],
+          "alt": "Courbe, en millions d’arrivées. 1950 : 25 ; 1980 : 280 ; 2000 : 670 ; 2019 : 1 460 ; 2020 : 400 ; 2025 : 1 520.",
+          "caption": "Source : ONU Tourisme. Chiffres arrondis. Attention : les dates ne sont pas à intervalles réguliers."
+        },
+        {
+          "id": "ex-se-passe-t-il-2020",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que se passe-t-il en 2020 sur la courbe ?",
+          "competencies": ["c4.gph.tourisme.expliquer-essor-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chute-brutale-cause-covid",
+              "text": "Une chute brutale, à cause du Covid-19",
+              "correct": true
+            },
+            {
+              "id": "choix-hausse-record",
+              "text": "Une hausse record",
+              "correct": false
+            },
+            {
+              "id": "choix-rien-particulier",
+              "text": "Rien de particulier",
+              "correct": false
+            }
+          ],
+          "explanation": "De 1 460 à 400 millions d’arrivées. Il faut attendre 2025 pour dépasser le niveau de 2019."
+        },
+        {
+          "id": "liste-plus-temps-libre",
+          "type": "list",
+          "items": [
+            "**Plus de temps libre** : en France, les congés payés datent de **1936**.",
+            "**Plus de revenus** : une classe moyenne grandit, par exemple en Chine et en Inde.",
+            "**Des transports moins chers** : avions, compagnies à bas cout.",
+            "**Internet** : on compare, on réserve et on rêve devant des photos."
+          ]
+        },
+        {
+          "id": "piege-activite-fragile",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une activité fragile",
+          "text": "En **2020**, l’épidémie de **Covid-19** ferme les frontières. Les arrivées chutent de plus de 70 %. Des millions d’emplois disparaissent. Une guerre ou un attentat peut avoir le même effet sur un pays."
+        },
+        {
+          "id": "texte-arrivee-n-pas",
+          "type": "prose",
+          "text": "Une « arrivée » n’est pas une personne : si tu visites trois pays, tu comptes trois fois. Et chaque année, **la grande majorité des humains ne prend pas l’avion**. Le tourisme international reste un privilège."
+        },
+        {
+          "id": "ex-quels-facteurs-expliquent-essor-tourisme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels facteurs expliquent l’essor du tourisme ?",
+          "competencies": ["c4.gph.tourisme.expliquer-essor-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-disparition-plages",
+              "text": "La disparition des plages",
+              "correct": false
+            },
+            {
+              "id": "choix-baisse-prix-transports",
+              "text": "La baisse du prix des transports",
+              "correct": true
+            },
+            {
+              "id": "choix-fin-internet",
+              "text": "La fin d’Internet",
+              "correct": false
+            },
+            {
+              "id": "choix-conges-payes",
+              "text": "Les congés payés",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut du temps, de l’argent et un moyen de se déplacer."
+        },
+        {
+          "id": "ex-lea-visite-italie-slovenie-croatie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Léa visite l’Italie, la Slovénie et la Croatie en un voyage. Combien d’arrivées internationales cela fait-il ?",
+          "competencies": ["c4.gph.tourisme.expliquer-essor-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1",
+              "text": "1",
+              "correct": false
+            },
+            {
+              "id": "choix-3",
+              "text": "3",
+              "correct": true
+            },
+            {
+              "id": "choix-0",
+              "text": "0",
+              "correct": false
+            }
+          ],
+          "explanation": "On compte une arrivée par pays. Le nombre d’arrivées est donc plus grand que le nombre de touristes."
+        }
+      ]
+    },
+    {
+      "id": "ou-vont-touristes",
+      "title": "Où vont les touristes ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-tourisme",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde avec trois grands foyers touristiques : la Méditerranée et l’Europe, l’Asie de l’Est et du Sud-Est, les Caraïbes et l’Amérique du Nord. Des villes : Paris, Dubaï, Bangkok, Cancún, New York.",
+          "caption": "Les trois grands foyers du tourisme mondial",
+          "places": [
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "above"
+            },
+            {
+              "name": "Dubaï",
+              "at": [55.3, 25.2],
+              "side": "right"
+            },
+            {
+              "name": "Bangkok",
+              "at": [100.5, 13.75],
+              "side": "left"
+            },
+            {
+              "name": "Cancún",
+              "at": [-86.8, 21.2],
+              "side": "left"
+            },
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Europe et Méditerranée",
+              "tone": 1,
+              "ring": [
+                [-10, 58],
+                [28, 58],
+                [36, 31],
+                [10, 32],
+                [-10, 34]
+              ]
+            },
+            {
+              "name": "Asie de l’Est et du Sud-Est",
+              "tone": 2,
+              "ring": [
+                [95, 22],
+                [112, 40],
+                [142, 43],
+                [142, 30],
+                [122, 10],
+                [118, -9],
+                [98, 0]
+              ]
+            },
+            {
+              "name": "Caraïbes et Amérique du Nord",
+              "tone": 3,
+              "ring": [
+                [-122, 48],
+                [-70, 46],
+                [-60, 15],
+                [-85, 12],
+                [-108, 22]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-sur-carte-dans-foyer-touristique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la carte, dans quel foyer touristique se trouve Cancún ?",
+          "competencies": ["c4.gph.tourisme.localiser-flux-touristiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-europe-mediterranee",
+              "text": "Europe et Méditerranée",
+              "correct": false
+            },
+            {
+              "id": "choix-asie-sud",
+              "text": "Asie de l’Est et du Sud-Est",
+              "correct": false
+            },
+            {
+              "id": "choix-caraibes-amerique-nord",
+              "text": "Caraïbes et Amérique du Nord",
+              "correct": true
+            }
+          ],
+          "explanation": "Cancún est une station balnéaire du Mexique. Beaucoup de ses touristes viennent des États-Unis."
+        },
+        {
+          "id": "tableau-touristes-par-region",
+          "type": "table",
+          "headers": ["Région", "Arrivées en 2025"],
+          "rows": [
+            ["**Europe**", "793 millions, plus de la moitié du total"],
+            ["**Asie et Pacifique**", "331 millions"],
+            ["**Amériques**", "218 millions"],
+            ["**Moyen-Orient**", "environ 100 millions"],
+            ["**Afrique**", "81 millions, en forte hausse"]
+          ],
+          "caption": "Les touristes par région"
+        },
+        {
+          "id": "texte-premier-pays-visite",
+          "type": "prose",
+          "text": "Le premier pays visité est la **France**, avec **102 millions** de visiteurs internationaux en 2025, devant l’**Espagne** (97 millions). Beaucoup de touristes restent dans leur région : ce sont surtout des Européens qui visitent l’Europe."
+        },
+        {
+          "id": "def-foyer-touristique",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Foyer touristique",
+          "text": "Un **foyer** est un lieu d’où partent, ou vers lequel vont, beaucoup de touristes. Un **flux** est le déplacement entre deux lieux."
+        },
+        {
+          "id": "ex-region-recoit-plus-touristes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle région reçoit le plus de touristes ?",
+          "competencies": ["c4.gph.tourisme.localiser-flux-touristiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-afrique",
+              "text": "L’Afrique",
+              "correct": false
+            },
+            {
+              "id": "choix-moyen-orient",
+              "text": "Le Moyen-Orient",
+              "correct": false
+            },
+            {
+              "id": "choix-europe",
+              "text": "L’Europe",
+              "correct": true
+            }
+          ],
+          "explanation": "793 millions sur 1 520 millions : plus d’une arrivée sur deux."
+        },
+        {
+          "id": "ex-pays-plus-visite-monde-2025",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le pays le plus visité du monde en 2025 ?",
+          "competencies": ["c4.gph.tourisme.localiser-flux-touristiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": true
+            },
+            {
+              "id": "choix-espagne",
+              "text": "L’Espagne",
+              "correct": false
+            },
+            {
+              "id": "choix-chine",
+              "text": "La Chine",
+              "correct": false
+            }
+          ],
+          "explanation": "Attention : des visiteurs ne font que traverser la France pour aller plus au sud. L’Espagne, elle, gagne davantage d’argent avec le tourisme."
+        }
+      ]
+    },
+    {
+      "id": "venise-victime-son-succes",
+      "title": "Venise, victime de son succès ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-venise",
+          "type": "image",
+          "asset": "images/le-tourisme-et-ses-espaces/venise.webp",
+          "alt": "Photographie d’un immense paquebot blanc d’une douzaine d’étages, qui avance sur une eau verte. À gauche, un bâtiment du quai parait minuscule à côté.",
+          "caption": "Un paquebot de croisière à Venise, en août 2013. Depuis 2021, les plus gros navires n’ont plus le droit de passer devant le centre historique.",
+          "credit": "Photographie : Abxbay. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "texte-venise-italie-construite",
+          "type": "prose",
+          "text": "**Venise**, en Italie, est construite sur des iles, au milieu d’une lagune. Son centre historique compte moins de **48 000** habitants en 2026, contre environ **175 000** en 1951. Il y a désormais plus de **lits pour touristes** que d’habitants."
+        },
+        {
+          "id": "tableau-pour-contre",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Ce que le tourisme apporte", "Ce qu’il abime"],
+          "rows": [
+            [
+              "**Économie**",
+              "Des emplois : hôtels, restaurants, guides, artisans",
+              "Des emplois souvent saisonniers ; la ville dépend d’une seule activité"
+            ],
+            [
+              "**Habitants**",
+              "Des revenus, des lieux restaurés",
+              "Des loyers trop chers, des boulangeries remplacées par des boutiques de souvenirs"
+            ],
+            [
+              "**Environnement**",
+              "De l’argent pour protéger le patrimoine",
+              "Des vagues, des déchets, un air pollué"
+            ]
+          ],
+          "caption": "Le pour et le contre"
+        },
+        {
+          "id": "def-surtourisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Surtourisme",
+          "text": "On parle de **surtourisme** quand il y a tant de visiteurs que la vie des habitants et le lieu lui-même sont abimés."
+        },
+        {
+          "id": "texte-ville-reagit-depuis",
+          "type": "prose",
+          "text": "La ville réagit. Depuis **2024**, pour réduire la foule, les visiteurs d’un seul jour paient un **droit d’entrée** (de 5 à 10 euros en 2026), certains jours du printemps et de l’été. Des habitants trouvent cela inutile ; d’autres demandent surtout des logements."
+        },
+        {
+          "id": "ex-pourquoi-venitiens-quittent-ils-centre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des Vénitiens quittent-ils le centre de la ville ?",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-n-y-plus",
+              "text": "Il n’y a plus d’emplois du tout.",
+              "correct": false
+            },
+            {
+              "id": "choix-logements-sont-trop-chers",
+              "text": "Les logements sont trop chers et souvent loués aux touristes.",
+              "correct": true
+            },
+            {
+              "id": "choix-ville-interdite-italiens",
+              "text": "La ville est interdite aux Italiens.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un propriétaire gagne souvent plus en louant à la semaine à des touristes."
+        },
+        {
+          "id": "ex-montre-difference-taille-entre-paquebot",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la différence de taille entre le paquebot et les bâtiments de la ville ?",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-venise"
+          },
+          "choices": [
+            {
+              "id": "choix-tourisme-masse-peut-depasser",
+              "text": "Le tourisme de masse peut dépasser ce qu’un lieu supporte.",
+              "correct": true
+            },
+            {
+              "id": "choix-maisons-sont-abandonnees",
+              "text": "Les maisons sont abandonnées.",
+              "correct": false
+            },
+            {
+              "id": "choix-bateau-vide",
+              "text": "Le bateau est vide.",
+              "correct": false
+            }
+          ],
+          "explanation": "De tels navires transportent plus de 4 000 passagers. Les habitants ont manifesté pendant des années."
+        },
+        {
+          "id": "ex-but-droit-entree",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le but du droit d’entrée ?",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-reduire-foule-jours-plus",
+              "text": "Réduire la foule les jours les plus chargés",
+              "correct": true
+            },
+            {
+              "id": "choix-interdire-ville-enfants",
+              "text": "Interdire la ville aux enfants",
+              "correct": false
+            },
+            {
+              "id": "choix-payer-paquebots",
+              "text": "Payer les paquebots",
+              "correct": false
+            }
+          ],
+          "explanation": "Le résultat est discuté. Changer les habitudes de millions de visiteurs prend du temps."
+        }
+      ]
+    },
+    {
+      "id": "tourisme-plus-durable",
+      "title": "Un tourisme plus durable ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 2,
+      "blocks": [
+        {
+          "id": "liste-partir-moins-loin",
+          "type": "list",
+          "items": [
+            "**Partir moins loin, plus longtemps**, et en **train** quand c’est possible. Un aller-retour Paris-New York en avion émet plus d’une tonne de CO₂ par passager.",
+            "**Limiter** le nombre de visiteurs dans les lieux fragiles, avec des réservations.",
+            "**Loger chez l’habitant** et acheter local, pour que l’argent reste sur place.",
+            "**Respecter** les habitants : leur ville n’est pas un décor."
+          ]
+        },
+        {
+          "id": "ex-choix-reduit-plus-pollution-voyage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel choix réduit le plus la pollution d’un voyage ?",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-changer-valise",
+              "text": "Changer de valise",
+              "correct": false
+            },
+            {
+              "id": "choix-prendre-train-plutot-avion",
+              "text": "Prendre le train plutôt que l’avion",
+              "correct": true
+            },
+            {
+              "id": "choix-partir-trois-fois-deux",
+              "text": "Partir trois fois deux jours en avion",
+              "correct": false
+            }
+          ],
+          "explanation": "Le transport est la plus grosse part de la pollution d’un voyage lointain."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand il y a trop de visiteurs pour un lieu, on parle de {}. Le déplacement des touristes entre deux régions est un {}.",
+          "bank": ["exode", "flux", "foyer", "surtourisme"],
+          "expected": ["surtourisme", "flux"],
+          "explanation": "Barcelone, Venise ou Dubrovnik cherchent toutes des solutions."
+        },
+        {
+          "id": "ex-2025-sur-1-520-millions",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En 2025, sur 1 520 millions d’arrivées, l’Europe en reçoit 793 millions. Combien de millions vont dans les autres régions ?",
+          "competencies": ["c4.gph.tourisme.localiser-flux-touristiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 727,
+          "tolerance": 0,
+          "unit": "millions",
+          "explanation": "1 520 − 793 = 727 millions."
+        },
+        {
+          "id": "ex-pourquoi-pays-ne-vit-tourisme",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un pays qui ne vit que du tourisme prend-il un risque ?",
+          "competencies": ["c4.gph.tourisme.expliquer-essor-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-touristes-ne-paient-jamais",
+              "text": "Les touristes ne paient jamais.",
+              "correct": false
+            },
+            {
+              "id": "choix-tourisme-interdit-agriculture",
+              "text": "Le tourisme interdit l’agriculture.",
+              "correct": false
+            },
+            {
+              "id": "choix-crise-peut-faire-disparaitre",
+              "text": "Une crise peut faire disparaitre les visiteurs d’un coup.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’année 2020 l’a montré dans des iles comme les Maldives."
+        },
+        {
+          "id": "ex-tu-es-maire-petite-ville",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Tu es maire d’une petite ville très visitée. Écris cinq ou six phrases pour présenter deux décisions.",
+          "competencies": ["c4.gph.tourisme.evaluer-effets-tourisme"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis quel est le problème.",
+            "Présente deux décisions.",
+            "Explique ce que chaque groupe y gagne ou y perd."
+          ],
+          "checklist": [
+            "J’ai pensé aux habitants.",
+            "J’ai pensé aux commerçants.",
+            "J’ai pensé aux visiteurs."
+          ],
+          "solution": "Notre ville reçoit 20 000 visiteurs par jour en été, pour 3 000 habitants. Les rues sont bloquées et les loyers augmentent. D’abord, nous allons limiter le nombre de cars, avec une réservation gratuite. Ensuite, nous allons interdire de transformer de nouveaux logements en locations pour touristes. Les habitants pourront mieux se loger. Les commerçants auront un peu moins de clients en été, mais plus au printemps et à l’automne."
+        }
+      ]
+    }
+  ]
+}
