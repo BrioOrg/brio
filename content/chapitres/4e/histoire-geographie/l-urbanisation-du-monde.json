@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "id": "l-urbanisation-du-monde",
+  "title": "L’urbanisation du monde",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 32,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire l’urbanisation du monde",
+            "distinguer le centre et les périphéries d’une ville",
+            "expliquer l’étalement urbain et ses effets"
+          ]
+        },
+        {
+          "id": "texte-1950-moins-humain",
+          "type": "prose",
+          "text": "En 1950, moins d’**un humain sur trois** vivait en ville. Aujourd’hui, c’est plus d’**un sur deux**. Où ces villes grandissent-elles ? Et à quoi ressemblent-elles quand elles grandissent si vite ?"
+        },
+        {
+          "id": "ex-metropole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une métropole ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-petit-village",
+              "text": "Un petit village",
+              "correct": false
+            },
+            {
+              "id": "choix-grande-ville-influence-tout",
+              "text": "Une grande ville qui influence tout un territoire",
+              "correct": true
+            },
+            {
+              "id": "choix-foret-protegee",
+              "text": "Une forêt protégée",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle concentre des habitants, des sièges d’entreprises, des universités, des lieux de culture."
+        },
+        {
+          "id": "ex-combien-y-t-il-environ",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien y a-t-il environ d’habitants sur Terre en 2025 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-8-milliards",
+              "text": "8 milliards",
+              "correct": true
+            },
+            {
+              "id": "choix-800-millions",
+              "text": "800 millions",
+              "correct": false
+            },
+            {
+              "id": "choix-80-milliards",
+              "text": "80 milliards",
+              "correct": false
+            }
+          ],
+          "explanation": "Environ 8,2 milliards. Plus de la moitié vit en ville."
+        }
+      ]
+    },
+    {
+      "id": "monde-plus-plus-urbain",
+      "title": "Un monde de plus en plus urbain",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-urbanisation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Urbanisation",
+          "text": "L’**urbanisation** est l’augmentation de la part des habitants qui vivent en ville. C’est aussi l’extension des villes sur l’espace."
+        },
+        {
+          "id": "graphique-part-habitants-monde",
+          "type": "chart",
+          "kind": "bar",
+          "title": "La part des habitants du monde qui vivent en ville",
+          "xLabel": "Année",
+          "yLabel": "Part en %",
+          "yMax": 70,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Part en %",
+              "data": [
+                {
+                  "label": "1950",
+                  "value": 29
+                },
+                {
+                  "label": "1975",
+                  "value": 38
+                },
+                {
+                  "label": "2000",
+                  "value": 47
+                },
+                {
+                  "label": "2025",
+                  "value": 58
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en pourcentage. 1950 : 29 ; 1975 : 38 ; 2000 : 47 ; 2025 : 58.",
+          "caption": "Source : ONU, d’après les définitions de chaque pays. Chiffres arrondis."
+        },
+        {
+          "id": "ex-apres-graphique-combien-points-part",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "D’après le graphique, de combien de points la part des urbains a-t-elle augmenté entre 1950 et 2025 ?",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 29,
+          "tolerance": 0,
+          "unit": "points",
+          "explanation": "58 − 29 = 29 points. La part a donc doublé."
+        },
+        {
+          "id": "texte-monde-devient-moitie",
+          "type": "prose",
+          "text": "Le monde devient à moitié urbain vers **2007**. Selon l’ONU, environ **deux humains sur trois** pourraient vivre en ville en 2050. Deux raisons : il y a plus de **naissances** que de décès en ville, et des habitants quittent la campagne. Ce départ s’appelle l’**exode rural**."
+        },
+        {
+          "id": "piege-ville",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Qu’est-ce qu’une ville ?",
+          "text": "Chaque pays a sa définition. En France, une ville compte au moins 2 000 habitants groupés ; au Japon, 50 000. En **2025**, l’ONU a essayé une même méthode pour tous : elle compte **45 %** d’habitants dans les grandes villes, **36 %** dans des villes moyennes et petites, et **19 %** à la campagne. Un nombre dépend toujours de ce que l’on compte."
+        },
+        {
+          "id": "tableau-rythmes-differents",
+          "type": "table",
+          "headers": ["Région ou pays", "Part des urbains en 1950", "Part des urbains en 2025"],
+          "rows": [
+            ["États-Unis", "64 %", "80 %"],
+            ["France", "55 %", "79 %"],
+            ["Chine", "11 %", "66 %"],
+            ["Afrique", "15 %", "46 %"]
+          ],
+          "caption": "Des rythmes différents"
+        },
+        {
+          "id": "texte-europe-amerique-nord",
+          "type": "prose",
+          "text": "L’Europe et l’Amérique du Nord se sont urbanisées dès le XIXe siècle. Aujourd’hui, les villes grandissent surtout en **Asie** et en **Afrique**. Une ville de plus de 10 millions d’habitants s’appelle une **mégapole**. Il y en avait 8 en 1975. L’ONU en compte **33** en 2025, dont 19 en Asie."
+        },
+        {
+          "id": "carte-megapoles",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde avec huit mégapoles : Jakarta, Dhaka, Tokyo, Le Caire, Lagos, São Paulo, Mexico, New York.",
+          "caption": "Huit des 33 mégapoles en 2025",
+          "places": [
+            {
+              "name": "Jakarta",
+              "at": [106.8, -6.2],
+              "side": "below"
+            },
+            {
+              "name": "Dhaka",
+              "at": [90.4, 23.8],
+              "side": "right"
+            },
+            {
+              "name": "Tokyo",
+              "at": [139.7, 35.7],
+              "side": "right"
+            },
+            {
+              "name": "Le Caire",
+              "at": [31.2, 30],
+              "side": "left"
+            },
+            {
+              "name": "Lagos",
+              "at": [3.4, 6.5],
+              "side": "below"
+            },
+            {
+              "name": "São Paulo",
+              "at": [-46.6, -23.5],
+              "side": "right"
+            },
+            {
+              "name": "Mexico",
+              "at": [-99.1, 19.4],
+              "side": "below"
+            },
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "ex-depuis-annee-environ-plus-moitie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Depuis quelle année environ plus de la moitié des humains vit-elle en ville ?",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1950",
+              "text": "1950",
+              "correct": false
+            },
+            {
+              "id": "choix-1975",
+              "text": "1975",
+              "correct": false
+            },
+            {
+              "id": "choix-2007",
+              "text": "2007",
+              "correct": true
+            }
+          ],
+          "explanation": "En 1975, ils ne sont encore que 38 %."
+        },
+        {
+          "id": "ex-ou-villes-grandissent-elles-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Où les villes grandissent-elles surtout aujourd’hui ?",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-europe",
+              "text": "En Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-afrique",
+              "text": "En Afrique",
+              "correct": true
+            },
+            {
+              "id": "choix-antarctique",
+              "text": "En Antarctique",
+              "correct": false
+            },
+            {
+              "id": "choix-asie",
+              "text": "En Asie",
+              "correct": true
+            }
+          ],
+          "explanation": "L’Europe est déjà très urbanisée, et sa population augmente peu."
+        }
+      ]
+    },
+    {
+      "id": "centre-peripheries",
+      "title": "Centre et périphéries",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-centre-peripherie",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Centre et périphérie",
+          "text": "Le **centre** est le cœur de la ville : monuments, bureaux, grands magasins, pouvoir. Les **périphéries** sont les espaces autour. Elles dépendent du centre pour le travail ou les services."
+        },
+        {
+          "id": "tableau-espaces-grande-ville",
+          "type": "table",
+          "headers": ["Espace", "Ce qu’on y trouve", "Ce qu’on y voit"],
+          "rows": [
+            [
+              "**Le centre-ville**",
+              "Mairie, musées, commerces de luxe, logements chers",
+              "Des bâtiments anciens ou très hauts, serrés"
+            ],
+            ["**Le quartier d’affaires**", "Sièges d’entreprises, banques", "Des tours de verre"],
+            [
+              "**La banlieue**",
+              "Logements, usines, grandes surfaces, campus",
+              "Des immeubles, des pavillons, des autoroutes"
+            ],
+            [
+              "**La zone périurbaine**",
+              "Des villages dont beaucoup d’habitants travaillent en ville",
+              "Des lotissements au milieu des champs"
+            ]
+          ],
+          "caption": "Les espaces d’une grande ville"
+        },
+        {
+          "id": "texte-habitants-ne-sont",
+          "type": "prose",
+          "text": "Les habitants ne sont pas répartis au hasard. Le prix des logements trie les familles : c’est la **ségrégation sociale**. À côté de quartiers très riches, parfois fermés par des grilles, on trouve des quartiers pauvres."
+        },
+        {
+          "id": "def-bidonville",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Bidonville",
+          "text": "Un **bidonville** est un quartier construit par ses habitants avec des matériaux de récupération, souvent sans eau courante ni titre de propriété. Plus d’**un milliard** de personnes vivent dans des logements de ce type ou très dégradés."
+        },
+        {
+          "id": "texte-habitants-bidonvilles-travaillent",
+          "type": "prose",
+          "text": "Les habitants des bidonvilles travaillent, ouvrent des ateliers, s’organisent. Des villes choisissent aujourd’hui d’y amener l’eau, l’électricité et l’école, plutôt que de les détruire."
+        },
+        {
+          "id": "ex-dans-espace-trouve-t-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel espace trouve-t-on le plus souvent les tours de verre des banques ?",
+          "competencies": ["c4.gph.urbanisation.distinguer-centre-peripherie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-zone-periurbaine",
+              "text": "La zone périurbaine",
+              "correct": false
+            },
+            {
+              "id": "choix-quartier-affaires",
+              "text": "Le quartier d’affaires",
+              "correct": true
+            },
+            {
+              "id": "choix-bidonville",
+              "text": "Le bidonville",
+              "correct": false
+            }
+          ],
+          "explanation": "La Défense, près de Paris, en est un exemple."
+        },
+        {
+          "id": "ex-famille-habite-lotissement-milieu-champs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une famille habite un lotissement au milieu des champs et travaille en ville. Dans quel espace vit-elle ?",
+          "competencies": ["c4.gph.urbanisation.distinguer-centre-peripherie"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-centre-ville",
+              "text": "Le centre-ville",
+              "correct": false
+            },
+            {
+              "id": "choix-quartier-affaires",
+              "text": "Le quartier d’affaires",
+              "correct": false
+            },
+            {
+              "id": "choix-zone-periurbaine",
+              "text": "La zone périurbaine",
+              "correct": true
+            }
+          ],
+          "explanation": "« Péri- » veut dire « autour ». On y dépend souvent de la voiture."
+        },
+        {
+          "id": "ex-veut-dire-segregation-sociale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « ségrégation sociale » ?",
+          "competencies": ["c4.gph.urbanisation.distinguer-centre-peripherie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-riches-pauvres-vivent-dans",
+              "text": "Riches et pauvres vivent dans des quartiers différents.",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-habitants-vivent-ensemble",
+              "text": "Tous les habitants vivent ensemble.",
+              "correct": false
+            },
+            {
+              "id": "choix-voitures-sont-separees-pietons",
+              "text": "Les voitures sont séparées des piétons.",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle vient surtout du prix des logements. Dans certains pays, elle a aussi été imposée par la loi."
+        }
+      ]
+    },
+    {
+      "id": "villes-s-etalent",
+      "title": "Des villes qui s’étalent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-pavillons",
+          "type": "image",
+          "asset": "images/l-urbanisation-du-monde/pavillons.webp",
+          "alt": "Photographie aérienne. Des centaines de maisons presque identiques, aux toits gris, bordent des rues courbes et des impasses en boucle. Une large route traverse le quartier. Il y a peu d’arbres.",
+          "caption": "Un lotissement de maisons à Colorado Springs, aux États-Unis, en 2008.",
+          "credit": "Photographie : David Shankbone. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "id": "def-etalement-urbain",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Étalement urbain",
+          "text": "L’**étalement urbain** est l’extension de la ville sur la campagne qui l’entoure."
+        },
+        {
+          "id": "texte-entre-1975-2025",
+          "type": "prose",
+          "text": "Entre 1975 et 2025, la surface construite dans le monde a grandi presque **deux fois plus vite** que la population. Pourquoi ? Beaucoup rêvent d’une maison avec un jardin, le terrain coute moins cher loin du centre, et la voiture permet d’aller loin."
+        },
+        {
+          "id": "liste-sols-perdus-champs",
+          "type": "list",
+          "items": [
+            "**Des sols perdus** : les champs et les forêts reculent. L’eau de pluie ne s’infiltre plus.",
+            "**Des déplacements plus longs** : embouteillages, bruit, pollution de l’air, gaz à effet de serre.",
+            "**Des réseaux couteux** : il faut amener l’eau, l’électricité et les bus partout."
+          ]
+        },
+        {
+          "id": "texte-pour-limiter-etalement",
+          "type": "prose",
+          "text": "Pour limiter l’étalement, des villes construisent plus **dense**, réparent des bâtiments vides ou créent des **tramways**. En France, une loi de **2021** demande de ne plus étendre, au total, les surfaces construites d’ici 2050."
+        },
+        {
+          "id": "ex-voit-on-sur-cette-photographie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que voit-on sur cette photographie ?",
+          "competencies": ["c4.gph.urbanisation.expliquer-etalement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-pavillons"
+          },
+          "choices": [
+            {
+              "id": "choix-centre-historique",
+              "text": "Un centre historique",
+              "correct": false
+            },
+            {
+              "id": "choix-bidonville",
+              "text": "Un bidonville",
+              "correct": false
+            },
+            {
+              "id": "choix-quartier-maisons-fait-pour",
+              "text": "Un quartier de maisons fait pour la voiture",
+              "correct": true
+            }
+          ],
+          "explanation": "Les rues larges, les impasses et l’absence de commerces montrent que l’on se déplace surtout en voiture."
+        },
+        {
+          "id": "ex-pourquoi-etalement-urbain-augmente-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi l’étalement urbain augmente-t-il les inondations ?",
+          "competencies": ["c4.gph.urbanisation.expliquer-etalement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sol-couvert-beton-n",
+              "text": "Le sol couvert de béton n’absorbe plus la pluie.",
+              "correct": true
+            },
+            {
+              "id": "choix-maisons-attirent-nuages",
+              "text": "Les maisons attirent les nuages.",
+              "correct": false
+            },
+            {
+              "id": "choix-voitures-consomment-eau",
+              "text": "Les voitures consomment l’eau.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’eau ruisselle, va très vite dans les rivières et déborde."
+        },
+        {
+          "id": "ex-quelles-solutions-limitent-etalement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelles solutions limitent l’étalement ?",
+          "competencies": ["c4.gph.urbanisation.expliquer-etalement"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-elargir-toutes-autoroutes",
+              "text": "Élargir toutes les autoroutes",
+              "correct": false
+            },
+            {
+              "id": "choix-developper-transports-commun",
+              "text": "Développer les transports en commun",
+              "correct": true
+            },
+            {
+              "id": "choix-construire-villas-plus-loin",
+              "text": "Construire des villas plus loin",
+              "correct": false
+            },
+            {
+              "id": "choix-construire-sur-terrains-deja",
+              "text": "Construire sur des terrains déjà bâtis",
+              "correct": true
+            }
+          ],
+          "explanation": "Une route plus large rend les trajets plus faciles, et encourage souvent à habiter encore plus loin."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’augmentation de la part des habitants des villes s’appelle l’{}. Le départ des campagnes vers les villes est l’{} rural.",
+          "bank": ["étalement", "exode", "impôt", "urbanisation"],
+          "expected": ["urbanisation", "exode"],
+          "explanation": "« Exode » vient d’un mot grec qui veut dire « sortie »."
+        },
+        {
+          "id": "ex-ahmed-dit-moitie-humains-vivent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Ahmed dit : « La moitié des humains vivent dans des mégapoles. » A-t-il raison ?",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-c-exact",
+              "text": "Oui, c’est exact.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-beaucoup-vivent-dans",
+              "text": "Non, beaucoup vivent dans des villes petites ou moyennes.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-megapoles-sont-vides",
+              "text": "Non, les mégapoles sont vides.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il confond « ville » et « mégapole ». Seules les villes de plus de 10 millions d’habitants sont des mégapoles."
+        },
+        {
+          "id": "ex-il-y-avait-8-megapoles",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Il y avait 8 mégapoles en 1975 et 33 en 2025. Combien y en a-t-il de plus ?",
+          "competencies": ["c4.gph.urbanisation.decrire-croissance-urbaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 25,
+          "tolerance": 0,
+          "unit": "mégapoles",
+          "explanation": "33 − 8 = 25 mégapoles de plus en 50 ans."
+        },
+        {
+          "id": "ex-probleme-touche-surtout-ville-tres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel problème touche surtout une ville très étalée ?",
+          "competencies": ["c4.gph.urbanisation.expliquer-etalement"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-manque-routes",
+              "text": "Un manque de routes",
+              "correct": false
+            },
+            {
+              "id": "choix-trajets-longs-plus-souvent",
+              "text": "Des trajets longs, le plus souvent en voiture",
+              "correct": true
+            },
+            {
+              "id": "choix-trop-agriculteurs-centre",
+              "text": "Trop d’agriculteurs au centre",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus les logements, les emplois et les commerces sont éloignés, plus on roule."
+        },
+        {
+          "id": "ex-decris-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Décris en cinq ou six phrases une grande ville que tu connais, ou une ville imaginée, du centre vers la périphérie.",
+          "competencies": ["c4.gph.urbanisation.distinguer-centre-peripherie"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Commence par le centre.",
+            "Parle d’un quartier de banlieue.",
+            "Termine par la limite avec la campagne."
+          ],
+          "checklist": [
+            "J’ai utilisé « centre » et « périphérie ».",
+            "J’ai décrit des bâtiments.",
+            "J’ai dit qui habite ou travaille là."
+          ],
+          "solution": "Au centre de ma ville, il y a la mairie, un musée et des rues commerçantes. Les logements y sont chers. En s’éloignant, on voit des immeubles, un hôpital et une grande zone commerciale : c’est la banlieue. Plus loin, toujours en périphérie, on trouve des pavillons avec des jardins. Beaucoup d’habitants vont travailler au centre en voiture. Enfin, les derniers lotissements touchent les champs."
+        }
+      ]
+    }
+  ]
+}

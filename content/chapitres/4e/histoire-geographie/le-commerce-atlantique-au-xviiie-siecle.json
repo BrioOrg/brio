@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "id": "le-commerce-atlantique-au-xviiie-siecle",
+  "title": "Le commerce atlantique au XVIIIe siècle",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 26,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire le grand commerce maritime du XVIIIe siècle",
+            "expliquer pourquoi des ports comme Bordeaux ou Nantes s’enrichissent",
+            "expliquer comment fonctionne une plantation"
+          ]
+        },
+        {
+          "id": "texte-xviiie-siecle-sucre",
+          "type": "prose",
+          "text": "Au XVIIIe siècle, du **sucre**, du **café** et du **coton** arrivent par bateau dans les ports d’Europe. D’où viennent-ils ? Qui les produit ? Et qui s’enrichit ?"
+        },
+        {
+          "id": "ex-depuis-siecle-europeens-s-installent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Depuis quel siècle des Européens s’installent-ils en Amérique ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-xiie-siecle",
+              "text": "Le XIIe siècle",
+              "correct": false
+            },
+            {
+              "id": "choix-xve-siecle",
+              "text": "Le XVe siècle",
+              "correct": true
+            },
+            {
+              "id": "choix-xviiie-siecle",
+              "text": "Le XVIIIe siècle",
+              "correct": false
+            }
+          ],
+          "explanation": "Christophe Colomb atteint les Caraïbes en 1492. Les Espagnols et les Portugais s’installent les premiers."
+        },
+        {
+          "id": "ex-colonie-territoire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une colonie est un territoire…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-domine-exploite-par-pays",
+              "text": "dominé et exploité par un pays étranger",
+              "correct": true
+            },
+            {
+              "id": "choix-sans-habitants",
+              "text": "sans habitants",
+              "correct": false
+            },
+            {
+              "id": "choix-elit-son-roi",
+              "text": "qui élit son roi",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Européens ont des colonies en Amérique. Les Amérindiens y vivaient avant eux."
+        }
+      ]
+    },
+    {
+      "id": "atlantique-mer-commerce",
+      "title": "L’Atlantique, une mer de commerce",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-etats-europe-bordent",
+          "type": "prose",
+          "text": "Les **États** d’Europe qui bordent l’Atlantique ou la mer du Nord se disputent le commerce : **Grande-Bretagne**, **France**, **Portugal**, **Espagne**, **Pays-Bas**. Entre 1715 et 1789, le commerce de la France avec ses colonies est multiplié par **dix** environ."
+        },
+        {
+          "id": "carte-atlantique",
+          "type": "map",
+          "base": "atlantique",
+          "alt": "Carte de l’océan Atlantique. Des bateaux partent d’Europe vers les Antilles et en reviennent directement. D’autres vont d’abord sur la côte de l’Afrique, puis en Amérique, puis rentrent en Europe.",
+          "caption": "Les routes de l’Atlantique au XVIIIe siècle (simplifiées)",
+          "places": [
+            {
+              "name": "Nantes",
+              "at": [-1.55, 47.2],
+              "side": "left"
+            },
+            {
+              "name": "Bordeaux",
+              "at": [-0.58, 44.84],
+              "side": "below"
+            },
+            {
+              "name": "Londres",
+              "at": [-0.12, 51.5],
+              "side": "above"
+            },
+            {
+              "name": "Saint-Domingue",
+              "at": [-72.3, 18.9],
+              "side": "above"
+            },
+            {
+              "name": "Martinique",
+              "at": [-61, 14.6],
+              "side": "below"
+            },
+            {
+              "name": "Ouidah",
+              "at": [2.1, 6.36],
+              "side": "below"
+            },
+            {
+              "name": "Salvador",
+              "at": [-38.5, -13],
+              "side": "left"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Commerce en droiture",
+              "tone": 4,
+              "path": [
+                [-2, 47],
+                [-12, 45],
+                [-35, 34],
+                [-58, 24],
+                [-70, 20.5]
+              ]
+            },
+            {
+              "name": "Commerce triangulaire : vers l’Afrique",
+              "tone": 2,
+              "path": [
+                [-2.5, 46.8],
+                [-12, 42],
+                [-18, 28],
+                [-19, 14],
+                [-12, 4.5],
+                [-8, 3.2],
+                [-2, 3.8],
+                [1.5, 5.8]
+              ]
+            },
+            {
+              "name": "Vers l’Amérique, avec des captifs",
+              "tone": 2,
+              "path": [
+                [1.5, 5.4],
+                [-15, 1],
+                [-35, 6],
+                [-58, 14],
+                [-71, 18.2]
+              ]
+            },
+            {
+              "name": "Retour vers l’Europe",
+              "tone": 2,
+              "path": [
+                [-70, 21],
+                [-60, 31],
+                [-35, 42],
+                [-12, 48],
+                [-3, 47.3]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-regarde-carte-route-passe-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Regarde la carte. Quelle route passe par l’Afrique avant l’Amérique ?",
+          "competencies": ["c4.his.atlantique.decrire-commerce-maritime"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-commerce-droiture",
+              "text": "Le commerce en droiture",
+              "correct": false
+            },
+            {
+              "id": "choix-aucune-deux",
+              "text": "Aucune des deux",
+              "correct": false
+            },
+            {
+              "id": "choix-commerce-triangulaire",
+              "text": "Le commerce triangulaire",
+              "correct": true
+            }
+          ],
+          "explanation": "Le commerce en droiture traverse directement l’Atlantique. Le commerce triangulaire passe par les côtes africaines."
+        },
+        {
+          "id": "def-commerce-droiture",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Commerce en droiture",
+          "text": "Le **commerce en droiture** relie directement un port d’Europe et une colonie. Les bateaux apportent du vin, de la farine, des outils. Ils reviennent avec du sucre et du café. C’est la plus grande part du commerce de la France avec ses iles."
+        },
+        {
+          "id": "def-commerce-triangulaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Commerce triangulaire",
+          "text": "Le **commerce triangulaire** a trois étapes : d’Europe en Afrique avec des marchandises, d’Afrique en Amérique avec des **captifs**, puis retour en Europe avec les produits des colonies. Les captifs sont des personnes capturées pour être vendues comme esclaves."
+        },
+        {
+          "id": "piege-triangle-image",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Le triangle est une image",
+          "text": "Tous les bateaux ne font pas les trois étapes. Beaucoup de navires partent même du **Brésil** et vont droit en Afrique chercher des captifs."
+        },
+        {
+          "id": "ex-rapportent-bateaux-antilles-vers-france",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que rapportent les bateaux des Antilles vers la France ?",
+          "competencies": ["c4.his.atlantique.decrire-commerce-maritime"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-vin",
+              "text": "Du vin",
+              "correct": false
+            },
+            {
+              "id": "choix-cafe",
+              "text": "Du café",
+              "correct": true
+            },
+            {
+              "id": "choix-farine",
+              "text": "De la farine",
+              "correct": false
+            },
+            {
+              "id": "choix-sucre",
+              "text": "Du sucre",
+              "correct": true
+            }
+          ],
+          "explanation": "Le vin et la farine font le voyage dans l’autre sens : ils partent d’Europe."
+        },
+        {
+          "id": "ex-quels-pays-europe-font-surtout",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels pays d’Europe font surtout le commerce atlantique ?",
+          "competencies": ["c4.his.atlantique.decrire-commerce-maritime"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ceux-ont-cote-sur",
+              "text": "Ceux qui ont une côte sur l’Atlantique ou la mer du Nord",
+              "correct": true
+            },
+            {
+              "id": "choix-ceux-centre-europe",
+              "text": "Ceux du centre de l’Europe",
+              "correct": false
+            },
+            {
+              "id": "choix-ceux-bordent-mer-noire",
+              "text": "Ceux qui bordent la mer Noire",
+              "correct": false
+            }
+          ],
+          "explanation": "Leurs ports regardent vers l’Amérique : Lisbonne, Cadix, Nantes, Bordeaux, Londres, Liverpool, Amsterdam."
+        }
+      ]
+    },
+    {
+      "id": "ports-negociants-s-enrichissent",
+      "title": "Des ports et des négociants qui s’enrichissent",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-negociant-armateur",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Négociant, armateur",
+          "text": "Un **négociant** fait du commerce en grand, avec des pays lointains. Un **armateur** équipe un navire : il paie le bateau, l’équipage et les marchandises. C’est souvent le même homme."
+        },
+        {
+          "id": "image-bordeaux",
+          "type": "image",
+          "asset": "images/le-commerce-atlantique-au-xviiie-siecle/bordeaux.webp",
+          "alt": "Peinture d’un grand port au bord d’un large fleuve, sous un ciel nuageux. À droite, de nombreux navires à voiles. À gauche, une rangée de hautes façades de pierre. Sur la rive, une foule de petits personnages.",
+          "caption": "Le port de Bordeaux peint par Joseph Vernet, vers 1758.",
+          "credit": "Joseph Vernet. Musée national de la Marine, Paris. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 797
+        },
+        {
+          "id": "texte-bordeaux-passe-environ",
+          "type": "prose",
+          "text": "**Bordeaux** passe d’environ **45 000** habitants en 1700 à plus de **100 000** en 1790. Des façades de pierre, un grand théâtre et des places nouvelles montrent la richesse de la ville. **Nantes**, **La Rochelle** et **Le Havre** s’enrichissent aussi."
+        },
+        {
+          "id": "texte-commerce-fait-travailler",
+          "type": "prose",
+          "text": "Le commerce fait travailler beaucoup de monde : constructeurs de navires, marins, tonneliers, ouvriers des **raffineries** de sucre. Mais les grands profits vont à la **bourgeoisie** : un petit nombre de familles de négociants et de banquiers."
+        },
+        {
+          "id": "piege-partie-cette-richesse-vient",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une partie de cette richesse vient de l’esclavage",
+          "text": "Certains négociants organisent la **traite** : l’achat et la vente d’êtres humains. Beaucoup d’autres vendent des produits fabriqués par des personnes **esclaves**. Aujourd’hui, Nantes et Bordeaux le rappellent dans leurs musées et sur des plaques de rues."
+        },
+        {
+          "id": "ex-bordeaux-compte-environ-45-000",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Bordeaux compte environ 45 000 habitants en 1700 et 110 000 en 1790. Combien d’habitants la ville a-t-elle gagnés ?",
+          "competencies": ["c4.his.atlantique.expliquer-richesse-ports"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 65000,
+          "tolerance": 0,
+          "unit": "habitants",
+          "explanation": "110 000 − 45 000 = 65 000. La population a plus que doublé en un siècle."
+        },
+        {
+          "id": "ex-gagne-plus-dans-commerce-atlantique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui gagne le plus dans le commerce atlantique ?",
+          "competencies": ["c4.his.atlantique.expliquer-richesse-ports"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-marins",
+              "text": "Les marins",
+              "correct": false
+            },
+            {
+              "id": "choix-negociants-armateurs",
+              "text": "Les négociants et les armateurs",
+              "correct": true
+            },
+            {
+              "id": "choix-paysans-centre-france",
+              "text": "Les paysans du centre de la France",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils avancent l’argent et prennent des risques : un navire peut couler ou être pris. Mais ils gardent les bénéfices."
+        },
+        {
+          "id": "ex-nous-apprennent-belles-facades-bordeaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprennent les belles façades de Bordeaux ?",
+          "competencies": ["c4.his.atlantique.expliquer-richesse-ports"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-bordeaux"
+          },
+          "choices": [
+            {
+              "id": "choix-roi-habite-bordeaux",
+              "text": "Le roi habite à Bordeaux.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-bordelais-sont-riches",
+              "text": "Tous les Bordelais sont riches.",
+              "correct": false
+            },
+            {
+              "id": "choix-habitants-se-sont-enrichis",
+              "text": "Des habitants se sont enrichis grâce au commerce.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un monument montre surtout la réussite de ceux qui l’ont payé. Les marins et les ouvriers vivaient dans d’autres quartiers."
+        },
+        {
+          "id": "ex-pourquoi-raffineur-nantes-depend-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un raffineur de Nantes dépend-il de l’esclavage, même s’il n’a pas d’esclaves ?",
+          "competencies": [
+            "c4.his.atlantique.expliquer-richesse-ports",
+            "c4.his.atlantique.expliquer-economie-plantation"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ses-ouvriers-sont-esclaves",
+              "text": "Ses ouvriers sont des esclaves.",
+              "correct": false
+            },
+            {
+              "id": "choix-sucre-il-travaille-produit",
+              "text": "Le sucre qu’il travaille est produit par des esclaves.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-vend-sucre-esclaves",
+              "text": "Il vend du sucre à des esclaves en Afrique.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des métiers très différents vivent des produits des colonies, loin des plantations."
+        }
+      ]
+    },
+    {
+      "id": "plantation",
+      "title": "La plantation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-plantation",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Plantation",
+          "text": "Une **plantation** est un grand domaine agricole qui cultive un seul produit pour le vendre : canne à sucre, café, coton, indigo, tabac. Au XVIIIe siècle, le travail y est fait par des **esclaves**."
+        },
+        {
+          "id": "image-sucrerie",
+          "type": "image",
+          "asset": "images/le-commerce-atlantique-au-xviiie-siecle/sucrerie.webp",
+          "alt": "Gravure en couleurs. Dans un grand bâtiment plein de vapeur, des hommes noirs travaillent devant une rangée de chaudières, avec de longues louches. À droite, près des bacs où le sucre refroidit, deux hommes blancs en chapeau regardent le travail.",
+          "caption": "L’intérieur d’une sucrerie à Antigua, dans les Antilles britanniques. Gravure de William Clark, 1823.",
+          "credit": "William Clark. British Library, Londres. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 880
+        },
+        {
+          "id": "etapes-champ-navire",
+          "type": "steps",
+          "title": "Du champ au navire",
+          "steps": [
+            {
+              "text": "Les esclaves coupent la **canne** à la machette."
+            },
+            {
+              "text": "Ils l’écrasent au **moulin** pour en tirer le jus, jour et nuit pendant la récolte."
+            },
+            {
+              "text": "Ils font cuire le jus dans des **chaudières** brulantes."
+            },
+            {
+              "text": "Le sucre, séché, part en tonneaux vers l’Europe."
+            }
+          ]
+        },
+        {
+          "id": "texte-colonie-francaise-saint",
+          "type": "prose",
+          "text": "La colonie française de **Saint-Domingue**, aujourd’hui **Haïti**, devient le premier producteur mondial de sucre et de café. En 1789, environ **500 000** esclaves y vivent, pour environ 30 000 Blancs et presque autant de **libres de couleur** : des Noirs et des métis qui ne sont pas esclaves."
+        },
+        {
+          "id": "texte-roi-impose-regle",
+          "type": "prose",
+          "text": "Le roi impose une règle, l’**Exclusif** : la colonie doit vendre ses produits à la France et acheter ce dont elle a besoin à la France. La colonie travaille pour la **métropole**, c’est-à-dire le pays qui la domine."
+        },
+        {
+          "id": "ex-sur-560-000-habitants-saint",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur 560 000 habitants de Saint-Domingue en 1789, qui sont les plus nombreux ?",
+          "competencies": ["c4.his.atlantique.expliquer-economie-plantation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-blancs",
+              "text": "Les Blancs",
+              "correct": false
+            },
+            {
+              "id": "choix-libres-couleur",
+              "text": "Les libres de couleur",
+              "correct": false
+            },
+            {
+              "id": "choix-esclaves",
+              "text": "Les esclaves",
+              "correct": true
+            }
+          ],
+          "explanation": "Environ 500 000 personnes, soit près de neuf habitants sur dix."
+        },
+        {
+          "id": "ex-veut-dire-exclusif",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « l’Exclusif » ?",
+          "competencies": ["c4.his.atlantique.expliquer-economie-plantation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-colonie-ne-doit-commercer",
+              "text": "La colonie ne doit commercer qu’avec la France.",
+              "correct": true
+            },
+            {
+              "id": "choix-seul-roi-mange-sucre",
+              "text": "Seul le roi mange du sucre.",
+              "correct": false
+            },
+            {
+              "id": "choix-esclaves-choisissent-leur-maitre",
+              "text": "Les esclaves choisissent leur maitre.",
+              "correct": false
+            }
+          ],
+          "explanation": "« Exclusif » veut dire « réservé à un seul ». Cette règle est parfois contournée par la contrebande."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-image-sucrerie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que l’image de la sucrerie ressemble à une usine ?",
+          "competencies": ["c4.his.atlantique.expliquer-economie-plantation"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-sucrerie"
+          },
+          "choices": [
+            {
+              "id": "choix-travail-y-divise-rapide",
+              "text": "Le travail y est divisé, rapide et surveillé.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-n-y-voit",
+              "text": "On n’y voit que des machines, sans travailleurs.",
+              "correct": false
+            },
+            {
+              "id": "choix-travailleurs-sont-payes-heure",
+              "text": "Les travailleurs sont payés à l’heure.",
+              "correct": false
+            }
+          ],
+          "explanation": "Chaque groupe a sa tâche. Mais ces travailleurs ne sont pas payés : ils sont esclaves."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.atlantique.decrire-commerce-maritime",
+            "c4.his.atlantique.expliquer-richesse-ports"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Un bateau va directement de Nantes aux Antilles : c’est le commerce en {}. L’homme qui équipe le navire est un {}.",
+          "bank": ["armateur", "droiture", "planteur", "triangle"],
+          "expected": ["droiture", "armateur"],
+          "explanation": "Le planteur possède une plantation. L’armateur possède ou équipe un navire."
+        },
+        {
+          "id": "ex-produit-ne-vient-pas-colonies",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel produit ne vient pas des colonies d’Amérique ?",
+          "competencies": ["c4.his.atlantique.decrire-commerce-maritime"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sucre",
+              "text": "Le sucre",
+              "correct": false
+            },
+            {
+              "id": "choix-cafe",
+              "text": "Le café",
+              "correct": false
+            },
+            {
+              "id": "choix-vin",
+              "text": "Le vin",
+              "correct": true
+            }
+          ],
+          "explanation": "Le vin de Bordeaux part au contraire vers les colonies et l’Europe du Nord."
+        },
+        {
+          "id": "ex-lien-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lien y a-t-il entre une tasse de chocolat sucré bue à Paris en 1770 et Saint-Domingue ?",
+          "competencies": ["c4.his.atlantique.expliquer-economie-plantation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-lait-y-produit",
+              "text": "Le lait y est produit.",
+              "correct": false
+            },
+            {
+              "id": "choix-sucre-y-produit-par",
+              "text": "Le sucre y est produit par des esclaves.",
+              "correct": true
+            },
+            {
+              "id": "choix-tasse-y-fabriquee",
+              "text": "La tasse y est fabriquée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le cacao vient aussi d’Amérique. Une habitude nouvelle en Europe dépend du travail forcé très loin de là."
+        },
+        {
+          "id": "ex-commerce-atlantique-enrichit-france-faut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Le commerce atlantique enrichit la France. Que faut-il ajouter pour être juste ?",
+          "competencies": [
+            "c4.his.atlantique.expliquer-richesse-ports",
+            "c4.his.atlantique.expliquer-economie-plantation"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-francais-profitent-egalement",
+              "text": "Tous les Français en profitent également.",
+              "correct": false
+            },
+            {
+              "id": "choix-colonies-n-y-jouent",
+              "text": "Les colonies n’y jouent aucun rôle.",
+              "correct": false
+            },
+            {
+              "id": "choix-cette-richesse-tres-inegale",
+              "text": "Cette richesse est très inégale et repose en partie sur l’esclavage.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un historien regarde qui gagne, mais aussi qui paie. Ici, ce sont d’abord les esclaves."
+        }
+      ]
+    }
+  ]
+}

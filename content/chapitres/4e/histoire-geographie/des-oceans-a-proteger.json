@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "id": "des-oceans-a-proteger",
+  "title": "Des océans convoités, à protéger",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 29,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer comment les États se partagent les mers",
+            "décrire les ressources des océans et les menaces",
+            "expliquer comment les protéger"
+          ]
+        },
+        {
+          "id": "texte-appartient-mer-peut",
+          "type": "prose",
+          "text": "À qui appartient la mer ? Peut-on y pêcher autant qu’on veut ? Y jeter ce qu’on veut ? Les océans nourrissent des milliards d’humains et règlent le **climat**. Mais ils sont abimés. Qui peut les protéger ?"
+        },
+        {
+          "id": "ex-part-marchandises-echangees-dans-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle part des marchandises échangées dans le monde passe par la mer, en volume ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-10",
+              "text": "10 %",
+              "correct": false
+            },
+            {
+              "id": "choix-80",
+              "text": "80 %",
+              "correct": true
+            },
+            {
+              "id": "choix-50",
+              "text": "50 %",
+              "correct": false
+            }
+          ],
+          "explanation": "Les océans sont d’abord des routes. Mais ils sont aussi un milieu de vie."
+        },
+        {
+          "id": "ex-respirent-poissons",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que respirent les poissons ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oxygene-dissous-dans-eau",
+              "text": "L’oxygène dissous dans l’eau",
+              "correct": true
+            },
+            {
+              "id": "choix-air-dessus-vagues",
+              "text": "L’air au-dessus des vagues",
+              "correct": false
+            },
+            {
+              "id": "choix-rien-tout",
+              "text": "Rien du tout",
+              "correct": false
+            }
+          ],
+          "explanation": "Une eau trop chaude contient moins d’oxygène : c’est un problème pour eux."
+        }
+      ]
+    },
+    {
+      "id": "possede-mer",
+      "title": "Qui possède la mer ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "tableau-partage-mers-convention",
+          "type": "table",
+          "headers": ["Zone", "Jusqu’où ?", "Qui décide ?"],
+          "rows": [
+            [
+              "**Mer territoriale**",
+              "22 km de la côte",
+              "L’État : ses lois s’y appliquent, comme sur terre"
+            ],
+            [
+              "**Zone économique exclusive (ZEE)**",
+              "370 km de la côte",
+              "L’État a seul le droit d’exploiter le poisson, le pétrole, le vent. Mais tous les navires peuvent passer"
+            ],
+            [
+              "**Haute mer**",
+              "Au-delà",
+              "Personne en particulier. Elle couvre près des deux tiers des océans"
+            ]
+          ],
+          "caption": "Le partage des mers (convention de Montego Bay, signée en 1982)"
+        },
+        {
+          "id": "texte-grace-ses-territoires",
+          "type": "prose",
+          "text": "Grâce à ses territoires d’**outre-mer**, comme la Polynésie française ou La Réunion, la **France** a la deuxième ZEE du monde : environ **10 millions de km²**, plus de quinze fois la surface de la France d’Europe. Les **États-Unis** ont la première."
+        },
+        {
+          "id": "piege-disputes",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des disputes",
+          "text": "Une petite ile habitable peut donner droit à une grande zone de mer. En **mer de Chine méridionale**, la Chine, le Vietnam, les Philippines et d’autres pays se disputent des récifs. La Chine y a même construit des iles artificielles avec des pistes d’avion."
+        },
+        {
+          "id": "ex-bateau-peche-espagnol-peut-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un bateau de pêche espagnol peut-il pêcher librement dans la ZEE du Sénégal ?",
+          "competencies": ["c4.gph.protection.expliquer-partage-mers"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-mer-tous",
+              "text": "Oui, la mer est à tous.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-mais-seulement-nuit",
+              "text": "Oui, mais seulement la nuit.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-il-lui-faut",
+              "text": "Non, il lui faut l’accord du Sénégal.",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans sa ZEE, l’État décide qui exploite les ressources. Il peut vendre des droits de pêche."
+        },
+        {
+          "id": "ex-appartient-haute-mer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À qui appartient la haute mer ?",
+          "competencies": ["c4.gph.protection.expliquer-partage-mers"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pays-plus-riche",
+              "text": "Au pays le plus riche",
+              "correct": false
+            },
+            {
+              "id": "choix-france",
+              "text": "À la France",
+              "correct": false
+            },
+            {
+              "id": "choix-aucun-etat",
+              "text": "À aucun État",
+              "correct": true
+            }
+          ],
+          "explanation": "Cela la rend difficile à surveiller et à protéger."
+        },
+        {
+          "id": "ex-pourquoi-france-t-elle-si",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la France a-t-elle une si grande ZEE ?",
+          "competencies": ["c4.gph.protection.expliquer-partage-mers"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-plus-longue-cote",
+              "text": "Elle a la plus longue côte d’Europe.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-territoires-outre-mer",
+              "text": "Elle a des territoires d’outre-mer dans plusieurs océans.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-achete-haute-mer",
+              "text": "Elle a acheté la haute mer.",
+              "correct": false
+            }
+          ],
+          "explanation": "Plus de 90 % de sa ZEE se trouve outre-mer, surtout dans le Pacifique."
+        }
+      ]
+    },
+    {
+      "id": "ressources-menaces",
+      "title": "Des ressources, et des menaces",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "liste-peche-environ-92",
+          "type": "list",
+          "items": [
+            "**La pêche** : environ 92 millions de tonnes pêchées en 2024, surtout en mer, mais aussi dans les fleuves et les lacs. Le poisson est une nourriture essentielle pour plus de trois milliards de personnes.",
+            "**L’énergie** : plus d’un quart du pétrole est extrait en mer. Les **éoliennes en mer** se multiplient.",
+            "**Le climat** : les océans absorbent environ un quart du CO₂ que nous produisons et plus de 90 % de la chaleur en trop."
+          ]
+        },
+        {
+          "id": "image-corail",
+          "type": "image",
+          "asset": "images/des-oceans-a-proteger/corail.webp",
+          "alt": "Photographie sous-marine. Un grand champ de coraux en forme de branches, devenus blancs. Quelques poissons sombres nagent au-dessus.",
+          "caption": "Des coraux blanchis par une eau trop chaude, sur la Grande Barrière de corail, en Australie, en 2005.",
+          "credit": "Photographie : Acropora. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "id": "def-blanchissement-coraux",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Blanchissement des coraux",
+          "text": "Le corail vit avec des **algues** qui le nourrissent et lui donnent sa couleur. Quand l’eau est trop chaude, il les perd et devient blanc. Si cela dure, il **meurt**. Or les récifs abritent environ un quart des espèces marines."
+        },
+        {
+          "id": "graphique-stocks-poissons-peches",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les stocks de poissons pêchés trop vite",
+          "xLabel": "Année",
+          "yLabel": "Part en %",
+          "yMax": 50,
+          "yStep": 10,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Part en %",
+              "data": [
+                {
+                  "label": "1974",
+                  "value": 10
+                },
+                {
+                  "label": "1990",
+                  "value": 18
+                },
+                {
+                  "label": "2009",
+                  "value": 30
+                },
+                {
+                  "label": "2023",
+                  "value": 38
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en pourcentage des stocks surexploités. 1974 : 10 ; 1990 : 18 ; 2009 : 30 ; 2023 : 38.",
+          "caption": "Un stock : les poissons d’une même espèce dans une même zone. Source : FAO (ONU). Chiffres arrondis ; la méthode de calcul a changé récemment."
+        },
+        {
+          "id": "ex-montre-graphique-sur-peche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre le graphique sur la pêche ?",
+          "competencies": ["c4.gph.protection.decrire-ressources-menaces"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-surpeche-disparu",
+              "text": "La surpêche a disparu.",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-poissons-ont-disparu",
+              "text": "Tous les poissons ont disparu.",
+              "correct": false
+            },
+            {
+              "id": "choix-surpeche-beaucoup-augmente-depuis",
+              "text": "La surpêche a beaucoup augmenté depuis 1974.",
+              "correct": true
+            }
+          ],
+          "explanation": "D’environ un stock sur dix à plus d’un sur trois."
+        },
+        {
+          "id": "texte-on-parle-surpeche",
+          "type": "prose",
+          "text": "On parle de **surpêche** quand on pêche plus vite que les poissons ne se reproduisent. Autre menace : le **plastique**. Chaque année, plus d’un million de tonnes arrivent en mer, surtout par les fleuves. Il se casse en morceaux minuscules, que les animaux avalent."
+        },
+        {
+          "id": "piege-il-n-y-pas",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Il n’y a pas de « continent de plastique »",
+          "text": "Dans le Pacifique, des courants rassemblent des déchets dans une zone immense. Mais on ne peut pas marcher dessus : ce sont surtout de petits morceaux **dispersés** dans l’eau. C’est justement ce qui les rend difficiles à ramasser."
+        },
+        {
+          "id": "ex-pourquoi-ces-coraux-sont-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi ces coraux sont-ils blancs ?",
+          "competencies": ["c4.gph.protection.decrire-ressources-menaces"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-corail"
+          },
+          "choices": [
+            {
+              "id": "choix-eau-trop-chaude-leur",
+              "text": "L’eau trop chaude leur a fait perdre leurs algues.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-sont-couverts-neige",
+              "text": "Ils sont couverts de neige.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-leur-couleur-normale",
+              "text": "C’est leur couleur normale.",
+              "correct": false
+            }
+          ],
+          "explanation": "Blanc ne veut pas dire mort : si l’eau refroidit vite, le corail peut se rétablir."
+        },
+        {
+          "id": "ex-bouteille-jetee-dans-rue-lyon",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une bouteille jetée dans une rue de Lyon peut-elle finir en mer ?",
+          "competencies": ["c4.gph.protection.decrire-ressources-menaces"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-lyon-trop-loin",
+              "text": "Non, Lyon est trop loin de la mer.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-pluie-emporte-vers",
+              "text": "Oui, la pluie l’emporte vers le Rhône, puis vers la Méditerranée.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-plastique-fond-dans",
+              "text": "Non, le plastique fond dans l’eau.",
+              "correct": false
+            }
+          ],
+          "explanation": "La plupart des déchets marins viennent de la terre. Même loin des côtes, chacun peut agir."
+        }
+      ]
+    },
+    {
+      "id": "agir-pour-oceans",
+      "title": "Agir pour les océans",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-aires",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Des lieux où l’on protège l’océan : la mer de Ross, près de l’Antarctique ; la Polynésie française ; le parc national de Port-Cros en Méditerranée ; la Grande Barrière de corail en Australie ; Hawaï.",
+          "caption": "Quelques aires marines protégées, grandes ou petites",
+          "places": [
+            {
+              "name": "Mer de Ross",
+              "at": [-170, -73],
+              "side": "right"
+            },
+            {
+              "name": "Polynésie française",
+              "at": [-149.5, -17.6],
+              "side": "right"
+            },
+            {
+              "name": "Port-Cros",
+              "at": [6.4, 43],
+              "side": "above"
+            },
+            {
+              "name": "Grande Barrière",
+              "at": [147, -18],
+              "side": "left"
+            },
+            {
+              "name": "Hawaï",
+              "at": [-157.5, 21],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "def-aire-marine-protegee",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Aire marine protégée",
+          "text": "Une **aire marine protégée** est un espace de mer où les activités humaines sont limitées, pour laisser la nature se rétablir."
+        },
+        {
+          "id": "tableau-proteger-toutes-echelles",
+          "type": "table",
+          "headers": ["Échelle", "Exemple"],
+          "rows": [
+            [
+              "**Mondiale**",
+              "Le traité sur la **haute mer** s’applique depuis le **17 janvier 2026**. Il permet enfin d’y créer des aires protégées"
+            ],
+            [
+              "**Européenne**",
+              "Des **quotas** : une quantité maximale de poissons à pêcher, par espèce et par an"
+            ],
+            [
+              "**Locale**",
+              "À **Port-Cros**, dans le Var, la pêche est très limitée depuis 1963. Le mérou y est revenu"
+            ],
+            ["**Chacun de nous**", "Moins de plastique jetable, du poisson d’espèces non menacées"]
+          ],
+          "caption": "Protéger à toutes les échelles"
+        },
+        {
+          "id": "texte-environ-8-10",
+          "type": "prose",
+          "text": "Environ **8 à 10 %** des océans sont aujourd’hui protégés, mais souvent mal : dans certaines aires, la pêche industrielle reste permise. Les États se sont donné un but : **30 %** en **2030**. On en est loin."
+        },
+        {
+          "id": "ex-permet-traite-sur-haute-mer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que permet le traité sur la haute mer ?",
+          "competencies": ["c4.gph.protection.expliquer-actions-protection"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-creer-aires-protegees-dela",
+              "text": "Créer des aires protégées au-delà des ZEE",
+              "correct": true
+            },
+            {
+              "id": "choix-partager-haute-mer-entre",
+              "text": "Partager la haute mer entre les États",
+              "correct": false
+            },
+            {
+              "id": "choix-interdire-tous-bateaux",
+              "text": "Interdire tous les bateaux",
+              "correct": false
+            }
+          ],
+          "explanation": "Avant lui, il n’y avait presque aucune règle commune pour protéger la vie en haute mer."
+        },
+        {
+          "id": "ex-quoi-sert-quota-peche",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert un quota de pêche ?",
+          "competencies": ["c4.gph.protection.expliquer-actions-protection"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pecher-plus-possible",
+              "text": "À pêcher le plus possible",
+              "correct": false
+            },
+            {
+              "id": "choix-fixer-prix-bateau",
+              "text": "À fixer le prix du bateau",
+              "correct": false
+            },
+            {
+              "id": "choix-laisser-poissons-temps-se",
+              "text": "À laisser aux poissons le temps de se reproduire",
+              "correct": true
+            }
+          ],
+          "explanation": "En Atlantique, le thon rouge était menacé. Grâce à des quotas stricts, il est redevenu plus nombreux."
+        },
+        {
+          "id": "ex-chalut-grand-filet-tire-par",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un chalut est un grand filet tiré par un bateau. Une aire protégée où l’on pêche au chalut géant est-elle efficace ?",
+          "competencies": ["c4.gph.protection.expliquer-actions-protection"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-car-elle-dessinee",
+              "text": "Oui, car elle est dessinée sur une carte.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-protection-existe-surtout",
+              "text": "Non, la protection existe surtout sur le papier.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-car-chalut-nettoie",
+              "text": "Oui, car le chalut nettoie le fond.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le chalut racle parfois le fond. Il faut regarder les règles, pas seulement la surface protégée."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.protection.expliquer-partage-mers"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La zone de 370 km où un État exploite seul les ressources est la {}. Au-delà commence la haute {}.",
+          "bank": ["mer", "montagne", "ONU", "ZEE"],
+          "expected": ["ZEE", "mer"],
+          "explanation": "370 km correspondent à 200 milles marins, l’unité utilisée en mer."
+        },
+        {
+          "id": "ex-etat-veut-installer-eoliennes-50",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un État veut installer des éoliennes à 50 km de sa côte. En a-t-il le droit ?",
+          "competencies": ["c4.gph.protection.expliquer-partage-mers"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-c-dans-sa",
+              "text": "Oui, c’est dans sa zone économique exclusive.",
+              "correct": true
+            },
+            {
+              "id": "choix-non-c-haute-mer",
+              "text": "Non, c’est la haute mer.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-vent-appartient-tous",
+              "text": "Non, le vent appartient à tous.",
+              "correct": false
+            }
+          ],
+          "explanation": "50 km est plus que 22, mais moins que 370."
+        },
+        {
+          "id": "ex-etats-veulent-proteger-30-oceans",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Les États veulent protéger 30 % des océans en 2030. Si 10 % le sont déjà, combien de points manque-t-il ?",
+          "competencies": ["c4.gph.protection.expliquer-actions-protection"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 20,
+          "tolerance": 0,
+          "unit": "points",
+          "explanation": "30 − 10 = 20 points. Il faudrait donc tripler la surface protégée."
+        },
+        {
+          "id": "ex-role-oceans-jouent-ils-pour",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel rôle les océans jouent-ils pour le climat ?",
+          "competencies": ["c4.gph.protection.decrire-ressources-menaces"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-absorbent-partie-co",
+              "text": "Ils absorbent une partie du CO₂ et de la chaleur.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-empechent-toute-pluie",
+              "text": "Ils empêchent toute pluie.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-n-ont-aucun",
+              "text": "Ils n’ont aucun rôle.",
+              "correct": false
+            }
+          ],
+          "explanation": "Mais en absorbant du CO₂, l’eau devient plus acide. Les coquillages ont alors du mal à fabriquer leur coquille."
+        },
+        {
+          "id": "ex-propose-cinq-phrases-plan-pour",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Propose en cinq phrases un plan pour protéger une baie où l’on pêche et où l’on se baigne.",
+          "competencies": ["c4.gph.protection.expliquer-actions-protection"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Nomme deux menaces.",
+            "Propose deux règles.",
+            "Explique comment aider les pêcheurs."
+          ],
+          "checklist": [
+            "J’ai parlé d’une aire protégée ou d’un quota.",
+            "J’ai pensé aux habitants.",
+            "J’ai expliqué le but de chaque règle."
+          ],
+          "solution": "Dans notre baie, il y a trop de pêche et trop de déchets en été. Je propose de créer une petite zone où toute pêche est interdite, pour que les poissons se reproduisent. Dans le reste de la baie, chaque bateau aurait un quota. On installerait aussi des poubelles et des filets à la sortie des égouts. Les pêcheurs recevraient une aide les premières années, puis ils profiteraient du retour des poissons."
+        }
+      ]
+    }
+  ]
+}

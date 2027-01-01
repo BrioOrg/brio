@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "vivre-dans-une-colonie",
+  "title": "Vivre dans une société coloniale",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter la longue abolition de l’esclavage",
+            "décrire une société coloniale inégalitaire",
+            "expliquer ce que la colonisation change pour les colonisés"
+          ]
+        },
+        {
+          "id": "texte-1848-france-abolit",
+          "type": "prose",
+          "text": "En **1848**, la France abolit l’esclavage dans ses colonies. Mais elle continue d’en conquérir de nouvelles. Libres, leurs habitants ne sont pas pour autant **égaux** aux Français. Comment vit-on dans une colonie ?"
+        },
+        {
+          "id": "ex-dans-colonie-francaise-esclaves-se",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quelle colonie française les esclaves se révoltent-ils en 1791 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-algerie",
+              "text": "L’Algérie",
+              "correct": false
+            },
+            {
+              "id": "choix-saint-domingue",
+              "text": "Saint-Domingue",
+              "correct": true
+            },
+            {
+              "id": "choix-indochine",
+              "text": "L’Indochine",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle devient indépendante en 1804 sous le nom d’Haïti."
+        },
+        {
+          "id": "ex-quand-commence-conquete-algerie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand commence la conquête de l’Algérie ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1830",
+              "text": "En 1830",
+              "correct": true
+            },
+            {
+              "id": "choix-1685",
+              "text": "En 1685",
+              "correct": false
+            },
+            {
+              "id": "choix-1962",
+              "text": "En 1962",
+              "correct": false
+            }
+          ],
+          "explanation": "L’armée française débarque près d’Alger en juin 1830. L’Algérie devient indépendante en 1962."
+        }
+      ]
+    },
+    {
+      "id": "longue-fin-esclavage",
+      "title": "La longue fin de l’esclavage",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "frise-abolition",
+          "type": "timeline",
+          "title": "Un siècle d’abolitions",
+          "from": 1780,
+          "to": 1890,
+          "step": 10,
+          "events": [
+            {
+              "name": "Première abolition française",
+              "year": 1794
+            },
+            {
+              "name": "Rétabli par Bonaparte",
+              "year": 1802
+            },
+            {
+              "name": "Le Royaume-Uni vote l’abolition",
+              "year": 1833
+            },
+            {
+              "name": "Seconde abolition française",
+              "year": 1848
+            },
+            {
+              "name": "Abolition aux États-Unis",
+              "year": 1865
+            },
+            {
+              "name": "Abolition au Brésil",
+              "year": 1888
+            }
+          ]
+        },
+        {
+          "id": "ex-quand-france-abolit-elle-definitivement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand la France abolit-elle définitivement l’esclavage ?",
+          "competencies": ["c4.his.colonial.raconter-abolition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1794",
+              "text": "1794",
+              "correct": false
+            },
+            {
+              "id": "choix-1848",
+              "text": "1848",
+              "correct": true
+            },
+            {
+              "id": "choix-1802",
+              "text": "1802",
+              "correct": false
+            }
+          ],
+          "explanation": "L’abolition de 1794 a été annulée en 1802. Celle de 1848 est définitive."
+        },
+        {
+          "id": "def-abolitionniste",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Abolitionniste",
+          "text": "Un **abolitionniste** est une personne qui lutte pour supprimer l’esclavage : par des livres, des pétitions, des discours, ou en aidant des esclaves à fuir."
+        },
+        {
+          "id": "texte-france-victor-schoelcher",
+          "type": "prose",
+          "text": "En France, **Victor Schœlcher** a vu l’esclavage de ses yeux dans les Antilles. Après la révolution de février 1848, il fait signer le **décret du 27 avril 1848**. Environ **250 000** personnes sont libérées. En **Martinique**, les esclaves n’attendent pas l’arrivée du texte : ils se soulèvent le **22 mai** et obtiennent leur liberté dès le lendemain."
+        },
+        {
+          "id": "image-abolition",
+          "type": "image",
+          "asset": "images/vivre-dans-une-colonie/abolition.webp",
+          "alt": "Tableau. Au centre, un homme noir et une femme noire s’embrassent et lèvent des chaines brisées. Autour d’eux, des esclaves à genoux remercient. À gauche, un homme en noir lit un texte devant un drapeau français. À droite, des femmes blanches en robes claires.",
+          "caption": "*L’abolition de l’esclavage dans les colonies françaises*, de François-Auguste Biard, 1849.",
+          "credit": "François-Auguste Biard. Château de Versailles. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 852
+        },
+        {
+          "id": "piege-tableau-regarder-pres",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Un tableau à regarder de près",
+          "text": "Biard montre une liberté **donnée** par la France, à des gens qui remercient. Il ne montre ni les révoltes ni les maitres en colère. L’État verse de l’argent aux **propriétaires** ; les anciens esclaves ne reçoivent rien."
+        },
+        {
+          "id": "ex-manque-t-il-dans-tableau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que manque-t-il dans le tableau de Biard ?",
+          "competencies": ["c4.his.colonial.raconter-abolition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-abolition"
+          },
+          "choices": [
+            {
+              "id": "choix-drapeau-francais",
+              "text": "Le drapeau français",
+              "correct": false
+            },
+            {
+              "id": "choix-chaines-brisees",
+              "text": "Les chaines brisées",
+              "correct": false
+            },
+            {
+              "id": "choix-revoltes-esclaves",
+              "text": "Les révoltes des esclaves",
+              "correct": true
+            }
+          ],
+          "explanation": "En Martinique, c’est une insurrection qui hâte la liberté. Le tableau raconte une autre histoire."
+        },
+        {
+          "id": "ex-recoit-argent-etat-apres-abolition",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui reçoit de l’argent de l’État après l’abolition ?",
+          "competencies": ["c4.his.colonial.raconter-abolition"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-anciens-proprietaires-esclaves",
+              "text": "Les anciens propriétaires d’esclaves",
+              "correct": true
+            },
+            {
+              "id": "choix-anciens-esclaves",
+              "text": "Les anciens esclaves",
+              "correct": false
+            },
+            {
+              "id": "choix-marins",
+              "text": "Les marins",
+              "correct": false
+            }
+          ],
+          "explanation": "Sans terre et sans argent, beaucoup d’anciens esclaves doivent retravailler dans les mêmes plantations."
+        }
+      ]
+    },
+    {
+      "id": "exemple-algerie",
+      "title": "L’exemple de l’Algérie",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-partir-1848-algerie",
+          "type": "prose",
+          "text": "À partir de **1848**, l’Algérie est découpée en **départements**, comme en France. Des Européens s’y installent : Français, Espagnols, Italiens, Maltais. En **1911**, ils sont environ **750 000**, pour plus de **4,5 millions** d’Algériens musulmans."
+        },
+        {
+          "id": "image-almanach",
+          "type": "image",
+          "asset": "images/vivre-dans-une-colonie/almanach.webp",
+          "alt": "Couverture illustrée en couleurs. À droite, au premier plan, un colon en grand chapeau est assis, une bêche à la main et un journal sur les genoux. À gauche, plus petit, un homme vêtu de blanc garde des moutons. Des vignes, un village, un train et un drapeau français entourent la scène.",
+          "caption": "L’*Almanach du petit colon algérien*, 1893. Dessin d’Alphonse Birck.",
+          "credit": "Alphonse Birck, 1893. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 762
+        },
+        {
+          "id": "tableau-deux-statuts-dans",
+          "type": "table",
+          "headers": ["Ce que l’on compare", "Colons français", "Algériens musulmans"],
+          "rows": [
+            [
+              "Droits",
+              "Citoyens : les hommes élisent des députés",
+              "**Sujets** français : ils n’élisent pas de député"
+            ],
+            [
+              "Justice",
+              "La même loi qu’en France",
+              "En plus, le **régime de l’indigénat** (1881) : des punitions spéciales, sans vrai jugement"
+            ],
+            [
+              "Terre",
+              "Ils reçoivent ou achètent les meilleures terres",
+              "Beaucoup de tribus perdent les leurs"
+            ],
+            ["École vers 1914", "La plupart des enfants y vont", "Environ un enfant sur vingt"]
+          ],
+          "caption": "Deux statuts dans un même pays"
+        },
+        {
+          "id": "def-societe-coloniale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Société coloniale",
+          "text": "Dans une **société coloniale**, les droits dépendent de l’origine. Une minorité, surtout venue d’Europe, domine la majorité de la population."
+        },
+        {
+          "id": "texte-realite-parfois-plus",
+          "type": "prose",
+          "text": "La réalité est parfois plus nuancée. Il y a des colons pauvres. Il y a des Algériens riches ou instruits. En 1870, les Juifs d’Algérie deviennent citoyens français. Mais la règle reste l’**inégalité**."
+        },
+        {
+          "id": "ex-sur-almanach-comment-voit-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur l’almanach, comment voit-on que l’image est faite pour les colons ?",
+          "competencies": ["c4.his.colonial.decrire-societe-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-almanach"
+          },
+          "choices": [
+            {
+              "id": "choix-colon-absent",
+              "text": "Le colon est absent.",
+              "correct": false
+            },
+            {
+              "id": "choix-algerien-tient-drapeau-francais",
+              "text": "L’Algérien tient le drapeau français.",
+              "correct": false
+            },
+            {
+              "id": "choix-colon-grand-premier-plan",
+              "text": "Le colon est grand et au premier plan, l’Algérien est petit et au fond.",
+              "correct": true
+            }
+          ],
+          "explanation": "La taille et la place des personnages disent qui compte, pour le dessinateur."
+        },
+        {
+          "id": "ex-algerie-veut-dire-etre-sujet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En Algérie, que veut dire être « sujet » français ?",
+          "competencies": ["c4.his.colonial.decrire-societe-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etre-citoyen-comme-autres",
+              "text": "Être un citoyen comme les autres",
+              "correct": false
+            },
+            {
+              "id": "choix-obeir-lois-francaises-sans",
+              "text": "Obéir aux lois françaises sans avoir les mêmes droits",
+              "correct": true
+            },
+            {
+              "id": "choix-etre-roi",
+              "text": "Être un roi",
+              "correct": false
+            }
+          ],
+          "explanation": "À cette époque, les hommes citoyens élisent des députés. Les sujets n’en ont pas le droit."
+        },
+        {
+          "id": "ex-1911-algerie-environ-750-000",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "En 1911, l’Algérie a environ 750 000 Européens et 4 500 000 Algériens musulmans. Combien y a-t-il d’Algériens musulmans pour un Européen ?",
+          "competencies": ["c4.his.colonial.decrire-societe-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "answer": 6,
+          "tolerance": 0,
+          "unit": "personnes",
+          "explanation": "4 500 000 ÷ 750 000 = 6. Une minorité domine une population six fois plus nombreuse."
+        }
+      ]
+    },
+    {
+      "id": "economie-service-metropole",
+      "title": "Une économie au service de la métropole",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-colonie-doit-etre",
+          "type": "prose",
+          "text": "La colonie doit être **rentable**. On y cultive ce qui se vend en Europe : la **vigne** en Algérie, l’**arachide** au Sénégal, le **caoutchouc** et le **riz** en Indochine. On construit des **ports**, des **routes**, des **chemins de fer** : ils servent surtout à transporter ces produits vers la côte."
+        },
+        {
+          "id": "liste-impot-il-faut",
+          "type": "list",
+          "items": [
+            "**L’impôt** : il faut le payer en argent, donc travailler pour les Européens.",
+            "**Le travail forcé** : en Afrique, l’administration oblige des habitants à construire des routes ou à porter des charges. La France ne l’interdit qu’en **1946**.",
+            "**L’école et la santé** : quelques écoles, des hôpitaux, des vaccinations. Ils profitent à une petite partie de la population."
+          ]
+        },
+        {
+          "id": "texte-congo-propriete-personnelle",
+          "type": "prose",
+          "text": "Au **Congo**, propriété personnelle du roi des Belges Léopold II, des villages sont punis s’ils ne récoltent pas assez de caoutchouc. Otages, mutilations, meurtres : des journalistes et des missionnaires le dénoncent. En **1908**, le roi doit céder le Congo à l’État belge."
+        },
+        {
+          "id": "piege-attention-mot-bilan",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Attention au mot « bilan »",
+          "text": "Une route ou un vaccin peuvent être utiles. Mais ils ne sont pas un cadeau : ils ont été décidés **sans** les habitants, payés en partie par leurs impôts et construits souvent par leur travail forcé."
+        },
+        {
+          "id": "ex-quoi-servent-surtout-chemins-fer",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servent surtout les chemins de fer construits en Afrique ?",
+          "competencies": ["c4.his.colonial.expliquer-economie-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-transporter-produits-vers-ports",
+              "text": "À transporter des produits vers les ports",
+              "correct": true
+            },
+            {
+              "id": "choix-relier-tous-villages-entre",
+              "text": "À relier tous les villages entre eux",
+              "correct": false
+            },
+            {
+              "id": "choix-emmener-touristes-montagne",
+              "text": "À emmener les touristes à la montagne",
+              "correct": false
+            }
+          ],
+          "explanation": "Beaucoup de lignes vont tout droit de l’intérieur à la côte, sans se rejoindre."
+        },
+        {
+          "id": "ex-comment-impot-oblige-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment l’impôt oblige-t-il les colonisés à travailler pour les Européens ?",
+          "competencies": ["c4.his.colonial.expliquer-economie-coloniale"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chacun-libre-payer-ou",
+              "text": "Chacun est libre de le payer ou non.",
+              "correct": false
+            },
+            {
+              "id": "choix-seuls-europeens-paient",
+              "text": "Seuls les Européens le paient.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-faut-payer-argent",
+              "text": "Il faut le payer en argent, et ce sont eux qui donnent des salaires.",
+              "correct": true
+            }
+          ],
+          "explanation": "Un paysan qui vivait de ses récoltes doit maintenant trouver des pièces de monnaie."
+        },
+        {
+          "id": "ex-travail-force",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que le travail forcé ?",
+          "competencies": ["c4.his.colonial.expliquer-economie-coloniale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-travail-obligatoire-impose-par",
+              "text": "Un travail obligatoire, imposé par l’administration",
+              "correct": true
+            },
+            {
+              "id": "choix-travail-tres-bien-paye",
+              "text": "Un travail très bien payé",
+              "correct": false
+            },
+            {
+              "id": "choix-metier-sportif",
+              "text": "Un métier de sportif",
+              "correct": false
+            }
+          ],
+          "explanation": "L’esclavage est aboli, mais la contrainte continue sous une autre forme."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.colonial.raconter-abolition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’homme qui prépare le décret de 1848 s’appelle Victor {}. Une personne qui combat l’esclavage est un {}.",
+          "bank": ["abolitionniste", "colon", "Hugo", "Schœlcher"],
+          "expected": ["Schœlcher", "abolitionniste"],
+          "explanation": "Victor Hugo était aussi opposé à l’esclavage, mais ce n’est pas lui qui a préparé le décret."
+        },
+        {
+          "id": "ex-parmi-ces-trois-pays-lequel",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Parmi ces trois pays, lequel abolit l’esclavage en dernier ?",
+          "competencies": ["c4.his.colonial.raconter-abolition"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-royaume-uni",
+              "text": "Le Royaume-Uni",
+              "correct": false
+            },
+            {
+              "id": "choix-bresil",
+              "text": "Le Brésil",
+              "correct": true
+            },
+            {
+              "id": "choix-etats-unis",
+              "text": "Les États-Unis",
+              "correct": false
+            }
+          ],
+          "explanation": "1833, 1865, 1888. Le Brésil avait reçu plus de captifs qu’aucun autre pays d’Amérique."
+        },
+        {
+          "id": "ex-phrase-decrit-mieux-societe-coloniale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase décrit le mieux une société coloniale ?",
+          "competencies": ["c4.his.colonial.decrire-societe-coloniale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-ont-memes-droits",
+              "text": "Tous ont les mêmes droits.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas de lois.",
+              "correct": false
+            },
+            {
+              "id": "choix-droits-dependent-origine",
+              "text": "Les droits dépendent de l’origine.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il y a bien des lois, mais elles ne sont pas les mêmes pour tous."
+        },
+        {
+          "id": "ex-dans-colonie-pourquoi-cultive-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une colonie, pourquoi cultive-t-on de la vigne ou de l’arachide plutôt que des céréales pour les habitants ?",
+          "competencies": ["c4.his.colonial.expliquer-economie-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cereales-n-y-poussent",
+              "text": "Les céréales n’y poussent jamais.",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-vendre-ces-produits",
+              "text": "Pour vendre ces produits en Europe",
+              "correct": true
+            },
+            {
+              "id": "choix-loi-interdit-manger-pain",
+              "text": "La loi interdit de manger du pain.",
+              "correct": false
+            }
+          ],
+          "explanation": "En cas de mauvaise récolte, ce choix peut aggraver le manque de nourriture."
+        },
+        {
+          "id": "ex-explique-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en cinq ou six phrases pourquoi l’Algérie coloniale est une société inégalitaire.",
+          "competencies": ["c4.his.colonial.decrire-societe-coloniale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis qui vit en Algérie vers 1911.",
+            "Donne deux exemples d’inégalité.",
+            "Nuance avec un cas particulier."
+          ],
+          "checklist": [
+            "J’ai cité des nombres.",
+            "J’ai parlé de deux domaines différents.",
+            "J’ai utilisé le mot « citoyen » ou « sujet »."
+          ],
+          "solution": "En 1911, environ 750 000 Européens vivent en Algérie, parmi plus de 4,5 millions d’Algériens musulmans. Les colons français sont citoyens, et les hommes élisent des députés. Les Algériens musulmans sont des sujets : ils obéissent à des lois qu’ils ne votent pas. Beaucoup ont aussi perdu leurs terres. Vers 1914, la plupart des enfants de colons vont à l’école, mais seulement un enfant algérien sur vingt. Il y a aussi des colons pauvres, mais leurs droits restent plus grands."
+        }
+      ]
+    }
+  ]
+}

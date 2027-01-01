@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "id": "voter-de-1815-a-1870",
+  "title": "Voter en France de 1815 à 1870",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer les régimes politiques de 1815 à 1870",
+            "distinguer les différents types de suffrage",
+            "expliquer comment les Français apprennent à voter"
+          ]
+        },
+        {
+          "id": "texte-1820-environ-francais",
+          "type": "prose",
+          "text": "En 1820, environ **un Français sur trois-cents** a le droit de voter. En 1848, tous les hommes adultes l’obtiennent d’un coup. Comment vote-t-on ? Et voter suffit-il pour être libre ?"
+        },
+        {
+          "id": "ex-perd-pouvoir-waterloo-1815",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui perd le pouvoir à Waterloo en 1815 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-louis-xvi",
+              "text": "Louis XVI",
+              "correct": false
+            },
+            {
+              "id": "choix-napoleon-ier",
+              "text": "Napoléon Ier",
+              "correct": true
+            },
+            {
+              "id": "choix-robespierre",
+              "text": "Robespierre",
+              "correct": false
+            }
+          ],
+          "explanation": "Après lui, un roi revient : Louis XVIII, frère de Louis XVI."
+        },
+        {
+          "id": "ex-veut-dire-mot-suffrage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire le mot « suffrage » ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-souffrance",
+              "text": "La souffrance",
+              "correct": false
+            },
+            {
+              "id": "choix-impot",
+              "text": "Un impôt",
+              "correct": false
+            },
+            {
+              "id": "choix-vote",
+              "text": "Le vote",
+              "correct": true
+            }
+          ],
+          "explanation": "Donner son suffrage à quelqu’un, c’est voter pour lui."
+        }
+      ]
+    },
+    {
+      "id": "cinquante-ans-quatre-regimes",
+      "title": "Cinquante ans, quatre régimes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "frise-regimes",
+          "type": "timeline",
+          "title": "Les régimes de la France, de 1815 à 1870",
+          "from": 1810,
+          "to": 1880,
+          "step": 10,
+          "periods": [
+            {
+              "name": "Restauration",
+              "from": 1815,
+              "to": 1830,
+              "tone": 1
+            },
+            {
+              "name": "Monarchie de Juillet",
+              "from": 1830,
+              "to": 1848,
+              "tone": 2
+            },
+            {
+              "name": "Deuxième République",
+              "from": 1848,
+              "to": 1852,
+              "tone": 3
+            },
+            {
+              "name": "Second Empire",
+              "from": 1852,
+              "to": 1870,
+              "tone": 1
+            }
+          ],
+          "events": [
+            {
+              "name": "Trois Glorieuses",
+              "year": 1830
+            },
+            {
+              "name": "Révolution de février",
+              "year": 1848
+            },
+            {
+              "name": "Coup d’État",
+              "year": 1851
+            },
+            {
+              "name": "Défaite de Sedan",
+              "year": 1870
+            }
+          ]
+        },
+        {
+          "id": "ex-regime-vient-juste-apres-monarchie",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime vient juste après la Monarchie de Juillet ?",
+          "competencies": ["c4.his.vote.raconter-regimes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-deuxieme-republique",
+              "text": "La Deuxième République",
+              "correct": true
+            },
+            {
+              "id": "choix-second-empire",
+              "text": "Le Second Empire",
+              "correct": false
+            },
+            {
+              "id": "choix-restauration",
+              "text": "La Restauration",
+              "correct": false
+            }
+          ],
+          "explanation": "La révolution de février 1848 chasse Louis-Philippe."
+        },
+        {
+          "id": "tableau-quatre-regimes",
+          "type": "table",
+          "headers": ["Régime", "Qui gouverne ?", "Comment finit-il ?"],
+          "rows": [
+            [
+              "**Restauration** (1815-1830)",
+              "Les rois Louis XVIII, puis Charles X",
+              "Charles X limite la presse et le vote : Paris se révolte pendant les **Trois Glorieuses**, en juillet 1830"
+            ],
+            [
+              "**Monarchie de Juillet** (1830-1848)",
+              "Louis-Philippe, « roi des Français »",
+              "Il refuse d’élargir le droit de vote : **révolution de février 1848**"
+            ],
+            [
+              "**Deuxième République** (1848-1852)",
+              "Un président élu : **Louis-Napoléon Bonaparte**, neveu de Napoléon Ier",
+              "Il fait un **coup d’État** le 2 décembre 1851"
+            ],
+            [
+              "**Second Empire** (1852-1870)",
+              "Le même homme, devenu l’empereur **Napoléon III**",
+              "Battu par la Prusse à **Sedan**, il est fait prisonnier"
+            ]
+          ],
+          "caption": "Quatre régimes"
+        },
+        {
+          "id": "def-monarchie-constitutionnelle",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Monarchie constitutionnelle",
+          "text": "Dans une **monarchie constitutionnelle**, le roi doit respecter une constitution. Après 1815, on l’appelle la **Charte**. Il partage une partie de son pouvoir avec des députés élus."
+        },
+        {
+          "id": "ex-lien-y-t-il-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel lien y a-t-il entre Napoléon Ier et Napoléon III ?",
+          "competencies": ["c4.his.vote.raconter-regimes"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-meme-homme",
+              "text": "C’est le même homme.",
+              "correct": false
+            },
+            {
+              "id": "choix-napoleon-iii-son-neveu",
+              "text": "Napoléon III est son neveu.",
+              "correct": true
+            },
+            {
+              "id": "choix-aucun-c-hasard",
+              "text": "Aucun, c’est un hasard.",
+              "correct": false
+            }
+          ],
+          "explanation": "Son nom célèbre l’aide beaucoup à gagner l’élection de 1848."
+        },
+        {
+          "id": "ex-point-commun-entre-1830-1848",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le point commun entre 1830 et 1848 ?",
+          "competencies": ["c4.his.vote.raconter-regimes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-revolution-paris-chasse-roi",
+              "text": "Une révolution à Paris chasse un roi.",
+              "correct": true
+            },
+            {
+              "id": "choix-guerre-contre-prusse",
+              "text": "Une guerre contre la Prusse",
+              "correct": false
+            },
+            {
+              "id": "choix-plebiscite-supprime-republique",
+              "text": "Un plébiscite supprime la république.",
+              "correct": false
+            }
+          ],
+          "explanation": "Dans les deux cas, le roi refuse d’écouter les demandes de liberté."
+        }
+      ]
+    },
+    {
+      "id": "droit-voter",
+      "title": "Qui a le droit de voter ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-suffrage-censitaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Suffrage censitaire",
+          "text": "Avec le **suffrage censitaire**, seuls votent les hommes qui paient assez d’impôts. Cette somme s’appelle le **cens**."
+        },
+        {
+          "id": "def-suffrage-masculin-suffrage-universel",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Suffrage masculin et suffrage universel",
+          "text": "Avec le **suffrage universel masculin**, tous les hommes adultes votent. Avec le **suffrage universel**, tous les adultes votent, femmes et hommes."
+        },
+        {
+          "id": "graphique-nombre-electeurs-france",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Le nombre d’électeurs en France",
+          "xLabel": "Année",
+          "yLabel": "Millions d’électeurs",
+          "yMax": 10,
+          "yStep": 2,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions d’électeurs",
+              "data": [
+                {
+                  "label": "1820",
+                  "value": 0.1
+                },
+                {
+                  "label": "1831",
+                  "value": 0.17
+                },
+                {
+                  "label": "1847",
+                  "value": 0.24
+                },
+                {
+                  "label": "1848",
+                  "value": 9
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions d’électeurs. 1820 : 0,1 ; 1831 : 0,17 ; 1847 : 0,24 ; 1848 : 9.",
+          "caption": "La France compte entre 30 et 36 millions d’habitants. Chiffres arrondis."
+        },
+        {
+          "id": "ex-combien-fois-plus-electeurs-y",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Combien de fois plus d’électeurs y a-t-il en 1848 qu’en 1847, environ ?",
+          "competencies": ["c4.his.vote.distinguer-suffrages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pres-40-fois-plus",
+              "text": "Près de 40 fois plus",
+              "correct": true
+            },
+            {
+              "id": "choix-2-fois-plus",
+              "text": "2 fois plus",
+              "correct": false
+            },
+            {
+              "id": "choix-4-fois-plus",
+              "text": "4 fois plus",
+              "correct": false
+            }
+          ],
+          "explanation": "9 ÷ 0,24 = 37,5. Ce changement se fait en quelques semaines."
+        },
+        {
+          "id": "texte-5-mars-1848",
+          "type": "prose",
+          "text": "Le **5 mars 1848**, la République donne le droit de vote à tous les hommes de 21 ans et plus. Le **23 avril**, plus de **80 %** d’entre eux votent pour élire une assemblée. Dans les villages, on y va en cortège, après la messe, derrière le maire et le curé."
+        },
+        {
+          "id": "piege-universel-vraiment",
+          "type": "callout",
+          "variant": "warning",
+          "title": "« Universel », vraiment ?",
+          "text": "On dit alors « suffrage universel », mais les **femmes** en sont exclues. Des femmes protestent dès 1848. En France, elles ne votent qu’à partir de **1945**, après une ordonnance de **1944**."
+        },
+        {
+          "id": "ex-dans-suffrage-censitaire-peut-voter",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans le suffrage censitaire, qui peut voter ?",
+          "competencies": ["c4.his.vote.distinguer-suffrages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-tous-hommes",
+              "text": "Tous les hommes",
+              "correct": false
+            },
+            {
+              "id": "choix-toutes-femmes",
+              "text": "Toutes les femmes",
+              "correct": false
+            },
+            {
+              "id": "choix-hommes-assez-riches",
+              "text": "Les hommes assez riches",
+              "correct": true
+            }
+          ],
+          "explanation": "Vers 1820, il faut payer 300 francs d’impôt : c’est à peu près le salaire annuel d’un ouvrier agricole."
+        },
+        {
+          "id": "ex-pourquoi-dire-suffrage-universel-masculin",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dire « suffrage universel masculin », et non « suffrage universel » ?",
+          "competencies": ["c4.his.vote.distinguer-suffrages"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-seuls-riches-votent",
+              "text": "Seuls les riches votent.",
+              "correct": false
+            },
+            {
+              "id": "choix-femmes-n-ont-pas",
+              "text": "Les femmes n’ont pas le droit de voter.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-vote-dans-tout",
+              "text": "On vote dans tout l’univers.",
+              "correct": false
+            }
+          ],
+          "explanation": "Le mot juste évite d’oublier la moitié de la population."
+        }
+      ]
+    },
+    {
+      "id": "apprendre-voter",
+      "title": "Apprendre à voter",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-urne",
+          "type": "image",
+          "asset": "images/voter-de-1815-a-1870/urne.webp",
+          "alt": "Lithographie. Un ouvrier en chemise et tablier se tient debout. De la main droite, il met un bulletin dans une grande urne noire où est écrit « Suffrage universel ». De la main gauche, il éloigne un fusil. Derrière lui, un mur est couvert d’affiches.",
+          "caption": "*L’urne et le fusil*, de Louis-Marie Bosredon, 1848. On lit dessous : « Çà, c’est pour l’ennemi du dehors ; pour le dedans, voici comme l’on combat loyalement les adversaires. »",
+          "credit": "Louis-Marie Bosredon. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 780,
+          "height": 1100
+        },
+        {
+          "id": "texte-dessin-donne-lecon",
+          "type": "prose",
+          "text": "Ce dessin donne une leçon : en république, on règle ses désaccords par le **vote**, pas par les armes. Deux mois après, en juin 1848, on se bat pourtant de nouveau dans Paris."
+        },
+        {
+          "id": "etapes-president-empereur",
+          "type": "steps",
+          "title": "Du président à l’empereur",
+          "steps": [
+            {
+              "text": "**10 décembre 1848.** Louis-Napoléon Bonaparte est élu président avec environ **74 %** des voix. Les paysans connaissent son nom."
+            },
+            {
+              "text": "**1850.** L’Assemblée, qui a peur des ouvriers, retire le droit de vote à près de **3 millions** d’hommes. Il faut désormais habiter au même endroit depuis trois ans : beaucoup d’ouvriers déménagent souvent pour trouver du travail."
+            },
+            {
+              "text": "**2 décembre 1851.** Le président n’a pas le droit de se représenter. Il fait un **coup d’État**. Des milliers d’opposants sont arrêtés. Victor Hugo s’exile."
+            },
+            {
+              "text": "**1852.** Un plébiscite (on répond par oui ou par non) approuve le retour de l’Empire."
+            }
+          ]
+        },
+        {
+          "id": "texte-sous-second-empire",
+          "type": "prose",
+          "text": "Sous le Second Empire, les hommes votent, mais leur choix n’est **pas vraiment libre**. L’État soutient des **candidats officiels** : leurs affiches sont payées, les préfets, qui représentent l’État, font campagne pour eux. La presse est surveillée. Le bulletin est remis plié au président du bureau : on devine souvent le vote."
+        },
+        {
+          "id": "texte-apres-1860-empereur",
+          "type": "prose",
+          "text": "Après 1860, l’empereur accorde plus de libertés. À force de voter tous les ans ou presque, les Français prennent l’**habitude** de choisir et de débattre. Le **bulletin secret** n’est vraiment protégé qu’en **1913**, avec l’**isoloir** et l’enveloppe."
+        },
+        {
+          "id": "ex-fait-cet-ouvrier-son-fusil",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que fait cet ouvrier de son fusil ?",
+          "competencies": ["c4.his.vote.expliquer-apprentissage-vote"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-urne"
+          },
+          "choices": [
+            {
+              "id": "choix-il-tire-sur-urne",
+              "text": "Il tire sur l’urne.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-vend",
+              "text": "Il le vend.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ecarte-pour-voter",
+              "text": "Il l’écarte pour voter.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’arme doit servir contre un ennemi étranger. Entre citoyens, on vote."
+        },
+        {
+          "id": "ex-pourquoi-vote-n-il-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le vote n’est-il pas vraiment libre sous le Second Empire ?",
+          "competencies": ["c4.his.vote.expliquer-apprentissage-vote"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-il-faut-etre-roi",
+              "text": "Il faut être roi pour voter.",
+              "correct": false
+            },
+            {
+              "id": "choix-presse-surveillee",
+              "text": "La presse est surveillée.",
+              "correct": true
+            },
+            {
+              "id": "choix-vote-lieu-nuit",
+              "text": "Le vote a lieu la nuit.",
+              "correct": false
+            },
+            {
+              "id": "choix-etat-aide-ses-candidats",
+              "text": "L’État aide ses candidats.",
+              "correct": true
+            }
+          ],
+          "explanation": "Avoir le droit de voter ne suffit pas. Il faut aussi pouvoir s’informer et choisir sans pression."
+        },
+        {
+          "id": "ex-quoi-sert-isoloir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi sert l’isoloir ?",
+          "competencies": ["c4.his.vote.expliquer-apprentissage-vote"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-garder-son-vote-secret",
+              "text": "À garder son vote secret",
+              "correct": true
+            },
+            {
+              "id": "choix-compter-voix",
+              "text": "À compter les voix",
+              "correct": false
+            },
+            {
+              "id": "choix-recevoir-cadeau",
+              "text": "À recevoir un cadeau",
+              "correct": false
+            }
+          ],
+          "explanation": "Un ouvrier ou un fermier ne craint plus que son patron connaisse son choix."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.vote.distinguer-suffrages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Quand seuls les hommes riches votent, le suffrage est {}. En 1848, il devient universel {}.",
+          "bank": ["censitaire", "féminin", "masculin", "secret"],
+          "expected": ["censitaire", "masculin"],
+          "explanation": "Le cens est la somme d’impôt qu’il faut payer pour voter."
+        },
+        {
+          "id": "ex-dans-ordre-se-suivent-ces",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ordre se suivent ces régimes ?",
+          "competencies": ["c4.his.vote.raconter-regimes"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-second-empire-restauration-deuxieme",
+              "text": "Second Empire, Restauration, Deuxième République, Monarchie de Juillet",
+              "correct": false
+            },
+            {
+              "id": "choix-monarchie-juillet-second-empire",
+              "text": "Monarchie de Juillet, Second Empire, Restauration, Deuxième République",
+              "correct": false
+            },
+            {
+              "id": "choix-restauration-monarchie-juillet-deuxieme",
+              "text": "Restauration, Monarchie de Juillet, Deuxième République, Second Empire",
+              "correct": true
+            }
+          ],
+          "explanation": "1815, 1830, 1848, 1852."
+        },
+        {
+          "id": "ex-voici-trois-personnes-1847-laquelle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Voici trois personnes en 1847. Laquelle peut voter ?",
+          "competencies": ["c4.his.vote.distinguer-suffrages"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ouvrier-40-ans",
+              "text": "Un ouvrier de 40 ans",
+              "correct": false
+            },
+            {
+              "id": "choix-riche-proprietaire-40-ans",
+              "text": "Un riche propriétaire de 40 ans",
+              "correct": true
+            },
+            {
+              "id": "choix-femme-banquier",
+              "text": "La femme d’un banquier",
+              "correct": false
+            }
+          ],
+          "explanation": "En 1847, il faut être un homme et payer au moins 200 francs d’impôt."
+        },
+        {
+          "id": "ex-dictateur-organise-vote-ou-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un dictateur organise un vote où l’on ne connait qu’un seul candidat. Pourquoi n’est-ce pas une vraie démocratie ?",
+          "competencies": ["c4.his.vote.expliquer-apprentissage-vote"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-y-trop-electeurs",
+              "text": "Il y a trop d’électeurs.",
+              "correct": false
+            },
+            {
+              "id": "choix-vote-coute-trop-cher",
+              "text": "Le vote coute trop cher.",
+              "correct": false
+            },
+            {
+              "id": "choix-electeurs-n-ont-pas",
+              "text": "Les électeurs n’ont pas le choix.",
+              "correct": true
+            }
+          ],
+          "explanation": "Une élection libre demande plusieurs candidats, une presse libre et un vote secret."
+        },
+        {
+          "id": "ex-cinq-ou-six-phrases-explique",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "En cinq ou six phrases, explique à un élève de CM2 pourquoi 1848 est une date importante pour le vote.",
+          "competencies": [
+            "c4.his.vote.distinguer-suffrages",
+            "c4.his.vote.expliquer-apprentissage-vote"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis qui votait avant 1848.",
+            "Dis ce qui change en mars 1848.",
+            "Ajoute ce qui manque encore."
+          ],
+          "checklist": [
+            "J’ai expliqué « censitaire » avec des mots simples.",
+            "J’ai donné un nombre.",
+            "J’ai parlé des femmes."
+          ],
+          "solution": "Avant 1848, seuls les hommes qui payaient beaucoup d’impôts pouvaient voter. Ils étaient environ 240 000 dans toute la France. En mars 1848, la République donne le droit de vote à tous les hommes de 21 ans et plus. Il y a tout à coup 9 millions d’électeurs ! Un ouvrier compte alors autant qu’un banquier. Mais les femmes n’ont toujours pas le droit de voter : elles devront attendre presque cent ans."
+        }
+      ]
+    }
+  ]
+}

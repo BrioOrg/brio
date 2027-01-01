@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "id": "des-villes-inegalement-connectees",
+  "title": "Des villes inégalement connectées",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer ce qui fait une ville mondiale",
+            "comparer des villes plus ou moins connectées",
+            "expliquer le déclin et le rebond d’une ville"
+          ]
+        },
+        {
+          "id": "texte-londres-detroit-sont",
+          "type": "prose",
+          "text": "**Londres** et **Detroit** sont deux villes de pays riches. Pourtant, l’une attire le monde entier, et l’autre a perdu près des **deux tiers** de ses habitants. Pourquoi la mondialisation ne profite-t-elle pas à toutes les villes ?"
+        },
+        {
+          "id": "ex-mondialisation-c",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La mondialisation, c’est…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-disparition-villes",
+              "text": "la disparition des villes",
+              "correct": false
+            },
+            {
+              "id": "choix-augmentation-echanges-entre-toutes",
+              "text": "l’augmentation des échanges entre toutes les régions du monde",
+              "correct": true
+            },
+            {
+              "id": "choix-seul-pays-pour-tous",
+              "text": "un seul pays pour tous",
+              "correct": false
+            }
+          ],
+          "explanation": "Des marchandises, des personnes, de l’argent et des informations circulent toujours plus."
+        },
+        {
+          "id": "ex-dans-quartier-ville-trouve-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel quartier d’une ville trouve-t-on les sièges des banques ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-quartier-affaires",
+              "text": "Le quartier d’affaires",
+              "correct": true
+            },
+            {
+              "id": "choix-zone-periurbaine",
+              "text": "La zone périurbaine",
+              "correct": false
+            },
+            {
+              "id": "choix-port-peche",
+              "text": "Le port de pêche",
+              "correct": false
+            }
+          ],
+          "explanation": "Ses hautes tours se voient de loin."
+        }
+      ]
+    },
+    {
+      "id": "ville-connectee",
+      "title": "Qu’est-ce qu’une ville connectée ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-ville-mondiale",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ville mondiale",
+          "text": "Une **ville mondiale** est une ville dont les décisions et les activités comptent dans le monde entier. New York, Londres, Tokyo et Paris en sont des exemples."
+        },
+        {
+          "id": "liste-pouvoir-sieges-grandes",
+          "type": "list",
+          "items": [
+            "**Le pouvoir** : sièges de grandes entreprises, bourse, ministères, organisations internationales.",
+            "**Les transports** : un grand aéroport, des trains rapides, un port.",
+            "**La culture et le savoir** : musées, universités, musique, sport, médias.",
+            "**Les réseaux** : des câbles et des données qui la relient aux autres villes."
+          ]
+        },
+        {
+          "id": "carte-villes",
+          "type": "map",
+          "base": "monde",
+          "alt": "Carte du monde. Une ligne relie São Paulo, New York, Londres, Dubaï, Singapour et Tokyo. Detroit et Kinshasa sont placées, mais aucune ligne ne les touche.",
+          "caption": "Des villes plus ou moins reliées (schéma, pas des trajets réels)",
+          "places": [
+            {
+              "name": "Londres",
+              "at": [-0.1, 51.5],
+              "side": "above"
+            },
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "right"
+            },
+            {
+              "name": "Detroit",
+              "at": [-83, 42.3],
+              "side": "left"
+            },
+            {
+              "name": "Dubaï",
+              "at": [55.3, 25.2],
+              "side": "below"
+            },
+            {
+              "name": "Singapour",
+              "at": [103.8, 1.3],
+              "side": "below"
+            },
+            {
+              "name": "Tokyo",
+              "at": [139.7, 35.7],
+              "side": "right"
+            },
+            {
+              "name": "São Paulo",
+              "at": [-46.6, -23.5],
+              "side": "below"
+            },
+            {
+              "name": "Kinshasa",
+              "at": [15.3, -4.3],
+              "side": "below"
+            }
+          ],
+          "routes": [
+            {
+              "name": "Liaisons très fréquentées (exemples)",
+              "tone": 1,
+              "path": [
+                [-46.6, -23.5],
+                [-74, 40.7],
+                [-0.1, 51.5],
+                [55.3, 25.2],
+                [103.8, 1.3],
+                [139.7, 35.7]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-apres-carte-ville-n-reliee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après la carte, quelle ville n’est reliée à aucune autre ?",
+          "competencies": ["c4.gph.villes.definir-ville-mondiale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-detroit",
+              "text": "Detroit",
+              "correct": true
+            },
+            {
+              "id": "choix-singapour",
+              "text": "Singapour",
+              "correct": false
+            },
+            {
+              "id": "choix-dubai",
+              "text": "Dubaï",
+              "correct": false
+            }
+          ],
+          "explanation": "La carte est un schéma : il y a bien un aéroport à Detroit, mais la ville pèse moins dans les échanges mondiaux."
+        },
+        {
+          "id": "texte-villes-mondiales-sont",
+          "type": "prose",
+          "text": "Les villes mondiales sont surtout reliées **entre elles**. Un cadre de Londres va plus souvent à New York que dans une petite ville anglaise. À l’opposé, **Kinshasa**, en République démocratique du Congo, compte sans doute plus de 15 millions d’habitants, mais attire peu de sièges d’entreprises mondiales. **Être peuplée ne suffit pas pour être connectée.**"
+        },
+        {
+          "id": "ex-element-fait-ville-ville-mondiale",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel élément fait d’une ville une ville mondiale ?",
+          "competencies": ["c4.gph.villes.definir-ville-mondiale"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-grand-nombre-voitures",
+              "text": "Un grand nombre de voitures",
+              "correct": false
+            },
+            {
+              "id": "choix-climat-chaud",
+              "text": "Un climat chaud",
+              "correct": false
+            },
+            {
+              "id": "choix-sieges-entreprises-agissent-dans",
+              "text": "Des sièges d’entreprises qui agissent dans le monde entier",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont les fonctions de décision qui comptent, plus que la taille."
+        },
+        {
+          "id": "ex-kinshasa-plus-peuplee-londres-pourquoi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Kinshasa est plus peuplée que Londres. Pourquoi n’est-elle pas une ville mondiale ?",
+          "competencies": ["c4.gph.villes.definir-ville-mondiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-n-pas-habitants",
+              "text": "Elle n’a pas d’habitants jeunes.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-n-pas-capitale",
+              "text": "Elle n’est pas une capitale.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-peu-fonctions-decision",
+              "text": "Elle a peu de fonctions de décision à l’échelle du monde.",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle a pourtant un grand rayonnement culturel en Afrique, grâce à sa musique."
+        }
+      ]
+    },
+    {
+      "id": "londres-ville-coeur-reseaux",
+      "title": "Londres, une ville au cœur des réseaux",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-canary",
+          "type": "image",
+          "asset": "images/des-villes-inegalement-connectees/canary.webp",
+          "alt": "Photographie de nuit. Au bord d’un large fleuve, une dizaine de tours éclairées. La plus haute a un toit en forme de pyramide. Leurs lumières se reflètent dans l’eau.",
+          "caption": "Le quartier d’affaires de Canary Wharf, à Londres, en 2016. Il a été construit sur d’anciens docks.",
+          "credit": "Photographie : King of Hearts. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "tableau-londres-quelques-chiffres",
+          "type": "table",
+          "headers": ["Ce qui montre que Londres est connectée", "Un chiffre"],
+          "rows": [
+            ["**Habitants**", "Environ 9 millions"],
+            ["**Diversité**", "Environ 4 habitants sur 10 sont nés à l’étranger"],
+            ["**Aéroport d’Heathrow**", "Plus de 80 millions de passagers par an"],
+            ["**La City et Canary Wharf**", "Deux grands quartiers de banques et de bourse"]
+          ],
+          "caption": "Londres en quelques chiffres"
+        },
+        {
+          "id": "texte-xixe-siecle-londres",
+          "type": "prose",
+          "text": "Au XIXe siècle, Londres avait le plus grand **port** du monde. Dans les années 1970, les navires deviennent trop grands : les **docks**, ces bassins où l’on décharge les navires, ferment. Les pouvoirs publics et des entreprises en font un quartier d’affaires. Londres a **changé d’activité**."
+        },
+        {
+          "id": "piege-connectee-mais-inegale",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Connectée, mais inégale",
+          "text": "Le prix des logements est l’un des plus élevés d’Europe. Des infirmiers ou des serveurs doivent habiter très loin. À quelques rues de Canary Wharf, des familles vivent dans la pauvreté."
+        },
+        {
+          "id": "ex-y-avait-il-autrefois-endroit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’y avait-il autrefois à l’endroit de Canary Wharf ?",
+          "competencies": ["c4.gph.villes.comparer-villes-connectees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-foret",
+              "text": "Une forêt",
+              "correct": false
+            },
+            {
+              "id": "choix-port",
+              "text": "Un port",
+              "correct": true
+            },
+            {
+              "id": "choix-chateau",
+              "text": "Un château",
+              "correct": false
+            }
+          ],
+          "explanation": "Les docks servaient à décharger les navires de l’empire britannique."
+        },
+        {
+          "id": "ex-chiffre-montre-londres-attire-gens",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel chiffre montre que Londres attire des gens du monde entier ?",
+          "competencies": ["c4.gph.villes.comparer-villes-connectees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-4-habitants-sur-10",
+              "text": "4 habitants sur 10 sont nés à l’étranger.",
+              "correct": true
+            },
+            {
+              "id": "choix-londres-environ-9-millions",
+              "text": "Londres a environ 9 millions d’habitants.",
+              "correct": false
+            },
+            {
+              "id": "choix-londres-deux-grands-quartiers",
+              "text": "Londres a deux grands quartiers de banques.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ces habitants font de Londres une ville où l’on parle des centaines de langues."
+        },
+        {
+          "id": "ex-pourquoi-serveur-canary-wharf-habite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi un serveur de Canary Wharf habite-t-il souvent loin ?",
+          "competencies": ["c4.gph.villes.comparer-villes-connectees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-loi-lui-interdit-habiter",
+              "text": "La loi lui interdit d’habiter en ville.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas de logements à Londres.",
+              "correct": false
+            },
+            {
+              "id": "choix-loyers-centre-sont-trop",
+              "text": "Les loyers du centre sont trop chers pour lui.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les villes mondiales ont besoin de travailleurs modestes, mais peinent à les loger."
+        }
+      ]
+    },
+    {
+      "id": "detroit-chute-rebond",
+      "title": "Detroit, chute et rebond",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "graphique-population-ville-detroit",
+          "type": "chart",
+          "kind": "bar",
+          "title": "La population de la ville de Detroit",
+          "xLabel": "Année",
+          "yLabel": "Milliers d’habitants",
+          "yMax": 2000,
+          "yStep": 500,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Milliers d’habitants",
+              "data": [
+                {
+                  "label": "1950",
+                  "value": 1850
+                },
+                {
+                  "label": "1980",
+                  "value": 1203
+                },
+                {
+                  "label": "2000",
+                  "value": 951
+                },
+                {
+                  "label": "2020",
+                  "value": 639
+                },
+                {
+                  "label": "2025",
+                  "value": 649
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en milliers d’habitants. 1950 : 1 850 ; 1980 : 1 203 ; 2000 : 951 ; 2020 : 639 ; 2025 : 649.",
+          "caption": "Source : Bureau du recensement des États-Unis. 2025 : estimation. Chiffres arrondis."
+        },
+        {
+          "id": "ex-apres-graphique-se-passe-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, que se passe-t-il entre 1950 et 2020 ?",
+          "competencies": ["c4.gph.villes.expliquer-declin-rebond"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-population-double",
+              "text": "La population double.",
+              "correct": false
+            },
+            {
+              "id": "choix-population-divisee-par-pres",
+              "text": "La population est divisée par près de trois.",
+              "correct": true
+            },
+            {
+              "id": "choix-population-reste-stable",
+              "text": "La population reste stable.",
+              "correct": false
+            }
+          ],
+          "explanation": "1 850 ÷ 639 fait environ 2,9."
+        },
+        {
+          "id": "texte-vers-1950-detroit",
+          "type": "prose",
+          "text": "Vers 1950, Detroit est la capitale mondiale de l’**automobile**. Ford, General Motors et Chrysler y embauchent des dizaines de milliers d’ouvriers, dont beaucoup d’**Afro-Américains** venus du Sud."
+        },
+        {
+          "id": "etapes-comment-ville-decline",
+          "type": "steps",
+          "title": "Comment une ville décline",
+          "steps": [
+            {
+              "text": "Des usines partent vers les banlieues, le sud du pays ou l’étranger. D’autres remplacent des ouvriers par des machines."
+            },
+            {
+              "text": "Les habitants les plus aisés, surtout blancs, partent en banlieue. En **1967**, des **émeutes** éclatent, sur fond de racisme, de pauvreté et de violences policières. Ce départ s’accélère."
+            },
+            {
+              "text": "Moins d’habitants, donc moins d’impôts. La ville ne peut plus payer ses écoles, ses bus, ses pompiers."
+            },
+            {
+              "text": "Des milliers de maisons sont abandonnées. En **2013**, la ville est en **faillite** : elle ne peut plus rembourser ses dettes."
+            }
+          ]
+        },
+        {
+          "id": "image-packard",
+          "type": "image",
+          "asset": "images/des-villes-inegalement-connectees/packard.webp",
+          "alt": "Photographie d’une immense usine abandonnée, sur plusieurs étages. Il ne reste que la structure de béton et des fenêtres sans vitres. Des gravats et des buissons l’entourent.",
+          "caption": "L’ancienne usine automobile Packard, à Detroit, en 2009. Elle a fermé dans les années 1950.",
+          "credit": "Photographie : Albert duce. Wikimedia Commons, CC BY-SA 3.0",
+          "width": 1280,
+          "height": 886
+        },
+        {
+          "id": "image-gare-detroit",
+          "type": "image",
+          "asset": "images/des-villes-inegalement-connectees/gare-detroit.webp",
+          "alt": "Photographie d’un grand bâtiment de pierre à la façade symétrique, avec trois grandes entrées en arc. Des pelouses, des arbres et des voitures sont devant. Le ciel est nuageux.",
+          "caption": "L’ancienne gare centrale de Detroit, en 2026. Vide pendant trente ans, elle a été restaurée par l’entreprise Ford.",
+          "credit": "Photographie : WMrapids. Wikimedia Commons, CC0",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "texte-depuis-detroit-se",
+          "type": "prose",
+          "text": "Depuis, Detroit **se transforme**. Des entreprises reviennent au centre. Des habitants cultivent des jardins sur les terrains vides. La gare, abandonnée en 1988, a rouvert en **2024** comme lieu de travail et d’innovation. Depuis 2023, la population remonte un peu. Mais ce rebond profite surtout au **centre** : d’autres quartiers restent pauvres."
+        },
+        {
+          "id": "def-ville-retrecit",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ville qui rétrécit",
+          "text": "On appelle **ville rétrécissante** une ville qui perd durablement des habitants et des emplois. Il y en a aussi en Europe de l’Est, au Japon ou dans le nord-est de la Chine."
+        },
+        {
+          "id": "ex-pourquoi-depart-habitants-aggrave-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi le départ des habitants aggrave-t-il la crise de la ville ?",
+          "competencies": ["c4.gph.villes.expliquer-declin-rebond"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ville-recoit-moins-impots",
+              "text": "La ville reçoit moins d’impôts et coupe des services.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-y-trop-emplois",
+              "text": "Il y a trop d’emplois.",
+              "correct": false
+            },
+            {
+              "id": "choix-maisons-deviennent-trop-cheres",
+              "text": "Les maisons deviennent trop chères.",
+              "correct": false
+            }
+          ],
+          "explanation": "Moins de services, donc encore plus de départs : c’est un cercle vicieux."
+        },
+        {
+          "id": "ex-nous-apprennent-deux-photographies-detroit",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que nous apprennent les deux photographies de Detroit, mises côte à côte ?",
+          "competencies": ["c4.gph.villes.expliquer-declin-rebond"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-gare-detroit"
+          },
+          "choices": [
+            {
+              "id": "choix-deux-batiments-sont-ruine",
+              "text": "Les deux bâtiments sont en ruine.",
+              "correct": false
+            },
+            {
+              "id": "choix-ville-peut-decliner-puis",
+              "text": "Une ville peut décliner, puis se réinventer.",
+              "correct": true
+            },
+            {
+              "id": "choix-detroit-n-jamais-change",
+              "text": "Detroit n’a jamais changé.",
+              "correct": false
+            }
+          ],
+          "explanation": "2009 et 2026 : le rebond existe, mais un beau bâtiment ne dit pas comment va toute la ville."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.gph.villes.comparer-villes-connectees",
+            "c4.gph.villes.expliquer-declin-rebond"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Londres a transformé ses anciens docks en quartier d’{}. Detroit a souffert du déclin de l’industrie {}.",
+          "bank": ["affaires", "automobile", "enfants", "textile"],
+          "expected": ["affaires", "automobile"],
+          "explanation": "Les deux villes ont perdu une activité ancienne. Elles n’ont pas réagi dans les mêmes conditions."
+        },
+        {
+          "id": "ex-ville-mieux-reliee-reste-monde",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ville est la mieux reliée au reste du monde ?",
+          "competencies": ["c4.gph.villes.comparer-villes-connectees"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-detroit",
+              "text": "Detroit",
+              "correct": false
+            },
+            {
+              "id": "choix-kinshasa",
+              "text": "Kinshasa",
+              "correct": false
+            },
+            {
+              "id": "choix-londres",
+              "text": "Londres",
+              "correct": true
+            }
+          ],
+          "explanation": "Aéroport, banques, universités, médias : elle cumule les fonctions d’une ville mondiale."
+        },
+        {
+          "id": "ex-ville-veut-devenir-plus-connectee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une ville veut devenir plus connectée. Quels choix l’aideront ?",
+          "competencies": ["c4.gph.villes.definir-ville-mondiale"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-fermer-gare",
+              "text": "Fermer la gare",
+              "correct": false
+            },
+            {
+              "id": "choix-ameliorer-aeroport-internet",
+              "text": "Améliorer l’aéroport et Internet",
+              "correct": true
+            },
+            {
+              "id": "choix-interdire-visiteurs",
+              "text": "Interdire les visiteurs",
+              "correct": false
+            },
+            {
+              "id": "choix-ouvrir-universite-reputee",
+              "text": "Ouvrir une université réputée",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut attirer des personnes, des idées et des entreprises."
+        },
+        {
+          "id": "ex-detroit-comptait-1-850-milliers",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Detroit comptait 1 850 milliers d’habitants en 1950 et 639 milliers en 2020. Combien de milliers d’habitants a-t-elle perdus ?",
+          "competencies": ["c4.gph.villes.expliquer-declin-rebond"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 1211,
+          "tolerance": 0,
+          "unit": "milliers",
+          "explanation": "1 850 − 639 = 1 211, donc plus de 1,2 million d’habitants."
+        },
+        {
+          "id": "ex-compare-londres-detroit-cinq-ou",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Compare Londres et Detroit en cinq ou six phrases.",
+          "competencies": ["c4.gph.villes.comparer-villes-connectees"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Trouve un point commun dans leur passé.",
+            "Trouve deux différences aujourd’hui.",
+            "Termine par une idée sur la mondialisation."
+          ],
+          "checklist": [
+            "J’ai cité un fait précis pour chaque ville.",
+            "J’ai utilisé « alors que » ou « mais ».",
+            "J’ai écrit une conclusion."
+          ],
+          "solution": "Londres et Detroit ont toutes les deux perdu une grande activité : le port pour l’une, l’automobile pour l’autre. Londres a remplacé ses docks par un quartier d’affaires, alors que Detroit a perdu près des deux tiers de ses habitants. Londres a un aéroport de plus de 80 millions de passagers et attire des gens du monde entier. Detroit a été en faillite en 2013, mais elle commence à se relever. La mondialisation enrichit certaines villes et en affaiblit d’autres."
+        }
+      ]
+    }
+  ]
+}

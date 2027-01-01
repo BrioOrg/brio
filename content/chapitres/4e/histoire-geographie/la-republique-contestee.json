@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "id": "la-republique-contestee",
+  "title": "Une République contestée",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 37,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "identifier ceux qui s’opposent à la République",
+            "raconter l’affaire Dreyfus",
+            "expliquer la loi de 1905"
+          ]
+        },
+        {
+          "id": "texte-troisieme-republique-ses",
+          "type": "prose",
+          "text": "La Troisième République a ses écoles, ses mairies, ses fêtes. Mais elle a aussi beaucoup d’**adversaires**. Trois fois au moins, elle a failli tomber ou se déchirer. Comment a-t-elle tenu bon ?"
+        },
+        {
+          "id": "ex-quand-troisieme-republique-elle-proclamee",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quand la Troisième République est-elle proclamée ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1789",
+              "text": "En 1789",
+              "correct": false
+            },
+            {
+              "id": "choix-1870",
+              "text": "En 1870",
+              "correct": true
+            },
+            {
+              "id": "choix-1914",
+              "text": "En 1914",
+              "correct": false
+            }
+          ],
+          "explanation": "Le 4 septembre 1870, après la défaite de Napoléon III."
+        },
+        {
+          "id": "ex-depuis-concordat-1801-paie-pretres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Depuis le Concordat de 1801, qui paie les prêtres ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etat",
+              "text": "L’État",
+              "correct": true
+            },
+            {
+              "id": "choix-pape",
+              "text": "Le pape",
+              "correct": false
+            },
+            {
+              "id": "choix-personne",
+              "text": "Personne",
+              "correct": false
+            }
+          ],
+          "explanation": "Cela change avec la loi de 1905, que tu vas découvrir."
+        }
+      ]
+    },
+    {
+      "id": "adversaires-tous-cotes",
+      "title": "Des adversaires de tous côtés",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "titre-1871-commune-paris",
+          "type": "heading",
+          "level": 2,
+          "text": "1871 : la Commune de Paris"
+        },
+        {
+          "id": "texte-apres-defaite-1870",
+          "type": "prose",
+          "text": "Après la défaite de 1870, Paris a souffert d’un long siège. Le **18 mars 1871**, la ville refuse d’obéir au gouvernement, installé à **Versailles**. Elle élit sa propre assemblée : la **Commune**. Elle veut une République plus juste : école gratuite et laïque, droits pour les ouvriers."
+        },
+        {
+          "id": "image-commune",
+          "type": "image",
+          "asset": "images/la-republique-contestee/commune.webp",
+          "alt": "Photographie en noir et blanc. Des dizaines d’hommes en uniforme posent derrière une barricade de pavés. Un canon dépasse au milieu. Devant, un homme tient un fusil.",
+          "caption": "Des gardes nationaux sur une barricade, à Paris, pendant la Commune de 1871.",
+          "credit": "Photographie : Bruno Braquehais. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 869
+        },
+        {
+          "id": "texte-21-28-mai",
+          "type": "prose",
+          "text": "Du 21 au 28 mai, l’armée reprend Paris. C’est la **Semaine sanglante**. Des insurgés exécutent des otages et incendient des monuments. Les soldats tuent ou fusillent entre **6 000 et 20 000** personnes, selon les historiens."
+        },
+        {
+          "id": "titre-1886-1889-general",
+          "type": "heading",
+          "level": 2,
+          "text": "1886-1889 : le général Boulanger"
+        },
+        {
+          "id": "texte-general-boulanger-tres",
+          "type": "prose",
+          "text": "Le général **Boulanger** est très populaire. Il promet une revanche contre l’Allemagne et un pouvoir fort. Des **monarchistes**, des **nationalistes** et des déçus de tous bords le soutiennent. On craint un coup d’État. Menacé de procès, il s’enfuit en 1889."
+        },
+        {
+          "id": "image-boulanger",
+          "type": "image",
+          "asset": "images/la-republique-contestee/boulanger.webp",
+          "alt": "Peinture d’un intérieur modeste. Un vendeur debout, une cocarde tricolore à la veste, tient le portrait d’un militaire décoré. Une famille de gens simples l’écoute avec attention.",
+          "caption": "*Propagande*, de Jean-Eugène Buland, 1889. Un vendeur fait de la propagande pour le général Boulanger chez des gens simples.",
+          "credit": "Jean-Eugène Buland. Musée d’Orsay, Paris. Wikimedia Commons, domaine public",
+          "width": 1190,
+          "height": 1100
+        },
+        {
+          "id": "tableau-opposants-idees-tres",
+          "type": "table",
+          "headers": ["Opposants", "Ce qu’ils veulent"],
+          "rows": [
+            ["**Monarchistes**", "Le retour d’un roi"],
+            [
+              "**Une partie des catholiques**",
+              "Garder la place de l’Église à l’école et dans l’État"
+            ],
+            ["**Nationalistes**", "Un chef fort et la revanche contre l’Allemagne"],
+            [
+              "**Socialistes révolutionnaires, anarchistes**",
+              "Changer toute la société, au profit des ouvriers"
+            ]
+          ],
+          "caption": "Des opposants aux idées très différentes"
+        },
+        {
+          "id": "ex-veut-commune-paris",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut la Commune de Paris ?",
+          "competencies": ["c4.his.laicite.identifier-oppositions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-retour-roi",
+              "text": "Le retour du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-fin-ecole",
+              "text": "La fin de l’école",
+              "correct": false
+            },
+            {
+              "id": "choix-republique-plus-sociale",
+              "text": "Une République plus sociale",
+              "correct": true
+            }
+          ],
+          "explanation": "Ses membres sont souvent des ouvriers et des artisans. Le gouvernement de Versailles est aussi républicain de nom, mais bien plus conservateur."
+        },
+        {
+          "id": "ex-comment-vendeur-tableau-essaie-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment le vendeur du tableau essaie-t-il de convaincre ?",
+          "competencies": ["c4.his.laicite.identifier-oppositions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-boulanger"
+          },
+          "choices": [
+            {
+              "id": "choix-avec-fusil",
+              "text": "Avec un fusil",
+              "correct": false
+            },
+            {
+              "id": "choix-avec-loi",
+              "text": "Avec une loi",
+              "correct": false
+            },
+            {
+              "id": "choix-avec-image-general",
+              "text": "Avec une image du général",
+              "correct": true
+            }
+          ],
+          "explanation": "Images, chansons, objets : la campagne de Boulanger utilise des moyens modernes de propagande."
+        },
+        {
+          "id": "ex-veut-retour-roi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui veut le retour d’un roi ?",
+          "competencies": ["c4.his.laicite.identifier-oppositions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-anarchistes",
+              "text": "Les anarchistes",
+              "correct": false
+            },
+            {
+              "id": "choix-monarchistes",
+              "text": "Les monarchistes",
+              "correct": true
+            },
+            {
+              "id": "choix-socialistes",
+              "text": "Les socialistes",
+              "correct": false
+            }
+          ],
+          "explanation": "Les anarchistes, au contraire, refusent toute forme d’État."
+        }
+      ]
+    },
+    {
+      "id": "affaire-dreyfus",
+      "title": "L’affaire Dreyfus",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 9,
+      "blocks": [
+        {
+          "id": "frise-dreyfus",
+          "type": "timeline",
+          "title": "Douze ans d’affaire",
+          "from": 1892,
+          "to": 1908,
+          "step": 2,
+          "events": [
+            {
+              "name": "Dreyfus condamné",
+              "year": 1894
+            },
+            {
+              "name": "Le vrai coupable est découvert",
+              "year": 1896
+            },
+            {
+              "name": "« J’accuse… ! »",
+              "year": 1898
+            },
+            {
+              "name": "Gracié par le président",
+              "year": 1899
+            },
+            {
+              "name": "Reconnu innocent",
+              "year": 1906
+            }
+          ]
+        },
+        {
+          "id": "ex-dreyfus-condamne-1894-reconnu-innocent",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Dreyfus est condamné en 1894 et reconnu innocent en 1906. Combien d’années se sont écoulées ?",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 12,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "1906 − 1894 = 12 ans, dont plus de quatre passés au bagne."
+        },
+        {
+          "id": "texte-decembre-1894-capitaine",
+          "type": "prose",
+          "text": "En décembre **1894**, le capitaine **Alfred Dreyfus** est accusé d’avoir livré des secrets à l’Allemagne. Le procès est rapide. Des documents sont cachés à la défense. Il est condamné au **bagne**, une prison très dure où l’on est envoyé loin de France, à l’**ile du Diable**, en Guyane. Dreyfus est **juif**, et des journaux se déchainent contre lui."
+        },
+        {
+          "id": "def-antisemitisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Antisémitisme",
+          "text": "L’**antisémitisme** est la haine des Juifs. C’est une forme de racisme. Aujourd’hui, la loi le punit."
+        },
+        {
+          "id": "image-degradation",
+          "type": "image",
+          "asset": "images/la-republique-contestee/degradation.webp",
+          "alt": "Illustration en couleurs. Dans une grande cour, un officier casqué brise un sabre sur son genou. En face de lui, un homme se tient droit, son uniforme dépouillé de ses galons, qui sont par terre. Des rangs de soldats regardent.",
+          "caption": "La dégradation d’Alfred Dreyfus, le 5 janvier 1895. On lui retire son grade devant les soldats. Dessin d’Henri Meyer dans *Le Petit Journal*.",
+          "credit": "Henri Meyer, Le Petit Journal. Wikimedia Commons, domaine public",
+          "width": 969,
+          "height": 1100
+        },
+        {
+          "id": "texte-1896-lieutenant-colonel",
+          "type": "prose",
+          "text": "En 1896, le lieutenant-colonel **Picquart** découvre le vrai coupable : le commandant **Esterhazy**. L’armée refuse de le reconnaitre, et Esterhazy est acquitté. L’écrivain **Émile Zola** réagit dans un journal."
+        },
+        {
+          "id": "texte-zola",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Émile Zola",
+          "work": "« J’accuse… ! », L’Aurore",
+          "date": "13 janvier 1898",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "Quant aux gens que j’accuse, je ne les connais pas, je ne les ai jamais vus, je n’ai contre eux ni rancune ni haine. (…) Et l’acte que j’accomplis ici n’est qu’un moyen révolutionnaire pour hâter l’explosion de la vérité et de la justice."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "rancune",
+              "definition": "colère que l’on garde longtemps"
+            },
+            {
+              "term": "hâter",
+              "definition": "faire arriver plus vite"
+            }
+          ]
+        },
+        {
+          "id": "texte-france-se-coupe",
+          "type": "prose",
+          "text": "La France se coupe en deux. Les **dreyfusards** mettent la justice et les droits de l’homme au-dessus de tout. Les **antidreyfusards** défendent d’abord l’honneur de l’armée ; beaucoup sont antisémites. Zola est condamné et doit s’exiler. Dreyfus est rejugé, recondamné, puis **gracié** en 1899. Il n’est reconnu **innocent** qu’en **1906**."
+        },
+        {
+          "id": "ex-pourquoi-dreyfus-il-si-facilement",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Dreyfus est-il si facilement accusé ?",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-juif-antisemitisme-repandu",
+              "text": "Il est juif, et l’antisémitisme est répandu.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-allemand",
+              "text": "Il est allemand.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-ennemi-republique",
+              "text": "Il est l’ennemi de la République.",
+              "correct": false
+            }
+          ],
+          "explanation": "Sa famille a quitté l’Alsace en choisissant la France. C’était un officier loyal."
+        },
+        {
+          "id": "ex-dans-texte-dit-chercher-zola",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans ce texte, que dit chercher Zola ?",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-zola"
+          },
+          "choices": [
+            {
+              "id": "choix-vengeance-personnelle",
+              "text": "Une vengeance personnelle",
+              "correct": false
+            },
+            {
+              "id": "choix-verite-justice",
+              "text": "La vérité et la justice",
+              "correct": true
+            },
+            {
+              "id": "choix-argent",
+              "text": "De l’argent",
+              "correct": false
+            }
+          ],
+          "explanation": "Il dit ne pas connaitre ceux qu’il accuse : il n’a donc pas de rancune contre eux."
+        },
+        {
+          "id": "ex-role-presse-joue-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel rôle la presse joue-t-elle dans l’affaire ?",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-elle-n-parle-jamais",
+              "text": "Elle n’en parle jamais.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-permet-zola-alerter",
+              "text": "Elle permet à Zola d’alerter le public.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-juge-dreyfus-tribunal",
+              "text": "Elle juge Dreyfus au tribunal.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-diffuse-haine-antisemite",
+              "text": "Elle diffuse la haine antisémite.",
+              "correct": true
+            }
+          ],
+          "explanation": "Depuis la loi de 1881, la presse est libre. Elle peut servir le mensonge comme la vérité."
+        }
+      ]
+    },
+    {
+      "id": "1905-separer-eglises-etat",
+      "title": "1905 : séparer les Églises et l’État",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "texte-pendant-affaire-partie",
+          "type": "prose",
+          "text": "Pendant l’affaire, une partie de l’Église catholique a soutenu les antidreyfusards. Les républicains veulent limiter son influence. Après de longs débats, menés par **Aristide Briand**, le Parlement vote la séparation des Églises et de l’État. La loi est signée le **9 décembre 1905**."
+        },
+        {
+          "id": "texte-loi",
+          "type": "extract",
+          "layout": "prose",
+          "author": "République française",
+          "work": "Loi du 9 décembre 1905, articles 1 et 2",
+          "date": "1905",
+          "edition": "Wikisource. Extraits",
+          "passages": [
+            {
+              "text": "La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l’intérêt de l’ordre public."
+            },
+            {
+              "text": "La République ne reconnaît, ne salarie ni ne subventionne aucun culte."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "liberté de conscience",
+              "definition": "le droit de croire ou de ne pas croire"
+            },
+            {
+              "term": "cultes",
+              "definition": "les religions et leurs cérémonies"
+            },
+            {
+              "term": "salarie",
+              "definition": "paie un salaire"
+            },
+            {
+              "term": "subventionne",
+              "definition": "donne de l’argent pour aider"
+            }
+          ]
+        },
+        {
+          "id": "def-laicite",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Laïcité",
+          "text": "La **laïcité** : l’État est **neutre**, il n’a pas de religion. Chacun est libre de croire ou de ne pas croire."
+        },
+        {
+          "id": "tableau-deux-cotes-loi",
+          "type": "table",
+          "headers": ["L’État garantit", "L’État ne fait plus"],
+          "rows": [
+            [
+              "La liberté de croire, de ne pas croire, de changer de religion",
+              "Payer les prêtres, les pasteurs et les rabbins"
+            ],
+            ["La liberté des cérémonies, si elles respectent l’ordre public", "Nommer les évêques"],
+            [
+              "Des aumôniers, c’est-à-dire des religieux, dans les prisons et les hôpitaux",
+              "Donner une place officielle à une religion"
+            ]
+          ],
+          "caption": "Les deux côtés de la loi"
+        },
+        {
+          "id": "texte-pape-condamne-loi",
+          "type": "prose",
+          "text": "Le pape condamne la loi. En **1906**, quand l’État fait la liste des biens des églises (les **inventaires**), des fidèles se barricadent, et un homme est tué. Puis le calme revient. L’**Alsace** et la **Moselle**, allemandes en 1905, gardent encore aujourd’hui le **Concordat** : l’État y paie des prêtres, des pasteurs et des rabbins, et y nomme les évêques de Strasbourg et de Metz."
+        },
+        {
+          "id": "piege-loi-1905-n-interdit",
+          "type": "callout",
+          "variant": "warning",
+          "title": "La loi de 1905 n’interdit pas les religions",
+          "text": "Elle les protège, au contraire. Elle garantit le « libre exercice des cultes ». C’est l’**État** qui doit être neutre, pas chaque personne dans sa vie."
+        },
+        {
+          "id": "ex-garantit-article-premier-loi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que garantit l’article premier de la loi ?",
+          "competencies": ["c4.his.laicite.expliquer-loi-1905"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-loi"
+          },
+          "choices": [
+            {
+              "id": "choix-fin-toutes-religions",
+              "text": "La fin de toutes les religions",
+              "correct": false
+            },
+            {
+              "id": "choix-salaire-pour-pretres",
+              "text": "Un salaire pour les prêtres",
+              "correct": false
+            },
+            {
+              "id": "choix-liberte-conscience",
+              "text": "La liberté de conscience",
+              "correct": true
+            }
+          ],
+          "explanation": "Il commence par une liberté. L’article 2 tire ensuite la conséquence : l’État ne paie plus les cultes."
+        },
+        {
+          "id": "ex-apres-1905-eveque-il-encore",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Après 1905, un évêque est-il encore nommé par l’État ?",
+          "competencies": ["c4.his.laicite.expliquer-loi-1905"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-sauf-alsace-moselle",
+              "text": "Non, sauf en Alsace-Moselle",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-partout",
+              "text": "Oui, partout",
+              "correct": false
+            },
+            {
+              "id": "choix-non-il-elu-par",
+              "text": "Non, il est élu par les députés",
+              "correct": false
+            }
+          ],
+          "explanation": "En 1905, l’Alsace et la Moselle sont allemandes. Revenues à la France, elles gardent le Concordat."
+        },
+        {
+          "id": "ex-phrase-resume-laicite",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase résume la laïcité ?",
+          "competencies": ["c4.his.laicite.expliquer-loi-1905"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-citoyens-doivent-etre-sans",
+              "text": "Les citoyens doivent être sans religion.",
+              "correct": false
+            },
+            {
+              "id": "choix-etat-neutre-citoyens-sont",
+              "text": "L’État est neutre, les citoyens sont libres.",
+              "correct": true
+            },
+            {
+              "id": "choix-etat-choisit-religion-tous",
+              "text": "L’État choisit la religion de tous.",
+              "correct": false
+            }
+          ],
+          "explanation": "Liberté pour chacun, neutralité pour l’État : les deux vont ensemble."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’écrivain qui défend Dreyfus dans un journal est Émile {}. Ceux qui pensent comme lui sont les {}.",
+          "bank": ["Briand", "dreyfusards", "monarchistes", "Zola"],
+          "expected": ["Zola", "dreyfusards"],
+          "explanation": "Une ligue nait de l’affaire en 1898 : la Ligue des droits de l’homme."
+        },
+        {
+          "id": "ex-remets-ces-crises-dans-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Remets ces crises dans l’ordre.",
+          "competencies": [
+            "c4.his.laicite.identifier-oppositions",
+            "c4.his.laicite.raconter-affaire-dreyfus"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-commune-general-boulanger-j",
+              "text": "La Commune, le général Boulanger, « J’accuse… ! »",
+              "correct": true
+            },
+            {
+              "id": "choix-j-accuse-commune-general",
+              "text": "« J’accuse… ! », la Commune, le général Boulanger",
+              "correct": false
+            },
+            {
+              "id": "choix-general-boulanger-j-accuse",
+              "text": "Le général Boulanger, « J’accuse… ! », la Commune",
+              "correct": false
+            }
+          ],
+          "explanation": "1871, 1886-1889, 1898."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-neutralite",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on la neutralité de l’État envers les religions ?",
+          "competencies": ["c4.his.laicite.expliquer-loi-1905"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["laïcité", "la laïcité", "laicité", "laicite", "la laicité"],
+          "caseSensitive": false,
+          "explanation": "Le mot « laïcité » n’est pas écrit dans la loi de 1905. Il est dans la Constitution de 1946 (« laïque »), puis dans celle de 1958."
+        },
+        {
+          "id": "ex-pourquoi-peut-on-dire-affaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi peut-on dire que l’affaire Dreyfus a renforcé la République ?",
+          "competencies": ["c4.his.laicite.raconter-affaire-dreyfus"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-supprime-armee",
+              "text": "Elle a supprimé l’armée.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-mis-fin-antisemitisme",
+              "text": "Elle a mis fin à l’antisémitisme.",
+              "correct": false
+            },
+            {
+              "id": "choix-ses-defenseurs-ont-montre",
+              "text": "Ses défenseurs ont montré que la justice compte plus que l’honneur de l’armée.",
+              "correct": true
+            }
+          ],
+          "explanation": "L’innocence a fini par être reconnue. Mais l’antisémitisme n’a pas disparu."
+        },
+        {
+          "id": "ex-camarade-dit-laicite-c-interdire",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Un camarade dit : « La laïcité, c’est interdire les religions. » Réponds-lui en cinq phrases.",
+          "competencies": ["c4.his.laicite.expliquer-loi-1905"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis si tu es d’accord.",
+            "Cite la loi de 1905.",
+            "Donne un exemple de la vie courante."
+          ],
+          "checklist": [
+            "J’ai cité l’article premier.",
+            "J’ai expliqué le mot « neutre ».",
+            "J’ai donné un exemple."
+          ],
+          "solution": "Ce n’est pas exact. La loi de 1905 commence par dire que la République assure la liberté de conscience. Chacun peut donc croire, ne pas croire ou changer de religion. C’est l’État qui doit être neutre : il ne paie aucun culte et n’en préfère aucun. Par exemple, une mairie ne célèbre pas de mariage religieux, mais les mariés peuvent aller ensuite dans une église, une mosquée ou une synagogue."
+        }
+      ]
+    }
+  ]
+}

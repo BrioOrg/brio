@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "id": "les-femmes-au-xixe-siecle",
+  "title": "Être une femme au XIXe siècle",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire la place des femmes dans la loi",
+            "comparer la vie de femmes de milieux différents",
+            "raconter leurs combats pour l’égalité"
+          ]
+        },
+        {
+          "id": "texte-xixe-siecle-francaise",
+          "type": "prose",
+          "text": "Au XIXe siècle, une Française mariée ne peut ni voter, ni signer seule un contrat de travail. Pourtant, les femmes sont partout : aux champs, à l’usine, au magasin, à l’école. Comment vivent-elles ? Et comment ont-elles gagné des droits ?"
+        },
+        {
+          "id": "ex-1848-obtient-droit-vote-france",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1848, qui obtient le droit de vote en France ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-toutes-femmes",
+              "text": "Toutes les femmes",
+              "correct": false
+            },
+            {
+              "id": "choix-tous-hommes-adultes",
+              "text": "Tous les hommes adultes",
+              "correct": true
+            },
+            {
+              "id": "choix-tous-adultes",
+              "text": "Tous les adultes",
+              "correct": false
+            }
+          ],
+          "explanation": "On parle de suffrage universel **masculin**."
+        },
+        {
+          "id": "ex-ecrit-declaration-droits-femme-citoyenne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui écrit la *Déclaration des droits de la femme et de la citoyenne* ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-olympe-gouges",
+              "text": "Olympe de Gouges",
+              "correct": true
+            },
+            {
+              "id": "choix-josephine-beauharnais",
+              "text": "Joséphine de Beauharnais",
+              "correct": false
+            },
+            {
+              "id": "choix-marie-antoinette",
+              "text": "Marie-Antoinette",
+              "correct": false
+            }
+          ],
+          "explanation": "Elle la publie en 1791."
+        }
+      ]
+    },
+    {
+      "id": "dans-loi-mineure",
+      "title": "Dans la loi, une mineure",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-code-civil",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Code civil des Français",
+          "work": "Articles 213 et 215",
+          "date": "1804",
+          "edition": "Wikisource. Extraits",
+          "passages": [
+            {
+              "text": "213. Le mari doit protection à sa femme, la femme obéissance à son mari."
+            },
+            {
+              "text": "215. La femme ne peut ester en jugement sans l’autorisation de son mari"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "ester en jugement",
+              "definition": "aller devant un tribunal, par exemple pour porter plainte"
+            }
+          ]
+        },
+        {
+          "id": "texte-code-civil-1804",
+          "type": "prose",
+          "text": "Le **Code civil** de 1804 traite la femme mariée comme une enfant, du point de vue de la loi. Sans l’accord de son mari, elle ne peut pas vendre un bien, travailler, ni aller en justice. Une femme célibataire majeure ou une veuve a davantage de droits. Aucune ne vote."
+        },
+        {
+          "id": "frise-femmes",
+          "type": "timeline",
+          "title": "Des droits gagnés lentement",
+          "from": 1800,
+          "to": 1950,
+          "step": 25,
+          "events": [
+            {
+              "name": "Code civil",
+              "year": 1804
+            },
+            {
+              "name": "Divorce interdit",
+              "year": 1816
+            },
+            {
+              "name": "Lycées de filles",
+              "year": 1880
+            },
+            {
+              "name": "Divorce rétabli",
+              "year": 1884
+            },
+            {
+              "name": "Salaire à elle",
+              "year": 1907
+            },
+            {
+              "name": "Droit de vote",
+              "year": 1944
+            }
+          ],
+          "caption": "« Salaire à elle » : la femme mariée peut disposer librement de ce qu’elle gagne."
+        },
+        {
+          "id": "ex-1900-ouvriere-mariee-gagne-salaire",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En 1900, une ouvrière mariée gagne un salaire. Qui peut en disposer, selon la loi ?",
+          "competencies": ["c4.his.femmes.decrire-statut"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-seule",
+              "text": "Elle seule",
+              "correct": false
+            },
+            {
+              "id": "choix-son-patron",
+              "text": "Son patron",
+              "correct": false
+            },
+            {
+              "id": "choix-son-mari",
+              "text": "Son mari",
+              "correct": true
+            }
+          ],
+          "explanation": "La loi change en 1907 : elle peut alors garder et utiliser son propre salaire."
+        },
+        {
+          "id": "ex-doit-femme-son-mari-apres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que doit une femme à son mari, d’après l’article 213 ?",
+          "competencies": ["c4.his.femmes.decrire-statut"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-code-civil"
+          },
+          "choices": [
+            {
+              "id": "choix-protection",
+              "text": "La protection",
+              "correct": false
+            },
+            {
+              "id": "choix-salaire",
+              "text": "Un salaire",
+              "correct": false
+            },
+            {
+              "id": "choix-obeissance",
+              "text": "L’obéissance",
+              "correct": true
+            }
+          ],
+          "explanation": "Le mari, lui, doit « protection ». Les devoirs ne sont pas les mêmes : la loi installe une inégalité."
+        },
+        {
+          "id": "ex-femme-plus-droits-devant-loi",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle femme a le plus de droits devant la loi en 1850 ?",
+          "competencies": ["c4.his.femmes.decrire-statut"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-femme-mariee",
+              "text": "Une femme mariée",
+              "correct": false
+            },
+            {
+              "id": "choix-veuve",
+              "text": "Une veuve",
+              "correct": true
+            },
+            {
+              "id": "choix-fille-15-ans",
+              "text": "Une fille de 15 ans",
+              "correct": false
+            }
+          ],
+          "explanation": "La veuve n’est plus sous l’autorité d’un mari. Elle peut gérer ses biens ou une entreprise. Mais elle ne vote pas."
+        }
+      ]
+    },
+    {
+      "id": "vies-tres-differentes",
+      "title": "Des vies très différentes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-glaneuses",
+          "type": "image",
+          "asset": "images/les-femmes-au-xixe-siecle/glaneuses.webp",
+          "alt": "Peinture d’un champ après la moisson. Au premier plan, trois femmes en fichu et tablier sont courbées vers le sol pour ramasser des épis. Au loin, sous une lumière dorée, de hautes meules de blé et un groupe de moissonneurs.",
+          "caption": "*Des glaneuses*, de Jean-François Millet, 1857. Les plus pauvres avaient le droit de ramasser les épis oubliés.",
+          "credit": "Jean-François Millet. Musée d’Orsay, Paris. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 958
+        },
+        {
+          "id": "tableau-quatre-conditions",
+          "type": "table",
+          "headers": ["Milieu", "Travail", "Vie quotidienne"],
+          "rows": [
+            [
+              "**Paysanne**",
+              "Champs, bêtes, potager, lessive",
+              "C’est le cas de la plupart des Françaises. Le travail commence dès l’enfance"
+            ],
+            [
+              "**Ouvrière**",
+              "Usine textile, ou couture à domicile",
+              "Longues journées, salaire deux fois plus bas que celui d’un homme"
+            ],
+            [
+              "**Domestique**",
+              "Cuisine, ménage, enfants des autres",
+              "Logée sous les toits, souvent loin de sa famille"
+            ],
+            [
+              "**Bourgeoise**",
+              "Pas de métier, mais elle dirige la maison et les domestiques",
+              "Instruite et aisée, mais dépendante de son mari"
+            ]
+          ],
+          "caption": "Quatre conditions"
+        },
+        {
+          "id": "piege-idee-recue",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Une idée reçue",
+          "text": "On lit parfois que les femmes ont commencé à travailler au XXe siècle. C’est **faux**. Au début du XXe siècle, plus d’un tiers des travailleurs en France sont des femmes."
+        },
+        {
+          "id": "image-telephones",
+          "type": "image",
+          "asset": "images/les-femmes-au-xixe-siecle/telephones.webp",
+          "alt": "Carte postale ancienne en noir et blanc. Dans une longue salle, une dizaine de femmes sont assises côte à côte devant un grand meuble couvert de fiches. À droite, une autre femme est assise à un bureau.",
+          "caption": "La salle des téléphones de Lille, en 1908. Les opératrices relient les appels à la main.",
+          "credit": "Carte postale de 1908. Mise en ligne : Céach. Wikimedia Commons, CC BY-SA 4.0",
+          "width": 960,
+          "height": 618
+        },
+        {
+          "id": "texte-fin-siecle-ecole",
+          "type": "prose",
+          "text": "À la fin du siècle, l’école ouvre de nouveaux métiers : **institutrice**, **infirmière**, employée de bureau ou de **grand magasin**, **téléphoniste**. Quelques pionnières forcent les portes : **Julie-Victoire Daubié** est la première bachelière, en **1861** ; **Madeleine Brès**, la première Française docteure en médecine, en **1875**."
+        },
+        {
+          "id": "ex-font-trois-femmes-tableau-millet",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que font les trois femmes du tableau de Millet ?",
+          "competencies": ["c4.his.femmes.comparer-conditions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-glaneuses"
+          },
+          "choices": [
+            {
+              "id": "choix-elles-ramassent-epis-laisses",
+              "text": "Elles ramassent les épis laissés après la moisson.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-plantent-fleurs",
+              "text": "Elles plantent des fleurs.",
+              "correct": false
+            },
+            {
+              "id": "choix-elles-se-reposent",
+              "text": "Elles se reposent.",
+              "correct": false
+            }
+          ],
+          "explanation": "Au loin, les grandes meules appartiennent à un riche fermier. Le contraste montre l’inégalité."
+        },
+        {
+          "id": "ex-pourquoi-bourgeoise-n-elle-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi une bourgeoise n’est-elle pas vraiment libre, même si elle est riche ?",
+          "competencies": ["c4.his.femmes.comparer-conditions"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-depend-son-mari",
+              "text": "Elle dépend de son mari pour les décisions et l’argent.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-travaille-usine-nuit",
+              "text": "Elle travaille à l’usine la nuit.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-n-pas-droit",
+              "text": "Elle n’a pas le droit de parler.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’aisance ne donne pas l’autonomie. La loi s’applique à toutes les femmes mariées."
+        },
+        {
+          "id": "ex-quels-metiers-s-ouvrent-femmes",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels métiers s’ouvrent aux femmes à la fin du siècle ?",
+          "competencies": ["c4.his.femmes.comparer-conditions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-deputee",
+              "text": "Députée",
+              "correct": false
+            },
+            {
+              "id": "choix-telephoniste",
+              "text": "Téléphoniste",
+              "correct": true
+            },
+            {
+              "id": "choix-generale",
+              "text": "Générale",
+              "correct": false
+            },
+            {
+              "id": "choix-institutrice",
+              "text": "Institutrice",
+              "correct": true
+            }
+          ],
+          "explanation": "La politique et l’armée leur restent fermées. En France, les premières femmes entrent au gouvernement en 1936, alors qu’elles ne votent pas encore."
+        }
+      ]
+    },
+    {
+      "id": "femmes-lutte",
+      "title": "Des femmes en lutte",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-feminisme",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Féminisme",
+          "text": "Le **féminisme** est un mouvement qui demande l’égalité des droits entre les femmes et les hommes."
+        },
+        {
+          "id": "image-louise",
+          "type": "image",
+          "asset": "images/les-femmes-au-xixe-siecle/louise.webp",
+          "alt": "Portrait photographique en noir et blanc d’une femme d’une quarantaine d’années, au visage grave. Ses cheveux sont tirés en arrière. Elle porte un col de dentelle sombre et un foulard noué.",
+          "caption": "Louise Michel, institutrice et combattante de la Commune. Photographie de la fin du XIXe siècle.",
+          "credit": "Photographie anonyme. Wikimedia Commons, domaine public",
+          "width": 725,
+          "height": 1100
+        },
+        {
+          "id": "liste-louise-michel-ouvre",
+          "type": "list",
+          "items": [
+            "**Louise Michel** ouvre des écoles, puis combat pendant la **Commune** de 1871. Elle est déportée en Nouvelle-Calédonie. Elle y donne des cours à des Kanaks, le premier peuple de l’ile, et prend leur défense.",
+            "**Hubertine Auclert** réclame le droit de vote. En **1880**, elle refuse de payer ses impôts : puisqu’elle ne vote pas, elle ne veut pas payer. En **1881**, elle fonde un journal, *La Citoyenne*.",
+            "Au **Royaume-Uni**, à partir de **1903**, les **suffragettes** manifestent, cassent des vitrines, font la grève de la faim."
+          ]
+        },
+        {
+          "id": "image-auclert",
+          "type": "image",
+          "asset": "images/les-femmes-au-xixe-siecle/auclert.webp",
+          "alt": "Photographie en noir et blanc. Une femme âgée, debout près d’une cheminée, regarde l’appareil. Elle porte un long manteau sombre, des gants et un grand chapeau orné de plumes.",
+          "caption": "Hubertine Auclert en 1910.",
+          "credit": "Agence Rol. Restauration : Adam Cuerden. Wikimedia Commons, domaine public",
+          "width": 799,
+          "height": 1100
+        },
+        {
+          "id": "texte-leurs-adversaires-disent",
+          "type": "prose",
+          "text": "Leurs adversaires disent que la place des femmes est à la maison. Certains républicains craignent qu’elles votent comme leur **curé**. D’autres pays vont plus vite : la **Nouvelle-Zélande** donne le vote aux femmes en **1893**, la **Finlande** en **1906**. La France attend **1944**."
+        },
+        {
+          "id": "ex-argument-hubertine-auclert-utilise-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel argument Hubertine Auclert utilise-t-elle en 1880 ?",
+          "competencies": ["c4.his.femmes.raconter-combats"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-plus-impots-pour-hommes",
+              "text": "Plus d’impôts pour les hommes",
+              "correct": false
+            },
+            {
+              "id": "choix-vote-rend-malade",
+              "text": "Le vote rend malade",
+              "correct": false
+            },
+            {
+              "id": "choix-pas-vote-donc-pas",
+              "text": "Pas de vote, donc pas d’impôt",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle retourne un principe de la Révolution : celui qui paie l’impôt doit avoir son mot à dire."
+        },
+        {
+          "id": "ex-lequel-ces-pays-donne-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Lequel de ces pays donne en premier le droit de vote aux femmes ?",
+          "competencies": ["c4.his.femmes.raconter-combats"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-france",
+              "text": "La France",
+              "correct": false
+            },
+            {
+              "id": "choix-nouvelle-zelande",
+              "text": "La Nouvelle-Zélande",
+              "correct": true
+            },
+            {
+              "id": "choix-royaume-uni",
+              "text": "Le Royaume-Uni",
+              "correct": false
+            }
+          ],
+          "explanation": "En 1893. Les Françaises l’obtiennent 51 ans plus tard."
+        },
+        {
+          "id": "ex-pourquoi-republicains-attaches-egalite-refusent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi des républicains, attachés à l’égalité, refusent-ils le vote des femmes ?",
+          "competencies": ["c4.his.femmes.raconter-combats"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-pensent-elles-sont",
+              "text": "Ils pensent qu’elles sont trop peu nombreuses.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-craignent-elles-votent",
+              "text": "Ils craignent qu’elles votent contre la République.",
+              "correct": true
+            },
+            {
+              "id": "choix-elles-votent-deja",
+              "text": "Elles votent déjà.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ils pensent que l’Église influence les femmes. C’est un préjugé qui sert à repousser l’égalité."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.femmes.raconter-combats"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Le mouvement pour l’égalité entre les femmes et les hommes est le {}. Au Royaume-Uni, celles qui luttent pour le vote sont les {}.",
+          "bank": ["féminisme", "socialisme", "suffragettes", "téléphonistes"],
+          "expected": ["féminisme", "suffragettes"],
+          "explanation": "« Suffragette » vient de « suffrage », le vote."
+        },
+        {
+          "id": "ex-texte-place-femme-mariee-sous",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel texte place la femme mariée sous l’autorité du mari ?",
+          "competencies": ["c4.his.femmes.decrire-statut"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-code-civil-1804",
+              "text": "Le Code civil de 1804",
+              "correct": true
+            },
+            {
+              "id": "choix-loi-1905",
+              "text": "La loi de 1905",
+              "correct": false
+            },
+            {
+              "id": "choix-declaration-1789",
+              "text": "La Déclaration de 1789",
+              "correct": false
+            }
+          ],
+          "explanation": "Il faut attendre 1938 pour que le devoir d’obéissance disparaisse, et 1965 pour qu’une femme mariée puisse travailler sans l’accord de son mari."
+        },
+        {
+          "id": "ex-devient-docteure-medecine-1875",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui devient docteure en médecine en 1875 ?",
+          "competencies": ["c4.his.femmes.comparer-conditions"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-louise-michel",
+              "text": "Louise Michel",
+              "correct": false
+            },
+            {
+              "id": "choix-hubertine-auclert",
+              "text": "Hubertine Auclert",
+              "correct": false
+            },
+            {
+              "id": "choix-madeleine-bres",
+              "text": "Madeleine Brès",
+              "correct": true
+            }
+          ],
+          "explanation": "Elle a dû obtenir l’accord de son mari pour s’inscrire à la faculté."
+        },
+        {
+          "id": "ex-nouvelle-zelande-donne-vote-femmes",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "La Nouvelle-Zélande donne le vote aux femmes en 1893, la France en 1944. Combien d’années séparent ces deux dates ?",
+          "competencies": ["c4.his.femmes.raconter-combats"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 51,
+          "tolerance": 0,
+          "unit": "ans",
+          "explanation": "1944 − 1893 = 51 ans."
+        },
+        {
+          "id": "ex-choisis-deux-femmes-milieux-differents",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Choisis deux femmes de milieux différents, vers 1880. Compare leurs vies en six ou sept phrases.",
+          "competencies": ["c4.his.femmes.comparer-conditions", "c4.his.femmes.decrire-statut"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Présente chaque femme et son travail.",
+            "Trouve une grande différence.",
+            "Trouve un point commun devant la loi."
+          ],
+          "checklist": [
+            "J’ai décrit deux milieux.",
+            "J’ai écrit une différence et un point commun.",
+            "J’ai utilisé « alors que » ou « mais »."
+          ],
+          "solution": "Marie est ouvrière dans une filature. Elle travaille douze heures par jour et gagne deux fois moins qu’un homme. Le soir, elle s’occupe encore de ses enfants. Jeanne est la femme d’un banquier. Elle ne travaille pas et dirige ses domestiques, alors que Marie fait tout elle-même. Mais devant la loi, elles se ressemblent. Toutes les deux doivent obéissance à leur mari, et aucune ne peut voter."
+        }
+      ]
+    }
+  ]
+}

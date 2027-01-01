@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "id": "la-troisieme-republique",
+  "title": "La Troisième République s’installe",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 27,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "raconter la naissance difficile de la Troisième République",
+            "expliquer le rôle de l’école de Jules Ferry",
+            "décrire la culture républicaine"
+          ]
+        },
+        {
+          "id": "texte-1870-france-deja",
+          "type": "prose",
+          "text": "En 1870, la France a déjà connu deux républiques. Elles ont duré douze ans et quatre ans. La **Troisième** va durer **soixante-dix ans**. Comment a-t-elle réussi à convaincre les Français ?"
+        },
+        {
+          "id": "ex-regime-s-effondre-1870",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel régime s’effondre en 1870 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-second-empire",
+              "text": "Le Second Empire",
+              "correct": true
+            },
+            {
+              "id": "choix-restauration",
+              "text": "La Restauration",
+              "correct": false
+            },
+            {
+              "id": "choix-consulat",
+              "text": "Le Consulat",
+              "correct": false
+            }
+          ],
+          "explanation": "Napoléon III est battu à Sedan, le 2 septembre 1870."
+        },
+        {
+          "id": "ex-veut-dire-laique-pour-ecole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que veut dire « laïque », pour une école ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-reservee-pretres",
+              "text": "Qui est réservée aux prêtres",
+              "correct": false
+            },
+            {
+              "id": "choix-payante",
+              "text": "Qui est payante",
+              "correct": false
+            },
+            {
+              "id": "choix-ne-depend-aucune-religion",
+              "text": "Qui ne dépend d’aucune religion",
+              "correct": true
+            }
+          ],
+          "explanation": "Dans une école laïque, les élèves de toutes les religions, ou sans religion, apprennent ensemble."
+        }
+      ]
+    },
+    {
+      "id": "naissance-difficile",
+      "title": "Une naissance difficile",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 4,
+      "blocks": [
+        {
+          "id": "etapes-defaite-republique",
+          "type": "steps",
+          "title": "De la défaite à la République",
+          "steps": [
+            {
+              "text": "**4 septembre 1870.** À l’annonce de la défaite, la foule envahit l’Assemblée. **Léon Gambetta** et d’autres députés proclament la République."
+            },
+            {
+              "text": "**1871.** La France perd la guerre. Elle doit donner à l’Allemagne l’**Alsace** et une partie de la **Lorraine**. Les Français élisent une assemblée où les **monarchistes** sont majoritaires."
+            },
+            {
+              "text": "**1875.** Les monarchistes ne sont pas d’accord sur le choix d’un roi. Le mot « République » entre dans la loi à **une voix** de majorité : 353 contre 352."
+            },
+            {
+              "text": "**1879.** Les républicains ont désormais la majorité dans les deux assemblées. Le nouveau président est lui aussi un républicain convaincu, **Jules Grévy**."
+            }
+          ]
+        },
+        {
+          "id": "texte-lois-1875-creent",
+          "type": "prose",
+          "text": "Les lois de 1875 créent une **république parlementaire**. Deux assemblées, la **Chambre des députés** et le **Sénat**, votent les lois et peuvent renverser le gouvernement. Le président a peu de pouvoir : on se méfie des hommes trop forts, après deux Napoléon."
+        },
+        {
+          "id": "ex-evenement-entraine-proclamation-republique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement entraine la proclamation de la République ?",
+          "competencies": ["c4.his.republique3.raconter-naissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-construction-tour-eiffel",
+              "text": "La construction de la tour Eiffel",
+              "correct": false
+            },
+            {
+              "id": "choix-defaite-contre-prusse",
+              "text": "La défaite contre la Prusse",
+              "correct": true
+            },
+            {
+              "id": "choix-mort-louis-xvi",
+              "text": "La mort de Louis XVI",
+              "correct": false
+            }
+          ],
+          "explanation": "L’empereur est prisonnier. Il n’y a plus de gouvernement solide."
+        },
+        {
+          "id": "ex-pourquoi-monarchistes-majoritaires-1871-n",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les monarchistes, majoritaires en 1871, n’ont-ils pas rétabli un roi ?",
+          "competencies": ["c4.his.republique3.raconter-naissance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-sont-trop-peu",
+              "text": "Ils sont trop peu nombreux.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-n-existe-plus",
+              "text": "Il n’existe plus de famille royale.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ne-sont-pas",
+              "text": "Ils ne sont pas d’accord sur le roi à choisir.",
+              "correct": true
+            }
+          ],
+          "explanation": "Certains soutiennent les Bourbons, d’autres les Orléans. Ces divisions laissent du temps aux républicains."
+        },
+        {
+          "id": "ex-dans-republique-parlementaire-plus-pouvoir",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans une république parlementaire, qui a le plus de pouvoir ?",
+          "competencies": ["c4.his.republique3.raconter-naissance"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-assemblees-elues",
+              "text": "Les assemblées élues",
+              "correct": true
+            },
+            {
+              "id": "choix-president-seul",
+              "text": "Le président seul",
+              "correct": false
+            },
+            {
+              "id": "choix-armee",
+              "text": "L’armée",
+              "correct": false
+            }
+          ],
+          "explanation": "Le Parlement fait la loi et contrôle le gouvernement."
+        }
+      ]
+    },
+    {
+      "id": "ecole-republique",
+      "title": "L’école de la République",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-pour-republicains-electeur",
+          "type": "prose",
+          "text": "Pour les républicains, un électeur doit savoir lire et réfléchir. Le ministre **Jules Ferry** fait voter deux lois : en **1881**, l’école primaire publique devient **gratuite** ; en **1882**, l’instruction devient **obligatoire** de 6 à 13 ans, et l’école publique devient **laïque**."
+        },
+        {
+          "id": "image-classe",
+          "type": "image",
+          "asset": "images/la-troisieme-republique/classe.webp",
+          "alt": "Peinture d’une salle de classe. Une vingtaine de petits garçons, beaucoup en blouse, travaillent à de longues tables. L’un d’eux est debout. Au fond, une maitresse vêtue de noir se penche sur un élève. Au mur, un tableau de lettres.",
+          "caption": "*En classe, le travail des petits*, de Jean Geoffroy, 1889.",
+          "credit": "Jean Geoffroy. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 827
+        },
+        {
+          "id": "liste-on-y-apprend",
+          "type": "list",
+          "items": [
+            "On y apprend à **lire, écrire, compter**, et aussi l’histoire, la géographie, la morale et la gymnastique.",
+            "Filles et garçons y vont, mais dans des écoles **séparées**. On apprend la couture aux filles et le travail manuel aux garçons.",
+            "Les enseignants, formés dans des **écoles normales**, sont surnommés les « **hussards noirs** » de la République.",
+            "Les cartes montrent l’Alsace-Lorraine perdue. L’école enseigne aussi l’**amour de la patrie**."
+          ]
+        },
+        {
+          "id": "piege-ne-pas-tout-simplifier",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Ne pas tout simplifier",
+          "text": "Beaucoup d’enfants allaient **déjà** à l’école avant 1882. Et les enfants du peuple s’arrêtent presque tous au **certificat d’études**, vers 12 ou 13 ans : le lycée reste payant. À l’école, on interdit souvent de parler breton, basque ou occitan."
+        },
+        {
+          "id": "ex-quels-mots-decrivent-ecole-publique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quels mots décrivent l’école publique après les lois Ferry ?",
+          "competencies": ["c4.his.republique3.expliquer-ecole"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-reservee-garcons",
+              "text": "Réservée aux garçons",
+              "correct": false
+            },
+            {
+              "id": "choix-laique",
+              "text": "Laïque",
+              "correct": true
+            },
+            {
+              "id": "choix-ouverte-dimanche-seulement",
+              "text": "Ouverte le dimanche seulement",
+              "correct": false
+            },
+            {
+              "id": "choix-gratuite",
+              "text": "Gratuite",
+              "correct": true
+            }
+          ],
+          "explanation": "Il faut ajouter « obligatoire » pour l’instruction, de 6 à 13 ans."
+        },
+        {
+          "id": "ex-pourquoi-republicains-tiennent-ils-tant",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les républicains tiennent-ils tant à l’école ?",
+          "competencies": ["c4.his.republique3.expliquer-ecole"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-veulent-vider-campagnes",
+              "text": "Ils veulent vider les campagnes.",
+              "correct": false
+            },
+            {
+              "id": "choix-citoyen-vote-doit-pouvoir",
+              "text": "Un citoyen qui vote doit pouvoir s’informer et comprendre.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-veulent-plus-pretres",
+              "text": "Ils veulent plus de prêtres.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’école doit former des citoyens attachés à la République."
+        },
+        {
+          "id": "ex-sur-tableau-quoi-voit-on",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur ce tableau, à quoi voit-on que l’école veut traiter les élèves de la même façon ?",
+          "competencies": ["c4.his.republique3.expliquer-ecole"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-classe"
+          },
+          "choices": [
+            {
+              "id": "choix-chacun-son-propre-maitre",
+              "text": "Chacun a son propre maitre.",
+              "correct": false
+            },
+            {
+              "id": "choix-beaucoup-portent-blouse",
+              "text": "Beaucoup portent une blouse.",
+              "correct": true
+            },
+            {
+              "id": "choix-riches-sont-assis-devant",
+              "text": "Les riches sont assis devant.",
+              "correct": false
+            }
+          ],
+          "explanation": "La blouse cache les différences de vêtements et protège de l’encre."
+        }
+      ]
+    },
+    {
+      "id": "vivre-republique",
+      "title": "Vivre en République",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "image-montorgueil",
+          "type": "image",
+          "asset": "images/la-troisieme-republique/montorgueil.webp",
+          "alt": "Peinture d’une rue de Paris vue d’en haut. Des centaines de drapeaux bleu, blanc, rouge flottent aux fenêtres. En bas, une foule dense, peinte par petites touches.",
+          "caption": "*La Rue Montorgueil à Paris*, de Claude Monet. Ce n’est pas un 14 juillet : c’est la fête du 30 juin 1878, pour une exposition.",
+          "credit": "Claude Monet. Musée d’Orsay, Paris. Wikimedia Commons, domaine public",
+          "width": 500,
+          "height": 826
+        },
+        {
+          "id": "tableau-symboles-libertes",
+          "type": "table",
+          "headers": ["Année", "Ce qui change"],
+          "rows": [
+            ["1879", "*La Marseillaise* devient l’hymne national"],
+            ["1880", "Le **14 juillet** devient la fête nationale"],
+            ["1881", "Liberté de la **presse** et de **réunion**"],
+            [
+              "1884",
+              "Les conseils municipaux élisent les **maires** ; les syndicats sont autorisés"
+            ],
+            ["1901", "Liberté de créer des **associations**"]
+          ],
+          "caption": "Des symboles et des libertés"
+        },
+        {
+          "id": "liste-mairie-dans-chaque",
+          "type": "list",
+          "items": [
+            "**La mairie** : dans chaque commune, un bâtiment, un drapeau, souvent un buste de **Marianne**. On y vote, on s’y marie.",
+            "**L’école** : elle est parfois dans le même bâtiment que la mairie.",
+            "**La caserne** : à partir de 1889, tous les jeunes hommes doivent faire un service militaire. Des garçons de toutes les régions y vivent ensemble."
+          ]
+        },
+        {
+          "id": "def-marianne",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Marianne",
+          "text": "**Marianne** est une femme coiffée d’un **bonnet phrygien** rouge. Elle représente la République française depuis la Révolution."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-mairie-ecole",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que la mairie, l’école et la caserne ont fait des républicains ?",
+          "competencies": ["c4.his.republique3.decrire-culture-republicaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-beaucoup-francais-y-passent",
+              "text": "Beaucoup de Français y passent et y partagent des habitudes communes.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-couronne-rois",
+              "text": "On y couronne des rois.",
+              "correct": false
+            },
+            {
+              "id": "choix-sont-lieux-fermes-public",
+              "text": "Ce sont des lieux fermés au public.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce sont des lieux de la vie de tous les jours. La République y devient familière."
+        },
+        {
+          "id": "ex-evenement-14-juillet-1789-fete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement du 14 juillet 1789 la fête nationale rappelle-t-elle ?",
+          "competencies": ["c4.his.republique3.decrire-culture-republicaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-serment-jeu-paume",
+              "text": "Le serment du Jeu de paume",
+              "correct": false
+            },
+            {
+              "id": "choix-sacre-napoleon",
+              "text": "Le sacre de Napoléon",
+              "correct": false
+            },
+            {
+              "id": "choix-prise-bastille",
+              "text": "La prise de la Bastille",
+              "correct": true
+            }
+          ],
+          "explanation": "La loi de 1880 pense aussi au 14 juillet 1790, la fête de la Fédération, où les Français se sont réunis."
+        },
+        {
+          "id": "ex-tableau-monet-montre-t-il",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Ce tableau de Monet montre-t-il un 14 juillet ?",
+          "competencies": ["c4.his.republique3.decrire-culture-republicaine"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-montorgueil"
+          },
+          "choices": [
+            {
+              "id": "choix-oui-premier-tous",
+              "text": "Oui, le premier de tous",
+              "correct": false
+            },
+            {
+              "id": "choix-non-c-fete-juin",
+              "text": "Non, c’est une fête de juin 1878.",
+              "correct": true
+            }
+          ],
+          "explanation": "Le 14 juillet n’est fête nationale que depuis 1880. Lire la légende évite une erreur très courante."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.republique3.raconter-naissance",
+            "c4.his.republique3.expliquer-ecole"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "La République est proclamée le 4 septembre {}. L’instruction devient obligatoire en {}.",
+          "bank": ["1848", "1870", "1882", "1905"],
+          "expected": ["1870", "1882"],
+          "explanation": "Entre ces deux dates, les républicains deviennent peu à peu majoritaires."
+        },
+        {
+          "id": "ex-loi-permet-publier-journal-sans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle loi permet de publier un journal sans demander d’autorisation ?",
+          "competencies": ["c4.his.republique3.decrire-culture-republicaine"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-loi-1882-sur-ecole",
+              "text": "La loi de 1882 sur l’école",
+              "correct": false
+            },
+            {
+              "id": "choix-loi-1889-sur-armee",
+              "text": "La loi de 1889 sur l’armée",
+              "correct": false
+            },
+            {
+              "id": "choix-loi-1881-sur-presse",
+              "text": "La loi de 1881 sur la presse",
+              "correct": true
+            }
+          ],
+          "explanation": "Cette loi, modifiée depuis, est toujours utilisée. Elle fixe aussi des limites, comme l’interdiction de la diffamation."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-republique-nait",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que la République nait « à une voix près » ?",
+          "competencies": ["c4.his.republique3.raconter-naissance"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1875-texte-passe-par",
+              "text": "En 1875, le texte passe par 353 voix contre 352.",
+              "correct": true
+            },
+            {
+              "id": "choix-seul-francais-vote",
+              "text": "Un seul Français a voté.",
+              "correct": false
+            },
+            {
+              "id": "choix-seule-personne-proclamee",
+              "text": "Une seule personne l’a proclamée.",
+              "correct": false
+            }
+          ],
+          "explanation": "Ce vote, appelé l’amendement Wallon, montre combien la France était divisée."
+        },
+        {
+          "id": "ex-ecole-jules-ferry-donne-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "L’école de Jules Ferry donne-t-elle les mêmes chances à tous ?",
+          "competencies": ["c4.his.republique3.expliquer-ecole"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-lycee-reste-payant",
+              "text": "Non, le lycée reste payant et les filles ont un programme différent.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-tous-enfants-vont",
+              "text": "Oui, tous les enfants vont au lycée.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-elle-reservee-nobles",
+              "text": "Non, elle est réservée aux nobles.",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un grand progrès, mais l’égalité n’est pas complète."
+        },
+        {
+          "id": "ex-statue-ecole-fete-choisis-symbole",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Une statue, une école, une fête : choisis un symbole de la République et présente-le en cinq phrases.",
+          "competencies": [
+            "c4.his.republique3.expliquer-ecole",
+            "c4.his.republique3.decrire-culture-republicaine"
+          ],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Nomme le symbole et décris-le.",
+            "Dis depuis quand il existe.",
+            "Explique l’idée qu’il transmet."
+          ],
+          "checklist": [
+            "J’ai décrit mon symbole.",
+            "J’ai donné une date.",
+            "J’ai expliqué son sens."
+          ],
+          "solution": "J’ai choisi la fête du 14 juillet. Elle est fête nationale depuis 1880. Elle rappelle la prise de la Bastille, en 1789. Ce jour-là, on voit des défilés, des bals et des drapeaux tricolores. Cette fête montre que la République est l’héritière de la Révolution et qu’elle appartient à tous."
+        }
+      ]
+    }
+  ]
+}

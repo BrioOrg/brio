@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "id": "la-traite-et-l-esclavage",
+  "title": "La traite et l’esclavage",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 30,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "situer la traite atlantique parmi les traites",
+            "raconter le voyage des captifs",
+            "décrire la vie des esclaves et leurs résistances"
+          ]
+        },
+        {
+          "id": "texte-entre-xvie-xixe",
+          "type": "prose",
+          "text": "Entre le XVIe et le XIXe siècle, environ **12,5 millions** d’Africaines et d’Africains sont embarqués de force vers l’Amérique. Ce chapitre raconte des violences très dures. En France, une loi de 2001 reconnait la traite et l’esclavage comme un **crime contre l’humanité**."
+        },
+        {
+          "id": "ex-esclave-personne",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un esclave est une personne…",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-travaille-pour-petit-salaire",
+              "text": "qui travaille pour un petit salaire",
+              "correct": false
+            },
+            {
+              "id": "choix-appartient-autre-comme-objet",
+              "text": "qui appartient à une autre comme un objet",
+              "correct": true
+            },
+            {
+              "id": "choix-condamnee-prison",
+              "text": "condamnée à la prison",
+              "correct": false
+            }
+          ],
+          "explanation": "Un esclave n’est pas libre, n’est pas payé et peut être vendu. L’esclavage existait déjà dans l’Antiquité."
+        },
+        {
+          "id": "ex-cultive-t-on-surtout-dans",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que cultive-t-on surtout dans les plantations des Antilles ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-canne-sucre",
+              "text": "De la canne à sucre",
+              "correct": true
+            },
+            {
+              "id": "choix-ble",
+              "text": "Du blé",
+              "correct": false
+            },
+            {
+              "id": "choix-vigne",
+              "text": "De la vigne",
+              "correct": false
+            }
+          ],
+          "explanation": "Le sucre est vendu très cher en Europe."
+        }
+      ]
+    },
+    {
+      "id": "traites-negrieres",
+      "title": "Des traites négrières",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "def-traite-negriere",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Traite négrière",
+          "text": "La **traite négrière** est le commerce d’Africains noirs réduits en esclavage. Le mot « **négrier** » désigne le marchand ou le navire."
+        },
+        {
+          "id": "tableau-trois-ensembles-traites",
+          "type": "table",
+          "headers": ["Traite", "Quand ?", "Vers où ?"],
+          "rows": [
+            [
+              "Traites orientales",
+              "du VIIe siècle au début du XXe",
+              "Afrique du Nord, Moyen-Orient, océan Indien"
+            ],
+            [
+              "Traites intérieures",
+              "avant, pendant et après les autres",
+              "d’une région d’Afrique à une autre"
+            ],
+            ["Traite atlantique", "du XVIe au XIXe siècle", "Amérique et Antilles"]
+          ],
+          "caption": "Trois ensembles de traites"
+        },
+        {
+          "id": "texte-historiens-comptent-difficilement",
+          "type": "prose",
+          "text": "Les historiens comptent difficilement les victimes des deux premières : il reste peu de documents. La **traite atlantique** est mieux connue, car les armateurs notaient leurs voyages. C’est aussi la plus massive en si peu de temps : au seul XVIIIe siècle, plus de **six millions** de personnes sont embarquées."
+        },
+        {
+          "id": "graphique-captifs-embarques-sur",
+          "type": "chart",
+          "kind": "bar",
+          "title": "Les captifs embarqués sur l’Atlantique, selon le pays du navire",
+          "xLabel": "Pays du navire",
+          "yLabel": "Millions de captifs",
+          "yMax": 7,
+          "yStep": 1,
+          "showValues": true,
+          "series": [
+            {
+              "label": "Millions de captifs",
+              "data": [
+                {
+                  "label": "Portugal et Brésil",
+                  "value": 5.8
+                },
+                {
+                  "label": "Grande-Bretagne",
+                  "value": 3.3
+                },
+                {
+                  "label": "France",
+                  "value": 1.4
+                },
+                {
+                  "label": "Espagne",
+                  "value": 1.1
+                }
+              ]
+            }
+          ],
+          "alt": "Diagramme en barres, en millions de personnes. Portugal et Brésil 5,8 ; Grande-Bretagne 3,3 ; France 1,4 ; Espagne 1,1.",
+          "caption": "Source : base de données SlaveVoyages, de 1500 à 1870 environ. Estimations arrondies. Les navires des Pays-Bas, du Danemark et des États-Unis en ont embarqué un peu moins d’un million."
+        },
+        {
+          "id": "ex-apres-graphique-quels-navires-ont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le graphique, quels navires ont embarqué le plus de captifs ?",
+          "competencies": ["c4.his.traite.distinguer-traites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ceux-france",
+              "text": "Ceux de la France",
+              "correct": false
+            },
+            {
+              "id": "choix-ceux-portugal-bresil",
+              "text": "Ceux du Portugal et du Brésil",
+              "correct": true
+            },
+            {
+              "id": "choix-ceux-espagne",
+              "text": "Ceux de l’Espagne",
+              "correct": false
+            }
+          ],
+          "explanation": "5,8 millions, presque la moitié. Le Brésil est la région qui a reçu le plus de captifs."
+        },
+        {
+          "id": "piege-comparer-n-pas-excuser",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Comparer n’est pas excuser",
+          "text": "Dire que d’autres traites ont existé n’enlève rien à la gravité de la traite atlantique. L’historien compare pour **comprendre**, pas pour effacer."
+        },
+        {
+          "id": "ex-traite-emmene-captifs-vers-amerique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle traite emmène des captifs vers l’Amérique ?",
+          "competencies": ["c4.his.traite.distinguer-traites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-traites-orientales",
+              "text": "Les traites orientales",
+              "correct": false
+            },
+            {
+              "id": "choix-traites-interieures",
+              "text": "Les traites intérieures",
+              "correct": false
+            },
+            {
+              "id": "choix-traite-atlantique",
+              "text": "La traite atlantique",
+              "correct": true
+            }
+          ],
+          "explanation": "Les traites orientales vont vers l’Afrique du Nord, le Moyen-Orient et l’océan Indien."
+        },
+        {
+          "id": "ex-pourquoi-connait-on-mieux-nombre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi connait-on mieux le nombre de victimes de la traite atlantique ?",
+          "competencies": ["c4.his.traite.distinguer-traites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-armateurs-tenaient-registres-leurs",
+              "text": "Les armateurs tenaient des registres de leurs voyages.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-seule-avoir-existe",
+              "text": "Elle est la seule à avoir existé.",
+              "correct": false
+            },
+            {
+              "id": "choix-captifs-etaient-peu-nombreux",
+              "text": "Les captifs étaient peu nombreux.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un registre servait à calculer les bénéfices. Il aide aujourd’hui l’historien à retrouver les victimes."
+        }
+      ]
+    },
+    {
+      "id": "capture-vente",
+      "title": "De la capture à la vente",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "etapes-voyage-force",
+          "type": "steps",
+          "title": "Un voyage forcé",
+          "steps": [
+            {
+              "text": "**La capture.** Des marchands et des rois africains, souvent à la suite de guerres, capturent des personnes à l’intérieur du continent. Ils les vendent sur la côte aux Européens, contre des tissus, des armes, de l’alcool ou du métal."
+            },
+            {
+              "text": "**L’attente.** Les captifs sont enfermés dans des forts ou des camps, parfois pendant des mois."
+            },
+            {
+              "text": "**La traversée.** Elle dure un à trois mois. Enchainés, ils sont entassés sous le pont."
+            },
+            {
+              "text": "**La vente.** En Amérique, ils sont examinés puis vendus. Les familles sont souvent séparées."
+            }
+          ]
+        },
+        {
+          "id": "image-brookes",
+          "type": "image",
+          "asset": "images/la-traite-et-l-esclavage/brookes.webp",
+          "alt": "Plan imprimé d’un navire vu de dessus et de côté. Des centaines de petites silhouettes humaines y sont dessinées, allongées côte à côte et serrées les unes contre les autres.",
+          "caption": "Le plan du navire négrier anglais *Brookes*, diffusé à partir de 1788 par des adversaires de la traite.",
+          "credit": "Gravure anonyme, d’après un plan de 1788. Wikimedia Commons, domaine public",
+          "width": 931,
+          "height": 1100
+        },
+        {
+          "id": "texte-sur-environ-12",
+          "type": "prose",
+          "text": "Sur environ **12,5 millions** de personnes embarquées, environ **1,8 million** meurent en mer : maladies, soif, coups, désespoir. Des captifs se **révoltent** ou refusent de manger. On estime qu’il y a eu une révolte sur un voyage sur dix environ."
+        },
+        {
+          "id": "texte-tous-africains-ne",
+          "type": "prose",
+          "text": "Tous les Africains ne participent pas à ce commerce. Des peuples entiers se cachent, fortifient leurs villages ou combattent. En **1526**, le roi du Kongo, **Afonso Ier**, écrit au roi du Portugal pour se plaindre : des marchands enlèvent même des gens de sa famille."
+        },
+        {
+          "id": "ex-dans-but-plan-brookes-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel but ce plan du *Brookes* a-t-il été imprimé ?",
+          "competencies": ["c4.his.traite.raconter-traversee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-brookes"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-montrer-vitesse-navire",
+              "text": "Pour montrer la vitesse du navire",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-apprendre-construire-navire",
+              "text": "Pour apprendre à construire un navire",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-choquer-public-faire",
+              "text": "Pour choquer le public et faire interdire la traite",
+              "correct": true
+            }
+          ],
+          "explanation": "Des militants britanniques l’ont affiché partout. C’est l’un des premiers exemples d’image utilisée pour une campagne politique."
+        },
+        {
+          "id": "ex-sur-100-captifs-embarques-environ",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Sur 100 captifs embarqués, environ 14 meurent pendant la traversée. Combien arrivent vivants ?",
+          "competencies": ["c4.his.traite.raconter-traversee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 86,
+          "tolerance": 0,
+          "unit": "captifs",
+          "explanation": "100 − 14 = 86. Beaucoup meurent aussi avant l’embarquement ou dans les premiers mois en Amérique."
+        },
+        {
+          "id": "ex-capture-plupart-personnes-vendues-sur",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui capture la plupart des personnes vendues sur la côte ?",
+          "competencies": ["c4.his.traite.raconter-traversee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-marchands-souverains-africains",
+              "text": "Des marchands et des souverains africains",
+              "correct": true
+            },
+            {
+              "id": "choix-armateurs-nantes-eux-memes",
+              "text": "Les armateurs de Nantes eux-mêmes",
+              "correct": false
+            },
+            {
+              "id": "choix-planteurs-antilles",
+              "text": "Les planteurs des Antilles",
+              "correct": false
+            }
+          ],
+          "explanation": "Les Européens restent surtout sur la côte. Leur demande pousse à faire toujours plus de captifs et aggrave les guerres."
+        },
+        {
+          "id": "ex-pourquoi-captifs-sont-ils-enchaines",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi les captifs sont-ils enchainés pendant la traversée ?",
+          "competencies": ["c4.his.traite.raconter-traversee"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ils-ont-tous-ete",
+              "text": "Ils ont tous été condamnés pour un crime.",
+              "correct": false
+            },
+            {
+              "id": "choix-marins-veulent-proteger-tempetes",
+              "text": "Les marins veulent les protéger des tempêtes.",
+              "correct": false
+            },
+            {
+              "id": "choix-marins-craignent-revolte-ou",
+              "text": "Les marins craignent une révolte ou un suicide.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les captifs sont souvent plus nombreux que l’équipage, et ils cherchent à retrouver leur liberté."
+        }
+      ]
+    },
+    {
+      "id": "etre-esclave-resister",
+      "title": "Être esclave, et résister",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "texte-antilles-esclaves-travaillent",
+          "type": "prose",
+          "text": "Aux Antilles, les esclaves travaillent du lever au coucher du soleil, et la nuit pendant la récolte. Ils sont mal nourris et punis par le **fouet**. Beaucoup meurent jeunes. Le maitre choisit leur nom. Des familles sont séparées par les ventes."
+        },
+        {
+          "id": "texte-code-noir",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Louis XIV",
+          "work": "Édit de mars 1685, appelé Code noir, article 44",
+          "date": "1685",
+          "edition": "Wikisource, orthographe modernisée. Extrait",
+          "passages": [
+            {
+              "text": "Déclarons les esclaves être meubles, et comme tels entrer en la communauté (…) et se partager également entre les cohéritiers"
+            }
+          ],
+          "glossary": [
+            {
+              "term": "meubles",
+              "definition": "biens que l’on peut déplacer, vendre, donner"
+            },
+            {
+              "term": "la communauté",
+              "definition": "les biens communs des époux"
+            },
+            {
+              "term": "cohéritiers",
+              "definition": "les personnes qui reçoivent ensemble un héritage"
+            }
+          ]
+        },
+        {
+          "id": "texte-texte-1685-appele",
+          "type": "prose",
+          "text": "Ce texte de **1685**, appelé le **Code noir**, est une loi de Louis XIV. Les esclaves y sont des biens : on peut les vendre, et se les partager à la mort du maitre. La même loi oblige pourtant à les baptiser. Elle les traite donc à la fois comme des choses et comme des personnes."
+        },
+        {
+          "id": "liste-quotidien-travailler-lentement",
+          "type": "list",
+          "items": [
+            "**Au quotidien** : travailler lentement, casser un outil, garder sa langue, ses contes, sa musique.",
+            "**Le marronnage** : s’enfuir dans les montagnes ou la forêt. Ceux qui fuient sont les **marrons**.",
+            "**La révolte** : en aout **1791**, les esclaves de **Saint-Domingue** se soulèvent."
+          ]
+        },
+        {
+          "id": "image-toussaint",
+          "type": "image",
+          "asset": "images/la-traite-et-l-esclavage/toussaint.webp",
+          "alt": "Gravure en couleurs d’un homme noir en uniforme de général, avec un grand chapeau à plumes. Son cheval se cabre et il lève son sabre.",
+          "caption": "Toussaint Louverture, chef de la révolte de Saint-Domingue. Gravure vendue à Paris vers 1800 : le visage est sans doute imaginé.",
+          "credit": "Gravure anonyme. Wikimedia Commons, domaine public",
+          "width": 795,
+          "height": 1100
+        },
+        {
+          "id": "texte-ancien-esclave-toussaint",
+          "type": "prose",
+          "text": "Ancien esclave, **Toussaint Louverture** devient le chef de l’ile. La France abolit l’esclavage en **1794**. Bonaparte le rétablit en **1802**, et Toussaint meurt prisonnier en France. Mais l’armée française est battue. En **1804**, Saint-Domingue devient indépendante sous le nom d’**Haïti**."
+        },
+        {
+          "id": "texte-europe-quelques-voix",
+          "type": "prose",
+          "text": "En Europe, quelques voix s’élèvent. En 1765, un article de l’*Encyclopédie* condamne la traite sans détour."
+        },
+        {
+          "id": "texte-jaucourt",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Louis de Jaucourt",
+          "work": "Encyclopédie, article « Traite des nègres »",
+          "date": "1765",
+          "edition": "Wikisource, orthographe modernisée. Extrait",
+          "passages": [
+            {
+              "text": "Cet achat de nègres, pour les réduire en esclavage, est un négoce qui viole la religion, la morale, les lois naturelles, et tous les droits de la nature humaine."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "nègres",
+              "definition": "mot du XVIIIe siècle pour dire « Noirs » ; aujourd’hui, c’est une insulte raciste"
+            },
+            {
+              "term": "négoce",
+              "definition": "commerce"
+            }
+          ]
+        },
+        {
+          "id": "ex-pour-jaucourt-acheter-etres-humains",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pour Jaucourt, acheter des êtres humains est…",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-jaucourt"
+          },
+          "choices": [
+            {
+              "id": "choix-commerce-comme-autre",
+              "text": "un commerce comme un autre",
+              "correct": false
+            },
+            {
+              "id": "choix-contraire-droits-nature-humaine",
+              "text": "contraire aux droits de la nature humaine",
+              "correct": true
+            },
+            {
+              "id": "choix-obligation-religieuse",
+              "text": "une obligation religieuse",
+              "correct": false
+            }
+          ],
+          "explanation": "Il place les droits de chaque être humain au-dessus du profit. Mais la France ne supprime pas encore la traite."
+        },
+        {
+          "id": "ex-apres-code-noir-esclave",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après le Code noir, un esclave est…",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-code-noir"
+          },
+          "choices": [
+            {
+              "id": "choix-bien-on-peut-vendre",
+              "text": "un bien que l’on peut vendre",
+              "correct": true
+            },
+            {
+              "id": "choix-citoyen",
+              "text": "un citoyen",
+              "correct": false
+            },
+            {
+              "id": "choix-salarie",
+              "text": "un salarié",
+              "correct": false
+            }
+          ],
+          "explanation": "« Meubles » : le maitre peut le vendre ou le donner en héritage."
+        },
+        {
+          "id": "ex-marronnage",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce que le marronnage ?",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-cuisson-sucre",
+              "text": "La cuisson du sucre",
+              "correct": false
+            },
+            {
+              "id": "choix-fuite-esclaves-loin-plantations",
+              "text": "La fuite des esclaves loin des plantations",
+              "correct": true
+            },
+            {
+              "id": "choix-mariage-esclaves",
+              "text": "Le mariage des esclaves",
+              "correct": false
+            }
+          ],
+          "explanation": "Des communautés de marrons ont vécu libres pendant des générations, par exemple en Jamaique ou au Suriname."
+        },
+        {
+          "id": "ex-pourquoi-revolution-saint-domingue-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la révolution de Saint-Domingue est-elle un évènement unique ?",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-aucune-autre-colonie-n",
+              "text": "Aucune autre colonie n’est devenue indépendante.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-se-passe-sans",
+              "text": "Elle se passe sans aucune violence.",
+              "correct": false
+            },
+            {
+              "id": "choix-anciens-esclaves-y-creent",
+              "text": "D’anciens esclaves y créent un État indépendant.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les États-Unis sont indépendants avant elle, mais ils gardent l’esclavage. Haïti nait de la victoire des esclaves."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": [
+            "c4.his.traite.raconter-traversee",
+            "c4.his.traite.decrire-esclavage-resistances"
+          ],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Les captifs traversent l’Atlantique sur un navire {}. Un esclave qui s’enfuit dans la montagne est un {}.",
+          "bank": ["armateur", "marron", "négrier", "royal"],
+          "expected": ["négrier", "marron"],
+          "explanation": "Le mot « marron » vient de l’espagnol *cimarrón*. Les colons l’employaient d’abord pour un animal domestique redevenu sauvage."
+        },
+        {
+          "id": "ex-ordre-juste",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel ordre est juste ?",
+          "competencies": ["c4.his.traite.raconter-traversee"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vente-traversee-capture-attente",
+              "text": "Vente, traversée, capture, attente sur la côte",
+              "correct": false
+            },
+            {
+              "id": "choix-traversee-capture-vente-attente",
+              "text": "Traversée, capture, vente, attente sur la côte",
+              "correct": false
+            },
+            {
+              "id": "choix-capture-attente-sur-cote",
+              "text": "Capture, attente sur la côte, traversée, vente",
+              "correct": true
+            }
+          ],
+          "explanation": "Entre la capture et la plantation, il peut se passer plus d’un an."
+        },
+        {
+          "id": "ex-esclaves-ont-accepte-leur-sort",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "« Les esclaves ont accepté leur sort. » Que réponds-tu ?",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-vrai-aucun-document",
+              "text": "C’est vrai, aucun document ne parle de révolte.",
+              "correct": false
+            },
+            {
+              "id": "choix-c-faux-ils-ont",
+              "text": "C’est faux : ils ont résisté de beaucoup de façons.",
+              "correct": true
+            },
+            {
+              "id": "choix-c-vrai-sauf-europe",
+              "text": "C’est vrai, sauf en Europe.",
+              "correct": false
+            }
+          ],
+          "explanation": "Fuites, sabotages, langue gardée, révoltes : les traces sont nombreuses, des navires jusqu’aux plantations."
+        },
+        {
+          "id": "ex-peut-on-dire-traite-atlantique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Peut-on dire que la traite atlantique est la seule traite de l’histoire ?",
+          "competencies": ["c4.his.traite.distinguer-traites"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-non-mais-elle-plus",
+              "text": "Non, mais elle est la plus massive en si peu de temps.",
+              "correct": true
+            },
+            {
+              "id": "choix-oui-il-n-y",
+              "text": "Oui, il n’y en a pas eu d’autre.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-elle-n-touche",
+              "text": "Non, et elle n’a touché que quelques personnes.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il y a eu des traites orientales et intérieures. La traite atlantique se distingue par son rythme et son organisation."
+        },
+        {
+          "id": "ex-evenement-se-passe-premier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel évènement se passe en premier ?",
+          "competencies": ["c4.his.traite.decrire-esclavage-resistances"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-revolte-saint-domingue",
+              "text": "La révolte de Saint-Domingue",
+              "correct": true
+            },
+            {
+              "id": "choix-independance-haiti",
+              "text": "L’indépendance d’Haïti",
+              "correct": false
+            },
+            {
+              "id": "choix-retablissement-esclavage-par-bonaparte",
+              "text": "Le rétablissement de l’esclavage par Bonaparte",
+              "correct": false
+            }
+          ],
+          "explanation": "1791, puis 1802, puis 1804."
+        }
+      ]
+    }
+  ]
+}

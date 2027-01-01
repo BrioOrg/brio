@@ -31,6 +31,8 @@ test('maps, timelines, charts and pictures fit a narrow screen', async ({ page }
     '6e/histoire-geographie/les-grandes-metropoles-du-monde',
     '5e/histoire-geographie/les-rois-de-france',
     '5e/histoire-geographie/l-energie',
+    '4e/histoire-geographie/la-revolution-francaise',
+    '4e/histoire-geographie/l-afrique-de-l-ouest',
   ]) {
     await page.goto(`/${path}`)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()

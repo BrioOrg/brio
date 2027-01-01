@@ -39,10 +39,11 @@ Skills Brio cannot practise or correct (speaking, reading aloud, reciting) get n
 |---|---|
 | 6e (Arrêté du 22 avril 2026, BO n°22 du 28 mai 2026, annexe 4; in force in September 2027), 67 entries | `cycle3-2026` |
 | 5e (BOEN n°31 du 30 juillet 2020; in force), 67 entries | `cycle4-2020` |
+| 4e (same text), 70 entries | `cycle4-2020` |
 
-6e has 39 history (`his`) and 28 geography (`gph`) entries, 5e 44 and 23. Where the programme offers a choice
-(Mesopotamia or Egypt, high mountains or coasts), both have codes. 4e and 3e are
-not written yet (ADR 0067).
+6e has 39 history (`his`) and 28 geography (`gph`) entries, 5e 44 and 23, 4e 46 and 24. Where the programme offers a choice
+(Mesopotamia or Egypt, high mountains or coasts), both have codes. 3e is not
+written yet (ADR 0067).
 
 ## Current state (mathematiques-college.json)
 

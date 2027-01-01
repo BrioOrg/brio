@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "id": "la-revolution-francaise",
+  "title": "1789, la Révolution française",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 42,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "expliquer pourquoi la monarchie est en crise en 1789",
+            "raconter les grands moments de l’année 1789",
+            "analyser la Déclaration des droits de l’homme et du citoyen",
+            "relier la Révolution française à d’autres révolutions"
+          ]
+        },
+        {
+          "id": "texte-mai-1789-louis",
+          "type": "prose",
+          "text": "En mai 1789, **Louis XVI** règne encore en monarque absolu. En octobre, il a perdu une grande partie de son pouvoir. Que s’est-il passé en **six mois** ?"
+        },
+        {
+          "id": "ex-penseur-lumieres-veut-separer-pouvoirs",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel penseur des Lumières veut séparer les pouvoirs ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-montesquieu",
+              "text": "Montesquieu",
+              "correct": true
+            },
+            {
+              "id": "choix-louis-xv",
+              "text": "Louis XV",
+              "correct": false
+            },
+            {
+              "id": "choix-christophe-colomb",
+              "text": "Christophe Colomb",
+              "correct": false
+            }
+          ],
+          "explanation": "Faire la loi, l’appliquer, juger : pour lui, ces trois pouvoirs ne doivent pas être dans la même main."
+        },
+        {
+          "id": "ex-privilege-avant-1789",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’un privilège, avant 1789 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-impot-paye-par-tous",
+              "text": "Un impôt payé par tous",
+              "correct": false
+            },
+            {
+              "id": "choix-loi-egale-pour-tous",
+              "text": "Une loi égale pour tous",
+              "correct": false
+            },
+            {
+              "id": "choix-droit-reserve-certains",
+              "text": "Un droit réservé à certains",
+              "correct": true
+            }
+          ],
+          "explanation": "Par exemple, les nobles ne paient pas certains impôts."
+        }
+      ]
+    },
+    {
+      "id": "royaume-crise",
+      "title": "Un royaume en crise",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "def-societe-ordres",
+          "type": "callout",
+          "variant": "definition",
+          "title": "La société d’ordres",
+          "text": "Avant 1789, les Français sont répartis en trois **ordres**. Le **clergé** et la **noblesse** ont des **privilèges**. Tous les autres, environ **98 %** de la population, forment le **tiers état**."
+        },
+        {
+          "id": "image-ordres",
+          "type": "image",
+          "asset": "images/la-revolution-francaise/ordres.webp",
+          "alt": "Caricature en couleurs. Un vieux paysan maigre, appuyé sur une houe, porte sur son dos deux hommes bien habillés. L’un a une croix, l’autre une épée et un chapeau à plumes. Des lapins et des oiseaux mangent les cultures.",
+          "caption": "« À faut espérer q’eu jeu-là finira bentôt » (Il faut espérer que ce jeu-là finira bientôt). Caricature anonyme de 1789.",
+          "credit": "Gravure anonyme, Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 888,
+          "height": 1100
+        },
+        {
+          "id": "liste-caisses-vides-etat",
+          "type": "list",
+          "items": [
+            "**Des caisses vides.** L’État dépense plus qu’il ne gagne. La guerre d’Amérique a couté très cher.",
+            "**Des impôts injustes.** Les plus riches refusent de payer davantage.",
+            "**Le pain trop cher.** La récolte de 1788 est mauvaise. Au printemps 1789, le pain peut couter plus de la moitié du salaire d’un ouvrier.",
+            "**Des idées nouvelles.** On parle partout de liberté et d’égalité."
+          ]
+        },
+        {
+          "id": "texte-roi-besoin-argent",
+          "type": "prose",
+          "text": "Le roi a besoin d’argent. Il convoque les **états généraux** : une assemblée de députés des trois ordres, qui ne s’était pas réunie depuis **1614**. Dans tout le royaume, les Français écrivent leurs plaintes dans des **cahiers de doléances**."
+        },
+        {
+          "id": "ex-sur-caricature-vieil-homme-courbe",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur la caricature, qui est le vieil homme courbé ?",
+          "competencies": ["c4.his.revolution.expliquer-crise-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-ordres"
+          },
+          "choices": [
+            {
+              "id": "choix-clerge",
+              "text": "Le clergé",
+              "correct": false
+            },
+            {
+              "id": "choix-tiers-etat",
+              "text": "Le tiers état",
+              "correct": true
+            },
+            {
+              "id": "choix-noblesse",
+              "text": "La noblesse",
+              "correct": false
+            }
+          ],
+          "explanation": "Il porte les deux autres ordres sur son dos. C’est une image des impôts et des droits qu’il paie pour eux."
+        },
+        {
+          "id": "ex-pourquoi-louis-xvi-convoque-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Louis XVI convoque-t-il les états généraux ?",
+          "competencies": ["c4.his.revolution.expliquer-crise-1789"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-etat-n-plus-argent",
+              "text": "L’État n’a plus d’argent.",
+              "correct": true
+            },
+            {
+              "id": "choix-il-veut-devenir-president",
+              "text": "Il veut devenir président.",
+              "correct": false
+            },
+            {
+              "id": "choix-angleterre-envahi-paris",
+              "text": "L’Angleterre a envahi Paris.",
+              "correct": false
+            }
+          ],
+          "explanation": "Il espère faire accepter de nouveaux impôts. Mais les députés viennent aussi avec des demandes."
+        },
+        {
+          "id": "ex-trouve-t-on-dans-cahier",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que trouve-t-on dans un cahier de doléances ?",
+          "competencies": ["c4.his.revolution.expliquer-crise-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-comptes-roi",
+              "text": "Les comptes du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-plaintes-demandes-habitants",
+              "text": "Les plaintes et les demandes des habitants",
+              "correct": true
+            },
+            {
+              "id": "choix-liste-soldats",
+              "text": "Une liste de soldats",
+              "correct": false
+            }
+          ],
+          "explanation": "« Doléance » veut dire « plainte ». On en a gardé des dizaines de milliers : c’est une source précieuse."
+        }
+      ]
+    },
+    {
+      "id": "annee-change-tout",
+      "title": "Une année qui change tout",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 11,
+      "blocks": [
+        {
+          "id": "frise-1789",
+          "type": "timeline",
+          "title": "L’année 1789, mois par mois",
+          "from": 5,
+          "to": 11,
+          "step": 1,
+          "events": [
+            {
+              "name": "Ouverture des états généraux (5 mai)",
+              "year": 5
+            },
+            {
+              "name": "Serment du Jeu de paume (20 juin)",
+              "year": 6
+            },
+            {
+              "name": "Prise de la Bastille (14 juillet)",
+              "year": 7
+            },
+            {
+              "name": "Abolition des privilèges, puis Déclaration des droits (aout)",
+              "year": 8
+            },
+            {
+              "name": "Le roi ramené à Paris (6 octobre)",
+              "year": 10
+            }
+          ],
+          "caption": "Les nombres de la frise sont les mois : 5 pour mai, 10 pour octobre."
+        },
+        {
+          "id": "titre-juin-deputes-se",
+          "type": "heading",
+          "level": 2,
+          "text": "Juin : les députés se rebellent"
+        },
+        {
+          "id": "texte-deputes-tiers-etat",
+          "type": "prose",
+          "text": "Les députés du tiers état se proclament **Assemblée nationale** : ils disent représenter toute la nation. Le 20 juin, dans une salle de jeu de paume, à Versailles, ils jurent de ne pas se séparer avant d’avoir donné une **constitution** à la France."
+        },
+        {
+          "id": "image-serment",
+          "type": "image",
+          "asset": "images/la-revolution-francaise/serment.webp",
+          "alt": "Dessin d’une très grande salle. Une foule d’hommes tend le bras vers un homme debout sur une table, la main levée. Au premier plan, trois hommes s’embrassent. Le vent soulève un grand rideau en haut à gauche.",
+          "caption": "Le serment du Jeu de paume, dessiné par Jacques-Louis David en 1791.",
+          "credit": "Jacques-Louis David. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 836
+        },
+        {
+          "id": "def-constitution",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Constitution",
+          "text": "Une **constitution** est la loi la plus importante d’un pays. Elle dit qui a le pouvoir et quels sont les droits des citoyens."
+        },
+        {
+          "id": "titre-juillet-aout-peuple",
+          "type": "heading",
+          "level": 2,
+          "text": "Juillet et aout : le peuple entre en scène"
+        },
+        {
+          "id": "texte-roi-rassemble-troupes",
+          "type": "prose",
+          "text": "Le roi rassemble des troupes près de Paris. Le **14 juillet**, des Parisiens prennent la **Bastille**, une prison royale, pour y trouver de la poudre. Elle ne garde alors que **sept** prisonniers, mais elle est le symbole du pouvoir absolu."
+        },
+        {
+          "id": "image-bastille",
+          "type": "image",
+          "asset": "images/la-revolution-francaise/bastille.webp",
+          "alt": "Aquarelle d’une énorme forteresse aux tours rondes, entourée de fumée noire. À droite, des bâtiments brulent. Au premier plan, des soldats et des hommes armés se battent près d’un pont-levis.",
+          "caption": "La prise de la Bastille, peinte par Jean-Pierre Houël en 1789.",
+          "credit": "Jean-Pierre Houël. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 973
+        },
+        {
+          "id": "texte-campagne-paysans-effrayes",
+          "type": "prose",
+          "text": "À la campagne, des paysans effrayés par des rumeurs attaquent des châteaux : c’est la **Grande Peur**. Dans la nuit du **4 aout**, l’Assemblée vote l’**abolition des privilèges**. Le **26 aout**, elle adopte la **Déclaration des droits de l’homme et du citoyen**."
+        },
+        {
+          "id": "titre-octobre-femmes-vont",
+          "type": "heading",
+          "level": 2,
+          "text": "Octobre : les femmes vont chercher le roi"
+        },
+        {
+          "id": "image-octobre",
+          "type": "image",
+          "asset": "images/la-revolution-francaise/octobre.webp",
+          "alt": "Gravure en couleurs. Une foule de femmes en longues robes marche vers la droite. Elles portent des piques, des faux et des fourches, et tirent un canon.",
+          "caption": "« À Versailles, à Versailles », 5 octobre 1789. Gravure de l’époque.",
+          "credit": "Gravure anonyme. Bibliothèque nationale de France. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 873
+        },
+        {
+          "id": "texte-5-octobre-milliers",
+          "type": "prose",
+          "text": "Le **5 octobre**, des milliers de Parisiennes marchent jusqu’à Versailles pour réclamer du pain. Le lendemain, la famille royale doit les suivre à Paris. Le roi est désormais surveillé par le peuple."
+        },
+        {
+          "id": "ex-jurent-deputes-jeu-paume",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que jurent les députés au Jeu de paume ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-serment"
+          },
+          "choices": [
+            {
+              "id": "choix-couper-tete-roi",
+              "text": "De couper la tête du roi",
+              "correct": false
+            },
+            {
+              "id": "choix-declarer-guerre",
+              "text": "De déclarer la guerre",
+              "correct": false
+            },
+            {
+              "id": "choix-donner-constitution-france",
+              "text": "De donner une constitution à la France",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils veulent limiter le pouvoir du roi par une loi écrite. En juin 1789, presque personne ne veut supprimer la monarchie."
+        },
+        {
+          "id": "ex-bastille-n-avait-sept-prisonniers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La Bastille n’avait que sept prisonniers. Pourquoi sa prise est-elle si importante ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-c-etait-maison-roi",
+              "text": "C’était la maison du roi.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-etait-symbole-pouvoir",
+              "text": "Elle était le symbole du pouvoir absolu du roi.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-gardait-tout",
+              "text": "On y gardait tout le blé de France.",
+              "correct": false
+            }
+          ],
+          "explanation": "Un évènement compte aussi par ce qu’il veut dire. Le roi a dû retirer ses troupes."
+        },
+        {
+          "id": "ex-vote-assemblee-dans-nuit-4",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que vote l’Assemblée dans la nuit du 4 aout ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-fin-privileges",
+              "text": "La fin des privilèges",
+              "correct": true
+            },
+            {
+              "id": "choix-fin-monarchie",
+              "text": "La fin de la monarchie",
+              "correct": false
+            },
+            {
+              "id": "choix-droit-vote-femmes",
+              "text": "Le droit de vote des femmes",
+              "correct": false
+            }
+          ],
+          "explanation": "Tous devront payer l’impôt. Beaucoup de droits des seigneurs ne disparaissent toutefois complètement qu’en 1793."
+        },
+        {
+          "id": "ex-ramene-roi-paris-octobre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui ramène le roi à Paris en octobre ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-octobre"
+          },
+          "choices": [
+            {
+              "id": "choix-armee-anglaise",
+              "text": "L’armée anglaise",
+              "correct": false
+            },
+            {
+              "id": "choix-eveques",
+              "text": "Les évêques",
+              "correct": false
+            },
+            {
+              "id": "choix-foule-menee-par-femmes",
+              "text": "Une foule menée par des femmes de Paris",
+              "correct": true
+            }
+          ],
+          "explanation": "Elles demandent d’abord du pain. Leur marche a des conséquences politiques immenses."
+        }
+      ]
+    },
+    {
+      "id": "droits-pour-tous",
+      "title": "Des droits pour tous ?",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-ddhc",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Assemblée nationale constituante",
+          "work": "Déclaration des droits de l’homme et du citoyen",
+          "date": "26 aout 1789",
+          "edition": "Wikisource. Extraits",
+          "passages": [
+            {
+              "text": "Article premier. Les hommes naissent et demeurent libres et égaux en droits."
+            },
+            {
+              "text": "III. Le principe de toute Souveraineté réside essentiellement dans la Nation."
+            },
+            {
+              "text": "VI. La Loi est l’expression de la volonté générale. (…) Elle doit être la même pour tous, soit qu’elle protège, soit qu’elle punisse."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Souveraineté",
+              "definition": "le pouvoir suprême, celui de décider"
+            },
+            {
+              "term": "réside",
+              "definition": "se trouve"
+            },
+            {
+              "term": "volonté générale",
+              "definition": "ce que veut l’ensemble des citoyens"
+            }
+          ]
+        },
+        {
+          "id": "image-ddhc",
+          "type": "image",
+          "asset": "images/la-revolution-francaise/ddhc.webp",
+          "alt": "Tableau. Deux grandes plaques sombres portent le texte de la Déclaration en lettres dorées. Au-dessus, une femme en robe rouge tient des chaines brisées. En face, une femme ailée tend un sceptre vers un triangle lumineux avec un œil.",
+          "caption": "La Déclaration, peinte par Le Barbier vers 1789. Ses deux plaques rappellent les tables de la Loi de la Bible.",
+          "credit": "Jean-Jacques-François Le Barbier. Musée Carnavalet, Paris. Wikimedia Commons, domaine public",
+          "width": 868,
+          "height": 1100
+        },
+        {
+          "id": "tableau-change-1789",
+          "type": "table",
+          "headers": ["Avant", "Ce que dit la Déclaration"],
+          "rows": [
+            ["Des ordres, avec des privilèges", "Des hommes « libres et égaux en droits »"],
+            ["Le roi a tout le pouvoir et le tient de Dieu", "La souveraineté est dans la Nation"],
+            [
+              "Des règles différentes selon les ordres et les provinces",
+              "La loi est la même pour tous"
+            ],
+            [
+              "Un livre peut être interdit avant de paraitre",
+              "Chacun peut parler et imprimer librement, dans les limites de la loi"
+            ]
+          ],
+          "caption": "Ce qui change en 1789"
+        },
+        {
+          "id": "piege-oublies",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Des oubliés",
+          "text": "Les femmes ne votent pas. Les hommes trop pauvres non plus. Et l’esclavage continue dans les colonies. La Déclaration est une **promesse** : des femmes et des hommes vont s’en servir, pendant plus d’un siècle, pour réclamer leurs droits."
+        },
+        {
+          "id": "ex-apres-article-iii-ou-vient",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après l’article III, d’où vient le pouvoir ?",
+          "competencies": ["c4.his.revolution.analyser-declaration"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-ddhc"
+          },
+          "choices": [
+            {
+              "id": "choix-nation",
+              "text": "De la Nation",
+              "correct": true
+            },
+            {
+              "id": "choix-dieu",
+              "text": "De Dieu",
+              "correct": false
+            },
+            {
+              "id": "choix-roi",
+              "text": "Du roi",
+              "correct": false
+            }
+          ],
+          "explanation": "C’est un renversement complet. Avant, le roi disait tenir son pouvoir de Dieu."
+        },
+        {
+          "id": "ex-phrase-declaration-s-oppose-plus",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle phrase de la Déclaration s’oppose le plus directement aux privilèges ?",
+          "competencies": ["c4.his.revolution.analyser-declaration"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-ddhc"
+          },
+          "choices": [
+            {
+              "id": "choix-celle-place-souverainete-dans",
+              "text": "Celle qui place la souveraineté dans la Nation",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-doit-etre-meme",
+              "text": "« Elle doit être la même pour tous »",
+              "correct": true
+            },
+            {
+              "id": "choix-aucune",
+              "text": "Aucune",
+              "correct": false
+            }
+          ],
+          "explanation": "Une loi égale pour tous supprime les avantages réservés à certains."
+        },
+        {
+          "id": "ex-sur-tableau-veulent-dire-chaines",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur le tableau, que veulent dire les chaines brisées ?",
+          "competencies": ["c4.his.revolution.analyser-declaration"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-ddhc"
+          },
+          "choices": [
+            {
+              "id": "choix-pauvrete-peuple",
+              "text": "La pauvreté du peuple",
+              "correct": false
+            },
+            {
+              "id": "choix-travail-forgerons",
+              "text": "Le travail des forgerons",
+              "correct": false
+            },
+            {
+              "id": "choix-liberte-retrouvee",
+              "text": "La liberté retrouvée",
+              "correct": true
+            }
+          ],
+          "explanation": "C’est une **allégorie** : une idée représentée par une personne ou un objet. Ici, la France se libère."
+        }
+      ]
+    },
+    {
+      "id": "revolutions-part-autre-atlantique",
+      "title": "Des révolutions de part et d’autre de l’Atlantique",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "carte-revolutions",
+          "type": "map",
+          "base": "atlantique",
+          "alt": "Carte de l’Atlantique. Quatre lieux de révolutions sont indiqués : Philadelphie aux États-Unis en 1776, Bruxelles et Paris en Europe en 1789, Saint-Domingue dans les Antilles en 1791.",
+          "caption": "Quelques révolutions de la fin du XVIIIe siècle",
+          "places": [
+            {
+              "name": "Philadelphie, 1776",
+              "at": [-75.2, 39.95],
+              "side": "right"
+            },
+            {
+              "name": "Paris, 1789",
+              "at": [2.35, 48.86],
+              "side": "below"
+            },
+            {
+              "name": "Saint-Domingue, 1791",
+              "at": [-72.3, 18.9],
+              "side": "right"
+            },
+            {
+              "name": "Bruxelles, 1789",
+              "at": [4.35, 50.85],
+              "side": "above"
+            }
+          ]
+        },
+        {
+          "id": "ex-revolution-commence-premiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle révolution commence la première ?",
+          "competencies": ["c4.his.revolution.relier-revolutions-atlantiques"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-celle-colonies-anglaises-amerique",
+              "text": "Celle des colonies anglaises d’Amérique",
+              "correct": true
+            },
+            {
+              "id": "choix-celle-saint-domingue",
+              "text": "Celle de Saint-Domingue",
+              "correct": false
+            },
+            {
+              "id": "choix-celle-france",
+              "text": "Celle de France",
+              "correct": false
+            }
+          ],
+          "explanation": "1776, puis 1789, puis 1791."
+        },
+        {
+          "id": "texte-1776-treize-colonies",
+          "type": "prose",
+          "text": "En **1776**, treize colonies anglaises d’Amérique se déclarent indépendantes. Elles deviennent les **États-Unis**, une république, avec une constitution écrite en 1787. La France les a aidées : le marquis de **La Fayette** s’y est battu. En 1789, il propose un premier projet de déclaration des droits."
+        },
+        {
+          "id": "texte-idees-hommes-traversent",
+          "type": "prose",
+          "text": "Les idées et les hommes traversent l’océan dans les deux sens. Les mots « liberté » et « droits » sont repris à **Saint-Domingue** par les esclaves révoltés de 1791. En 1789, à Bruxelles, des habitants se révoltent aussi contre leur souverain, l’empereur d’Autriche. On parle de **révolutions atlantiques**."
+        },
+        {
+          "id": "ex-comment-guerre-amerique-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment la guerre d’Amérique a-t-elle joué un rôle dans la Révolution française ?",
+          "competencies": [
+            "c4.his.revolution.relier-revolutions-atlantiques",
+            "c4.his.revolution.expliquer-crise-1789"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-donne-france-nouveau",
+              "text": "Elle a donné à la France un nouveau roi.",
+              "correct": false
+            },
+            {
+              "id": "choix-elle-vide-caisses-roi",
+              "text": "Elle a vidé les caisses du roi et fait connaitre l’idée de liberté.",
+              "correct": true
+            },
+            {
+              "id": "choix-elle-fait-baisser-prix",
+              "text": "Elle a fait baisser le prix du pain.",
+              "correct": false
+            }
+          ],
+          "explanation": "Une même guerre a des effets financiers et des effets sur les idées."
+        },
+        {
+          "id": "ex-fayette-bon-exemple-liens-entre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "La Fayette est un bon exemple des liens entre les révolutions. Pourquoi ?",
+          "competencies": ["c4.his.revolution.relier-revolutions-atlantiques"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-il-ne-saint-domingue",
+              "text": "Il est né à Saint-Domingue.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-pris-bastille-tout",
+              "text": "Il a pris la Bastille tout seul.",
+              "correct": false
+            },
+            {
+              "id": "choix-il-s-battu-amerique",
+              "text": "Il s’est battu en Amérique, puis a agi en France en 1789.",
+              "correct": true
+            }
+          ],
+          "explanation": "Il connait les déclarations de droits américaines et s’en inspire."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.revolution.expliquer-crise-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Avant 1789, la société est divisée en trois {}. L’ordre le plus nombreux est le {}.",
+          "bank": ["clergé", "ordres", "royaumes", "tiers état"],
+          "expected": ["ordres", "tiers état"],
+          "explanation": "Le clergé et la noblesse représentent environ 2 % des Français."
+        },
+        {
+          "id": "ex-bon-ordre",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel est le bon ordre ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-serment-jeu-paume-prise",
+              "text": "Serment du Jeu de paume, prise de la Bastille, abolition des privilèges",
+              "correct": true
+            },
+            {
+              "id": "choix-prise-bastille-abolition-privileges",
+              "text": "Prise de la Bastille, abolition des privilèges, serment du Jeu de paume",
+              "correct": false
+            },
+            {
+              "id": "choix-abolition-privileges-serment-jeu",
+              "text": "Abolition des privilèges, serment du Jeu de paume, prise de la Bastille",
+              "correct": false
+            }
+          ],
+          "explanation": "20 juin, 14 juillet, 4 aout."
+        },
+        {
+          "id": "ex-comment-appelle-t-on-loi",
+          "type": "exercise",
+          "exerciseType": "short-answer",
+          "prompt": "Comment appelle-t-on la loi la plus importante d’un pays, qui organise les pouvoirs ?",
+          "competencies": ["c4.his.revolution.raconter-annee-1789"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "acceptedAnswers": ["constitution", "une constitution", "la constitution"],
+          "caseSensitive": false,
+          "explanation": "Celle que promettent les députés en juin 1789 est terminée en septembre 1791."
+        },
+        {
+          "id": "ex-esclave-martinique-il-libre-egal",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un esclave de Martinique est-il « libre et égal en droits » en 1789 ?",
+          "competencies": ["c4.his.revolution.analyser-declaration"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-oui-esclavage-aboli-1789",
+              "text": "Oui, l’esclavage est aboli en 1789.",
+              "correct": false
+            },
+            {
+              "id": "choix-oui-mais-seulement-s",
+              "text": "Oui, mais seulement s’il est baptisé.",
+              "correct": false
+            },
+            {
+              "id": "choix-non-esclavage-continue-malgre",
+              "text": "Non, l’esclavage continue malgré la Déclaration.",
+              "correct": true
+            }
+          ],
+          "explanation": "La France vote une première abolition en 1794, mais la Martinique est alors occupée par les Britanniques : l’esclavage y continue. Il n’y est aboli qu’en 1848."
+        },
+        {
+          "id": "ex-explique-cinq-ou-six-phrases",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Explique en cinq ou six phrases pourquoi l’année 1789 met fin à la monarchie absolue.",
+          "competencies": [
+            "c4.his.revolution.raconter-annee-1789",
+            "c4.his.revolution.analyser-declaration"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Dis qui avait le pouvoir avant.",
+            "Choisis deux évènements et explique ce qu’ils changent.",
+            "Cite la Déclaration des droits."
+          ],
+          "checklist": [
+            "J’ai daté deux évènements.",
+            "J’ai expliqué leurs effets.",
+            "J’ai parlé de la Nation et de la loi."
+          ],
+          "solution": "Avant 1789, le roi a tous les pouvoirs. Le 20 juin 1789, les députés jurent de donner une constitution à la France : le roi ne décidera plus seul. Le 14 juillet, les Parisiens prennent la Bastille, symbole du pouvoir absolu. Dans la nuit du 4 aout, l’Assemblée abolit les privilèges. Enfin, le 26 aout, la Déclaration des droits affirme que la souveraineté est dans la Nation. Le roi existe encore, mais la monarchie absolue est finie."
+        }
+      ]
+    }
+  ]
+}

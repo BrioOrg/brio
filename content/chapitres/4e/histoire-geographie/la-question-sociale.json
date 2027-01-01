@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "id": "la-question-sociale",
+  "title": "Le monde ouvrier et la question sociale",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Histoire",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 34,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire la vie des ouvriers",
+            "expliquer les idées et les luttes sociales",
+            "raconter les révolutions de 1848"
+          ]
+        },
+        {
+          "id": "texte-usines-produisent-plus",
+          "type": "prose",
+          "text": "Les usines produisent de plus en plus. Mais ceux qui y travaillent vivent souvent dans la misère. Au XIXe siècle, on appelle ce problème la **question sociale**. Comment améliorer la vie des ouvriers ? Les réponses sont très différentes."
+        },
+        {
+          "id": "ex-energie-fait-tourner-usines-vers",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle énergie fait tourner les usines vers 1850 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vapeur-grace-charbon",
+              "text": "La vapeur, grâce au charbon",
+              "correct": true
+            },
+            {
+              "id": "choix-energie-nucleaire",
+              "text": "L’énergie nucléaire",
+              "correct": false
+            },
+            {
+              "id": "choix-essence",
+              "text": "L’essence",
+              "correct": false
+            }
+          ],
+          "explanation": "Une seule machine à vapeur entraine des dizaines de métiers à tisser."
+        },
+        {
+          "id": "ex-possede-usine-xixe-siecle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui possède une usine au XIXe siècle ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-ouvriers-general",
+              "text": "Les ouvriers, en général",
+              "correct": false
+            },
+            {
+              "id": "choix-roi-angleterre",
+              "text": "Le roi d’Angleterre",
+              "correct": false
+            },
+            {
+              "id": "choix-patron-ou-actionnaires",
+              "text": "Un patron ou des actionnaires",
+              "correct": true
+            }
+          ],
+          "explanation": "Les ouvriers, eux, n’ont que leur travail à vendre, contre un salaire."
+        }
+      ]
+    },
+    {
+      "id": "travailler-usine",
+      "title": "Travailler à l’usine",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "def-ouvrier-proletaire",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Ouvrier, prolétaire",
+          "text": "Un **ouvrier** travaille de ses mains pour un **salaire**. Un **prolétaire** est une personne qui ne possède rien d’autre que sa force de travail."
+        },
+        {
+          "id": "image-laminoir",
+          "type": "image",
+          "asset": "images/la-question-sociale/laminoir.webp",
+          "alt": "Peinture d’une grande usine sombre. Au centre, des ouvriers tirent avec des pinces une barre de fer brulante qui éclaire la salle en orange. À droite, d’autres mangent, assis au sol. À gauche, des hommes se lavent.",
+          "caption": "*Le Laminoir*, d’Adolph von Menzel, 1875. Dans cette usine allemande, on fabrique des rails.",
+          "credit": "Adolph von Menzel. Alte Nationalgalerie, Berlin. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 794
+        },
+        {
+          "id": "liste-journees-tres-longues",
+          "type": "list",
+          "items": [
+            "**Des journées très longues** : souvent 12 à 15 heures vers 1840, six jours sur sept.",
+            "**Des accidents** : rien ne protège des machines, et un blessé perd son salaire.",
+            "**Le travail des enfants** : en France, une loi de **1841** l’interdit avant 8 ans dans les grandes usines, mais elle est mal appliquée.",
+            "**Des femmes moins payées** : environ la moitié du salaire d’un homme."
+          ]
+        },
+        {
+          "id": "texte-villerme",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Louis-René Villermé",
+          "work": "Tableau de l’état physique et moral des ouvriers",
+          "date": "1840",
+          "edition": "Cité par Paul Lafargue, Le Droit à la paresse (Wikisource). Extrait",
+          "passages": [
+            {
+              "text": "Il faut les voir arriver chaque matin en ville et partir chaque soir. Il y a parmi eux une multitude de femmes pâles, maigres, marchant pieds nus au milieu de la boue (…) et un nombre plus considérable de jeunes enfants non moins sales, non moins hâves, couverts de haillons, tout gras de l’huile des métiers qui tombe sur eux pendant qu’ils travaillent."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "hâves",
+              "definition": "très pâles et maigres, de faim et de fatigue"
+            },
+            {
+              "term": "haillons",
+              "definition": "vieux vêtements déchirés"
+            },
+            {
+              "term": "métiers",
+              "definition": "ici, les machines à filer et à tisser"
+            }
+          ]
+        },
+        {
+          "id": "texte-villerme-medecin-academie",
+          "type": "prose",
+          "text": "**Villermé** est un médecin. L’Académie des sciences morales et politiques, un groupe de savants, lui demande une enquête. Il visite les villes textiles et décrit ici les ouvriers de Mulhouse, qui habitent loin de l’usine. Son livre aide à faire voter la loi de 1841."
+        },
+        {
+          "id": "image-fileuse",
+          "type": "image",
+          "asset": "images/la-question-sociale/fileuse.webp",
+          "alt": "Photographie en noir et blanc. Une fillette en robe claire, l’air grave, se tient debout dans une allée étroite, entre deux longues rangées de machines à filer plus hautes qu’elle.",
+          "caption": "Une jeune ouvrière dans une filature de coton des États-Unis, photographiée par Lewis Hine en 1908. Hine voulait faire interdire le travail des enfants.",
+          "credit": "Photographie : Lewis Hine. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 946
+        },
+        {
+          "id": "ex-apres-villerme-pourquoi-enfants-sont",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "D’après Villermé, pourquoi les enfants sont-ils « gras de l’huile des métiers » ?",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-villerme"
+          },
+          "choices": [
+            {
+              "id": "choix-ils-mangent-trop",
+              "text": "Ils mangent trop.",
+              "correct": false
+            },
+            {
+              "id": "choix-huile-machines-leur-tombe",
+              "text": "L’huile des machines leur tombe dessus.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-se-sont-enduits",
+              "text": "Ils se sont enduits de crème.",
+              "correct": false
+            }
+          ],
+          "explanation": "Les enfants travaillent sous les machines ou tout près. Le texte montre leurs conditions par un détail précis."
+        },
+        {
+          "id": "ex-dans-laminoir-pourquoi-ouvriers-mangent",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans *Le Laminoir*, pourquoi des ouvriers mangent-ils par terre, près des machines ?",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-laminoir"
+          },
+          "choices": [
+            {
+              "id": "choix-il-n-y-pas",
+              "text": "Il n’y a pas de lieu prévu pour le repas.",
+              "correct": true
+            },
+            {
+              "id": "choix-ils-sont-piquenique",
+              "text": "Ils sont en piquenique.",
+              "correct": false
+            },
+            {
+              "id": "choix-ils-ne-travaillent-pas",
+              "text": "Ils ne travaillent pas là.",
+              "correct": false
+            }
+          ],
+          "explanation": "L’usine ne s’arrête pas : une équipe mange pendant que l’autre travaille."
+        },
+        {
+          "id": "ex-pourquoi-lewis-hine-photographie-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi Lewis Hine photographie-t-il des enfants au travail ?",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-fileuse"
+          },
+          "choices": [
+            {
+              "id": "choix-pour-faire-publicite-usine",
+              "text": "Pour faire la publicité de l’usine",
+              "correct": false
+            },
+            {
+              "id": "choix-pour-montrer-realite-changer",
+              "text": "Pour montrer la réalité et changer la loi",
+              "correct": true
+            },
+            {
+              "id": "choix-pour-album-famille",
+              "text": "Pour un album de famille",
+              "correct": false
+            }
+          ],
+          "explanation": "Comme l’enquête de Villermé, la photographie sert ici de preuve."
+        }
+      ]
+    },
+    {
+      "id": "idees-luttes",
+      "title": "Des idées et des luttes",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 8,
+      "blocks": [
+        {
+          "id": "tableau-quatre-reponses",
+          "type": "table",
+          "headers": ["Courant", "Que faire de la question sociale ?"],
+          "rows": [
+            [
+              "**Libéralisme**",
+              "L’État ne doit pas se mêler de l’économie. La liberté d’entreprendre finira par profiter à tous"
+            ],
+            [
+              "**Socialisme**",
+              "Il faut partager les richesses et protéger les ouvriers. Certains veulent des réformes, d’autres une révolution"
+            ],
+            [
+              "**Marxisme**",
+              "Pour Karl Marx et Friedrich Engels (*Manifeste du parti communiste*, 1848), les ouvriers doivent s’unir et prendre le pouvoir aux bourgeois"
+            ],
+            [
+              "**Catholicisme social**",
+              "Les patrons ont des devoirs envers les ouvriers. Le pape Léon XIII critique les excès en 1891"
+            ]
+          ],
+          "caption": "Quatre réponses"
+        },
+        {
+          "id": "texte-hugo",
+          "type": "extract",
+          "layout": "prose",
+          "author": "Victor Hugo",
+          "work": "Discours à l’Assemblée législative",
+          "date": "9 juillet 1849",
+          "edition": "Wikisource. Extrait",
+          "passages": [
+            {
+              "text": "Je ne suis pas, Messieurs, de ceux qui croient qu’on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu’on peut détruire la misère."
+            }
+          ],
+          "glossary": [
+            {
+              "term": "misère",
+              "definition": "une très grande pauvreté"
+            },
+            {
+              "term": "affirment",
+              "definition": "disent avec certitude"
+            }
+          ]
+        },
+        {
+          "id": "texte-ecrivain-victor-hugo",
+          "type": "prose",
+          "text": "L’écrivain **Victor Hugo** parle ici aux députés, en 1849. Il demande à l’État d’agir : pour lui, la misère n’est pas une fatalité."
+        },
+        {
+          "id": "def-greve-syndicat",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Grève et syndicat",
+          "text": "Une **grève** est un arrêt collectif du travail pour obtenir quelque chose. Un **syndicat** est une association qui défend les intérêts des travailleurs."
+        },
+        {
+          "id": "texte-1831-ouvriers-soie",
+          "type": "prose",
+          "text": "En **1831**, les ouvriers de la soie de Lyon, les **canuts**, se révoltent pour un meilleur tarif. L’armée reprend la ville. Peu à peu, des droits sont gagnés."
+        },
+        {
+          "id": "frise-droits",
+          "type": "timeline",
+          "title": "Des droits gagnés peu à peu en France",
+          "from": 1830,
+          "to": 1910,
+          "step": 10,
+          "events": [
+            {
+              "name": "Révolte des canuts",
+              "year": 1831
+            },
+            {
+              "name": "Loi sur le travail des enfants",
+              "year": 1841
+            },
+            {
+              "name": "Droit de grève",
+              "year": 1864
+            },
+            {
+              "name": "Syndicats autorisés",
+              "year": 1884
+            },
+            {
+              "name": "Loi sur les accidents du travail",
+              "year": 1898
+            },
+            {
+              "name": "Repos du dimanche",
+              "year": 1906
+            }
+          ]
+        },
+        {
+          "id": "ex-annee-ouvriers-francais-obtiennent-ils",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "En quelle année les ouvriers français obtiennent-ils le droit de grève ?",
+          "competencies": ["c4.his.societe.expliquer-idees-sociales"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-1831",
+              "text": "1831",
+              "correct": false
+            },
+            {
+              "id": "choix-1864",
+              "text": "1864",
+              "correct": true
+            },
+            {
+              "id": "choix-1906",
+              "text": "1906",
+              "correct": false
+            }
+          ],
+          "explanation": "Vingt ans plus tard, en 1884, les syndicats sont autorisés à leur tour."
+        },
+        {
+          "id": "ex-pense-etat-ne-doit-pas",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui pense que l’État ne doit pas intervenir dans l’économie ?",
+          "competencies": ["c4.his.societe.expliquer-idees-sociales"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-socialistes",
+              "text": "Les socialistes",
+              "correct": false
+            },
+            {
+              "id": "choix-marxistes",
+              "text": "Les marxistes",
+              "correct": false
+            },
+            {
+              "id": "choix-liberaux",
+              "text": "Les libéraux",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils font confiance à la liberté et à la concurrence."
+        },
+        {
+          "id": "ex-refuse-victor-hugo",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que refuse Victor Hugo ?",
+          "competencies": ["c4.his.societe.expliquer-idees-sociales"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "extract": "texte-hugo"
+          },
+          "choices": [
+            {
+              "id": "choix-idee-misere-existera-toujours",
+              "text": "L’idée que la misère existera toujours",
+              "correct": true
+            },
+            {
+              "id": "choix-idee-aider-pauvres",
+              "text": "L’idée d’aider les pauvres",
+              "correct": false
+            },
+            {
+              "id": "choix-existence-assemblee",
+              "text": "L’existence de l’Assemblée",
+              "correct": false
+            }
+          ],
+          "explanation": "Il distingue la souffrance, qu’on ne peut pas supprimer, et la misère, qu’on peut détruire."
+        }
+      ]
+    },
+    {
+      "id": "1848-printemps-peuples",
+      "title": "1848, le printemps des peuples",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "texte-1848-europe-s",
+          "type": "prose",
+          "text": "En **1848**, l’Europe s’enflamme. Le pain est cher, des usines ferment. Et des peuples réclament des **libertés** ou une **nation** unie. En quelques semaines, des révolutions éclatent à Paris, Vienne, Berlin, Milan, Venise, Budapest. On parle du **printemps des peuples**."
+        },
+        {
+          "id": "carte-1848",
+          "type": "map",
+          "base": "europe",
+          "alt": "Carte de l’Europe en 1848. Des villes où éclatent des révolutions : Palerme, Paris, Vienne, Berlin, Milan, Venise, Budapest, Prague.",
+          "caption": "Des révolutions en 1848 (Buda et Pest forment aujourd’hui Budapest)",
+          "places": [
+            {
+              "name": "Palerme",
+              "at": [13.36, 38.12],
+              "side": "below"
+            },
+            {
+              "name": "Paris",
+              "at": [2.35, 48.86],
+              "side": "left"
+            },
+            {
+              "name": "Vienne",
+              "at": [16.37, 48.2],
+              "side": "below"
+            },
+            {
+              "name": "Berlin",
+              "at": [13.4, 52.52],
+              "side": "above"
+            },
+            {
+              "name": "Milan",
+              "at": [9.19, 45.46],
+              "side": "left"
+            },
+            {
+              "name": "Venise",
+              "at": [12.33, 45.44],
+              "side": "below"
+            },
+            {
+              "name": "Budapest",
+              "at": [19.04, 47.5],
+              "side": "right"
+            },
+            {
+              "name": "Prague",
+              "at": [14.42, 50.08],
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "id": "etapes-paris",
+          "type": "steps",
+          "title": "À Paris",
+          "steps": [
+            {
+              "text": "**Février 1848.** Le peuple chasse le roi **Louis-Philippe**. La **Deuxième République** est proclamée. Elle reconnait un **droit au travail** et ouvre les **Ateliers nationaux**, qui donnent un emploi et un petit salaire aux chômeurs."
+            },
+            {
+              "text": "**Juin 1848.** Le gouvernement les ferme, car ils coutent cher et l’inquiètent. Les ouvriers de Paris se soulèvent. L’armée écrase la révolte : plusieurs milliers de morts."
+            }
+          ]
+        },
+        {
+          "id": "image-barricade",
+          "type": "image",
+          "asset": "images/la-question-sociale/barricade.webp",
+          "alt": "Peinture d’un combat de rue. Sur une barricade de pavés, un homme lance une grosse pierre près d’un drapeau rouge. Des soldats montent à l’assaut. Des blessés et des morts sont au pied de la barricade. Au fond, le dôme du Panthéon.",
+          "caption": "Une barricade rue Soufflot, à Paris, en juin 1848. Tableau d’Horace Vernet.",
+          "credit": "Horace Vernet. Musée historique allemand, Berlin. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 1004
+        },
+        {
+          "id": "texte-presque-partout-europe",
+          "type": "prose",
+          "text": "Presque partout en Europe, les souverains reprennent vite le contrôle. Mais ces révolutions laissent des traces : en France, le vote de tous les hommes et la fin de l’esclavage ; en Autriche, la fin du travail gratuit que les paysans devaient à leur seigneur ; en Italie et en Allemagne, l’idée d’une nation unie."
+        },
+        {
+          "id": "ex-quoi-servaient-ateliers-nationaux",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "À quoi servaient les Ateliers nationaux ?",
+          "competencies": ["c4.his.societe.raconter-1848"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-vendre-tableaux",
+              "text": "À vendre des tableaux",
+              "correct": false
+            },
+            {
+              "id": "choix-former-soldats",
+              "text": "À former des soldats",
+              "correct": false
+            },
+            {
+              "id": "choix-donner-travail-chomeurs",
+              "text": "À donner du travail aux chômeurs",
+              "correct": true
+            }
+          ],
+          "explanation": "Ils répondent à l’idée de droit au travail. Leur fermeture provoque la révolte de juin."
+        },
+        {
+          "id": "ex-s-affronte-sur-tableau",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qui s’affronte sur ce tableau ?",
+          "competencies": ["c4.his.societe.raconter-1848"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-barricade"
+          },
+          "choices": [
+            {
+              "id": "choix-insurges-soldats-gouvernement",
+              "text": "Des insurgés et des soldats du gouvernement",
+              "correct": true
+            },
+            {
+              "id": "choix-francais-anglais",
+              "text": "Des Français et des Anglais",
+              "correct": false
+            },
+            {
+              "id": "choix-nobles-pretres",
+              "text": "Des nobles et des prêtres",
+              "correct": false
+            }
+          ],
+          "explanation": "En juin 1848, la République tire sur des ouvriers qui l’avaient fait naitre en février."
+        },
+        {
+          "id": "ex-demandent-revoltes-1848-dans-beaucoup",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que demandent les révoltés de 1848 dans beaucoup de pays ?",
+          "competencies": ["c4.his.societe.raconter-1848"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-retour-esclavage",
+              "text": "Le retour de l’esclavage",
+              "correct": false
+            },
+            {
+              "id": "choix-nation-unie-ou-independante",
+              "text": "Une nation unie ou indépendante",
+              "correct": true
+            },
+            {
+              "id": "choix-plus-pouvoir-pour-rois",
+              "text": "Plus de pouvoir pour les rois",
+              "correct": false
+            },
+            {
+              "id": "choix-libertes",
+              "text": "Des libertés",
+              "correct": true
+            }
+          ],
+          "explanation": "S’y ajoutent des demandes sociales : du pain et du travail."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 10,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.his.societe.expliquer-idees-sociales"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "Arrêter le travail ensemble pour obtenir un droit, c’est faire {}. L’association qui défend les travailleurs est un {}.",
+          "bank": ["grève", "guerre", "patron", "syndicat"],
+          "expected": ["grève", "syndicat"],
+          "explanation": "En France, la grève est permise en 1864 et les syndicats en 1884."
+        },
+        {
+          "id": "ex-comment-s-appelle-probleme-pauvrete",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment s’appelle le problème de la pauvreté des ouvriers au XIXe siècle ?",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-question-coloniale",
+              "text": "La question coloniale",
+              "correct": false
+            },
+            {
+              "id": "choix-question-sociale",
+              "text": "La question sociale",
+              "correct": true
+            },
+            {
+              "id": "choix-despotisme-eclaire",
+              "text": "Le despotisme éclairé",
+              "correct": false
+            }
+          ],
+          "explanation": "Médecins, écrivains, patrons, ouvriers et députés en débattent pendant tout le siècle."
+        },
+        {
+          "id": "ex-ouvrier-travaille-13-heures-par",
+          "type": "exercise",
+          "exerciseType": "numeric",
+          "prompt": "Un ouvrier travaille 13 heures par jour, 6 jours par semaine. Combien d’heures cela fait-il par semaine ?",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "answer": 78,
+          "tolerance": 0,
+          "unit": "heures",
+          "explanation": "13 × 6 = 78. En France, la durée légale est aujourd’hui de 35 heures par semaine."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-juin-1848",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que juin 1848 divise les républicains ?",
+          "competencies": ["c4.his.societe.raconter-1848"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-roi-revient-juin",
+              "text": "Le roi revient en juin.",
+              "correct": false
+            },
+            {
+              "id": "choix-femmes-obtiennent-droit-vote",
+              "text": "Les femmes obtiennent le droit de vote.",
+              "correct": false
+            },
+            {
+              "id": "choix-republique-fait-tirer-sur",
+              "text": "La République fait tirer sur des ouvriers.",
+              "correct": true
+            }
+          ],
+          "explanation": "Beaucoup d’ouvriers n’ont plus confiance dans cette République. Cela aide Louis-Napoléon Bonaparte à se faire élire."
+        },
+        {
+          "id": "ex-tu-es-journaliste-1840-ecris",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "Tu es journaliste en 1840. Écris cinq ou six phrases sur une journée d’ouvriers dans une filature.",
+          "competencies": ["c4.his.societe.decrire-condition-ouvriere"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 6,
+          "steps": [
+            "Dis à quelle heure ils arrivent et dans quel état.",
+            "Décris les femmes et les enfants.",
+            "Termine par ce que tu demandes aux députés."
+          ],
+          "checklist": [
+            "J’ai utilisé des détails des documents.",
+            "J’ai parlé du temps de travail.",
+            "J’ai terminé par une demande."
+          ],
+          "solution": "À cinq heures du matin, j’ai vu arriver les ouvriers de la filature. Beaucoup marchaient pieds nus dans la boue. Des enfants maigres, en haillons, sont entrés avec leurs mères. Ils ne sont ressortis que le soir, après treize heures de travail. L’huile des machines avait taché leurs vêtements. Messieurs les députés, votez une loi pour protéger ces enfants !"
+        }
+      ]
+    }
+  ]
+}

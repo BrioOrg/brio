@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 1,
+  "id": "les-etats-unis-dans-la-mondialisation",
+  "title": "Les États-Unis dans la mondialisation",
+  "subject": "histoire-geographie",
+  "level": "4e",
+  "strand": "Géographie",
+  "difficulty": "standard",
+  "estimatedDurationMinutes": 33,
+  "status": "published",
+  "sections": [
+    {
+      "id": "avant-commencer",
+      "title": "Avant de commencer",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 3,
+      "blocks": [
+        {
+          "id": "objectifs",
+          "type": "objectives",
+          "title": "Dans ce chapitre, tu vas apprendre à",
+          "items": [
+            "décrire l’organisation du territoire des États-Unis",
+            "expliquer comment la mondialisation le transforme",
+            "montrer la puissance et les inégalités du pays"
+          ]
+        },
+        {
+          "id": "texte-films-baskets-telephones",
+          "type": "prose",
+          "text": "Films, baskets, téléphones, réseaux sociaux : les **États-Unis** sont partout dans notre vie. Mais comment la mondialisation change-t-elle leur **propre territoire** ? Toutes leurs régions en profitent-elles ?"
+        },
+        {
+          "id": "ex-ville-etats-unis-perdu-pres",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ville des États-Unis a perdu près des deux tiers de ses habitants depuis 1950 ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-new-york",
+              "text": "New York",
+              "correct": false
+            },
+            {
+              "id": "choix-los-angeles",
+              "text": "Los Angeles",
+              "correct": false
+            },
+            {
+              "id": "choix-detroit",
+              "text": "Detroit",
+              "correct": true
+            }
+          ],
+          "explanation": "Le déclin de l’automobile a touché toute la région des Grands Lacs."
+        },
+        {
+          "id": "ex-sur-quels-oceans-etats-unis",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Sur quels océans les États-Unis ont-ils une côte ?",
+          "competencies": [],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-atlantique",
+              "text": "Atlantique",
+              "correct": true
+            },
+            {
+              "id": "choix-indien",
+              "text": "Indien",
+              "correct": false
+            },
+            {
+              "id": "choix-pacifique",
+              "text": "Pacifique",
+              "correct": true
+            },
+            {
+              "id": "choix-austral",
+              "text": "Austral",
+              "correct": false
+            }
+          ],
+          "explanation": "Cette double façade est un grand atout pour le commerce. L’Alaska touche aussi l’océan Arctique."
+        }
+      ]
+    },
+    {
+      "id": "immense-territoire",
+      "title": "Un immense territoire",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 5,
+      "blocks": [
+        {
+          "id": "texte-etats-unis-comptent",
+          "type": "prose",
+          "text": "Les États-Unis comptent environ **340 millions** d’habitants, sur un territoire près de dix-huit fois plus grand que la France d’Europe. C’est une **fédération** de **50 États** : chaque État a son gouvernement et une partie de ses lois. Huit habitants sur dix vivent en ville."
+        },
+        {
+          "id": "carte-usa",
+          "type": "map",
+          "base": "etats-unis",
+          "alt": "Carte des États-Unis. Trois grands ensembles : le Nord-Est, qui va de Boston à Chicago ; la Sun Belt, en arc au sud, de la Floride à la Californie, prolongée par la région de Seattle ; le centre du pays, grand espace agricole. Des villes : New York, Washington, Chicago, Detroit, Miami, Houston, Los Angeles, San Francisco, Seattle.",
+          "caption": "L’organisation du territoire (limites simplifiées)",
+          "places": [
+            {
+              "name": "New York",
+              "at": [-74, 40.7],
+              "side": "above"
+            },
+            {
+              "name": "Washington",
+              "at": [-77, 38.9],
+              "side": "below"
+            },
+            {
+              "name": "Chicago",
+              "at": [-87.6, 41.9],
+              "side": "left"
+            },
+            {
+              "name": "Detroit",
+              "at": [-83, 42.3],
+              "side": "above"
+            },
+            {
+              "name": "Miami",
+              "at": [-80.2, 25.8],
+              "side": "left"
+            },
+            {
+              "name": "Houston",
+              "at": [-95.4, 29.8],
+              "side": "above"
+            },
+            {
+              "name": "Los Angeles",
+              "at": [-118.2, 34],
+              "side": "right"
+            },
+            {
+              "name": "San Francisco",
+              "at": [-122.4, 37.8],
+              "side": "right"
+            },
+            {
+              "name": "Seattle",
+              "at": [-122.3, 47.6],
+              "side": "right"
+            }
+          ],
+          "areas": [
+            {
+              "name": "Nord-Est : pouvoir et vieille industrie",
+              "tone": 1,
+              "ring": [
+                [-90.5, 43.5],
+                [-83, 45],
+                [-71, 44],
+                [-69.8, 42.6],
+                [-76, 37.4],
+                [-85, 38.5],
+                [-91, 40]
+              ]
+            },
+            {
+              "name": "Sun Belt",
+              "tone": 2,
+              "ring": [
+                [-124, 40.3],
+                [-120, 40],
+                [-117, 36.3],
+                [-112, 35.5],
+                [-96, 34.5],
+                [-79, 35.5],
+                [-79.5, 26],
+                [-82, 26.5],
+                [-85, 30.3],
+                [-97.5, 26.5],
+                [-106, 31],
+                [-117, 32.3],
+                [-121, 35]
+              ]
+            },
+            {
+              "name": "Nord-Ouest pacifique",
+              "tone": 2,
+              "ring": [
+                [-124.3, 48.5],
+                [-120, 48.5],
+                [-120, 42.5],
+                [-124.2, 42.5]
+              ]
+            },
+            {
+              "name": "Grandes Plaines : agriculture",
+              "tone": 3,
+              "ring": [
+                [-104, 49],
+                [-95, 49],
+                [-93.5, 41],
+                [-95, 37.5],
+                [-103, 37.5]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex-dans-ensemble-se-trouve-new",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Dans quel ensemble se trouve New York ?",
+          "competencies": ["c4.gph.etatsunis.decrire-organisation-territoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-sun-belt",
+              "text": "La Sun Belt",
+              "correct": false
+            },
+            {
+              "id": "choix-nord",
+              "text": "Le Nord-Est",
+              "correct": true
+            },
+            {
+              "id": "choix-grandes-plaines",
+              "text": "Les Grandes Plaines",
+              "correct": false
+            }
+          ],
+          "explanation": "New York est le centre économique de la Mégalopole."
+        },
+        {
+          "id": "tableau-trois-grands-ensembles",
+          "type": "table",
+          "headers": ["Ensemble", "Ce qui le caractérise"],
+          "rows": [
+            [
+              "**Le Nord-Est**",
+              "De Boston à Washington s’étire la **Mégalopole** : environ 50 millions d’habitants. Pouvoir politique à Washington, finance à New York. Autour des Grands Lacs, la vieille industrie a beaucoup décliné"
+            ],
+            [
+              "**La Sun Belt**, « ceinture du soleil »",
+              "Un arc dynamique de la Floride à la Californie, prolongé jusqu’à Seattle : informatique, espace, tourisme. Elle attire des habitants de tout le pays"
+            ],
+            [
+              "**Le centre**",
+              "Peu peuplé. De très grandes fermes produisent du maïs, du soja, de la viande"
+            ]
+          ],
+          "caption": "Trois grands ensembles"
+        },
+        {
+          "id": "def-megalopole",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Mégalopole",
+          "text": "Une **mégalopole** est un ensemble de grandes villes proches, reliées entre elles, qui forment presque une seule région urbaine."
+        },
+        {
+          "id": "ex-pourquoi-sun-belt-attire-t",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Sun Belt attire-t-elle des habitants ?",
+          "competencies": ["c4.gph.etatsunis.decrire-organisation-territoire"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-usines-charbon",
+              "text": "Des usines de charbon",
+              "correct": false
+            },
+            {
+              "id": "choix-climat-ensoleille",
+              "text": "Un climat ensoleillé",
+              "correct": true
+            },
+            {
+              "id": "choix-capitale-pays",
+              "text": "La capitale du pays",
+              "correct": false
+            },
+            {
+              "id": "choix-emplois-dans-secteurs-modernes",
+              "text": "Des emplois dans des secteurs modernes",
+              "correct": true
+            }
+          ],
+          "explanation": "Attention : la chaleur et le manque d’eau y deviennent des problèmes, par exemple en Arizona."
+        },
+        {
+          "id": "ex-ville-capitale-politique",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quelle ville est la capitale politique ?",
+          "competencies": ["c4.gph.etatsunis.decrire-organisation-territoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-new-york",
+              "text": "New York",
+              "correct": false
+            },
+            {
+              "id": "choix-washington",
+              "text": "Washington",
+              "correct": true
+            },
+            {
+              "id": "choix-los-angeles",
+              "text": "Los Angeles",
+              "correct": false
+            }
+          ],
+          "explanation": "La Maison-Blanche, où vit le président, et le Congrès s’y trouvent."
+        }
+      ]
+    },
+    {
+      "id": "territoire-transforme-par-mondialisation",
+      "title": "Un territoire transformé par la mondialisation",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 7,
+      "blocks": [
+        {
+          "id": "image-losangeles",
+          "type": "image",
+          "asset": "images/les-etats-unis-dans-la-mondialisation/losangeles.webp",
+          "alt": "Photographie aérienne. Au centre, un petit groupe de gratte-ciels. Tout autour, des bâtiments bas et des maisons s’étendent jusqu’aux montagnes, à l’horizon.",
+          "caption": "Los Angeles vue d’avion, en 2007. L’agglomération compte plus de 12 millions d’habitants.",
+          "credit": "Photographie : Marshall Astor. Wikimedia Commons, CC BY-SA 2.0",
+          "width": 1280,
+          "height": 851
+        },
+        {
+          "id": "texte-mondialisation-renforce-lieux",
+          "type": "prose",
+          "text": "La mondialisation renforce les lieux **ouverts sur le monde**. On les appelle des **interfaces** : des espaces de contact et d’échange."
+        },
+        {
+          "id": "liste-littoraux-ports-los",
+          "type": "list",
+          "items": [
+            "**Les littoraux** : les ports de **Los Angeles** et **Long Beach** reçoivent les conteneurs d’Asie ; **New York** regarde vers l’Europe ; **Houston** exporte du pétrole et du gaz.",
+            "**La frontière avec le Mexique** : des usines côté mexicain assemblent des produits pour le marché américain.",
+            "**Les grandes métropoles** : elles concentrent les sièges d’entreprises, les universités et les aéroports."
+          ]
+        },
+        {
+          "id": "image-frontiere",
+          "type": "image",
+          "asset": "images/les-etats-unis-dans-la-mondialisation/frontiere.webp",
+          "alt": "Photographie prise d’une colline. Une longue barrière métallique coupe le paysage en deux. À gauche, des terrains presque vides et des routes de terre. À droite, une ville très dense, avec une route pleine de voitures.",
+          "caption": "La frontière entre San Diego (États-Unis, à gauche) et Tijuana (Mexique, à droite), en 2007.",
+          "credit": "Photographie : Gordon Hyde, armée des États-Unis. Wikimedia Commons, domaine public",
+          "width": 1280,
+          "height": 880
+        },
+        {
+          "id": "texte-cette-frontiere-fois",
+          "type": "prose",
+          "text": "Cette frontière est à la fois **ouverte** aux marchandises et **fermée** à beaucoup de migrants. Un mur ou une barrière en couvre une partie, et les contrôles ont été renforcés. Les États-Unis comptent pourtant **52 millions** d’habitants nés à l’étranger : sans eux, des champs, des chantiers et des laboratoires manqueraient de bras et de cerveaux."
+        },
+        {
+          "id": "texte-autres-regions-perdent",
+          "type": "prose",
+          "text": "D’autres régions **perdent**. Autour des Grands Lacs, des usines ont fermé face à la concurrence étrangère et aux machines. On surnomme cette région la **Rust Belt**, la « ceinture de la rouille ». La colère des habitants pèse sur la politique : en **2025**, le gouvernement a fortement augmenté les **droits de douane**, des taxes sur les produits importés."
+        },
+        {
+          "id": "ex-interface",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Qu’est-ce qu’une interface ?",
+          "competencies": ["c4.gph.etatsunis.expliquer-effets-mondialisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-desert-sans-route",
+              "text": "Un désert sans route",
+              "correct": false
+            },
+            {
+              "id": "choix-parc-naturel",
+              "text": "Un parc naturel",
+              "correct": false
+            },
+            {
+              "id": "choix-espace-contact-echange-avec",
+              "text": "Un espace de contact et d’échange avec d’autres territoires",
+              "correct": true
+            }
+          ],
+          "explanation": "Un port, un aéroport ou une frontière active sont des interfaces."
+        },
+        {
+          "id": "ex-montre-photographie-frontiere",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Que montre la photographie de la frontière ?",
+          "competencies": ["c4.gph.etatsunis.expliquer-effets-mondialisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "about": {
+            "image": "image-frontiere"
+          },
+          "choices": [
+            {
+              "id": "choix-deux-villes-voisines-separees",
+              "text": "Deux villes voisines séparées par une barrière",
+              "correct": true
+            },
+            {
+              "id": "choix-port-commerce",
+              "text": "Un port de commerce",
+              "correct": false
+            },
+            {
+              "id": "choix-ferme-geante",
+              "text": "Une ferme géante",
+              "correct": false
+            }
+          ],
+          "explanation": "Tijuana touche la barrière ; San Diego commence plus loin. Ce contraste raconte deux pays liés mais inégaux."
+        },
+        {
+          "id": "ex-pourquoi-rust-belt-t-elle",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi la Rust Belt a-t-elle décliné ?",
+          "competencies": ["c4.gph.etatsunis.expliquer-effets-mondialisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "multiple": true,
+          "choices": [
+            {
+              "id": "choix-pacifique-inondee",
+              "text": "Le Pacifique l’a inondée.",
+              "correct": false
+            },
+            {
+              "id": "choix-machines-ont-remplace-ouvriers",
+              "text": "Des machines ont remplacé des ouvriers.",
+              "correct": true
+            },
+            {
+              "id": "choix-on-y-interdit-voitures",
+              "text": "On y a interdit les voitures.",
+              "correct": false
+            },
+            {
+              "id": "choix-usines-ont-ferme-ou",
+              "text": "Des usines ont fermé ou se sont déplacées.",
+              "correct": true
+            }
+          ],
+          "explanation": "La même mondialisation enrichit Los Angeles et appauvrit d’autres villes."
+        }
+      ]
+    },
+    {
+      "id": "grande-puissance-grandes-inegalites",
+      "title": "Une grande puissance, de grandes inégalités",
+      "kind": "lesson",
+      "estimatedDurationMinutes": 6,
+      "blocks": [
+        {
+          "id": "image-times-square",
+          "type": "image",
+          "asset": "images/les-etats-unis-dans-la-mondialisation/times-square.webp",
+          "alt": "Photographie de nuit, prise d’en bas. Des immeubles couverts d’immenses écrans et d’enseignes lumineuses de toutes les couleurs, avec des noms de marques. Des passants et des voitures en bas.",
+          "caption": "Times Square, à New York, en 2009.",
+          "credit": "Photographie : Francisco Diez. Wikimedia Commons, CC BY 2.0",
+          "width": 1280,
+          "height": 856
+        },
+        {
+          "id": "tableau-puissance-visages-multiples",
+          "type": "table",
+          "headers": ["La puissance", "Un exemple"],
+          "rows": [
+            ["**Économique**", "Environ un quart de la richesse produite dans le monde"],
+            [
+              "**Technologique**",
+              "Google, Apple, Microsoft, Amazon… La **Silicon Valley**, près de San Francisco"
+            ],
+            ["**Militaire**", "Plus d’un tiers des dépenses militaires mondiales en 2024"],
+            ["**Culturelle**", "Hollywood, la musique, le sport, la langue anglaise"]
+          ],
+          "caption": "Une puissance aux visages multiples"
+        },
+        {
+          "id": "def-soft-power",
+          "type": "callout",
+          "variant": "definition",
+          "title": "Soft power",
+          "text": "Le **soft power**, ou « puissance douce », est la capacité d’un pays à attirer et à influencer les autres par sa culture et son image, sans la force."
+        },
+        {
+          "id": "texte-cette-puissance-contestee",
+          "type": "prose",
+          "text": "Cette puissance est **contestée**. La **Chine** est devenue la deuxième économie du monde et le premier exportateur. Elle rivalise avec les États-Unis pour les puces électroniques, l’intelligence artificielle et l’espace."
+        },
+        {
+          "id": "texte-richesse-mal-partagee",
+          "type": "prose",
+          "text": "Et la richesse est mal partagée. En 2024, environ **un habitant sur neuf** vivait dans la pauvreté. Des quartiers fermés et gardés côtoient des rues où dorment des sans-abris. Les **Afro-Américains**, les **Latinos** et les **Amérindiens** sont plus souvent touchés."
+        },
+        {
+          "id": "ex-serie-americaine-rend-populaires-lycees",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Une série américaine rend populaires les lycées des États-Unis dans le monde entier. C’est un exemple de…",
+          "competencies": ["c4.gph.etatsunis.montrer-puissance-inegalites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-puissance-militaire",
+              "text": "puissance militaire",
+              "correct": false
+            },
+            {
+              "id": "choix-soft-power",
+              "text": "soft power",
+              "correct": true
+            },
+            {
+              "id": "choix-droit-douane",
+              "text": "droit de douane",
+              "correct": false
+            }
+          ],
+          "explanation": "On adopte des mots, des vêtements, des envies, sans y être forcé."
+        },
+        {
+          "id": "ex-pays-principal-rival-economique-etats",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Quel pays est le principal rival économique des États-Unis ?",
+          "competencies": ["c4.gph.etatsunis.montrer-puissance-inegalites"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chine",
+              "text": "La Chine",
+              "correct": true
+            },
+            {
+              "id": "choix-mexique",
+              "text": "Le Mexique",
+              "correct": false
+            },
+            {
+              "id": "choix-islande",
+              "text": "L’Islande",
+              "correct": false
+            }
+          ],
+          "explanation": "Les deux pays sont rivaux, mais ils échangent énormément de produits : ils dépendent l’un de l’autre."
+        },
+        {
+          "id": "ex-comment-pays-si-riche-peut",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Comment un pays si riche peut-il compter autant de pauvres ?",
+          "competencies": ["c4.gph.etatsunis.montrer-puissance-inegalites"],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-pays-produit-trop-peu",
+              "text": "Le pays produit trop peu.",
+              "correct": false
+            },
+            {
+              "id": "choix-personne-n-y-travaille",
+              "text": "Personne n’y travaille.",
+              "correct": false
+            },
+            {
+              "id": "choix-richesse-y-tres-inegalement",
+              "text": "La richesse y est très inégalement répartie.",
+              "correct": true
+            }
+          ],
+          "explanation": "Les soins et les études y coutent cher, et les aides sont plus faibles qu’en Europe de l’Ouest."
+        }
+      ]
+    },
+    {
+      "id": "exercices",
+      "title": "Exercices",
+      "kind": "exercises",
+      "estimatedDurationMinutes": 12,
+      "blocks": [
+        {
+          "id": "ex-complete-texte",
+          "type": "exercise",
+          "exerciseType": "fill-blank",
+          "prompt": "Complète le texte.",
+          "competencies": ["c4.gph.etatsunis.decrire-organisation-territoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "template": "L’ensemble de villes de Boston à Washington s’appelle la {}. L’arc dynamique du sud et de l’ouest est la {}.",
+          "bank": ["Mégalopole", "Rust Belt", "Silicon Valley", "Sun Belt"],
+          "expected": ["Mégalopole", "Sun Belt"],
+          "explanation": "La Silicon Valley est un petit espace, près de San Francisco, à l’intérieur de cet arc dynamique."
+        },
+        {
+          "id": "ex-conteneur-telephones-fabriques-asie-arrive",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Un conteneur de téléphones fabriqués en Asie arrive aux États-Unis. Par quel port entre-t-il le plus souvent ?",
+          "competencies": ["c4.gph.etatsunis.expliquer-effets-mondialisation"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-chicago",
+              "text": "Chicago",
+              "correct": false
+            },
+            {
+              "id": "choix-washington",
+              "text": "Washington",
+              "correct": false
+            },
+            {
+              "id": "choix-los-angeles-ou-long",
+              "text": "Los Angeles ou Long Beach",
+              "correct": true
+            }
+          ],
+          "explanation": "Ce sont les grands ports de la façade pacifique, tournée vers l’Asie."
+        },
+        {
+          "id": "ex-associe-ancienne-region-industrielle-difficulte",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Associe : « ancienne région industrielle en difficulté ».",
+          "competencies": ["c4.gph.etatsunis.decrire-organisation-territoire"],
+          "difficulty": "introduction",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-rust-belt",
+              "text": "La Rust Belt",
+              "correct": true
+            },
+            {
+              "id": "choix-silicon-valley",
+              "text": "La Silicon Valley",
+              "correct": false
+            },
+            {
+              "id": "choix-floride",
+              "text": "La Floride",
+              "correct": false
+            }
+          ],
+          "explanation": "« Rust » veut dire « rouille », comme celle des usines fermées."
+        },
+        {
+          "id": "ex-pourquoi-dit-on-frontiere-avec",
+          "type": "exercise",
+          "exerciseType": "multiple-choice",
+          "prompt": "Pourquoi dit-on que la frontière avec le Mexique est « ouverte et fermée » ?",
+          "competencies": ["c4.gph.etatsunis.expliquer-effets-mondialisation"],
+          "difficulty": "standard",
+          "estimatedDurationMinutes": 1,
+          "choices": [
+            {
+              "id": "choix-elle-ferme-pendant-nuit",
+              "text": "Elle ferme pendant la nuit.",
+              "correct": false
+            },
+            {
+              "id": "choix-marchandises-passent-plus-facilement",
+              "text": "Les marchandises passent plus facilement que les migrants.",
+              "correct": true
+            },
+            {
+              "id": "choix-voitures-n-ont-pas",
+              "text": "Les voitures n’ont pas le droit d’y rouler.",
+              "correct": false
+            }
+          ],
+          "explanation": "Des milliers de camions la traversent chaque jour, grâce à un accord commercial entre les États-Unis, le Mexique et le Canada."
+        },
+        {
+          "id": "ex-mondialisation-profite-tous-americains-reponds",
+          "type": "exercise",
+          "exerciseType": "writing",
+          "prompt": "« La mondialisation profite à tous les Américains. » Réponds en six phrases.",
+          "competencies": [
+            "c4.gph.etatsunis.expliquer-effets-mondialisation",
+            "c4.gph.etatsunis.montrer-puissance-inegalites"
+          ],
+          "difficulty": "approfondissement",
+          "estimatedDurationMinutes": 8,
+          "steps": [
+            "Donne un exemple de territoire gagnant.",
+            "Donne un exemple de territoire perdant.",
+            "Parle des habitants, riches et pauvres."
+          ],
+          "checklist": [
+            "J’ai nommé deux lieux précis.",
+            "J’ai expliqué pourquoi.",
+            "Ma conclusion répond à la phrase."
+          ],
+          "solution": "Cette phrase est fausse pour une partie du pays. Los Angeles profite de la mondialisation : son port reçoit les conteneurs d’Asie. La Silicon Valley vend ses logiciels au monde entier. Mais à Detroit, dans la Rust Belt, des usines ont fermé. De plus, environ un habitant sur neuf est pauvre, même dans les villes riches. La mondialisation enrichit donc le pays, mais pas tous ses territoires ni tous ses habitants."
+        }
+      ]
+    }
+  ]
+}
